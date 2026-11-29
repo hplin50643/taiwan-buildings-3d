@@ -4,18 +4,12 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 東北側正面<br>![研三舍實際 STL 正面](front.png) | 西南側背面<br>![研三舍實際 STL 背面](rear.png) |  |
+| [![東北側正面](previews/display/front-640.webp)](previews/display/front.webp)<br>東北側正面 | [![西南側背面](previews/display/rear-640.webp)](previews/display/rear.webp)<br>西南側背面 | [![北上俯視](previews/display/top-640.webp)](previews/display/top.webp)<br>北上俯視 |
+| [![北立面](previews/display/elevation-640.webp)](previews/display/elevation.webp)<br>北立面 | [![東北細節](previews/display/northeast-detail-640.webp)](previews/display/northeast-detail.webp)<br>東北細節 |  |
+
+五張皆來自同一現行模型，縮圖可點開無失真 WebP 全圖。現行版本不再存放展示 PNG；重現檢查只在暫存目錄產生 PNG，確認其像素與 WebP 相同，並核對原始 PNG 雜湊。歷史發行校驗請使用[固定的原發行版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/94585adfcad40e5aa421b0faf016afb8256bcdb8/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/nycu-graduate-dormitory-3)；目前展示以 [WebP 校驗資料](previews/display/proof.json) 為準。
 
 模型依列示來源建立，已完成來源外觀複核及**限定條件下的獨立幾何與重現檢查**。原始嚴格法向檢查的 137 筆失敗完整保留；特定角點的連續根部證據不代表所有方向壁厚通過，也不保證免支撐列印。獨立複核結果請由學校目錄的 QA 連結查閱。
-
-## 實際 STL 預覽
-
-
-[北上俯視](top.png)・[北立面](elevation.png)・[東北細節](northeast-detail.png)
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 北上俯視<br>![北上俯視](top.png) | 北立面<br>![北立面](elevation.png) |  |
 
 預覽由同一實際 STL 渲染；材質只標示既有幾何的背襯凹窗、凸出遮陽盒與底座。未使用來源照片貼圖或生成影像。STL 是單一材料網格，Blend 保留可編輯三角形、材質與相機。
 
@@ -47,9 +41,9 @@
 Python 3.12、[requirements.txt](requirements.txt) 所列鎖定版本，以及 Blender 4.3.2 / C++17 編譯器；本次實際版本見 [environment.json](environment.json)。
 
     python -m pip install -r requirements.txt
-    python build_model.py
-    MALLOC_ARENA_MAX=2 LP_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 blender -b --factory-startup -t 1 --python-exit-code 1 --python render_model.py
-    python run_checks.py
+    python check_reproducibility.py
+
+這項檢查在暫存目錄獨立重建 STL 和五張圖，並重新開啟現行 Blend 核對。完整作者端幾何與歷史檔案校驗請在上方固定發行版本的可寫複本執行原版命令；原始報告不覆寫。
 
 本版保留 **137 筆**短於 0.8 mm 的原始法向診斷。完整命令保留原始 strict dense 的 false / exit 1 結果，另逐筆檢驗限定來源角點的真實邊、根部支持、完整材料／空氣區間及全網格點控制。它們不是通用的角點豁免。獨立結論只適用於本版精確 STL 與所列限定條件；原始診斷不因通過限定複核而改寫。
 
