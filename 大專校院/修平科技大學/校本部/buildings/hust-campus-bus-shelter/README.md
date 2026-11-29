@@ -6,10 +6,10 @@
 
 |  |  |  |
 | :---: | :---: | :---: |
-| [![主視角](previews/front-current.webp)](previews/front-current.webp)<br>主視角 | [![正面](previews/front_elevation-current.webp)](previews/front_elevation-current.webp)<br>正面 | [![背面](previews/rear-current.webp)](previews/rear-current.webp)<br>背面 |
-| [![左側](previews/left_end-current.webp)](previews/left_end-current.webp)<br>左側 | [![俯視](previews/top-current.webp)](previews/top-current.webp)<br>俯視 | [![右側孔板局部，非全體](previews/entry_detail-current.webp)](previews/entry_detail-current.webp)<br>右側孔板局部，非全體 |
+| [![主視角](previews/thumbs/front-640.webp)](previews/front-current.webp)<br>主視角 | [![正面](previews/thumbs/front_elevation-640.webp)](previews/front_elevation-current.webp)<br>正面 | [![背面](previews/thumbs/rear-640.webp)](previews/rear-current.webp)<br>背面 |
+| [![左側](previews/thumbs/left_end-640.webp)](previews/left_end-current.webp)<br>左側 | [![俯視](previews/thumbs/top-640.webp)](previews/top-current.webp)<br>俯視 | [![右側孔板局部，非全體](previews/thumbs/entry_detail-640.webp)](previews/entry_detail-current.webp)<br>右側孔板局部，非全體 |
 
-以上均為同一套彩色模型渲染；前五張為全景，最後一張為孔板細節。展示用無失真 WebP，點圖可開啟完整 WebP。[展示圖來源與驗證](display-proof.json)。
+以上均為同一套彩色模型渲染；前五張為全景，最後一張為孔板細節。頁面使用 640 像素 WebP 縮圖，點圖可開啟全尺寸無失真 WebP。[縮圖校驗](display-thumb-proof.json) · [全尺寸來源與驗證](display-proof.json)。
 
 ## 明確範圍
 - 完整主要亭體，不含獨立外燈、公車站牌、校門牆、植栽及道路排水設施。
