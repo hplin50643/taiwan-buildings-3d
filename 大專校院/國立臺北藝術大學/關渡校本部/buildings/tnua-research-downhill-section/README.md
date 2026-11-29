@@ -2,20 +2,14 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| ![交付STL正面](previews/front.webp) | ![交付STL背面](previews/rear.webp) |  |
-
 國立臺北藝術大學｜關渡校本部｜自建外觀近似模型
 
 > **局部段，並非全棟。** 研究大樓下坡端塔狀量體與左側前三組短翼；未建完整長翼、其餘連體區、文資書苑完整外廓或關渡美術館。
 
-
-[正立面](previews/elevation.webp) · [頂面](previews/top.webp)
-
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正立面<br>![正立面](previews/elevation.webp) | 頂面<br>![頂面](previews/top.webp) |  |
+| [![交付STL正面](previews/front.webp)](previews/front.webp)<br>交付 STL 正面 | [![交付STL背面](previews/rear.webp)](previews/rear.webp)<br>交付 STL 背面 | [![正立面](previews/elevation.webp)](previews/elevation.webp)<br>正立面 |
+| [![頂面](previews/top.webp)](previews/top.webp)<br>頂面 |  |  |
 
 ## 下載與尺寸
 
