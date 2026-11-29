@@ -1,0 +1,100 @@
+{
+  "model": "mesh-data.npz",
+  "model_sha256": "275ccd6a7ab60cb462030fe32f42987c9899d544ed186630361ae76115e0da90",
+  "script": "render_model.py",
+  "script_sha256": "248e2489740376ecbf837709c6add0e8815a11fd288d373a42da98cdf8f4cce7",
+  "views": [
+    {
+      "angle": "front",
+      "original_png_sha256": "20f358a3ef41631c08bc71c715d8016ecc0862d3f45586a6dfbc4adc2363551c",
+      "original_png_bytes": 1115890,
+      "rerender_png_sha256": "fbcc87ba443ad8ba2ce6c849db7d3f1f9dbf3afa13106153bee409d807bb81d5",
+      "decoded_rgba_sha256": "19afd871adc18845d1e0d592fc926079dbc776be2cad6142969916392ee2e207",
+      "size": [
+        1200,
+        900
+      ],
+      "lossless_sha256": "b141b70da0f10d771bf2e44de96fe57a1d343050ca48940500bd68866ff046e4",
+      "lossless_bytes": 177738,
+      "thumbnail_sha256": "dd09c21d2cfff970a1ead46ba22bfe1d12b10cb921e2f26c009848cb1ff9e9ec",
+      "thumbnail_bytes": 5448
+    },
+    {
+      "angle": "front_elevation",
+      "original_png_sha256": "4712ea17c56a91d1976dd133c58eec4b8f68192ff2f96a851ba0e788e48275bf",
+      "original_png_bytes": 1076049,
+      "rerender_png_sha256": "449baa173e3242189bc9d06272323a29de5a558cb9910ce0bceb892b27911b00",
+      "decoded_rgba_sha256": "f56a7ba4016d168a8ba742aa5efbfc293c1192d6db5fa8a3562b7f18cdda0649",
+      "size": [
+        1200,
+        900
+      ],
+      "lossless_sha256": "1c96ecbf77edfc6113fe8a264b66db500c996b84ebd7aca0f2e3c3bbc6e19260",
+      "lossless_bytes": 139768,
+      "thumbnail_sha256": "2486115f61c8e44b84f5a1730b689535c3e616fe3134cd4180c01c84b4bd1b5c",
+      "thumbnail_bytes": 2744
+    },
+    {
+      "angle": "rear",
+      "original_png_sha256": "ac26135f032d11d5b74a88ad9790af6169d20117f923280f957708e9f79b7943",
+      "original_png_bytes": 1063520,
+      "rerender_png_sha256": "72664448ca97a1924e7b56ca3ce8b87c03951c7458c97c0605df53d9bc836f58",
+      "decoded_rgba_sha256": "70b76af430aabe9f39e2cf65e54f69413a68d639a63572d80a85284f114fbfc5",
+      "size": [
+        1200,
+        900
+      ],
+      "lossless_sha256": "0ffb57c62a3b0b63c0c57bb54c2de0a313b1d16db91a7fc05fcbbf7f2090db18",
+      "lossless_bytes": 153388,
+      "thumbnail_sha256": "90e9703d6d2c4da6a0b7fb14db920254548b8a3ccb91df6083b94a5e5c7d81d3",
+      "thumbnail_bytes": 4258
+    },
+    {
+      "angle": "left_end",
+      "original_png_sha256": "400a9d897b457b127150feb8edd9ee335a5945ce30b09eb0853e4c69e983c79b",
+      "original_png_bytes": 1081913,
+      "rerender_png_sha256": "f35c96267db856134c15ef854e0a5406509de3c3c9dcc6d4997ef6036cd6fa4d",
+      "decoded_rgba_sha256": "b4e970317fe84de692bb5df8936aa4814b2e1638a5c0c315d4f5c3d644f2bd5d",
+      "size": [
+        1200,
+        900
+      ],
+      "lossless_sha256": "763a2bb6d981e80e523c9dda03fe6dc386bc3dcdde566a8efdc9c06bb21cb9ae",
+      "lossless_bytes": 146900,
+      "thumbnail_sha256": "2f73d3deacb7c7e9d0cb085d8764d099c39f48e7b020f84f600f5b37e4a12a73",
+      "thumbnail_bytes": 3092
+    },
+    {
+      "angle": "top",
+      "original_png_sha256": "a96e4f2453fc3f6b5123ea1dbcf099bc399a4852e0200978648d169c0a965243",
+      "original_png_bytes": 1073835,
+      "rerender_png_sha256": "9f1e2950d5bdc223f1b0243b777f3a171ccf44c7e16c6586756162b369c1f201",
+      "decoded_rgba_sha256": "e7d2b0b456f3e08d47fda085c3e6cf65cf8d6dc5da912478c79cfff374124b63",
+      "size": [
+        1200,
+        900
+      ],
+      "lossless_sha256": "e1c9718cd336936e9dc4a285def08b8b778beb775c33730fd6baff23df4c0df2",
+      "lossless_bytes": 213126,
+      "thumbnail_sha256": "f00742b0eecc8eb70632e8368f717768c456ec012582b11930e8a9cf6a1c9083",
+      "thumbnail_bytes": 2958
+    },
+    {
+      "angle": "entry_detail",
+      "original_png_sha256": "d98408c4fc4698ed9b68b4d8cf1e8d4b871981ff52df59e56c2a38f5e98f049f",
+      "original_png_bytes": 1114902,
+      "rerender_png_sha256": "072d856f6582f49ba5e5e457908549b8fc579279d4fd20a27eae25273502b133",
+      "decoded_rgba_sha256": "6f67faf9528e6485b34e9f8cd9ad528c1f65185bddd6a3c084be80d803397128",
+      "size": [
+        1200,
+        900
+      ],
+      "lossless_sha256": "43da50bc54ee7776607435484ad633061ff069eb51e005172c2d3478cafdd137",
+      "lossless_bytes": 177246,
+      "thumbnail_sha256": "eb0b2eb54a69a2b7dcb9ac8497fa00ea29f924b2c5380bac865eb42d7f9b8421",
+      "thumbnail_bytes": 5380
+    }
+  ],
+  "scope": "Current WebP display bound to unchanged model and camera; original PNG/render records remain available at fixed historical commit.",
+  "historical_public_commit": "01629d26c20575d012143e876652dcf716497ede"
+}
