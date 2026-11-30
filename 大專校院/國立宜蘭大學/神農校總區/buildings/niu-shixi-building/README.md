@@ -1,36 +1,24 @@
 # 國立宜蘭大學｜時習大樓
 
+神農校總區外觀近似模型，一棟一組，模型最長 150 mm（含 3 mm 底座）。不是測繪、竣工圖、結構工程或保證可列印的模型。保留五層量體、深 U 形前庭、D 形露台與圓弧頂蓋、兩側窄窗、梯間、入口門廊與寬階梯。與其他建築模型不共用真實比例。
+
 ## 模型預覽
 
-| 新彩色正斜視 | 新彩色來源角度 | 新彩色立面 |
+七個視角皆取自 2026-11-13 窗側有限補色版。點圖可開全尺寸無失真 WebP。
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![正斜視](appearance/front.png) | ![來源角度](appearance/source-angle.png) | ![立面](appearance/elevation.png) |
-| 新彩色背向 | 新彩色上視 | 彩色下載 |
-| ![背向](appearance/rear.png) | ![上視](appearance/top.png) | [彩色3MF](appearance.3mf) · [Blender](appearance.blend) |
+| [![正斜視](display/front-640.webp)](display/front.webp)<br>**正斜視** | [![原參考角度](display/source-angle-640.webp)](display/source-angle.webp)<br>**原參考角度** | [![正立面](display/elevation-640.webp)](display/elevation.webp)<br>**正立面** |
+| [![背向](display/rear-640.webp)](display/rear.webp)<br>**背向** | [![俯視](display/top-640.webp)](display/top.webp)<br>**俯視** | [![左側](display/left-640.webp)](display/left.webp)<br>**左側** |
+| [![右側](display/right-640.webp)](display/right.webp)<br>**右側** |  |  |
 
-| 新彩色左側 | 新彩色右側 | 同相機原圖 |
-| :---: | :---: | :---: |
-| ![左側](appearance/left.png) | ![右側](appearance/right.png) | [原正斜視](appearance-review-v2/original-front.png) · [原背向](appearance-review-v2/original-rear.png) |
+## 下載與模型範圍
 
-公開資料自建的近似外觀縮尺模型，單位為毫米（mm），含底座最長150mm。不是測繪、竣工圖、結構模型或保證可列印的成品。
-
-### 完整外牆延續補色 v2（原預覽保留）
-
-依官方校史印頁154三張跨期照片及同棟材質延續，補齊2,396個原中性面：完整外側牆、原有60個側窗凹背、窗洞與樓帶轉折。沿用乳灰米牆及灰藍綠混合窗背材料，原已上色面不改。隱藏／對側範圍屬推估；深院、屋頂與未證面保留中性。舊照標「正面」是模型+Y露台端，下方較新入口照對模型−Y寬窗端，不能直接按照片前後標題套色。這不是同日或2026現況復原。
-
-
-[來源與材料限制](APPEARANCE.md) · [v2審核](appearance-review-v2/color-continuity-review.json)。原STL、OBJ、scene、預覽與列印QA不改；原0.13519% opening loss僅保留歷史數位記錄，非本輪重測，未完成實體試印。
-
-## 模型與預覽
-
-
-[頂視圖](appearance/top.png) · [正立面](appearance/elevation.png) · [STL下載](model.stl) · [可編輯Blender](scene.blend) · [原始網格OBJ](model.obj)
-
-
-- 尺寸：150 × 111 × 65 mm（包含3mm底座；STL實測值以validation.json為準）
-- 範圍：時習大樓為一件。照片中旁邊的其他大樓不納入；不同實驗室為同館使用單位，不拆算。
-- 保留特徵：五層量體、深U形開放院落、四層D形外挑露台與圓弧頂蓋、兩側通高直柱/窄窗、非對稱細橫窗、兩側梯間量體、平直入口門廊及寬階梯、相異的正面寬窗和院落侧細橫窗。
-- 每件獨立比例，不可直接和其他模型組成同一真實比例校園。
+- [彩色 3MF](appearance.3mf) · [彩色 Blender 場景](appearance.blend) · [現行展示 SHA-256](DISPLAY-SHA256SUMS)
+- [不含色 STL](model.stl) · [原始網格 OBJ](model.obj) · [供重建的原幾何 Blender 場景](scene.blend)
+- 約 150 × 111 × 65 mm；精確輸出尺寸見 [validation.json](validation.json)。
+- 最新版本沿用前版大面積外牆補色，只在門廊上方兩個原窗切口，把 4 個連續側域中尚中性的 8 面延續為既有淡色磁磚。其餘 8,616 面、6 種材質值和幾何不變。這是同構件材質推估，非重建實窗深度。深院、D 形露台內側、屋頂、服務核心與其他無證據部位仍保留原本設定。
+- [補色與資料限制](APPEARANCE.md) · [前版材色 QA](appearance-review-v2/color-continuity-review.json) · [展示檢查與歷史範圍](DISPLAY-QA.md)
 
 ## 列印提示
 
@@ -60,28 +48,8 @@
 - [原始STL/獨立重建/Blend檢查](validation.json)：水密、原始法向、每邊兩面、頂點link單環、單一連通外表面、正體積；未修補輸入。
 - [0.2mm逐層檢查](layer-check.json)：325層，固定z=0.071mm起點，degree2閉合，個別和合成Polygon都必須valid；禁止repair後繼續。
 - [薄特徵輔助檢查](thin-feature-check.json)：1mm層距、0.8mm參考寬度opening；不是全域最小壁厚保證。使用已核SHA的canonical fail-closed v3原腳本。
-- [綜合QA](qa-summary.json) · [驗證入口](run_all_checks.py) · [逐檔SHA256](SHA256SUMS)
+- [綜合QA](qa-summary.json) · [驗證入口](run_all_checks.py) · [原發布雜湊（固定提交）](https://github.com/hplin50643/taiwan-buildings-3d/blob/be7f16349c52647f8359eada9ea4d4e86cac0809/大專校院/國立宜蘭大學/神農校總區/buildings/niu-shixi-building/SHA256SUMS)
 
 幾何QA不等於工具路徑驗證或實體試印。正確處理的source_rebuild_hash_matches及blend_stl_geometry_agree見validation.json。
 
 全校及全國尚未完成。本件不能表示全校建築已製作。
-
-
-## 2026-11-13 有限修正補充
-以下補充更新本次局部材色範圍；上文原v2數量與QA保留歷史作用域。既有預覽表格、圖像路徑和下載連結保持。
-
-# 國立宜蘭大學時習大樓：窗側原切口延續
-
-保留原4288頂點、8624三角面、150×111×65mm與全部transform、幾何、原STL/OBJ/scene及預覽。不是實測、BIM或現況認證。
-
-## 範圍
-入口上方原兩窗的4個完整連通共面側域共32面，原24面乳灰磁磚1保持，僅8個中性0面延續既有1。原窗cut與門廊頂後段交會；原v2只覆蓋主牆深度留下外挑段，本次全三角核屬windowcut與hostwall/porch聯集之交集，且不越原灰褐橫框。不是只看面心，也未切新界。
-
-[官方校史PDF](https://lic.niu.edu.tw/var/file/10/1010/img/8/211903019.pdf)第10頁（印154）三張照片已實看。入口雨棚可見正面、底與窗間壁皆淡色磁磚族；隱藏切口採同原構件家族延續推估。模型窗cut切入雨棚頂後為原代理幾何交會，不能稱實照逐點復原或準確窗位。不因同平面就認定同材；本次另核原支持構件與照片。跨期照片日期不明，出版「現況」並非2026現況。模型−Y入口、+Y D形露台沿原，不按舊照正背標籤反套。
-
-原6材值與其他8616面不動，深院、D形內面、屋頂、服務核心、基座及其他步階不補色；不新增磁磚、欄杆、窗框或文字。中性不代表實物必為灰色。
-
-七張900×800原生視圖、Cycles CPU96samples、seed0、單執行緒無denoise及原鏡頭/照明保持。公開REVEAL審核僅綁公開產物；完整來源及私人比較證據內部保留。
-
-## 歷史與工程限制
-原工程報告仍屬歷史範圍，本次不是全面工程重測；原D露台/簷/門廊支撐、薄構件、近似尺寸與開口限制保持。未實體試印或Cura/Prusa工具路徑驗證，不保證多色映射、免支撐或任意縮放列印。原版本於Git歷史保存。本包只有限外觀修正。
