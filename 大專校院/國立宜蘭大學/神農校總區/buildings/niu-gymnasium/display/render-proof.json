@@ -1,0 +1,241 @@
+{
+  "source_commit": "736bf3026c31f6b225e26ba547199ba8439fef06",
+  "source_url": "https://github.com/hplin50643/taiwan-buildings-3d/tree/736bf3026c31f6b225e26ba547199ba8439fef06/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%AE%9C%E8%98%AD%E5%A4%A7%E5%AD%B8/%E7%A5%9E%E8%BE%B2%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/niu-gymnasium",
+  "source_geometry": {
+    "vertices": 2822,
+    "triangles": 5684,
+    "extension_in_latest_model": "8 original neutral faces use existing gray-white material; no new edits in this migration",
+    "uncalibrated_colors": true,
+    "physically_tested": false
+  },
+  "reproduction": {
+    "renderer": "Blender 4.3.2",
+    "current_preview_size": [
+      900,
+      800
+    ],
+    "sample_count": 96,
+    "seven_source_png_exact": true,
+    "two_kept_historic_review_png_exact": true,
+    "current_3mf_and_materials_equal": true
+  },
+  "views": {
+    "front": {
+      "source_path": "appearance/front.png",
+      "png_sha256": "a79332b9cdd0d424945d6b2a1a3e462eb14ce51e9ef4772f100c6a296d423a6a",
+      "png_bytes": 880541,
+      "camera": {
+        "view": "front",
+        "location": [
+          -200.0,
+          -250.0,
+          160.0
+        ],
+        "rotation_euler": [
+          1.1904581785202026,
+          -3.0237700343604956e-08,
+          -0.6747409701347351
+        ],
+        "ortho_scale": 244.1776885986328,
+        "target": [
+          0,
+          0,
+          32
+        ]
+      },
+      "rgba_sha256": "7e0f23b309017ae03def3cc82dd7068fc680a95e553bc0d4eaca9343f9f5dcc7",
+      "full": "front.webp",
+      "full_sha256": "65894efa0e9dbb217ffdcd1f2262a49a05d7471eff4eb89ae4ef3315b6fd78b9",
+      "full_bytes": 263906,
+      "thumbnail": "front-640.webp",
+      "thumbnail_sha256": "85da6f98c058bc5c095b0ff167db75bf37e02075eb9ad709a90b7da58227d2b3",
+      "thumbnail_bytes": 17910
+    },
+    "rear": {
+      "source_path": "appearance/rear.png",
+      "png_sha256": "7252a8440b92d6c33acfa62e49d54b459221d1395da83b2fce0e99e7246c8e1a",
+      "png_bytes": 862503,
+      "camera": {
+        "view": "rear",
+        "location": [
+          170.0,
+          250.0,
+          140.0
+        ],
+        "rotation_euler": [
+          1.2276933193206787,
+          -5.161533067621349e-08,
+          2.5444159507751465
+        ],
+        "ortho_scale": 241.01600646972656,
+        "target": [
+          0,
+          0,
+          32
+        ]
+      },
+      "rgba_sha256": "9424bc5e0c9f602299b21ad88b545964f82d8f2214d0619eafa8954e5ed9a5b1",
+      "full": "rear.webp",
+      "full_sha256": "1f1041f3a66d169760361e235eb4e52fcd86d8391d12c4516324e82406189292",
+      "full_bytes": 253166,
+      "thumbnail": "rear-640.webp",
+      "thumbnail_sha256": "53a6808bc9fd85964a013d6ebcc9865ed57ba9ce03d17c39d202895662fecf89",
+      "thumbnail_bytes": 15716
+    },
+    "elevation": {
+      "source_path": "appearance/elevation.png",
+      "png_sha256": "fafc34ebcb68ae203f3d8d4e5aa94aee800c73caa67de0aee842573f905f88f3",
+      "png_bytes": 860759,
+      "camera": {
+        "view": "elevation",
+        "location": [
+          0.0,
+          -300.0,
+          32.0
+        ],
+        "rotation_euler": [
+          1.5707964897155762,
+          -0.0,
+          0.0
+        ],
+        "ortho_scale": 171.10000610351562,
+        "target": [
+          0,
+          0,
+          32
+        ]
+      },
+      "rgba_sha256": "79d1656eee3f3ca088bcfc87addaf2a4cd8fcca66bc6adc4ea5864bf30ed9ad0",
+      "full": "elevation.webp",
+      "full_sha256": "140ce6e4ea1de23a69bd1d0c6e469e80ca67dc5963aeb441167204e5d6cd0d83",
+      "full_bytes": 260426,
+      "thumbnail": "elevation-640.webp",
+      "thumbnail_sha256": "2593bdd1a565389b9ae0b28c2cadf6fe3a74a56bd32734b1c58ad15f6fcef366",
+      "thumbnail_bytes": 12762
+    },
+    "source-angle": {
+      "source_path": "appearance/source-angle.png",
+      "png_sha256": "798f5ff5fb6e75efd99d9e8a9ededa37f6345cbb43cd443bf7f022bea5a63e66",
+      "png_bytes": 885233,
+      "camera": {
+        "view": "source-angle",
+        "location": [
+          200.0,
+          -260.0,
+          130.0
+        ],
+        "rotation_euler": [
+          1.280479073524475,
+          4.749288251559847e-08,
+          0.6556956171989441
+        ],
+        "ortho_scale": 243.53677368164062,
+        "target": [
+          0,
+          0,
+          32
+        ]
+      },
+      "rgba_sha256": "35164385fea7dd7779532db3d3e3cfbc98cbd8503a3317b628e19432b31cc095",
+      "full": "source-angle.webp",
+      "full_sha256": "769c7c33481090dadcbc421ab862fcaf53d740a6babaf554563e93454139df75",
+      "full_bytes": 269650,
+      "thumbnail": "source-angle-640.webp",
+      "thumbnail_sha256": "9fe92368f14cc10b2cf899bd66cf89a478b84cf67ab5857708695085c1dd5829",
+      "thumbnail_bytes": 20104
+    },
+    "left": {
+      "source_path": "appearance/left.png",
+      "png_sha256": "059a54a88bf46f333383907efbddcb2839c2693ec79263df501d4371aefd8e25",
+      "png_bytes": 848732,
+      "camera": {
+        "view": "left",
+        "location": [
+          -320.0,
+          0.0,
+          125.0
+        ],
+        "rotation_euler": [
+          1.2879626750946045,
+          -1.690325923675573e-08,
+          -1.5707963705062866
+        ],
+        "ortho_scale": 177.00001525878906,
+        "target": [
+          0,
+          0,
+          32
+        ]
+      },
+      "rgba_sha256": "47e8c7cbd34d3ee861f6cc7fa1d1f19cb60112add1c2e31967d32aea9c7a1a76",
+      "full": "left.webp",
+      "full_sha256": "06ffca3a0002cb5c909f1fbb7e23dfc71c8193ababa3474959bd42433d8cf34a",
+      "full_bytes": 294774,
+      "thumbnail": "left-640.webp",
+      "thumbnail_sha256": "9afcb73cb1f336f24a7ede46511e163351c427bbe64a1f38392ac6bec2828a33",
+      "thumbnail_bytes": 10906
+    },
+    "right": {
+      "source_path": "appearance/right.png",
+      "png_sha256": "c9515e5a8885a5125a34b3b5e72d4b5a31e9fa05385bda58bd5c7984dbd170f2",
+      "png_bytes": 882025,
+      "camera": {
+        "view": "right",
+        "location": [
+          320.0,
+          0.0,
+          125.0
+        ],
+        "rotation_euler": [
+          1.2879626750946045,
+          1.690325923675573e-08,
+          1.5707963705062866
+        ],
+        "ortho_scale": 177.00001525878906,
+        "target": [
+          0,
+          0,
+          32
+        ]
+      },
+      "rgba_sha256": "572d2c9e4cd0b1e82a18efa7e43905820e9416989b181faeb1d0f3a49a3e123c",
+      "full": "right.webp",
+      "full_sha256": "e40d4753b8a1302c32c7ad6a92ffc67674cca12efaa83836fb453aa660c455af",
+      "full_bytes": 314646,
+      "thumbnail": "right-640.webp",
+      "thumbnail_sha256": "da2d0d80bae4bc0f5fb4618872df4272ab836cef8e5d924600317ccc15600e20",
+      "thumbnail_bytes": 10964
+    },
+    "top": {
+      "source_path": "appearance/top.png",
+      "png_sha256": "8ec8bc7bf742f875ed0530b31c4d22f6ef78ef6346402b9fd5285e6cadfa8523",
+      "png_bytes": 926073,
+      "camera": {
+        "view": "top",
+        "location": [
+          0.0,
+          0.0,
+          400.0
+        ],
+        "rotation_euler": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "ortho_scale": 199.125,
+        "target": [
+          0,
+          0,
+          32
+        ]
+      },
+      "rgba_sha256": "f6bbac9107da5133ea2369fad57545e3488bc7f3ba319da76e79243bf3d397a1",
+      "full": "top.webp",
+      "full_sha256": "7bd8336427b523c93fff219cf633ddd82a8ec0fa2905286be48dc47d2f3fdf6b",
+      "full_bytes": 372176,
+      "thumbnail": "top-640.webp",
+      "thumbnail_sha256": "23e144ec31f7ee84252493e618e401d55369a81e3bea8b788420bd35f9a25773",
+      "thumbnail_bytes": 9340
+    }
+  }
+}
