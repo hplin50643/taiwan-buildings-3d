@@ -1,0 +1,94 @@
+{
+  "source_commit": "149feee49076a1a79165324a62f3cef9ac5ca947",
+  "source_url": "https://github.com/hplin50643/taiwan-buildings-3d/tree/149feee49076a1a79165324a62f3cef9ac5ca947/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%AE%9C%E8%98%AD%E5%A4%A7%E5%AD%B8/%E7%A5%9E%E8%BE%B2%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/niu-jingde-building/appearance/previews",
+  "renderer": "Blender 4.3.2",
+  "native_and_render_rebuild": {
+    "mesh_vertices": 7003,
+    "mesh_faces": 14106,
+    "exact_3mf_palette_face_map": true,
+    "exact_source_render_pngs": 5,
+    "physical_print_tested": false
+  },
+  "views": {
+    "front": {
+      "source_name": "previews/front.png",
+      "source_png_sha256": "950c2537ae1e04a59ae7e44e8a6a55a1aa091fa07ae2a35c5a8aa76c30f987fc",
+      "source_png_bytes": 1755369,
+      "full_webp": "front.webp",
+      "full_webp_sha256": "dc2a76ec5d8d238bf9fd6f5c20c8b0df6799484f014cb2a617896605f810c7b2",
+      "full_webp_bytes": 490268,
+      "full_webp_size": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "577d625b71c248ae91fe002f42f558b6f002a4b68953bb1357ab025018ef6061",
+      "thumbnail": "front-640.webp",
+      "thumbnail_sha256": "13185a9620a8a976fb348ef2571c5e9c71d9e2e00fe2c43ab8b5a6e8a8686278",
+      "thumbnail_bytes": 21972
+    },
+    "rear": {
+      "source_name": "previews/rear.png",
+      "source_png_sha256": "b7a9a3c99998aafb866a08c49ddc6306579a0e0ceece68441d1c82f6bf78cdcf",
+      "source_png_bytes": 1742455,
+      "full_webp": "rear.webp",
+      "full_webp_sha256": "bed0ceea06580fcd3ad6669ad69a4e25691e5dd49695ce728885862e404e24e4",
+      "full_webp_bytes": 479610,
+      "full_webp_size": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "baa7e565ff7acc425054b4c07c28d9ed8d510b05d778ded3b383d7cfd2f160bb",
+      "thumbnail": "rear-640.webp",
+      "thumbnail_sha256": "820d0fe4c7372e62feee963f2cbd6c7a25fb137cd707f282660bd04f5c4256cf",
+      "thumbnail_bytes": 19374
+    },
+    "elevation": {
+      "source_name": "previews/elevation.png",
+      "source_png_sha256": "f69ef3bf99d0e24e6d0e87bb3444037d8c9662e8d8a8a91936bd66f4796c15c2",
+      "source_png_bytes": 1561156,
+      "full_webp": "elevation.webp",
+      "full_webp_sha256": "8bf745b6288a193772f88d774110adbd2a3f42f1fc1d4d547c954f87f8d22660",
+      "full_webp_bytes": 257840,
+      "full_webp_size": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "18d8a4447487518ac006abb1ac8f92a4f082156b2454727a8b7f4018975aaa30",
+      "thumbnail": "elevation-640.webp",
+      "thumbnail_sha256": "6bce1239b7ced68c74c30ef5a0d3bec183b1898ff5e45adbfe82f52007290b62",
+      "thumbnail_bytes": 8888
+    },
+    "side": {
+      "source_name": "previews/side.png",
+      "source_png_sha256": "d5341bc1e561e743cac78c57a4baad378453b5f5d921a4b220563a2c4cd600f5",
+      "source_png_bytes": 1589642,
+      "full_webp": "side.webp",
+      "full_webp_sha256": "7a70589e08a5ffeed9579a57db562546b7f5b2dfaa8f48a4de171f4303b6e764",
+      "full_webp_bytes": 280118,
+      "full_webp_size": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "18b30a3b43a4e63508aa0c1177c7fa5305e13d74deb7517f97e9029d5d83449e",
+      "thumbnail": "side-640.webp",
+      "thumbnail_sha256": "ce783990d1146d3a34d0634b54c5b21a101280c06e736343fc38e3308896db35",
+      "thumbnail_bytes": 9262
+    },
+    "top": {
+      "source_name": "previews/top.png",
+      "source_png_sha256": "02fb8146ad02170a432789fec72481359a921a70908716769572d4e41a1e9ec7",
+      "source_png_bytes": 1668840,
+      "full_webp": "top.webp",
+      "full_webp_sha256": "ab3513e4131dc755d45ebd878ff610a869ad8a931601e08146addad2e8f95fd8",
+      "full_webp_bytes": 423516,
+      "full_webp_size": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "4a6daa65bb605f7aaeb4b63ae7ee2891c01577c91d639c415d0440e465392719",
+      "thumbnail": "top-640.webp",
+      "thumbnail_sha256": "10c8f117e3a91b10f6d56822b15dc79321911dcb4371f7943517c27bfacb3352",
+      "thumbnail_bytes": 5912
+    }
+  }
+}
