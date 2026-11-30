@@ -8,7 +8,7 @@
 
 | 建築模型 | 建築模型 | 建築模型 |
 | :---: | :---: | :---: |
-| [![綜合行政教學大樓有限窗背配色](buildings/niu-administration-teaching-complex/appearance/previews/front.png)](buildings/niu-administration-teaching-complex/README.md)<br>[綜合行政教學大樓](buildings/niu-administration-teaching-complex/README.md) | [![經德大樓有限教室窗背配色](buildings/niu-jingde-building/appearance/previews/front.png)](buildings/niu-jingde-building/README.md)<br>[經德大樓](buildings/niu-jingde-building/README.md) | [![時習大樓](buildings/niu-shixi-building/display/front-640.webp)](buildings/niu-shixi-building/README.md)<br>[時習大樓](buildings/niu-shixi-building/README.md) |
+| [![綜合行政教學大樓有限窗背配色](buildings/niu-administration-teaching-complex/appearance/previews/front.png)](buildings/niu-administration-teaching-complex/README.md)<br>[綜合行政教學大樓](buildings/niu-administration-teaching-complex/README.md) | [![經德大樓局部補色](buildings/niu-jingde-building/appearance/display/front-640.webp)](buildings/niu-jingde-building/README.md)<br>[經德大樓](buildings/niu-jingde-building/README.md) | [![時習大樓](buildings/niu-shixi-building/display/front-640.webp)](buildings/niu-shixi-building/README.md)<br>[時習大樓](buildings/niu-shixi-building/README.md) |
 | [![體育館（校史近似）](buildings/niu-gymnasium/appearance/front.png)](buildings/niu-gymnasium/README.md)<br>[體育館（校史近似）](buildings/niu-gymnasium/README.md) | [![圖書資訊大樓](buildings/niu-library-information-building/appearance/front.png)](buildings/niu-library-information-building/README.md)<br>[圖書資訊大樓](buildings/niu-library-information-building/README.md) | [![農林修養室](buildings/niu-cultivation-hall-restored/previews/v1/front.png)](buildings/niu-cultivation-hall-restored/README.md)<br>[農林修養室（2016修復後近似）](buildings/niu-cultivation-hall-restored/README.md) |
 
 [全校逐項續接](../FOLLOW-UP.md) · [屋頂年代補充](../ROOF-STATUS-NOTE.md)
@@ -17,6 +17,6 @@
 
 修養室新增一套，採2016修復後低細節外觀、166mm長單件，已有PrusaSlicer數位QA並有支撐，尚未試印／實拆；4.72mm封頂、8.1mm淺凹走線、5條邊界差異及304條探入受阻見模型頁。舊gallery.png為既有五件合覽。Library未回驗，依使用者取消額外備份門檻而不作本次發布阻擋。既有五件的尺寸／未切片說明不套用到新增修養室。
 
-[經德大樓有限教室窗背配色／五視角](buildings/niu-jingde-building/appearance/README.md)（230完整原面，其餘中性；拍攝年代未知，非現況全彩復原）。
+[經德大樓局部補色／五視角](buildings/niu-jingde-building/appearance/README.md)（教室窗背與格柵局部補色，其餘中性；非現況全彩復原）。
 
 [綜合行政教學大樓有限窗背配色／五視角](buildings/niu-administration-teaching-complex/appearance/README.md)（54完整原面，其餘中性；拍攝年代未知，非現況全彩復原）。
