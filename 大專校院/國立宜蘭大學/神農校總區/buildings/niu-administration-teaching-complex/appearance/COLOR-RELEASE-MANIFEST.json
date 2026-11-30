@@ -7,18 +7,71 @@
   },
   "triangles": 6654,
   "prior_qa_file": "qa/product-numeric-validation.json",
-  "representative_keep": {
-    "previews/front.png": "79584ea17ee9c578a0558126f920744a728b28c4"
-  },
-  "release_gallery_remap": {
-    "previews/front.png": "previews/color-20261118/front.png"
-  },
   "geometry_scope": "Original STL unchanged. Partial color only; not a test print or geometry survey.",
+  "source_commit": "167f181231ac919ed1d51d45e5724dc68a483ca1",
+  "historic_previews": "https://github.com/hplin50643/taiwan-buildings-3d/tree/167f181231ac919ed1d51d45e5724dc68a483ca1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%AE%9C%E8%98%AD%E5%A4%A7%E5%AD%B8/%E7%A5%9E%E8%BE%B2%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/niu-administration-teaching-complex/appearance/previews",
+  "current_representative": "display/front-640.webp",
+  "source_manifest_sha256": "6251a041b8aa8f686ce701bda51f1b5652256bf0006b6921d2e5354dccb4c7df",
   "files": [
     {
       "relative_path": "README.md",
-      "bytes": 6210,
-      "sha256": "b34f91f1b6c1665c479b750857cfca659c1f50ec545fbe2aaf6eb01c54a09fc8"
+      "bytes": 2314,
+      "sha256": "d6468f6a70bf6450379f48ee73eb5f46262d4386dc1e2279b08e120d841ffddc"
+    },
+    {
+      "relative_path": "display/elevation-640.webp",
+      "bytes": 5880,
+      "sha256": "312d4274c066284509acaf1462e686ef6091231a584c6be79b33b9b11579b91c"
+    },
+    {
+      "relative_path": "display/elevation.webp",
+      "bytes": 211382,
+      "sha256": "9aa74c380d80fc6253edab56066f78ceead831fd6f4d559c837cbb2d526749c2"
+    },
+    {
+      "relative_path": "display/front-640.webp",
+      "bytes": 14618,
+      "sha256": "f4444a3a759b1636faf2a9beba0755e43e644d476a11066717bf0ca056e36c4d"
+    },
+    {
+      "relative_path": "display/front.webp",
+      "bytes": 373104,
+      "sha256": "e0c38161ad7a0ba82899d742f43ad8a3a369d64ebb367cadb5c6bb9b970b629f"
+    },
+    {
+      "relative_path": "display/rear-640.webp",
+      "bytes": 17218,
+      "sha256": "bf128989dbc31c75e69636b48840812c5aecafb4842e0c9534a6815360eba860"
+    },
+    {
+      "relative_path": "display/rear.webp",
+      "bytes": 427160,
+      "sha256": "936f653c0282b6ce46d176f1c34bac65417e47e00bbce23658fc45c368215b89"
+    },
+    {
+      "relative_path": "display/render-proof.json",
+      "bytes": 4011,
+      "sha256": "e8de579fc0efaa27780d4e29f4b780222cb712e70d6ae87a62490a2580b26350"
+    },
+    {
+      "relative_path": "display/side-640.webp",
+      "bytes": 5090,
+      "sha256": "a1dcc822aa61e017123eaa0b4ab5df71447bec436aec5fef97723f9ecac36b4a"
+    },
+    {
+      "relative_path": "display/side.webp",
+      "bytes": 199662,
+      "sha256": "16caa3d8a71761d670f67e5f54b3cc86c0aa122a78086c2a5fc9cef5b1b3701b"
+    },
+    {
+      "relative_path": "display/top-640.webp",
+      "bytes": 6418,
+      "sha256": "9bdd6b744a05b151c5a927833ac249e4686f6c6f53efe720a7c46ed9ae13b210"
+    },
+    {
+      "relative_path": "display/top.webp",
+      "bytes": 420520,
+      "sha256": "627598e53df8e4c886cb14a73015390728dfff15719cc7cc0035d63b0da1c415"
     },
     {
       "relative_path": "face-materials.json",
@@ -34,31 +87,6 @@
       "relative_path": "palette.json",
       "bytes": 814,
       "sha256": "1f438227ec777661adf9168dbb218f7167ddafcfec25362ed2ef8987d9761189"
-    },
-    {
-      "relative_path": "previews/color-20261118/front.png",
-      "bytes": 1664356,
-      "sha256": "d43aeded57f061cc20c62b4256b831473d347539446435b94bca26ecea25ff8e"
-    },
-    {
-      "relative_path": "previews/elevation.png",
-      "bytes": 1522033,
-      "sha256": "d7e41684e45524a83169a34608b00714843436e6539cf28083b8f6cb5640e95b"
-    },
-    {
-      "relative_path": "previews/rear.png",
-      "bytes": 1709974,
-      "sha256": "e51b87960fff421204c1fb39222bca6f076455ff2344aaa7e9ec727cf2d3e304"
-    },
-    {
-      "relative_path": "previews/side.png",
-      "bytes": 1516884,
-      "sha256": "25f9f71783a78e9d8b964ce7b239c7323f521fd905dea29d9f771b705f8de364"
-    },
-    {
-      "relative_path": "previews/top.png",
-      "bytes": 1668738,
-      "sha256": "5c9018ce35ac8a2f3be90c2621d3ef7c4963ec04d70ce9ea94beba06646e7be8"
     },
     {
       "relative_path": "qa/baseline-equivalence.json",

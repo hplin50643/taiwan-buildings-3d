@@ -1,0 +1,104 @@
+{
+  "source_commit": "167f181231ac919ed1d51d45e5724dc68a483ca1",
+  "source_url": "https://github.com/hplin50643/taiwan-buildings-3d/tree/167f181231ac919ed1d51d45e5724dc68a483ca1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%AE%9C%E8%98%AD%E5%A4%A7%E5%AD%B8/%E7%A5%9E%E8%BE%B2%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/niu-administration-teaching-complex/appearance/previews",
+  "blender": "4.3.2",
+  "render_exact_5": true,
+  "model_rebuild": {
+    "baseline_commit": "8f90ae2478f00cce6832a07de537f7d333f6dbc0",
+    "byte_exact": [
+      "palette.json",
+      "face-materials.json",
+      "niu-administration-teaching-complex-appearance.3mf",
+      "reveal-change.json"
+    ],
+    "triangles": 6654,
+    "no_physical_print_test": true
+  },
+  "views": {
+    "front": {
+      "source_path": "previews/color-20261118/front.png",
+      "source_sha256": "d43aeded57f061cc20c62b4256b831473d347539446435b94bca26ecea25ff8e",
+      "source_bytes": 1664356,
+      "camera": [
+        125,
+        -230,
+        145
+      ],
+      "full": "front.webp",
+      "full_bytes": 373104,
+      "full_sha256": "e0c38161ad7a0ba82899d742f43ad8a3a369d64ebb367cadb5c6bb9b970b629f",
+      "rgba_sha256": "01e344e5c7ed16a4c1091134f02b7d834f2af5515794e398afe844a502d06e7c",
+      "thumbnail": "front-640.webp",
+      "thumbnail_bytes": 14618,
+      "thumbnail_sha256": "f4444a3a759b1636faf2a9beba0755e43e644d476a11066717bf0ca056e36c4d"
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_sha256": "e51b87960fff421204c1fb39222bca6f076455ff2344aaa7e9ec727cf2d3e304",
+      "source_bytes": 1709974,
+      "camera": [
+        -125,
+        230,
+        145
+      ],
+      "full": "rear.webp",
+      "full_bytes": 427160,
+      "full_sha256": "936f653c0282b6ce46d176f1c34bac65417e47e00bbce23658fc45c368215b89",
+      "rgba_sha256": "b820c6a03d794e378a54959254ee45c0222bb9eb4d625ff1905f3991cca70adb",
+      "thumbnail": "rear-640.webp",
+      "thumbnail_bytes": 17218,
+      "thumbnail_sha256": "bf128989dbc31c75e69636b48840812c5aecafb4842e0c9534a6815360eba860"
+    },
+    "elevation": {
+      "source_path": "previews/elevation.png",
+      "source_sha256": "d7e41684e45524a83169a34608b00714843436e6539cf28083b8f6cb5640e95b",
+      "source_bytes": 1522033,
+      "camera": [
+        0,
+        -300,
+        32
+      ],
+      "full": "elevation.webp",
+      "full_bytes": 211382,
+      "full_sha256": "9aa74c380d80fc6253edab56066f78ceead831fd6f4d559c837cbb2d526749c2",
+      "rgba_sha256": "53ae035c14d45eeedb529741f54dd8434cf39d659e5fa03bde28db0e2b4a78d5",
+      "thumbnail": "elevation-640.webp",
+      "thumbnail_bytes": 5880,
+      "thumbnail_sha256": "312d4274c066284509acaf1462e686ef6091231a584c6be79b33b9b11579b91c"
+    },
+    "side": {
+      "source_path": "previews/side.png",
+      "source_sha256": "25f9f71783a78e9d8b964ce7b239c7323f521fd905dea29d9f771b705f8de364",
+      "source_bytes": 1516884,
+      "camera": [
+        300,
+        0,
+        32
+      ],
+      "full": "side.webp",
+      "full_bytes": 199662,
+      "full_sha256": "16caa3d8a71761d670f67e5f54b3cc86c0aa122a78086c2a5fc9cef5b1b3701b",
+      "rgba_sha256": "7db78527709ff0bd85cbf8d897a0f8ad9587620b84f43e6e119f782cc77c6668",
+      "thumbnail": "side-640.webp",
+      "thumbnail_bytes": 5090,
+      "thumbnail_sha256": "a1dcc822aa61e017123eaa0b4ab5df71447bec436aec5fef97723f9ecac36b4a"
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_sha256": "5c9018ce35ac8a2f3be90c2621d3ef7c4963ec04d70ce9ea94beba06646e7be8",
+      "source_bytes": 1668738,
+      "camera": [
+        0,
+        0,
+        350
+      ],
+      "full": "top.webp",
+      "full_bytes": 420520,
+      "full_sha256": "627598e53df8e4c886cb14a73015390728dfff15719cc7cc0035d63b0da1c415",
+      "rgba_sha256": "b8840bb07627c799b6145f1ff6ec64c6de3a58537eae13ffb478250e3d856e33",
+      "thumbnail": "top-640.webp",
+      "thumbnail_bytes": 6418,
+      "thumbnail_sha256": "9bdd6b744a05b151c5a927833ac249e4686f6c6f53efe720a7c46ed9ae13b210"
+    }
+  }
+}
