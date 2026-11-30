@@ -1,0 +1,284 @@
+{
+  "source_commit": "c6bbfdc4e56ccefe1831476b522c3faa4193d22e",
+  "source_package": "大專校院/國立宜蘭大學/神農校總區/buildings/niu-library-information-building",
+  "model_inputs": {
+    "appearance.3mf": {
+      "bytes": 92460,
+      "sha256": "0a7fc2540c2b004d3b70c0ec1c7290f505c91f210355ca08299e08c4c240fcea",
+      "git_blob": "573be3b51bdfcb096b5df03bd5b357e321ec72e6"
+    },
+    "appearance.blend": {
+      "bytes": 1086572,
+      "sha256": "455e16286ff5a02463975a96fedf8d0fd30d141b7ad5c10131e885e702dc022f",
+      "git_blob": "fa27c30b69b6c342a8ea74cbec8b1ccf5ef6a52c"
+    },
+    "appearance-materials.json": {
+      "bytes": 1385271,
+      "sha256": "94d1a3176c178de5ae5a2d668d888c9aaa92c29e17ca98cba06d28671e9aee44",
+      "git_blob": "53d71ebd2841d5690b516f83b8c90e7be4c75e4b"
+    },
+    "scene.blend": {
+      "bytes": 929864,
+      "sha256": "4fbb307a46bc2e480bc60335d2c80c450edb305ef6625b9b006eefff9be8f266",
+      "git_blob": "1e0d4b9305b832c1b4b8936a159deaf760283fd9"
+    },
+    "model.stl": {
+      "bytes": 506084,
+      "sha256": "e4eb49168b41ecccd6711d51a9243aac85f3b708bc74805804b842f735375cd3",
+      "git_blob": "94d06007b8d2cf1c40fef5ca6cf8f3813272e6ec"
+    },
+    "model.obj": {
+      "bytes": 354643,
+      "sha256": "fa8dda215fd743295d0eb0bc974e49888b7a31e301897d9f500d496e4fbe61a4",
+      "git_blob": "952b7869d4fea870adfbce1488c6b793382961fa"
+    },
+    "build_appearance.py": {
+      "bytes": 16254,
+      "sha256": "4c512e589b072714d351b840088ef7a6bf2d9493705b6f2399e86e21fb195636",
+      "git_blob": "8f08d6a550ceace75f73e48f0c920b23a2106d6d"
+    },
+    "render_review.py": {
+      "bytes": 2645,
+      "sha256": "5962ae8b31fe11eca638aeee3b03eb85d4973ac107fa00dab6988988b36af173",
+      "git_blob": "de6e9489f5a028977c1b6d81b114682ec71f6392"
+    },
+    "render-cameras.json": {
+      "bytes": 1956,
+      "sha256": "345edef9a2165e1251d503f9d16aa4acb4e391e1646f99e7a51ec709dd7d134e",
+      "git_blob": "a81b35324344484ba8b279e352f895eaaa548450"
+    }
+  },
+  "encoder": "Pillow 13.0.0 / libwebp 1.6.0: lossless full size quality 75 method 4 exact true; 640px LANCZOS thumbnails quality 92 method 6 alpha_quality 100",
+  "views": {
+    "front": {
+      "old_png": {
+        "path": "appearance/front.png",
+        "bytes": 921173,
+        "sha256": "7f0f2e03b68c750e2ff9ca687f0f16bce73655daeb0f9a800b5e58c91639f8b0",
+        "git_blob": "bfbdb0dbc3d671944dd8cfcb4b5f82f5b6204202"
+      },
+      "full_webp": {
+        "path": "display/front.webp",
+        "bytes": 337520,
+        "sha256": "c3c78727a4cbab1fc9575966f8fc9874c5082a145c46dfb3a1c42b613ae04f65",
+        "git_blob": "015bdbf3dbef8509517cd46e2be77e485f0acf63"
+      },
+      "thumbnail_webp": {
+        "path": "display/front-640.webp",
+        "bytes": 25116,
+        "sha256": "4dea92da3c89bdad4cbd8d756fe1d886971f7a7d6d1f1f88c10b4da3976a2214",
+        "git_blob": "05d2d1fd7e461b599dc2e797d4de17411870a697"
+      },
+      "rgba_sha256": "c2e0821e9c668c0c9492f7a87a419d9172bbdd5ffc2122b74e8d8688e6c648ca",
+      "size": [
+        900,
+        800
+      ],
+      "thumbnail_size": [
+        640,
+        569
+      ]
+    },
+    "rear": {
+      "old_png": {
+        "path": "appearance/rear.png",
+        "bytes": 903791,
+        "sha256": "c2a07e5b1aa7d01392f441a049107fb42b0b8b2f14472850ced16c9c6cc08194",
+        "git_blob": "703bb4b15502bcc10e75f39043429ba40c8c2264"
+      },
+      "full_webp": {
+        "path": "display/rear.webp",
+        "bytes": 344650,
+        "sha256": "09791d8c65abf285546e87f798ef0f7f9e0d4ea995ce3e45c992122d4d66fcbc",
+        "git_blob": "b173764925831ed0ec08274ea20f04ed58a6053d"
+      },
+      "thumbnail_webp": {
+        "path": "display/rear-640.webp",
+        "bytes": 19388,
+        "sha256": "0580cad56a83d5fe11e44a0acd530db329652d0fdd97c10cea202280e70ca3c0",
+        "git_blob": "55b2523be10eab4767bf60817c97c829b30b93c4"
+      },
+      "rgba_sha256": "36a42122308a0c35c5fdc21c544b6122ad550039b772b520f9ea7e1d7fa32ef6",
+      "size": [
+        900,
+        800
+      ],
+      "thumbnail_size": [
+        640,
+        569
+      ]
+    },
+    "elevation": {
+      "old_png": {
+        "path": "appearance/elevation.png",
+        "bytes": 931400,
+        "sha256": "262a4726c2cb69fd824d1153a51595a53109d56ca04f40ea207c733d30833d5b",
+        "git_blob": "d270bd9fc69d2796205cfc8254588a3bfea66f9f"
+      },
+      "full_webp": {
+        "path": "display/elevation.webp",
+        "bytes": 418858,
+        "sha256": "ca7ad922e98e0d78982bbae1e4efebd1b57a2d35df90dd4cb669304ad20af0ee",
+        "git_blob": "37b7ba14071b9d44f60d9661a073931442e81d22"
+      },
+      "thumbnail_webp": {
+        "path": "display/elevation-640.webp",
+        "bytes": 18132,
+        "sha256": "f243df74384a6f69439c97ef64eaaf788194dc6cb49af1f2659f495072a35549",
+        "git_blob": "3e5c8cc1e177e20158b90997f52d4104785cd396"
+      },
+      "rgba_sha256": "b771e5c20e05742dfe076eb896667b3dc6b8806389132e775eb2b7d72e5819b3",
+      "size": [
+        900,
+        800
+      ],
+      "thumbnail_size": [
+        640,
+        569
+      ]
+    },
+    "source-angle": {
+      "old_png": {
+        "path": "appearance/source-angle.png",
+        "bytes": 913016,
+        "sha256": "a89debdd18abf3bf0740ce9243d064e208219ead2e5390b677cad8f5b2dcd955",
+        "git_blob": "9148bca1aa7f5ba3d4b2453b54ebe7a0c223dbe2"
+      },
+      "full_webp": {
+        "path": "display/source-angle.webp",
+        "bytes": 329356,
+        "sha256": "dadf7308638eaaadabdc9960fa41705b21c971d345cb6fe489a6f4ea62a538c3",
+        "git_blob": "0070e396d6818930f5509754afc42f89083fb14e"
+      },
+      "thumbnail_webp": {
+        "path": "display/source-angle-640.webp",
+        "bytes": 24444,
+        "sha256": "0256efc6b9bf0d7d4386a4fcf1cf48428843ff46c8f63eb9c0ec1668e3cc5477",
+        "git_blob": "a50d41be65d34ee5cfe426b7b85b56fcabc9b835"
+      },
+      "rgba_sha256": "7eab7a04eb1b6ac3d9ee2bfbd4af3262488fe3530f61d483bb504637c388f4f7",
+      "size": [
+        900,
+        800
+      ],
+      "thumbnail_size": [
+        640,
+        569
+      ]
+    },
+    "left": {
+      "old_png": {
+        "path": "appearance/left.png",
+        "bytes": 921473,
+        "sha256": "7ad908b9936f6616ef9b501f55953a29ac8b028fee7600866aab2cacd81cd202",
+        "git_blob": "4a74c7d1884559f5f3de66d8ed399cb6d77c193d"
+      },
+      "full_webp": {
+        "path": "display/left.webp",
+        "bytes": 372510,
+        "sha256": "1e998a0c92df410d7fc9128b81aead7dc4516f8d0b966fa690b83f045e6d398b",
+        "git_blob": "6a6a2fd05def58326f2c0ce5067cd85bf4ed4edb"
+      },
+      "thumbnail_webp": {
+        "path": "display/left-640.webp",
+        "bytes": 15556,
+        "sha256": "4a378f64c611d7abc492dec09feb9baa5089c802972ff417b6e0ab87e809f94f",
+        "git_blob": "784620c671563972cd18836292038e1488c454d6"
+      },
+      "rgba_sha256": "e06de81a19ae9dab4dae32692dc69f648bcddfee9def2878bed363b01f8affe0",
+      "size": [
+        900,
+        800
+      ],
+      "thumbnail_size": [
+        640,
+        569
+      ]
+    },
+    "right": {
+      "old_png": {
+        "path": "appearance/right.png",
+        "bytes": 890055,
+        "sha256": "71f97a189f27c71042b23bcb5401b18ab36933d9ed3f2b7861c4f96614fae368",
+        "git_blob": "f50d4b329b2b5472c9f27f146fc034a8b1e8d473"
+      },
+      "full_webp": {
+        "path": "display/right.webp",
+        "bytes": 365330,
+        "sha256": "9f53263b9ba211118377d8ec29cd899584bcb6b8559570c9b58dbbecc20530ad",
+        "git_blob": "490f3e3c408eeea20e924d0d90f952ee189b0e17"
+      },
+      "thumbnail_webp": {
+        "path": "display/right-640.webp",
+        "bytes": 15536,
+        "sha256": "bcac359ff64746d4ceb51a0c4c37c45b453a8f8857c0b81e35a56a88b4187018",
+        "git_blob": "ec04a08ea35622a12304b25aeaa84bbd4e93b9dc"
+      },
+      "rgba_sha256": "3bbcb75c5a011f1f5f33b7b80d15fcbc8909f30482c3c3a43c038c9b36bba4c4",
+      "size": [
+        900,
+        800
+      ],
+      "thumbnail_size": [
+        640,
+        569
+      ]
+    },
+    "top": {
+      "old_png": {
+        "path": "appearance/top.png",
+        "bytes": 850709,
+        "sha256": "542a9a787e0ad89dbcad76616f21292e3496800bfd6a97d30488ce59a3534faa",
+        "git_blob": "11b9e1471e45e58886f58fc5363c293569c71966"
+      },
+      "full_webp": {
+        "path": "display/top.webp",
+        "bytes": 257104,
+        "sha256": "7791a48b1881717f67c4629d597e0107f2bd49b248696fb55f2bed71618e3f48",
+        "git_blob": "a49e098decb622a804dd0185638d8bf1e813702d"
+      },
+      "thumbnail_webp": {
+        "path": "display/top-640.webp",
+        "bytes": 6422,
+        "sha256": "3ddccda55f110305648c7275a54d520fc96524220cda725370646df3ae4895e9",
+        "git_blob": "7258a47d554e5f148d26c6d4ff2c2b109953cf84"
+      },
+      "rgba_sha256": "52a84eef6c29169f9782f6bba0620b12ffd7fc468e524d655fd4338591e1a705",
+      "size": [
+        900,
+        800
+      ],
+      "thumbnail_size": [
+        640,
+        569
+      ]
+    }
+  },
+  "independent_rebuild": {
+    "engine": "Blender 4.3.2 Cycles CPU96 1 thread",
+    "render_producer": "build_appearance.py -- --skip-render; render_review.py (original final front and rear via stock serial runner; remaining seven images via the same unmodified render function and per-view parameters in separated parallel directories)",
+    "exact_matches": [
+      "appearance/front.png",
+      "appearance/rear.png",
+      "appearance/elevation.png",
+      "appearance/source-angle.png",
+      "appearance/left.png",
+      "appearance/right.png",
+      "appearance/top.png",
+      "appearance-review-v2/original-front.png",
+      "appearance-review-v2/original-rear.png",
+      "appearance-materials.json",
+      "appearance.3mf"
+    ],
+    "rebuild_blend_semantics_verified": true,
+    "parallel_cameras_matched_existing_per_view": [
+      "elevation",
+      "left",
+      "original-front",
+      "original-rear",
+      "right",
+      "source-angle",
+      "top"
+    ]
+  }
+}

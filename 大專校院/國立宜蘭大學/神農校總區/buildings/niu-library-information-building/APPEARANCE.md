@@ -6,7 +6,7 @@
 
 後端、回折與斜側的外觀不是直接照片證實，而是根據同棟已見正面／右側的材料族作合理連續性推估。原後窗位置本來就近似，本次未把它們改稱已確認現況。窗背色綜合玻璃、窗框、窗簾、陰影與反光，是不透明混合表觀，不是純玻璃認證。
 
-6,549 個原有色面、六種原材質的 RGBA、Base Color 與 roughness 全保留；4,892 頂點、10,120 三角面、109 × 150 × 82.1 mm、transform 不變。原 STL、OBJ、scene.blend、幾何生成器、五張 previews 及歷史 QA 保留。本輪不改校級校驗檔及學校代表圖。
+6,549 個原有色面、六種原材質的 RGBA、Base Color 與 roughness 全保留；4,892 頂點、10,120 三角面、109 × 150 × 82.1 mm、transform 不變。原 STL、OBJ、scene.blend、幾何生成器、五張 previews 及歷史 QA 保留。校院首頁的代表建築不變。
 
 ## 實際檢視的來源
 
@@ -40,6 +40,6 @@
 
 新 appearance.blend 無文字物件、文字區塊、外部照片或 linked libraries，render 路徑為相對路徑。公開變更包無來源照片、私人參考檔與本機絕對路徑。原 appearance-review 是 v1 歷史，這次的有效驗證在 appearance-review-v2。
 
-## 發布狀態
+## 目前展示
 
-只在本機準備，未發布、未建立 GitHub blob／commit／PR／ref。固定基底 123e103381f4d7eb98627857d9b720b8e497ecaa；最新 HEAD 重查因先前拒絕未重試。後續發布仍須在授權允許時重核最新基底、合併校級校驗檔並真正遠端讀回；本輪不宣稱已完成這些步驟。
+七個展示角度使用同一個彩色模型的 WebP。查看[模型預覽](README.md)、[重繪比對紀錄](display/render-proof.json)及[校驗範圍](CHECKSUM-SCOPE.md)。工程 PNG 和歷史審核證據不作為現行展示圖。

@@ -2,29 +2,19 @@
 
 ## 模型預覽
 
-| 新彩色正斜視 | 新彩色來源角度 | 新彩色立面 |
+| 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![正斜視](appearance/front.png) | ![來源角度](appearance/source-angle.png) | ![立面](appearance/elevation.png) |
-| 新彩色背向 | 新彩色上視 | 彩色下載 |
-| ![背向](appearance/rear.png) | ![上視](appearance/top.png) | [彩色3MF](appearance.3mf) · [Blender](appearance.blend) |
+| [![正面斜視](display/front-640.webp)](display/front.webp)<br>正面斜視 | [![背面斜視](display/rear-640.webp)](display/rear.webp)<br>背面斜視 | [![正立面](display/elevation-640.webp)](display/elevation.webp)<br>正立面 |
+| [![來源角度](display/source-angle-640.webp)](display/source-angle.webp)<br>來源角度 | [![左側](display/left-640.webp)](display/left.webp)<br>左側 | [![右側](display/right-640.webp)](display/right.webp)<br>右側 |
+| [![俯視](display/top-640.webp)](display/top.webp)<br>俯視 |  |  |
 
+[彩色 3MF](appearance.3mf) · [彩色 Blender](appearance.blend) · [配色依據與限制](APPEARANCE.md)
 
-公開資料自建的近似外觀縮尺模型，單位為毫米（mm），含底座最長150mm。不是測繪、竣工圖、結構模型或保證可列印的成品。
+這是圖書資訊大樓的近似外觀縮尺模型，含底座最長 150 mm。最新配色沿用既有材料：3,013 個外牆與窗凹口實牆面延用淡灰白，182 個既有窗背延用灰綠。側背與隱蔽面的配色是推估，不代表現況測繪；屋頂設備和後期彩繪階梯未重現。原有幾何及其他材質保持不變。
 
-### v2：完整原面延伸補色（原五張 PNG 保留）
+## 模型與下載
 
-3,195 個原中性面依同棟材料連續性補色：3,013 個外牆／原窗凹口實牆面延用淡灰白，182 個後端／回折／斜側既有窗背延用灰綠不透明混合色。背面與隱蔽面明示為推估，不是直接照片確認。6,549 個原有色面、幾何、transform 與原材質值不變。376 個屋頂／基座／未能分區的面維持中性，不新增窗、文字或幾何。
-
-[左側](appearance/left.png) · [右側](appearance/right.png) · [本輪九圖審核](appearance-review-v2/color-continuity-review.json) · [材料來源與限制](APPEARANCE.md)
-
-原幾何／STL／OBJ／scene、五張 previews 與歷史 QA 不改。原數位 QA 已在獨立目錄重跑並通過，結果見[本輪摘要](appearance-review-v2/original-qa-rerun-summary.json)；未做切片工具路徑或實體試印。階梯仍採校史灰色，較新紅橙彩繪缺原面內色界而保留不動。來源照片日期未知，不稱 2026 現況。本輪只在本機準備，尚未發布，最新 HEAD 未重查。
-
-
-## 模型與預覽
-
-
-[頂視圖](appearance/top.png) · [正立面](appearance/elevation.png) · [STL下載](model.stl) · [可編輯Blender](scene.blend) · [原始網格OBJ](model.obj)
-
+[STL 下載](model.stl) · [原始幾何 Blender](scene.blend) · [原始網格 OBJ](model.obj)
 
 - 尺寸：109 × 150 × 82.1 mm（包含3mm底座；STL實測值以validation.json為準）
 - 範圍：圖書資訊大樓／圖書資訊館為一件；崇發廳、宜大記憶庫、黃春明行動體驗館與資訊教室均為館內空間，不各算一棟；不包含旁邊原圖書館/人管院。
@@ -36,7 +26,7 @@
 - STL採毫米，底座朝下。先於切片器確認模型尺寸、平台接觸及支撐。
 - 可用0.2mm層高與約0.4mm噴嘴作切片起點，但未完成Cura/Prusa等工具路徑或實體試印。
 - 雙層入口穿廊、左入口雨棚、窗上遮陽水平檐可能需要支撐。請確認深穿廊內的支撐可移除；底座朝下。
-- 階梯扶牆2.0mm並与踏步實際重疊、入口主柱3.0mm、屋頂女兒牆1.7mm；格柵直片1.1mm、水平片1.15–1.2mm均與背牆/窗緣相接。v3 opening最高損失約0.0502%，本件無>1%抽樣層；仍非全面最小壁厚證明。
+- 階梯扶牆2.0mm並與踏步實際重疊、入口主柱3.0mm、屋頂女兒牆1.7mm；格柵直片1.1mm、水平片1.15–1.2mm均與背牆/窗緣相接。v3 opening最高損失約0.0502%，本件無>1%抽樣層；仍非全面最小壁厚證明。
 - 切片器、材料、機器設定及縮放都會影響成果；縮小後需重新檢查薄件。
 
 ## 來源與不確定性
@@ -61,7 +51,7 @@
 - [原始STL/獨立重建/Blend檢查](validation.json)：水密、原始法向、每邊兩面、頂點link單環、單一連通外表面、正體積；未修補輸入。
 - [0.2mm逐層檢查](layer-check.json)：411層，固定z=0.071mm起點，degree2閉合，個別和合成Polygon都必須valid；禁止repair後繼續。
 - [薄特徵輔助檢查](thin-feature-check.json)：1mm層距、0.8mm參考寬度opening；不是全域最小壁厚保證。使用已核SHA的canonical fail-closed v3原腳本。
-- [綜合QA](qa-summary.json) · [驗證入口](run_all_checks.py) · [逐檔SHA256](SHA256SUMS)
+- [綜合QA](qa-summary.json) · [驗證入口](run_all_checks.py) · [逐檔 SHA256](SHA256SUMS) · [校驗範圍](CHECKSUM-SCOPE.md)
 
 幾何QA不等於工具路徑驗證或實體試印。正確處理的source_rebuild_hash_matches及blend_stl_geometry_agree見validation.json。
 
