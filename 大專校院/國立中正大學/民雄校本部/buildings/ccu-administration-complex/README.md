@@ -2,12 +2,13 @@
 
 ## 模型預覽
 
-| 新彩色正斜視 | 新彩色來源角度 | 新彩色立面 |
-| :---: | :---: | :---: |
-| ![正斜視](appearance/front.png) | ![來源角度](appearance/source-angle.png) | ![立面](appearance/elevation.png) |
-| 新彩色背向 | 新彩色上視 | 彩色下載 |
-| ![背向](appearance/rear.png) | ![上視](appearance/top.png) | [彩色3MF](appearance.3mf) · [彩色Blender](appearance.blend) |
+點縮圖可查看同一彩色模型的無失真全解析度 WebP。
 
+| 模型視角 | 模型視角 | 模型視角 |
+| :---: | :---: | :---: |
+| [<img src="display/front-640.webp" alt="正斜視" width="240">](display/front.webp)<br>**正斜視** | [<img src="display/source-angle-640.webp" alt="來源構圖" width="240">](display/source-angle.webp)<br>**來源構圖** | [<img src="display/elevation-640.webp" alt="正立面" width="240">](display/elevation.webp)<br>**正立面** |
+| [<img src="display/left-640.webp" alt="左側" width="240">](display/left.webp)<br>**左側** | [<img src="display/right-640.webp" alt="右側" width="240">](display/right.webp)<br>**右側** | [<img src="display/rear-640.webp" alt="背向" width="240">](display/rear.webp)<br>**背向** |
+| [<img src="display/top-640.webp" alt="俯視" width="240">](display/top.webp)<br>**俯視** |  |  |
 
 國立中正大學・民雄校本部｜公開實拍外觀近似模型｜單位：毫米（mm）。
 
@@ -19,10 +20,6 @@
 
 本版僅補 735 個原中性面：既有砂桃牆色延伸至院落背面、後橫棟及開口內壁，簷冠／橫梁上表面延續灰色；屬材料連續性推估，不是完整背立面測繪。後橫棟窗凹背、院地與底座仍中性，不填開放塔孔／門廊、不新增院落徽紋。原STL、scene、建模腳本、尺寸與鎖定預覽不變；詳[補色來源與限制](APPEARANCE.md)。
 
-| 左側 | 右側 | 前後對照 |
-| :---: | :---: | :---: |
-| ![左側](appearance/left.png) | ![右側](appearance/right.png) | [修補前正面](appearance-review-v2/before-front.png) · [修補前背面](appearance-review-v2/before-rear.png) |
-
 ## 模型範圍
 
 金字塔主體、兩側低廊、開放中央院落與後側鐘鼓樓的整體量體近似；不是精密測繪。
@@ -33,17 +30,18 @@
 
 ## 來源年代與限制
 
-官方導覽照片未標攝影日期；20週年校史第109頁為2009年前後歷史佐證。2026-07-23公告修繕期2026-07-31至11-17，本件描述公開照片所示修繕前形態，不表示2026-10-13施工現況。
+官方導覽照片未標攝影日期；20週年校史第109頁為2009年前後歷史佐證。2026-07-23公告所列第一階段原排定 2026-07-31 至 11-17。本件呈現公開照片所見的修繕前形態，不是修繕完工或現況紀錄。
 
 [官方建物介紹](https://ccu-navigation.ccu.edu.tw/p/426-1253-7.php?Lang=zh-tw)。完整原始網址、實際查看的照片及支持特徵請見 [sources.json](sources.json)。第三方原照片和 PDF 不隨模型再散布。
 
 ## 下載與重建
 
+- [彩色 3MF](appearance.3mf) · [彩色 Blender](appearance.blend)
 - [model.stl](model.stl)：含底座 98.00 × 150.00 × 81.20 mm，最大尺寸 150 mm，各建物獨立比例，不是校園統一比例尺。
 - [scene.blend](scene.blend)：匯入實際交付 STL 的可編修三角網格；場景單位毫米。
 - [build_model.py](build_model.py)：獨立參數與布林幾何建構來源，無外部網格或照片依賴。
 - [requirements.txt](requirements.txt)：Python 3.12 套件版本；另需 Blender 4.3.2+。
-- [SHA256SUMS](SHA256SUMS)：逐檔雜湊。
+- [SHA256SUMS](SHA256SUMS)：現行檔案的逐檔雜湊。
 
 重建：先安裝 requirements.txt，執行 python build_model.py，再執行 blender -b -t 2 -P render_preview.py。渲染器讀取 model.stl，預覽不是另一份外觀替身。
 
@@ -59,3 +57,5 @@
 重跑 python validate_model.py、python check_layers.py、python check_contour_validity.py、python check_thin_features.py。每支程序均需 exit 0；輪廓檢查禁止使用 buffer(0) 修補輸入問題。
 
 模型為建物外觀研究縮景，並非施工、結構、無障礙或防災分析模型。
+
+[WebP 與重繪校驗](DISPLAY-QA.md) · [原 v2 圖集與凍結版](https://github.com/hplin50643/taiwan-buildings-3d/blob/a7f5fc3b0bed5fc0a062d30c97ee826cc1c0e597/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E6%AD%A3%E5%A4%A7%E5%AD%B8/%E6%B0%91%E9%9B%84%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ccu-administration-complex/README.md)

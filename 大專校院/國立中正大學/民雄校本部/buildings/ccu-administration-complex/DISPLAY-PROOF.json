@@ -1,0 +1,209 @@
+{
+  "historical_commit": "a7f5fc3b0bed5fc0a062d30c97ee826cc1c0e597",
+  "freeze_scope": "https://github.com/hplin50643/taiwan-buildings-3d/blob/a7f5fc3b0bed5fc0a062d30c97ee826cc1c0e597/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E6%AD%A3%E5%A4%A7%E5%AD%B8/%E6%B0%91%E9%9B%84%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ccu-administration-complex/appearance-freeze.json",
+  "blender_version": "4.3.2",
+  "scope": "Published v2 color previews, exact decoded RGBA at full resolution; Blender PNG output in isolated directory only.",
+  "bindings": {
+    "scene.blend": [
+      674732,
+      "8c8692a54f68a7ca90118b4e9988d37d0f5cd9b5b647cde9b546b749a76dd832"
+    ],
+    "model.stl": [
+      233884,
+      "844bc804f918b90dbf1323fd894b699ed917f4f9970bad0456c5847ec61c40d6"
+    ],
+    "appearance.3mf": [
+      44951,
+      "b48e05a31880c9d6f6f72edf2f23b41b30a09e93c03f078a50f65c7e4c969254"
+    ],
+    "appearance.blend": [
+      832816,
+      "c0baea95127ddb845c4687191bda08152c4a381d5288e9df43bd493f6fb241ff"
+    ],
+    "appearance-materials.json": [
+      74542,
+      "8fba25b542d6964d85462093c8fac9b195b8a4d52ed5eec4d0d55b780c224d0a"
+    ],
+    "build_appearance.py": [
+      13182,
+      "a53c0145d814c00a322c64e162dd5453a373ddade5316f13fb3131a83c4e1646"
+    ]
+  },
+  "views": [
+    {
+      "view": "front",
+      "label": "正斜視",
+      "dimensions": [
+        900,
+        800
+      ],
+      "original": [
+        933408,
+        "eaf31d80b79a211ac21a1debc97f87a96ff2aa73271b17af97518466bd752a70"
+      ],
+      "rerender": [
+        933408,
+        "eaf31d80b79a211ac21a1debc97f87a96ff2aa73271b17af97518466bd752a70"
+      ],
+      "rgba_sha256": "b6f7dbba9a9340c31917c5f5f619a4a28c3b2672b2d86d155d43ef181468c58d",
+      "full": [
+        312056,
+        "5111976045e96bba92f7ab74309d031e171e2e268941b71122d90e2a09ec473c"
+      ],
+      "thumb": [
+        22590,
+        "7488df5f5f5d14c524d697b9de71151379594f314c18ff995b3719fd31cef82a"
+      ]
+    },
+    {
+      "view": "source-angle",
+      "label": "來源構圖",
+      "dimensions": [
+        900,
+        800
+      ],
+      "original": [
+        888428,
+        "34246dbd48b5e48a9b14a6687757ae345fd3b2484e3ffbaffe6654ae083faca9"
+      ],
+      "rerender": [
+        888428,
+        "34246dbd48b5e48a9b14a6687757ae345fd3b2484e3ffbaffe6654ae083faca9"
+      ],
+      "rgba_sha256": "07b077bee68bb76c0b807f1a028ffcc1c3aaef20bbdbf2904bfb9b5d762ea5cb",
+      "full": [
+        265898,
+        "600c22e6cf9a6bbcc54e407ce524e75d32d4a6a5e5cf31791bb770e10919f87c"
+      ],
+      "thumb": [
+        20540,
+        "dd7efc6d1508f39a603f4793e2c34dd08589ec1d46748d3e277d4f880bacfb5a"
+      ]
+    },
+    {
+      "view": "elevation",
+      "label": "正立面",
+      "dimensions": [
+        900,
+        800
+      ],
+      "original": [
+        927254,
+        "3421f4afcfd1922493c181c4943d15d291c5a041d161431825655d9d12bdf18a"
+      ],
+      "rerender": [
+        927254,
+        "3421f4afcfd1922493c181c4943d15d291c5a041d161431825655d9d12bdf18a"
+      ],
+      "rgba_sha256": "7eee8b59d688800e86830f22005f3a1a9b459004a0ff730303f4dfd656a66326",
+      "full": [
+        388976,
+        "506113f2dd53c7434bb86a41927f69fa12d7512bfbf476a9f08e6df2de0fe751"
+      ],
+      "thumb": [
+        15398,
+        "e38aff12e97c3571d62fd1a07f95bbd84e63d98334b1f8e20ac9e54db35255c8"
+      ]
+    },
+    {
+      "view": "left",
+      "label": "左側",
+      "dimensions": [
+        900,
+        800
+      ],
+      "original": [
+        883701,
+        "f03f059bee5fdd52d9bf4fa50287a6aad3c989fad9779943735a5c0cdc480494"
+      ],
+      "rerender": [
+        883701,
+        "f03f059bee5fdd52d9bf4fa50287a6aad3c989fad9779943735a5c0cdc480494"
+      ],
+      "rgba_sha256": "35143a1d60d35b33d1bd7a9c867546ae148a143e278b6314c20435a1b6fb05e6",
+      "full": [
+        299530,
+        "5c44db024392dc6dc7f688128e5080113217df34357e75bddd9692d39f08bc0a"
+      ],
+      "thumb": [
+        13800,
+        "4ca586ea96350a7d4e8747d8312716784e3a1a0fe6614f21bf331203b266eb6c"
+      ]
+    },
+    {
+      "view": "right",
+      "label": "右側",
+      "dimensions": [
+        900,
+        800
+      ],
+      "original": [
+        884447,
+        "fac52564aacd4499280633b1669c1b175611fbc5b798572f96f2cdd0670718f9"
+      ],
+      "rerender": [
+        884447,
+        "fac52564aacd4499280633b1669c1b175611fbc5b798572f96f2cdd0670718f9"
+      ],
+      "rgba_sha256": "a01dafcb262cb7a87a25877c69d4d9c7dfb56d69f83e32e6a8678e3621c9c177",
+      "full": [
+        297918,
+        "d5bc28cac53e4bea9e566a5a787f0dff0c019c61c8c219e936de218658b1b426"
+      ],
+      "thumb": [
+        13400,
+        "08dd2ca028c0a784d3dd69070093b26da769f039c31c16cc8beff13beda378d5"
+      ]
+    },
+    {
+      "view": "rear",
+      "label": "背向",
+      "dimensions": [
+        900,
+        800
+      ],
+      "original": [
+        910696,
+        "3c1cfd79bc17e5b543eae94a7a5a7a19bc2b53bf4397ae2730c4b960b79360e0"
+      ],
+      "rerender": [
+        910696,
+        "3c1cfd79bc17e5b543eae94a7a5a7a19bc2b53bf4397ae2730c4b960b79360e0"
+      ],
+      "rgba_sha256": "94ec122b27b6ad1a676a7b002ffd1318f796b98965cd0b414a228029f046f555",
+      "full": [
+        294214,
+        "62e2243ecc975c7ebede5cb57745710c0f5038a22e6882692f9603c737691512"
+      ],
+      "thumb": [
+        18942,
+        "13e00c8e3aec2e7ca12db13c233de3fcc0efaefd2ffb1271b2d6964aaa146598"
+      ]
+    },
+    {
+      "view": "top",
+      "label": "俯視",
+      "dimensions": [
+        900,
+        800
+      ],
+      "original": [
+        894246,
+        "1d0844f4e78581ca046d517cf5299cc3cc4b20a1455f9f4b83433f25908821b4"
+      ],
+      "rerender": [
+        894246,
+        "1d0844f4e78581ca046d517cf5299cc3cc4b20a1455f9f4b83433f25908821b4"
+      ],
+      "rgba_sha256": "8ca601effeb1caa830f488943f7466e39cd640c49bbfe60ec1278b800dfe7d0c",
+      "full": [
+        312858,
+        "0d3eb99d79d7160a5abd42d426f9e70a365359b37cd6ffaac0b7497e812e49ff"
+      ],
+      "thumb": [
+        8434,
+        "1d0205bffd2a479c433be1b0acb391a277809b1fd229f830f325e11be4135cdf"
+      ]
+    }
+  ]
+}
