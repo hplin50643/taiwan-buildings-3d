@@ -3,10 +3,10 @@
 ## 模型預覽
 
 
-| 新版模型預覽 | 新版模型預覽 | 新版模型預覽 |
+| 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![正面](appearance/previews/front.png) | ![背面](appearance/previews/rear.png) | ![立面](appearance/previews/elevation.png) |
-| ![側面](appearance/previews/side.png) | ![頂面](appearance/previews/top.png) |  |
+| [![正面](appearance/display/front-640.webp)](appearance/display/front.webp)<br>正面 | [![背面](appearance/display/rear-640.webp)](appearance/display/rear.webp)<br>背面 | [![立面](appearance/display/elevation-640.webp)](appearance/display/elevation.webp)<br>立面 |
+| [![側面](appearance/display/side-640.webp)](appearance/display/side.webp)<br>側面 | [![頂面](appearance/display/top-640.webp)](appearance/display/top.webp)<br>頂面 |  |
 
 公開資料自建的近似外觀縮尺模型，單位為毫米（mm），含底座最長150mm。不是測繪、竣工圖、結構模型或保證可列印的成品。
 
@@ -57,5 +57,5 @@
 
 ## 有限窗背外觀層
 
-[雙材質3MF、可編輯Blend與五視角預覽](appearance/README.md)：僅 -Y 上三排 27 窗、54 面；下兩排與其他全部維持中性，非整棟全彩復原。
+[三材質 3MF、可編輯 Blend 與重建說明](appearance/README.md)。現行外觀包含 54 個窗背面與 257 個前牆及局部窗上斜口的石板色面，其餘 6,343 面維持中性。此為局部補色，並非整棟實景復原。
 

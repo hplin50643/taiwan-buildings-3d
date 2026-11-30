@@ -6,7 +6,7 @@
 
 | 建築模型 | 建築模型 | 建築模型 |
 | :---: | :---: | :---: |
-| [![綜合行政教學大樓有限窗背配色](神農校總區/buildings/niu-administration-teaching-complex/appearance/previews/front.png)](神農校總區/buildings/niu-administration-teaching-complex/README.md)<br>**[綜合行政教學大樓](神農校總區/buildings/niu-administration-teaching-complex/README.md)** | [![經德大樓局部補色](神農校總區/buildings/niu-jingde-building/appearance/display/front-640.webp)](神農校總區/buildings/niu-jingde-building/README.md)<br>**[經德大樓](神農校總區/buildings/niu-jingde-building/README.md)** | [![時習大樓](神農校總區/buildings/niu-shixi-building/display/front-640.webp)](神農校總區/buildings/niu-shixi-building/README.md)<br>**[時習大樓](神農校總區/buildings/niu-shixi-building/README.md)** |
+| [![綜合行政教學大樓局部補色](神農校總區/buildings/niu-administration-teaching-complex/appearance/display/front-640.webp)](神農校總區/buildings/niu-administration-teaching-complex/README.md)<br>**[綜合行政教學大樓](神農校總區/buildings/niu-administration-teaching-complex/README.md)** | [![經德大樓局部補色](神農校總區/buildings/niu-jingde-building/appearance/display/front-640.webp)](神農校總區/buildings/niu-jingde-building/README.md)<br>**[經德大樓](神農校總區/buildings/niu-jingde-building/README.md)** | [![時習大樓](神農校總區/buildings/niu-shixi-building/display/front-640.webp)](神農校總區/buildings/niu-shixi-building/README.md)<br>**[時習大樓](神農校總區/buildings/niu-shixi-building/README.md)** |
 | [![體育館（校史近似）](神農校總區/buildings/niu-gymnasium/appearance/front.png)](神農校總區/buildings/niu-gymnasium/README.md)<br>**[體育館（校史近似）](神農校總區/buildings/niu-gymnasium/README.md)** | [![圖書資訊大樓](神農校總區/buildings/niu-library-information-building/appearance/front.png)](神農校總區/buildings/niu-library-information-building/README.md)<br>**[圖書資訊大樓](神農校總區/buildings/niu-library-information-building/README.md)** | [![農林修養室](神農校總區/buildings/niu-cultivation-hall-restored/previews/v1/front.png)](神農校總區/buildings/niu-cultivation-hall-restored/README.md)<br>**[農林修養室（2016修復後近似）](神農校總區/buildings/niu-cultivation-hall-restored/README.md)** |
 
 [神農校總區入口](神農校總區/README.md) · [逐項續接清單](FOLLOW-UP.md) · [研究清單JSON](campus-building-inventory.json) · [五件圖鑑](gallery.png)
@@ -44,4 +44,4 @@
 
 [經德大樓局部補色／五視角](神農校總區/buildings/niu-jingde-building/appearance/README.md)（教室窗背與格柵局部補色，其餘中性；非現況全彩復原）。
 
-[綜合行政教學大樓有限窗背配色／五視角](神農校總區/buildings/niu-administration-teaching-complex/appearance/README.md)（54完整原面，其餘中性；拍攝年代未知，非現況全彩復原）。
+[綜合行政教學大樓局部補色／五視角](神農校總區/buildings/niu-administration-teaching-complex/appearance/README.md)（窗背、局部窗上斜口與前牆補色，其餘維持中性）。
