@@ -2,21 +2,18 @@
 
 ## 模型預覽
 
-
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![大學館白前牆與紅磚前簷限域代理](appearance/previews/front.png) |  |  |
+| [![正面斜視](display/front-current-640.webp)](display/front-current.webp)<br>正面斜視 | [![背面斜視](display/rear-current-640.webp)](display/rear-current.webp)<br>背面斜視 | [![正立面](display/elevation-current-640.webp)](display/elevation-current.webp)<br>正立面 |
+| [![側面](display/side-current-640.webp)](display/side-current.webp)<br>側面 | [![頂視](display/top-current-640.webp)](display/top-current.webp)<br>頂視 |   |
 
-## 白前牆與紅磚前簷限域配色（2026-10-22）
+## 現版限域外觀
 
 [五視角、來源與限制](appearance/README.md) · [彩色3MF](appearance/ncyu-minxiong-university-hall-appearance.3mf) · [可編輯Blender](appearance/scene.blend)
 
-
-僅主館白色前牆8個完整原面與前廳紅磚簷帶38面配色，其餘2490面中性。跨界面拒選、不切面；理論矩形與完整選面積差約10.62507mm²包含跨界拒選與無對應共面外表面缺口，不全是跨界面積。玻璃框、水平頂面、灰薄唇、側背與未知部分不擴塗。官照一三個EXIF時間皆2019-02-10 12:08:04，官照二拍攝日未知；原幾何包含2011年街景，跨年資料非2026現貌。未校準目視近似，不是精確測色或材料鑑定。原2536面座標/面序/STL與歷史QA不變、不增套；未實體試印，照片不分發。
-
+現版僅在主館白前牆8面、入口白框外前環8面及前廳紅磚簷帶38面配色，其餘2482面中性。 未更動幾何或配色，也未實體試印。跨界面拒選、不切面；理論矩形與完整選面積差約10.62507mm²包含跨界拒選與無對應共面外表面缺口，不全是跨界面積。玻璃框、水平頂面、灰薄唇、側背與未知部分不擴塗。官照一三個EXIF時間皆2019-02-10 12:08:04，官照二拍攝日未知；原幾何包含2011年街景，跨年資料非2026現貌。未校準目視近似，不是精確測色或材料鑑定。原2536面座標/面序/STL與歷史QA不變、不增套；未實體試印，照片不分發。
 
 B02大學館的整體外殼近似模型，依官方一樓全圖、前廳實照、衛星俯視及2011年東／西側街景自建。不是現況測繪或精密比例模型，也沒有重建內部空間。
-
 
 ## 建模範圍與限制
 - 保留不對稱平面、切角玻璃前廳、寬簷帶、多座金字塔採光頂，以及演藝廳、演講廳和周邊量體的高低層次。
@@ -38,7 +35,6 @@ B02大學館的整體外殼近似模型，依官方一樓全圖、前廳實照�
 
 actual STL預覽：西南前方（歷史檔案留存，不作本頁預覽）、東北後方（歷史檔案留存，不作本頁預覽）、前立面（歷史檔案留存，不作本頁預覽）、頂視（歷史檔案留存，不作本頁預覽）。頂視原圖依建模座標，不能直接當北向圖。
 
-
 Python3.12安裝requirements.txt後，依序執行build_model.py、Blender背景執行render_preview.py、validate_model.py、check_contour_validity.py、check_thin_features.py。任何程式exit非0、JSON passed非true或checks含false，立即停止；不用repair掩蓋無效原網格或輪廓。
 
 - [validation.json](validation.json)：原法向與繞序、每邊兩面、頂點單環、單一連通殼、150mm、scratch獨立重建SHA、saved Blend幾何一致。
@@ -47,3 +43,5 @@ Python3.12安裝requirements.txt後，依序執行build_model.py、Blender背景
 - [SHA256SUMS.txt](SHA256SUMS.txt)：逐檔SHA256。
 
 本件不代表民雄校區或學校已全部完成。獨立發布核驗另見總清單。
+
+[現行外觀公開校驗](PUBLIC-MODEL-SHA256SUMS) · [展示校驗](display/SHA256SUMS)

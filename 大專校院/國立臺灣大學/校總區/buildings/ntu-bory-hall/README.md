@@ -2,21 +2,24 @@
 
 ## 模型預覽
 
-
-| 新版模型預覽 | 新版模型預覽 | 新版模型預覽 |
+| 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![正面](appearance/previews/front.png) | ![背面](appearance/previews/rear.png) | ![正立面](appearance/previews/elevation.png) |
-| ![頂視](appearance/previews/top.png) |  |  |
+| [![正面斜視](display/front-current-640.webp)](display/front-current.webp)<br>正面斜視 | [![背面斜視](display/rear-current-640.webp)](display/rear-current.webp)<br>背面斜視 | [![正立面](display/elevation-current-640.webp)](display/elevation-current.webp)<br>正立面 |
+| [![頂視](display/top-current-640.webp)](display/top-current.webp)<br>頂視 |   |   |
 
 [返回校區圖鑑](../../README.md) · [返回臺大總圖鑑](../../../README.md)
 
-## 實際 STL 正面與背面
+## 模型下載與配色
 
+現版維持八種顯示材質，入口四階踏面及前立面共16面為限域灰色近似；未知右端、背面及圓核心仍是中性。 未更動幾何或配色，也未實體試印。
+
+可見灰褐牆板、奶油細帶、淺灰藍凹窗及銀灰窗梃仍保留；圓核心的既有網格沒有對應材質界線，不任意分面。
+
+[彩色 3MF](appearance/ntubory-appearance.3mf) · [目前 Blender 色版](appearance/scene.blend) · [外觀來源與限制](appearance/README.md)
 
 [下載 STL](model.stl) · [Blender 場景](scene.blend) · [參數化來源](build_model.py) · [驗證結果](validation.json)
 
 本件新增closed/valid與薄篩結果見本資料夾valid-sections.json、thin-feature-check.json。
-
 
 範圍：七層主體外觀，依2004落成承包商與2010校方照片；已見前立面/左短端保留，未知背面及右短端簡化。
 
@@ -52,8 +55,9 @@
 - [公開來源6](https://eecs.ntu.edu.tw/zh_tw/Introduction/History/History/intro1_2)
 - [官方索引](https://cpo.ntu.edu.tw/map/C_01_list.pdf)，2026-08-17版，代碼E6。
 
-來源照片只查閱不重新散布，previews全由實際STL生成。
+來源照片只查閱、不重新散布。展示圖由現版 Blender 模型渲染；根層原單色 PNG 僅留作幾何 QA。
 
 ## 重建
 以requirements.txt列依賴執行python build_model.py；Blender 4.3.2+執行blender -b -P render_preview.py；python validate_model.py檢查原STL、獨立重建與場景。check_valid_sections.py及thin_canonical_v2.py均接受model.stl和輸出資料夾兩參數。
 
+[現行外觀公開校驗](PUBLIC-MODEL-SHA256SUMS) · [展示校驗](display/SHA256SUMS)
