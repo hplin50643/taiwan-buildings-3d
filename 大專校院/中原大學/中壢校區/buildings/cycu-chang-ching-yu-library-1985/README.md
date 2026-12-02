@@ -2,43 +2,22 @@
 
 ## 模型預覽
 
+以下為現行補色模型的 WebP 縮圖，點圖可查看全尺寸。
 
-| 新彩色南面 | 新彩色北面 | 新彩色西側 |
+| | | |
 | :---: | :---: | :---: |
-| [![彩色南面](display/front.webp)](display/front.webp) | [![彩色北面](display/rear.webp)](display/rear.webp) | [![彩色西側](display/side.webp)](display/side.webp) |
-| 新彩色入口 | 新彩色庭院方向 | 新彩色鳥瞰 |
-| [![彩色入口](display/entry.webp)](display/entry.webp) | [![彩色庭院方向](display/garden.webp)](display/garden.webp) | [![彩色鳥瞰](display/aerial.webp)](display/aerial.webp) |
-| 新彩色上視 | 新彩色屋面方向 | 彩色下載 |
-| [![彩色上視](display/top.webp)](display/top.webp) | [![彩色屋面方向](display/roof.webp)](display/roof.webp) | [彩色 3MF](appearance.3mf) · [彩色 Blender](appearance.blend) |
+| [![代表角度](display/homepage-three-quarter-640.webp)](display/homepage-three-quarter.webp) | [![南面](display/front-640.webp)](display/front.webp) | [![北面](display/rear-640.webp)](display/rear.webp) |
+| 代表角度 | 南面 | 北面 |
+| [![西側](display/side-640.webp)](display/side.webp) | [![入口](display/entry-640.webp)](display/entry.webp) | [![庭院](display/garden-640.webp)](display/garden.webp) |
+| 西側 | 入口 | 庭院 |
+| [![鳥瞰](display/aerial-640.webp)](display/aerial.webp) | [![上視](display/top-640.webp)](display/top.webp) | [![屋面](display/roof-640.webp)](display/roof.webp) |
+| 鳥瞰 | 上視 | 屋面 |
 
-### 新增照片近似彩色外觀（原圖保留）
+[彩色 3MF](appearance.3mf) · [彩色 Blender](appearance.blend) · [無色列印 STL](model.stl)
 
-新增配色依建築師／校方公開照片的**當代外觀近似，不是 1985 原始色復原**；校方曾記錄 2014 外牆磁磚修復。低飽和灰米粉褐磁磚、灰藍窗與灰混凝土依照片分類，未看清的鋸齒斜屋面、四角蓋與地坪採中性灰；不畫出原幾何不存在的植栽、牌字或磁磚縫。
+配色是校方與建築師照片所見的當代外觀近似，不是 1985 年原始色復原。北面突出帶下緣四個原始三角面改用中性色，避免把局部可見的磁磚推及整片下緣；既有幾何未變，未試印。詳見[配色來源](APPEARANCE.md)與[審核紀錄](NORTH-SOFFIT-INDEPENDENT-QA.json)。
 
-
-原九張預覽（含鎖定 `homepage-three-quarter.png`）、原 STL／`scene.blend` 與幾何尺寸不變；首頁、校級與校區圖鑑採用 `appearance/homepage-three-quarter.png`，保留鎖定代表角度。彩色檔另存，原 STL 不帶色。詳見[配色來源與重建限制](APPEARANCE.md)。
-
-本工作只新增已覆蓋學校中原大學的另一棟建物；不增加學校數，不改懷恩樓。作者完整幾何QA完成；限定角損及背接浮雕待獨立審核，未試印。
-
-
-## 首頁與圖鑑代表角度
-
-
-首頁、校級與校區圖鑑仍選用**同一座張靜愚紀念圖書館**；不改成懷恩樓或其他建物，不增加模型件數。沿用聯大八甲北大門代表圖的立面相對角度：相對南入口正面偏轉 **36.87°**、俯視 **23.43°**、正交投影、1200 × 1200 畫布及完整底座。本模型共同座標為 X 東、Y 北，主入口大梯位於 −Y；保留原 `front.png` 所見的南入口與東側，以相對視線 `(180, -240, 130)` 換算，不以相機絕對高度代替俯角。
-
-原 `previews/front.png` 的相對俯角約14.09°，仍保留為原始建築檢視，不覆寫。新增代表圖只改相機、置中與取景，**原八張預覽、STL、原生 Blender、幾何、單一灰色材質、照明與背景均保持不變**；兩行有界近似／未試印字幕照原文保留在底部50px區域，不遮住底座。此前代表圖修訂沒有補色、改材質或新增現況測繪、全向最薄壁及實體列印聲明。
-
-```sh
-blender --disable-autoexec --background --factory-startup --python-exit-code 1 --python render_homepage_preview.py
-```
-
-可在命令末尾加 `-- --out /path/to/output`，另存單張代表圖。腳本精確比對原場景與 STL 的 float32 三角座標，核對渲染前後幾何、材質索引、材質色彩、照明背景簽章，且不儲存原 `.blend`。若輸出目錄已有原八圖及其 `render-manifest.json`，會先驗證原圖雜湊再加入新圖；不改原圖。相機、完整入框、來源與簽章見 [`qa/homepage-camera-validation.json`](qa/homepage-camera-validation.json)。
-
-[`qa/homepage-cover-verification.json`](qa/homepage-cover-verification.json) 記錄兩次獨立載入原場景與一次從原始程式新建場景的封面一致性、來源負向控制及本輪驗證範圍。`validate_model.py` 保留既有檢查，新增獨立封面重渲染與九圖名稱／manifest完整性檢查；本輪核心重建結果見 [`validation.json`](validation.json)。原 `QA-SUMMARY.json` 的八圖結果、獨立薄特徵／角損／密點／根接審查是歷史幾何證據，保留原警示與有限例外；本次換相機未重跑這些完整幾何套件，也不新增製造保證。
-
-[現版代表角度 WebP](display/homepage-three-quarter.webp) · [渲染驗證](render-proof.json) · [展示檔校驗](PUBLIC-MODEL-SHA256SUMS)。
-
-原工程與校驗審核紀錄未改寫；其中的舊 README 雜湊與原校驗表請至[封存時的原始版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/61c24ffda9b51c3fb426bb32c64a23811ed011c4/%E4%B8%AD%E5%8E%9F%E5%A4%A7%E5%AD%B8/%E4%B8%AD%E5%A3%A2%E6%A0%A1%E5%8D%80/buildings/cycu-chang-ching-yu-library-1985)查驗。本版 [SHA256SUMS](SHA256SUMS) 僅重算 README 的雜湊。
+首頁、校級與校區圖鑑使用同一個彩色代表角度，從南入口正面偏轉約 36.87°、俯視約 23.43°。可查閱[原尺寸圖及模型來源證明](render-proof.json)、[縮圖來源](display/gallery-proof.json)、[展示檔校驗](PUBLIC-MODEL-SHA256SUMS)與[歷史工程及校驗封存](https://github.com/hplin50643/taiwan-buildings-3d/tree/61c24ffda9b51c3fb426bb32c64a23811ed011c4/%E4%B8%AD%E5%8E%9F%E5%A4%A7%E5%AD%B8/%E4%B8%AD%E5%A3%A2%E6%A0%A1%E5%8D%80/buildings/cycu-chang-ching-yu-library-1985)。
 
 ## 共同座標及高度口徑
 北上，X向東、Y向北，南入口在負Y。校方5F示意圖8柱心為7跨，7×7.8m=54.6m；柱心約112px一跨。外牆按同圖約59.8×36.7m，與雙期正射主屋簷約60–63×37–40m一致。不是把原印刷1/600直接套渲圖DPI。
