@@ -10,18 +10,23 @@
 
 LOWER-FASCIA-FRONT來源pending快照固定，最終獨審另檔。qa/lower-fascia-front-previous保留原文字與審核，舊數量由本段取代，其餘限制繼續有效。
 
+## 現行模型預覽
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![總覽](display/preview-current-640.webp)](display/preview-current.webp)<br>總覽 | [![背側](display/rear-current-640.webp)](display/rear-current.webp)<br>背側 | [![正面](display/front-current-640.webp)](display/front-current.webp)<br>正面 |
+| [![背面](display/back-current-640.webp)](display/back-current.webp)<br>背面 | [![左側](display/west-current-640.webp)](display/west-current.webp)<br>左側 | [![右側](display/east-current-640.webp)](display/east-current.webp)<br>右側 |
+| [![頂面](display/top-current-640.webp)](display/top-current.webp)<br>頂面 | [![門廊](display/entry-detail-current-640.webp)](display/entry-detail-current.webp)<br>門廊 | [![窗罩](display/facade-detail-current-640.webp)](display/facade-detail-current.webp)<br>窗罩 |
+| [![屋面](display/roof-detail-current-640.webp)](display/roof-detail-current.webp)<br>屋面 |  |  |
+
+點圖可看全解析度無損 WebP。
+
 ## 原版歷史說明
 
 # 臺大化工館中央入口｜既有模型局部材色更新
 
 **局部窗罩、窗台、細柱、三拱門廊與門窗；磚牆及窗間實板分色未完成。** 同一原入口片段，不是全館完整外觀；不因色彩更新增加東西延伸翼或後接實驗室。
 
-| 總覽 | 背側 | 正面 |
-|---|---|---|
-| ![總覽](preview.png) | ![背側](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![左側](west.png) | ![右側](east.png) |
-| ![頂面](top.png) | ![門廊](entry-detail.png) | ![窗罩](facade-detail.png) |
-| ![屋面](roof-detail.png) |  |  |
 
 ## 材色範圍
 - 原 `ntu-chemical-engineering-entry` 項目，count_delta=0；4262 個原三角形及座標完全保留。原 STL、OBJ、build_model.py 位元組不改，不新增、切割或細分幾何。
@@ -42,4 +47,6 @@ LOWER-FASCIA-FRONT來源pending快照固定，最終獨審另檔。qa/lower-fasc
 按原 requirements 安裝依賴後執行 `build_model.py`、`colorize_model.py`、`export_appearance.py`、`validate_color.py`；Blender 執行 `render_color.py`，再 `verify_color_scene.py`。
 `COLOR-FORMAT-GEOMETRY-QA.json` 核原 STL bytes、逐三角座標、閉合正體積、3MF 幾何/材質索引與完整隔離重建；`SCENE-QA.json` 重開真正場景材質，`DELIVERY-QA.json` 綁定十圖。程式 QA 不替代人工來源/視覺核對。
 
-舊 `previews/`、`render_preview.py` 與原 validation 檔保留，是單色歷程而非本次材色 QA。上方十圖及新 appearance 產物才是本次局部材色；未刪原件。
+舊 `previews/`、`render_preview.py` 與原 validation 檔保留，是單色歷程而非本次材色 QA。上方十圖與目前局部材色模型相符；模型檔不變。
+
+[現行校驗範圍](CHECKSUM-SCOPE.md) · [原 PNG 與凍結紀錄](https://github.com/hplin50643/taiwan-buildings-3d/tree/cff288d8f38e08f793a9d3fe0e1ba7c65da8d784/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-chemical-engineering-entry)
