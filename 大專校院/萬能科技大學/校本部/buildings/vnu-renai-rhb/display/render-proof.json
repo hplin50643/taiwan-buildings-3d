@@ -1,0 +1,45 @@
+{
+  "source_commit": "588caacaa72d28eb4418fb63536076709c315a2d",
+  "source_sha256": {
+    "side-color-20261120/scene.blend": "29984ee7fc626dd99c6246064207e202fa5b705b25420b43f6e2be267b16cffd",
+    "side-color-20261120/appearance.3mf": "4abee7af0fb14ae0ff737d76bee984128cb1d37c100a9b0bef483c0ec7e3c771",
+    "side-color-20261120/framing-QA.json": "7d1ddae4b760c1e1f80d917d500c720c015b0cfe0a44ce597566374c1c2befb0",
+    "model.stl": "e907ae0be17200fc2391d9f17f942db0847b0e1ff6c6622eaec143ebee6390fe"
+  },
+  "renderer": "Blender 4.3.2 Workbench; source BLEND loaded read-only, existing camera positions and orthographic scales from framing-QA.json",
+  "scope": "Preview only: new rendering style, no model changes. Four existing cap faces, 34 terracotta wall faces, 2902 neutral. Original November 20 PNGs remain as historical validation evidence, not used in the current gallery.",
+  "views": {
+    "right-overview": {
+      "current_full_webp": "display/right-overview.webp",
+      "current_full_sha256": "9ea6cc2b9e50100ae935fafa0b17796c5942e47d3364f35db1ade4a0bd1c599d",
+      "current_full_bytes": 20992,
+      "dimensions": [
+        1000,
+        750
+      ],
+      "decoded_rgba_sha256": "f0dcab699404bd5b721608b6939bee1369a625d6f6011696b70e7562b14816e1",
+      "fresh_replay_count": 3,
+      "thumbnail_webp": "docs/display/catalog/vnu-current/vnu-renai-rhb-640.webp",
+      "thumbnail_sha256": "875b7b043957a3c6a2113a4f3835a27ef6e1961dd9fd1fce109e3bf7652fb0ce",
+      "thumbnail_bytes": 9354,
+      "previous_full_bytes": 199478,
+      "historical_rgba_sha256": "b8cabb58a0ae9e0af7921eb0eaeb964372af33c6a9ea3d020ac184a9136dd4ea"
+    },
+    "right-wall-detail": {
+      "current_full_webp": "display/right-wall-detail.webp",
+      "current_full_sha256": "26f29f0293604ad0d877e3816b07d005268b61f33092e07e5e7eb2cbcbd4f0bf",
+      "current_full_bytes": 14998,
+      "dimensions": [
+        1000,
+        750
+      ],
+      "decoded_rgba_sha256": "7c0f54d64275448a75814d5f6d84d9752b291bcf9e6c4b7f68139cacd915bbb9",
+      "fresh_replay_count": 3,
+      "thumbnail_webp": "display/right-wall-detail-640.webp",
+      "thumbnail_sha256": "3a4f876f3499d8f01db2ff4fa3d7e05599fb26c3a43359f022de2e8056c6a232",
+      "thumbnail_bytes": 7358,
+      "previous_full_bytes": 218690,
+      "historical_rgba_sha256": "9d6cc86dc2f1c8b7771e60aa48ded1ae82957fbae05515d352bab10e775be93a"
+    }
+  }
+}
