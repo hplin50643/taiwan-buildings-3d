@@ -10,15 +10,19 @@
 | :---: | :---: | :---: |
 | [![補色後右側總覽](../../../../../docs/display/catalog/vnu-current/vnu-management-g-640.webp)](display/right-overview.webp)<br>補色後右側總覽 | [![補色後右側細節](display/right-wall-detail-640.webp)](display/right-wall-detail.webp)<br>補色後右側細節 | |
 
-兩張都來自上方的現行 Blender 補色模型。點圖可開啟 1000 × 800 無損 WebP。[展示圖核對](display/render-proof.json)記錄渲染來源與像素校驗；[歷史補色對照與中性代表圖](https://github.com/hplin50643/taiwan-buildings-3d/blob/3ccd9dbf48c89145910b6a5a36721f7067f710cf/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%90%AC%E8%83%BD%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/vnu-management-g/README.md#補色前後對照)僅供技術追溯。
+兩張都來自上方的現行 Blender 補色模型。點圖可開啟 1000 × 800 無損 WebP。[展示圖核對](display/render-proof.json)記錄渲染來源與像素校驗；[歷史補色對照與中性代表圖](https://github.com/hplin50643/taiwan-buildings-3d/blob/3ccd9dbf48c89145910b6a5a36721f7067f710cf/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%90%AC%E8%83%BD%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/vnu-management-g/README.md#補色前後對照)僅供技術追溯。現行版改用無損 WebP 校驗；兩張補色後 PNG 已移出目前版本，原圖及其雜湊可由上述固定歷史版本查閱。
 
 ## 本次上色範圍與限制
 
 - [校方原照](https://www.vnu.edu.tw/images/campus/map23.png) 僅 190×143 像素。右側雖在陰影中，仍可辨窗間砂米牆的色族，並以轉角的受光長面作參照；無精密色票，無法確認確切材料或拍攝日期，非 2026 年現況紀錄。
 - 只改模型外向 +X 的整個原共面牆域（x=66 mm，y=-28～44 mm，實際 z=3～102 mm），扣除四個原凹槽開口後為 3,000 mm²。模型四列為連續沉槽，並非實拍各扇窗的一一對應。不補凹槽背面、揭面、玻璃代理、凸出橫檻，未見背側不延伸。
-- 保留原 STL、原 Blender 場景及三張代表圖；新 Blender/3MF 與對照圖另放子目錄，不覆寫原圖。來源照片不隨包、不作紋理。
-- 根目錄 [hash-manifest.json](hash-manifest.json) 核對既有包檔案與本 README，新版子目錄的 [SHA256SUMS](side-color-20261120/SHA256SUMS) 核對新版交付。另見 [色域](side-color-20261120/domain.json)、[場景與交換驗證](side-color-20261120/verification.json)、[完整幾何驗證](side-color-20261120/whole-geometry-QA.json) 與 [重建／視覺核對](side-color-20261120/reproduction-QA.json)。
-- 根目錄可執行 `python side-color-20261120/rebuild_exchange.py` 重建 3MF；`blender -b scene.blend -t 2 -P side-color-20261120/apply_side_color.py -- --qa-renders` 重建新版場景及對照圖。原場景的未指派材質 `Material` 在新版僅啟用保留旗標，沒有指派至新面；相機、燈光、世界與原材保留。原薄特徵限制仍適用，未實體列印或正式切片。
+- 保留原 STL、原 Blender 場景及三張代表圖；新版 Blender、3MF 與兩張補色前對照圖保留於子目錄，不覆寫原圖。來源照片不隨包、不作紋理。
+- 根目錄 [hash-manifest.json](hash-manifest.json) 核對既有包檔案與本 README，新版子目錄的 [SHA256SUMS](side-color-20261120/SHA256SUMS) 核對新版交付。另見 [色域](side-color-20261120/domain.json)、[場景與交換驗證](side-color-20261120/verification.json)、[完整幾何驗證](side-color-20261120/whole-geometry-QA.json) 與 [原版重建／視覺核對](https://github.com/hplin50643/taiwan-buildings-3d/blob/d984e8957e84f608037709ba9887686bd6ff8522/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%90%AC%E8%83%BD%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/vnu-management-g/side-color-20261120/reproduction-QA.json)。
+- 根目錄可執行 `python side-color-20261120/rebuild_exchange.py` 重建 3MF；`blender -b scene.blend -t 2 -P side-color-20261120/apply_side_color.py` 重建新版場景；原補色前後對照的 `--qa-renders` 模式請在暫存副本執行。原場景的未指派材質 `Material` 在新版僅啟用保留旗標，沒有指派至新面；相機、燈光、世界與原材保留。原薄特徵限制仍適用，未實體列印或正式切片。
+
+### 驗證現行預覽
+
+在模型目錄執行 `python display/verify_preview.py`（需 Pillow）。若需獨立比對，先用 Blender 4.3.2 執行 `blender -b side-color-20261120/scene.blend -t 2 -P display/render_current_preview.py -- /tmp/vnu-management-g-preview`，再執行 `python display/verify_preview.py --render-dir /tmp/vnu-management-g-preview`。這會用暫存重繪核對 WebP 的完整 RGBA 像素，不需要原 PNG。
 
 ## 證據及近似
 - 五層水平窗排、偏左中央玻璃直向區
