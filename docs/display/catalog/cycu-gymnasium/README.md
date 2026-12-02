@@ -10,8 +10,8 @@
 | [![東北斜視](rear-oblique-640.webp)](rear-oblique.webp) | [![底面與展示底座](underside-640.webp)](underside.webp) | [![低角度西入口](low-front-640.webp)](low-front.webp) |
 | 東北斜視 | 底面與展示底座 | 低角度西入口 |
 
-北、東立面按歷史圖面有界簡化；泳池與跨棟連橋不包含在此模型。保留原工程檢查使用的 PNG 與技術說明；未改幾何或配色，未實體試印。
+北、東立面按歷史圖面有界簡化；泳池與跨棟連橋不包含在此模型。現行只使用 WebP；原工程檢查使用的 PNG 可在固定版本回查。未改幾何或配色，未實體試印。
 
-[工程原件、來源與限制](../../../../大專校院/中原大學/中壢校區/buildings/cycu-gymnasium/README.md) · [STL](../../../../大專校院/中原大學/中壢校區/buildings/cycu-gymnasium/model.stl) · [現行彩色 3MF](../../../../大專校院/中原大學/中壢校區/buildings/cycu-gymnasium/cycu-gymnasium.3mf) · [現行 Blender](../../../../大專校院/中原大學/中壢校區/buildings/cycu-gymnasium/cycu-gymnasium.blend) · [原交付校驗](../../../../大專校院/中原大學/中壢校區/buildings/cycu-gymnasium/SHA256SUMS)
+[工程原件、來源與限制](../../../../大專校院/中原大學/中壢校區/buildings/cycu-gymnasium/README.md) · [STL](../../../../大專校院/中原大學/中壢校區/buildings/cycu-gymnasium/model.stl) · [現行彩色 3MF](../../../../大專校院/中原大學/中壢校區/buildings/cycu-gymnasium/cycu-gymnasium.3mf) · [現行 Blender](../../../../大專校院/中原大學/中壢校區/buildings/cycu-gymnasium/cycu-gymnasium.blend) · [現行模型校驗](../../../../大專校院/中原大學/中壢校區/buildings/cycu-gymnasium/SHA256SUMS)
 
-[影像驗證](RENDER-PROOF.json) · [圖庫校驗](SHA256SUMS)
+[影像驗證](RENDER-PROOF.json) · [圖庫校驗](SHA256SUMS) · [原交付版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/130389f2a418420a98c5172f8584350b229ab549/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E5%8E%9F%E5%A4%A7%E5%AD%B8/%E4%B8%AD%E5%A3%A2%E6%A0%A1%E5%8D%80/buildings/cycu-gymnasium)

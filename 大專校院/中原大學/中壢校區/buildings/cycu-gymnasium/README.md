@@ -2,21 +2,19 @@
 
 ## 模型預覽
 
+| [![西立面／入口](../../../../../docs/display/catalog/cycu-gymnasium/front-640.webp)](../../../../../docs/display/catalog/cycu-gymnasium/front.webp) | [![東立面／圖面支持](../../../../../docs/display/catalog/cycu-gymnasium/rear-640.webp)](../../../../../docs/display/catalog/cycu-gymnasium/rear.webp) | [![西南斜視](../../../../../docs/display/catalog/cycu-gymnasium/oblique-640.webp)](../../../../../docs/display/catalog/cycu-gymnasium/oblique.webp) |
+| :---: | :---: | :---: |
 | 西立面／入口 | 東立面／圖面支持 | 西南斜視 |
-|---|---|---|
-| ![西立面](previews/front.png) | ![東立面](previews/rear.png) | ![西南斜視](previews/oblique.png) |
+| [![北立面／圖面支持](../../../../../docs/display/catalog/cycu-gymnasium/left-640.webp)](../../../../../docs/display/catalog/cycu-gymnasium/left.webp) | [![南立面／低西翼在左](../../../../../docs/display/catalog/cycu-gymnasium/right-640.webp)](../../../../../docs/display/catalog/cycu-gymnasium/right.webp) | [![俯視／四組成對採光頂](../../../../../docs/display/catalog/cycu-gymnasium/top-640.webp)](../../../../../docs/display/catalog/cycu-gymnasium/top.webp) |
 | 北立面／圖面支持 | 南立面／低西翼在左 | 俯視／四組成對採光頂 |
-| ![北立面](previews/left.png) | ![南立面](previews/right.png) | ![俯視](previews/top.png) |
+| [![東北斜視](../../../../../docs/display/catalog/cycu-gymnasium/rear-oblique-640.webp)](../../../../../docs/display/catalog/cycu-gymnasium/rear-oblique.webp) | [![底面／原創展示底座](../../../../../docs/display/catalog/cycu-gymnasium/underside-640.webp)](../../../../../docs/display/catalog/cycu-gymnasium/underside.webp) | [![低角度西入口](../../../../../docs/display/catalog/cycu-gymnasium/low-front-640.webp)](../../../../../docs/display/catalog/cycu-gymnasium/low-front.webp) |
 | 東北斜視 | 底面／原創展示底座 | 低角度西入口 |
-| ![東北斜視](previews/rear-oblique.png) | ![底面](previews/underside.png) | ![低角度西入口](previews/low-front.png) |
 
 **完整整棟、約 1989–1991 年歷史外觀的彩色有界近似**。包含南北向高廳及北端較小球場、由北向南逐步伸向西側的低翼、凹入入口、圓弧端部、外梯、四組成對採光屋頂與連續高西側屋緣；不是只做入口門架。
 
 這是歷史設計圖與照片的比例化綜合，**不是實測、精確竣工復原或 2026 現況模型**。泳池及跨棟連橋位於南側，屬另一棟及其附屬界面，本包排除；體育館自己的南塔及短附著界面仍保留，沒有懸空半橋。
 
-## 實際模型九視角
-
-九圖直接渲染同一實際交付網格，沒有來源照片貼圖、示意替身或 AI 畫圖。座標 **+X 東、+Y 北、+Z 上**，入口向西；正向圖用水平正投影，斜視顯示屋面拓撲。方位由有文字的歷史立面圖及實照交叉建立，不是測得方位角。
+九圖直接渲染同一實際交付網格，沒有來源照片貼圖、示意替身或 AI 畫圖。座標 **+X 東、+Y 北、+Z 上**，入口向西；正向圖用水平正投影，斜視顯示屋面拓撲。點選縮圖可查看 1200 × 900 無損 WebP。方位由有文字的歷史立面圖及實照交叉建立，不是測得方位角。
 
 
 ## 檔案與尺度
@@ -58,7 +56,7 @@
 
 [網格／逐層交線](qa/geometry-validation.json) · [實際開口與屋頂射線](qa/feature-validation.json) · [3MF strict／實際改色重開](qa/3mf-validation.json) · [Blend 實際頂點與材質編輯重開](qa/blend-validation.json) · [乾淨輸入重建比較](qa/rebuild-validation.json) · [完整路徑 buffer 檢查](qa/path-buffer-audit.json) · [九視角作者自檢](qa/visual-review.json)
 
-重新讀取實際 STL，驗證邊／頂點流形、朝向、單連通、退化／重複三角面及 **0.2 mm 情境每層封閉交線**。射線對實際 STL 檢驗入口淨空、未放跨棟半橋、八個屋頂高南低北剖形／四組間隔、連續西屋緣；不是只信建模參數。3MF strict 讀取、round-trip、實際改材質存檔重開；Blend 實際改頂點及材質另存重開，原檔不變。只用公開 Python＋參數＋色盤在全新空輸出重建，再比對網格／STL 位元組及九張 PNG 像素／位元組。
+重新讀取實際 STL，驗證邊／頂點流形、朝向、單連通、退化／重複三角面及 **0.2 mm 情境每層封閉交線**。射線對實際 STL 檢驗入口淨空、未放跨棟半橋、八個屋頂高南低北剖形／四組間隔、連續西屋緣；不是只信建模參數。3MF strict 讀取、round-trip、實際改材質存檔重開；Blend 實際改頂點及材質另存重開，原檔不變。只用公開 Python＋參數＋色盤在全新空輸出重建，再比對網格／STL 位元組及九個視角的渲染結果。現行九張無損 WebP 與重繪原圖的像素完全相同，見[展示圖比對](qa/webp-retirement.json)。
 
 **未實體試印，也不是切片器擠出路徑驗證。** 0.2 mm 只是數值交線檢查情境。門架與小構架約 1 mm、入口柱直徑 3.3 mm；窗框寬約 0.55 mm、表面浮凸更薄，不保證 0.4 mm 噴嘴保留全部細色帶。請先檢查成型區及材質／多色支援；勿盲目縮小。門廊頂、框架、細窗框、外梯及小附著唇緣需要支撐／拆除評估，可先放大或做局部試印。不得用於施工、結構、抗震、消防、疏散或任何安全評估。
 
@@ -70,6 +68,10 @@
 python source/rebuild.py --out NEW_OUTPUT --geometry-python GEOMETRY_PYTHON --three-mf-python LIB3MF_PYTHON --blender blender --threads 4
 ```
 
-輸入只需 `source/*.py`、`parameters.json`、`palette.json`；不需要來源照片、既有 STL／NPZ／Blend／3MF／預覽、私人封存、登入或網路。參數列出高階驅動欄位，詳細窗格／階梯／框架座標仍可直接改 Python。[比對程式](source/compare_rebuild.py)檢查權威陣列、STL bytes 與九圖像素；Blend／3MF 包裝時間不冒充幾何差異。
+輸入只需 `source/*.py`、`parameters.json`、`palette.json`；不需要來源照片、既有 STL／NPZ／Blend／3MF／預覽、私人封存、登入或網路。參數列出高階驅動欄位，詳細窗格／階梯／框架座標仍可直接改 Python。[比對程式](source/compare_rebuild.py)檢查權威陣列、STL bytes 與九圖像素；Blend／3MF 包裝時間不冒充幾何差異。重建程式仍可在新的輸出目錄產生 PNG，不寫回現行展示檔。
+
+## 校驗現行檔案
+
+在此模型目錄用 `sha256sum --strict -c SHA256SUMS` 核對現行模型與九張全尺寸 WebP 及縮圖；分項列於[現行清單](MANIFEST.json)。原交付 PNG、原清單與當時的整包驗證程式保留在[固定版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/130389f2a418420a98c5172f8584350b229ab549/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E5%8E%9F%E5%A4%A7%E5%AD%B8/%E4%B8%AD%E5%A3%A2%E6%A0%A1%E5%8D%80/buildings/cycu-gymnasium)，只用於重現舊版審核。原始 PNG 不再是現行檔案的校驗前提。
 
 原始照片、圖面、HTML／DOM、接觸表及來源像素留在私人研究封存，**不隨此公開包散布**；M+ 圖像未確立開放重散布授權，權利仍屬各來源權利人。本原創程序模型不授予原照片、圖紙或建築設計的額外權利。

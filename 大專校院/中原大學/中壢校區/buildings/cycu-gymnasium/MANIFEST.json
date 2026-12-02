@@ -1,13 +1,113 @@
 {
-  "scope": "Original complete standalone CYCU gymnasium historical exterior, circa 1989–1991 bounded approximation; public procedural sources, parameters, true mesh/color formats, nine actual renders, attribution/rights and QA only. No source pixels. Pool and inter-building south bridge excluded, gym attachment tower/interface retained.",
-  "payload_file_count": 41,
-  "payload_bytes": 15074692,
+  "scope": "Original complete standalone CYCU gymnasium historical exterior, circa 1989–1991 bounded approximation; public procedural sources, parameters, true mesh/color formats, nine current lossless WebP renders and nine WebP thumbnails, attribution/rights and QA only. No source pixels. Pool and inter-building south bridge excluded, gym attachment tower/interface retained.",
+  "original_package_archive_commit": "130389f2a418420a98c5172f8584350b229ab549",
+  "original_package_archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/tree/130389f2a418420a98c5172f8584350b229ab549/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E5%8E%9F%E5%A4%A7%E5%AD%B8/%E4%B8%AD%E5%A3%A2%E6%A0%A1%E5%8D%80/buildings/cycu-gymnasium",
   "explicit_allowlist_enforced": true,
   "files": [
     {
+      "path": "../../../../../docs/display/catalog/cycu-gymnasium/README.md",
+      "bytes": 2059,
+      "sha256": "cc814a9a922fa3a0b59c8ba4898dde31b5833fd772211bfe4e976ccea10118c8"
+    },
+    {
+      "path": "../../../../../docs/display/catalog/cycu-gymnasium/RENDER-PROOF.json",
+      "bytes": 9140,
+      "sha256": "aa56a9026250dec9203a5e699f245bf2039819c8e9f9c19438a87ce97b1141d4"
+    },
+    {
+      "path": "../../../../../docs/display/catalog/cycu-gymnasium/front-640.webp",
+      "bytes": 9530,
+      "sha256": "a456ee988f1199a1375dc9a252b2f6c357390dc493148e69476cd86da6c6450f"
+    },
+    {
+      "path": "../../../../../docs/display/catalog/cycu-gymnasium/front.webp",
+      "bytes": 294618,
+      "sha256": "0e0b8189631d030415a6eb748d9fbc0eb92e9843ad3cbfe2e96ed2814eb24411"
+    },
+    {
+      "path": "../../../../../docs/display/catalog/cycu-gymnasium/left-640.webp",
+      "bytes": 9862,
+      "sha256": "5c0e099390eff6a4597a1e81f55c4ae60bd9387c844b3b4ad81b2857e07dbc45"
+    },
+    {
+      "path": "../../../../../docs/display/catalog/cycu-gymnasium/left.webp",
+      "bytes": 294938,
+      "sha256": "82ea04cc31cf204b031f14d027fcdff44454e257dedcf683699669ba61760ecc"
+    },
+    {
+      "path": "../../../../../docs/display/catalog/cycu-gymnasium/low-front-640.webp",
+      "bytes": 9640,
+      "sha256": "45b1da295ad97932854ffb21c55df39b858728a619553d2872e9e28b1a862328"
+    },
+    {
+      "path": "../../../../../docs/display/catalog/cycu-gymnasium/low-front.webp",
+      "bytes": 274604,
+      "sha256": "66b0e967bfbfc22ee82ea7b0b6506e2db0d9caa93139245f64f04f87a47c91c7"
+    },
+    {
+      "path": "../../../../../docs/display/catalog/cycu-gymnasium/oblique-640.webp",
+      "bytes": 26300,
+      "sha256": "5e79116e86341ebf34757c6d514c14ad57b46fa47e697133f8d4249067cb4ddc"
+    },
+    {
+      "path": "../../../../../docs/display/catalog/cycu-gymnasium/oblique.webp",
+      "bytes": 441584,
+      "sha256": "bf6b7ef0475c27194963a5451af8065c76aaea30b40f76693b4dc246f2cd8270"
+    },
+    {
+      "path": "../../../../../docs/display/catalog/cycu-gymnasium/rear-640.webp",
+      "bytes": 9948,
+      "sha256": "e31adb1d3e32f7994ba167c7eb2ebe4ab8e208c21d5ea46c02bf9b3ea7f6dd36"
+    },
+    {
+      "path": "../../../../../docs/display/catalog/cycu-gymnasium/rear-oblique-640.webp",
+      "bytes": 18584,
+      "sha256": "6812f703949e2a30dcd198e0c90adffe43216140e6c14bc5062178b051f87208"
+    },
+    {
+      "path": "../../../../../docs/display/catalog/cycu-gymnasium/rear-oblique.webp",
+      "bytes": 374370,
+      "sha256": "b427cb9da4deeb4cef9d94e7f9233a37c6c17066a4301b9b93adfc200f0154ab"
+    },
+    {
+      "path": "../../../../../docs/display/catalog/cycu-gymnasium/rear.webp",
+      "bytes": 273076,
+      "sha256": "f03f0fe4f8a4ffe659fd51b6ad609babb271ef6872ee0099df0fa6110f3ca056"
+    },
+    {
+      "path": "../../../../../docs/display/catalog/cycu-gymnasium/right-640.webp",
+      "bytes": 12978,
+      "sha256": "056bf7278ec6b350e9d6b3b9ff8ddf044277aed83772a95df90d92b7436b2e8c"
+    },
+    {
+      "path": "../../../../../docs/display/catalog/cycu-gymnasium/right.webp",
+      "bytes": 300196,
+      "sha256": "33b1285740651cb5626bc42488adc487ef66fda84766d400253959f05bf48326"
+    },
+    {
+      "path": "../../../../../docs/display/catalog/cycu-gymnasium/top-640.webp",
+      "bytes": 8936,
+      "sha256": "f4b2e26dba7cb3d84d31b2342104c1a95de214f0ec59c71b3d4c193a9c08ae0b"
+    },
+    {
+      "path": "../../../../../docs/display/catalog/cycu-gymnasium/top.webp",
+      "bytes": 549514,
+      "sha256": "baab2bae878a0d7b4a69f251555284638e91d267d48fd5b9280914ce511a1ece"
+    },
+    {
+      "path": "../../../../../docs/display/catalog/cycu-gymnasium/underside-640.webp",
+      "bytes": 8982,
+      "sha256": "b359a270c5b7f427446bfa6f6fbdbbe2342355e3b8a47686d3922bc64ec039c0"
+    },
+    {
+      "path": "../../../../../docs/display/catalog/cycu-gymnasium/underside.webp",
+      "bytes": 286494,
+      "sha256": "0ecd7a19f1d03e15fbca84cea0f9b72362ded23f198e01e4e3ce49a15008e58e"
+    },
+    {
       "path": "README.md",
-      "bytes": 8804,
-      "sha256": "5c3b188828bb508a859f0833e4d3173afad73fa054c0e038bab61efb450c8d55"
+      "bytes": 10723,
+      "sha256": "42e6836f7daf59a69a6d81759b6c56e812f5e4ebe0e5d5ac406d1996f7384048"
     },
     {
       "path": "cycu-gymnasium.3mf",
@@ -48,51 +148,6 @@
       "path": "parameters.json",
       "bytes": 3805,
       "sha256": "1bdef03385a66653d6e8b44d4814ab52d8ff03ac48e243bd9b3fa6437ca22ee8"
-    },
-    {
-      "path": "previews/front.png",
-      "bytes": 1228318,
-      "sha256": "219b6e57134c515fede2d7e99adedb8c3ca57fbdbd1ea8935c8d2d72b5176d7e"
-    },
-    {
-      "path": "previews/left.png",
-      "bytes": 1231786,
-      "sha256": "8b79ae66988e8c19c48aca9de003bab758a5c2604126c4177e91a8ae209dbd5a"
-    },
-    {
-      "path": "previews/low-front.png",
-      "bytes": 1221252,
-      "sha256": "aaa5004f6421375d8ea7fbbe40541cec9edb3a47a0048bf19f163b302458a7e2"
-    },
-    {
-      "path": "previews/oblique.png",
-      "bytes": 1442521,
-      "sha256": "849af1e96abae16595bb9f7c831b1884bc4fb1ed9874a5573abe2c91b3b8384c"
-    },
-    {
-      "path": "previews/rear-oblique.png",
-      "bytes": 1340477,
-      "sha256": "8d670b31afce5f57d5bf2ca767cb98e4362526a9b8d820012198112dc525bc0f"
-    },
-    {
-      "path": "previews/rear.png",
-      "bytes": 1188545,
-      "sha256": "5bb956e4fe91f5c373140a2dbfb02777041583c44c3a2a97248c2cc0cea7584f"
-    },
-    {
-      "path": "previews/right.png",
-      "bytes": 1235740,
-      "sha256": "921692d48fbd6b94196df2ed586da0c862024dae19f43a8dec83c13b04b90387"
-    },
-    {
-      "path": "previews/top.png",
-      "bytes": 1478446,
-      "sha256": "d683b288b24a39db6cff83629a18ab96609d8e059c2b4a3804458c197c85162c"
-    },
-    {
-      "path": "previews/underside.png",
-      "bytes": 1221373,
-      "sha256": "17fa6269ce70a1b3dd559c86df08a2ef4f2377a3ab98a8013ab584798a37fecb"
     },
     {
       "path": "qa/3mf-validation.json",
@@ -155,6 +210,11 @@
       "sha256": "c5ddec9360d9498fd35fdad79e146bc504c715cb80469746fa0a7946f275a45a"
     },
     {
+      "path": "qa/webp-retirement.json",
+      "bytes": 11374,
+      "sha256": "066639d0b6dfba708e02c1d950cca8652bee21e70a9db1a6a036b9e256e6d3c6"
+    },
+    {
       "path": "source/build_geometry.py",
       "bytes": 17277,
       "sha256": "d363bb086142162c71d4825368c11bf1623b1bc06568952fd3507c5f798f6865"
@@ -209,5 +269,7 @@
       "bytes": 2815,
       "sha256": "12dade58a47796e410f8b7abf1f8d190fe48e14778ac25767914a2a49e52864a"
     }
-  ]
+  ],
+  "payload_file_count": 53,
+  "payload_bytes": 6714880
 }
