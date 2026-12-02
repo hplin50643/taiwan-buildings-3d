@@ -2,10 +2,10 @@
 
 ## 模型預覽
 
-| 正面斜視 | 背面斜視 | 正立面 |
+| 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面](front-current-640.webp)](front-current.webp) | [![背面](rear-current-640.webp)](rear-current.webp) | [![正立面](elevation-current-640.webp)](elevation-current.webp) |
-| [![頂視](top-current-640.webp)](top-current.webp) | | |
+| [![正面](front-current-640.webp)](front-current.webp)<br>正面 | [![西端與未登錄長側](rear-current-640.webp)](rear-current.webp)<br>西端與未登錄長側 | [![正立面](elevation-current-640.webp)](elevation-current.webp)<br>正立面 |
+| [![頂視](top-current-640.webp)](top-current.webp)<br>頂視 |  |  |
 
 由現版八材質 Blender 依原相機重繪，大圖為無損 WebP。沿用既有東入口、西端與可辨識的長側配色，另一長側及未知屋坡維持中性。沒有新增材質，不以此代表現況。
 

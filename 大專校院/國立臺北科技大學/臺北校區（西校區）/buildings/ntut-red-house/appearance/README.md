@@ -4,8 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>[![正面](../display/front-current-640.webp)](../display/front-current.webp) | 西端與未登錄長側<br>[![背面](../display/rear-current-640.webp)](../display/rear-current.webp) | [![正立面](../display/elevation-current-640.webp)](../display/elevation-current.webp) |
-| [![頂視](../display/top-current-640.webp)](../display/top-current.webp) |  |  |
+| [![正面](../display/front-current-640.webp)](../display/front-current.webp)<br>正面 | [![西端與未登錄長側](../display/rear-current-640.webp)](../display/rear-current.webp)<br>西端與未登錄長側 | [![正立面](../display/elevation-current-640.webp)](../display/elevation-current.webp)<br>正立面 |
+| [![頂視](../display/top-current-640.webp)](../display/top-current.webp)<br>頂視 |  |  |
 
 [表面色 3MF](ntut-appearance.3mf) · [可編輯 Blender](scene.blend) · [材質色表](palette.json) · [逐面指派與依據](face-materials.json) · [原 STL](../model.stl)
 
@@ -35,10 +35,12 @@
 
 [交換／拓撲 QA](qa/exchange-validation.json)核對原座標與面序、全部面材質、單連通、有向水密邊、頂點 link 單環、正體積與零退化／重複面；lib3mf 嚴格讀取零警告，實際編輯單材質再存讀，其他材質及面指派不變。SDK 六位小數量化誤差另列。
 
-[Blender 存讀與編輯](qa/scene-validation.json) · [渲染記錄](qa/render-manifest.json) · [獨立重建](qa/rebuild-validation.json)
+[Blender 存讀與編輯](qa/scene-validation.json) · [現行 WebP 像素校驗](../display/webp-pixel-proof.json) · [歷史 PNG 渲染紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/41d098a557ed7a1b59a719ade5a11e6f3e5f94c8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80%EF%BC%88%E8%A5%BF%E6%A0%A1%E5%8D%80%EF%BC%89/buildings/ntut-red-house/appearance/qa/render-manifest.json) · [獨立重建](qa/rebuild-validation.json)
 
 ## 製造限制照舊
 
 尺寸仍為 108 × 150 × 105.8 mm；原 STL、建模程式、場景及歷史 QA 保留。原層檢與薄特徵檢查本次未重跑，不能由材質 QA 代替。
 
 3MF 是同一網格的表面色，不是八個封閉分色實體、切片專案、噴頭映射或 G-code。切片 GUI、多材料路徑與實體列印未測；雙柱門廊、弧眉挑簷、氣窗及細窗梃仍須評估材料、支撐及拆除風險，沒有保證可印或免支撐。
+
+現行展示圖以無損 WebP 校驗。舊 PNG 與當期驗證資料保留於[固定歷史提交](https://github.com/hplin50643/taiwan-buildings-3d/tree/41d098a557ed7a1b59a719ade5a11e6f3e5f94c8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80%EF%BC%88%E8%A5%BF%E6%A0%A1%E5%8D%80%EF%BC%89/buildings/ntut-red-house/appearance)。重建程式可在暫存生成 PNG，不需提交；以現行 WebP 的像素 SHA-256 核對輸出。
