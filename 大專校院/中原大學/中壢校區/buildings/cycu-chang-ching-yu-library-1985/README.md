@@ -17,7 +17,7 @@
 
 配色是校方與建築師照片所見的當代外觀近似，不是 1985 年原始色復原。北面突出帶下緣四個原始三角面改用中性色，避免把局部可見的磁磚推及整片下緣；既有幾何未變，未試印。詳見[配色來源](APPEARANCE.md)與[審核紀錄](NORTH-SOFFIT-INDEPENDENT-QA.json)。
 
-首頁、校級與校區圖鑑使用同一個彩色代表角度，從南入口正面偏轉約 36.87°、俯視約 23.43°。可查閱[原尺寸圖及模型來源證明](render-proof.json)、[縮圖來源](display/gallery-proof.json)、[展示檔校驗](PUBLIC-MODEL-SHA256SUMS)與[歷史工程及校驗封存](https://github.com/hplin50643/taiwan-buildings-3d/tree/61c24ffda9b51c3fb426bb32c64a23811ed011c4/%E4%B8%AD%E5%8E%9F%E5%A4%A7%E5%AD%B8/%E4%B8%AD%E5%A3%A2%E6%A0%A1%E5%8D%80/buildings/cycu-chang-ching-yu-library-1985)。
+首頁、校級與校區圖鑑使用同一個彩色代表角度，從南入口正面偏轉約 36.87°、俯視約 23.43°。可查閱[原尺寸圖及模型來源證明](render-proof.json)、[縮圖來源](display/gallery-proof.json)、[展示檔校驗](PUBLIC-MODEL-SHA256SUMS)、[PNG 替換驗證](display/png-retirement-proof.json)與[歷史工程及校驗封存](https://github.com/hplin50643/taiwan-buildings-3d/tree/61c24ffda9b51c3fb426bb32c64a23811ed011c4/%E4%B8%AD%E5%8E%9F%E5%A4%A7%E5%AD%B8/%E4%B8%AD%E5%A3%A2%E6%A0%A1%E5%8D%80/buildings/cycu-chang-ching-yu-library-1985)。
 
 ## 共同座標及高度口徑
 北上，X向東、Y向北，南入口在負Y。校方5F示意圖8柱心為7跨，7×7.8m=54.6m；柱心約112px一跨。外牆按同圖約59.8×36.7m，與雙期正射主屋簷約60–63×37–40m一致。不是把原印刷1/600直接套渲圖DPI。

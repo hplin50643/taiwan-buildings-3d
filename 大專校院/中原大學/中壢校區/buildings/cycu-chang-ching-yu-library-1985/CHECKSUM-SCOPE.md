@@ -1,4 +1,19 @@
-# Checksum scope for the reconciliation version
+# 現行預覽與校驗範圍
+
+當期公開補色圖使用 `display/*.webp`；請在本資料夾執行：
+
+```sh
+sha256sum -c PUBLIC-MODEL-SHA256SUMS
+sha256sum -c SHA256SUMS
+```
+
+[PNG 替換驗證](display/png-retirement-proof.json)記錄九張補色 PNG 的原位元 SHA、全尺寸 WebP、RGBA 逐像素比對、重新渲染與封存連結。`appearance/` 的打包 PNG 不再列為現行檔；中性色 `previews/` 與 `qa/` 的舊工程證據不受影響。原重建腳本可在副本重新產生 PNG，沒有改寫。
+
+既有凍結清單與 QA 對應原審核版本，未針對本次展示檔替換重新驗證。補色 PNG 可在各筆原始固定提交下載；退役前的[原目錄校驗表](https://github.com/hplin50643/taiwan-buildings-3d/blob/ed9cdf1b83dc5e936b2263102f10bd549bae31bb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E5%8E%9F%E5%A4%A7%E5%AD%B8/%E4%B8%AD%E5%A3%A2%E6%A0%A1%E5%8D%80/buildings/cycu-chang-ching-yu-library-1985/SHA256SUMS)及[前版校驗範圍](https://github.com/hplin50643/taiwan-buildings-3d/blob/ed9cdf1b83dc5e936b2263102f10bd549bae31bb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E5%8E%9F%E5%A4%A7%E5%AD%B8/%E4%B8%AD%E5%A3%A2%E6%A0%A1%E5%8D%80/buildings/cycu-chang-ching-yu-library-1985/CHECKSUM-SCOPE.md)亦保留。
+
+下段是原校驗勘誤說明，敘述以其記載的版本為準，不是當期文件或工程雜湊。原誤差保留，不另解釋成已校驗通過。
+
+## Historical checksum scope for the reconciliation version
 
 This documentation-only version supersedes the prior candidate manifest; it does not alter model, material, image, source-review, independent-review or engineering bytes.
 
