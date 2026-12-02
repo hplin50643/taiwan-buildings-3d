@@ -5,7 +5,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面原幾何配色<br>[![正面](display/front-current-640.webp)](display/front-current.webp) | 西端與未登錄長側<br>[![背面](display/rear-current-640.webp)](display/rear-current.webp) |  |
+| [![正面](display/front-current-640.webp)](display/front-current.webp)<br>正面 | [![西端與未登錄長側](display/rear-current-640.webp)](display/rear-current.webp)<br>西端與未登錄長側 | [![正立面](display/elevation-current-640.webp)](display/elevation-current.webp)<br>正立面 |
+| [![頂視](display/top-current-640.webp)](display/top-current.webp)<br>頂視 |  |  |
 
 國立臺北科技大學／臺北校區（西校區）
 
@@ -22,10 +23,10 @@
 
 [來源界線與四視角](appearance/README.md) · [表面色 3MF](appearance/ntut-appearance.3mf) · [可編輯場景](appearance/scene.blend)
 
-依校方東入口及市府西端照片登錄橘紅磚面、灰山牆、淡色窗柱與棕色門廊；另一長側與其瓦坡中性。原STL與歷史QA不變，不是新增幾何。原單色正面（歷史檔案留存，不作本頁預覽）／原單色背面（歷史檔案留存，不作本頁預覽）
+依校方東入口及市府西端照片登錄橘紅磚面、灰山牆、淡色窗柱與棕色門廊；另一長側與其瓦坡中性。原STL與歷史QA不變，不是新增幾何。
 
 
-頂視圖（歷史檔案留存，不作本頁預覽） · 正立面（歷史檔案留存，不作本頁預覽）
+上方四個視角均來自目前的八材質模型，點圖可看全解析度無損 WebP。
 
 
 ## 已保留的外觀

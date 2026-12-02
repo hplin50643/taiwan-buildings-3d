@@ -1,0 +1,88 @@
+{
+  "historical_source": "https://github.com/hplin50643/taiwan-buildings-3d/tree/41d098a557ed7a1b59a719ade5a11e6f3e5f94c8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80%EF%BC%88%E8%A5%BF%E6%A0%A1%E5%8D%80%EF%BC%89/buildings/ntut-red-house/appearance",
+  "scene_sha256": "0680b31d946d654c3ee168f71e7453f7c0d5be46a3cbfc5db46927c82cb14cf2",
+  "vertices": 7420,
+  "triangles": 15348,
+  "materials": 8,
+  "blender": "4.3.2 / Cycles 48 / saved scene with original cameras",
+  "model_unchanged": true,
+  "physical_print_tested": false,
+  "views": [
+    {
+      "view": "front",
+      "source_png_path": "appearance/previews/front.png",
+      "source_png_sha256": "134b999b642863e622b418ec078175fc933d01dd254b5a2206d82298217b8509",
+      "source_png_bytes": 1761388,
+      "rgba_sha256": "7d5a583d1dc5721d479677c6bcf685fdc4fd46475f76c4860b6af5d9665fd6ba",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "webp": "front-current.webp",
+      "webp_sha256": "454b97eef9e75819964ddc9e50cfe376b584f957bb405b26faaab51ade3dbc45",
+      "webp_bytes": 521578,
+      "thumbnail": "front-current-640.webp",
+      "thumbnail_sha256": "5c1ec58cd28cb592f318c37adf7a3b9161392c5e597b1526ce20ed9cef92fd21",
+      "thumbnail_bytes": 18416,
+      "independent_replay_decoded_identical": true,
+      "independent_replay_container_bytes_identical": false
+    },
+    {
+      "view": "rear",
+      "source_png_path": "appearance/previews/rear.png",
+      "source_png_sha256": "123a248ccad831f1a234af87bbb3c78eded4a423667fd4ed2fec369cd6ed770e",
+      "source_png_bytes": 1729715,
+      "rgba_sha256": "7d891a0e372c82ad0b6c6502b8586821778b945a95af5f272be89e680532991d",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "webp": "rear-current.webp",
+      "webp_sha256": "98647fe1207e8cdb0b422475154f53fd8a86368dbff9fbcf3532e6e82ed0d798",
+      "webp_bytes": 493006,
+      "thumbnail": "rear-current-640.webp",
+      "thumbnail_sha256": "6fd7d2457718fdc14f15a458b262ebef21209bc46bac2405d8f97ea60b1306da",
+      "thumbnail_bytes": 15100,
+      "independent_replay_decoded_identical": true,
+      "independent_replay_container_bytes_identical": false
+    },
+    {
+      "view": "elevation",
+      "source_png_path": "appearance/previews/elevation.png",
+      "source_png_sha256": "21ab22b6515b8a6a282d2a4de9efaf024a5b1793f0874bcf174cbd5edb0c032c",
+      "source_png_bytes": 1668277,
+      "rgba_sha256": "aa3bbb12abac45c14d3eb0c8bd1cc1d8821ec91e82988b72f15b046b4a21cb97",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "webp": "elevation-current.webp",
+      "webp_sha256": "6117acde351d073b5034851aa56636882351aad1cc3d0865118e28d3ab2ba39f",
+      "webp_bytes": 420710,
+      "thumbnail": "elevation-current-640.webp",
+      "thumbnail_sha256": "006d0b42abddbbeca9e299eb1863ae2fc1a9ca7cb646efaecc097e303d0e5425",
+      "thumbnail_bytes": 11298,
+      "independent_replay_decoded_identical": true,
+      "independent_replay_container_bytes_identical": false
+    },
+    {
+      "view": "top",
+      "source_png_path": "appearance/previews/top.png",
+      "source_png_sha256": "ef33dc333fb854544f831283f4e18de437a8791c4233813ea3a9de7af20dcab3",
+      "source_png_bytes": 1727000,
+      "rgba_sha256": "1ec4021f49e700c15f5ee8c339136b74c17edd8215244949e39750e761e03d28",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "webp": "top-current.webp",
+      "webp_sha256": "65b9e8869fc6ebd62ac9c49534e9b01649aa98b977cc0179de854e7adbe84dd6",
+      "webp_bytes": 633348,
+      "thumbnail": "top-current-640.webp",
+      "thumbnail_sha256": "4e4b86ae128823ebb2bfec074531b45791cb2b6484bcc366874a64d43fc2c842",
+      "thumbnail_bytes": 5080,
+      "independent_replay_decoded_identical": true,
+      "independent_replay_container_bytes_identical": false
+    }
+  ]
+}
