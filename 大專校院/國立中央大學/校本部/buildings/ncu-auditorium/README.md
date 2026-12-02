@@ -20,7 +20,7 @@
 | [![側視](display/side-640.webp)](display/side.webp) | [![頂視](display/top-640.webp)](display/top.webp) |  |
 | 側視 | 頂視 |  |
 
-[渲染與校驗紀錄](display/README.md) · [縮圖校驗](display/thumbnail-proof.json)
+[渲染與校驗紀錄](display/README.md) · [縮圖校驗](display/thumbnail-proof.json) · [五視圖逐像素比對](display/webp-retirement.json)
 
 ## 前廳玻璃與框體有限配色（2026-10-22，歷史範圍）
 

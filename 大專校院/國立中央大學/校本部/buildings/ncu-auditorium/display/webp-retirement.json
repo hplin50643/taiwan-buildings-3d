@@ -1,0 +1,110 @@
+{
+  "archive_commit": "d9173faadc87d18195509ad69abbc43627666c18",
+  "archive_png_directory_url": "https://github.com/hplin50643/taiwan-buildings-3d/tree/d9173faadc87d18195509ad69abbc43627666c18/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ncu-auditorium/appearance/previews",
+  "scope": "Only five equivalent color preview PNG copies retired. Independent neutral model previews, geometry, materials and historical reports are unchanged.",
+  "renderer": "Blender 4.3.2 Cycles CPU 48 samples seed 0",
+  "resolution": [
+    1200,
+    1200
+  ],
+  "triangle_count": 9614,
+  "face_material_counts": [
+    2262,
+    1056,
+    6028,
+    152,
+    116
+  ],
+  "no_physical_print_test": true,
+  "native": {
+    "appearance/scene.blend": {
+      "sha256": "66b2496ab92d861ea3ee6a62a3c279cc1b910f953e1cf651f3003bcbea89bb36",
+      "blob_sha": "1c613d405b304022022b8c8c1eaa8e6514e55dbc"
+    },
+    "appearance/ncu-auditorium-appearance.3mf": {
+      "sha256": "af602126f08af63a9912c454ddefaaa2e556419f731e37ebddd8748a2c095c55",
+      "blob_sha": "77326becbda269ab4e7e13fe8b4b5eca0a05e650"
+    },
+    "model.stl": {
+      "sha256": "50964d7b2b33cb1489a01b8b3198e272d1a1a03c2d537dd9c7fb4030053e9d4b",
+      "blob_sha": "af3c1ad579e7bbe4635ce96decdb9109864e32ef"
+    }
+  },
+  "views": [
+    {
+      "view": "front",
+      "archive_png_repo_path": "大專校院/國立中央大學/校本部/buildings/ncu-auditorium/appearance/previews/front.png",
+      "archive_png_bytes": 1650181,
+      "archive_png_sha256": "24c8e09d94b14c2a4c519782e82c267630d650b0efd82f2bf9412515933eb7af",
+      "archive_png_blob": "812b34e445e1b35783952d4adcec2fad5bc32c91",
+      "rerender_equal_png_bytes": true,
+      "decoded_rgba_sha256": "71e91a50f91bbe1978e5cb55ce5faeb40565b5681ae1e28fca946487d4c52f9a",
+      "lossless_webp": "display/front.webp",
+      "lossless_webp_sha256": "3363f8f64c7495f909607c2b1f27e17bdde402de607e10360ff4a56ac66afd0c",
+      "lossless_webp_bytes": 439744,
+      "thumbnail": "display/front-640.webp",
+      "thumbnail_sha256": "c383fb32128bc4a799f436d9e0260384bc890d8a1b4de19ecf1767984283554f",
+      "thumbnail_bytes": 12302
+    },
+    {
+      "view": "rear",
+      "archive_png_repo_path": "大專校院/國立中央大學/校本部/buildings/ncu-auditorium/appearance/previews/rear.png",
+      "archive_png_bytes": 1614878,
+      "archive_png_sha256": "146e70a817f7b0c51a72b6db94fe319d2da0ea503d0ca2fd0c67fc6d4d7d6e66",
+      "archive_png_blob": "698b75dcc9c7b567b3e8f0bbf2264d97f937a701",
+      "rerender_equal_png_bytes": true,
+      "decoded_rgba_sha256": "e1237642caaeaa70a3f51e5a1cba16539a3dee76457ab0b54e1aea84acc70a6e",
+      "lossless_webp": "display/rear.webp",
+      "lossless_webp_sha256": "0304b66af8ce5885c59d552dfb11bca1640c631ca75741f3a1428b36524e4047",
+      "lossless_webp_bytes": 402090,
+      "thumbnail": "display/rear-640.webp",
+      "thumbnail_sha256": "329191918b71d0005905a1b5a9555de0ddc22ee9802a080d1ad18a87c119c6eb",
+      "thumbnail_bytes": 8644
+    },
+    {
+      "view": "elevation",
+      "archive_png_repo_path": "大專校院/國立中央大學/校本部/buildings/ncu-auditorium/appearance/previews/elevation.png",
+      "archive_png_bytes": 1594204,
+      "archive_png_sha256": "f422f79568b3632251d1049c9b1ac14adb6873d050d64c16d759bd542309c9ec",
+      "archive_png_blob": "f923566c88ff2069c731c19f313e037c13c05f18",
+      "rerender_equal_png_bytes": true,
+      "decoded_rgba_sha256": "094c9a9ad5559c2e0e736f81e99a8ae901f025d6e76743b7a6a0e609ad9be004",
+      "lossless_webp": "display/elevation.webp",
+      "lossless_webp_sha256": "07c0a4eb4097c59543ed446146fa88dc16e3fda310d20c4076549b39190aa23a",
+      "lossless_webp_bytes": 369736,
+      "thumbnail": "display/elevation-640.webp",
+      "thumbnail_sha256": "34f204eaac048b344447178295e45fd3a3365293bc6a8ff036ba868250434e17",
+      "thumbnail_bytes": 8972
+    },
+    {
+      "view": "side",
+      "archive_png_repo_path": "大專校院/國立中央大學/校本部/buildings/ncu-auditorium/appearance/previews/side.png",
+      "archive_png_bytes": 1653574,
+      "archive_png_sha256": "d6b611d0782cacf5ac416fb6503ee2f6b01d5f60eeaf7524e0711c6d4264aa24",
+      "archive_png_blob": "38a549efdedd124a1226e1d8a67e069156b07b19",
+      "rerender_equal_png_bytes": true,
+      "decoded_rgba_sha256": "dbd272ac44c5ec381d8314bd796270715d4859d684eb6574805aeff2381968ce",
+      "lossless_webp": "display/side.webp",
+      "lossless_webp_sha256": "7f0d543f5fd04783b418b8e95701834f2dc0a4b72e552d7dc6c7ef6d58a3cd41",
+      "lossless_webp_bytes": 463354,
+      "thumbnail": "display/side-640.webp",
+      "thumbnail_sha256": "0de2d0a3f0f11c72435e58d9f0058e7033c13daa8d8b0b373b0d93ec9a1d83b1",
+      "thumbnail_bytes": 10354
+    },
+    {
+      "view": "top",
+      "archive_png_repo_path": "大專校院/國立中央大學/校本部/buildings/ncu-auditorium/appearance/previews/top.png",
+      "archive_png_bytes": 1672556,
+      "archive_png_sha256": "74bc4fb407a737a91ca9b1e670181ab5928fffb62ce0db4ad4a36b18803b0317",
+      "archive_png_blob": "96148a9812d38c967587642fd2af6354a2cf68ac",
+      "rerender_equal_png_bytes": true,
+      "decoded_rgba_sha256": "1ebd01acff8ea569d5f52a8880a50f2f8d4a6a022fda54722d2200cd76216290",
+      "lossless_webp": "display/top.webp",
+      "lossless_webp_sha256": "587992f9e290057d635542a63a8efdd7c360320c5986c3963f730441e5b3752a",
+      "lossless_webp_bytes": 596188,
+      "thumbnail": "display/top-640.webp",
+      "thumbnail_sha256": "a799138fea4a215333c1946dbde569abab872a9689db8965c080e0b15312b829",
+      "thumbnail_bytes": 6914
+    }
+  ]
+}

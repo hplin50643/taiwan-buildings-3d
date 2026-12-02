@@ -21,7 +21,7 @@
 - 完整面平面成員檢查，不以三角面重心染色、不切面。模型窗格數與厚框為原有可印代理，並非精確實測。室內、機電、跨棟空橋、精細鋁板紋仍省略。
 
 ## 五個實際網格視角
-[開啟 WebP 展示與本版校驗](../display/README.md)。縮圖可點開全尺寸無失真 WebP。原始 PNG 仍保留供重建比對。
+[開啟 WebP 展示與本版校驗](../display/README.md)。縮圖可點開全尺寸無失真 WebP。現行校驗改用無損 WebP；[原補色渲染 PNG](https://github.com/hplin50643/taiwan-buildings-3d/tree/d9173faadc87d18195509ad69abbc43627666c18/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ncu-auditorium/appearance/previews)可在固定版本回查，重建時仍可產生。
 
 相機名稱不是地理方位。影像由同一交付3MF精確座標與逐面材質建立，不是AI效果圖。
 
