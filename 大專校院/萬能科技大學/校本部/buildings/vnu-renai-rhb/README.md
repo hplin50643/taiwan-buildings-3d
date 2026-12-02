@@ -8,9 +8,9 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![右端牆補色總覽](display/right-overview.webp)](side-color-20261120/right-overview.png)<br>右端牆補色總覽 | [![右端牆近照](display/right-wall-detail.webp)](side-color-20261120/right-wall-detail.png)<br>右端牆近照（局部裁切） | |
+| [![右端牆補色總覽](../../../../../docs/display/catalog/vnu-current/vnu-renai-rhb-640.webp)](display/right-overview.webp)<br>右端牆補色總覽 | [![右端牆近照](display/right-wall-detail-640.webp)](display/right-wall-detail.webp)<br>右端牆近照（局部裁切） | |
 
-圖片為同一最新版局部補色模型。總覽包含屋帽與底座；近照中的五個窗凹仍為中性，右端屋帽保留原灰棕。可點擊圖片查看原尺寸 PNG。舊屋帽版圖片不再混在本頁展示；[歷史屋帽版代表圖與各角度](https://github.com/hplin50643/taiwan-buildings-3d/blob/fad825f2235f4d9df20eba6a025bfc1ef2fceab3/%E8%90%AC%E8%83%BD%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/vnu-renai-rhb/README.md)仍可查閱。
+圖片為同一最新版局部補色模型。總覽包含屋帽與底座；近照中的五個窗凹仍為中性，右端屋帽保留原灰棕。點圖可查看 1000 × 750 無損 WebP；[渲染核對](display/render-proof.json)記錄了場景、取景與像素校驗。舊屋帽版圖片不再混在本頁展示；[歷史屋帽版代表圖與各角度](https://github.com/hplin50643/taiwan-buildings-3d/blob/fad825f2235f4d9df20eba6a025bfc1ef2fceab3/%E8%90%AC%E8%83%BD%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/vnu-renai-rhb/README.md)仍可查閱。
 
 ### 實際改色範圍與限制
 
@@ -26,5 +26,7 @@
 2. 從既有屋帽版 Blender 場景套用新版面材：`blender -b scene.blend --python side-color-20261120/apply_side_color.py -- side-color-20261120/scene.blend`。
 3. 根目錄用 `sha256sum -c SHA256SUMS` 驗本版；子目錄有自身 [校驗和](side-color-20261120/SHA256SUMS)、[色域](side-color-20261120/domain.json)、[3MF QA](side-color-20261120/exchange-QA.json) 與 [獨立驗證](side-color-20261120/independent-QA.json)。全場景快照檢查排除 Blender 的 UV Sculpt 及執行期欄位，並非逐位元相同。
 4. 根目錄 [屋帽版 3MF](appearance.3mf)、[屋帽版 Blender](scene.blend) 和原重建腳本保存。`FREEZE-MANIFEST.json` 記錄既有屋帽版歷史；`hash-manifest.json` 為更早的單色歷史清單。兩份皆不是本版校驗入口。
+
+5. 用 [預覽重繪腳本](display/replay_preview.py) 可從現行補色場景重建兩個角度，命令：`blender -b side-color-20261120/scene.blend -t 4 -P display/replay_preview.py -- /tmp/vnu-renai-preview`。暫存 PNG 再與 WebP 解碼後的像素比對；原發表日期的 PNG 仍留作歷史校驗。
 
 **English scope:** Partial color only. Four original roof-cap faces keep gray-brown; 34 original right-wall triangles get nominal uncalibrated terracotta, with 2,902 faces retaining the original neutral preview material. The source photograph does not establish current appearance or hidden finishes. Geometry is unchanged. The gallery shows the current partial-color model; historical preview files are retained. No printing test.
