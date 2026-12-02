@@ -2,7 +2,7 @@
 
 ## 同一模型，新增材質
 
-沿用原 4,547 頂點、9,110 三角面、transform 與 127.544907 × 150 × 54.610779 mm 外框；不切面、重網格、Boolean或新造構件。原建模腳本、STL、scene.blend、原渲染腳本、九張預覽及鎖定首頁代表圖全部保留。新增 appearance.blend、逐三角面 base-material 的 appearance.3mf 與八張 appearance/ 圖；不變更學校、校區或首頁選圖。
+沿用原 4,547 頂點、9,110 三角面、transform 與 127.544907 × 150 × 54.610779 mm 外框；不切面、重網格、Boolean或新造構件。原建模腳本、STL、scene.blend、原渲染腳本、九張預覽及鎖定首頁代表圖全部保留。新增 appearance.blend、逐三角面 base-material 的 appearance.3mf；現行補色預覽使用 [WebP](display)，不變更學校、校區或首頁選圖。舊 PNG 可依[驗證與封存連結](display/png-retirement-proof.json)查驗；下列重建流程可在工作副本重新輸出 PNG。
 
 ## 來源及年代
 

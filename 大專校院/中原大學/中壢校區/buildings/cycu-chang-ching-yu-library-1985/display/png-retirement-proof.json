@@ -1,0 +1,154 @@
+{
+  "scope": "Retire only redundant color-render PNGs; retain original neutral renders and separate historical QA. No model or full-size WebP change.",
+  "parent": "ed9cdf1b83dc5e936b2263102f10bd549bae31bb",
+  "original_archive_commit": "61c24ffda9b51c3fb426bb32c64a23811ed011c4",
+  "appearance_blend_sha256": "bbf86db599fe7d6263fcaeb7b42a6cf717c7ce08c08facfd14a9b9634bd6ddb9",
+  "replay": "Blender 4.3.2 / Cycles 32, direct replay of the saved current color scene with the published camera code (8 views) and the unchanged locked representative script (1 view). PNG bytes matched; archived PNG and current WebP decode to identical RGBA.",
+  "before_png_bytes": 8951414,
+  "images": [
+    {
+      "retired_path": "appearance/front.png",
+      "original_blob": "40c040e271a83f794f8d6d003d4d535264d5dd74",
+      "original_sha256": "a3842e3867f03eb8ee4aa9b522e6405bf3d7ea3888d6b55f7d4dbdb47cebb844",
+      "original_bytes": 866597,
+      "archive": "https://github.com/hplin50643/taiwan-buildings-3d/blob/61c24ffda9b51c3fb426bb32c64a23811ed011c4/%E4%B8%AD%E5%8E%9F%E5%A4%A7%E5%AD%B8/%E4%B8%AD%E5%A3%A2%E6%A0%A1%E5%8D%80/buildings/cycu-chang-ching-yu-library-1985/appearance/front.png",
+      "replacement": "display/front.webp",
+      "replacement_sha256": "ec1b813c3b8fd8d6edc83ab9c744b9da56b634480b9c1f291a4e67e8889dd2a0",
+      "replacement_bytes": 220656,
+      "rgba_sha256": "f75c38338404f93ee619871155f70fc6a15c2a802d5d9f3e98f51702bdec5e84",
+      "resolution": [
+        900,
+        800
+      ],
+      "replayed_png_sha256": "a3842e3867f03eb8ee4aa9b522e6405bf3d7ea3888d6b55f7d4dbdb47cebb844"
+    },
+    {
+      "retired_path": "appearance/rear.png",
+      "original_blob": "3417ea6a802bd6e57327ddc72193ec0f5ce74b68",
+      "original_sha256": "3ff805eecf24524d261fc1ba3336c59edbad4644f5cd648ed380451f2bb95f5c",
+      "original_bytes": 864879,
+      "archive": "https://github.com/hplin50643/taiwan-buildings-3d/blob/61c24ffda9b51c3fb426bb32c64a23811ed011c4/%E4%B8%AD%E5%8E%9F%E5%A4%A7%E5%AD%B8/%E4%B8%AD%E5%A3%A2%E6%A0%A1%E5%8D%80/buildings/cycu-chang-ching-yu-library-1985/appearance/rear.png",
+      "replacement": "display/rear.webp",
+      "replacement_sha256": "b43c60137a568e05846a51ae68863cf0fc55342443c726b672446d32a7226caf",
+      "replacement_bytes": 213044,
+      "rgba_sha256": "8b7c1475a77774a1d1ada8928057124c1beda87b1d1414f1b38e09eb3017d0dd",
+      "resolution": [
+        900,
+        800
+      ],
+      "replayed_png_sha256": "3ff805eecf24524d261fc1ba3336c59edbad4644f5cd648ed380451f2bb95f5c"
+    },
+    {
+      "retired_path": "appearance/top.png",
+      "original_blob": "b550e889919552fa8c9cd8e03052fea876e8339f",
+      "original_sha256": "4ab8508654fbee4467946563125911cab882d8e8ac44d9aeecb9d6f548366865",
+      "original_bytes": 987330,
+      "archive": "https://github.com/hplin50643/taiwan-buildings-3d/blob/61c24ffda9b51c3fb426bb32c64a23811ed011c4/%E4%B8%AD%E5%8E%9F%E5%A4%A7%E5%AD%B8/%E4%B8%AD%E5%A3%A2%E6%A0%A1%E5%8D%80/buildings/cycu-chang-ching-yu-library-1985/appearance/top.png",
+      "replacement": "display/top.webp",
+      "replacement_sha256": "a1efe5ce9b2057c5a75dac33e0e3cf3adf604f03691d7d35b7ba63ee8e840976",
+      "replacement_bytes": 391648,
+      "rgba_sha256": "89bf788ea0a3912240a7afd725c3fc344bb09711f97520582a363a72bccec6ba",
+      "resolution": [
+        900,
+        800
+      ],
+      "replayed_png_sha256": "4ab8508654fbee4467946563125911cab882d8e8ac44d9aeecb9d6f548366865"
+    },
+    {
+      "retired_path": "appearance/aerial.png",
+      "original_blob": "bc10a5b75d69d427c5dc80cb21d73aae506c9eb0",
+      "original_sha256": "77459f26d74b45e32ef428f6eb2b359703960e27a84c20d2540fbe862e5d5924",
+      "original_bytes": 912340,
+      "archive": "https://github.com/hplin50643/taiwan-buildings-3d/blob/61c24ffda9b51c3fb426bb32c64a23811ed011c4/%E4%B8%AD%E5%8E%9F%E5%A4%A7%E5%AD%B8/%E4%B8%AD%E5%A3%A2%E6%A0%A1%E5%8D%80/buildings/cycu-chang-ching-yu-library-1985/appearance/aerial.png",
+      "replacement": "display/aerial.webp",
+      "replacement_sha256": "4524de36346a763b4c3fbddc763b6b9dff0c7849dbd145cc8d26af0734008059",
+      "replacement_bytes": 305670,
+      "rgba_sha256": "a4c3bb21929fe1b9e3e6f529f251dfa6b1fd79db06e672554c2e7bd688a17d5b",
+      "resolution": [
+        900,
+        800
+      ],
+      "replayed_png_sha256": "77459f26d74b45e32ef428f6eb2b359703960e27a84c20d2540fbe862e5d5924"
+    },
+    {
+      "retired_path": "appearance/side.png",
+      "original_blob": "337154afe87a9c1581cf69cedd56cfe57f36c265",
+      "original_sha256": "9405219a0e3b27057e9bebde4a24879ed282e5266179fe62cb82ce6516c70ee3",
+      "original_bytes": 878841,
+      "archive": "https://github.com/hplin50643/taiwan-buildings-3d/blob/61c24ffda9b51c3fb426bb32c64a23811ed011c4/%E4%B8%AD%E5%8E%9F%E5%A4%A7%E5%AD%B8/%E4%B8%AD%E5%A3%A2%E6%A0%A1%E5%8D%80/buildings/cycu-chang-ching-yu-library-1985/appearance/side.png",
+      "replacement": "display/side.webp",
+      "replacement_sha256": "99015023c3fe0cc4cb0ad95d1abda7b8651192129fb3b9c1474155b15466df79",
+      "replacement_bytes": 270626,
+      "rgba_sha256": "48802a4f31e98a876810779e770a1f4ba4b495b68d6c6c5e235e6fe97fdd252b",
+      "resolution": [
+        900,
+        800
+      ],
+      "replayed_png_sha256": "9405219a0e3b27057e9bebde4a24879ed282e5266179fe62cb82ce6516c70ee3"
+    },
+    {
+      "retired_path": "appearance/entry.png",
+      "original_blob": "29b179299a667612e887e78ed42f96abf2f3bf76",
+      "original_sha256": "757f1abd2bfc6209e392ff65974d10426042203b5663aef4771179178a66a398",
+      "original_bytes": 964231,
+      "archive": "https://github.com/hplin50643/taiwan-buildings-3d/blob/61c24ffda9b51c3fb426bb32c64a23811ed011c4/%E4%B8%AD%E5%8E%9F%E5%A4%A7%E5%AD%B8/%E4%B8%AD%E5%A3%A2%E6%A0%A1%E5%8D%80/buildings/cycu-chang-ching-yu-library-1985/appearance/entry.png",
+      "replacement": "display/entry.webp",
+      "replacement_sha256": "e8321f35ba9f7da134a409fa1f50342529c84974e617fdd4969da0bc157c0e4b",
+      "replacement_bytes": 407340,
+      "rgba_sha256": "67b7d914c65c43af324b8c1f3da6f9e0c276d96e570cd8fddfbd3661c573b8bf",
+      "resolution": [
+        900,
+        800
+      ],
+      "replayed_png_sha256": "757f1abd2bfc6209e392ff65974d10426042203b5663aef4771179178a66a398"
+    },
+    {
+      "retired_path": "appearance/garden.png",
+      "original_blob": "849c649ec7acce4c7ea3bad9ff64fb9ad7ee3de8",
+      "original_sha256": "9124375d42a6645fd4b5cc0143515a34e148b316766d0238fdd8cbb5a3d7362f",
+      "original_bytes": 876576,
+      "archive": "https://github.com/hplin50643/taiwan-buildings-3d/blob/61c24ffda9b51c3fb426bb32c64a23811ed011c4/%E4%B8%AD%E5%8E%9F%E5%A4%A7%E5%AD%B8/%E4%B8%AD%E5%A3%A2%E6%A0%A1%E5%8D%80/buildings/cycu-chang-ching-yu-library-1985/appearance/garden.png",
+      "replacement": "display/garden.webp",
+      "replacement_sha256": "d8be1bdf851b041b862fa68b4832d6ddd511c4169be578260a825e09d2bb65be",
+      "replacement_bytes": 223076,
+      "rgba_sha256": "d31305b5a4de2f7ca4c7141e3d3c1de8730367f1c10e959fee8cb38cab812f3c",
+      "resolution": [
+        900,
+        800
+      ],
+      "replayed_png_sha256": "9124375d42a6645fd4b5cc0143515a34e148b316766d0238fdd8cbb5a3d7362f"
+    },
+    {
+      "retired_path": "appearance/roof.png",
+      "original_blob": "ae55ced5c86367563f2f38ad5b61b1066b40c977",
+      "original_sha256": "afe17cdaa05ce00027915d3ab7896201764cde602af9a9c03d29d984b3050d34",
+      "original_bytes": 910127,
+      "archive": "https://github.com/hplin50643/taiwan-buildings-3d/blob/61c24ffda9b51c3fb426bb32c64a23811ed011c4/%E4%B8%AD%E5%8E%9F%E5%A4%A7%E5%AD%B8/%E4%B8%AD%E5%A3%A2%E6%A0%A1%E5%8D%80/buildings/cycu-chang-ching-yu-library-1985/appearance/roof.png",
+      "replacement": "display/roof.webp",
+      "replacement_sha256": "6593958bd91da5b782eacc0a0d3f0b23da0dcf5e46595ec460ccbf3f53892591",
+      "replacement_bytes": 302462,
+      "rgba_sha256": "d78c9702820690e80ea4af8c6849b3da6dfc9de1f9ba42bdb4588044a86237bb",
+      "resolution": [
+        900,
+        800
+      ],
+      "replayed_png_sha256": "afe17cdaa05ce00027915d3ab7896201764cde602af9a9c03d29d984b3050d34"
+    },
+    {
+      "retired_path": "appearance/homepage-three-quarter.png",
+      "original_blob": "e396226eee8c0e473a0832d7c3547aa06b794974",
+      "original_sha256": "7826aff2e129f783e6b7601d98b889fe0e0ed5e198d2e8c6f76c60385361cf0f",
+      "original_bytes": 1690493,
+      "archive": "https://github.com/hplin50643/taiwan-buildings-3d/blob/61c24ffda9b51c3fb426bb32c64a23811ed011c4/%E4%B8%AD%E5%8E%9F%E5%A4%A7%E5%AD%B8/%E4%B8%AD%E5%A3%A2%E6%A0%A1%E5%8D%80/buildings/cycu-chang-ching-yu-library-1985/appearance/homepage-three-quarter.png",
+      "replacement": "display/homepage-three-quarter.webp",
+      "replacement_sha256": "d74878b2ccc17aadc58307fc31b6d529da140b31dc97f68e49be04e05522440e",
+      "replacement_bytes": 413202,
+      "rgba_sha256": "ad89436b7179c0159df534f17de424cd2cd29e1d9bb10d9048e2b15ad2631019",
+      "resolution": [
+        1200,
+        1200
+      ],
+      "replayed_png_sha256": "7826aff2e129f783e6b7601d98b889fe0e0ed5e198d2e8c6f76c60385361cf0f"
+    }
+  ]
+}
