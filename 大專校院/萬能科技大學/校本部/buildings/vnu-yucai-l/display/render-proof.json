@@ -71,5 +71,26 @@
     612,
     615
   ],
-  "change": "display only"
+  "change": "display only",
+  "gallery": {
+    "verified_current_commit": "6287d9ec998b7d33f14aed60b1d19bd88fb3aa77",
+    "thumbnail_width": 640,
+    "thumbnail_encoding": "WebP quality 92, Lanczos, original aspect ratio",
+    "views": {
+      "front-current": {
+        "full_webp": "front-current.webp",
+        "full_webp_sha256": "10e53b975505e5cccec260d8dad7a470e2313799638437315c0a04c03cfc89cf",
+        "thumbnail_path": "../../../../../docs/display/catalog/vnu-current/vnu-yucai-l-640.webp",
+        "thumbnail_sha256": "8c7a97e6ae0f0b27f83a604f5ab2bcff11c1903e5113c4a7fd84067da577093d",
+        "independent_replay_rgba_exact": true
+      },
+      "right-current": {
+        "full_webp": "right-current.webp",
+        "full_webp_sha256": "d2cca272caddf1d8bdb629ce6248a632e9e75da4793cc8ebd06b9db7ee07f1c1",
+        "thumbnail_path": "display/right-current-640.webp",
+        "thumbnail_sha256": "1ac103f9fb325cd3260582d98a610f2fdac05bdeec7051c64071999afd3bed7e",
+        "independent_replay_rgba_exact": true
+      }
+    }
+  }
 }

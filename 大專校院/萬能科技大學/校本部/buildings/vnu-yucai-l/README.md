@@ -4,9 +4,9 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![育才樓補色版正面與右端透視](display/front-current.webp)](display/front-current.webp)<br>正面與右端透視 | [![育才樓補色版右後透視](display/right-current.webp)](display/right-current.webp)<br>右後透視 | |
+| [![育才樓補色版正面與右端透視](../../../../../docs/display/catalog/vnu-current/vnu-yucai-l-640.webp)](display/front-current.webp)<br>正面與右端透視 | [![育才樓補色版右後透視](display/right-current-640.webp)](display/right-current.webp)<br>右後透視 | |
 
-兩張都是從同一份現行 Blender 模型重繪的無損 WebP。點圖可放大；[渲染核對](display/render-proof.json)可查來源與取景。
+兩張縮圖均取自同一份現行 Blender 補色模型。點圖可開啟 1000 × 800 無損 WebP；[渲染核對](display/render-proof.json)可查來源與取景。
 
 ## 右端牆局部補色
 
@@ -22,9 +22,7 @@
 - 3MF 及 Blender 的面材可修改；沒有實測材料、正式切片或實體試印。場景 RNA 檢查排除 UV Sculpt 及執行期欄位。
 - 用原重建命令產生中性場景後，可從套件根目錄執行 `blender -b scene.blend --python source/apply_side_color.py` 重套兩面材色，不需另存公開備份。
 
-## 歷史中性角度
-
-[原正面](previews/front.png) · [原背面（未見處簡化）](previews/rear.png) · [原立面](previews/elevation.png)。
+[歷史中性角度與重建紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/6287d9ec998b7d33f14aed60b1d19bd88fb3aa77/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%90%AC%E8%83%BD%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/vnu-yucai-l/README.md#歷史中性角度)僅供技術追溯。
 
 依公開官方外觀實拍的微縮研究，非測繪級BIM，亦非2026即時完整外觀保證。
 
