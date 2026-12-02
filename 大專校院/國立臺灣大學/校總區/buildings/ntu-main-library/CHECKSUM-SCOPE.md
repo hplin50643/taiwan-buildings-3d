@@ -1,6 +1,8 @@
-# 現行展示與不可變更的交付快照
+# 現行展示與歷史交付快照
 
-本次只更新兩份等同 README 的展示連結，增加現行模型的 WebP 圖，原模型、渲染 PNG 與審核檔不動。現行下載檔案及 README 使用根目錄 `SHA256SUMS`；WebP 大圖、縮圖與重渲染證據使用 [展示校驗](display/SHA256SUMS)。來源快照調和的凍結清單保持原檔，驗證其原始 README／CHECKSUM-SCOPE 時請從 [WebP 更新前的固定提交](https://github.com/hplin50643/taiwan-buildings-3d/tree/6f305e2967d5670c894ae535fa590a3df5c40679/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-main-library) 取出同一快照的檔案，不拿目前的展示文件混驗。
+現行根目錄 `SHA256SUMS` 核對模型、README 和目前的展示檔。另可在 display 目錄用 [展示校驗](display/SHA256SUMS) 核對全尺寸 WebP、縮圖及[逐像素比對](display/WEBP-RETIREMENT.json)。原色版的十張 PNG 與重複的繁中 README 已從現行檔案移除，仍可從[整理前固定版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/4758786d839a2a30523a3cb4ccbfd14ccdca00f7/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-main-library)回查。三張不同的舊單色圖、凍結清單與各次審核檔不改。
+
+凍結校驗對應各次提交的原檔，不與現行 README 或展示檔混驗。來源快照調和的凍結清單應使用[WebP 顯示調整前的固定提交](https://github.com/hplin50643/taiwan-buildings-3d/tree/6f305e2967d5670c894ae535fa590a3df5c40679/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-main-library)。以下各節留作對應版本的說明。
 
 # 來源快照調和補充為準
 

@@ -3,7 +3,7 @@
 此批不是全臺大完成清單。五件均為公開照片的簡化外觀模型；不是等比例校園沙盤、現況測量或BIM。每件獨立以最長150 mm設計。
 
 ## 本批
-- [總圖書館](../../校總區/buildings/ntu-main-library/README.zh-TW.md)：含北側鐘塔，背面與深度簡化。
+- [總圖書館](../../校總區/buildings/ntu-main-library/README.md)：含北側鐘塔，背面與深度簡化。
 - [第一行政大樓歷史前棟](../../校總區/buildings/ntu-administration/README.zh-TW.md)：不含南側增建。
 - [文學院歷史館舍](../../校總區/buildings/ntu-liberal-arts/README.zh-TW.md)：不含研究大樓及人文館。
 - [舊總圖書館／校史館歷史前棟](../../校總區/buildings/ntu-old-main-library/README.zh-TW.md)：不含後棟與後續擴建。
