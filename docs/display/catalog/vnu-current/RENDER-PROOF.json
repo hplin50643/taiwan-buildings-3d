@@ -90,18 +90,28 @@
       "cover_size": 6228
     },
     "vnu-renai-rhb": {
-      "method": "published_replay",
+      "method": "fresh_workbench_replay",
       "native_git_sha": "a58b30a4d269e3fa677204161176d38f2a3d1f84",
-      "native_path": "萬能科技大學/校本部/buildings/vnu-renai-rhb/side-color-20261120/scene.blend",
-      "git_source": "萬能科技大學/校本部/buildings/vnu-renai-rhb/side-color-20261120/right-overview.png",
-      "rgba_sha256": "b8cabb58a0ae9e0af7921eb0eaeb964372af33c6a9ea3d020ac184a9136dd4ea",
+      "native_path": "大專校院/萬能科技大學/校本部/buildings/vnu-renai-rhb/side-color-20261120/scene.blend",
+      "git_source": "大專校院/萬能科技大學/校本部/buildings/vnu-renai-rhb/display/right-overview.webp",
+      "rgba_sha256": "f0dcab699404bd5b721608b6939bee1369a625d6f6011696b70e7562b14816e1",
       "pixels": [
-        1200,
-        900
+        1000,
+        750
       ],
       "cover_path": "docs/display/catalog/vnu-current/vnu-renai-rhb-640.webp",
-      "cover_sha256": "faa6490bb128fa11933910a82bbf2d97e6897b19ce3b17cd593f966cc566bad7",
-      "cover_size": 10540
+      "cover_sha256": "875b7b043957a3c6a2113a4f3835a27ef6e1961dd9fd1fce109e3bf7652fb0ce",
+      "cover_size": 9354,
+      "source_commit": "ca6e3ba068677c1f3a98b2c6c269230122d9e57c",
+      "native_source_commit": "588caacaa72d28eb4418fb63536076709c315a2d",
+      "render_proof_path": "大專校院/萬能科技大學/校本部/buildings/vnu-renai-rhb/display/render-proof.json",
+      "previous_cover": {
+        "source_commit": "cb4dd63996a794e3113e35996716a8253b47db86",
+        "git_source": "萬能科技大學/校本部/buildings/vnu-renai-rhb/side-color-20261120/right-overview.png",
+        "cover_sha256": "faa6490bb128fa11933910a82bbf2d97e6897b19ce3b17cd593f966cc566bad7",
+        "cover_size": 10540
+      }
     }
-  }
+  },
+  "source_commit_scope": "Default historical source for covers without an individual source_commit; an individual source_commit applies to that cover’s git_source."
 }
