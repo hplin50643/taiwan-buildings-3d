@@ -8,18 +8,23 @@
 
 TOP-RIGHT-RETURN-SOURCE-QA是固定pending來源階段快照，最終獨審另檔；qa/top-right-return-previous保存原色QA。下列原版統計94等只對歷史版本。
 
+## 現行模型預覽
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![總覽](display/preview-current-640.webp)](display/preview-current.webp)<br>總覽 | [![背側](display/rear-current-640.webp)](display/rear-current.webp)<br>背側 | [![正面](display/front-current-640.webp)](display/front-current.webp)<br>正面 |
+| [![背面](display/back-current-640.webp)](display/back-current.webp)<br>背面 | [![西側](display/west-current-640.webp)](display/west-current.webp)<br>西側 | [![東側](display/east-current-640.webp)](display/east-current.webp)<br>東側 |
+| [![頂面](display/top-current-640.webp)](display/top-current.webp)<br>頂面 | [![入口階梯](display/entry-detail-current-640.webp)](display/entry-detail-current.webp)<br>入口階梯 | [![前帶](display/facade-detail-current-640.webp)](display/facade-detail-current.webp)<br>前帶 |
+| [![頂前緣](display/roof-detail-current-640.webp)](display/roof-detail-current.webp)<br>頂前緣 |  |  |
+
+點圖可看全解析度無損 WebP。
+
 ## 原版說明與工程限制（完整歷史原文）
 
 # 臺大萬才主體｜前帶與入口階梯局部材色
 
 **磚灰混牆、窗背與未知面未完成分色。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。僅主體前帶、頂前緣與入口階局部補灰，不是整館全色完成。
 
-| 總覽 | 背側 | 正面 |
-|---|---|---|
-|![總覽](preview.png)|![背側](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂面](top.png)|![入口階梯](entry-detail.png)|![前帶](facade-detail.png)|
-|![頂前緣](roof-detail.png)|||
 
 ## 材色範圍
 同 `ntu-wancai-main` 原項目，same-item、count_delta=0。**3962原三角面及原STL／OBJ／build_model.py位元組不變**，無新切面、加構件、修形。兩份原README另存原單色歷程。
@@ -40,3 +45,5 @@ TOP-RIGHT-RETURN-SOURCE-QA是固定pending來源階段快照，最終獨審另�
 原 `build_model.py` → `colorize_model.py` → `export_appearance.py` → `validate_color.py`；Blender執行 `render_color.py` 與 `verify_color_scene.py`。
 原bytes／三角multiset、閉合正體積、3MF頂點與材號、完整隔離原build＋color重建、scene重開、十圖1200×900與圖文hash均核。整連通共面同材另核，不以程式代替人工來源審核。
 原單色previews/render/validation全保留為歷程，不當新材色QA；未刪檔。
+
+[現行校驗範圍](CHECKSUM-SCOPE.md) · [原 PNG 與凍結紀錄](https://github.com/hplin50643/taiwan-buildings-3d/tree/cff288d8f38e08f793a9d3fe0e1ba7c65da8d784/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-wancai-main)
