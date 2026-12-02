@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "base_commit": "e80cecb9fc25cac98e64240023d437d40445ff87",
   "model": {
     "path": "side-color-20261120/scene.blend",
@@ -11,7 +11,6 @@
   "captures": [
     {
       "view": "right-overview",
-      "historical_qa_png": "side-color-20261120/after-right-overview.png",
       "historical_qa_png_sha256": "5618a85e3a1a17e1bcbca4a9a89ece673ec8d0c047618e502766d5542f322967",
       "full_webp": "display/right-overview.webp",
       "full_webp_sha256": "ed09b023df31a7ffcf4ffbe38d7ded5d1a74ec35f0b28f922dd533a4ceb938cb",
@@ -25,11 +24,12 @@
       "thumbnail_size": [
         640,
         512
-      ]
+      ],
+      "historical_qa_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/ca6e3ba068677c1f3a98b2c6c269230122d9e57c/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%90%AC%E8%83%BD%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/vnu-wanqiang-ph008/side-color-20261120/after-right-overview.png",
+      "rendered_png_basename": "after-right-overview.png"
     },
     {
       "view": "right-wall-detail",
-      "historical_qa_png": "side-color-20261120/after-right-wall-detail.png",
       "historical_qa_png_sha256": "81b572f6edba042024d06648bc060ac791f52544f03f7ec76f458f5aaa856fba",
       "full_webp": "display/right-wall-detail.webp",
       "full_webp_sha256": "1b2318254b97e75efb64697598fea7aa8a77de5d37e3f72253eb8dbab8c6b529",
@@ -43,7 +43,11 @@
       "thumbnail_size": [
         640,
         512
-      ]
+      ],
+      "historical_qa_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/ca6e3ba068677c1f3a98b2c6c269230122d9e57c/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%90%AC%E8%83%BD%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/vnu-wanqiang-ph008/side-color-20261120/after-right-wall-detail.png",
+      "rendered_png_basename": "after-right-wall-detail.png"
     }
-  ]
+  ],
+  "history_commit": "ca6e3ba068677c1f3a98b2c6c269230122d9e57c",
+  "validation": "Blender 4.3.2: re-rendering the current partial-color scene and independently rebuilding from the original Blender scene both produce both full-size WebPs\u2019 exact decoded RGBA pixels. The two historical PNGs are no longer required in the current tree; original bytes remain in the linked immutable revision."
 }
