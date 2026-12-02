@@ -8,23 +8,9 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![補色後右側總覽](display/right-overview.webp)](side-color-20261120/after-right-overview.png)<br>補色後右側總覽 | [![補色後右側細節](display/right-wall-detail.webp)](side-color-20261120/after-right-wall-detail.png)<br>補色後右側細節 |  |
+| [![補色後右側總覽](../../../../../docs/display/catalog/vnu-current/vnu-management-g-640.webp)](display/right-overview.webp)<br>補色後右側總覽 | [![補色後右側細節](display/right-wall-detail-640.webp)](display/right-wall-detail.webp)<br>補色後右側細節 | |
 
-## 補色前後對照
-
-| 補色前 | 補色後 |
-| :---: | :---: |
-| [補色前右側總覽](side-color-20261120/before-right-overview.png) | [補色後右側總覽](side-color-20261120/after-right-overview.png) |
-| 同角度原中性版，含完整底座。 | 同角度右側補色版，正面、屋頂、底座未改。 |
-| [補色前右側細節](side-color-20261120/before-right-wall-detail.png) | [補色後右側細節](side-color-20261120/after-right-wall-detail.png) |
-| 局部裁切，顯示原四列凹槽。 | 僅原牆面砂米色；四列凹槽內面及凸出橫檻保持中性。 |
-
-### 原代表圖（保留中性版本）
-
-| 正面 | 背面 | 立面 |
-| :---: | :---: | :---: |
-| [原正面](previews/front.png) | [原背面](previews/rear.png) | [原立面](previews/elevation.png) |
-| 原正面角度 | 未見處保留原簡化 | 原立面角度 |
+兩張都來自上方的現行 Blender 補色模型。點圖可開啟 1000 × 800 無損 WebP。[展示圖核對](display/render-proof.json)記錄渲染來源與像素校驗；[歷史補色對照與中性代表圖](https://github.com/hplin50643/taiwan-buildings-3d/blob/3ccd9dbf48c89145910b6a5a36721f7067f710cf/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%90%AC%E8%83%BD%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/vnu-management-g/README.md#補色前後對照)僅供技術追溯。
 
 ## 本次上色範圍與限制
 
