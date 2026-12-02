@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "base_commit": "3ccd9dbf48c89145910b6a5a36721f7067f710cf",
+  "model": {
+    "path": "side-color-20261120/scene.blend",
+    "sha256": "1457a8b5bca7c80a2644c68a817c0cb58580fa929f3fd7c3fb700f4cf643bfb8",
+    "original_faces": 1714,
+    "current_wall_color_faces": 90,
+    "neutral_faces": 1624
+  },
+  "captures": [
+    {
+      "view": "right-overview",
+      "historical_qa_png": "side-color-20261120/after-right-overview.png",
+      "historical_qa_png_sha256": "f38110a7b3618ae0429d09ea7b5de374d72ef488d9931bb44e9d0f0b0347187b",
+      "full_webp": "display/right-overview.webp",
+      "full_webp_sha256": "4e50982281d439158b536f3f1ad2bb0fe516b856aec17a771444a7789c1e9651",
+      "image_size": [
+        1000,
+        800
+      ],
+      "rgba_sha256": "8a85d3c2d7ffd5f6e88a4482b5982d9888c12b363f47a869a973da7e17c9524a",
+      "thumbnail": "docs/display/catalog/vnu-current/vnu-management-g-640.webp",
+      "thumbnail_sha256": "2a56c7b0764807c88cc66806124203fb966eed4753b6098c9475ae25bc6b6a05",
+      "thumbnail_size": [
+        640,
+        512
+      ]
+    },
+    {
+      "view": "right-wall-detail",
+      "historical_qa_png": "side-color-20261120/after-right-wall-detail.png",
+      "historical_qa_png_sha256": "446db1eb3faf03d29d5c2409e480beed115febc2059cc6c9c8cbd790805803db",
+      "full_webp": "display/right-wall-detail.webp",
+      "full_webp_sha256": "215536bf1b3b1685b910a68fe290c0566196ab95f1dbffaa832bcaf282f7f22a",
+      "image_size": [
+        1000,
+        800
+      ],
+      "rgba_sha256": "b12b4978da05ebf8eb34755c46863303ef510b2b0d0d23c07397c065a2b9f9bb",
+      "thumbnail": "display/right-wall-detail-640.webp",
+      "thumbnail_sha256": "76d998a863b1cc0cc162cbe3ed7e9ab9642657ff53d621e3d9b8d1ea6414607c",
+      "thumbnail_size": [
+        640,
+        512
+      ]
+    }
+  ]
+}
