@@ -4,14 +4,17 @@
 
 **原模型幾何完全不變：150×92×63 mm、3264 三角面，原 STL 位元組保留。** 本次僅將鐘亭正面一個無法精確對位真材界的完整 8 三角域撤回未知中性、更新 3MF 與重渲染，**不是更精密的建築重建，不增加模型套數**。後部／長側與大平屋面原本資料不足，保持中性未核，不冒稱實景全方位配色。
 
-圖像由現行彩色模型重新渲染核對。點圖開啟原尺寸 WebP；原 PNG 與舊單色預覽僅作校驗或歷史追溯。
+十個視角由現行彩色模型獨立重繪，與現行無損 WebP 逐像素相同。點圖開啟原尺寸；[展示校驗](display/SHA256SUMS) · [逐像素比對](display/WEBP-RETIREMENT.json) · [歷史檔案與校驗範圍](CHECKSUM-SCOPE.md)。
 
-| 整體 | 反向／未核後部 | 正向 |
-|---|---|---|
-| [![彩色整體](display/preview-640.webp)](display/preview.webp) | [![反向](display/rear-640.webp)](display/rear.webp) | [![正向](display/front-640.webp)](display/front.webp) |
+| [![彩色整體](display/preview-640.webp)](display/preview.webp) | [![反向／未核後部](display/rear-640.webp)](display/rear.webp) | [![正向](display/front-640.webp)](display/front.webp) |
+| :---: | :---: | :---: |
+| 彩色整體 | 反向／未核後部 | 正向 |
 | [![後部](display/back-640.webp)](display/back.webp) | [![西側](display/west-640.webp)](display/west.webp) | [![東側](display/east-640.webp)](display/east.webp) |
+| 後部 | 西側 | 東側 |
 | [![屋頂](display/top-640.webp)](display/top.webp) | [![入口](display/entry-detail-640.webp)](display/entry-detail.webp) | [![鐘塔](display/tower-detail-640.webp)](display/tower-detail.webp) |
+| 屋頂 | 入口 | 鐘塔 |
 | [![屋面](display/roof-detail-640.webp)](display/roof-detail.webp) |  |  |
+| 屋面 |  |  |
 
 ## 彩色檔案與列印差別
 
@@ -26,7 +29,7 @@
 
 先 `python build_model.py` 重建原幾何，再 `python colorize_model.py`、`python export_appearance.py`；`blender -b -P render_color.py` 產生十視圖及場景；`python validate_color.py`、`blender -b -P verify_color_scene.py` 執行格式／重建／重開查核。幾何重建及材質重建均保留隔離測試，不自動刪檔。
 
-`COLOR-FORMAT-GEOMETRY-QA.json`、`SCENE-QA.json`、獨立來源／視覺檢查記錄為本次證據。原 `previews/` 單色圖與舊 `validation.json` 是既有版本歷程，不是本次彩材／四色列印驗證；原檔保存，不移除。舊 `render_preview.py` 會重建單色外觀，日後請使用 `render_color.py`，勿誤覆彩色場景。
+`COLOR-FORMAT-GEOMETRY-QA.json`、`SCENE-QA.json`、獨立來源／視覺檢查記錄為本次證據。原 `previews/` 單色圖與舊 `validation.json` 是既有版本歷程，不是本次彩材／四色列印驗證；原檔保存，不移除。舊 `render_preview.py` 會重建單色外觀，日後請在隔離輸出目錄使用 `render_color.py`，勿誤覆彩色場景。重建時產出的 PNG 不必放回現行展示目錄。
 
 ## 色彩來源與權利
 
