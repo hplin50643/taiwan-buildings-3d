@@ -2,11 +2,13 @@
 
 沿用原 **7,906 三角面／3,869 頂點**，不改原 STL 位元、座標、面序或幾何；這是既有模型外觀改版，不增加模型包數。
 
-| [![正面](../../../../../../docs/display/catalog/cycu-huai-en-hall-2021/front.webp)](../../../../../../docs/display/catalog/cycu-huai-en-hall-2021/front.webp) | [![背面](../../../../../../docs/display/catalog/cycu-huai-en-hall-2021/rear.webp)](../../../../../../docs/display/catalog/cycu-huai-en-hall-2021/rear.webp) | [![正立面](../../../../../../docs/display/catalog/cycu-huai-en-hall-2021/elevation.webp)](../../../../../../docs/display/catalog/cycu-huai-en-hall-2021/elevation.webp) |
+| | | |
 | :---: | :---: | :---: |
-| 正面 | 背面，牆面為中性模型代理 | 正立面 |
-| [![頂視](../../../../../../docs/display/catalog/cycu-huai-en-hall-2021/top.webp)](../../../../../../docs/display/catalog/cycu-huai-en-hall-2021/top.webp) |  |  |
+| [![正面](../../../../../../docs/display/catalog/cycu-huai-en-hall-2021/front-640.webp)](../../../../../../docs/display/catalog/cycu-huai-en-hall-2021/front.webp) | [![背面（牆面為中性代理）](../../../../../../docs/display/catalog/cycu-huai-en-hall-2021/rear-640.webp)](../../../../../../docs/display/catalog/cycu-huai-en-hall-2021/rear.webp) | [![正立面](../../../../../../docs/display/catalog/cycu-huai-en-hall-2021/elevation-640.webp)](../../../../../../docs/display/catalog/cycu-huai-en-hall-2021/elevation.webp) |
+| 正面 | 背面（牆面為中性代理） | 正立面 |
+| [![頂視](../../../../../../docs/display/catalog/cycu-huai-en-hall-2021/top-640.webp)](../../../../../../docs/display/catalog/cycu-huai-en-hall-2021/top.webp) |  |  |
 | 頂視 |  |  |
+
 
 [表面色 3MF](cycuhuaien-appearance.3mf) · [可編輯 Blender](scene.blend) · [材質色表](palette.json) · [逐面指派與依據](face-materials.json) · [原 STL](../model.stl)
 
@@ -35,7 +37,7 @@
 
 [交換／拓撲 QA](qa/exchange-validation.json)核對原座標與面序、全部面材質、單連通、有向水密邊、頂點 link 單環、正體積與零退化／重複面；lib3mf 嚴格讀取零警告，實際編輯單材質再存讀，其他材質及面指派不變。SDK 六位小數量化誤差另列。
 
-[Blender 存讀與編輯](qa/scene-validation.json) · [渲染記錄](qa/render-manifest.json) · [獨立重建](qa/rebuild-validation.json)
+[Blender 存讀與編輯](qa/scene-validation.json) · [原 PNG 渲染清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/a7e046a383bc3db1b246a01bbbcf08de787fa280/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E5%8E%9F%E5%A4%A7%E5%AD%B8/%E4%B8%AD%E5%A3%A2%E6%A0%A1%E5%8D%80/buildings/cycu-huai-en-hall-2021/appearance/qa/render-manifest.json) · [四張 PNG 替換驗證](qa/webp-retirement.json) · [獨立重建](qa/rebuild-validation.json)
 
 ## 製造限制照舊
 

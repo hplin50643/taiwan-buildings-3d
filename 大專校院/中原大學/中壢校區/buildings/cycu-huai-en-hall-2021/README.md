@@ -3,14 +3,18 @@
 ## 模型預覽
 
 
-| [![正面](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/front.webp)](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/front.webp) | [![背面](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/rear.webp)](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/rear.webp) |
-| :---: | :---: |
-| 正面 | 背面，牆面為中性模型代理 |
+| | | |
+| :---: | :---: | :---: |
+| [![正面](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/front-640.webp)](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/front.webp) | [![背面（牆面為中性代理）](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/rear-640.webp)](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/rear.webp) | [![正立面](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/elevation-640.webp)](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/elevation.webp) |
+| 正面 | 背面（牆面為中性代理） | 正立面 |
+| [![頂視](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/top-640.webp)](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/top.webp) |  |  |
+| 頂視 |  |  |
+
 
 ## 2 材質外觀版（2026-10-21）
 
 
-[來源界線與四視角](appearance/README.md) · [表面色 3MF](appearance/cycuhuaien-appearance.3mf) · [可編輯場景](appearance/scene.blend)
+[配色來源與重建方式](appearance/README.md) · [表面色 3MF](appearance/cycuhuaien-appearance.3mf) · [可編輯場景](appearance/scene.blend)
 
 僅8個原主屋坡與扁脊面採2021文章空照支持的暗灰屋面代理，遮樹端部明示同系統有界延伸；所有牆窗、低屋面、門廊及簷邊中性。維持原約2021歷史模型，不增2024光電、不宣稱2026現況。 原 STL 與歷史 QA 不變；這是外觀改善，不是新增幾何。原單色正面（歷史檔案留存，不作本頁預覽）／原單色背面（歷史檔案留存，不作本頁預覽）
 
