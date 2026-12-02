@@ -8,9 +8,9 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![萬強館右側總覽](display/right-overview.webp)](side-color-20261120/after-right-overview.png)<br>右側總覽，含完整底座 | [![萬強館右端柱細節](display/right-wall-detail.webp)](side-color-20261120/after-right-wall-detail.png)<br>右端柱細節，遠端柱維持原色 | |
+| [![萬強館右側總覽](../../../../../docs/display/catalog/vnu-current/vnu-wanqiang-ph008-640.webp)](display/right-overview.webp)<br>右側總覽，含完整底座 | [![萬強館右端柱細節](display/right-wall-detail-640.webp)](display/right-wall-detail.webp)<br>右端柱細節，遠端柱維持原色 | |
 
-兩張 WebP 均由上方連結的最新版 Blender 場景顯示，與原補色後驗證圖的像素完全相同。[展示圖 SHA256](display/SHA256SUMS) 可核對 WebP。原中性代表圖與補色前後 PNG 僅作歷史／視覺驗證，不在此處重複展示。
+兩張預覽均由上方連結的現行 Blender 補色場景重繪。點圖可開啟 1000 × 800 無損 WebP，其像素與原補色後驗證圖完全相同。[渲染核對](display/render-proof.json)記錄來源與校驗。[展示圖 SHA256](display/SHA256SUMS) 可核對 WebP。原中性代表圖與補色前後 PNG 僅作歷史／視覺驗證，不在此處重複展示。
 
 ## 本次上色範圍與限制
 
