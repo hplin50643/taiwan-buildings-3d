@@ -34,4 +34,8 @@
 
 舊完整 target（含 appearance）依固定 commit/tree/blob 與逐檔 SHA 私有保留，可 remote recovery。原包 root `SHA256SUMS` 的 README 行是既有 stale 值，不能稱原 checksum 全閉合；原件不改，本次新包 checksum 另行完全閉合。這不是再次單色上色，也不增加模型套數。
 
-`SHA256SUMS` 包含交付來源、程式、真網格、預覽和 QA；ZIP 逐 member actual bytes、CRC、檔案集合都要驗證，並從 ZIP 解包執行重建閉環。原圖/原圖紙不入包。最終獨審、hash 與 ZIP 未封定前不稱 LOCAL READY，未 main stage / commit / push。
+`SHA256SUMS` 包含交付來源、程式、真網格、預覽和 QA；ZIP 逐 member actual bytes、CRC、檔案集合都要驗證，並從 ZIP 解包執行重建閉環。原圖/原圖紙不入包。上述為當時封包與審核要求，不是現行 GitHub 發布狀態。
+
+## 現行展示校驗與歷史快照
+
+上述 PNG 位元比較與 frozen-core 是當時快照，不是現行路徑清單；原檔見[固定歷史版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/a2045c15d495d1610e5e8b2f81ab2b60b4e6ad3b/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E5%A4%A7%E5%AD%B8/%E4%B8%89%E5%B3%BD%E6%A0%A1%E5%8D%80/buildings/ntpu-library-main-block-segment/previews)。現行 `rebuild.py` 保持四核心檔逐位元比較，五視角改比對[無損 WebP](display/README.md)的 1200 × 1200 RGBA；`verify_render.py` 重開原場景核對同一正面。請勿覆寫歷史報告。

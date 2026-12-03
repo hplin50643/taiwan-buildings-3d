@@ -5,7 +5,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面斜視<br>[![最新版正面](display/front-current-640.webp)](display/front-current.webp) | 背面斜視<br>[![最新版背面](display/rear-current-640.webp)](display/rear-current.webp) | [四個視角與現版下載](display/README.md) |
+| [![正面斜視](display/front-current-640.webp)](display/front-current.webp)<br>正面斜視 | [![背面斜視](display/rear-current-640.webp)](display/rear-current.webp)<br>背面斜視 | [![正立面](display/elevation-current-640.webp)](display/elevation-current.webp)<br>正立面 |
+| [![頂視](display/top-current-640.webp)](display/top-current.webp)<br>頂視 |  |  |
 
 ## 東端外階補色（2026-11-20）
 
@@ -13,12 +14,7 @@
 
 [本次 Blender](side-color-20261120/scene.blend) · [本次三材 3MF](side-color-20261120/model-colored.3mf) · [逐面範圍與來源](side-color-20261120/domain.json)
 
-| 補色前 | 補色後 |
-| :---: | :---: |
-| [補色前端部總覽（比對存檔）](side-color-20261120/before-end-overview.png) | [補色後端部總覽（比對存檔）](side-color-20261120/after-end-overview.png) |
-| 同角度，保留原色與完整底座。 | 只變更外階豎踢面。 |
-| [補色前豎踢面（比對存檔）](side-color-20261120/before-stair-riser-detail.png) | [補色後豎踢面（比對存檔）](side-color-20261120/after-stair-riser-detail.png) |
-| 局部裁切，同樣平光便於比較。 | 淡灰只覆豎踢面，水平踏面、中央凸條及鄰面維持中性。 |
+補色前後原圖僅供[歷史驗證](side-color-20261120/reproduction-QA.json)，不列入現行展示。
 
 [設計單位完工實照](https://www.fieldscapedesign.com/副本-高峰國小幼稚園)的日照斜視及樓梯近軸俯視可辨端部連續淡灰踢面；[校方完工紀錄](https://new.ntpu.edu.tw/news/62bd4b68836cf05bcfa9be83/心湖會館新建工程)的暖色斜照只用於定位。模型的 12 道階梯屬前版幾何近似，並非現場分段、植栽洞與窄樓梯的一一對應。兩處被凸條扣去的原區塊未補；踏面、植栽、欄件、側牆與舊版未分界的混合材域不延伸。色值未校準，不宣稱窗牆已完成、原施工色票或 2026 現況。照片不隨包。
 
