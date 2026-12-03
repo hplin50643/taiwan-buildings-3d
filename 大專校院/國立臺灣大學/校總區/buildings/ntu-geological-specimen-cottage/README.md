@@ -2,21 +2,24 @@
 
 ## 模型預覽
 
-
-| 新版模型預覽 | 新版模型預覽 | 新版模型預覽 |
+| 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![正面](appearance/previews/front.png) | ![背面](appearance/previews/rear.png) | ![正立面](appearance/previews/elevation.png) |
-| ![頂視](appearance/previews/top.png) |  |  |
+| [![正面斜視](display/front-current-640.webp)](display/front-current.webp)<br>正面斜視 | [![背面斜視](display/rear-current-640.webp)](display/rear-current.webp)<br>背面斜視 | [![正立面](display/elevation-current-640.webp)](display/elevation-current.webp)<br>正立面 |
+| [![頂視](display/top-current-640.webp)](display/top-current.webp)<br>頂視 |  |  |
 
 [返回校區圖鑑](../../README.md) · [返回臺大總圖鑑](../../../README.md)
 
-## 實際 STL 正面與背面
+## 模型下載與配色
 
+[外觀來源與限制](appearance/README.md) · [表面色 3MF](appearance/ntucottage-appearance.3mf) · [現版彩色 Blender](appearance/scene.blend)
 
-[下載 STL](model.stl) · [Blender 場景](scene.blend) · [參數化來源](build_model.py) · [驗證結果](validation.json)
+現版僅將雙直窗端的五邊窗兩個原斜內返共 4 個既有三角面納入淺抹面近似；其他窗內返、另一端和深簷底未擴色；未重新測繪、補色或更動幾何。本模型為公開外觀近似，沒有重建室內，也未實體試印。
+
+依臺大2010與2014歷史照片限定乳白實牆、黃褐石腳、灰石窗眉、灰綠門廊窗梃與離散玻璃；深灰瓦屋面同系統延伸另一坡，未知反側牆中性。
+
+[下載 STL](model.stl) · [原單色 Blender](scene.blend) · [參數化來源](build_model.py) · [驗證結果](validation.json)
 
 本件新增closed/valid與薄篩結果見本資料夾valid-sections.json、thin-feature-check.json。
-
 
 官方索引位置參照 S22周邊，獨立小屋（沒有單獨代碼）。公開外觀近似模型，非測繪或BIM。
 
@@ -61,3 +64,4 @@
 - python thin_canonical_v2.py：每1mm的閉合有效截面作0.8mm參考opening，結果thin-feature-check.json。不是最小壁厚量測、真正切片或試印；尖端和曲線邊緣也會有損失。
 - 本件54個薄篩截面，最大面積損失0.4107%，超過1%指標層0個。不能由此保證所有細節可印。
 
+[現版模型檔案校驗](PUBLIC-MODEL-SHA256SUMS) · [展示校驗](display/SHA256SUMS)。

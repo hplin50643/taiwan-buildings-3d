@@ -1,11 +1,13 @@
 # 臺大第一學生活動中心歷史前棟：八材質外觀版
 
-沿用原 **4,724 三角面／2,074 頂點**，不改原 STL 位元、座標、面序或幾何；這是既有模型外觀改版，不增加模型包數。
+## 模型預覽
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>![正面](previews/front.png) | 背面保持中性<br>![背面](previews/rear.png) | ![正立面](previews/elevation.png) |
-| ![頂視](previews/top.png) |  |  |
+| [![正面斜視](../display/front-current-640.webp)](../display/front-current.webp)<br>正面斜視 | [![背面斜視](../display/rear-current-640.webp)](../display/rear-current.webp)<br>背面斜視 | [![正立面](../display/elevation-current-640.webp)](../display/elevation-current.webp)<br>正立面 |
+| [![頂視](../display/top-current-640.webp)](../display/top-current.webp)<br>頂視 |  |  |
+
+沿用原 **4,724 三角面／2,074 頂點**，不改原 STL 位元、座標、面序或幾何；這是既有模型外觀改版，不增加模型包數。
 
 [表面色 3MF](ntufirst-appearance.3mf) · [可編輯 Blender](scene.blend) · [材質色表](palette.json) · [逐面指派與依據](face-materials.json) · [原 STL](../model.stl)
 
@@ -19,7 +21,7 @@
 - 窗間實牆混合白磚／灰石帶而未分界，保留中性；原凸水平帶僅灰混凝土代理，不宣稱完整白磚帶還原。未知側後與主屋頂中性，不加後棟或設備。
 - 全部使用完整原面；原 STL、面序、腳本、場景與歷史 QA 不變。不是新增幾何，也沒有實體列印成功宣稱。
 
-[原幾何與歷史來源限制](../README.zh-TW.md)
+[原幾何與歷史來源限制](../README.md)
 
 ## 重建與核驗
 
@@ -41,3 +43,5 @@
 尺寸仍為 150 × 84 × 38.5 mm；原 STL、建模程式、場景及歷史 QA 保留。原層檢與薄特徵檢查本次未重跑，不能由材質 QA 代替。
 
 3MF 是同一網格的表面色，不是各材質各自封閉的分色實體、切片專案、噴頭映射或 G-code。切片 GUI、多材料路徑與實體列印未測；柱頭、屋簷、窗框及薄邊仍須評估材料、支撐及拆除風險，沒有保證可印或免支撐。
+
+大圖為與現版模型重繪核對的無損 WebP，點縮圖可看原尺寸。原 PNG 見[固定歷史版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/3eec1d7b283380d2f97a07726aa4393fd2f7f3fd/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-first-student-center/appearance/previews)，不作現版校驗。 [展示校驗](../display/SHA256SUMS)。
