@@ -4,12 +4,12 @@
 
 **同項目 count_delta = 0；原1394三角形、STL及建模程式不變。** 僅入口長面依照片分色，未證短端、外側、背面及屋頂保持中性；不包含相鄰A040管院或A038會計棟，不稱全館精確現況復原。
 
-| 整體 | 後斜 | 正面 |
-|---|---|---|
-| ![整體](preview.png) | ![後斜](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西面](west.png) | ![東面](east.png) |
-| ![頂面](top.png) | ![入口](entry-detail.png) | ![長面](facade-detail.png) |
-| ![屋面](roof-detail.png) | | |
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![整體斜視](display/preview-640.webp)](display/preview.webp)<br>整體斜視 | [![背面斜視](display/rear-640.webp)](display/rear.webp)<br>背面斜視 | [![正面](display/front-640.webp)](display/front.webp)<br>正面 |
+| [![背面](display/back-640.webp)](display/back.webp)<br>背面 | [![西面](display/west-640.webp)](display/west.webp)<br>西面 | [![東面](display/east-640.webp)](east.png)<br>東面 |
+| [![頂面](display/top-640.webp)](display/top.webp)<br>頂面 | [![入口細節](display/entry-detail-640.webp)](entry-detail.png)<br>入口細節 | [![外牆細節](display/facade-detail-640.webp)](facade-detail.png)<br>外牆細節 |
+| [![屋面細節](display/roof-detail-640.webp)](roof-detail.png)<br>屋面細節 |  |  |
 
 ## 材色範圍
 
@@ -39,3 +39,5 @@ blender -b --python-exit-code 1 -P verify_color_scene.py
 ## 來源與權利
 
 實看成大素材網 [3316](https://material.ncku.edu.tw/picture.php?/3316)、[3318](https://material.ncku.edu.tw/picture.php?/3318)。署名**成大素材網、外國語文學系－蔡美慧**，保留非商業利用與署名條件。原照／頁面僅私人參考，不隨模型公開、不作貼圖；專案授權不重新授權來源或保證第三方設計商用權利。公開只有來源連結與獨立概化材色。
+
+[展示圖與校驗](display/README.md)。點選縮圖可查看同視角原尺寸影像。

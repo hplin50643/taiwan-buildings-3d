@@ -41,6 +41,8 @@
 
 可加 `-- --skip-render` 只重建外觀模型。原scene只讀不覆寫。七張900×800實際網格渲染：正斜、背向、正立面、來源近似角度、左、右、上；相機名稱不等於地理方位。Cycles CPU，96samples，seed0，單執行緒，denoise=False；無文字物件、stamp或PNG文字metadata。兩張原版對照使用相同幾何、相機、燈光與材料，僅還原全部原面材料指標。
 
-本輪原新BLEND逐頂點、逐面連接與順序、transform、尺寸、原彩面與材料值核對；3MF逐點坐標、每面連接、p1/p2/p3、單位、build及palette核對BLEND與原件。乾淨目錄重建3MF與materials JSON逐byte一致，BLEND語義一致。檢查見[appearance-review-v2](appearance-review-v2/)與appearance-freeze.json；原appearance-review維持歷史，不作新版素材綁定。
+本輪原新BLEND逐頂點、逐面連接與順序、transform、尺寸、原彩面與材料值核對；3MF逐點坐標、每面連接、p1/p2/p3、單位、build及palette核對BLEND與原件。乾淨目錄重建3MF與materials JSON逐byte一致，BLEND語義一致。檢查見[appearance-review-v2](appearance-review-v2/)與[原始封存清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/4c31fbf058c6820dec3390fd4cf019ebada96183/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/architecture-technology-building/appearance-freeze.json)；原appearance-review維持歷史，不作新版素材綁定。
 
 原0.01089% opening loss、132薄篩層與660截面是歷史數位QA，本輪未重跑列印檢查、切片路徑或實體試印。深拱口、高廊上緣、側凸廊底及窗凹仍需支撐與拆除評估，不保證全域最小壁厚、免支撐、任意縮放或多色機器耗材映射。
+
+[現行 WebP 展示圖與校驗](display/README.md)。

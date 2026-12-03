@@ -2,22 +2,19 @@
 
 ## 模型預覽
 
-| 新彩色正斜視 | 新彩色來源角度 | 新彩色立面 |
+| 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![正斜視](appearance/front.png) | ![來源角度](appearance/source-angle.png) | ![立面](appearance/elevation.png) |
-| 新彩色背向 | 新彩色上視 | 彩色下載 |
-| ![背向](appearance/rear.png) | ![上視](appearance/top.png) | [彩色3MF](appearance.3mf) · [Blender](appearance.blend) |
-
+| [![正面斜視](display/front-640.webp)](display/front.webp)<br>正面斜視 | [![來源角度](display/source-angle-640.webp)](display/source-angle.webp)<br>來源角度 | [![正立面](display/elevation-640.webp)](display/elevation.webp)<br>正立面 |
+| [![背面斜視](display/rear-640.webp)](display/rear.webp)<br>背面斜視 | [![頂面](display/top-640.webp)](display/top.webp)<br>頂面 | [![左側](display/left-640.webp)](display/left.webp)<br>左側 |
+| [![右側](display/right-640.webp)](display/right.webp)<br>右側 |  |  |
 
 第十三批；光復校區。校方GIS A005，財產校碼R1A-37-0。尺寸約 150 × 145 × 132 mm，含底座最長邊150 mm，各件獨立比例。
 
-
-### 側背同構件補色（原三張預覽保留）
+### 側背同構件補色
 
 本輪重新親看校方3402照片，3404請求回HTTP503，未重試；不把舊版兩張或歷史十張照片紀錄當作本輪全部實讀。沿原完整構件邊界補737個原中性三角面：主體相反長側、背牆、中央高段側背及其窗凹回折延續紅磚，真窗背沿用暗灰綠不透明混合代理；前廊回折、弧廊端面與底面延續灰石材料族。這是明示的同棟材料延續推估，不是逐面實景或實物色票證明。前下矩形／拱廊凹背仍是深廊、磚、窗混合陰影代理，不是整條玻璃。水平屋頂及人工底座維持中性，細帶無原面界則省略。
 
-
-[來源、物件名稱沿用與材料限制](APPEARANCE.md)、[左側](appearance/left.png)、[右側](appearance/right.png)、[同相機原新對照](appearance-review-v2/comparison.png)。對照上排正斜、下排背向，左原版、右補色版；圖內無字。見[本輪補色檢查](appearance-review-v2/)。原幾何／STL／scene與QA不改，0.01089% opening loss、132層薄篩及660截面為原數位記錄，非本輪重測或實體試印。原包無OBJ，不增列不存在的下載。
+[來源、物件名稱沿用與材料限制](APPEARANCE.md)、[左側](display/left.webp)、[右側](display/right.webp)、[歷史同相機原新對照](https://github.com/hplin50643/taiwan-buildings-3d/blob/4c31fbf058c6820dec3390fd4cf019ebada96183/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/architecture-technology-building/appearance-review-v2/comparison.png)。對照上排正斜、下排背向，左原版、右補色版；圖內無字。見[本輪補色檢查](appearance-review-v2/)。原幾何／STL／scene與QA不改，0.01089% opening loss、132層薄篩及660截面為原數位記錄，非本輪重測或實體試印。原包無OBJ，不增列不存在的下載。
 
 ## 棟別範圍與近似
 
@@ -47,12 +44,13 @@
 ## 檔案與重驗
 
 - [STL](model.stl)、[可編輯 Blender](scene.blend)、[結構化來源與照片直接網址](sources.json)
-- [正面彩圖](appearance/front.png)、[背面彩圖](appearance/rear.png)、[立面](appearance/elevation.png)，由原幾何等價的實際網格以Cycles CPU渲染
+- [正面彩圖](display/front.webp)、[背面彩圖](display/rear.webp)、[立面](display/elevation.webp)，由原幾何等價的實際網格以Cycles CPU渲染
 - 安裝 `requirements.txt` 後執行 `python build_model.py` 重建 STL
 - `blender -b -t 2 -P render_preview.py` 重建 Blender 與預覽
 - `python validate_model.py` 檢查原始法線、封閉性、邊/頂點流形、單一連通表面、無額外內部空腔殼、正體積、乾淨重建雜湊與 Blender 幾何一致性；見 [validation.json](validation.json)
 - `python validate_sections.py` 使用固定共同邊方向插值，檢查每0.2 mm水平截面輪廓閉合；見 [cross_sections.json](cross_sections.json)
 - `python check_thin.py` 每1 mm取樣，先確認閉合/有效輪廓，再做0.8 mm形態開運算；見 [thin-feature-check.json](thin-feature-check.json)
 
-
 任一原始驗證false、程式非零退出碼或資產雜湊不一致都不可封版。沒有窮盡自交檢測，也不以報告代替實體列印。原始參考照片和地圖不隨公開包散布。
+
+[展示圖與校驗](display/README.md)。點選縮圖可查看同視角原尺寸影像。

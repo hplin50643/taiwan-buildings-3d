@@ -1,0 +1,169 @@
+{
+  "parent": "4c31fbf058c6820dec3390fd4cf019ebada96183",
+  "blender": "4.3.2",
+  "checks": {
+    "model_stl_sha256": "f6004e401ff97f15de80317bfe49ac9b9c281e448b399ce52c49113c2ef91bb3",
+    "scene_sha256": "79e81dffa54c68bf6450930d46701ca181717e4c76d7e520973f9b4f8228ea53",
+    "appearance_3mf_sha256": "ce9808f02903b9cdd2beef91a37988740f43aa497e39c9be4abda3a6f9d71e59",
+    "rebuild_input_blend_sha256": "b5dc7acce16036c85192909d947e2f4605b5f0a108486411b3436348ab6e034d",
+    "stl_triangles": 3432,
+    "render_script_sha256": "cf68d0b551c834ad97c1298ddc6bfc724cfe3244211558826d1a4489a1bfac45"
+  },
+  "source_evidence": "appearance-review-v2/camera-render-records.json",
+  "images": [
+    {
+      "view": "front",
+      "label": "正面斜視",
+      "original_path": "appearance/front.png",
+      "png_sha256": "45ac1a740df132695877d1380b9ff7e22973e54baa05b3e65d319fcafe570f64",
+      "rgba_sha256": "35592ea7b596edf0114aa122a4109f4454a96dcc9a4cb7f98758dbfb6ad818cf",
+      "dimensions": [
+        900,
+        800
+      ],
+      "thumb_dimensions": [
+        640,
+        569
+      ],
+      "thumb_path": "display/front-640.webp",
+      "thumb_sha256": "0d32a083c814cd8a9edfd7a5ad334d4bc2a397a478ca7542a5cff214e9ed4622",
+      "original_bytes": 918638,
+      "thumb_bytes": 19388,
+      "full_bytes": 329184,
+      "full_path": "display/front.webp",
+      "full_sha256": "07f07375c3c9b9fa52365d6dc203f43bccd6debefae788c53347c6c6f8704040"
+    },
+    {
+      "view": "source-angle",
+      "label": "來源角度",
+      "original_path": "appearance/source-angle.png",
+      "png_sha256": "59b87b2ff7c43f558a51531e676ba8713e3c4d0ede1d5ed6ab0a17788e1cbb57",
+      "rgba_sha256": "2bbc901a9d2ac098a6bed559d6ab06c58e25268c751e301b6aac49ed6be5f4e6",
+      "dimensions": [
+        900,
+        800
+      ],
+      "thumb_dimensions": [
+        640,
+        569
+      ],
+      "thumb_path": "display/source-angle-640.webp",
+      "thumb_sha256": "90ab043e90fe314495e095efae9df3d07d642bcb23abe5368083ba1c56493545",
+      "original_bytes": 917583,
+      "thumb_bytes": 19398,
+      "full_bytes": 328948,
+      "full_path": "display/source-angle.webp",
+      "full_sha256": "95f0bb0fc7e1ad34f6386a9717bbc7e07c83b756918083880d70547a77335b5b"
+    },
+    {
+      "view": "elevation",
+      "label": "正立面",
+      "original_path": "appearance/elevation.png",
+      "png_sha256": "6152be826f6025a0cddbcb98b87135a345b20101973ceb9e9b7891c626c4aafb",
+      "rgba_sha256": "9982cb378004850f6129ba10f6b1b521168bbbc7b7a9106f8ac173c03a0825eb",
+      "dimensions": [
+        900,
+        800
+      ],
+      "thumb_dimensions": [
+        640,
+        569
+      ],
+      "thumb_path": "display/elevation-640.webp",
+      "thumb_sha256": "36502fac53f350c1367b8cf2a3d6efa61e24ede5a7608721597150817377ecb7",
+      "original_bytes": 888474,
+      "thumb_bytes": 14958,
+      "full_bytes": 366964,
+      "full_path": "display/elevation.webp",
+      "full_sha256": "b839c3a9741b9269d0abf6bfe1a45586fbc7fc8750fa640669026ea9bd37a386"
+    },
+    {
+      "view": "rear",
+      "label": "背面斜視",
+      "original_path": "appearance/rear.png",
+      "png_sha256": "40f59a9e5325dce45309fdbd5eaddfa9e471deb7d0c4ac0c981fc71717e285ab",
+      "rgba_sha256": "07c0e8331b9894599a0991a079c777725a01b02b199e009a778bea5e0959b21c",
+      "dimensions": [
+        900,
+        800
+      ],
+      "thumb_dimensions": [
+        640,
+        569
+      ],
+      "thumb_path": "display/rear-640.webp",
+      "thumb_sha256": "62cc3eda6fdf469004db77884857de99509e998296cd56b6935f41f5cb9b1e8b",
+      "original_bytes": 873169,
+      "thumb_bytes": 11096,
+      "full_bytes": 276866,
+      "full_path": "display/rear.webp",
+      "full_sha256": "b104af38682403c3ed514672efe6cdd38abd7029e367ab83ae137dd9453498d7"
+    },
+    {
+      "view": "top",
+      "label": "頂面",
+      "original_path": "appearance/top.png",
+      "png_sha256": "9db8ce3eea88aa51cc4765c024755229147eaf809e5f2ee955eb9a762c6cc85d",
+      "rgba_sha256": "d530ba8338eed5eac9de130c0a893bd152d46533b5e39e99cb3a74ed03ca689c",
+      "dimensions": [
+        900,
+        800
+      ],
+      "thumb_dimensions": [
+        640,
+        569
+      ],
+      "thumb_path": "display/top-640.webp",
+      "thumb_sha256": "e619af9a92f7b237b4dbcbbd81ea56fb7bd67e26615dd713083368bc7a56995a",
+      "original_bytes": 915310,
+      "thumb_bytes": 4174,
+      "full_bytes": 365294,
+      "full_path": "display/top.webp",
+      "full_sha256": "1298f99503109c6c7d54c3b3634267da6cd3d747270a087103e252b3faba3a37"
+    },
+    {
+      "view": "left",
+      "label": "左側",
+      "original_path": "appearance/left.png",
+      "png_sha256": "7c7d1b1e7799791430fa72a3a554e8d2db854be450fa5636cb2fa038936669e4",
+      "rgba_sha256": "911a4204e5c3559c9826bb479d0b6d8b14e35e05e9b8551d1ddb3945a92c8ee4",
+      "dimensions": [
+        900,
+        800
+      ],
+      "thumb_dimensions": [
+        640,
+        569
+      ],
+      "thumb_path": "display/left-640.webp",
+      "thumb_sha256": "a3ebfb43d352a456c9cbfb3a8758a4a9dc2b5b26c36fb979d033d94ad59e6fc2",
+      "original_bytes": 836259,
+      "thumb_bytes": 4816,
+      "full_bytes": 260214,
+      "full_path": "display/left.webp",
+      "full_sha256": "25204de5769705c8110e821567cf98eb718c132120ed3a0d023ab52425676b7a"
+    },
+    {
+      "view": "right",
+      "label": "右側",
+      "original_path": "appearance/right.png",
+      "png_sha256": "e7ad4bbff2f9a721c8cab6255346284f0aae28df7338d66e21b6350d7c3ebfb5",
+      "rgba_sha256": "a4ad1e1a5938b0aff1752cb79782f37dbb9f64df8f3811ad2408759143c2e03a",
+      "dimensions": [
+        900,
+        800
+      ],
+      "thumb_dimensions": [
+        640,
+        569
+      ],
+      "thumb_path": "display/right-640.webp",
+      "thumb_sha256": "945c7177e34e9343e6ef93c18b569b6f99b3d5bedbdbd770701a3d19bac48339",
+      "original_bytes": 849790,
+      "thumb_bytes": 9034,
+      "full_bytes": 272272,
+      "full_path": "display/right.webp",
+      "full_sha256": "3d0a000f4894ad2277ae86e63b2b5acaacd2d7f551cbd88984479aef0f52792c"
+    }
+  ]
+}

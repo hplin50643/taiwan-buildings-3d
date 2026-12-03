@@ -1,0 +1,5 @@
+# 現版模型展示圖與校驗
+
+[返回模型主頁](../README.md#模型預覽)。本頁展示圖使用 640px WebP 縮圖；點圖可查看原尺寸影像。原尺寸影像均使用無損 WebP，解碼像素與歷史 PNG 相同。模型、幾何與材料不變。見[現行渲染證據](render-proof.json)及[現行檔案校驗](SHA256SUMS)。
+
+重繪已從乾淨目錄執行 Blender 原始渲染器，不需以舊 PNG 作輸入。原渲染器仍可在暫存產生 PNG；如需核對歷史原始位元組，請使用固定版本的[原渲染記錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/4c31fbf058c6820dec3390fd4cf019ebada96183/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/architecture-technology-building/appearance-review-v2/camera-render-records.json)、[原校驗清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/4c31fbf058c6820dec3390fd4cf019ebada96183/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/architecture-technology-building/SHA256SUMS)及[原封存清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/4c31fbf058c6820dec3390fd4cf019ebada96183/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/architecture-technology-building/appearance-freeze.json)。
