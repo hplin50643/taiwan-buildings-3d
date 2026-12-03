@@ -2,10 +2,7 @@
 
 沿用原 **2,298 三角面／1,151 頂點**，不改原 STL 位元、座標、面序或幾何；這是既有模型外觀改版，不增加模型包數。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 正面<br>![正面](previews/front.png) | 背面保持中性<br>![背面](previews/rear.png) | ![正立面](previews/elevation.png) |
-| ![頂視](previews/top.png) |  |  |
+[查看現版四視角](../README.md#模型預覽)
 
 [表面色 3MF](e107-appearance.3mf) · [可編輯 Blender](scene.blend) · [材質色表](palette.json) · [逐面指派與依據](face-materials.json) · [原 STL](../model.stl)
 
@@ -42,3 +39,6 @@
 尺寸仍為 150 × 110 × 60 mm；原 STL、建模程式、場景及歷史 QA 保留。原層檢與薄特徵檢查本次未重跑，不能由材質 QA 代替。
 
 3MF 是同一網格的表面色，不是八個封閉分色實體、切片專案、噴頭映射或 G-code。切片 GUI、多材料路徑與實體列印未測；柱頭、屋簷、窗框及薄邊仍須評估材料、支撐及拆除風險，沒有保證可印或免支撐。
+
+[展示圖與重繪校驗](../display/README.md)。
+現行外觀及 WebP 的檔案雜湊見 [SHA256SUMS](SHA256SUMS)；[固定歷史版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/a75b5d1886f37812db757ebc974823ef346c7be1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8/%E5%8A%9B%E8%A1%8C%E6%A0%A1%E5%8D%80/buildings/taiwan-literature-lecture-hall/appearance/previews)中的舊 PNG 與原渲染紀錄保留作歷史對照。
