@@ -2,21 +2,15 @@
 
 ## 模型預覽
 
-| 正面斜視 | 反面斜視 | 長側立面 |
-|---|---|---|
-| ![正面](previews/front.png) | ![反面](previews/rear.png) | ![立面](previews/elevation.png) |
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![正面](display/front-640.webp)](previews/front.png)<br>正面斜視 | [![反面](display/rear-640.webp)](previews/rear.png)<br>反面斜視 | [![立面](display/elevation-640.webp)](previews/elevation.png)<br>長側立面 |
+| [![俯視](display/top-640.webp)](previews/top.png)<br>俯視漸縮屋面 | [![寬端](display/left_oblique-640.webp)](previews/left_oblique.png)<br>寬高端及屋頂底面 |  |
 
 **完整可見亭體外觀近似；非測繪、非全校完成。** 2021年建成、2022-11-11揭牌；另用2023-08-07拍攝的官方全景核對，拍攝日不等於2023-08-09上傳日。本包不是2026年現況調查。
 
 [可編輯Blender](scene.blend) · [八材質3MF](model.3mf) · [單色實體STL](model.stl) · [來源](SOURCES.md) · [完整QA](QA.md)
 
-## 實際最終mesh五視圖
-所有PNG從交付3MF內與STL逐三角相同的幾何生成，非概念圖、照片或AI繪製。
-
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 俯視漸縮屋面<br>![俯視](previews/top.png) | 寬高端及屋頂底面<br>![寬端](previews/left_oblique.png) |  |
 
 ## 這個模型保留什麼
 - **單一傾斜平面透明PC頂**，從窄低端升往寬高端；屋面與塑木平台都呈漸縮梯形，不是矩形雙坡涼亭。
@@ -52,3 +46,8 @@ python verify_package.py
 `rebuild.py`要求全新輸出目錄，核對4個核心輸出及5張PNG逐byte相同；不同Blender／套件版本可能改變渲染或布林輸出。`verify_exchange.py`若跨Python環境，可用`BUILD_PYTHON`指向具建模依賴的Python。`SHA256SUMS`涵蓋此包除校驗檔本身外全部檔案。
 
 來源照片／圖紙不隨包散布。細尺寸、坡度、格網、字形與五金為近似；完整界線見[SOURCES.md](SOURCES.md)。
+
+### 展示圖校驗
+
+現行縮圖使用 WebP，可點圖放大。模型與原驗證報告未改；[本次展示圖校驗](display/manifest.json)及[遷移前的歷史版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/d1ff3b3499b3f2f2bf7f648347a2e5886eba5c04/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8/%E6%88%90%E5%8A%9F%E6%A0%A1%E5%8D%80/buildings/ncku-56-rotate-truss-pavilion)保留原圖、重建與校驗的追溯路徑。
+歷史身分檢查中的 README 校驗對應[當時簽入的 README](https://github.com/hplin50643/taiwan-buildings-3d/blob/81c1beabd3bb9cd3d1ef3666745ee5812bebc346/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8/%E6%88%90%E5%8A%9F%E6%A0%A1%E5%8D%80/buildings/ncku-56-rotate-truss-pavilion/README.md)，並非此展示版。

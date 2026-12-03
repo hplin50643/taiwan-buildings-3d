@@ -4,20 +4,9 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面斜視<br>![實際 STL 正面斜視](previews/front.png) | 背面斜視<br>![實際 STL 背面斜視](previews/rear.png) |  |
+| [![實際 STL 正面斜視](display/front-640.webp)](previews/front.png)<br>正面斜視 | [![實際 STL 背面斜視](display/rear-640.webp)](previews/rear.png)<br>背面斜視 | [![俯視圖](display/top-640.webp)](previews/top.png)<br>俯視圖 |
 
 正式交付版 2.0.0。本包以已通過獨立技術審查的 2.0.0-rc3 為基線，原始 STL、Blend、六張 PNG、建構／驗證程式、參數與數值證據均保持不變。僅新增[獨立審查摘要](ncku-west-pavilion-v2-independent-review.md)，更新交付說明與完整性清單。未做實體試印。
-
-## 實際 STL 正反視圖
-
-以下兩張圖均由本包實際 STL 渲染；材質僅供構件辨識，來源照片不包含在模型包內。
-
-
-[下載 STL](model.stl) · [Blender 場景](scene.blend) · [俯視圖](previews/top.png)
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 俯視圖<br>![俯視圖](previews/top.png) |  |  |
 
 
 依 MAYU architects 公開的 2022 建成案圖面與照片，重建成功校區大新園西棟（Alumni Club）。這是適合小比例實體製作的外觀近似模型，並非測繪、BIM、施工圖、室內模型或 2026 現況紀錄。
@@ -83,3 +72,8 @@ python -B run_checks.py
 最後彙總會重新掃描實際交付檔案，核對圖片、說明文件、來源與檢查程式的當前內容雜湊；舊的通過報告不能替代現況驗證。細節見 `QA.md`。
 
 正式交付來源為本 ZIP 的檔案清單。重跑請先解壓至另外的乾淨目錄，保留上述禁止產生 Python bytecode 的設定；重新打包時不得加入 `__pycache__`、`.pyc`、原始參考照片或執行環境快取。建構參數與場景保留審核候選版本標記，以便追溯同一份已驗證幾何。
+
+### 展示圖校驗
+
+現行縮圖使用 WebP，可點圖放大。模型與原驗證報告未改；[本次展示圖校驗](display/manifest.json)及[遷移前的歷史版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/d1ff3b3499b3f2f2bf7f648347a2e5886eba5c04/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8/%E6%88%90%E5%8A%9F%E6%A0%A1%E5%8D%80/buildings/new-garden-west-pavilion)保留原圖、重建與校驗的追溯路徑。
+原封存清單對應上述歷史版本；現行檔案清單請使用 `SHA256SUMS`。

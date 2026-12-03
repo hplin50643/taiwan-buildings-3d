@@ -2,12 +2,12 @@
 
 **局部補色未完成：僅北棟玻璃端塔局部金屬橫格暗灰綠；玻璃、主牆與未知面未完成。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。同項目`science-north-high-wing`／`count_delta=0`，不新增套數。只原高翼，不加入共享低層連接大廳。
 
-| 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![中下橫格](entry-detail.png) | ![中上橫格](facade-detail.png) |
-| ![未完成屋面](roof-detail.png) | | |
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![前斜視](display/preview-640.webp)](display/preview.webp)<br>前斜視 | [![後斜視](display/rear-640.webp)](display/rear.webp)<br>後斜視 | [![正面](display/front-640.webp)](front.png)<br>正面 |
+| [![背面](display/back-640.webp)](back.png)<br>背面 | [![西側](display/west-640.webp)](display/west.webp)<br>西側 | [![東側](display/east-640.webp)](display/east.webp)<br>東側 |
+| [![頂視](display/top-640.webp)](top.png)<br>頂視 | [![中下橫格](display/entry-detail-640.webp)](entry-detail.png)<br>中下橫格 | [![中上橫格](display/facade-detail-640.webp)](facade-detail.png)<br>中上橫格 |
+| [![未完成屋面](display/roof-detail-640.webp)](roof-detail.png)<br>未完成屋面 |  |  |
 
 ## 材色範圍
 
@@ -36,3 +36,7 @@
 原STL／三角multiset、封閉正體積、3MF索引及隔離重建見`COLOR-*QA.json`；重開見`SCENE-QA.json`；10張1200×900圖及三欄/hash見`DELIVERY-QA.json`。人工視看另交父終審。
 
 **未實際列印。** 2展示材非驗證過四色工程；切片、材料映射、支撐與薄部強度另驗，不保證直接多料成功。
+
+### 展示圖校驗
+
+現行縮圖使用 WebP，可點圖放大。模型與原驗證報告未改；[本次展示圖校驗](display/manifest.json)及[遷移前的歷史版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/d1ff3b3499b3f2f2bf7f648347a2e5886eba5c04/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8/%E6%88%90%E5%8A%9F%E6%A0%A1%E5%8D%80/buildings/science-north-high-wing)保留原圖、重建與校驗的追溯路徑。

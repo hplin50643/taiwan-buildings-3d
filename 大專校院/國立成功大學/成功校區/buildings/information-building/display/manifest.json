@@ -1,0 +1,222 @@
+{
+  "original_commit": "d1ff3b3499b3f2f2bf7f648347a2e5886eba5c04",
+  "archived_package": "https://github.com/hplin50643/taiwan-buildings-3d/tree/d1ff3b3499b3f2f2bf7f648347a2e5886eba5c04/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8/%E6%88%90%E5%8A%9F%E6%A0%A1%E5%8D%80/buildings/information-building",
+  "source_model": {
+    "scene.blend": "d359703e2cce244ec623b65ce300d1bc0ce57ae6cc4e4b453ce2c8a51d0b1526",
+    "model.stl": "fbfdb2588ad010d36724ea67d48560a51f941d440e6f84327f973e14e5cff03e",
+    "appearance.3mf": "a89a70d1a9a6206d431cedabdac557f7005b6a3c085061c6a73476950c83d758",
+    "color-mesh.npz": "1f6255dcd1265eb9a8914972114e07caabf650be84ac79647c8d57ba2978935f",
+    "palette.json": "e1182210e79faae056a0366802e8850453eb9797104335380fd7f1a0d6c70819",
+    "render_color.py": "edc7537e3d1e1aa72269aae75ac88f7f27ed7cb292487d20cfcd0ba94b712c3b"
+  },
+  "views": {
+    "back.png": {
+      "png_git": "f14f916fe27c4a67f3d79d79cc9ea0f5cfed7883",
+      "png_sha256": "3b4d3b27e3162150c28dc1f27582399f07727698c27de6640c207e71492402ca",
+      "png_bytes": 774461,
+      "rgba_sha256": "ccc2d441127b57f7d3970f4978ebf0e9887f577952c67f5d051fb1463379a02f",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "with_alpha": false,
+      "thumb": "back-640.webp",
+      "thumb_sha256": "ae74cdcdc3ab79c1402ce70f16b83b8b08f89507194d1334939b695ab7995acd",
+      "thumb_bytes": 2018,
+      "thumb_size": [
+        640,
+        480
+      ],
+      "full": "back.webp",
+      "full_sha256": "a13785a89b17f09b17f911e52681b8ec97017efee91d279d82ac3ae278861337",
+      "full_bytes": 192272,
+      "pixel_replay": "Exact decoded RGBA from the package renderer without PNG input (Blender 4.3.2)."
+    },
+    "east.png": {
+      "png_git": "1182c6309fb9de8c67866b003ff0c7e8c5a14444",
+      "png_sha256": "78807a2abbae45f3976ec37e6621b4f1bc51856ea3051a42c00704dadb6f75f2",
+      "png_bytes": 820670,
+      "rgba_sha256": "ac87f03c8279657710a44064633b455c28b494679ba8a4eaccab4fab144488f3",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "with_alpha": false,
+      "thumb": "east-640.webp",
+      "thumb_sha256": "71d8d426d8e504ef57d3c53cefd6f8ddcb13af6b4550c14e358e67c7f01cca04",
+      "thumb_bytes": 2380,
+      "thumb_size": [
+        640,
+        480
+      ],
+      "full": "east.webp",
+      "full_sha256": "c23059238e567bc877b423747291a48e831b79bc1464bd5e783b5c00da471404",
+      "full_bytes": 228066,
+      "pixel_replay": "Exact decoded RGBA from the package renderer without PNG input (Blender 4.3.2)."
+    },
+    "entry-detail.png": {
+      "png_git": "545f72ab341d2a5ace3b9becba103c83816314f5",
+      "png_sha256": "f45ac9a0f96f307e7a7fe21a903c996df732dc916ac2700c06a62e00a2dfa7d0",
+      "png_bytes": 1602621,
+      "rgba_sha256": "e150e1a025c58fbba09fa208e77fb2a4fde1590fe2aad85850c04f5a7e6ec6f4",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "with_alpha": false,
+      "thumb": "entry-detail-640.webp",
+      "thumb_sha256": "933023c46268066b9333e710367eebac6c5d3078bb1e3fd47bde83b14837d996",
+      "thumb_bytes": 13666,
+      "thumb_size": [
+        640,
+        480
+      ],
+      "pixel_replay": "Exact decoded RGBA from the package renderer without PNG input (Blender 4.3.2)."
+    },
+    "facade-detail.png": {
+      "png_git": "baf4e472c0627abeda8fd6378f372ff6185203ac",
+      "png_sha256": "b47735c1207104f14a6014eef22b30b667a5f2410877b58bad2efe2121a02195",
+      "png_bytes": 1478198,
+      "rgba_sha256": "8e9cc093612debb3e4fc83cc3aefc87fce36c82cad987fc39c262e87ddebcae3",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "with_alpha": false,
+      "thumb": "facade-detail-640.webp",
+      "thumb_sha256": "09696b9d9ffc7bde12b460553129e0840a14128505c1f94e38bb8435eea8ae1f",
+      "thumb_bytes": 12678,
+      "thumb_size": [
+        640,
+        480
+      ],
+      "pixel_replay": "Exact decoded RGBA from the package renderer without PNG input (Blender 4.3.2)."
+    },
+    "front.png": {
+      "png_git": "1caf29b6ec09270b40a0eb8e778d3f8d6ba8afef",
+      "png_sha256": "affa44c08fd2e6ad809b18e23dac8131ffbf164afdaa555628bbb919dff913d3",
+      "png_bytes": 790668,
+      "rgba_sha256": "1bcf754b2e3fac26a5514fb4abc2c7c730bdd09c83a6c217f201970ab9be643a",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "with_alpha": false,
+      "thumb": "front-640.webp",
+      "thumb_sha256": "c455ce9ce9398c7d8c2a91e09ef9843f7ea5be184ecf865303d330c7c4d78392",
+      "thumb_bytes": 7198,
+      "thumb_size": [
+        640,
+        480
+      ],
+      "full": "front.webp",
+      "full_sha256": "29308dd2d55a3cdcd9a94c3f66ef20ff25ca16371c68255e83d6e42dc7f0fb79",
+      "full_bytes": 224148,
+      "pixel_replay": "Exact decoded RGBA from the package renderer without PNG input (Blender 4.3.2)."
+    },
+    "preview.png": {
+      "png_git": "6eb2729ab2706fcf4a7698a90a2ad7513e8fbc17",
+      "png_sha256": "3abf4eb75c8be944a0a47732ccad697faa4ad096d81dd03d2deacb06ec08612e",
+      "png_bytes": 779574,
+      "rgba_sha256": "8f23e30ce76f5b9595ea9a779e78b79a039704e5a069ff4a74449874c7494aee",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "with_alpha": false,
+      "thumb": "preview-640.webp",
+      "thumb_sha256": "f563fcffae932a6f76892231be1222ed8d8df8d2209b5aded2f45bfcecb15676",
+      "thumb_bytes": 7404,
+      "thumb_size": [
+        640,
+        480
+      ],
+      "full": "preview.webp",
+      "full_sha256": "3fda510ad9943c700ae704e81f198514e26c3ca85db57ac3436b1485b9f2ca8a",
+      "full_bytes": 220058,
+      "pixel_replay": "Exact decoded RGBA from the package renderer without PNG input (Blender 4.3.2)."
+    },
+    "rear.png": {
+      "png_git": "c21eb5166f7f09a42d9c7104fdb84d46d52c16a5",
+      "png_sha256": "605546ef6e9e868f4b2535f419c74c0e1c153c37d9a5c5ca21dccbdb0e9db814",
+      "png_bytes": 749500,
+      "rgba_sha256": "93ed979dfbc8d39b81ec85a27910a9596b5590e9a4858c9adc51479ef54b3731",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "with_alpha": false,
+      "thumb": "rear-640.webp",
+      "thumb_sha256": "7803d8361c04ee21df0db02dceca1e5ec4fb7110dfb6178bc5dbed1845abd945",
+      "thumb_bytes": 3574,
+      "thumb_size": [
+        640,
+        480
+      ],
+      "full": "rear.webp",
+      "full_sha256": "defa602be57139970a58f823782cb8ea485d91309693fe6269f20f71e9df3473",
+      "full_bytes": 189902,
+      "pixel_replay": "Exact decoded RGBA from the package renderer without PNG input (Blender 4.3.2)."
+    },
+    "roof-detail.png": {
+      "png_git": "e8f2720d936c6508f12e3444b59396c3443c615e",
+      "png_sha256": "f1304b7cc5bf6dfc8166d47abf15efe46926ceb5d254a345b9e1e07e24976862",
+      "png_bytes": 1218070,
+      "rgba_sha256": "2bca751be597dcd04ee057cc50ee906369ae2fb30d8e891ecf0880e6694a5876",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "with_alpha": false,
+      "thumb": "roof-detail-640.webp",
+      "thumb_sha256": "0a555bd6d81aaaed1ec0492b98429b5ce01be13a64105edd96ea9bacc75b9a1f",
+      "thumb_bytes": 9884,
+      "thumb_size": [
+        640,
+        480
+      ],
+      "pixel_replay": "Exact decoded RGBA from the package renderer without PNG input (Blender 4.3.2)."
+    },
+    "top.png": {
+      "png_git": "8170aa2347d7f043d536c5423da07f087da4d1cf",
+      "png_sha256": "98306bc77a4b35f183f6c5619ca9bd672b4d871570f776d20dc458b37a02eeeb",
+      "png_bytes": 980278,
+      "rgba_sha256": "0ae9d6abd34914a4cc339915ad50697a7fd0ac04ec84ed284d6fb9ce1bcabffb",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "with_alpha": false,
+      "thumb": "top-640.webp",
+      "thumb_sha256": "eef1964526e3bd8daaae9075d94260840f8cd5e43151bc181d0640abcffdeb72",
+      "thumb_bytes": 2526,
+      "thumb_size": [
+        640,
+        480
+      ],
+      "pixel_replay": "Exact decoded RGBA from the package renderer without PNG input (Blender 4.3.2)."
+    },
+    "west.png": {
+      "png_git": "b15c906999a1ca00b4f6d2a5ab2357400c780501",
+      "png_sha256": "8a776ba2c185ac44c7dca14f1436c7bb7f1c059954fe918e36e31cb84d379438",
+      "png_bytes": 823358,
+      "rgba_sha256": "441d29db7b889f9fa32caa2e543dcd3d74bf79bd1b5317c3436001a9f501fb81",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "with_alpha": false,
+      "thumb": "west-640.webp",
+      "thumb_sha256": "242ea6d28446bbd7a16b68868f868de969d9992abaadb4a418279ca736c84dbb",
+      "thumb_bytes": 2698,
+      "thumb_size": [
+        640,
+        480
+      ],
+      "full": "west.webp",
+      "full_sha256": "42972cfd928e779a9b2dd7940941525ff8b21e19ab85d68350064f9095000ddb",
+      "full_bytes": 239938,
+      "pixel_replay": "Exact decoded RGBA from the package renderer without PNG input (Blender 4.3.2)."
+    }
+  }
+}

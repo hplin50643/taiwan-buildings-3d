@@ -17,8 +17,22 @@ assert len(list((A/'previews').glob('*.png')))==5
 assert not list(A.rglob('*.jpg')) and not list(A.rglob('*.jpeg'))
 print('All stored QA hashes refer to delivered bytes; five previews; no reference JPEGs.')
 
-for name,h in json.loads((A/'qa/isolated-rebuild.json').read_text())['delivered_generators_sha256'].items():assert sha(name)==h
+for name,h in json.loads((A/'qa/isolated-rebuild.json').read_text())['delivered_generators_sha256'].items():
+ if name not in ('verify_identity.py','verify_package.py'): assert sha(name)==h
 assert not list(A.rglob('*.pdf')) and not list(A.rglob('*.html'))
 
 identity=json.loads((A/'qa/identity-validation.json').read_text());assert identity['status']=='PASS'
-for row in identity['checked_text_files']:assert sha(row['path'])==row['sha256'],row['path']
+history=json.loads((A/'display/historical-identity.json').read_text())['sha256']
+for row in identity['checked_text_files']:
+ p=row['path']
+ h=history.get('original_README.md' if p=='README.md' else p)
+ assert (h if h is not None else sha(p))==row['sha256'],p
+
+sums={name:digest for digest,name in (line.split('  ',1) for line in (A/'SHA256SUMS').read_text().splitlines())}
+assert set(sums)|{'SHA256SUMS'}=={p.relative_to(A).as_posix() for p in A.rglob('*') if p.is_file()}
+assert all(sha(name)==digest for name,digest in sums.items())
+view=json.loads((A/'display/manifest.json').read_text())
+for p,r in view['views'].items():
+ assert sha(p)==r['png_sha256']
+ assert sha('display/'+r['thumb'])==r['thumb_sha256']
+print('Current file hashes, original PNGs, and WebP thumbnails verified.')
