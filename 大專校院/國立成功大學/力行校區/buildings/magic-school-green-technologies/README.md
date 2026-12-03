@@ -4,7 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![完整模型](previews/front.png) |  |  |
+| [![正面斜視](display/front-640.webp)](previews/front.png)<br>正面斜視 | [![背面斜視](display/rear-640.webp)](previews/rear.png)<br>背面斜視 | [![正立面](display/elevation-640.webp)](previews/elevation.png)<br>正立面 |
+| [![頂視](display/top-640.webp)](previews/top.png)<br>頂視 | [![左側斜視](display/left_oblique-640.webp)](previews/left_oblique.png)<br>左側斜視 |  |
 
 [學校總覽](../../../README.md) · [力行校區](../../README.md) · [全站](../../../../../README.md)
 
@@ -45,8 +46,10 @@ python rebuild.py --output /tmp/ncku-magic-clean --threads 4
 
 ## 舊版可追溯
 
-[固定commit舊版完整包](https://github.com/root50643/taiwan-buildings-3d/tree/8bd98a3a8c306d4195336529208f97a0b5a57790/國立成功大學/力行校區/buildings/magic-school-green-technologies)。本次已讀回該固定8bd commit的全部38個舊目標檔，逐bytes與原工作樹相符；不複製或搬動無關資料。既有版本歷史的來源/QA/限制保留可追，不拿舊QA套在新版。發布由parent sole-writer另行核准，本文件不是發布批准。
+[固定commit舊版完整包](https://github.com/hplin50643/taiwan-buildings-3d/tree/8bd98a3a8c306d4195336529208f97a0b5a57790/國立成功大學/力行校區/buildings/magic-school-green-technologies)。本次已讀回該固定8bd commit的全部38個舊目標檔，逐bytes與原工作樹相符；不複製或搬動無關資料。既有版本歷史的來源/QA/限制保留可追，不拿舊QA套在新版。發布由parent sole-writer另行核准，本文件不是發布批准。
 
 ## 校級歷史批次快照
 
 校級 `model-manifest.json`、`bundle-validation.json` 與 `publication-manifest.json` 保留初始批次原始紀錄，當中的舊 STL／舊 QA／檔案清單不是此升級版的現行驗證。請以此目錄的新檔與 QA 為準；舊版38檔可由上列固定 `8bd98a3a8c306d4195336529208f97a0b5a57790` 歷史連結完整還原。活 `model-index.json` 與校級 SHA256SUMS 另同步此新版。
+
+點縮圖可看原尺寸。[展示圖與重繪校驗](display/README.md)。

@@ -1,0 +1,144 @@
+{
+  "parent": "1d4be3848c607b5cb82f4f981d89b7f32b44dcf3",
+  "blender": "4.3.2",
+  "samples": 48,
+  "scene": {
+    "scene": "df7ca9b3ae4027b42cf5116b8dac8175cdea344e61248d08aa9e946c64993fef",
+    "proof": "cea6a6795730161f40abe2ef8705d0ec05b07cf6fac4cb983410250dc154cfb3",
+    "vertices": 39040,
+    "faces": 81412,
+    "materials": 13,
+    "material_faces": [
+      61,
+      5798,
+      2708,
+      55725,
+      800,
+      4407,
+      2788,
+      1376,
+      250,
+      2322,
+      385,
+      4253,
+      539
+    ]
+  },
+  "images": [
+    {
+      "view": "front",
+      "width": 1200,
+      "height": 1200,
+      "rgba_sha256": "58ee20bdb09eb1784af2af5b177217299528522661d5f3a2cb218b75c62c3829",
+      "thumb_path": "display/front-640.webp",
+      "thumb_sha256": "0cb751908add01e26dffa103eebe6a80f5e479e8e1b55b7bbba3b0c7c6b14f45",
+      "original_snapshot": "1d4be3848c607b5cb82f4f981d89b7f32b44dcf3",
+      "original_path": "previews/front.png",
+      "png_sha256": "d148a52d19e66dda4d4beaaee1743efed0086066f264aa27d526307b86565c3e",
+      "camera": [
+        -270,
+        -340,
+        250
+      ],
+      "target": [
+        0,
+        0,
+        58
+      ],
+      "ortho_scale": 350,
+      "status": "source-png-is-still-live"
+    },
+    {
+      "view": "rear",
+      "width": 1200,
+      "height": 1200,
+      "rgba_sha256": "9d0ec1ed3adbd145097f61428d2105124e3ddee7693c2672b2db42d41e47b0a8",
+      "thumb_path": "display/rear-640.webp",
+      "thumb_sha256": "0972fcdb1fa28dc7f04a20fd5eaf49d57b3bb6295058ed747473d2bddd4c4e51",
+      "original_snapshot": "1d4be3848c607b5cb82f4f981d89b7f32b44dcf3",
+      "original_path": "previews/rear.png",
+      "png_sha256": "7faa9c2ed99a03bc0f6d9a6a1447505f0b53422f6ea39e4ec27ca4c8fb5f0d50",
+      "camera": [
+        280,
+        340,
+        240
+      ],
+      "target": [
+        0,
+        0,
+        58
+      ],
+      "ortho_scale": 350,
+      "status": "source-png-is-still-live"
+    },
+    {
+      "view": "elevation",
+      "width": 1200,
+      "height": 1200,
+      "rgba_sha256": "ef319ff09f5b1a26f0b2bfb26b017d4bfe584ad9148e4cfa5fdae743c9735fd8",
+      "thumb_path": "display/elevation-640.webp",
+      "thumb_sha256": "f8feae61a47e1c8c8e9f613f96670db414fa5381ca4e48c39b89ae9ae1a28af9",
+      "original_snapshot": "1d4be3848c607b5cb82f4f981d89b7f32b44dcf3",
+      "original_path": "previews/elevation.png",
+      "png_sha256": "ae580f6b83967fc9db750be77f0efe874ab1dd4d4b4642f4c694e8bf45871151",
+      "camera": [
+        -400,
+        -20,
+        90
+      ],
+      "target": [
+        0,
+        0,
+        58
+      ],
+      "ortho_scale": 280,
+      "status": "source-png-is-still-live"
+    },
+    {
+      "view": "top",
+      "width": 1200,
+      "height": 1200,
+      "rgba_sha256": "2fe13b9b20f784999d454f228a13233983097f6aa7364ef2f3c3cdf194881e63",
+      "thumb_path": "display/top-640.webp",
+      "thumb_sha256": "360febee476e4f93e4e7ac84add7607cf19bc7787a074a328e4c802f9f1ab972",
+      "original_snapshot": "1d4be3848c607b5cb82f4f981d89b7f32b44dcf3",
+      "original_path": "previews/top.png",
+      "png_sha256": "1ac78da038bd476d086fb4f7ef6a054d4335269c2b577ff737bcb5aca9619ef8",
+      "camera": [
+        0,
+        0,
+        500
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "ortho_scale": 280,
+      "status": "source-png-is-still-live"
+    },
+    {
+      "view": "left_oblique",
+      "width": 1200,
+      "height": 1200,
+      "rgba_sha256": "1dfb6bdd54efe93119f9b500a0aeb44526f520f19feb43d798e51e4e81dc44b2",
+      "thumb_path": "display/left_oblique-640.webp",
+      "thumb_sha256": "41ed6dd5840b156b9ae79843c3eb3a1047f2f4a2b95b7069daf3809d09dde732",
+      "original_snapshot": "1d4be3848c607b5cb82f4f981d89b7f32b44dcf3",
+      "original_path": "previews/left_oblique.png",
+      "png_sha256": "98a2c722549e675f4e2fbbf1e3c6f7a1e141593d70cb6efe9db130193d30c7fd",
+      "camera": [
+        320,
+        -280,
+        240
+      ],
+      "target": [
+        0,
+        0,
+        58
+      ],
+      "ortho_scale": 350,
+      "status": "source-png-is-still-live"
+    }
+  ]
+}

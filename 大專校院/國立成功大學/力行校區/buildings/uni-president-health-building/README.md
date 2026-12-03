@@ -5,7 +5,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面與來源支持區域<br>![正面](appearance/previews/front.png) | 未見外側背面中性<br>![背面](appearance/previews/rear.png) |  |
+| [![正面斜視](display/front-640.webp)](display/front.webp)<br>正面斜視 | [![背面斜視](display/rear-640.webp)](appearance/previews/rear.png)<br>背面斜視 | [![正立面](display/elevation-640.webp)](display/elevation.webp)<br>正立面 |
+| [![頂視](display/top-640.webp)](appearance/previews/top.png)<br>頂視 |  |  |
 
 ## 2 材質外觀版（2026-10-21）
 
@@ -82,3 +83,5 @@ python validate_model.py
 新增薄篩定位原版屋頂橢圓環框短軸約0.714 mm，露出屋頂3.1 mm，底部與屋頂重疊0.5 mm，並非懸浮細梁。為改善脆弱邊緣，保持外輪廓，內半徑32.3→31 mm；實際STL在z=102.071 mm量得最窄1.25973 mm，見[環框量測](roof-ring-check.json)，可執行check_roof_ring.py重現。
 
 原版最高3層薄篩約46.4512 mm²／1.433%損失，修版全件最大比例降至0.02384%，無超過1%的取樣層。這是幾何輔助改善，不是實體試印或切片驗證；STL、Python、Blender和預覽皆已同步。
+
+點縮圖可看原尺寸。[展示圖與重繪校驗](display/README.md)。

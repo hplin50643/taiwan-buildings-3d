@@ -1,0 +1,114 @@
+{
+  "parent": "1d4be3848c607b5cb82f4f981d89b7f32b44dcf3",
+  "blender": "4.3.2",
+  "samples": 48,
+  "scene": {
+    "scene": "7f91f32347ac0af1936352daf9da58d32c94ff4e6bdc39cdcf3e0d3b5da76b59",
+    "proof": "ecd85bbad54dcf8e990e0b35c46821b9549a7398a33ce2e4233662970ada2be6",
+    "vertices": 1412,
+    "faces": 2820,
+    "materials": 2,
+    "material_faces": [
+      2722,
+      98
+    ]
+  },
+  "images": [
+    {
+      "view": "front",
+      "width": 1200,
+      "height": 1200,
+      "rgba_sha256": "fb32fb1968ff0c39e42745083dd267c08975bcc68cc2e5017f0998fccba3a8b4",
+      "full_path": "display/front.webp",
+      "full_sha256": "b736aa0339e01fd14de442086982b9cd80cb537cc12b7ad31e45446b55d67dc7",
+      "thumb_path": "display/front-640.webp",
+      "thumb_sha256": "dfcdfb6e773c453c59618717470b48949eaeccdb9326e9306eeb456572d80417",
+      "original_snapshot": "1d4be3848c607b5cb82f4f981d89b7f32b44dcf3",
+      "original_path": "appearance/previews/front.png",
+      "png_sha256": "811d5c0e8bcb8a67437ef0e4284e5499c1b96c464fc880386f4b87af56ccb480",
+      "camera": [
+        -180,
+        -240,
+        175
+      ],
+      "target": [
+        0,
+        0,
+        50
+      ],
+      "ortho_scale": 235,
+      "status": "webp-is-live"
+    },
+    {
+      "view": "rear",
+      "width": 1200,
+      "height": 1200,
+      "rgba_sha256": "3e97c6c12b4ebe8b1fc0fd57709eab1067ac479db1838cc9735b84ebfb48db61",
+      "thumb_path": "display/rear-640.webp",
+      "thumb_sha256": "90cbf2199c2021c241cbcf63a1b52a089e05f9fe68339de72f0b306590165307",
+      "original_snapshot": "1d4be3848c607b5cb82f4f981d89b7f32b44dcf3",
+      "original_path": "appearance/previews/rear.png",
+      "png_sha256": "ec6012d8e9858fcad123a27ce215607b07075eb483205ccd010a76b019e3b511",
+      "camera": [
+        180,
+        240,
+        175
+      ],
+      "target": [
+        0,
+        0,
+        50
+      ],
+      "ortho_scale": 235,
+      "status": "source-png-is-still-live"
+    },
+    {
+      "view": "elevation",
+      "width": 1200,
+      "height": 1200,
+      "rgba_sha256": "1bfa0e5db8433ecc7b1d67ca48e0be58ecebf3a0f44fda8d13c61322c5dd948a",
+      "full_path": "display/elevation.webp",
+      "full_sha256": "c96a6a5bd7ffc6e1d605daca454229c01a68eead7365569697ecc234b7132819",
+      "thumb_path": "display/elevation-640.webp",
+      "thumb_sha256": "4646bfdc1c34dbd0aec72221d869e51ca48da1cbb9397315dd0272ea1b4a889a",
+      "original_snapshot": "1d4be3848c607b5cb82f4f981d89b7f32b44dcf3",
+      "original_path": "appearance/previews/elevation.png",
+      "png_sha256": "4ed283202ec4d2d7dc6c607117ce2d93e19717242dd470aadae46f291718a2b3",
+      "camera": [
+        0,
+        -290,
+        51
+      ],
+      "target": [
+        0,
+        0,
+        51
+      ],
+      "ortho_scale": 180,
+      "status": "webp-is-live"
+    },
+    {
+      "view": "top",
+      "width": 1200,
+      "height": 1200,
+      "rgba_sha256": "5e7afeba37a78fb8eed2868e22e5f4c632081e9322d0044d2495af584a7cb118",
+      "thumb_path": "display/top-640.webp",
+      "thumb_sha256": "d1806abc28dfbb658166d9e8e1ae0af048017fdfa47b6efddc505b4b73d5c5d5",
+      "original_snapshot": "1d4be3848c607b5cb82f4f981d89b7f32b44dcf3",
+      "original_path": "appearance/previews/top.png",
+      "png_sha256": "bea3e4e7ad4385d07e2f494e67b79b7e77a321e2833ba5b3ecb6fcb830879dcd",
+      "camera": [
+        0,
+        0,
+        350
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "ortho_scale": 180,
+      "status": "source-png-is-still-live"
+    }
+  ]
+}
