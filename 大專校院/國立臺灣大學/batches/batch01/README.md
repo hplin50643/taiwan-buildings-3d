@@ -7,7 +7,7 @@
 - [第一行政大樓歷史前棟](../../校總區/buildings/ntu-administration/README.zh-TW.md)：不含南側增建。
 - [文學院歷史館舍](../../校總區/buildings/ntu-liberal-arts/README.zh-TW.md)：不含研究大樓及人文館。
 - [舊總圖書館／校史館歷史前棟](../../校總區/buildings/ntu-old-main-library/README.zh-TW.md)：不含後棟與後續擴建。
-- [農業陳列館](../../校總區/buildings/ntu-agricultural-exhibition/README.zh-TW.md)：圓瓦屏風改作較粗、有背牆的淺孔。
+- [農業陳列館](../../校總區/buildings/ntu-agricultural-exhibition/README.md)：圓瓦屏風改作較粗、有背牆的淺孔。
 
 每資料夾包含獨立可重建Python來源、STL、OBJ、Blender、三張實際STL預覽、繁體中文說明及完整驗證紀錄。來源照片沒有重新散布。
 

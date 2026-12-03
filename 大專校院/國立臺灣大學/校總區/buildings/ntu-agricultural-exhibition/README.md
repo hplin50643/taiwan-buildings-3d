@@ -2,21 +2,24 @@
 
 ## 模型預覽
 
-
-| 新版模型預覽 | 新版模型預覽 | 新版模型預覽 |
+| 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![正面](appearance/previews/front.png) | ![背面](appearance/previews/rear.png) | ![正立面](appearance/previews/elevation.png) |
-| ![頂視](appearance/previews/top.png) |  |  |
+| [![正面斜視](display/front-current-640.webp)](display/front-current.webp)<br>正面斜視 | [![背面斜視](display/rear-current-640.webp)](display/rear-current.webp)<br>背面斜視 | [![正立面](display/elevation-current-640.webp)](display/elevation-current.webp)<br>正立面 |
+| [![頂視](display/top-current-640.webp)](display/top-current.webp)<br>頂視 |  |  |
 
 [返回校區圖鑑](../../README.md) · [返回臺大總圖鑑](../../../README.md)
 
-## 實際 STL 正面與背面
+## 模型下載與配色
 
+[外觀來源與限制](appearance/README.md) · [表面色 3MF](appearance/ntuagexh-appearance.3mf) · [現版彩色 Blender](appearance/scene.blend)
 
-[下載 STL](model.stl) · [Blender 場景](scene.blend) · [參數化來源](build_model.py) · [驗證結果](validation.json)
+現版包含入口四級短階的踏面與立面共 28 個既有三角面的灰色近似；未將同色擴至側裙、門前平台、底座或其他部位；未重新測繪、補色或更動幾何。本模型為公開外觀近似，沒有重建室內，也未實體試印。
+
+灰白粗化圓孔屏與灰混凝土帶柱；孔底中性非玻璃，底層缺少紅褐細框明列省略，不以整片紅凹背冒充門框。
+
+[下載 STL](model.stl) · [原單色 Blender](scene.blend) · [參數化來源](build_model.py) · [驗證結果](validation.json)
 
 [新增34件列印幾何補查與細節警示](../../../qa/printability-20261013/README.md)
-
 
 公開外觀照片衍生的簡化列印模型，非測繪模型。官方索引代碼：M2。
 
@@ -55,3 +58,4 @@
 
 來源頁的照片版權屬原權利人；本資料夾不含來源照片或校徽貼圖。腳本與幾何為依公開外觀重新製作；未授予第三方建築設計或照片的權利。
 
+[現版公開檔案校驗](PUBLIC-MODEL-SHA256SUMS) · [展示校驗](display/SHA256SUMS)
