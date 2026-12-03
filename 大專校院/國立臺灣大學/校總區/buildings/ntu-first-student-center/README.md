@@ -2,21 +2,24 @@
 
 ## 模型預覽
 
-
-| 新版模型預覽 | 新版模型預覽 | 新版模型預覽 |
+| 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![正面](appearance/previews/front.png) | ![背面](appearance/previews/rear.png) | ![正立面](appearance/previews/elevation.png) |
-| ![頂視](appearance/previews/top.png) |  |  |
+| [![正面斜視](display/front-current-640.webp)](display/front-current.webp)<br>正面斜視 | [![背面斜視](display/rear-current-640.webp)](display/rear-current.webp)<br>背面斜視 | [![正立面](display/elevation-current-640.webp)](display/elevation-current.webp)<br>正立面 |
+| [![頂視](display/top-current-640.webp)](display/top-current.webp)<br>頂視 |  |  |
 
 [返回校區圖鑑](../../README.md) · [返回臺大總圖鑑](../../../README.md)
 
-## 實際 STL 正面與背面
+## 模型下載與配色
 
+[外觀來源與限制](appearance/README.md) · [表面色 3MF](appearance/ntufirst-appearance.3mf) · [現版彩色 Blender](appearance/scene.blend)
 
-[下載 STL](model.stl) · [Blender 場景](scene.blend) · [參數化來源](build_model.py) · [驗證結果](validation.json)
+現版僅依來源呈現前棟可辨材料；窗間未分界及未知側背、主屋頂保留中性；未重新測繪、補色或更動幾何。本模型為公開外觀近似，沒有重建室內，也未實體試印。
+
+實照支持白色折板端面、灰藍柱、深窗格與中央紅門；下窗混合實裙、未分界白磚帶及未知屋頂保持中性，插畫只辨形不供配色。
+
+[下載 STL](model.stl) · [原單色 Blender](scene.blend) · [參數化來源](build_model.py) · [驗證結果](validation.json)
 
 [新增34件列印幾何補查與細節警示](../../../qa/printability-20261013/README.md)
-
 
 官方索引代碼 M11。公開外觀近似模型，非測繪或BIM。
 
@@ -54,3 +57,4 @@
 
 照片版權屬原權利人；沒有轉授原建築設計或照片權利。不同拍攝日期不等於已核實目前全部外觀。
 
+[現版模型檔案校驗](appearance/SHA256SUMS) · [展示校驗](display/SHA256SUMS)。
