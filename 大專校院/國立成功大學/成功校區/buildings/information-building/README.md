@@ -16,12 +16,12 @@
 
 **同一項目材色更新（count_delta = 0），保留原 2452 三角面；僅有證正面與單一磚短端補近似色，入口、另一端、背面及屋面保中性。不是現況精測或全館精確色彩復原。**
 
-| 正面斜視 | 背面斜視 | 正面 |
-|---|---|---|
-| ![預覽](preview.png) | ![背斜](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂面](top.png) | ![入口](entry-detail.png) | ![立面](facade-detail.png) |
-| ![頂框](roof-detail.png) |  |  |
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![預覽](display/preview-640.webp)](display/preview.webp)<br>正面斜視 | [![背斜](display/rear-640.webp)](display/rear.webp)<br>背面斜視 | [![正面](display/front-640.webp)](display/front.webp)<br>正面 |
+| [![背面](display/back-640.webp)](display/back.webp)<br>背面 | [![西側](display/west-640.webp)](display/west.webp)<br>西側 | [![東側](display/east-640.webp)](display/east.webp)<br>東側 |
+| [![頂面](display/top-640.webp)](top.png)<br>頂面 | [![入口](display/entry-detail-640.webp)](entry-detail.png)<br>入口 | [![立面](display/facade-detail-640.webp)](facade-detail.png)<br>立面 |
+| [![頂框](display/roof-detail-640.webp)](roof-detail.png)<br>頂框 |  |  |
 
 ## 材色範圍與限制
 
@@ -59,11 +59,8 @@ blender -b --python-exit-code 1 --python verify_color_scene.py
 
 # 國立成功大學｜資訊大樓高棟
 
-## 模型預覽
+舊單色預覽與其原始說明見[歷史模型包](https://github.com/hplin50643/taiwan-buildings-3d/tree/d1ff3b3499b3f2f2bf7f648347a2e5886eba5c04/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8/%E6%88%90%E5%8A%9F%E6%A0%A1%E5%8D%80/buildings/information-building)。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| ![正面](previews/front.png) | ![背面](previews/rear.png) |  |
 
 第七批；成功校區。尺寸 150 × 142 × 143 mm，最長邊150 mm含底座，各件比例獨立。
 
@@ -124,3 +121,7 @@ python validate_model.py
 本整合版使用固定共同邊方向後插值的 `validate_sections.py` 與 [0.2 mm 截面結果](cross_sections.json)，避免同一邊浮點方向差異造成假斷環。原始 STL 幾何未修改。舊截面程式有閉合斷言，既有通過結果不代表曾有破面；此處以新版重跑結果為準。
 
 另提供 `check_thin.py` 與 [新增 0.8 mm 薄特徵輔助篩查](thin-feature-check.json)：每 1 mm 水平取樣，先確認輪廓閉合與有效，再作半徑 0.4 mm 形態開運算。這不是切片器、完整壁厚分析或實體試印，尖屋頂、銳角也會造成損失，不能據此宣稱無支撐或列印成功。執行前請安裝 requirements.txt。
+
+### 展示圖校驗
+
+現行縮圖使用 WebP，可點圖放大。模型與原驗證報告未改；[本次展示圖校驗](display/manifest.json)及[遷移前的歷史版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/d1ff3b3499b3f2f2bf7f648347a2e5886eba5c04/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8/%E6%88%90%E5%8A%9F%E6%A0%A1%E5%8D%80/buildings/information-building)保留原圖、重建與校驗的追溯路徑。

@@ -1,0 +1,108 @@
+{
+  "original_commit": "d1ff3b3499b3f2f2bf7f648347a2e5886eba5c04",
+  "archived_package": "https://github.com/hplin50643/taiwan-buildings-3d/tree/d1ff3b3499b3f2f2bf7f648347a2e5886eba5c04/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8/%E6%88%90%E5%8A%9F%E6%A0%A1%E5%8D%80/buildings/ncku-56-rotate-truss-pavilion",
+  "source_model": {
+    "scene.blend": "6c8ed7ecfc80799188f4ab5b7ad70745cde283e11a87763f71e6c2d925beaf99",
+    "model.stl": "d132008d323bc951b97a9c49ca25c2df82bdc20ffc5f7da12cec30a5cc422220",
+    "model.3mf": "1e8891af97134fc978cb98ed014d623cdcc93529b071b6a0ba50526e85cc83db",
+    "render_model.py": "e34bbdd152b3faa8041b0785bba843f2105bd6c944f9dee8b1dd97b31edb03e5",
+    "palette.json": "60249fc811badfe396c56a2e02b2e4913830b2d971a29d81ce6e7181696b9fa8"
+  },
+  "views": {
+    "previews/elevation.png": {
+      "png_git": "c26b482d85e4eb3311c05f57cede21835ea51dc1",
+      "png_sha256": "85afc0209852ad279d6c859f89a4d672f96040f7d0f3db09cb590e17a2da97fd",
+      "png_bytes": 1559001,
+      "rgba_sha256": "11e8eb413afba5d2e60118d73fa04a0f04a427eadbb63f26d71bd433b11dbbba",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "with_alpha": false,
+      "thumb": "elevation-640.webp",
+      "thumb_sha256": "3ae6fab77cad64475eaa6316d44eda92a43bb982def5352a56e1bf1d61b21296",
+      "thumb_bytes": 11226,
+      "thumb_size": [
+        640,
+        640
+      ],
+      "pixel_replay": "Exact decoded RGBA from the package renderer without PNG input (Blender 4.3.2)."
+    },
+    "previews/front.png": {
+      "png_git": "6b0079e497e3836ab4b8b15fe6217881f6f36eb7",
+      "png_sha256": "d38dc8d0fc780af92598ffcb84ce5b2fc4c937b5e74463382498f46ff00e1559",
+      "png_bytes": 1760357,
+      "rgba_sha256": "adf42be304f6beaf71023017cf09bb90a31d97d0f1956e38d40f24279ba913a6",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "with_alpha": false,
+      "thumb": "front-640.webp",
+      "thumb_sha256": "5a772bb30df1731430c1b670bbe252984684612cfc49cfa2555fc444eef4f469",
+      "thumb_bytes": 22004,
+      "thumb_size": [
+        640,
+        640
+      ],
+      "pixel_replay": "Exact decoded RGBA from the package renderer without PNG input (Blender 4.3.2)."
+    },
+    "previews/left_oblique.png": {
+      "png_git": "26d340f46692268419344c4baa43f1e3f0cd9131",
+      "png_sha256": "5254518276620d7d1e1975844076472736394d5a4e39d238172594a3ab731ccf",
+      "png_bytes": 1734166,
+      "rgba_sha256": "71cb69397e8837e99fade0fd7ab36b508bff88e0df4f80465e718fd1c78fae9f",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "with_alpha": false,
+      "thumb": "left_oblique-640.webp",
+      "thumb_sha256": "88a777ee5972490b9cf4688bc2fb0b6afd6a5308066aef11505c0156c164df04",
+      "thumb_bytes": 16012,
+      "thumb_size": [
+        640,
+        640
+      ],
+      "pixel_replay": "Exact decoded RGBA from the package renderer without PNG input (Blender 4.3.2)."
+    },
+    "previews/rear.png": {
+      "png_git": "d69b8375510d9c54f5b04b39100ee547d05b3dc0",
+      "png_sha256": "fe5d8396ff980c181fb0bfbe050532957a1560ec976e3a2ff89d6dac8989fe65",
+      "png_bytes": 1744812,
+      "rgba_sha256": "0af94337f3ab563cfb4e2c70f9a47b4555eb9997d7ea34aa2dbdcd9b178cbed6",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "with_alpha": false,
+      "thumb": "rear-640.webp",
+      "thumb_sha256": "a443e1b60473c1148396ced3efe5416cde1cc74b949df81fbee24bb0a1702e40",
+      "thumb_bytes": 19840,
+      "thumb_size": [
+        640,
+        640
+      ],
+      "pixel_replay": "Exact decoded RGBA from the package renderer without PNG input (Blender 4.3.2)."
+    },
+    "previews/top.png": {
+      "png_git": "cc831c83bb3ab4b19fe9971bdafb312fb0362766",
+      "png_sha256": "f13d4889d20b18350fd76e909a55bd4ad35ca939b5c546d8345c849267eb330a",
+      "png_bytes": 1610322,
+      "rgba_sha256": "40f71977241a43aeebb6057b31f06b72150a0b3e83b75f51e57f561dd32cf0c1",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "with_alpha": false,
+      "thumb": "top-640.webp",
+      "thumb_sha256": "4bbe9981673afcd800f221766e3947dbb5bbdd88b854ee163d44ec89c2601df6",
+      "thumb_bytes": 5804,
+      "thumb_size": [
+        640,
+        640
+      ],
+      "pixel_replay": "Exact decoded RGBA from the package renderer without PNG input (Blender 4.3.2)."
+    }
+  }
+}

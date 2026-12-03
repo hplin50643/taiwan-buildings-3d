@@ -4,20 +4,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面斜視<br>![實際 STL 正面斜視](previews/front.png) | 背面斜視<br>![實際 STL 背面斜視](previews/rear.png) |  |
+| [![實際 STL 正面斜視](display/front-640.webp)](previews/front.png)<br>正面斜視 | [![實際 STL 背面斜視](display/rear-640.webp)](previews/rear.png)<br>背面斜視 | [![俯視圖](display/top-640.webp)](previews/top.png)<br>俯視圖 |
 
 本正式交付版已通過限定範圍的獨立幾何、完整性與重現性審核。模型、場景、六張預覽、程式及數值證據與受審版本完全相同；[獨立審核摘要](INDEPENDENT-REVIEW.zh-TW.md) 說明條件與限制。原始法向診斷的 1,430 筆短弦仍維持 `passed=false`，局部背襯證據不等同所有方向壁厚通過，亦尚未完成實機列印。
 
-## 實際 STL 正反視圖
-
-以下兩張圖均由本包實際 STL 渲染；材質僅供構件辨識，來源照片不包含在模型包內。
-
-
-[下載 STL](model.stl) · [Blender 場景](scene.blend) · [俯視圖](previews/top.png)
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 俯視圖<br>![俯視圖](previews/top.png) |  |  |
 
 依公開圖面與實景製作的**整棟外觀近似模型**。範圍是成功校區大新園東棟的玻璃廳、混凝土服務尾端及主要地台；不包含另一西棟、舊官舍或跨園長廊。
 
@@ -85,3 +75,8 @@ STL輸出座標為+X東、+Y北、+Z上；程式中的建築平面參數採X東�
 查證日期：2026-10-15。發布／上傳日期不等於攝影日期。部分圖面外部標題與圖內定位箭頭不符，棟別按圖內位置與門窗節奏交叉判讀。校方2905未作本模型直接幾何證據。
 
 原照片與建築圖面權利屬原權利人，模型包不重新散布它們。此模型不是校方或設計者認可的官方成果。
+
+### 展示圖校驗
+
+現行縮圖使用 WebP，可點圖放大。模型與原驗證報告未改；[本次展示圖校驗](display/manifest.json)及[遷移前的歷史版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/d1ff3b3499b3f2f2bf7f648347a2e5886eba5c04/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8/%E6%88%90%E5%8A%9F%E6%A0%A1%E5%8D%80/buildings/new-garden-east-pavilion)保留原圖、重建與校驗的追溯路徑。
+原封存清單對應上述歷史版本；現行檔案清單請使用 `SHA256SUMS`。
