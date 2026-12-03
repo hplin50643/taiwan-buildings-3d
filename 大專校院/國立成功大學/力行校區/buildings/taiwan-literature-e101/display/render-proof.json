@@ -1,0 +1,123 @@
+{
+  "parent": "a75b5d1886f37812db757ebc974823ef346c7be1",
+  "blender": "4.3.2",
+  "samples": 48,
+  "scene": {
+    "scene": "ee51978697eb717dc2d46c25ff1f3fefea2271ec4627cd294016ce5fc29b4628",
+    "proof": "4302f22d290d1f9be5dde86c10cce45f072d46d87b86ef09006fef38d770f4fb",
+    "vertices": 1200,
+    "faces": 2400,
+    "materials": 7,
+    "material_faces": [
+      539,
+      1061,
+      211,
+      432,
+      72,
+      58,
+      27
+    ]
+  },
+  "images": [
+    {
+      "view": "front",
+      "width": 1200,
+      "height": 1200,
+      "model_source_sha256": "ee51978697eb717dc2d46c25ff1f3fefea2271ec4627cd294016ce5fc29b4628",
+      "original_path": "appearance/previews/front.png",
+      "png_sha256": "e0cf347f44e1191c38d7b5fc642bef074affb3eb5784611c2b2e1890b50a4fe0",
+      "rgba_sha256": "028b3174b695fa69aaf59e427ecc05077f0561da14ddc397443030dda8e2030b",
+      "thumb_path": "display/front-640.webp",
+      "thumb_sha256": "c60051321876ef7cf3cdfff96c5f13935e4ed230b559041047ba3f2a75c1e3a1",
+      "camera": [
+        -180,
+        -240,
+        125
+      ],
+      "target": [
+        0,
+        0,
+        14
+      ],
+      "ortho_scale": 210,
+      "original_snapshot": "a75b5d1886f37812db757ebc974823ef346c7be1",
+      "full_path": "display/front.webp",
+      "full_sha256": "15b27dc1c77a8937cb78632c6408e9b8af3078b4d7cb14a1e4661d0fc071f5a1"
+    },
+    {
+      "view": "rear",
+      "width": 1200,
+      "height": 1200,
+      "model_source_sha256": "ee51978697eb717dc2d46c25ff1f3fefea2271ec4627cd294016ce5fc29b4628",
+      "original_path": "appearance/previews/rear.png",
+      "png_sha256": "6b00339c676e81f2c02d85f2d05c7173d2a6ffe1e865e4c6098cd34b3ee25a08",
+      "rgba_sha256": "a16bd8fdd53bf6e51e8c926cf54c7d5efb8c3470972392be5626b9794eb74681",
+      "thumb_path": "display/rear-640.webp",
+      "thumb_sha256": "5a4455e016eb5f72abcddb36e21a3d8e64c526dbad8dcf84061d0e9afdba5858",
+      "camera": [
+        180,
+        240,
+        125
+      ],
+      "target": [
+        0,
+        0,
+        14
+      ],
+      "ortho_scale": 210,
+      "original_snapshot": "a75b5d1886f37812db757ebc974823ef346c7be1",
+      "full_path": "display/rear.webp",
+      "full_sha256": "b704a7f94a0a45a31760687fcdddabd71c98d51746167b8f48de7ec96f9de144"
+    },
+    {
+      "view": "elevation",
+      "width": 1200,
+      "height": 1200,
+      "model_source_sha256": "ee51978697eb717dc2d46c25ff1f3fefea2271ec4627cd294016ce5fc29b4628",
+      "original_path": "appearance/previews/elevation.png",
+      "png_sha256": "adb45132076e03db02cb8047bc79c58c2a31fd068e3a546220688fd78fa90537",
+      "rgba_sha256": "8313121ef59a6084c394d31d765b99e6c32530b04666a3fb26ea8f16fc805b70",
+      "thumb_path": "display/elevation-640.webp",
+      "thumb_sha256": "b002c5d70a880534267dba506e5d0bf5649baf787d33137718d7cee52caf2d64",
+      "camera": [
+        0,
+        -290,
+        20
+      ],
+      "target": [
+        0,
+        0,
+        18
+      ],
+      "ortho_scale": 180,
+      "original_snapshot": "a75b5d1886f37812db757ebc974823ef346c7be1",
+      "full_path": "display/elevation.webp",
+      "full_sha256": "497c0b7506ee045a41f2d9be87cc3f4fc26b53da621349afbd06b71fb50da159"
+    },
+    {
+      "view": "top",
+      "width": 1200,
+      "height": 1200,
+      "model_source_sha256": "ee51978697eb717dc2d46c25ff1f3fefea2271ec4627cd294016ce5fc29b4628",
+      "original_path": "appearance/previews/top.png",
+      "png_sha256": "4d65a5cef67e3d9299a1b796f132b1176eb7ffcb676c392f3a07ee6a8b56301b",
+      "rgba_sha256": "7282e25b5372ff4dfa870ce3e4cfa870e1ba8a69ccc3e9b4832fb6c73c6142f7",
+      "thumb_path": "display/top-640.webp",
+      "thumb_sha256": "b6967e984ae24515f8cd6a9e349a770a5cf7e446d0970611ef9a10f85f6a4931",
+      "camera": [
+        0,
+        0,
+        350
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "ortho_scale": 180,
+      "original_snapshot": "a75b5d1886f37812db757ebc974823ef346c7be1",
+      "full_path": "display/top.webp",
+      "full_sha256": "accf973d5656a8af60e089265b05b3be515a9b1798565bfb047b0b86ceb4dc93"
+    }
+  ]
+}

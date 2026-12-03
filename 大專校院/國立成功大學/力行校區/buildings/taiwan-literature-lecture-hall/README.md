@@ -5,14 +5,15 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面原幾何配色<br>![正面](appearance/previews/front.png) | 背面與未見面保持中性<br>![背面](appearance/previews/rear.png) |  |
+| [![正面斜視](display/front-640.webp)](display/front.webp)<br>正面斜視 | [![背面斜視](display/rear-640.webp)](display/rear.webp)<br>背面斜視 | [![正立面](display/elevation-640.webp)](display/elevation.webp)<br>正立面 |
+| [![頂視](display/top-640.webp)](display/top.webp)<br>頂視 |  |  |
 
 第十批，力行校區。尺寸 150 × 110 × 60 mm，底座最長邊150 mm，每件比例獨立。
 
 ## 最新八材質外觀版（2026-10-20）
 
 
-[來源界線與四視角](appearance/README.md) · [表面色 3MF](appearance/e107-appearance.3mf) · [可編輯場景](appearance/scene.blend)
+[外觀來源與限制](appearance/README.md) · [表面色 3MF](appearance/e107-appearance.3mf) · [可編輯場景](appearance/scene.blend)
 
 依官方 2023 來源照片登錄前面象牙抹灰、木窗內緣、左側木橫帶、近坡灰瓦與灰金屬小雨遮。原平面窗間細條因跨域三角面不能分離，保持淺色，不宣稱完整木框復原；背面、遠坡與小突出段中性。原STL與歷史QA不變，不是新增幾何。原單色正面（歷史檔案留存，不作本頁預覽）／原單色背面（歷史檔案留存，不作本頁預覽）
 
@@ -79,3 +80,5 @@ python validate_model.py
 兩張校方 GIS 實拍可交叉核對白色三角山牆，故採雙坡屋頂；細折簷以較厚連續屋簷簡化。
 - [實拍角度一（q38153）](https://db.nckumap.ncku.edu.tw/nckugis/public/uploadfiles.htm?action=listImg&q=38153)
 - [實拍角度二（q38152）](https://db.nckumap.ncku.edu.tw/nckugis/public/uploadfiles.htm?action=listImg&q=38152)
+
+[展示圖與重繪校驗](display/README.md)。縮圖採 WebP；點縮圖可開啟已核對的原尺寸無損 WebP。
