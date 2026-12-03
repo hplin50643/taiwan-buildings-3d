@@ -2,25 +2,24 @@
 
 ## 模型預覽
 
-
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面原幾何配色<br>![正面](appearance/previews/front.png) | 背面與未見面保持中性<br>![背面](appearance/previews/rear.png) |  |
+| [![正面斜視](display/front-current-640.webp)](display/front-current.webp)<br>正面斜視 | [![背面斜視](display/rear-current-640.webp)](display/rear-current.webp)<br>背面斜視 | [![正立面](display/elevation-current-640.webp)](display/elevation-current.webp)<br>正立面 |
+| [![頂視](display/top-current-640.webp)](display/top-current.webp)<br>頂視 |  |  |
 
 [返回校區圖鑑](../../README.md) · [返回臺大總圖鑑](../../../README.md)
 
-## 最新六材質外觀版（2026-10-20）
+## 模型下載與配色
 
+現版含中央凸出翼左側屋坡三個既有三角面的深灰近似；未擴至主屋坡、後坡、底簷或門廊；未重新測繪、補色或更動幾何。本模型為公開外觀近似，沒有重建室內，也未實體試印。
 
 [來源界線與四視角](appearance/README.md) · [表面色 3MF](appearance/admin-appearance.3mf) · [可編輯場景](appearance/scene.blend)
 
 依官方照片登錄紅橘磚牆、淡灰四柱與柱頭、凹窗及前屋坡；深門廊和未知背面中性。原STL與歷史QA不變，不是新增幾何。原單色正面（歷史檔案留存，不作本頁預覽）／原單色背面（歷史檔案留存，不作本頁預覽）
 
-
-[下載 STL](model.stl) · [Blender 場景](scene.blend) · [參數化來源](build_model.py) · [驗證結果](validation.json)
+[下載 STL](model.stl) · [原單色 Blender](scene.blend) · [參數化來源](build_model.py) · [驗證結果](validation.json)
 
 [新增34件列印幾何補查與細節警示](../../../qa/printability-20261013/README.md)
-
 
 公開外觀照片衍生的簡化列印模型，非測繪模型。官方索引代碼：M50。
 
@@ -44,7 +43,7 @@
 ## 檔案及重建
 - model.stl：列印檔。model.obj：交換格式。
 - scene.blend：由交付 STL 匯入的單網格場景，可編修網格；參數化來源為 build_model.py。
-- previews/front.png、rear.png、elevation.png：直接渲染交付 STL，非概念圖。
+- 工程驗證用的單色預覽（previews/front.png、rear.png、elevation.png）：直接渲染交付 STL，非概念圖。
 - Python 3.12；pip install -r requirements.txt；python build_model.py。
 - Blender 4.3.2：blender -b -t 2 -P render_preview.py。
 - python validate_model.py。此檢查會在暫存目錄獨立重建及重新開啟已儲存場景，並不修補交付 STL。
@@ -58,3 +57,5 @@
 - [臺大官方臺北校區建物索引，檢索標題日期2026-08-17](https://cpo.ntu.edu.tw/map/C_01_list.pdf)
 
 來源頁的照片版權屬原權利人；本資料夾不含來源照片或校徽貼圖。腳本與幾何為依公開外觀重新製作；未授予第三方建築設計或照片的權利。
+
+[現版模型檔案校驗](PUBLIC-MODEL-SHA256SUMS) · [展示校驗](display/SHA256SUMS)。
