@@ -5,7 +5,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面](appearance/display/front-640.webp)](appearance/previews/front.png) | [![背側](appearance/display/rear-640.webp)](appearance/previews/rear.png) | [![正立面](appearance/display/elevation-640.webp)](appearance/previews/elevation.png) |
+| [![正面](appearance/display/front-640.webp)](appearance/display/front.webp) | [![背側](appearance/display/rear-640.webp)](appearance/display/rear.webp) | [![正立面](appearance/display/elevation-640.webp)](appearance/display/elevation.webp) |
 | 正面 | 背側 | 正立面 |
 | [![俯視](appearance/display/top-640.webp)](appearance/previews/top.png) |  |  |
 | 俯視 |  |  |
@@ -38,7 +38,7 @@
 - `model.stl`：毫米單位，與底座合成的單一實體。最長邊為 150 mm（含底座）；各棟獨立縮放，不適合直接拼成等比例校園。
 - `build_model.py`：完整可攜參數化原始程式，無外部貼圖、私有路徑或參考照片依賴。
 - `scene.blend`：由交付 STL 匯入，只有一個建築網格，可在 Blender 編輯頂點；細部參數請修改 Python 後重建。
-- `previews/front.png`、`rear.png`、`elevation.png`：由實際交付 STL 產生。
+- `appearance/display/front.webp`、`appearance/display/rear.webp`、`appearance/display/elevation.webp`：由實際交付 STL 產生。
 - `validate_model.py`、`validation.json`：可重跑的幾何與重建驗證。
 
 建議 Python 3.12，在虛擬環境執行：

@@ -4,7 +4,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面](display/front-640.webp)](previews/front.png) | [![背側](display/rear-640.webp)](previews/rear.png) | [![正立面](display/elevation-640.webp)](previews/elevation.png) |
+| [![正面](display/front-640.webp)](previews/front.png) | [![背側](display/rear-640.webp)](display/rear.webp) | [![正立面](display/elevation-640.webp)](previews/elevation.png) |
 | 正面 | 背側 | 正立面 |
 | [![俯視](display/top-640.webp)](previews/top.png) |  |  |
 | 俯視 |  |  |
