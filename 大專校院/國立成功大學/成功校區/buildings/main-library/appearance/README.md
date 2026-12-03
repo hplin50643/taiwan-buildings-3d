@@ -4,8 +4,12 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>![正面](previews/front.png) | 背面保持中性<br>![背面](previews/rear.png) | ![正立面](previews/elevation.png) |
-| ![頂視](previews/top.png) |  |  |
+| [![正面](display/front-640.webp)](previews/front.png) | [![背側](display/rear-640.webp)](previews/rear.png) | [![正立面](display/elevation-640.webp)](previews/elevation.png) |
+| 正面 | 背側 | 正立面 |
+| [![俯視](display/top-640.webp)](previews/top.png) |  |  |
+| 俯視 |  |  |
+
+點圖可看原尺寸；[目前圖檔的校驗與重繪](display/README.md)。
 
 [表面色 3MF](nckulib-appearance.3mf) · [可編輯 Blender](scene.blend) · [材質色表](palette.json) · [逐面指派與依據](face-materials.json) · [原 STL](../model.stl)
 
@@ -34,7 +38,7 @@
 
 [交換／拓撲 QA](qa/exchange-validation.json)核對原座標與面序、全部面材質、單連通、有向水密邊、頂點 link 單環、正體積與零退化／重複面；lib3mf 嚴格讀取零警告，實際編輯單材質再存讀，其他材質及面指派不變。SDK 六位小數量化誤差另列。
 
-[Blender 存讀與編輯](qa/scene-validation.json) · [渲染記錄](qa/render-manifest.json) · [獨立重建](qa/rebuild-validation.json)
+[Blender 存讀與編輯](qa/scene-validation.json) · [原 PNG 渲染記錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/0cd5d204cc86b521e9bd65d7cc9450c2eb0c3908/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8/%E6%88%90%E5%8A%9F%E6%A0%A1%E5%8D%80/buildings/main-library/appearance/qa/render-manifest.json) · [現版像素與校驗](display/render-proof.json) · [獨立重建](qa/rebuild-validation.json)
 
 ## 製造限制照舊
 

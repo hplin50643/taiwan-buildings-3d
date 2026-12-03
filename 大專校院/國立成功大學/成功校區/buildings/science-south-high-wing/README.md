@@ -5,14 +5,19 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面與來源支持區域<br>![正面](appearance/previews/front.png) | 端部有來源／未賦色面中性<br>![背面](appearance/previews/rear.png) |  |
+| [![正面](appearance/display/front-640.webp)](appearance/previews/front.png) | [![背側](appearance/display/rear-640.webp)](appearance/previews/rear.png) | [![正立面](appearance/display/elevation-640.webp)](appearance/previews/elevation.png) |
+| 正面 | 背側 | 正立面 |
+| [![俯視](appearance/display/top-640.webp)](appearance/previews/top.png) |  |  |
+| 俯視 |  |  |
 
-## 2 材質外觀版（2026-10-21）
+點圖可看原尺寸；[目前圖檔的校驗與重繪](appearance/display/README.md)。
+
+## 現版三材質外觀（2026-11-14 局部修正）
 
 
 [來源界線與四視角](appearance/README.md) · [表面色 3MF](appearance/nckuscisouth-appearance.3mf) · [可編輯場景](appearance/scene.blend)
 
-僅依2018官方正照將150個原粗百葉盒賦綠；密度與配置沿用簡化模型，不補完整綠面，白箱框、開放廊背、其他牆窗與屋頂中性。 原 STL 與歷史 QA 不變；這是外觀改善，不是新增幾何。原單色正面（歷史檔案留存，不作本頁預覽）／原單色背面（歷史檔案留存，不作本頁預覽）
+僅依2018官方正照將150個原粗百葉盒賦綠；密度與配置沿用簡化模型，不補完整綠面，僅最低列第三個前框完整外環近似灰白；其餘箱框、開放廊背、其他牆窗與屋頂維持中性。 原 STL 與歷史 QA 不變；這是外觀改善，不是新增幾何。原單色正面（歷史檔案留存，不作本頁預覽）／原單色背面（歷史檔案留存，不作本頁預覽）
 
 
 第九批；成功校區。尺寸 150 × 132 × 119 mm，含底座最長邊150 mm；各件獨立比例。
