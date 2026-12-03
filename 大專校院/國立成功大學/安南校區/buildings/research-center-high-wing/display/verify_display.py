@@ -14,7 +14,7 @@ def main():
  for n,h in x['source_sha256'].items():assert sha(R/n)==h,n
  for r in x['views'].values():
   o=R/r['asset'];t=D/r['thumbnail']
-  assert sha(o)==r['png_sha256'] and sha(t)==r['thumb_sha256'],r['asset']
+  assert sha(o)==r.get('asset_sha256',r['png_sha256']) and sha(t)==r['thumb_sha256'],r['asset']
   assert pixels(o)==(r['dimensions'],r['rgba_sha256']),r['asset']
   with Image.open(t) as k:assert k.format=='WEBP' and list(k.size)==r['thumb_dimensions'] and max(k.size)==640
  if a.rebuild:
@@ -22,7 +22,7 @@ def main():
    d=Path(td)
    for n in ['render_color.py','palette.json','color-mesh.npz']:shutil.copyfile(R/n,d/n)
    subprocess.run([a.blender,'-b','--factory-startup','-t','3','--python-exit-code','9','--python',str(d/'render_color.py')],check=True)
-   for r in x['views'].values():assert pixels(d/r['asset'])==(r['dimensions'],r['rgba_sha256']),r['asset']
+   for r in x['views'].values():assert pixels(d/r.get('legacy',r['asset']))==(r['dimensions'],r['rgba_sha256']),r['asset']
  print('PASS')
 if __name__=='__main__':main()
 

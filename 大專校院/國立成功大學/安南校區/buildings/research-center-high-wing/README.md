@@ -4,8 +4,8 @@
 
 | 前斜視 | 後斜視 | 正面 |
 |---|---|---|
-| [![前斜視](display/preview-640.webp)](preview.png) | [![後斜視](display/rear-640.webp)](rear.png) | [![正面](display/front-640.webp)](front.png) |
-| [![背面](display/back-640.webp)](back.png) | [![西側](display/west-640.webp)](west.png) | [![東側](display/east-640.webp)](east.png) |
+| [![前斜視](display/preview-640.webp)](display/preview.webp) | [![後斜視](display/rear-640.webp)](display/rear.webp) | [![正面](display/front-640.webp)](front.png) |
+| [![背面](display/back-640.webp)](back.png) | [![西側](display/west-640.webp)](display/west.webp) | [![東側](display/east-640.webp)](display/east.webp) |
 | [![頂視](display/top-640.webp)](top.png) | [![前凸橫帶](display/entry-detail-640.webp)](entry-detail.png) | [![原柱前面](display/facade-detail-640.webp)](facade-detail.png) |
 | [![未完成屋面](display/roof-detail-640.webp)](roof-detail.png) | | |
 
@@ -33,8 +33,8 @@
 
 ## QA與列印限制
 
-原STL／三角multiset、封閉正體積、3MF索引與隔離重建見`COLOR-*QA.json`；重開見`SCENE-QA.json`；10張1200×900圖及三欄/hash見`DELIVERY-QA.json`。人工視看另交父終審。
+原STL／三角multiset、封閉正體積、3MF索引與隔離重建見`COLOR-*QA.json`；重開見`SCENE-QA.json`；10張1200×900圖及三欄/hash見[原交付校驗](https://github.com/hplin50643/taiwan-buildings-3d/blob/a02a2f0b91aacadfe4a4ee0972df6af7b405fc57/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8/%E5%AE%89%E5%8D%97%E6%A0%A1%E5%8D%80/buildings/research-center-high-wing/DELIVERY-QA.json)。人工視看另交父終審。
 
 **未實際列印。** 2展示材非已驗證四色工程，材料映射、支撐、薄細部強度與切片另驗，不保證直接多料成功。
 
-[現行展示圖校驗](display/README.md)保留各原尺寸的原檔與可重繪像素證據。舊單色圖僅供歷史追溯，不是目前展示。
+[現行展示圖校驗](display/README.md)保留原尺寸放大入口與可重繪像素證據。舊單色圖僅供歷史追溯，不是目前展示。
