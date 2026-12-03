@@ -4,12 +4,12 @@
 
 **count_delta = 0；原 STL／建模程式位元組與 3894 三角面不變，150 × 138 × 59.9 mm。只為照片能唯一對位的三弧陽台內院面補彩，其他未證外面／北面／屋頂保持中性，並非整棟精確實色復原。** 原模型很簡化；色彩不替其幾何、門窗與尺寸精度背書。不含相鄰 A039。
 
-| 整體 | 後向 | 正向 |
-|---|---|---|
-| ![整體](preview.png) | ![後向](rear.png) | ![正向](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂面](top.png) | ![入口](entry-detail.png) | ![弧台與欄板](corridor-detail.png) |
-| ![屋面](roof-detail.png) |  |  |
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![整體](display/preview-640.webp)](display/preview.webp)<br>整體 | [![後向](display/rear-640.webp)](display/rear.webp)<br>後向 | [![正向](display/front-640.webp)](display/front.webp)<br>正向 |
+| [![背面](display/back-640.webp)](display/back.webp)<br>背面 | [![西側](display/west-640.webp)](display/west.webp)<br>西側 | [![東側](display/east-640.webp)](display/east.webp)<br>東側 |
+| [![頂面](display/top-640.webp)](display/top.webp)<br>頂面 | [![入口](display/entry-detail-640.webp)](entry-detail.png)<br>入口 | [![弧台與欄板](display/corridor-detail-640.webp)](corridor-detail.png)<br>弧台與欄板 |
+| [![屋面](display/roof-detail-640.webp)](roof-detail.png)<br>屋面 |  |  |
 
 ## 材質範圍與限制
 
@@ -43,14 +43,11 @@
 
 # 國立成功大學｜管理學院綜合大樓
 
-## 模型預覽
+## 歷史單色預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| ![正面](previews/front.png) | ![背面](previews/rear.png) |  |
+[歷史單色預覽](https://github.com/hplin50643/taiwan-buildings-3d/tree/accf5fd2215168ab1138a2a8bd1b83d2c3e1668d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/management-college-building/previews)，不作本頁的現版展示。
 
 第十二批；光復校區。校方GIS A040，財產校碼R1A-34-0。尺寸約 150 × 138 × 59.9 mm，含底座最長邊150 mm，各件獨立比例。
-
 
 ## 建模範圍與近似
 
@@ -76,7 +73,7 @@
 ## 檔案與重建
 
 - [模型 STL](model.stl)、[可編輯 Blender](scene.blend)
-- [正面原圖](previews/front.png)、[背面原圖](previews/rear.png)、[立面圖](previews/elevation.png)，均從實際 STL 產生
+- [正面原圖](https://github.com/hplin50643/taiwan-buildings-3d/blob/accf5fd2215168ab1138a2a8bd1b83d2c3e1668d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/management-college-building/previews/front.png)、[背面原圖](https://github.com/hplin50643/taiwan-buildings-3d/blob/accf5fd2215168ab1138a2a8bd1b83d2c3e1668d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/management-college-building/previews/rear.png)、[立面圖](https://github.com/hplin50643/taiwan-buildings-3d/blob/accf5fd2215168ab1138a2a8bd1b83d2c3e1668d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/management-college-building/previews/elevation.png)，均從實際 STL 產生
 - `pip install -r requirements.txt` 後執行 `python build_model.py`
 - `blender -b -t 2 -P render_preview.py` 重建 Blender 與預覽
 - `python validate_model.py` 重驗原始 STL 法線、邊/頂點流形、封閉、單一連通表面、無額外內部空腔殼、正體積、乾淨重建雜湊與 Blender 幾何一致性
@@ -84,8 +81,6 @@
 - `python check_thin.py` 執行每1 mm取樣、0.8 mm形態開運算薄特徵輔助篩查
 - [原始驗證](validation.json)、[截面結果](cross_sections.json)、[薄特徵結果](thin-feature-check.json)、[結構化來源](sources.json)
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 立面圖<br>![立面圖](previews/elevation.png) |  |  |
-
 任一原始驗證false或程式非零退出碼，整批均不可封版；沒有窮盡自交檢測或實體列印保證。原始參考照片與地圖只供內部核對，不放公開包。
+
+[展示圖與校驗](display/README.md)。點選縮圖可查看同視角原尺寸。
