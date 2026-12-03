@@ -20,7 +20,7 @@
 | :---: | :---: | :---: |
 | [![預覽](display/preview-640.webp)](display/preview.webp)<br>正面斜視 | [![背斜](display/rear-640.webp)](display/rear.webp)<br>背面斜視 | [![正面](display/front-640.webp)](display/front.webp)<br>正面 |
 | [![背面](display/back-640.webp)](display/back.webp)<br>背面 | [![西側](display/west-640.webp)](display/west.webp)<br>西側 | [![東側](display/east-640.webp)](display/east.webp)<br>東側 |
-| [![頂面](display/top-640.webp)](top.png)<br>頂面 | [![入口](display/entry-detail-640.webp)](entry-detail.png)<br>入口 | [![立面](display/facade-detail-640.webp)](facade-detail.png)<br>立面 |
+| [![頂面](display/top-640.webp)](display/top.webp)<br>頂面 | [![入口](display/entry-detail-640.webp)](entry-detail.png)<br>入口 | [![立面](display/facade-detail-640.webp)](facade-detail.png)<br>立面 |
 | [![頂框](display/roof-detail-640.webp)](roof-detail.png)<br>頂框 |  |  |
 
 ## 材色範圍與限制
