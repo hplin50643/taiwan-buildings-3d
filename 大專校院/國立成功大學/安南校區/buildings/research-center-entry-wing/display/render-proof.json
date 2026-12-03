@@ -1,0 +1,184 @@
+{
+  "blender": "4.3.2",
+  "base_commit": "9abf0930a03b2e1fdb318b93a386fc1100dd0def",
+  "source_sha256": {
+    "color-mesh.npz": "0a8341217488a4f9ae82bdd7993d7dae0a4d46f02a8886523878a9bed2518e5c",
+    "palette.json": "c62f9399725cffc525c050aa402b4e129ddcb01ea98ea01854ff6b6f7957e2fc",
+    "render_color.py": "2636ef5cf09304676b4d521e4dc39dc5d62fb8ba241017c78bae726f3af4d458",
+    "model.stl": "fea1a92c55b182504134d309d882270267286093a782220c9a8f8170ce19bbe2",
+    "appearance.3mf": "373c2882fcc85c246ed27611f3af0e6fc831e0bf8edc29591690acb64254dab5",
+    "scene.blend": "837ad677c53b770a6971372f7371ee10ba4a367ac4c3fb83bef6d364c34848ff"
+  },
+  "views": {
+    "preview": {
+      "png_sha256": "52e5bb6a726ba35c493caabd8b0ad31f4cb0ac251ca5386e2d58e5211e908b7f",
+      "png_size": 886225,
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "e9bf190ccfdb2e92363a61f5159dece67b816de54b6f1e9c46b8bd76ee45c840",
+      "asset": "preview.png",
+      "thumbnail": "preview-640.webp",
+      "thumb_bytes": 10492,
+      "thumb_sha256": "61ccc558445bb8fe4c56d0412ab10a6e84fc12475c005cc091de38f8cf35afcd",
+      "thumb_dimensions": [
+        640,
+        480
+      ]
+    },
+    "rear": {
+      "png_sha256": "13b997ea2b46cdec1d5c6326ed3cef7773ee08f382262b59886bf3e0b1ec415f",
+      "png_size": 856002,
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "a13dfd8adaafeb7bc6be5e3065b2fec0872144b4e33223b8538da4315fdcf5aa",
+      "asset": "rear.png",
+      "thumbnail": "rear-640.webp",
+      "thumb_bytes": 8438,
+      "thumb_sha256": "2e92f63ddfb86147fccb5bf994f64b0a4c15d0824b5488de3455085da6856a38",
+      "thumb_dimensions": [
+        640,
+        480
+      ]
+    },
+    "front": {
+      "png_sha256": "91bd75fce933349539b4d6c2509a071d2ad1c93e9f9a4ae5e4e4d52e08929d17",
+      "png_size": 875195,
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "d752b79692d3e586f5c70a490bd08e706a6ab6a62b83f7add94045fb470611e6",
+      "asset": "front.png",
+      "thumbnail": "front-640.webp",
+      "thumb_bytes": 8208,
+      "thumb_sha256": "96c8346513f7c4c0b5885902209cf6da760dc048bd74637558996ac0ac451137",
+      "thumb_dimensions": [
+        640,
+        480
+      ]
+    },
+    "back": {
+      "png_sha256": "e46f8693df5505fb1d3bac61f7bdbd352ae4570908579d51211edc7530dd497d",
+      "png_size": 844776,
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "662e14fbe749c4ae482c010acca33e98077037414dbc74080c911ad8e49d5a1c",
+      "asset": "back.png",
+      "thumbnail": "back-640.webp",
+      "thumb_bytes": 5402,
+      "thumb_sha256": "99dc2b39721fffdc7b30ac628881eeab8b3aa72186f1be7fd2305097cd30973a",
+      "thumb_dimensions": [
+        640,
+        480
+      ]
+    },
+    "west": {
+      "png_sha256": "ac628a8e83a7e49b1bbe824f087c3a515e45c6318bfd9df74f75436f0a7808d0",
+      "png_size": 714326,
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "d60b895a2bfb1cdfa9e79345eeadf4fab61b63bf0d659043f5a522eb51cf3339",
+      "asset": "west.png",
+      "thumbnail": "west-640.webp",
+      "thumb_bytes": 3320,
+      "thumb_sha256": "aebf5546ca1c9c2e0c6bfabde2eb25cb093286429c53bd8662598ea030382d41",
+      "thumb_dimensions": [
+        640,
+        480
+      ]
+    },
+    "east": {
+      "png_sha256": "733498dd8a33a5b0ea8e02f3e615841312e624c5060e9c3c20910c10cdb38974",
+      "png_size": 702394,
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "beb26f488ac54f261a76348d8fa8f1bc7c2ff53dd755364f49f4ddb16e0f2d75",
+      "asset": "east.png",
+      "thumbnail": "east-640.webp",
+      "thumb_bytes": 2876,
+      "thumb_sha256": "453f588f0eb2d8c49ae9a3d08e0ff3df42b73fbc9378205917d71b4e6938bc15",
+      "thumb_dimensions": [
+        640,
+        480
+      ]
+    },
+    "top": {
+      "png_sha256": "536159036a567a38b218b0e42e196af6e2badf808cfdf42fcd94c5f1beacbd1d",
+      "png_size": 1025010,
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "59a186a523e95f6f8571c8a0afdba39ef255a395f6e37f443e1f8a80b17b7439",
+      "asset": "top.png",
+      "thumbnail": "top-640.webp",
+      "thumb_bytes": 4736,
+      "thumb_sha256": "fb7fe556491f054a84a907188bb287f8c0801cb920c6927d23b4a67be08f2cee",
+      "thumb_dimensions": [
+        640,
+        480
+      ]
+    },
+    "entry-detail": {
+      "png_sha256": "7dc9f764f8f4f189352dabacc4e8b15563743697fa18c43a9295e8debf340cb1",
+      "png_size": 1466428,
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "025656ce6e20e55fdb9cd510674ccfcf65353b48c54a0ccb08acf6c0994d172e",
+      "asset": "entry-detail.png",
+      "thumbnail": "entry-detail-640.webp",
+      "thumb_bytes": 17882,
+      "thumb_sha256": "c86e81d0700e1f8f99db8714e6c45422956a77aa5312e3e81050de41d4683c2f",
+      "thumb_dimensions": [
+        640,
+        480
+      ]
+    },
+    "facade-detail": {
+      "png_sha256": "91837df9cce8f1ea4f7571db115352e733afe878a7ca5fb3ae19feb886e6dc08",
+      "png_size": 1546133,
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "51fe88eb42a1844a3b96cb91d76ab66b101424764dee1e311b80b3487a3ebfbc",
+      "asset": "facade-detail.png",
+      "thumbnail": "facade-detail-640.webp",
+      "thumb_bytes": 18688,
+      "thumb_sha256": "ed10c0ca3a0f9e9e8033eb0257f8d74da0e13f09956c272108ff68b628ce5a59",
+      "thumb_dimensions": [
+        640,
+        480
+      ]
+    },
+    "roof-detail": {
+      "png_sha256": "c6b31b53a3e1300cdb9e06faadc8abb5d62a3204357b00bedb7564f8e1511aed",
+      "png_size": 1149844,
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "6871407d964d4cb686add7485aa63194b6851f0792017baf46d042dd0049931a",
+      "asset": "roof-detail.png",
+      "thumbnail": "roof-detail-640.webp",
+      "thumb_bytes": 14450,
+      "thumb_sha256": "482d7af913b050974a66079ec9e265fdb07cceff0766281b10730c82b860310b",
+      "thumb_dimensions": [
+        640,
+        480
+      ]
+    }
+  }
+}

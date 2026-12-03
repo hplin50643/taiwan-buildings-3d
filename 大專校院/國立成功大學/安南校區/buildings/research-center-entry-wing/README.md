@@ -4,10 +4,10 @@
 
 | 總覽 | 背側 | 正面 |
 |---|---|---|
-|![總覽](preview.png)|![背側](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂面](top.png)|![入口檐口](entry-detail.png)|![右上端框](facade-detail.png)|
-|![屋部](roof-detail.png)|||
+|[![總覽](display/preview-640.webp)](preview.png)|[![背側](display/rear-640.webp)](rear.png)|[![正面](display/front-640.webp)](front.png)|
+|[![背面](display/back-640.webp)](back.png)|[![西側](display/west-640.webp)](west.png)|[![東側](display/east-640.webp)](east.png)|
+|[![頂面](display/top-640.webp)](top.png)|[![入口檐口](display/entry-detail-640.webp)](entry-detail.png)|[![右上端框](display/facade-detail-640.webp)](facade-detail.png)|
+|[![屋部](display/roof-detail-640.webp)](roof-detail.png)|||
 
 ## 材色範圍
 同 `research-center-entry-wing` 原項目，same-item、count_delta=0。**原1384三角面、STL與build_model.py字節不變**；無切面／新孔／新增幾何。原公開包沒有OBJ，不聲稱保留未存在原件。
@@ -29,3 +29,5 @@
 原 `build_model.py` → `colorize_model.py` → `export_appearance.py` → `validate_color.py`；Blender執行 `render_color.py` 與 `verify_color_scene.py`。
 原字節與三角multiset、閉合正體積、3MF面材、完整隔離原build＋color重建、scene重新開啟、十圖1200×900與圖文hash均核；程序不取代人工來源判讀。
 原單色previews/render/validation全保留歷程，不冒稱新QA，沒有刪除原檔。
+
+[現行展示圖校驗](display/README.md)保留各原尺寸的原檔與可重繪像素證據。舊單色圖僅供歷史追溯，不是目前展示。

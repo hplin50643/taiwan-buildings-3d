@@ -4,10 +4,10 @@
 
 | 前斜視 | 後斜視 | 正面 |
 |---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![前凸橫帶](entry-detail.png) | ![原柱前面](facade-detail.png) |
-| ![未完成屋面](roof-detail.png) | | |
+| [![前斜視](display/preview-640.webp)](preview.png) | [![後斜視](display/rear-640.webp)](rear.png) | [![正面](display/front-640.webp)](front.png) |
+| [![背面](display/back-640.webp)](back.png) | [![西側](display/west-640.webp)](west.png) | [![東側](display/east-640.webp)](east.png) |
+| [![頂視](display/top-640.webp)](top.png) | [![前凸橫帶](display/entry-detail-640.webp)](entry-detail.png) | [![原柱前面](display/facade-detail-640.webp)](facade-detail.png) |
+| [![未完成屋面](display/roof-detail-640.webp)](roof-detail.png) | | |
 
 ## 材色範圍
 
@@ -36,3 +36,5 @@
 原STL／三角multiset、封閉正體積、3MF索引與隔離重建見`COLOR-*QA.json`；重開見`SCENE-QA.json`；10張1200×900圖及三欄/hash見`DELIVERY-QA.json`。人工視看另交父終審。
 
 **未實際列印。** 2展示材非已驗證四色工程，材料映射、支撐、薄細部強度與切片另驗，不保證直接多料成功。
+
+[現行展示圖校驗](display/README.md)保留各原尺寸的原檔與可重繪像素證據。舊單色圖僅供歷史追溯，不是目前展示。
