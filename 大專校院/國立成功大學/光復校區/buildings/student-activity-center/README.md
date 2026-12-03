@@ -10,20 +10,25 @@
 
 47原檔逐Git blob核，原STL/build與工程aliases字節保留。原L形及極簡四層盒/階梯/實欄代理限制仍在，不是實測或建築現況保證。四展示材非已驗四料切片，未實體試印。照片/tiles/頁面私人保存，不公開貼圖、不改素材網署名及非商用條款。WEST-GROUND-WITHDRAWAL來源QA固定pending-final快照，最終獨立審核另檔。以下原說明與色數僅歷史。
 
+## 現版彩色模型預覽
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![整體](display/preview-640.webp)](display/preview.webp) | [![後斜](display/rear-640.webp)](rear.png) | [![正面](display/front-640.webp)](display/front.webp) |
+| 整體 | 後斜 | 正面 |
+| [![背面](display/back-640.webp)](display/back.webp) | [![西面](display/west-640.webp)](west.png) | [![東面](display/east-640.webp)](east.png) |
+| 背面 | 西面 | 東面 |
+| [![頂面](display/top-640.webp)](top.png) | [![階梯](display/entry-detail-640.webp)](entry-detail.png) | [![西前面](display/facade-detail-640.webp)](facade-detail.png) |
+| 頂面 | 階梯 | 西前面 |
+| [![屋面](display/roof-detail-640.webp)](roof-detail.png) |  |  |
+| 屋面 |  |  |
+
+[圖片校驗與重繪](display/README.md)記錄目前彩色預覽及其來源。點擊上方縮圖可開啟原尺寸預覽。
+
 ## 原版說明與工程限制
-
-# 成大學生活動中心 A018｜原模型材色更新
-
-## 彩色模型預覽
 
 **同項目 count_delta = 0；原2284三角面、STL與建模程式不變。** 保留原L形簡化模型，只補有證材色。未知西側長牆、背面與屋頂中性；照片中的黃色小板與精細金屬網沒有對應面域，不虛構貼色格。
 
-| 整體 | 後斜 | 正面 |
-|---|---|---|
-| ![整體](preview.png) | ![後斜](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西面](west.png) | ![東面](east.png) |
-| ![頂面](top.png) | ![階梯](entry-detail.png) | ![西前面](facade-detail.png) |
-| ![屋面](roof-detail.png) | | |
 
 ## 材色範圍
 
@@ -48,7 +53,7 @@ blender -b -t 2 -P render_color.py
 blender -b --python-exit-code 1 -P verify_color_scene.py
 ```
 
-新版QA為COLOR-FORMAT-GEOMETRY-QA、SCENE-QA、FRAMING-QA、DELIVERY-QA及獨立視覺審核。隔離重建目錄保留、不刪檔。[原單色說明](ORIGINAL-MONOCHROME-README.md)、舊previews/、render_preview.py、validation.json等是原單色歷程，不代替新版材色證據；不要用舊renderer覆寫新場景。
+撤色與現版 QA 見 [交付審核](WEST-GROUND-WITHDRAWAL-DELIVERY-QA.json)與[獨立審核](WEST-GROUND-WITHDRAWAL-INDEPENDENT-QA.json)；早期配色 QA 留作歷史。隔離重建目錄保留、不刪檔。[原單色說明](ORIGINAL-MONOCHROME-README.md)、舊previews/、render_preview.py、validation.json等是原單色歷程，不代替新版材色證據；不要用舊renderer覆寫新場景。
 
 ## 來源與權利
 

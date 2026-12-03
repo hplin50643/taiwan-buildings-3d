@@ -4,12 +4,18 @@
 
 本次更新既有 `wei-nong-building`，不新增建築或變體套數。依 1981 時期歷史設計圖示重建，官方照片僅確認部分外觀，非現況精密測繪。
 
-| 整體 | 立面 | 細部 |
-|---|---|---|
-| ![整體](preview.png) | ![背向](rear.png) | ![入口](entry-detail.png) |
-| ![正向](front.png) | ![背面](back.png) | ![中庭](courtyard-detail.png) |
-| ![西側](west.png) | ![東側](east.png) | ![屋頂](roof-detail.png) |
-| ![俯視](top.png) |  |  |
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![整體](display/preview-640.webp)](display/preview.webp) | [![背向](display/rear-640.webp)](rear.png) | [![入口](display/entry-detail-640.webp)](entry-detail.png) |
+| 整體 | 背向 | 入口 |
+| [![正向](display/front-640.webp)](display/front.webp) | [![背面](display/back-640.webp)](display/back.webp) | [![中庭](display/courtyard-detail-640.webp)](courtyard-detail.png) |
+| 正向 | 背面 | 中庭 |
+| [![西側](display/west-640.webp)](west.png) | [![東側](display/east-640.webp)](east.png) | [![屋頂](display/roof-detail-640.webp)](roof-detail.png) |
+| 西側 | 東側 | 屋頂 |
+| [![俯視](display/top-640.webp)](top.png) |  |  |
+| 俯視 |  |  |
+
+[圖片校驗與重繪](display/README.md)記錄目前彩色預覽及其來源。點擊上方縮圖可開啟原尺寸預覽。
 
 ## 來源控制
 
