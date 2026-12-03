@@ -4,9 +4,7 @@
 
 **1981 original-drawing exterior reconstruction — not an as-built survey or the 2026 condition.**
 
-![West/front model](previews/front.png)
-![East/rear model](previews/rear.png)
-![Roof model](previews/top.png)
+[Current model views](README.md#模型預覽)
 
 ## Files
 [Color 3MF](model.3mf) · [STL](model.stl) · [Editable compressed Blender scene](scene.blend) · [Generator](build_model.py) · [Parameters](parameters.json) · [QA](QA.json)

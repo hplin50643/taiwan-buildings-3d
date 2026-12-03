@@ -5,14 +5,15 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面原幾何配色<br>![正面](appearance/previews/front.png) | 另一已登錄長面<br>![背面](appearance/previews/rear.png) |  |
+| [![正面斜視](display/front-640.webp)](display/front.webp)<br>正面斜視 | [![背面斜視](display/rear-640.webp)](display/rear.webp)<br>背面斜視 | [![正立面](display/elevation-640.webp)](display/elevation.webp)<br>正立面 |
+| [![頂視](display/top-640.webp)](display/top.webp)<br>頂視 |  |  |
 
 第二批獨立外觀模型；校區：光復校區。不是全校完成。尺寸含底座：150 × 49 × 40.3 mm；最長邊150 mm，各件獨立比例。
 
 ## 最新六材質外觀版（2026-10-20）
 
 
-[來源界線與四視角](appearance/README.md) · [表面色 3MF](appearance/nckudacheng-appearance.3mf) · [可編輯場景](appearance/scene.blend)
+[外觀來源與限制](appearance/README.md) · [表面色 3MF](appearance/nckudacheng-appearance.3mf) · [可編輯場景](appearance/scene.blend)
 
 依官方前後長面照片登錄磚牆、六石柱與實心欄板；凹拱代表開放走廊而非玻璃，屋頂與短端中性。原STL與歷史QA不變，不是新增幾何。原單色正面（歷史檔案留存，不作本頁預覽）／原單色背面（歷史檔案留存，不作本頁預覽）
 
@@ -68,3 +69,5 @@ python validate_model.py
 另提供 `check_thin.py` 與 [新增 0.8 mm 薄特徵輔助篩查](thin-feature-check.json)：每 1 mm 水平取樣，先確認輪廓閉合與有效，再作半徑 0.4 mm 形態開運算。這不是切片器、完整壁厚分析或實體試印，尖屋頂、銳角也會造成損失，不能據此宣稱無支撐或列印成功。執行前請安裝 requirements.txt。
 
 本件窄屋頂最高取樣層的開運算面積損失約 **0.1382 mm²**，比例略高於 1%；需留意尖頂細節與實際切片設定。
+
+[展示圖與重繪校驗](display/README.md)。點選縮圖可查看已核對的原尺寸影像。
