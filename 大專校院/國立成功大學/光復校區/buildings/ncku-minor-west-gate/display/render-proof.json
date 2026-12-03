@@ -1,0 +1,116 @@
+{
+  "parent": "2d524751dd257b268a6d4664c77d9b4df65ac83f",
+  "blender": "4.3.2",
+  "samples": 48,
+  "scene": {
+    "scene": "e3eaff91cea15739b6850f60579ac7d3e5f4cbb3d2b7ba8ae6d81fd8abe0cd3a",
+    "proof": "b7d1d0f2a758ae6e161d762b582bc696c9883c54d5acfd6afdb2526ee32d5034",
+    "vertices": 1013,
+    "faces": 2026,
+    "materials": 5,
+    "material_faces": [
+      1215,
+      292,
+      417,
+      78,
+      24
+    ]
+  },
+  "images": [
+    {
+      "view": "front",
+      "original_path": "previews/front.png",
+      "png_sha256": "0e4c618f1d31ab322da0ec9a1720f14885c1fe89157cd5d25ece7c1518413d75",
+      "rgba_sha256": "f3cdbcfd0b7168f8c8ff83110cccaeec113de7c211270a6468f43c4b17ee7cc4",
+      "thumb_path": "display/front-640.webp",
+      "thumb_sha256": "65246c4126b62fafbb603c106d26cdece26a27257b689d490aece43484e1c50f",
+      "camera": [
+        155,
+        -235,
+        135
+      ],
+      "target": [
+        0,
+        0,
+        52
+      ],
+      "ortho_scale": 160
+    },
+    {
+      "view": "rear",
+      "original_path": "previews/rear.png",
+      "png_sha256": "f58c5c0b8e29d1ccf3bf8a961f4f403e83815a0d91834d73d6c806c340dde53d",
+      "rgba_sha256": "731b7642be54737774175bad46b5ef500ac3e70a67201a0489183e50becbf513",
+      "thumb_path": "display/rear-640.webp",
+      "thumb_sha256": "37d91010f16539953332e205507f923bcca56074446880394e74b5fc0b683e21",
+      "camera": [
+        -170,
+        220,
+        145
+      ],
+      "target": [
+        0,
+        0,
+        52
+      ],
+      "ortho_scale": 160
+    },
+    {
+      "view": "elevation",
+      "original_path": "previews/elevation.png",
+      "png_sha256": "9183594b087fc824d84e7edb653e207ac8c4c75373c8fe2c735c57541f3cb0f4",
+      "rgba_sha256": "18bc33e53c26cf936b64080b89d6708969853678e524ef46c8dbececa2509553",
+      "thumb_path": "display/elevation-640.webp",
+      "thumb_sha256": "e5076e1f412aac88f8fb546b4cea20247a0f923c63eee8b7faa81122a880a8a1",
+      "camera": [
+        0,
+        -290,
+        50
+      ],
+      "target": [
+        0,
+        0,
+        50
+      ],
+      "ortho_scale": 140
+    },
+    {
+      "view": "top",
+      "original_path": "previews/top.png",
+      "png_sha256": "4d6257cb8872730b821ab18be9f33140b485edceb448db700ac829dabf5d0740",
+      "rgba_sha256": "507732b6329e10e63694626b80d915ad9c8d75e741e9f68ad5663edca674bad1",
+      "thumb_path": "display/top-640.webp",
+      "thumb_sha256": "fc8f7544639403f8d86114d67787e4cfd666ebe2a213f7b9b93ef92d335d154a",
+      "camera": [
+        0,
+        0,
+        350
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "ortho_scale": 140
+    },
+    {
+      "view": "left_oblique",
+      "original_path": "previews/left_oblique.png",
+      "png_sha256": "1e883fc5c9a387608506b010c8c1eafeb5192d8b82ba126aa7882562353e8fad",
+      "rgba_sha256": "59e4d279a64e14cf6858f4743f643bf549d265acefcd42031ab0d68af253a557",
+      "thumb_path": "display/left_oblique-640.webp",
+      "thumb_sha256": "5f80339045da81d3959f925a9cb6fedd297d3aa09788d4e55d21abc06d15deb3",
+      "camera": [
+        -170,
+        -240,
+        145
+      ],
+      "target": [
+        0,
+        0,
+        52
+      ],
+      "ortho_scale": 160
+    }
+  ]
+}

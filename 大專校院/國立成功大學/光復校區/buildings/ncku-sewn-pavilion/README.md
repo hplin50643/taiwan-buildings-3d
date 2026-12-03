@@ -2,21 +2,14 @@
 
 ## 模型預覽
 
-| 正面斜視 | 反面斜視 | 開放拱下立面 |
-|---|---|---|
-| ![正面](previews/front.png) | ![反面](previews/rear.png) | ![立面](previews/elevation.png) |
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![正面斜視](display/front-640.webp)](previews/front.png)<br>正面斜視 | [![背面斜視](display/rear-640.webp)](previews/rear.png)<br>背面斜視 | [![正立面](display/elevation-640.webp)](previews/elevation.png)<br>正立面 |
+| [![頂視](display/top-640.webp)](previews/top.png)<br>頂視 | [![左側斜視](display/left_oblique-640.webp)](previews/left_oblique.png)<br>左側斜視 |  |
 
 **建築系館院落研究實作亭的完整可見外觀近似；不是測繪復原，也不代表目前仍存。** 身分取自2013年論文公開書目／目錄，形體主要依2014年4月文章中的已組裝成品與構築圖。照片拍攝日、精確完工日與2025／2026存續狀態均未確認。
 
 [可編輯Blender](scene.blend) · [具名材質3MF](model.3mf) · [單色實體STL](model.stl) · [來源](SOURCES.md) · [完整QA](QA.md)
-
-## 實際最終mesh五視圖
-全部PNG由交付3MF內與STL逐三角相同的幾何生成，不是概念圖、來源照片或AI繪圖。視角名稱只指模型座標，不代表已測定方位。
-
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 俯視三葉與中央缺口<br>![俯視](previews/top.png) | 側向曲帶層次<br>![側斜視](previews/left_oblique.png) |  |
 
 ## 模型保留的辨識特徵
 - **三葉A／B／C、每葉六道0–5曲帶、三個共用腳ab／bc／ca**。曲帶跨兩腳成拱、向腳部收束，不增造第四腳，也不是柱子加平頂的普通涼亭。
@@ -61,3 +54,5 @@ python verify_package.py
 `rebuild.py`需使用全新輸出目錄，檢查4個核心輸出及5張PNG逐byte相同；不同Blender／函式庫版本可能影響布林或渲染結果。`verify_exchange.py`可用`BUILD_PYTHON`指定具建模依賴的Python。`SHA256SUMS`涵蓋除校驗檔自身外的交付檔。
 
 檔案識別：`ncku-sewn-pavilion`；校園分類：國立成功大學／光復校區。只交付自建幾何、自渲染圖與程式；來源照片、圖紙、PDF及裁圖**不隨包散布**。其他取捨見[SOURCES.md](SOURCES.md)。
+
+[展示圖與重繪校驗](display/README.md)。點選縮圖可查看已核對的原尺寸影像。

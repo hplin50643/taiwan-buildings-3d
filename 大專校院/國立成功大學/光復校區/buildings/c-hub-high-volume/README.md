@@ -6,8 +6,6 @@
 
 本版稽核 `appearance/qa-continuous-walls/`；原 `qa/` 及下方描述是歷史紀錄，中性範圍僅改上述15面。由模型根目錄執行重建 `python appearance/source/build_continuous_walls.py`；交換 `python appearance/source/verify_continuous_exchange.py`；四原視角／場景 `blender -b --python appearance/source/render_continuous_walls.py`；回讀 `blender -b --python appearance/source/verify_continuous_scene.py`。舊build_appearance.py不能替代新命令。ZIP無第三方照片。
 
-## 原版歷史說明（下方統計為前版；本次只新增十五個左背折面殼面）
-
 # 國立成功大學｜C-Hub成大創意基地高量體
 
 ## 模型預覽
@@ -15,14 +13,15 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面與來源支持區域<br>![正面](appearance/previews/front.png) | 未見外側背面中性<br>![背面](appearance/previews/rear.png) |  |
+| [![正面斜視](display/front-640.webp)](display/front.webp)<br>正面斜視 | [![背面斜視](display/rear-640.webp)](display/rear.webp)<br>背面斜視 | [![正立面](display/elevation-640.webp)](display/elevation.webp)<br>正立面 |
+| [![頂視](display/top-640.webp)](display/top.webp)<br>頂視 |  |  |
 
-## 3 材質外觀版（2026-10-21）
+## 現版外觀與下載
 
 
-[來源界線與四視角](appearance/README.md) · [表面色 3MF](appearance/nckuchub-appearance.3mf) · [可編輯場景](appearance/scene.blend)
+[外觀來源與限制](appearance/README.md) · [表面色 3MF](appearance/nckuchub-appearance.3mf) · [可編輯場景](appearance/scene.blend)
 
-僅高折面量體的已註冊正面／右側清水混凝土及原窗背代理；未知後側屋頂中性，不含低連接屋頂，也不新增板模線或細鋁框。 原 STL 與歷史 QA 不變；這是外觀改善，不是新增幾何。原單色正面（歷史檔案留存，不作本頁預覽）／原單色背面（歷史檔案留存，不作本頁預覽）
+僅高折面量體，含上方說明的左背折面殼推估補色；其餘未確認部位保留原外觀。不含低連接屋頂，也不新增板模線或細鋁框。原 STL 與歷史 QA 不變。
 
 
 第十三批；光復校區。校方GIS A042，財產校碼R1J-2-0。尺寸約 112 × 94 × 150 mm，含底座最長邊150 mm，各件獨立比例。
@@ -67,3 +66,5 @@
 
 
 任一原始驗證false、程式非零退出碼或資產雜湊不一致都不可封版。沒有窮盡自交檢測，也不以報告代替實體列印。原始參考照片和地圖不隨公開包散布。
+
+[展示圖與重繪校驗](display/README.md)。點選縮圖可查看已核對的原尺寸影像。
