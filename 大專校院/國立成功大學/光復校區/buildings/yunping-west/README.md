@@ -4,12 +4,18 @@
 
 **同項目 count_delta = 0；原 3822 三角面、150 × 134 × 93.9 mm 與原 STL／建模程式不變。** 本件只更新既有高度簡化幾何的材色，不以新照片宣稱原體量、門窗或現況精度提升。東西棟原模型各自獨立縮放，不拼成共同尺度場景。**低前橫翼與大門框因照片無唯一對位，保中性未核，並非已完成全棟精確配色。**
 
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![整體](display/preview-640.webp)](preview.png) | [![後向](display/rear-640.webp)](rear.png) | [![正向](display/front-640.webp)](front.png) |
 | 整體 | 後向 | 正向 |
-|---|---|---|
-| ![整體](preview.png) | ![後向](rear.png) | ![正向](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂面](top.png) | ![低前翼](entry-detail.png) | ![主體窗域](corridor-detail.png) |
-| ![屋面](roof-detail.png) |  |  |
+| [![背面](display/back-640.webp)](back.png) | [![西側](display/west-640.webp)](west.png) | [![東側](display/east-640.webp)](east.png) |
+| 背面 | 西側 | 東側 |
+| [![頂面](display/top-640.webp)](top.png) | [![低前翼](display/entry-detail-640.webp)](entry-detail.png) | [![主體窗域](display/corridor-detail-640.webp)](corridor-detail.png) |
+| 頂面 | 低前翼 | 主體窗域 |
+| [![屋面](display/roof-detail-640.webp)](roof-detail.png) |  |  |
+| 屋面 |  |  |
+
+[圖片校驗與重繪](display/README.md)記錄目前彩色預覽及其來源。點擊上方縮圖可開啟原尺寸預覽。
 
 ## 材質範圍與限制
 
@@ -39,13 +45,7 @@
 
 ## 原模型說明與限制（仍有效）
 
-# 國立成功大學｜雲平大樓西棟
-
-## 模型預覽
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| ![正面](previews/front.png) | ![背面](previews/rear.png) |  |
+舊單色圖請見[固定版本的歷史預覽](https://github.com/hplin50643/taiwan-buildings-3d/tree/6eb4f928fab5afca19afe614a183441d7f81adb3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/yunping-west/previews)，不列入現行預覽。
 
 第七批；光復校區。尺寸 150 × 134 × 93.9 mm，最長邊150 mm含底座，各件比例獨立。
 
@@ -62,12 +62,12 @@
 
 本件只作西棟。校方GIS的建物範圍圖將西、東棟分開；西棟約為低橫向量體加高T形主體，不能用單片長樓替代。保留低前棟大入口、高棟前方下部外框與上部窄窗列。兩棟接合處依公開外框分界截斷，不附東棟；模型各自獨立比例，不能直接拼合。外框小折角、側向玻璃帶及陽臺深度簡化；各窗距、層高與屋面高差是照片估計，不是實測。地面廣場、雕塑與室內空間省略。
 
-## 交付與重建
+## 原 STL 與舊單色重建
 
 - `model.stl`：毫米單位，與底座合成的單一實體。最長邊為 150 mm（含底座）；各棟獨立縮放，不適合直接拼成等比例校園。
 - `build_model.py`：完整可攜參數化原始程式，無外部貼圖、私有路徑或參考照片依賴。
-- `scene.blend`：由交付 STL 匯入，只有一個建築網格，可在 Blender 編輯頂點；細部參數請修改 Python 後重建。
-- `previews/front.png`、`rear.png`、`elevation.png`：由實際交付 STL 產生。
+- 目前的 [`scene.blend`](scene.blend) 是彩色版，使用與 STL 相同的建築網格；以下單色重建指令請在獨立工作目錄執行。
+- [固定版本的單色預覽](https://github.com/hplin50643/taiwan-buildings-3d/tree/6eb4f928fab5afca19afe614a183441d7f81adb3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/yunping-west/previews)：由交付 STL 產生，非目前彩色圖。
 - `validate_model.py`、`validation.json`：可重跑的幾何與重建驗證。
 
 建議 Python 3.12，在虛擬環境執行：

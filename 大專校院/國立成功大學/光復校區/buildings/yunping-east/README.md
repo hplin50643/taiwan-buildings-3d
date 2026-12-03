@@ -4,12 +4,18 @@
 
 原 **6576 三角形、STL 與建模程式不變；同 slug 更新，count_delta = 0**。只為既有 C 形近似外觀補色，不與雲平西棟拼接或重新計數。照片來源有證面分色，未見面中性；不宣稱精確現況或修復色號。
 
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![整體](display/preview-640.webp)](display/preview.webp) | [![背斜](display/rear-640.webp)](rear.png) | [![正面](display/front-640.webp)](front.png) |
 | 整體 | 背斜 | 正面 |
-|---|---|---|
-| ![整體](preview.png) | ![背斜](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![左側](west.png) | ![右側](east.png) |
-| ![頂面](top.png) | ![入口](entry-detail.png) | ![立面](facade-detail.png) |
-| ![屋面](roof-detail.png) | | |
+| [![背面](display/back-640.webp)](back.png) | [![左側](display/west-640.webp)](west.png) | [![右側](display/east-640.webp)](east.png) |
+| 背面 | 左側 | 右側 |
+| [![頂面](display/top-640.webp)](top.png) | [![入口](display/entry-detail-640.webp)](entry-detail.png) | [![立面](display/facade-detail-640.webp)](facade-detail.png) |
+| 頂面 | 入口 | 立面 |
+| [![屋面](display/roof-detail-640.webp)](roof-detail.png) |  |  |
+| 屋面 |  |  |
+
+[圖片校驗與重繪](display/README.md)記錄目前彩色預覽及其來源。點擊上方縮圖可開啟原尺寸預覽。
 
 ## 材色範圍
 
