@@ -5,18 +5,23 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面原幾何配色<br>![正面](appearance/previews/front.png) | 背面與未見面保持中性<br>![背面](appearance/previews/rear.png) |  |
+| [![正面](appearance/display/front-640.webp)](appearance/previews/front.png) | [![背側](appearance/display/rear-640.webp)](appearance/previews/rear.png) | [![正立面](appearance/display/elevation-640.webp)](appearance/previews/elevation.png) |
+| 正面 | 背側 | 正立面 |
+| [![俯視](appearance/display/top-640.webp)](appearance/previews/top.png) |  |  |
+| 俯視 |  |  |
+
+點圖可看原尺寸；[目前圖檔的校驗與重繪](appearance/display/README.md)。
 
 首批代表建築外觀近似模型；僅此一棟，並非全校完成。校區：成功校區。查核與建模日期：2026-10-13。
 
 尺寸（含底座）：102 × 150 × 63.7 mm。
 
-## 最新八材質外觀版（2026-10-20）
+## 現版八材質外觀（2026-11-14 局部修正）
 
 
 [來源界線與四視角](appearance/README.md) · [表面色 3MF](appearance/gechi-appearance.3mf) · [可編輯場景](appearance/scene.blend)
 
-依校方正面及東廊照片登錄上層磚牆、原石柱與拱齒飾、凹窗代理；不假造木柱、窗梃或牆裙分界，前廊內牆、屋頂、西側與背面中性。原STL與歷史QA不變，不是新增幾何。原單色正面（歷史檔案留存，不作本頁預覽）／原單色背面（歷史檔案留存，不作本頁預覽）
+現版只修正入口廊梁一端的四個原面；幾何與其餘色域不動。依校方正面及東廊照片登錄上層磚牆、原石柱與拱齒飾、凹窗代理；不假造木柱、窗梃或牆裙分界，前廊內牆、屋頂、西側與背面中性。原STL與歷史QA不變，不是新增幾何。原單色正面（歷史檔案留存，不作本頁預覽）／原單色背面（歷史檔案留存，不作本頁預覽）
 
 
 ## 來源與像素觀察

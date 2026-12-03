@@ -5,7 +5,12 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面與來源支持區域<br>![正面](appearance/previews/front.png) | 未見外側背面中性<br>![背面](appearance/previews/rear.png) |  |
+| [![正面](appearance/display/front-640.webp)](appearance/previews/front.png) | [![背側](appearance/display/rear-640.webp)](appearance/previews/rear.png) | [![正立面](appearance/display/elevation-640.webp)](appearance/previews/elevation.png) |
+| 正面 | 背側 | 正立面 |
+| [![俯視](appearance/display/top-640.webp)](appearance/previews/top.png) |  |  |
+| 俯視 |  |  |
+
+點圖可看原尺寸；[目前圖檔的校驗與重繪](appearance/display/README.md)。
 
 ## 5 材質外觀版（2026-10-21）
 

@@ -1,0 +1,110 @@
+{
+  "views": {
+    "front": {
+      "legacy": "previews/front.png",
+      "source_sha256": "9fbd8544e2eaeea3ef52f782c03ba13de3ace8217e8a7db39be77e4bac552599",
+      "source_bytes": 1657013,
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "66011ba93668a38f987dd5966a3151f3717ee2e38eb7d88a33da97405d9e2062",
+      "thumb": "front-640.webp",
+      "thumb_size": 15564,
+      "thumb_sha": "ce0807d9786123df07b847c1a8e899b405ff12fa6ef75c22ff1638358f872f18",
+      "thumb_git": "72948832106655dda6b51c66285186cf9278255f",
+      "full": "front.webp",
+      "full_size": 432424,
+      "full_sha": "7b8732d3b11a57864308abc8d61eaae73733cd91cbd15cd96c9e9fab0af22d6c",
+      "full_git": "351a94f10efb12759a5c2ad2d6992351ada0a791",
+      "asset": "previews/front.png",
+      "asset_sha": "9fbd8544e2eaeea3ef52f782c03ba13de3ace8217e8a7db39be77e4bac552599"
+    },
+    "rear": {
+      "legacy": "previews/rear.png",
+      "source_sha256": "64af809959a6fbb604691ec672158874bcf9a1b4a4ba375300e9d7b92d417f8c",
+      "source_bytes": 1567592,
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "773656e1aca5496553c4ff69d7bd5efcb06f932187ce03124615e309d65a59a0",
+      "thumb": "rear-640.webp",
+      "thumb_size": 6902,
+      "thumb_sha": "c2ecbeb7a7c7739e098ee27e75b2f07126d95047434edbb16556380b1cbbf473",
+      "thumb_git": "67c0260c8d3ae3e60bdc70264da3f1a9c2356da7",
+      "full": "rear.webp",
+      "full_size": 375718,
+      "full_sha": "18ce51af01745b5daf34b13e4360f38a3b8402c16b5acc2a6cadf21958230d67",
+      "full_git": "98785c0e187cfa78b0257927638317b5b0cdc4a3",
+      "asset": "previews/rear.png",
+      "asset_sha": "64af809959a6fbb604691ec672158874bcf9a1b4a4ba375300e9d7b92d417f8c"
+    },
+    "elevation": {
+      "legacy": "previews/elevation.png",
+      "source_sha256": "693ca49aeff96fee48844f41fbfa74623f08b62ce79a3d091d330e8c4d8f406e",
+      "source_bytes": 1618634,
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "1607a66810ee00f09256883c62d2bbbd916c6c1be85c49373d552e8cee9a55db",
+      "thumb": "elevation-640.webp",
+      "thumb_size": 9802,
+      "thumb_sha": "a5db4700b4a04abc43bf04ea5e6541b5eeaa90f6cef379e94fe16242207896c6",
+      "thumb_git": "5b3406f410805e726b18cf7e2aeca3ed265f86b8",
+      "full": "elevation.webp",
+      "full_size": 384398,
+      "full_sha": "0ef80928bca0a6f84ab473a25a53a7dd34deb275ae7ade80ddad403edea00aad",
+      "full_git": "3e233a7a23ba0baf3b7f5d7de24010f4eece71f0",
+      "asset": "previews/elevation.png",
+      "asset_sha": "693ca49aeff96fee48844f41fbfa74623f08b62ce79a3d091d330e8c4d8f406e"
+    },
+    "top": {
+      "legacy": "previews/top.png",
+      "source_sha256": "a4d7e6614762b46b183c3f8886f37bf5e6d91113bf9396704bfbf0764945b6da",
+      "source_bytes": 1599293,
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "2ed63bac7830b073d5a625975efefe1ce784b641feb26668e4f65f1fe7db62d6",
+      "thumb": "top-640.webp",
+      "thumb_size": 4406,
+      "thumb_sha": "7d15660d9870cd9369c4418041ec5681171e7c7e70fce683743686c20246f660",
+      "thumb_git": "e63b703ad440546c8f431cafb18832e9191ca7a5",
+      "full": "top.webp",
+      "full_size": 518352,
+      "full_sha": "5ee5196bcdd8d51435c1e39287082239bd53cda639c4a6d822f1ea18c3e7feee",
+      "full_git": "512ff567e8cd98cbf3681383a48b95f7e0b11dac",
+      "asset": "previews/top.png",
+      "asset_sha": "a4d7e6614762b46b183c3f8886f37bf5e6d91113bf9396704bfbf0764945b6da"
+    }
+  },
+  "native": {
+    "status": "PASS",
+    "triangles": 3644,
+    "materials": 5,
+    "mesh_indices_and_exact_stl": true,
+    "current_shaders_and_slopes": true,
+    "no_external_dependencies_or_overlays": true
+  },
+  "rebuild_inputs": [
+    "nckulib-appearance.3mf",
+    "palette.json",
+    "source/render_appearance.py"
+  ],
+  "entry": "source/render_appearance.py",
+  "source_objects": {
+    "nckulib-appearance.3mf": "b8dacd200c5e2025487fec906272b751df91b6eb969cee3e6663c8a493acb80d",
+    "palette.json": "e6adc4c913ed78ca7f77ab2ad5da14ce258bf8139fc3fb9e99b5fde3cf136d6d",
+    "source/render_appearance.py": "253bc6c59271872c6d6907296f4b96ec6f642f9050bd7c5788c078a69086cc02",
+    "scene.blend": "090bdef1ced8d3c25c924dd0802e414a0b2d88ab9d9adcb198294745cb0221b6",
+    "face-materials.json": "5063f9d416e69c3fe04b4c7aea3fbbe9ebfaa058c210fecfd1681168b8b7d2cd",
+    "qa/render-manifest.json": "35f4867fb6ea71db949bab717a0da20271796aa3e807f1de1ac128b3b256b748"
+  },
+  "stl_sha": "7155baa4b504bdba7eb6f9303fc93b72fc9f87a3af1f454290599b69037158af",
+  "historical_manifest_has_older_images": false,
+  "original_commit": "0cd5d204cc86b521e9bd65d7cc9450c2eb0c3908",
+  "report": "Existing renderer re-run without input PNG; all current render pixels and dimensions match exactly."
+}

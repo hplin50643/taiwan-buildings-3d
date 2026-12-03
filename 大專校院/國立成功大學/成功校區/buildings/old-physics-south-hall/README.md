@@ -5,16 +5,21 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面原幾何配色<br>![正面](appearance/previews/front.png) | 背面與未見面保持中性<br>![背面](appearance/previews/rear.png) |  |
+| [![正面](appearance/display/front-640.webp)](appearance/display/front.webp) | [![背側](appearance/display/rear-640.webp)](appearance/display/rear.webp) | [![正立面](appearance/display/elevation-640.webp)](appearance/display/elevation.webp) |
+| 正面 | 背側 | 正立面 |
+| [![俯視](appearance/display/top-640.webp)](appearance/display/top.webp) |  |  |
+| 俯視 |  |  |
+
+點圖可看原尺寸；[目前圖檔的校驗與重繪](appearance/display/README.md)。
 
 第六批外觀近似模型；成功校區。尺寸 150 × 62 × 39 mm，含底座最長邊150 mm，各件獨立比例。
 
-## 最新八材質外觀版（2026-10-20）
+## 現版九材質外觀（2026-11-14 局部修正）
 
 
 [來源界線與四視角](appearance/README.md) · [表面色 3MF](appearance/physics-appearance.3mf) · [可編輯場景](appearance/scene.blend)
 
-依官方正面與門口照片登錄磚牆、青綠原窗梃與門、暖赭雨棚及灰階梯；不假造灰牆基斜色界，屋頂與原推估背面中性。原STL與歷史QA不變，不是新增幾何。原單色正面（歷史檔案留存，不作本頁預覽）／原單色背面（歷史檔案留存，不作本頁預覽）
+依官方正面與門口照片登錄磚牆、青綠原窗梃與門、暖赭雨棚及灰階梯；不假造灰牆基斜色界，正面主屋坡的兩個原面為有界灰褐色近似；其餘屋坡與未核背面仍中性。原STL與歷史QA不變，不是新增幾何。原單色正面（歷史檔案留存，不作本頁預覽）／原單色背面（歷史檔案留存，不作本頁預覽）
 
 
 ## 公開來源與像素檢視

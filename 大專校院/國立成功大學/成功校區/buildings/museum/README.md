@@ -5,7 +5,12 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面原幾何配色<br>![正面](appearance/previews/front.png) | 背面與未見面保持中性<br>![背面](appearance/previews/rear.png) |  |
+| [![正面](appearance/display/front-640.webp)](appearance/display/front.webp) | [![背側](appearance/display/rear-640.webp)](appearance/display/rear.webp) | [![正立面](appearance/display/elevation-640.webp)](appearance/display/elevation.webp) |
+| 正面 | 背側 | 正立面 |
+| [![俯視](appearance/display/top-640.webp)](appearance/display/top.webp) |  |  |
+| 俯視 |  |  |
+
+點圖可看原尺寸；[目前圖檔的校驗與重繪](appearance/display/README.md)。
 
 首批代表建築外觀近似模型；僅此一棟，並非全校完成。校區：成功校區。查核與建模日期：2026-10-13。
 
