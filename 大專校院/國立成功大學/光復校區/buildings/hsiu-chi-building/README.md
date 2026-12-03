@@ -6,24 +6,22 @@
 
 範圍僅x[-23.5,7.5],y=-32,z10..27完整18面；舊33混材共面域減為32，其他32域逐面和材索引保持，不能聲稱整體零混域。其他原配色不變亦不由本次重新背書。主塔弧面/粗灰帶、左單大拱不對街多拱、右高端不可辨、屋與後側未核等限制保留。
 
-46原件逐Git blob核，STL/build/原工程檔及README.zh-TW歷史bytes保持，沒有原OBJ。來源是舊官方照片再審，刊登/上傳年不等拍攝，素材3631帶鷹架只作補充可見背景，不宣稱2025竣工或2026現況。不改幾何、不實測、不試印、不重認證工程或多料切片。照片私人保存，不公開或貼圖。
+46原件逐Git blob核，STL/build/原工程檔保留；[歷史繁中說明](https://github.com/hplin50643/taiwan-buildings-3d/blob/accf5fd2215168ab1138a2a8bd1b83d2c3e1668d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/hsiu-chi-building/README.zh-TW.md)已固定在原提交，沒有原OBJ。來源是舊官方照片再審，刊登/上傳年不等拍攝，素材3631帶鷹架只作補充可見背景，不宣稱2025竣工或2026現況。不改幾何、不實測、不試印、不重認證工程或多料切片。照片私人保存，不公開或貼圖。
 
 PORTAL-WITHDRAWAL來源QA是固定pending快照，最終獨審另檔。以下原配色數與來源敘述為歷史。
 
-## 原版說明與限制
-
-# 成大修齊大樓｜原模型有界補彩
-
-## 彩色模型預覽
-
-本次只更新原有模型的材質與渲染，**原 2104 三角形／STL 不變，同項目更新、不增加套數**。有證主入口與右翼採紅磚／灰框色族；左大拱、最右高端塊、後側與未見面保持中性。不是新測繪或 2026 現況色彩復原。
+## 現版模型預覽
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
-|---|---|---|
-| ![斜視](preview.png) | ![背斜](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![左側](west.png) | ![右側](east.png) |
-| ![頂面](top.png) | ![入口](entry-detail.png) | ![立面](facade-detail.png) |
-| ![屋面](roof-detail.png) | | |
+| :---: | :---: | :---: |
+| [![斜視](display/preview-640.webp)](display/preview.webp)<br>斜視 | [![背斜](display/rear-640.webp)](display/rear.webp)<br>背斜 | [![正面](display/front-640.webp)](display/front.webp)<br>正面 |
+| [![背面](display/back-640.webp)](display/back.webp)<br>背面 | [![左側](display/west-640.webp)](display/west.webp)<br>左側 | [![右側](display/east-640.webp)](display/east.webp)<br>右側 |
+| [![頂面](display/top-640.webp)](display/top.webp)<br>頂面 | [![入口](display/entry-detail-640.webp)](entry-detail.png)<br>入口 | [![立面](display/facade-detail-640.webp)](facade-detail.png)<br>立面 |
+| [![屋面](display/roof-detail-640.webp)](roof-detail.png)<br>屋面 |  |  |
+
+## 原版說明與限制
+
+本次只更新原有模型的材質與渲染，**原 2104 三角形／STL 不變，同項目更新、不增加套數**。有證主入口與右翼採紅磚／灰框色族；左大拱、最右高端塊、後側與未見面保持中性。不是新測繪或 2026 現況色彩復原。
 
 ## 材色範圍與限制
 
@@ -63,3 +61,5 @@ blender -b --python-exit-code 1 -P verify_color_scene.py
 成大素材網標示非商業使用及署名要求，來源 credit：**成大素材網**；系所照片未確認 CC 授權。照片、原頁、裁圖只作私人參考，不隨模型公開、不作紋理。模型套件的授權不涵蓋照片權利，也不保證商用。完整來源角色與限制見 `COLOR-SOURCE-REGISTER.json`。
 
 原幾何為成大光復校區修齊大樓（文學院暨語言中心），校方 GIS A022／R1A-47-0；舊 scene 模板物件名稱錯留 student-activity-center 已在新色版更正，但這不是另一棟建築或新增套數。
+
+[展示圖與校驗](display/README.md)。點選縮圖可查看同視角原尺寸。

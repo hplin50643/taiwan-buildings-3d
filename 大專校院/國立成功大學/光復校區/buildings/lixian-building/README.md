@@ -4,12 +4,12 @@
 
 **原幾何不變：150 × 47 × 38.8 mm、5376 三角面，原 STL 位元組保留；count_delta = 0。** 這是既有粗化外觀模型補材色，不是重新測繪或提升建築幾何精度。依 2022 年 12 月修復完成、2023 年 1 月官方照片近似分色，不主張 1912 原漆或 2026 即時現況。
 
-| 整體 | 反向／未核後部 | 正向 |
-|---|---|---|
-| ![彩色整體](preview.png) | ![反向](rear.png) | ![正向](front.png) |
-| ![後部](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![屋頂](top.png) | ![入口](entry-detail.png) | ![拱廊](arcade-detail.png) |
-| ![屋面](roof-detail.png) |  |  |
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![彩色整體](display/preview-640.webp)](display/preview.webp)<br>彩色整體 | [![反向](display/rear-640.webp)](display/rear.webp)<br>反向 | [![正向](display/front-640.webp)](display/front.webp)<br>正向 |
+| [![後部](display/back-640.webp)](display/back.webp)<br>後部 | [![西側](display/west-640.webp)](display/west.webp)<br>西側 | [![東側](display/east-640.webp)](display/east.webp)<br>東側 |
+| [![屋頂](display/top-640.webp)](display/top.webp)<br>屋頂 | [![入口](display/entry-detail-640.webp)](entry-detail.png)<br>入口 | [![拱廊](display/arcade-detail-640.webp)](arcade-detail.png)<br>拱廊 |
+| [![屋面](display/roof-detail-640.webp)](roof-detail.png)<br>屋面 |  |  |
 
 ## 分色範圍與重要限制
 
@@ -42,16 +42,13 @@
 
 # 國立成功大學｜禮賢樓
 
-## 模型預覽
+## 歷史單色預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| ![正面](previews/front.png) | ![背面](previews/rear.png) |  |
+[歷史單色預覽](https://github.com/hplin50643/taiwan-buildings-3d/tree/accf5fd2215168ab1138a2a8bd1b83d2c3e1668d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/lixian-building/previews)，不作本頁的現版展示。
 
 首批代表建築外觀近似模型；僅此一棟，並非全校完成。校區：光復校區。查核與建模日期：2026-10-13。
 
 尺寸（含底座）：150 × 47 × 38.8 mm。
-
 
 ## 來源與像素觀察
 
@@ -95,9 +92,10 @@ python validate_model.py
 
 拱頂、入口帽檐與水平屋簷為局部懸垂。因廊道採淺凹，支撐需求比貫通廊道低，但仍應在切片器逐層檢查；尤其兩入口突出帽檐可能需要局部支撐。
 
-
 ## 整合版截面與薄特徵補充驗證
 
 本整合版使用固定共同邊方向後插值的 `validate_sections.py` 與 [0.2 mm 截面結果](cross_sections.json)，避免同一邊浮點方向差異造成假斷環。原始 STL 幾何未修改。舊截面程式有閉合斷言，既有通過結果不代表曾有破面；此處以新版重跑結果為準。
 
 另提供 `check_thin.py` 與 [新增 0.8 mm 薄特徵輔助篩查](thin-feature-check.json)：每 1 mm 水平取樣，先確認輪廓閉合與有效，再作半徑 0.4 mm 形態開運算。這不是切片器、完整壁厚分析或實體試印，尖屋頂、銳角也會造成損失，不能據此宣稱無支撐或列印成功。執行前請安裝 requirements.txt。
+
+[展示圖與校驗](display/README.md)。點選縮圖可查看同視角原尺寸。
