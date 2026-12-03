@@ -1,0 +1,145 @@
+{
+  "parent": "e82b8e78204711e0ad6815a92d4b76a5761305be",
+  "blender": "4.3.2",
+  "samples": 48,
+  "scene": {
+    "scene": "94b2a851c11f85cad6739d59bd873196d6a86a4b397e47476f5a877b52e0bdac",
+    "proof": "603ffc52426d0b11c68e02516eb22462e56e490f8b3a27d91da8acf264ae3d7c",
+    "samples": 48,
+    "resolution": [
+      1200,
+      1200
+    ],
+    "vertices": 1244,
+    "faces": 2524,
+    "materials": 4,
+    "material_faces": [
+      1442,
+      871,
+      143,
+      68
+    ]
+  },
+  "images": [
+    {
+      "view": "front",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "thumb_dimensions": [
+        640,
+        640
+      ],
+      "original_path": "appearance/previews/front.png",
+      "png_sha256": "770713eb036505d246ae8197e17e2259f9ef22813ad52a45a70aeccbdeda8b7a",
+      "rgba_sha256": "c0e3330fcb8c3bed61d813f3ce0d15c29fcd417e0fbdeed27d1a0692fbec4224",
+      "thumb_path": "display/front-640.webp",
+      "thumb_sha256": "b815b762790dcce788580f75453d1847eba7863aff0045efe7e0af24ccf996b7",
+      "camera": [
+        -180,
+        -240,
+        155
+      ],
+      "target": [
+        0,
+        0,
+        56
+      ],
+      "ortho_scale": 225,
+      "original_snapshot": "e82b8e78204711e0ad6815a92d4b76a5761305be",
+      "full_path": "display/front.webp",
+      "full_sha256": "370c40b775fabf177fb220459380b76290ef509b888135dc3538b698cc74801d"
+    },
+    {
+      "view": "rear",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "thumb_dimensions": [
+        640,
+        640
+      ],
+      "original_path": "appearance/previews/rear.png",
+      "png_sha256": "3670575dbe0457fbab026b956205a618d923aefe1a0d82358ff0bdf1181f8749",
+      "rgba_sha256": "374cc53c6712c7ba7f4f8e25d914fdd7cfc2edbf7475e3981751d07329ca858b",
+      "thumb_path": "display/rear-640.webp",
+      "thumb_sha256": "6e0ee8e96f3737db02a615bef246c2acf3f9ebfa5d7116caadb177c433ff6732",
+      "camera": [
+        180,
+        240,
+        155
+      ],
+      "target": [
+        0,
+        0,
+        56
+      ],
+      "ortho_scale": 225,
+      "original_snapshot": "e82b8e78204711e0ad6815a92d4b76a5761305be",
+      "full_path": "display/rear.webp",
+      "full_sha256": "c8ea0d463a6f9686022b4ef5cefb6a44dbcbfd56c0d5d67cca8cc61563b5b97a"
+    },
+    {
+      "view": "elevation",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "thumb_dimensions": [
+        640,
+        640
+      ],
+      "original_path": "appearance/previews/elevation.png",
+      "png_sha256": "8c7ace6efb37a8c153b44b5cf111e166b75a47ab55c3ab877d22960de9de8647",
+      "rgba_sha256": "ae2562fe473df0918a7fcf5a01591691c90537404ee782002224d241427c25c4",
+      "thumb_path": "display/elevation-640.webp",
+      "thumb_sha256": "741c9822bc4e7d515fc2d98b2567bfcf3cedcb0e696e74b173b24403ac2db94d",
+      "camera": [
+        0,
+        -290,
+        56
+      ],
+      "target": [
+        0,
+        0,
+        56
+      ],
+      "ortho_scale": 185,
+      "original_snapshot": "e82b8e78204711e0ad6815a92d4b76a5761305be",
+      "full_path": "display/elevation.webp",
+      "full_sha256": "5634fcbe8cd68751969e324657f00784cf1253d7a75c984dee0e9b737376fc04"
+    },
+    {
+      "view": "top",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "thumb_dimensions": [
+        640,
+        640
+      ],
+      "original_path": "appearance/previews/top.png",
+      "png_sha256": "d8584365be808decc9f2e1c882cdfd9b11b8c34d0403403eb35e721a9b9e5175",
+      "rgba_sha256": "5f61e92d43e6a929e71c20c6d39cecc8ebc2db39e4e802099082ef46fd252a8e",
+      "thumb_path": "display/top-640.webp",
+      "thumb_sha256": "a683d8231af2179683b936b529f2d438075b6891fab065cc5664f3ce546f35ea",
+      "camera": [
+        0,
+        0,
+        350
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "ortho_scale": 180,
+      "original_snapshot": "e82b8e78204711e0ad6815a92d4b76a5761305be",
+      "full_path": "display/top.webp",
+      "full_sha256": "a29467cb863c9211090773912749a4db514493f6fd6d79ad00d673d3ef737734"
+    }
+  ]
+}

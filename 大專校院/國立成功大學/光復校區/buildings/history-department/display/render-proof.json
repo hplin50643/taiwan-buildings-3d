@@ -1,0 +1,147 @@
+{
+  "parent": "e82b8e78204711e0ad6815a92d4b76a5761305be",
+  "blender": "4.3.2",
+  "samples": 48,
+  "scene": {
+    "scene": "24adb60e6c9fef805b400a22891c5863f87b78320616b2b94a7b319191e06f59",
+    "proof": "addbac72c0b192b45082c6b5156015a9ad334ff9731f45267772dc5235969267",
+    "samples": 48,
+    "resolution": [
+      1200,
+      1200
+    ],
+    "vertices": 4506,
+    "faces": 9056,
+    "materials": 6,
+    "material_faces": [
+      3089,
+      796,
+      3695,
+      1415,
+      39,
+      22
+    ]
+  },
+  "images": [
+    {
+      "view": "front",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "thumb_dimensions": [
+        640,
+        640
+      ],
+      "original_path": "appearance/previews/front.png",
+      "png_sha256": "aeb9b2cafae0c84bddd759cdeca11448790db1f1d3e713d56558c7fe0b27f9f4",
+      "rgba_sha256": "719f856ddc6dd69b2c17aebcc8d1884dd4866cf92bff2212e065ffd857ec766f",
+      "thumb_path": "display/front-640.webp",
+      "thumb_sha256": "2ca07b4b7688f3e429c7738b87cdda7ee8b7abf42842257cc0d8798f46a8308d",
+      "camera": [
+        -180,
+        -240,
+        125
+      ],
+      "target": [
+        0,
+        0,
+        14
+      ],
+      "ortho_scale": 210,
+      "original_snapshot": "e82b8e78204711e0ad6815a92d4b76a5761305be",
+      "full_path": "display/front.webp",
+      "full_sha256": "6e22abf3724cb68ffae7997831e4f714560b77eacd32f49c1801e8047f213b73"
+    },
+    {
+      "view": "rear",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "thumb_dimensions": [
+        640,
+        640
+      ],
+      "original_path": "appearance/previews/rear.png",
+      "png_sha256": "f24f8607143029f75a65ef61400a049be4f349ffa4a62710ab92e8e6ab8787d2",
+      "rgba_sha256": "383c15c06789520c429b4750d6a3c4cce3cc7877f7f2b208c9b39615fa348a9c",
+      "thumb_path": "display/rear-640.webp",
+      "thumb_sha256": "25db0817d9e7eef16e84988da0500182a21854d52b2405c5a80fc014dae5c73a",
+      "camera": [
+        180,
+        240,
+        125
+      ],
+      "target": [
+        0,
+        0,
+        14
+      ],
+      "ortho_scale": 210,
+      "original_snapshot": "e82b8e78204711e0ad6815a92d4b76a5761305be",
+      "full_path": "display/rear.webp",
+      "full_sha256": "4b7cc150f00c036987f330361c6b2b042c8dc7cd8abaf6c9e9554d2e29a75dd7"
+    },
+    {
+      "view": "elevation",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "thumb_dimensions": [
+        640,
+        640
+      ],
+      "original_path": "appearance/previews/elevation.png",
+      "png_sha256": "4f270084b506da193e1f01182d81d3d1d4ab06aacbb5ef8d9e3c6620d47ea81f",
+      "rgba_sha256": "58b88e915a5dd79d140fce15445386728365c91e2ed821a5b086ec32bc3171db",
+      "thumb_path": "display/elevation-640.webp",
+      "thumb_sha256": "b0b2711ea5f2a7add7ac7b5fabac246946ce718ea81696f6f757237e6ab1bab5",
+      "camera": [
+        0,
+        -290,
+        20
+      ],
+      "target": [
+        0,
+        0,
+        18
+      ],
+      "ortho_scale": 180,
+      "original_snapshot": "e82b8e78204711e0ad6815a92d4b76a5761305be",
+      "full_path": "display/elevation.webp",
+      "full_sha256": "e2d38f106b43fff5628df33eb0a64ab5661e765e43b365b9063b1d906a6df1c8"
+    },
+    {
+      "view": "top",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "thumb_dimensions": [
+        640,
+        640
+      ],
+      "original_path": "appearance/previews/top.png",
+      "png_sha256": "8fbe72d04f39e810dd1ad9ab8bf4006c5284273b323ffec54b033ee35c6444d7",
+      "rgba_sha256": "c755caf8e660508e67de9c8497a07913bed2d9734003f731a71737d5e1f92990",
+      "thumb_path": "display/top-640.webp",
+      "thumb_sha256": "ac7f87415e6c8d17782774bbfff27dd3b55ce8450d0293650e90c50209040781",
+      "camera": [
+        0,
+        0,
+        350
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "ortho_scale": 180,
+      "original_snapshot": "e82b8e78204711e0ad6815a92d4b76a5761305be",
+      "full_path": "display/top.webp",
+      "full_sha256": "a1f5b7771b980a0557b5ebd62141d2b9fbb8c203fe64ca8357150a2132131dda"
+    }
+  ]
+}
