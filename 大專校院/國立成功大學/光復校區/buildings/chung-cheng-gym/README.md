@@ -5,7 +5,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面與來源支持區域<br>![正面](appearance/previews/front.png) | 背牆中性／屋面同系統延伸<br>![背面](appearance/previews/rear.png) |  |
+| [![正面斜視](display/front-640.webp)](display/front.webp)<br>正面斜視 | [![背面（牆面中性、屋面延伸）](display/rear-640.webp)](display/rear.webp)<br>背面（牆面中性、屋面延伸） | [![正立面](display/elevation-640.webp)](display/elevation.webp)<br>正立面 |
+| [![頂視](display/top-640.webp)](display/top.webp)<br>頂視 |  |  |
 
 ## 4 材質外觀版（2026-10-21）
 
@@ -72,3 +73,5 @@ python validate_model.py
 本整合版使用固定共同邊方向後插值的 `validate_sections.py` 與 [0.2 mm 截面結果](cross_sections.json)，避免同一邊浮點方向差異造成假斷環。原始 STL 幾何未修改。舊截面程式有閉合斷言，既有通過結果不代表曾有破面；此處以新版重跑結果為準。
 
 另提供 `check_thin.py` 與 [新增 0.8 mm 薄特徵輔助篩查](thin-feature-check.json)：每 1 mm 水平取樣，先確認輪廓閉合與有效，再作半徑 0.4 mm 形態開運算。這不是切片器、完整壁厚分析或實體試印，尖屋頂、銳角也會造成損失，不能據此宣稱無支撐或列印成功。執行前請安裝 requirements.txt。
+
+[展示圖與重繪校驗](display/README.md)。點選縮圖可查看已核對的原尺寸影像。

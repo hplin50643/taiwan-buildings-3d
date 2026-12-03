@@ -5,7 +5,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面原幾何配色<br>![正面](appearance/previews/front.png) | 背面與未見面保持中性<br>![背面](appearance/previews/rear.png) |  |
+| [![正面斜視](display/front-640.webp)](display/front.webp)<br>正面斜視 | [![背面（未見面保持中性）](display/rear-640.webp)](display/rear.webp)<br>背面（未見面保持中性） | [![正立面](display/elevation-640.webp)](display/elevation.webp)<br>正立面 |
+| [![頂視](display/top-640.webp)](display/top.webp)<br>頂視 |  |  |
 
 第十一批，光復校區。尺寸 150 × 86 × 40 mm，含底座最長邊150 mm；每件獨立比例。
 
@@ -65,3 +66,5 @@ python validate_model.py
 `validate_sections.py`固定共享邊方向求交，0.20mm抽樣閉合；見`cross_sections.json`。`check_thin.py`斷言1.0mm截面閉合有效後作0.8mm參考寬度形態開運算；見`thin-feature-check.json`。尖角也會產生面積差，不能直接當壁厚失敗或可列印保證。這兩項不是實際切片器、支撐拆除或實體試印驗證。
 
 查核日期2026-10-13；GIS照片未標最近攝影日期，不宣稱現況逐細節一致。
+
+[展示圖與重繪校驗](display/README.md)。點選縮圖可查看已核對的原尺寸影像。

@@ -2,10 +2,7 @@
 
 沿用原 **2,524 三角面／1,244 頂點**，不改原 STL 位元、座標、面序或幾何；這是既有模型外觀改版，不增加模型包數。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 正面<br>![正面](previews/front.png) | 背牆中性／屋面同系統延伸<br>![背面](previews/rear.png) | ![正立面](previews/elevation.png) |
-| ![頂視](previews/top.png) |  |  |
+[查看主 README 的現版四視角](../README.md#模型預覽)。
 
 [表面色 3MF](nckugym-appearance.3mf) · [可編輯 Blender](scene.blend) · [材質色表](palette.json) · [逐面指派與依據](face-materials.json) · [原 STL](../model.stl)
 
@@ -34,7 +31,7 @@
 
 [交換／拓撲 QA](qa/exchange-validation.json)核對原座標與面序、全部面材質、單連通、有向水密邊、頂點 link 單環、正體積與零退化／重複面；lib3mf 嚴格讀取零警告，實際編輯單材質再存讀，其他材質及面指派不變。SDK 六位小數量化誤差另列。
 
-[Blender 存讀與編輯](qa/scene-validation.json) · [渲染記錄](qa/render-manifest.json) · [獨立重建](qa/rebuild-validation.json)
+[Blender 存讀與編輯](qa/scene-validation.json) · [原始渲染記錄](qa/render-manifest.json) · [現行展示圖校驗](../display/render-proof.json) · [獨立重建](qa/rebuild-validation.json)
 
 ## 製造限制照舊
 
