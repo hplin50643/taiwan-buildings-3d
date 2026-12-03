@@ -18,14 +18,17 @@
         900
       ],
       "rgba_sha256": "e9bf190ccfdb2e92363a61f5159dece67b816de54b6f1e9c46b8bd76ee45c840",
-      "asset": "preview.png",
+      "asset": "display/preview.webp",
       "thumbnail": "preview-640.webp",
       "thumb_bytes": 10492,
       "thumb_sha256": "61ccc558445bb8fe4c56d0412ab10a6e84fc12475c005cc091de38f8cf35afcd",
       "thumb_dimensions": [
         640,
         480
-      ]
+      ],
+      "legacy": "preview.png",
+      "asset_sha256": "09d5ab1cbea241a7200b0ca69c27dbead08b94a9f47ff5dcc4d5a05297c2ab5e",
+      "full_bytes": 305812
     },
     "rear": {
       "png_sha256": "13b997ea2b46cdec1d5c6326ed3cef7773ee08f382262b59886bf3e0b1ec415f",
@@ -35,14 +38,17 @@
         900
       ],
       "rgba_sha256": "a13dfd8adaafeb7bc6be5e3065b2fec0872144b4e33223b8538da4315fdcf5aa",
-      "asset": "rear.png",
+      "asset": "display/rear.webp",
       "thumbnail": "rear-640.webp",
       "thumb_bytes": 8438,
       "thumb_sha256": "2e92f63ddfb86147fccb5bf994f64b0a4c15d0824b5488de3455085da6856a38",
       "thumb_dimensions": [
         640,
         480
-      ]
+      ],
+      "legacy": "rear.png",
+      "asset_sha256": "3f968dd01c98438793119da759a7a9ed5ab31ca3632b0db2ad2532784031b475",
+      "full_bytes": 278344
     },
     "front": {
       "png_sha256": "91bd75fce933349539b4d6c2509a071d2ad1c93e9f9a4ae5e4e4d52e08929d17",
@@ -86,14 +92,17 @@
         900
       ],
       "rgba_sha256": "d60b895a2bfb1cdfa9e79345eeadf4fab61b63bf0d659043f5a522eb51cf3339",
-      "asset": "west.png",
+      "asset": "display/west.webp",
       "thumbnail": "west-640.webp",
       "thumb_bytes": 3320,
       "thumb_sha256": "aebf5546ca1c9c2e0c6bfabde2eb25cb093286429c53bd8662598ea030382d41",
       "thumb_dimensions": [
         640,
         480
-      ]
+      ],
+      "legacy": "west.png",
+      "asset_sha256": "9ee1fb0aab6a656eeecc2bb566cc498c897c6bd07853b9bcd220046264ca9164",
+      "full_bytes": 168202
     },
     "east": {
       "png_sha256": "733498dd8a33a5b0ea8e02f3e615841312e624c5060e9c3c20910c10cdb38974",
@@ -103,14 +112,17 @@
         900
       ],
       "rgba_sha256": "beb26f488ac54f261a76348d8fa8f1bc7c2ff53dd755364f49f4ddb16e0f2d75",
-      "asset": "east.png",
+      "asset": "display/east.webp",
       "thumbnail": "east-640.webp",
       "thumb_bytes": 2876,
       "thumb_sha256": "453f588f0eb2d8c49ae9a3d08e0ff3df42b73fbc9378205917d71b4e6938bc15",
       "thumb_dimensions": [
         640,
         480
-      ]
+      ],
+      "legacy": "east.png",
+      "asset_sha256": "5b4967c201a2562ae88cc59c45a2ab0c47a6508611d30ccbd5fbb485048d822d",
+      "full_bytes": 160800
     },
     "top": {
       "png_sha256": "536159036a567a38b218b0e42e196af6e2badf808cfdf42fcd94c5f1beacbd1d",
