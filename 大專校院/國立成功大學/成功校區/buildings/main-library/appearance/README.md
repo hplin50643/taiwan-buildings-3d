@@ -6,7 +6,7 @@
 | :---: | :---: | :---: |
 | [![正面](display/front-640.webp)](display/front.webp) | [![背側](display/rear-640.webp)](display/rear.webp) | [![正立面](display/elevation-640.webp)](display/elevation.webp) |
 | 正面 | 背側 | 正立面 |
-| [![俯視](display/top-640.webp)](previews/top.png) |  |  |
+| [![俯視](display/top-640.webp)](display/top.webp) |  |  |
 | 俯視 |  |  |
 
 點圖可看原尺寸；[目前圖檔的校驗與重繪](display/README.md)。
