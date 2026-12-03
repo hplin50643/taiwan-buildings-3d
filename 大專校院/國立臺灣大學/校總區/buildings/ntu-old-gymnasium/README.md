@@ -2,21 +2,24 @@
 
 ## 模型預覽
 
-
-| 新版模型預覽 | 新版模型預覽 | 新版模型預覽 |
+| 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![正面](appearance/previews/front.png) | ![背面](appearance/previews/rear.png) | ![正立面](appearance/previews/elevation.png) |
-| ![頂視](appearance/previews/top.png) |  |  |
+| [![正面斜視](display/front-current-640.webp)](display/front-current.webp)<br>正面斜視 | [![背面斜視](display/rear-current-640.webp)](display/rear-current.webp)<br>背面斜視 | [![正立面](display/elevation-current-640.webp)](display/elevation-current.webp)<br>正立面 |
+| [![頂視](display/top-current-640.webp)](display/top-current.webp)<br>頂視 |  |  |
 
 [返回校區圖鑑](../../README.md) · [返回臺大總圖鑑](../../../README.md)
 
-## 實際 STL 正面與背面
+## 模型下載與配色
 
+[外觀來源與限制](appearance/README.md) · [表面色 3MF](appearance/ntuoldgym-appearance.3mf) · [現版彩色 Blender](appearance/scene.blend)
 
-[下載 STL](model.stl) · [Blender 場景](scene.blend) · [參數化來源](build_model.py) · [驗證結果](validation.json)
+依官方前後照片限定白灰端面、深中性開口屏格、灰綠玻璃及淺灰窗梃；後舞台捲門為灰橄欖金屬，不當玻璃，未見側面／屋頂中性。
+
+現版包括後側大框主梁底條兩面延用同梁淺白的有限配色；樹遮部分為同梁推估，不延伸至相鄰部位；未重新測繪、補色或更動幾何。本模型為公開外觀近似，沒有重建室內，也未實體試印。
+
+[下載 STL](model.stl) · [原單色 Blender](scene.blend) · [參數化來源](build_model.py) · [驗證結果](validation.json)
 
 [新增34件列印幾何補查與細節警示](../../../qa/printability-20261013/README.md)
-
 
 官方索引代碼 N14。公開外觀近似模型，非測繪或BIM。
 
@@ -37,7 +40,7 @@
 ## 驗證與檔案
 - model.stl、model.obj；scene.blend是由實際STL匯入的可編修網格。
 - build_model.py為獨立參數來源；Python3.12，依requirements.txt裝依賴後執行python build_model.py。
-- Blender4.3.2：blender -b -t 2 -P render_preview.py。previews/front.png、rear.png、elevation.png均直接渲染交付STL。
+- Blender4.3.2：blender -b -t 2 -P render_preview.py。工程驗證用的單色預覽（previews/front.png、rear.png、elevation.png）均直接渲染交付STL。
 - python validate_model.py：原始法向、水密、流形邊／頂點、單一連通表面、無分離封閉內殼、正體積、150mm、獨立重建SHA256及已儲存Blender/STL三角幾何一致性。結果validation.json。
 - python check_layers.py：每0.2mm水平截面幾何檢查，共 255 層，所抽樣截面全部閉合。首層採z=0.071mm避免重合平面退化，非實際列印首層設定。
 - layer-check.json另記向下超45度面積指標與各層輪廓；它不是切片器、最小壁厚測試或實體試印。閉合截面不保證擠出連續、橋接、支撐可拆、床面附著或局部細節可印。
@@ -54,3 +57,4 @@
 
 照片版權屬原權利人；沒有轉授原建築設計或照片權利。不同拍攝日期不等於已核實目前全部外觀。
 
+[現版模型檔案校驗](PUBLIC-MODEL-SHA256SUMS) · [展示校驗](display/SHA256SUMS)。
