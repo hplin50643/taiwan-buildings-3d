@@ -6,14 +6,14 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>[![正面](display/front-current-640.webp)](display/front-current.webp) | 背面<br>[![背面](display/rear-current-640.webp)](display/rear-current.webp) | 正立面<br>[![正立面](display/elevation-current-640.webp)](display/elevation-current.webp) |
-| 左斜視<br>[![左斜視](display/left_oblique-current-640.webp)](display/left_oblique-current.webp) | 俯視<br>[![俯視](display/top-current-640.webp)](display/top-current.webp) |  |
+| [![正面斜視](display/front-current-640.webp)](display/front-current.webp)<br>正面斜視 | [![背面斜視](display/rear-current-640.webp)](display/rear-current.webp)<br>背面斜視 | [![正立面](display/elevation-current-640.webp)](display/elevation-current.webp)<br>正立面 |
+| [![左斜視](display/left_oblique-current-640.webp)](display/left_oblique-current.webp)<br>左斜視 | [![俯視](display/top-current-640.webp)](display/top-current.webp)<br>俯視 |  |
 
 ## 檔案
 - `scene.blend`：可編輯真三角網格、各面材質；沒有嵌入來源照片或外部材質圖。
 - `model.3mf`：毫米單位、逐面八材質，可交換與修改；中央採光頂/橋頂用半透明顯示代理。
 - `model.stl`：與 3MF 同一表面幾何；STL **不保存顏色或透明度**。
-- `previews/`：五張由實際交付網格渲染的 PNG，不是 AI 示意圖。
+- [公開預覽](display/README.md)：五張由實際交付網格渲染的無損 WebP，縮圖可點開原尺寸。原 PNG 只在[固定歷史版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/a2045c15d495d1610e5e8b2f81ab2b60b4e6ad3b/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E5%A4%A7%E5%AD%B8/%E4%B8%89%E5%B3%BD%E6%A0%A1%E5%8D%80/buildings/ntpu-library-main-block-segment/previews)保留。
 - `build_model.py` / `render_model.py` / `rebuild.py`：重建程式；`qa/`、`QA.md` 記錄實驗結果與限制。
 
 ## 版本與範圍
@@ -38,10 +38,10 @@ python run_all_checks.py
 python rebuild.py --output /absolute/new-empty-directory --threads 4
 ```
 
-只在全新空目錄進行重建；正常 QA 不修洞、不刪面、不重算法線、不隱藏失敗。完整歷史原件另由固定 Git commit/SHA 保留，歷史原 checksum 的既有不一致亦另披露；不以原 QA 冒充此新網格驗證。
+只在全新空目錄進行重建。新重建核對 4 個核心檔案的完整位元，以及 5 張暫存渲染與公開無損 WebP 的解碼 RGBA；驗證報告寫在重建輸出，原 QA 不覆寫。正常 QA 不修洞、不刪面、不重算法線、不隱藏失敗。完整歷史原件另由固定 Git commit/SHA 保留，歷史原 checksum 的既有不一致亦另披露；不以原 QA 冒充此新網格驗證。
 
 ## 校級歷史快照與既有首頁選擇
 
-校級原批次 QA 保留初始版本紀錄，不是此全組升級版的現行幾何或驗證。現行本件請以本目錄、[來源](SOURCES.md)與[QA](QA.md)為準；活 `model-index.json` 同步新版本，套件內 `SHA256SUMS` 核對本版全檔。舊完整 42 檔（含 21 個 appearance 檔）已逐 bytes 核對固定歷史，可由[固定歷史版本](https://github.com/root50643/taiwan-buildings-3d/tree/76586f491e45e5e72d371962efcd5ce69af13689/國立臺北大學/三峽校區/buildings/ntpu-library-main-block-segment)還原。
+校級原批次 QA 保留初始版本紀錄，不是此全組升級版的現行幾何或驗證。現行本件請以本目錄、[來源](SOURCES.md)與[QA](QA.md)為準；活 `model-index.json` 同步新版本，套件內 `SHA256SUMS` 核對本版全檔。舊完整 42 檔（含 21 個 appearance 檔）已逐 bytes 核對固定歷史，可由[固定歷史版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/76586f491e45e5e72d371962efcd5ce69af13689/國立臺北大學/三峽校區/buildings/ntpu-library-main-block-segment)還原。
 
-首頁代表仍選原來的同一個圖資大樓 identity，不改選擇路徑；`appearance/previews/front.png` 僅為該既有路徑的相容預覽，bytes 與新版 `previews/front.png` 相同，不是另一套模型，也沒有沿用舊 4379 色面。
+首頁代表仍用同一棟圖資大樓以及同一張 WebP 封面。原相容 PNG 已由同一影像取代，不代表另一套模型。
