@@ -5,14 +5,15 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![行政中心光電頂面限域代理](appearance/previews/front.png) |  |  |
+| [![正面斜視](display/front-current-640.webp)](display/front-current.webp)<br>正面斜視 | [![背面斜視](display/rear-current-640.webp)](display/rear-current.webp)<br>背面斜視 | [![正立面](display/elevation-current-640.webp)](display/elevation-current.webp)<br>正立面 |
+| [![側面](display/side-current-640.webp)](display/side-current.webp)<br>側面 | [![頂視](display/top-current-640.webp)](display/top-current.webp)<br>頂視 |  |
 
-## 光電頂面限域配色（2026-10-22）
+## 現版配色範圍
 
 [五視角、來源與限制](appearance/README.md) · [彩色3MF](appearance/ncyu-lantan-administration-appearance.3mf) · [可編輯Blender](appearance/scene.blend)
 
 
-只為原40個粗化光電凸片的80個完整頂面配藍灰，合2210 mm²；40不是實景板片數。薄側、板間、白屋頂、中央露臺、高U屋頂與立面等4168面皆中性。原4248面座標、面序與STL bytes不變，不增套。官方空拍EXIF原拍/數位化2019-10-25 08:10:25、修改2019-11-15 15:34:17；XMP建立/修改2019-10-25，與檔名1081024差一天並列保留，時鐘未校準。2023頁日期不是拍攝日；不是2026現況。此日期補核只適用空拍，不套到入口照。原幾何近似、背面未知、屋頂凹庭非通天庭及未實體試印限制不變。照片不分發。
+最初的光電頂面配色只為原40個粗化光電凸片的80個完整頂面配藍灰，合2210 mm²；40不是實景板片數。薄側、板間、白屋頂、中央露臺、高U屋頂與立面等當時皆為中性。現版另將原前階 12 個矩形的 24 個立面三角面補為紅褐色；其餘不延伸，背面仍為近似。原4248面座標、面序與STL bytes不變，不增套。官方空拍EXIF原拍/數位化2019-10-25 08:10:25、修改2019-11-15 15:34:17；XMP建立/修改2019-10-25，與檔名1081024差一天並列保留，時鐘未校準。2023頁日期不是拍攝日；不是2026現況。此日期補核只適用空拍，不套到入口照。原幾何近似、背面未知、屋頂凹庭非通天庭及未實體試印限制不變。照片不分發。
 
 
 依國立嘉義大學官方實拍正面及空拍手工參數建模的外觀近似縮尺件。這是 A01 行政中心一件模型，不代表蘭潭校區或全校已完成。
@@ -33,7 +34,7 @@
 
 ## 檔案
 - [model.stl](model.stl)：實際交付三角網格，含底座。
-- [scene.blend](scene.blend)：由交付 STL 匯入的可編輯網格與相機；原生 Blender 參數物件不另造一套。
+- [原單色 Blender（歷史幾何參考）](scene.blend)；現行彩色版本請使用上方的 Blender 連結。
 - [build_model.py](build_model.py) 與 [requirements.txt](requirements.txt)：獨立可重建參數來源。
 - 正面（歷史檔案留存，不作本頁預覽）、背面（歷史檔案留存，不作本頁預覽）、正立面（歷史檔案留存，不作本頁預覽）、頂視（歷史檔案留存，不作本頁預覽）：由交付 STL 實際渲染。
 - [validation.json](validation.json)：原 STL 法向、邊、頂點環、單一連通殼、尺寸、獨立重建 SHA、Blend 幾何比對。
@@ -45,3 +46,7 @@
 Python 3.12 安裝 requirements.txt 後，依序執行 build_model.py、Blender背景執行render_preview.py、validate_model.py、check_contour_validity.py、check_thin_features.py。每個命令成功且所有 checks 為 true 才視為數位驗證通過；任何失敗立即停止，不修補交付輸入來掩蓋失敗。
 
 高差外觀覆核：2026-10-13 修訂後通過。獨立幾何審核另記於發佈總清单；此件完成數位驗證不等於實體試印。
+
+[現版模型與展示校驗](PUBLIC-MODEL-SHA256SUMS) · [重繪與 WebP 核對方式](display/VERIFY.md)。
+
+本頁僅展示目前模型。點縮圖可開啟原尺寸無損 WebP；原 PNG 與渲染紀錄可從[固定歷史版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/22fee2f9ada438d1a044afcf61b50721b82c92d2/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%98%89%E7%BE%A9%E5%A4%A7%E5%AD%B8/%E8%98%AD%E6%BD%AD%E6%A0%A1%E5%8D%80/buildings/ncyu-lantan-administration/appearance/previews)追溯。
