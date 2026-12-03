@@ -1,11 +1,13 @@
 # 臺大農藝館：五材質外觀版
 
-沿用原 **6,676 三角面／3,002 頂點**，不改原 STL 位元、座標、面序或幾何；這是既有模型外觀改版，不增加模型包數。
+## 模型預覽
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>![正面](previews/front.png) | 背面保持中性<br>![背面](previews/rear.png) | ![正立面](previews/elevation.png) |
-| ![頂視](previews/top.png) |  |  |
+| [![正面斜視](../display/front-current-640.webp)](../display/front-current.webp)<br>正面斜視 | [![背面斜視](../display/rear-current-640.webp)](../display/rear-current.webp)<br>背面斜視 | [![正立面](../display/elevation-current-640.webp)](../display/elevation-current.webp)<br>正立面 |
+| [![頂視](../display/top-current-640.webp)](../display/top-current.webp)<br>頂視 |  |  |
+
+沿用原 **6,676 三角面／3,002 頂點**，不改原 STL 位元、座標、面序或幾何；這是既有模型外觀改版，不增加模型包數。
 
 [表面色 3MF](ntuagron-appearance.3mf) · [可編輯 Blender](scene.blend) · [材質色表](palette.json) · [逐面指派與依據](face-materials.json) · [原 STL](../model.stl)
 
@@ -19,7 +21,7 @@
 - 保留原幾何窗距、五層節奏與粗化凸肋，非測繪實景複製；不加入銘牌文字、管線、植栽及設備。
 - 原 STL、建模腳本、原場景及歷史 QA 不變；配色不新增模型數，不宣稱實體列印成功。
 
-[原幾何與歷史來源限制](../README.zh-TW.md)
+[原幾何與歷史來源限制](../README.md)
 
 ## 重建與核驗
 
@@ -41,3 +43,5 @@
 尺寸仍為 150 × 77 × 74 mm；原 STL、建模程式、場景及歷史 QA 保留。原層檢與薄特徵檢查本次未重跑，不能由材質 QA 代替。
 
 3MF 是同一網格的表面色，不是各材質各自封閉的分色實體、切片專案、噴頭映射或 G-code。切片 GUI、多材料路徑與實體列印未測；柱頭、屋簷、窗框及薄邊仍須評估材料、支撐及拆除風險，沒有保證可印或免支撐。
+
+大圖為與現版模型重繪核對的無損 WebP，點縮圖可看原尺寸。原 PNG 見[固定歷史版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/e9e2f893b116bb73dffe95b515b033694e9c20f8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-agronomy/appearance/previews)，不作現版校驗。 [展示校驗](../display/SHA256SUMS)。
