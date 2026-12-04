@@ -12,7 +12,7 @@
 | 背面 | 西面 | 東面 |
 | [![頂面](display/top-640.webp)](top.png) | [![入口](display/entry-detail-640.webp)](entry-detail.png) | [![左高凹口](display/corridor-detail-640.webp)](corridor-detail.png) |
 | 頂面 | 入口 | 左高凹口 |
-| [![屋面](display/roof-detail-640.webp)](roof-detail.png) |  |  |
+| [![屋面](display/roof-detail-640.webp)](display/roof-detail.webp) |  |  |
 | 屋面 |  |  |
 
 展示縮圖來自現行彩色模型；點圖可開原尺寸圖。詳見[來源與影像校驗](display/README.md)。
