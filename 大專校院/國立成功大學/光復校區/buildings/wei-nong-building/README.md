@@ -6,7 +6,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![整體](display/preview-640.webp)](display/preview.webp) | [![背向](display/rear-640.webp)](rear.png) | [![入口](display/entry-detail-640.webp)](entry-detail.png) |
+| [![整體](display/preview-640.webp)](display/preview.webp) | [![背向](display/rear-640.webp)](display/rear.webp) | [![入口](display/entry-detail-640.webp)](entry-detail.png) |
 | 整體 | 背向 | 入口 |
 | [![正向](display/front-640.webp)](display/front.webp) | [![背面](display/back-640.webp)](display/back.webp) | [![中庭](display/courtyard-detail-640.webp)](courtyard-detail.png) |
 | 正向 | 背面 | 中庭 |
