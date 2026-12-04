@@ -10,7 +10,7 @@
 | 整體 | 背向 | 入口 |
 | [![正向](display/front-640.webp)](display/front.webp) | [![背面](display/back-640.webp)](display/back.webp) | [![中庭](display/courtyard-detail-640.webp)](courtyard-detail.png) |
 | 正向 | 背面 | 中庭 |
-| [![西側](display/west-640.webp)](west.png) | [![東側](display/east-640.webp)](east.png) | [![屋頂](display/roof-detail-640.webp)](roof-detail.png) |
+| [![西側](display/west-640.webp)](display/west.webp) | [![東側](display/east-640.webp)](display/east.webp) | [![屋頂](display/roof-detail-640.webp)](roof-detail.png) |
 | 西側 | 東側 | 屋頂 |
 | [![俯視](display/top-640.webp)](top.png) |  |  |
 | 俯視 |  |  |

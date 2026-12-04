@@ -16,7 +16,7 @@
 | :---: | :---: | :---: |
 | [![整體](display/preview-640.webp)](display/preview.webp) | [![後斜](display/rear-640.webp)](rear.png) | [![正面](display/front-640.webp)](display/front.webp) |
 | 整體 | 後斜 | 正面 |
-| [![背面](display/back-640.webp)](display/back.webp) | [![西面](display/west-640.webp)](west.png) | [![東面](display/east-640.webp)](east.png) |
+| [![背面](display/back-640.webp)](display/back.webp) | [![西面](display/west-640.webp)](display/west.webp) | [![東面](display/east-640.webp)](display/east.webp) |
 | 背面 | 西面 | 東面 |
 | [![頂面](display/top-640.webp)](top.png) | [![階梯](display/entry-detail-640.webp)](entry-detail.png) | [![西前面](display/facade-detail-640.webp)](facade-detail.png) |
 | 頂面 | 階梯 | 西前面 |
