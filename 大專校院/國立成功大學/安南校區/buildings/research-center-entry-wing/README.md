@@ -4,9 +4,9 @@
 
 | 總覽 | 背側 | 正面 |
 |---|---|---|
-|[![總覽](display/preview-640.webp)](display/preview.webp)|[![背側](display/rear-640.webp)](display/rear.webp)|[![正面](display/front-640.webp)](front.png)|
-|[![背面](display/back-640.webp)](back.png)|[![西側](display/west-640.webp)](display/west.webp)|[![東側](display/east-640.webp)](display/east.webp)|
-|[![頂面](display/top-640.webp)](top.png)|[![入口檐口](display/entry-detail-640.webp)](entry-detail.png)|[![右上端框](display/facade-detail-640.webp)](facade-detail.png)|
+|[![總覽](display/preview-640.webp)](display/preview.webp)|[![背側](display/rear-640.webp)](display/rear.webp)|[![正面](display/front-640.webp)](display/front.webp)|
+|[![背面](display/back-640.webp)](display/back.webp)|[![西側](display/west-640.webp)](display/west.webp)|[![東側](display/east-640.webp)](display/east.webp)|
+|[![頂面](display/top-640.webp)](display/top.webp)|[![入口檐口](display/entry-detail-640.webp)](entry-detail.png)|[![右上端框](display/facade-detail-640.webp)](facade-detail.png)|
 |[![屋部](display/roof-detail-640.webp)](roof-detail.png)|||
 
 ## 材色範圍
