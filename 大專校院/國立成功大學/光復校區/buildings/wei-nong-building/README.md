@@ -12,7 +12,7 @@
 | 正向 | 背面 | 中庭 |
 | [![西側](display/west-640.webp)](display/west.webp) | [![東側](display/east-640.webp)](display/east.webp) | [![屋頂](display/roof-detail-640.webp)](roof-detail.png) |
 | 西側 | 東側 | 屋頂 |
-| [![俯視](display/top-640.webp)](top.png) |  |  |
+| [![俯視](display/top-640.webp)](display/top.webp) |  |  |
 | 俯視 |  |  |
 
 [圖片校驗與重繪](display/README.md)記錄目前彩色預覽及其來源。點擊上方縮圖可開啟原尺寸預覽。
