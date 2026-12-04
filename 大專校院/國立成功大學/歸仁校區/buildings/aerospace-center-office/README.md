@@ -5,7 +5,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面與來源支持區域<br>![正面](appearance/previews/front.png) | 未見外側背面中性<br>![背面](appearance/previews/rear.png) |  |
+| [![正面與來源支持區域](appearance/previews/front-640.webp)](appearance/previews/front.png) | [![未見外側及背面維持中性](appearance/previews/rear-640.webp)](appearance/previews/rear.png) |  |
+| 正面與來源支持區域 | 未見外側及背面維持中性 |  |
+
+點圖可開原尺寸；[完整四視角與驗證](appearance/README.md)。
 
 ## 5 材質外觀版（2026-10-21）
 
