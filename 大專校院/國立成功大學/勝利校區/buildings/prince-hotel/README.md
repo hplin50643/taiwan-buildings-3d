@@ -18,7 +18,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面斜視](display/preview-640.webp)](preview.png) | [![背面斜視](display/rear-640.webp)](rear.png) | [![正面](display/front-640.webp)](front.png) |
+| [![正面斜視](display/preview-640.webp)](display/preview.webp) | [![背面斜視](display/rear-640.webp)](display/rear.webp) | [![正面](display/front-640.webp)](display/front.webp) |
 | 正面斜視 | 背面斜視 | 正面 |
 | [![背面](display/back-640.webp)](back.png) | [![西面](display/west-640.webp)](west.png) | [![東面](display/east-640.webp)](east.png) |
 | 背面 | 西面 | 東面 |
@@ -27,7 +27,7 @@
 | [![屋面](display/roof-detail-640.webp)](roof-detail.png) |  |  |
 | 屋面 |  |  |
 
-縮圖來自現行彩色模型的重新渲染；點擊可開啟原尺寸圖。 [來源與影像校驗](display/README.md)。
+縮圖來自現行彩色模型的重新渲染；點擊可開啟原尺寸圖（已轉換的角度使用無損 WebP）。 [來源與影像校驗](display/README.md)。
 
 ## 材質範圍與限制
 
@@ -88,7 +88,7 @@ blender -b --python-exit-code 1 --python verify_color_scene.py
 - `model.stl`：毫米單位，與底座合成的單一實體。最長邊為 150 mm（含底座）；各棟獨立縮放，不適合直接拼成等比例校園。
 - `build_model.py`：完整可攜參數化原始程式，無外部貼圖、私有路徑或參考照片依賴。
 - `scene.blend`：由交付 STL 匯入，只有一個建築網格，可在 Blender 編輯頂點；細部參數請修改 Python 後重建。
-- `previews/front.png`、`rear.png`、`elevation.png`：由實際交付 STL 產生。
+- `previews/front.png`、`previews/rear.png`、`previews/elevation.png`：由實際交付 STL 產生。
 - `validate_model.py`、`validation.json`：可重跑的幾何與重建驗證。
 
 建議 Python 3.12，在虛擬環境執行：
