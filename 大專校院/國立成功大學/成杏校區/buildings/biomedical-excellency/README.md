@@ -4,12 +4,18 @@
 
 **同一項目材色更新（count_delta = 0），只為照片重疊的正面及唯一對位返面補近似色族；不是完整四面材質調查。左高凹口內皮是遮陰實牆，不是整片黑玻璃；未知側後與屋面中性。**
 
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![正面斜視](display/preview-640.webp)](preview.png) | [![背面斜視](display/rear-640.webp)](rear.png) | [![正面](display/front-640.webp)](front.png) |
 | 正面斜視 | 背面斜視 | 正面 |
-|---|---|---|
-| ![預覽](preview.png) | ![背斜](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西面](west.png) | ![東面](east.png) |
-| ![頂面](top.png) | ![入口](entry-detail.png) | ![左高凹口](corridor-detail.png) |
-| ![屋面](roof-detail.png) |  |  |
+| [![背面](display/back-640.webp)](back.png) | [![西面](display/west-640.webp)](west.png) | [![東面](display/east-640.webp)](east.png) |
+| 背面 | 西面 | 東面 |
+| [![頂面](display/top-640.webp)](top.png) | [![入口](display/entry-detail-640.webp)](entry-detail.png) | [![左高凹口](display/corridor-detail-640.webp)](corridor-detail.png) |
+| 頂面 | 入口 | 左高凹口 |
+| [![屋面](display/roof-detail-640.webp)](roof-detail.png) |  |  |
+| 屋面 |  |  |
+
+展示縮圖來自現行彩色模型；點圖可開原尺寸圖。詳見[來源與影像校驗](display/README.md)。
 
 ## 材質範圍與限制
 
@@ -49,13 +55,9 @@ blender -b --python-exit-code 1 --python verify_color_scene.py
 
 原文保留如下，材色及重建入口以新段落優先；舊單材圖不是本次彩色成果。
 
-# 國立成功大學｜生醫卓群大樓
+### 歷史單色預覽
 
-## 模型預覽
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| ![正面](previews/front.png) | ![背面](previews/rear.png) |  |
+歷史單色模型圖：[舊正面](https://github.com/hplin50643/taiwan-buildings-3d/blob/c40cd5472bb52462f49daacb15c47c26265707f8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8/%E6%88%90%E6%9D%8F%E6%A0%A1%E5%8D%80/buildings/biomedical-excellency/previews/front.png) · [舊背面](https://github.com/hplin50643/taiwan-buildings-3d/blob/c40cd5472bb52462f49daacb15c47c26265707f8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8/%E6%88%90%E6%9D%8F%E6%A0%A1%E5%8D%80/buildings/biomedical-excellency/previews/rear.png)。
 
 第四批外觀近似模型；校區：成杏校區。最長邊150 mm（含底座），各模型獨立比例。尺寸：150 × 104 × 143.9 mm。
 

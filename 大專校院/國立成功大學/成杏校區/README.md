@@ -4,7 +4,7 @@
 
 | 模型 | 模型 | 模型 |
 |---|---|---|
-| **國立成功大學｜生醫卓群大樓**<br>[![正面](buildings/biomedical-excellency/preview.png)](buildings/biomedical-excellency/README.md)<br>[正面](buildings/biomedical-excellency/preview.png) · [背面](buildings/biomedical-excellency/rear.png)<br>[說明與來源](buildings/biomedical-excellency/README.md) · [STL](buildings/biomedical-excellency/model.stl) · [彩色3MF](buildings/biomedical-excellency/appearance.3mf) |  |  |
+| **國立成功大學｜生醫卓群大樓**<br>[![正面](buildings/biomedical-excellency/display/preview-640.webp)](buildings/biomedical-excellency/README.md)<br>[正面](buildings/biomedical-excellency/preview.png) · [背面](buildings/biomedical-excellency/rear.png)<br>[說明與來源](buildings/biomedical-excellency/README.md) · [STL](buildings/biomedical-excellency/model.stl) · [彩色3MF](buildings/biomedical-excellency/appearance.3mf) |  |  |
 
 [返回學校總覽](../README.md)
 
