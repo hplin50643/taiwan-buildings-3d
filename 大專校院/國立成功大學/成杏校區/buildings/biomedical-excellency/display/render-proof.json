@@ -158,8 +158,8 @@
       "thumb_sha": "71e34f6e42d706ba8a6ca2376481742719cf0fa2ec8047f541060f32a1d4126b"
     },
     "roof-detail": {
-      "asset": "roof-detail.png",
-      "asset_sha": "b4b3e0ca7a2013f311de46bbac59ee195d430860f0419feead7356b4f2a78574",
+      "asset": "display/roof-detail.webp",
+      "asset_sha": "a3354bac3a9e9d5179c4314c75c161c05732942c6390e04bdc3f60ec494fd7c3",
       "source_bytes": 1008786,
       "dimensions": [
         1200,
@@ -168,7 +168,11 @@
       "rgba_sha256": "096c41a4592c1e5caba252c130bab40755f8e4c2cdfaf829183268baedd54b29",
       "thumb": "roof-detail-640.webp",
       "thumb_bytes": 8720,
-      "thumb_sha": "fff2b2293e668e38b3dda6eb4d0f69478c7de0ac2433394c60fac6ee9b7f73aa"
+      "thumb_sha": "fff2b2293e668e38b3dda6eb4d0f69478c7de0ac2433394c60fac6ee9b7f73aa",
+      "legacy": "roof-detail.png",
+      "legacy_sha256": "b4b3e0ca7a2013f311de46bbac59ee195d430860f0419feead7356b4f2a78574",
+      "legacy_commit": "9838433867b97b9b000789b95278ff7dc3aee7b3",
+      "asset_bytes": 387424
     }
   }
 }
