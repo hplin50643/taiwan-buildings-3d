@@ -1,0 +1,63 @@
+{
+  "original_commit": "38fafdc0d3ca91ab80b0c9f382a072d0ebb08a50",
+  "renderer": "Blender 4.3.2",
+  "profile": "1400 px lossless + 640 px q92 m6",
+  "source_objects": {
+    "model.stl": "f0d93b9c30bd8a93a03193b63c457ed22a12be0c92e75012d3f1d2627fb1665d",
+    "scene.blend": "6b67696da1fd0b64a48f76c981d752959031642ac657a2caf74d231b022ad14b",
+    "render_preview.py": "dd18dcda1425827f3bc5dce2e9358c437b6ed04f6b4b837f3b32c1b952ae7209"
+  },
+  "views": {
+    "front": {
+      "asset": "previews/front.webp",
+      "asset_sha": "4f47b8e4640c5eeac3dfcebcc340a4d1f473ecb43c182d6f982eb5337f15d378",
+      "asset_bytes": 470006,
+      "source_bytes": 1605203,
+      "dimensions": [
+        1400,
+        1000
+      ],
+      "rgba_sha256": "dbcd6ad6158b8ee8f3110052d44cd00e6c6d00abd6ccf7db7b98be975989e6da",
+      "thumb": "front-640.webp",
+      "thumb_sha": "b279494fc6ceb00a3c0b611a4ec211a4721b6c6c17f78891bf9ee1b2b2d5e2df",
+      "thumb_bytes": 24014,
+      "legacy": "previews/front.png",
+      "legacy_sha256": "1285dcdc09ef4bc4ec36015a2647027f8f506eb7a0359aeba317af9a469f61b7",
+      "legacy_commit": "38fafdc0d3ca91ab80b0c9f382a072d0ebb08a50"
+    },
+    "rear": {
+      "asset": "previews/rear.webp",
+      "asset_sha": "d10f3788d7d1118a83566a0cef34c2647a7f87e0bc72ce16a45bfc458eb128b5",
+      "asset_bytes": 428326,
+      "source_bytes": 1578692,
+      "dimensions": [
+        1400,
+        1000
+      ],
+      "rgba_sha256": "e73c73c381c4788206844b86a5a8be52cff4bbc2b454f895c2af58a088c0a947",
+      "thumb": "rear-640.webp",
+      "thumb_sha": "6343459c6487cec4c41a041aeeb3dd236c4c93e7331e4609ea20c1391223c788",
+      "thumb_bytes": 16578,
+      "legacy": "previews/rear.png",
+      "legacy_sha256": "82e0a467ee358975f94b0ef7bc1299e46e4d77af41851f01d29edf5973d9c9ee",
+      "legacy_commit": "38fafdc0d3ca91ab80b0c9f382a072d0ebb08a50"
+    },
+    "elevation": {
+      "asset": "previews/elevation.webp",
+      "asset_sha": "626d67013e81bc50f6e81655b2fd2210f6a45a8be847e3f187c7e6b9e1108399",
+      "asset_bytes": 366312,
+      "source_bytes": 1352434,
+      "dimensions": [
+        1400,
+        1000
+      ],
+      "rgba_sha256": "f630936801bfc111db36409e0f661c9d142b68fb6471558c3a7c519674dcfbbe",
+      "thumb": "elevation-640.webp",
+      "thumb_sha": "7e38db4d942063607b511c13731d12b342f49d92d36154fc2e3d33a3fd17905b",
+      "thumb_bytes": 9562,
+      "legacy": "previews/elevation.png",
+      "legacy_sha256": "378d42e627008085652cb44492a5f9828385e48b1d49aaeb86ab1bdaf19c40a5",
+      "legacy_commit": "38fafdc0d3ca91ab80b0c9f382a072d0ebb08a50"
+    }
+  }
+}
