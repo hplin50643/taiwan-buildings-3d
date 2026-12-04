@@ -16,12 +16,18 @@
 
 **同一項目材色更新（count_delta = 0），只為有證前後面補近似材色；未證頂橫框、屋面與接鄰側面保中性。並非全館精確實景色或2026現況。**
 
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![正面斜視](display/preview-640.webp)](preview.png) | [![背面斜視](display/rear-640.webp)](rear.png) | [![正面](display/front-640.webp)](front.png) |
 | 正面斜視 | 背面斜視 | 正面 |
-|---|---|---|
-| ![預覽](preview.png) | ![背斜](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西面](west.png) | ![東面](east.png) |
-| ![頂面](top.png) | ![入口](entry-detail.png) | ![背窗與柵](corridor-detail.png) |
-| ![頂框細景](roof-detail.png) |  |  |
+| [![背面](display/back-640.webp)](back.png) | [![西面](display/west-640.webp)](west.png) | [![東面](display/east-640.webp)](east.png) |
+| 背面 | 西面 | 東面 |
+| [![頂面](display/top-640.webp)](top.png) | [![入口](display/entry-detail-640.webp)](entry-detail.png) | [![背窗與柵](display/corridor-detail-640.webp)](corridor-detail.png) |
+| 頂面 | 入口 | 背窗與柵 |
+| [![頂框細景](display/roof-detail-640.webp)](roof-detail.png) |  |  |
+| 頂框細景 |  |  |
+
+展示縮圖來自現行彩色模型；點圖可開原尺寸圖。詳見[來源與影像校驗](display/README.md)。
 
 ## 材質範圍與限制
 
@@ -62,11 +68,7 @@ blender -b --python-exit-code 1 --python verify_color_scene.py
 
 # 國立成功大學｜啟端館
 
-## 模型預覽
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| ![正面](previews/front.png) | ![背面](previews/rear.png) |  |
+歷史單色模型圖：[舊正面](https://github.com/hplin50643/taiwan-buildings-3d/blob/4632e857385e4cc57af88479db31ad952ae1ddd3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8/%E8%87%AA%E5%BC%B7%E6%A0%A1%E5%8D%80/buildings/chi-duan-building/previews/front.png) · [舊背面](https://github.com/hplin50643/taiwan-buildings-3d/blob/4632e857385e4cc57af88479db31ad952ae1ddd3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8/%E8%87%AA%E5%BC%B7%E6%A0%A1%E5%8D%80/buildings/chi-duan-building/previews/rear.png)。
 
 第四批外觀近似模型；校區：自強校區。最長邊150 mm（含底座），各模型獨立比例。尺寸：150 × 109 × 115 mm。
 
