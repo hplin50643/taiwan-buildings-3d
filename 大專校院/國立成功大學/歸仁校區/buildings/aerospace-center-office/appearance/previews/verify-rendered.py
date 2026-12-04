@@ -17,5 +17,5 @@ for n, v in proof['views'].items():
     target = v['dimensions'], v['rgba_sha256']
     assert sha256(a.read_bytes()).hexdigest() == v['asset_sha'], n
     assert sha256(b.read_bytes()).hexdigest() == v['thumb_sha'], n
-    assert fingerprint(a) == target == fingerprint(Path(sys.argv[1]) / v['asset']), n
+    assert fingerprint(a) == target == fingerprint(Path(sys.argv[1]) / v.get('legacy', v['asset'])), n
     print('OK', n)

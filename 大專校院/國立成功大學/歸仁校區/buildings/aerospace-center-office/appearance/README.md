@@ -4,12 +4,12 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面與來源支持區域](previews/front-640.webp)](previews/front.png) | [![未見外側及背面維持中性](previews/rear-640.webp)](previews/rear.png) | [![正立面](previews/elevation-640.webp)](previews/elevation.png) |
+| [![正面與來源支持區域](previews/front-640.webp)](previews/front.webp) | [![未見外側及背面維持中性](previews/rear-640.webp)](previews/rear.png) | [![正立面](previews/elevation-640.webp)](previews/elevation.webp) |
 | 正面與來源支持區域 | 未見外側及背面維持中性 | 正立面 |
 | [![頂視](previews/top-640.webp)](previews/top.png) |  |  |
 | 頂視 |  |  |
 
-點圖可開原尺寸；四張 PNG 目前保留供既有渲染紀錄核對。WebP 縮圖使用現行彩色 3MF 的實際重繪。見[圖片與重繪畫素校驗](previews/render-proof.json)。
+點圖可開原尺寸；正面、正立面為原尺寸無失真 WebP；背面與頂視原尺寸仍是 PNG。WebP 縮圖使用現行彩色 3MF 的實際重繪。見[圖片與重繪畫素校驗](previews/render-proof.json)。
 
 [表面色 3MF](nckuaero-appearance.3mf) · [可編輯 Blender](scene.blend) · [材質色表](palette.json) · [逐面指派與依據](face-materials.json) · [原 STL](../model.stl)
 
@@ -45,3 +45,5 @@
 尺寸仍為 150 × 150 × 56 mm；原 STL、建模程式、場景及歷史 QA 保留。原層檢與薄特徵檢查本次未重跑，不能由材質 QA 代替。
 
 3MF 是同一網格的表面色，不是各材質各自封閉的分色實體、切片專案、噴頭映射或 G-code。切片 GUI、多材料路徑與實體列印未測；柱頭、屋簷、窗框及薄邊仍須評估材料、支撐及拆除風險，沒有保證可印或免支撐。
+
+正面與正立面的舊 PNG、渲染紀錄和原始檔案 SHA-256 留於[固定的轉換前版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/77b5a7a69ce78939d8692b16ec912b249bd11343/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8/%E6%AD%B8%E4%BB%81%E6%A0%A1%E5%8D%80/buildings/aerospace-center-office/appearance)。現行 WebP 以檔案 SHA-256 與 Blender 重繪的 RGBA 像素分別核對。重繪時請在暫存副本執行，PNG 僅用於再現，不提交主分支。安裝 Pillow 後可執行 `python appearance/previews/verify-rendered.py REPLAY_DIR`。
