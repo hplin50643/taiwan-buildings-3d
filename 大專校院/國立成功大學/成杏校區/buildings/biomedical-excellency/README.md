@@ -6,9 +6,9 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面斜視](display/preview-640.webp)](preview.png) | [![背面斜視](display/rear-640.webp)](rear.png) | [![正面](display/front-640.webp)](front.png) |
+| [![正面斜視](display/preview-640.webp)](display/preview.webp) | [![背面斜視](display/rear-640.webp)](display/rear.webp) | [![正面](display/front-640.webp)](display/front.webp) |
 | 正面斜視 | 背面斜視 | 正面 |
-| [![背面](display/back-640.webp)](back.png) | [![西面](display/west-640.webp)](west.png) | [![東面](display/east-640.webp)](east.png) |
+| [![背面](display/back-640.webp)](display/back.webp) | [![西面](display/west-640.webp)](display/west.webp) | [![東面](display/east-640.webp)](display/east.webp) |
 | 背面 | 西面 | 東面 |
 | [![頂面](display/top-640.webp)](top.png) | [![入口](display/entry-detail-640.webp)](entry-detail.png) | [![左高凹口](display/corridor-detail-640.webp)](corridor-detail.png) |
 | 頂面 | 入口 | 左高凹口 |
