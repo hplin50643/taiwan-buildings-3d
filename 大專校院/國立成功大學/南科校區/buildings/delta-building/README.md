@@ -8,18 +8,26 @@
 
 全連通共面域同材，原0混域、本次無新增混域。47原檔逐Git blob核，原工程aliases保留，無原OBJ。三展示材非已驗三料切片，未實體列印。CANOPY-RETURN來源QA為固定pending-final快照，最終獨審另檔。以下原文含「只前面」/10面等是歷史版本，本次僅上述2面例外。
 
+## 現行彩色模型預覽
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![總覽](display/preview-640.webp)](preview.png) | [![背側](display/rear-640.webp)](rear.png) | [![正面](display/front-640.webp)](front.png) |
+| 總覽 | 背側 | 正面 |
+| [![背面](display/back-640.webp)](back.png) | [![西側](display/west-640.webp)](west.png) | [![東側](display/east-640.webp)](east.png) |
+| 背面 | 西側 | 東側 |
+| [![頂面](display/top-640.webp)](top.png) | [![入口檐口](display/entry-detail-640.webp)](entry-detail.png) | [![主體限制](display/facade-detail-640.webp)](facade-detail.png) |
+| 頂面 | 入口檐口 | 主體限制 |
+| [![屋凸](display/roof-detail-640.webp)](roof-detail.png) |  |  |
+| 屋凸 |  |  |
+
+縮圖依現行模型重繪；點圖可放大。見[來源與影像校驗](display/README.md)。
+
 ## 原版說明與工程限制
 
-# 成大台達大樓｜屋凸與入口檐口局部材色
+### 成大台達大樓｜屋凸與入口檐口局部材色
 
 **全高混牆、窗背與未知面未完成分色。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。只有屋凸前牆與入口檐口少量有據面補色，不是全館完成。
-
-| 總覽 | 背側 | 正面 |
-|---|---|---|
-|![總覽](preview.png)|![背側](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂面](top.png)|![入口檐口](entry-detail.png)|![主體限制](facade-detail.png)|
-|![屋凸](roof-detail.png)|||
 
 ## 材色範圍
 同 `delta-building` 原項目，same-item、count_delta=0。原1378三角面及STL/build_model.py字節完全不變，不切面、加構件、修改原幾何。原公開包無OBJ；不假稱保留未存在的原件。
