@@ -16,12 +16,18 @@
 
 **同一項目材色更新（count_delta = 0）：鐘塔與圓筒裙樓採同構件磚色族連續的有界推定，不是全周精測色。僅夜照對位之長窗面牆與樓帶、未知側後／屋面保中性；夜景黃光不當白日漆色。**
 
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![正面斜視](display/preview-640.webp)](preview.png) | [![背面斜視](display/rear-640.webp)](rear.png) | [![正面](display/front-640.webp)](front.png) |
 | 正面斜視 | 背面斜視 | 正面 |
-|---|---|---|
-| ![預覽](preview.png) | ![背斜](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西面](west.png) | ![東面](east.png) |
-| ![頂面](top.png) | ![裙樓拱洞](entry-detail.png) | ![鐘塔](corridor-detail.png) |
-| ![屋面](roof-detail.png) |  |  |
+| [![背面](display/back-640.webp)](back.png) | [![西面](display/west-640.webp)](west.png) | [![東面](display/east-640.webp)](east.png) |
+| 背面 | 西面 | 東面 |
+| [![頂面](display/top-640.webp)](top.png) | [![裙樓拱洞](display/entry-detail-640.webp)](entry-detail.png) | [![鐘塔](display/corridor-detail-640.webp)](corridor-detail.png) |
+| 頂面 | 裙樓拱洞 | 鐘塔 |
+| [![屋面](display/roof-detail-640.webp)](roof-detail.png) |  |  |
+| 屋面 |  |  |
+
+縮圖來自現行彩色模型的重新渲染；點擊可開啟原尺寸圖。 [來源與影像校驗](display/README.md)。
 
 ## 材質範圍與限制
 
@@ -62,11 +68,7 @@ blender -b --python-exit-code 1 --python verify_color_scene.py
 
 # 國立成功大學｜太子文旅（原成大會館）
 
-## 模型預覽
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| ![正面](previews/front.png) | ![背面](previews/rear.png) |  |
+歷史模型圖：[舊單色正面（封存）](https://github.com/hplin50643/taiwan-buildings-3d/blob/6b5c453b36f894f2ef083df8a1c5bf4fc06ff861/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8/%E5%8B%9D%E5%88%A9%E6%A0%A1%E5%8D%80/buildings/prince-hotel/previews/front.png) · [舊單色背面（封存）](https://github.com/hplin50643/taiwan-buildings-3d/blob/6b5c453b36f894f2ef083df8a1c5bf4fc06ff861/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8/%E5%8B%9D%E5%88%A9%E6%A0%A1%E5%8D%80/buildings/prince-hotel/previews/rear.png)。
 
 第四批外觀近似模型；校區：勝利校區。最長邊150 mm（含底座），各模型獨立比例。尺寸：150 × 108 × 140 mm。
 
