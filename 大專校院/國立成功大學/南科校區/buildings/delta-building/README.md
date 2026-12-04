@@ -12,9 +12,9 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![總覽](display/preview-640.webp)](preview.png) | [![背側](display/rear-640.webp)](rear.png) | [![正面](display/front-640.webp)](front.png) |
+| [![總覽](display/preview-640.webp)](display/preview.webp) | [![背側](display/rear-640.webp)](display/rear.webp) | [![正面](display/front-640.webp)](display/front.webp) |
 | 總覽 | 背側 | 正面 |
-| [![背面](display/back-640.webp)](back.png) | [![西側](display/west-640.webp)](west.png) | [![東側](display/east-640.webp)](east.png) |
+| [![背面](display/back-640.webp)](display/back.webp) | [![西側](display/west-640.webp)](display/west.webp) | [![東側](display/east-640.webp)](display/east.webp) |
 | 背面 | 西側 | 東側 |
 | [![頂面](display/top-640.webp)](top.png) | [![入口檐口](display/entry-detail-640.webp)](entry-detail.png) | [![主體限制](display/facade-detail-640.webp)](facade-detail.png) |
 | 頂面 | 入口檐口 | 主體限制 |
