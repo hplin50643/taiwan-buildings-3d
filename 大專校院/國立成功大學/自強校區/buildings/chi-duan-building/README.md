@@ -18,7 +18,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面斜視](display/preview-640.webp)](preview.png) | [![背面斜視](display/rear-640.webp)](rear.png) | [![正面](display/front-640.webp)](front.png) |
+| [![正面斜視](display/preview-640.webp)](display/preview.webp) | [![背面斜視](display/rear-640.webp)](display/rear.webp) | [![正面](display/front-640.webp)](front.png) |
 | 正面斜視 | 背面斜視 | 正面 |
 | [![背面](display/back-640.webp)](back.png) | [![西面](display/west-640.webp)](west.png) | [![東面](display/east-640.webp)](east.png) |
 | 背面 | 西面 | 東面 |
@@ -27,7 +27,7 @@
 | [![頂框細景](display/roof-detail-640.webp)](roof-detail.png) |  |  |
 | 頂框細景 |  |  |
 
-展示縮圖來自現行彩色模型；點圖可開原尺寸圖。詳見[來源與影像校驗](display/README.md)。
+展示縮圖來自現行彩色模型；點圖可開原尺寸圖（已轉換的角度為無失真 WebP）。詳見[來源與影像校驗](display/README.md)。
 
 ## 材質範圍與限制
 
