@@ -4,7 +4,7 @@
 
 | 模型 | 模型 | 模型 |
 |---|---|---|
-| **國立成功大學｜啟端館**<br>[![正面](buildings/chi-duan-building/display/preview-640.webp)](buildings/chi-duan-building/README.md)<br>[正面](buildings/chi-duan-building/preview.png) · [背面](buildings/chi-duan-building/rear.png)<br>[說明與來源](buildings/chi-duan-building/README.md) · [STL](buildings/chi-duan-building/model.stl) · [彩色3MF](buildings/chi-duan-building/appearance.3mf) |  |  |
+| **國立成功大學｜啟端館**<br>[![正面](buildings/chi-duan-building/display/preview-640.webp)](buildings/chi-duan-building/README.md)<br>[正面](buildings/chi-duan-building/display/preview.webp) · [背面](buildings/chi-duan-building/display/rear.webp)<br>[說明與來源](buildings/chi-duan-building/README.md) · [STL](buildings/chi-duan-building/model.stl) · [彩色3MF](buildings/chi-duan-building/appearance.3mf) |  |  |
 
 [返回學校總覽](../README.md)
 
