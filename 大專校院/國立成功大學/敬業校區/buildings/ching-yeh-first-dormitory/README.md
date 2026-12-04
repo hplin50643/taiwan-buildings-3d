@@ -2,12 +2,20 @@
 
 **欄代實板、窗背、混材主牆與屋頂未完成分色。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。只在上部可證的原陽臺板前緣補灰，不是整棟全色完成。
 
+## 現行彩色模型預覽
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![總覽](display/preview-640.webp)](preview.png) | [![背側](display/rear-640.webp)](rear.png) | [![正面](display/front-640.webp)](front.png) |
 | 總覽 | 背側 | 正面 |
-|---|---|---|
-|![總覽](preview.png)|![背側](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂面](top.png)|![入口與下層](entry-detail.png)|![上部板緣](facade-detail.png)|
-|![屋部](roof-detail.png)|||
+| [![背面](display/back-640.webp)](back.png) | [![西側](display/west-640.webp)](west.png) | [![東側](display/east-640.webp)](east.png) |
+| 背面 | 西側 | 東側 |
+| [![頂面](display/top-640.webp)](top.png) | [![入口與下層](display/entry-detail-640.webp)](entry-detail.png) | [![上部板緣](display/facade-detail-640.webp)](facade-detail.png) |
+| 頂面 | 入口與下層 | 上部板緣 |
+| [![屋部](display/roof-detail-640.webp)](roof-detail.png) |  |  |
+| 屋部 |  |  |
+
+縮圖來自現行模型，點圖可開原尺寸圖。見[來源與校驗](display/README.md)。
 
 ## 材色範圍
 同 `ching-yeh-first-dormitory` 原項目，same-item、count_delta=0。**原5896三角面、STL與build_model.py字節不變**；不切面／新孔／新增幾何。原公開包沒有OBJ，不聲稱保留未存在原件。
