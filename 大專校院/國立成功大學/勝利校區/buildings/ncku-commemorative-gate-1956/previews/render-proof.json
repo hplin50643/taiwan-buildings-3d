@@ -1,0 +1,164 @@
+{
+  "original_commit": "29bc73e84b37ca913714c76f690908ee95a6ef68",
+  "renderer": "Blender 4.3.2",
+  "profile": "640px square WebP q92, source RGBA exactly matched",
+  "source_objects": {
+    "model.stl": "bff372da656784a29cbeb55c10ecb1596ed928cb09abbfc59317d340b634af89",
+    "model.3mf": "944b8397d3ef050bfba50a41dab63f3829cb0461c4d5a5ad1213e229198cdfa1",
+    "scene.blend": "58411d196b4a6ace8e92eeae588b3c1841a90c06f24115055ff4b6fb981046e9",
+    "palette.json": "bc9f742578f158534ef1139b92c55a6ae89bd75bcca8b1fd7ce89c582e42af20",
+    "render_model.py": "133ff5a0a1711555c399d79e9610631d5259b82d9906e68444c2c1bb8ad49619"
+  },
+  "views": {
+    "front": {
+      "asset": "previews/front.png",
+      "asset_sha": "fc95476fccb34b1124bbc90ab655d7721270ba3ff33be7638d6db77de4fdb629",
+      "source_bytes": 1609682,
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "7219fd5b7d42768f7c149ed1fe19679bf58dba1aec4c34b889149edc8e0128a2",
+      "thumb": "front-640.webp",
+      "thumb_sha": "8bf228e78b4d011f7abe5866e03e8f2bc551be4ec8bb43ea21e87bb9c1afd174",
+      "thumb_bytes": 11388,
+      "old_qa": {
+        "path": "previews/front.png",
+        "bytes": 1609682,
+        "sha256": "fc95476fccb34b1124bbc90ab655d7721270ba3ff33be7638d6db77de4fdb629",
+        "camera": [
+          140,
+          -260,
+          165
+        ],
+        "target": [
+          0,
+          0,
+          64
+        ],
+        "ortho_scale": 195,
+        "all_vertices_in_frame": true
+      }
+    },
+    "rear": {
+      "asset": "previews/rear.png",
+      "asset_sha": "753c92b09a8c91b06ab07fefdfad2c9ebf3b31cadc57c9b8eb8a1f2ac8ce0b29",
+      "source_bytes": 1608669,
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "f149c4bd50fdcbe1c5613ab8bd8df09abb85e040071ca5d8216f19dd9b1af664",
+      "thumb": "rear-640.webp",
+      "thumb_sha": "a7448c6665f063485d3007c035410ad468426dd943dd9a0d031c083b73fbece2",
+      "thumb_bytes": 11568,
+      "old_qa": {
+        "path": "previews/rear.png",
+        "bytes": 1608669,
+        "sha256": "753c92b09a8c91b06ab07fefdfad2c9ebf3b31cadc57c9b8eb8a1f2ac8ce0b29",
+        "camera": [
+          -140,
+          260,
+          165
+        ],
+        "target": [
+          0,
+          0,
+          64
+        ],
+        "ortho_scale": 195,
+        "all_vertices_in_frame": true
+      }
+    },
+    "elevation": {
+      "asset": "previews/elevation.png",
+      "asset_sha": "1c8f577227d7c4b62e844bdc7aec30da99b46d40327e71a7c58acfdce13eebb8",
+      "source_bytes": 1534564,
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "75204e8c9aa8f6c12950e9190143ecbc08895af6cd842db238e4ba989965f7a7",
+      "thumb": "elevation-640.webp",
+      "thumb_sha": "f6bcc4147acd163a5b642c78ff7029f42ce95b7576e6d126b31c01a30243f924",
+      "thumb_bytes": 8774,
+      "old_qa": {
+        "path": "previews/elevation.png",
+        "bytes": 1534564,
+        "sha256": "1c8f577227d7c4b62e844bdc7aec30da99b46d40327e71a7c58acfdce13eebb8",
+        "camera": [
+          0,
+          -250,
+          64
+        ],
+        "target": [
+          0,
+          0,
+          64
+        ],
+        "ortho_scale": 195,
+        "all_vertices_in_frame": true
+      }
+    },
+    "top": {
+      "asset": "previews/top.png",
+      "asset_sha": "5ff223f03fb73b8873d351a77465cf9f8a5fdf2142343a26e21d0111c316906a",
+      "source_bytes": 1459130,
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "081d41e3035b5415b5e9b7a2af1aa092389018050b5dac748b3c2c6a2fd45442",
+      "thumb": "top-640.webp",
+      "thumb_sha": "021fbb79e3392ce9bb161dc5f8747b778702183e25a5391bceaadac5649c8628",
+      "thumb_bytes": 3970,
+      "old_qa": {
+        "path": "previews/top.png",
+        "bytes": 1459130,
+        "sha256": "5ff223f03fb73b8873d351a77465cf9f8a5fdf2142343a26e21d0111c316906a",
+        "camera": [
+          0,
+          0,
+          350
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "ortho_scale": 195,
+        "all_vertices_in_frame": true
+      }
+    },
+    "left_oblique": {
+      "asset": "previews/left_oblique.png",
+      "asset_sha": "e033aad480215690c1bfebf5cd8d52d509ab6b0c4b5ce4fd99ea0964b0230b94",
+      "source_bytes": 1596998,
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "a5a7aff6426753071da8f7c1f49847920da034053af4131e205e896e3d005a52",
+      "thumb": "left_oblique-640.webp",
+      "thumb_sha": "cdb86f0a1a279d22b4c552c62cb29a6db7c2980a9860f3cac4a5d9ed780caeeb",
+      "thumb_bytes": 10462,
+      "old_qa": {
+        "path": "previews/left_oblique.png",
+        "bytes": 1596998,
+        "sha256": "e033aad480215690c1bfebf5cd8d52d509ab6b0c4b5ce4fd99ea0964b0230b94",
+        "camera": [
+          -140,
+          -260,
+          165
+        ],
+        "target": [
+          0,
+          0,
+          64
+        ],
+        "ortho_scale": 195,
+        "all_vertices_in_frame": true
+      }
+    }
+  }
+}
