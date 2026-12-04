@@ -4,8 +4,12 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>![正面](previews/front.png) | 背面保持中性<br>![背面](previews/rear.png) | ![正立面](previews/elevation.png) |
-| ![頂視](previews/top.png) |  |  |
+| [![正面與來源支持區域](previews/front-640.webp)](previews/front.png) | [![未見外側及背面維持中性](previews/rear-640.webp)](previews/rear.png) | [![正立面](previews/elevation-640.webp)](previews/elevation.png) |
+| 正面與來源支持區域 | 未見外側及背面維持中性 | 正立面 |
+| [![頂視](previews/top-640.webp)](previews/top.png) |  |  |
+| 頂視 |  |  |
+
+點圖可開原尺寸；四張 PNG 目前保留供既有渲染紀錄核對。WebP 縮圖使用現行彩色 3MF 的實際重繪。見[圖片與重繪畫素校驗](previews/render-proof.json)。
 
 [表面色 3MF](nckuaero-appearance.3mf) · [可編輯 Blender](scene.blend) · [材質色表](palette.json) · [逐面指派與依據](face-materials.json) · [原 STL](../model.stl)
 
