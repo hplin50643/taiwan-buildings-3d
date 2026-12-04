@@ -4,7 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![正面](previews/front.png) | ![背面](previews/rear.png) |  |
+| [![正面](previews/front-640.webp)](previews/front.webp) | [![背面](previews/rear-640.webp)](previews/rear.webp) | [![立面](previews/elevation-640.webp)](previews/elevation.webp) |
+| 正面 | 背面 | 立面 |
 
 第八批；敬業校區。尺寸 150 × 108 × 65.9 mm，含底座最長邊150 mm，每件比例獨立。
 
@@ -26,7 +27,7 @@
 - `model.stl`：毫米單位，與底座合成的單一實體。最長邊為 150 mm（含底座）；各棟獨立縮放，不適合直接拼成等比例校園。
 - `build_model.py`：完整可攜參數化原始程式，無外部貼圖、私有路徑或參考照片依賴。
 - `scene.blend`：由交付 STL 匯入，只有一個建築網格，可在 Blender 編輯頂點；細部參數請修改 Python 後重建。
-- `previews/front.png`、`rear.png`、`elevation.png`：由實際交付 STL 產生。
+- [正面](previews/front.webp)、[背面](previews/rear.webp)、[立面](previews/elevation.webp)：由交付 STL 產生的原尺寸無失真 WebP，與舊 PNG 畫素一致。[現行校驗](previews/render-proof.json) · [轉換前圖片](https://github.com/hplin50643/taiwan-buildings-3d/tree/38fafdc0d3ca91ab80b0c9f382a072d0ebb08a50/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8/%E6%95%AC%E6%A5%AD%E6%A0%A1%E5%8D%80/buildings/ching-yeh-faculty-dormitory/previews)。
 - `validate_model.py`、`validation.json`：可重跑的幾何與重建驗證。
 
 建議 Python 3.12，在虛擬環境執行：
@@ -37,6 +38,8 @@ python build_model.py
 blender -b -t 2 -P render_preview.py
 python validate_model.py
 ```
+
+重繪時建議將 `model.stl` 與 `render_preview.py` 複製到獨立暫存資料夾，PNG 是可重建的中間檔。安裝 Pillow 後，核對現行 WebP 檔案與重繪像素：`python previews/verify-rendered.py REPLAY_DIR`。
 
 已使用 Blender 4.3.2。驗證器在獨立臨時目錄重建 STL 並比較 SHA-256，讀取 Blender 場景的網格後比較三角形幾何。它檢查原始二進位 STL 儲存法線、面積、封閉性、邊恰有兩面、頂點連結為單一環、表面只有一個連通分量、正體積、底面位於 Z=0、最長邊 150 mm。單一封閉表面也排除獨立藏在內部的空腔殼；沒有宣稱完成所有自交的窮舉檢測。
 
