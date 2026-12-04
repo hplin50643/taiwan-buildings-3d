@@ -58,14 +58,17 @@
         900
       ],
       "rgba_sha256": "be53f1f1125e30d06cde01600368c831cd3e614fa9ab247f79ea7007e47e257f",
-      "asset": "front.png",
+      "asset": "display/front.webp",
       "thumbnail": "front-640.webp",
       "thumb_bytes": 12116,
       "thumb_sha256": "43c2aa0071b67a600f61493b02920bf0b8d6e6877e964a9ab0b16316241adb84",
       "thumb_dimensions": [
         640,
         480
-      ]
+      ],
+      "legacy": "front.png",
+      "asset_sha256": "bf093eee564de6b6ff708441d2d1b6634495e0b572a971ebe55d95df262875fc",
+      "full_bytes": 403150
     },
     "back": {
       "png_sha256": "44a534bca1c4e63859bf2a42f5fa042acc1257b7c979a77a1e9a46650d2099e6",
@@ -75,14 +78,17 @@
         900
       ],
       "rgba_sha256": "759473fe276de39557d77b5a947591a4359fb5f86e896cafc82c0ec77034d566",
-      "asset": "back.png",
+      "asset": "display/back.webp",
       "thumbnail": "back-640.webp",
       "thumb_bytes": 6014,
       "thumb_sha256": "15fba76c7235aa15c110b7913bcaf9cb40be297453a30178231506580faca920",
       "thumb_dimensions": [
         640,
         480
-      ]
+      ],
+      "legacy": "back.png",
+      "asset_sha256": "7c4a2d92c89eeed0e7ab088a50f9e48d934115e04502a6125e813e3b54f45279",
+      "full_bytes": 326688
     },
     "west": {
       "png_sha256": "a912d50216311d2fdf0b0a24c08ca06593cef5f5419498c663622143279607eb",
@@ -132,14 +138,17 @@
         900
       ],
       "rgba_sha256": "8009d0f0ab98f8b1ef6ed9ffbb20f05e056e59d2bdde324326725b39dcaf52b8",
-      "asset": "top.png",
+      "asset": "display/top.webp",
       "thumbnail": "top-640.webp",
       "thumb_bytes": 4660,
       "thumb_sha256": "1e6a8b061f5379025cfd8690baa273fefde20ebd16a865233cb15033a7b0daab",
       "thumb_dimensions": [
         640,
         480
-      ]
+      ],
+      "legacy": "top.png",
+      "asset_sha256": "855dc3382390ba4f4cd92cf74e25d2a1ba4649c8ab272026e02b2beaecbdeeb2",
+      "full_bytes": 338294
     },
     "entry-detail": {
       "png_sha256": "3f32414674ba774d4b42440f8c316af196551bb04559a687494f13c4379f8807",

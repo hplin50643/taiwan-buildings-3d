@@ -58,14 +58,17 @@
         900
       ],
       "rgba_sha256": "d752b79692d3e586f5c70a490bd08e706a6ab6a62b83f7add94045fb470611e6",
-      "asset": "front.png",
+      "asset": "display/front.webp",
       "thumbnail": "front-640.webp",
       "thumb_bytes": 8208,
       "thumb_sha256": "96c8346513f7c4c0b5885902209cf6da760dc048bd74637558996ac0ac451137",
       "thumb_dimensions": [
         640,
         480
-      ]
+      ],
+      "legacy": "front.png",
+      "asset_sha256": "4000869e3155d453979a2ab7feb94c49743ba9f972475b14f14237e323458820",
+      "full_bytes": 325910
     },
     "back": {
       "png_sha256": "e46f8693df5505fb1d3bac61f7bdbd352ae4570908579d51211edc7530dd497d",
@@ -75,14 +78,17 @@
         900
       ],
       "rgba_sha256": "662e14fbe749c4ae482c010acca33e98077037414dbc74080c911ad8e49d5a1c",
-      "asset": "back.png",
+      "asset": "display/back.webp",
       "thumbnail": "back-640.webp",
       "thumb_bytes": 5402,
       "thumb_sha256": "99dc2b39721fffdc7b30ac628881eeab8b3aa72186f1be7fd2305097cd30973a",
       "thumb_dimensions": [
         640,
         480
-      ]
+      ],
+      "legacy": "back.png",
+      "asset_sha256": "beda6e41ac9d54832bcfb04869d12010888e618d92ecbae1b13887852f6e656c",
+      "full_bytes": 279022
     },
     "west": {
       "png_sha256": "ac628a8e83a7e49b1bbe824f087c3a515e45c6318bfd9df74f75436f0a7808d0",
@@ -132,14 +138,17 @@
         900
       ],
       "rgba_sha256": "59a186a523e95f6f8571c8a0afdba39ef255a395f6e37f443e1f8a80b17b7439",
-      "asset": "top.png",
+      "asset": "display/top.webp",
       "thumbnail": "top-640.webp",
       "thumb_bytes": 4736,
       "thumb_sha256": "fb7fe556491f054a84a907188bb287f8c0801cb920c6927d23b4a67be08f2cee",
       "thumb_dimensions": [
         640,
         480
-      ]
+      ],
+      "legacy": "top.png",
+      "asset_sha256": "5eb8f319752702882d5ec0390d030f4a293fdaf637aad326e223a15f76bd7b03",
+      "full_bytes": 381002
     },
     "entry-detail": {
       "png_sha256": "7dc9f764f8f4f189352dabacc4e8b15563743697fa18c43a9295e8debf340cb1",
