@@ -4,7 +4,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![實際模型預覽](previews/front.png) |  |  |
+| [![正面斜視](display/front-640.webp)](previews/front.webp)<br>正面斜視 | [![背面斜視](display/rear-640.webp)](previews/rear.webp)<br>背面斜視 | [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |
+| [![頂視](display/top-640.webp)](previews/top.webp)<br>頂視 | [![左側斜視](display/left_oblique-640.webp)](previews/left_oblique.webp)<br>左側斜視 |  |
+
+點圖可開啟原尺寸無失真 WebP。[展示圖與歷史校驗紀錄](display/preview-proof.json)。
 
 原創近似外觀模型，以校方交通設施相簿照片 7 前景、照片 8 最左跨為同一目標；照片 6 僅佐證相同構造側剖輪廓，**不借用右端跨的告示內容**。不是完整三跨候車亭、建築施工圖或量測比例模型。
 
@@ -28,11 +31,9 @@
 
 ## 來源與再現
 [SOURCES.md](SOURCES.md) 記錄官方原始來源、日期與未見部位；[QA.md](QA.md) 解釋檢查範圍。五圖均由交付網格產生：
-[正斜視](previews/front.png) · [正立面](previews/elevation.png) · [左斜視](previews/left_oblique.png) · [後斜視](previews/rear.png) · [頂視](previews/top.png)
+[正斜視](previews/front.webp) · [正立面](previews/elevation.webp) · [左斜視](previews/left_oblique.webp) · [後斜視](previews/rear.webp) · [頂視](previews/top.webp)
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 正立面<br>![正立面](previews/elevation.png) | 左斜視<br>![左斜視](previews/left_oblique.png) | 後斜視<br>![後斜視](previews/rear.png) |
-| 頂視<br>![頂視](previews/top.png) |  |  |
 
-使用 `requirements.txt` 安裝幾何依賴後執行 `python build_model.py`、`python qa_model.py`、`python check_features.py`。以 Blender 4.3.2 執行 `blender -b -P render_model.py`。lib3mf 交換驗證另需 `lib3mf`，詳見驗證腳本。原創幾何／程式依 LICENSE；不授予現地照片或告示作品的權利。
+請先複製套件到暫存位置再重建。使用 `requirements.txt` 安裝幾何依賴後執行 `python build_model.py`、`python qa_model.py`、`python check_features.py`。以 Blender 4.3.2 執行 `blender -b -P render_model.py`。lib3mf 交換驗證另需 `lib3mf`，詳見驗證腳本。原創幾何／程式依 LICENSE；不授予現地照片或告示作品的權利。
+
+圖片校驗另需 Pillow。使用 `python verify_package.py` 核對現行交付；重建產生的 PNG 留在暫存副本，不需放回儲存庫。

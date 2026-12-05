@@ -20,7 +20,7 @@
 - lib3mf strict 讀取零警告，封閉且方向有效。單材質編輯、寫回再讀保留其他顏色／指派；SDK 小數精度 6 位的最大座標差 0.0000038147 mm。
 - 生成器重建 STL、3MF、mesh.json、palette.json 雜湊一致。
 - `verify_scene.py`：交付 Blender 單一模型網格與 3MF 完全一致，identity transform，材質色彩正確；試改一個材質後存檔／重開驗證，不改交付檔。
-- `verify_render.py`：重開交付 scene.blend，以保存的正面相機重渲染，在同版本 CPU 設定下，僅除 PNG 文字／日期欄位後與交付正面 PNG 完全一致。
+- `verify_render.py`：重開交付 scene.blend，以保存的正面相機重渲染，在同版本 CPU 設定下，僅除 PNG 文字／日期欄位後與凍結的原始正面 PNG 位元組校驗完全一致。
 - 五張圖片全由交付真實網格渲染，不是生成式概念圖；所有頂點留在畫框內。沒有照片貼圖、外部資產或內嵌腳本。
 
 ## 幾何修訂記錄
@@ -30,3 +30,5 @@
 
 ## 獨立來源覆核
 原來源研究者親看來源／五個實際網格視圖，結論為限定照片導向外觀近似通過（PASS_LIMITED_PHOTO_INFORMED_APPROXIMATION），非測繪精度或列印認證。`qa/source-visual-review.json` 綁定此 STL 與五張 PNG 雜湊。第二位視覺覆核亦未見阻擋項；完整數值 QA 仍以上述報告為準。
+
+現行五張展示圖為原像素無失真 WebP。PNG 原始雜湊保留於上述歷史 QA；[預覽證明](display/preview-proof.json) 提供歷史原檔連結、目前 WebP、解碼像素雜湊、尺寸，並核對原模型。
