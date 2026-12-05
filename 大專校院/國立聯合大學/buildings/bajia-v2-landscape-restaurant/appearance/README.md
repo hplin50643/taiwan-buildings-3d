@@ -4,7 +4,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面與來源支持區域](display/front-640.webp)](previews/front.webp)<br>正面與來源支持區域 | [![背面（後側與未確認屋面保留中性色）](display/rear-640.webp)](previews/rear.webp)<br>背面（後側與未確認屋面保留中性色） | [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |
+| [![正面與來源支持區域](display/front-640.webp)](previews/front.webp)<br>正面與來源支持區域 | [![背面（只補上層中央凹背的玻璃色，其餘未核實區保留中性色）](display/rear-640.webp)](previews/rear.webp)<br>背面（只補上層中央凹背的玻璃色，其餘未核實區保留中性色） | [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |
 | [![頂視](display/top-640.webp)](previews/top.webp)<br>頂視 |  |  |
 
 [表面色 3MF](nuuv2-appearance.3mf) · [可編輯 Blender](scene.blend) · [材質色表](palette.json) · [逐面指派與依據](face-materials.json) · [原 STL](../model.stl)
@@ -17,10 +17,14 @@
 - 兩道原中層橫帶紅色；上下橫梁與正面結構灰色，細窗梃銀灰。原幾何的橫帶數與位置簡化，沒有新增實景小遮陽架或桿件。
 - **正面大凹背保持中性，不配藍玻璃**：原三角面跨上下兩層，不能在不切面情況下只改上層；照片上層確有藍玻璃，下層卻含入口／深凹／開放區。本版不把整片凹背染成玻璃，也不假稱中性色是實景還原。保留此明確未還原區，比任意割面或假造全高玻璃更保守。
 - 右側原梯塔有獨立完整凹背，可配深灰玻璃，橫條保持銀灰、外框灰色。塔體屬 V2，不包含照片右側 T2 能源中心；前景機車棚也未加入。
-- 只對原屋頂光伏板配藍色，粗網格保留。未見後牆、側面、其他屋頂與設備方塊中性，沒有補畫黃色設備格柵、招牌、樹影或景觀。
+- 只對原屋頂光伏板配藍色，粗網格保留。除已另核對的後牆上層中央凹背外，其他後牆、側面、未知屋頂與設備方塊保留中性色，沒有補畫黃色設備格柵、招牌、樹影或景觀。
 - 原尺寸、比例、窗數及深凹均為照片推估／封實簡化；原 STL／面序／座標不變，不增加模型數，不宣稱物理列印成功。
 
 [原幾何與來源限制](../README.md) · [來源覆核](qa/source-review.json)
+
+## 最新補色：背側上層中央凹背
+
+校方[後側原照](https://secretary.nuu.edu.tw/var/file/3/1003/gallery/20/1120/gallery_1120_6045181_97548.jpg)可見中央上層玻璃橫帶。只把現有上層中央窗凹背的 2 個完整三角面改用既有深灰綠玻璃色代理，不改窗框、其他窗格、下層入口、管線或屋面，並保留配色未知區。原模型窗格是簡化近似，不能據此說明現場實際窗格比例、玻璃色或透光。未實體試印。[材料範圍與四視圖重繪證據](qa/central-rear-material-proof.json)。
 
 ## 重建與核驗
 
@@ -35,7 +39,7 @@
 
 [交換／拓撲 QA](qa/exchange-validation.json)核對原座標與面序、全部面材質、單連通、有向水密邊、頂點 link 單環、正體積與零退化／重複面；lib3mf 嚴格讀取零警告，實際編輯單材質再存讀，其他材質及面指派不變。SDK 六位小數量化誤差另列。
 
-[Blender 存讀與編輯](qa/scene-validation.json) · [渲染記錄](qa/render-manifest.json) · [獨立重建](qa/rebuild-validation.json)
+[Blender 存讀與編輯](qa/scene-validation.json) · [渲染記錄](qa/render-manifest.json) · [新版獨立重繪](qa/central-rear-material-proof.json) · [前版歷史重建](qa/rebuild-validation.json)
 
 ## 製造限制照舊
 
@@ -43,4 +47,4 @@
 
 3MF 是同一網格的表面色，不是各材質各自封閉的分色實體、切片專案、噴頭映射或 G-code。切片 GUI、多材料路徑與實體列印未測；柱頭、屋簷、窗框及薄邊仍須評估材料、支撐及拆除風險，沒有保證可印或免支撐。
 
-展示縮圖及可點開的原尺寸檔案均為 WebP。四張 1200 × 1200 大圖為無失真編碼，解碼像素與已核驗原 PNG 完全一致。[歷史 PNG 與校驗紀錄](display/preview-proof.json)。安裝 Pillow 後執行 `python appearance/source/verify_display.py`；若要一併核對獨立重繪，可附上暫存的 `appearance/previews` 目錄。
+展示縮圖及可點開的原尺寸檔案均為 WebP。四張 1200 × 1200 大圖為無失真編碼，解碼像素與新版獨立重繪完全一致，PNG 僅為暫存輸出。[歷史 PNG 與校驗紀錄](display/preview-proof.json)。安裝 Pillow 後執行 `python appearance/source/verify_display.py`；若要一併核對獨立重繪，可附上暫存的 `appearance/previews` 目錄。

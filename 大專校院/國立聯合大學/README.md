@@ -583,7 +583,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![八甲景觀餐廳：正面](buildings/bajia-v2-landscape-restaurant/appearance/display/front-640.webp)](buildings/bajia-v2-landscape-restaurant/appearance/previews/front.webp)<br>正面 | [![八甲景觀餐廳：背面](buildings/bajia-v2-landscape-restaurant/appearance/display/rear-640.webp)](buildings/bajia-v2-landscape-restaurant/appearance/previews/rear.webp)<br>背面（後側與未確認屋面保留中性色） |  |
+| [![八甲景觀餐廳：正面](buildings/bajia-v2-landscape-restaurant/appearance/display/front-640.webp)](buildings/bajia-v2-landscape-restaurant/appearance/previews/front.webp)<br>正面 | [![八甲景觀餐廳：背面](buildings/bajia-v2-landscape-restaurant/appearance/display/rear-640.webp)](buildings/bajia-v2-landscape-restaurant/appearance/previews/rear.webp)<br>背面（只補上層中央凹背的玻璃色，其餘未核實區保留中性色） |  |
 
 外觀與背側細節含推估及簡化；非實測復刻，未經實體試印。
 
