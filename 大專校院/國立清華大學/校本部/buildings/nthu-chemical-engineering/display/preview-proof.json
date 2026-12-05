@@ -1,0 +1,280 @@
+{
+  "blender": "4.3.2",
+  "archive_commit": "43a66da05f6b749d6b873631a366cbb874d03079",
+  "pixel_mode": "RGBA",
+  "geometry_changed": false,
+  "model_sha256": {
+    "model.stl": "41e8564cf83b71f554aa716cfd5ae1992bbc522e7443b0ba5a81aaa0102e952a",
+    "model.obj": "5408b59367b53466350c09d17562ad36496992c1972b0ecda78807f9f4a795d5",
+    "scene.blend": "52a5851f9cd3e718b03930e99c0e3b2b0e54327189ceb08f68a9b0fe15210018",
+    "appearance.3mf": "62740d31ee7a8bdbedeb7479f4ee4deda40331cacc841b5c4aba7e461ea47c89",
+    "color-mesh.npz": "f40fce80c4c060f1d66df0e12bae9972fbb8af4bedb1480d9afc1a5f36fd1f04",
+    "palette.json": "88e8c011e9772fdfbf5bfd338d0d0b8e3888de144507536389239359e9f920a8",
+    "render_color.py": "182767ddc5d6449f6b06a6fd197a8eecf6ee572c4a4817b972521badb9d52cef",
+    "verify_color_scene.py": "59fefc8d33fa464a6011fe7d42e894c7983dc1466c191a5f1d8166e6385ad8fc",
+    "DELIVERY-QA.json": "27b9a132972aa8b1f1b3f73d0fdd6c32c5f7f959a1e73ef6baa255c628bbff2a",
+    "TRIM-RETURN-FREEZE-MANIFEST.json": "18d89f0a74fceedc7ff38a334e815655caa2fae32d812926a4b0cdf782179635"
+  },
+  "views": {
+    "back": {
+      "source": {
+        "bytes": 956145,
+        "sha256": "1b327a982f9a0b5f5ea551c746096aa46a40676d8a53adb8acdabc50dc868507"
+      },
+      "replay": {
+        "bytes": 956145,
+        "sha256": "edfed90b2335a36ec0ce7b5ba8848964babe13bbf6f84c49aaf0b067fcf8bffe"
+      },
+      "full": {
+        "bytes": 371402,
+        "sha256": "c529c2f134e96bf05221903df7d8bd6918ab6e7dec91b68e0142a69046cdda5e"
+      },
+      "thumb": {
+        "bytes": 3274,
+        "sha256": "1fd900cec380ffde59f85f3aa5015a4918d1d7d6555cf0ddeb99fe382b836f14"
+      },
+      "rgba_sha256": "35e59bdebb03a4852c95d167a9716f5412dbe1e27062d4e3ce29457ce57b8981",
+      "size": [
+        1200,
+        900
+      ],
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/43a66da05f6b749d6b873631a366cbb874d03079/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-chemical-engineering/back.png",
+      "full_path": "back.webp",
+      "thumbnail": "display/back-640.webp"
+    },
+    "east": {
+      "source": {
+        "bytes": 885048,
+        "sha256": "1efce7a9ae921e5965cd70041580781020ac21ce5fdafdd825feb4307108bd1c"
+      },
+      "replay": {
+        "bytes": 885048,
+        "sha256": "2fcc78fae3adf894fbb1b3c66bc0bf9d9554b3cd904de9ee67ad7faf71afd40d"
+      },
+      "full": {
+        "bytes": 362998,
+        "sha256": "22e177324dc036e1e945b32a3cade795bd8ddf6c183be5d65c669a6889aa470f"
+      },
+      "thumb": {
+        "bytes": 6494,
+        "sha256": "7dd8682db68e5e9369baaf514aa91943a86643dc80878111d90c50008a5e94e5"
+      },
+      "rgba_sha256": "218aa9eb7eaf5cc8cfce2ac2610ca15a629bdb46b24029055d405a07e230d952",
+      "size": [
+        1200,
+        900
+      ],
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/43a66da05f6b749d6b873631a366cbb874d03079/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-chemical-engineering/east.png",
+      "full_path": "east.webp",
+      "thumbnail": "display/east-640.webp"
+    },
+    "entry-detail": {
+      "source": {
+        "bytes": 1413352,
+        "sha256": "fd9dee5372349c5cd6773a2d6d9b342f055f47e89c00304f01dae6e40bc604cd"
+      },
+      "replay": {
+        "bytes": 1413352,
+        "sha256": "ba4115fe69d38b7b02251b7558f42da3d50ff93ec20b4fa32e8420715118dafb"
+      },
+      "full": {
+        "bytes": 732086,
+        "sha256": "a56099a7c23da9d47f4ce9cf8a9ac8c4b30307fb83f5a6cd51903d6a50e83e93"
+      },
+      "thumb": {
+        "bytes": 14302,
+        "sha256": "a528f9c767e7fecbc7c9da936fda7dbafb3d1ca945802c2fb8820010d5079894"
+      },
+      "rgba_sha256": "74e195bcd476515fa51aa444bf11e1ca2439cb0199c3aa74ab81a47f6c2a83bb",
+      "size": [
+        1200,
+        900
+      ],
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/43a66da05f6b749d6b873631a366cbb874d03079/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-chemical-engineering/entry-detail.png",
+      "full_path": "entry-detail.webp",
+      "thumbnail": "display/entry-detail-640.webp"
+    },
+    "facade-detail": {
+      "source": {
+        "bytes": 1402500,
+        "sha256": "9d289bb81f325193b0426c67070c36dc1a1aefa114bd66e6eb82f1f2a4c5e58c"
+      },
+      "replay": {
+        "bytes": 1402500,
+        "sha256": "7cc809aaf9d6fcdb2b477ec7f46a0dd63de87155308d8a9c19b5874cc3e18c0a"
+      },
+      "full": {
+        "bytes": 738452,
+        "sha256": "e349ed7b1f354e9052826b28478f1c9ff0271af03a76b09147bf43269d47cf91"
+      },
+      "thumb": {
+        "bytes": 22550,
+        "sha256": "515f424bdada89d8ee25a728f4db222d6da23bd312693df7068e86e54b8ea6dc"
+      },
+      "rgba_sha256": "dd004b0e7f389abddefcbdff75d759870487464e88487b2b6c9a691f7e0b36be",
+      "size": [
+        1200,
+        900
+      ],
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/43a66da05f6b749d6b873631a366cbb874d03079/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-chemical-engineering/facade-detail.png",
+      "full_path": "facade-detail.webp",
+      "thumbnail": "display/facade-detail-640.webp"
+    },
+    "front": {
+      "source": {
+        "bytes": 1012246,
+        "sha256": "7b1c19ea005300905c46a36894cdca7e8582af9fac59c5858343a6e2dd797acd"
+      },
+      "replay": {
+        "bytes": 1012246,
+        "sha256": "cfa6c5c5ed67314ff04b2c0ba21ff9a4757bcad5dc808fc860f360584f5b868a"
+      },
+      "full": {
+        "bytes": 479250,
+        "sha256": "4f05bad1481da5f56a5edf45f01b776b35adcc13e83d1bf526d3eeb5aaa323ac"
+      },
+      "thumb": {
+        "bytes": 9812,
+        "sha256": "722180c48079c2704f41fb6dfb4cae390342ae03bd9dc82accc1c5adc6515e41"
+      },
+      "rgba_sha256": "83d9ceafff0b846ef8a788212bdd7283317f89c3d12958edc84debec669765da",
+      "size": [
+        1200,
+        900
+      ],
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/43a66da05f6b749d6b873631a366cbb874d03079/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-chemical-engineering/front.png",
+      "full_path": "front.webp",
+      "thumbnail": "display/front-640.webp"
+    },
+    "preview": {
+      "source": {
+        "bytes": 850266,
+        "sha256": "24e7b3c8a8460b83f26c5359fb45f8f12f1725f061c797c169663938f09b3f3d"
+      },
+      "replay": {
+        "bytes": 850266,
+        "sha256": "4d307eeffa8d0dfeb4f52fb84c3036b8e96d271a9979fd225cadb5b6837cc22f"
+      },
+      "full": {
+        "bytes": 323702,
+        "sha256": "c827eebcd3c710bbc02f57bb52515fd58fdddd702711b2c77ee0babfcefd90a2"
+      },
+      "thumb": {
+        "bytes": 11120,
+        "sha256": "5bd8954dc451dbd728f6ac28d0f78819a31e36f6d98997bb76f02a97255305bb"
+      },
+      "rgba_sha256": "b30c38cf1d578c921f4f8fc46e69d7e575f049e9bbd03da9fbc97dfb16797349",
+      "size": [
+        1200,
+        900
+      ],
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/43a66da05f6b749d6b873631a366cbb874d03079/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-chemical-engineering/preview.png",
+      "full_path": "preview.webp",
+      "thumbnail": "display/preview-640.webp"
+    },
+    "rear": {
+      "source": {
+        "bytes": 814672,
+        "sha256": "eecfaa2c724c4c40482984ff72d95adb0ac19dd2f497e2296c1e4c220ce00ad8"
+      },
+      "replay": {
+        "bytes": 814672,
+        "sha256": "35bdd54b845b566a0d60a7a0b526eed3e412b94bb7b2a2fa90c575f1a20b4243"
+      },
+      "full": {
+        "bytes": 281562,
+        "sha256": "6e13c63b8e95145ebb253ec1b68422e671df6d88796cd5951c02a7c109d8f235"
+      },
+      "thumb": {
+        "bytes": 6194,
+        "sha256": "3fa932ea9b5ccd56c4cddcef9e718609d0dbef90f4894b6622c814ee38d3e413"
+      },
+      "rgba_sha256": "c6c4d2c8cec959127b9f759264dd8e0ee54b4a6b5240a39861e3db1d22620273",
+      "size": [
+        1200,
+        900
+      ],
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/43a66da05f6b749d6b873631a366cbb874d03079/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-chemical-engineering/rear.png",
+      "full_path": "rear.webp",
+      "thumbnail": "display/rear-640.webp"
+    },
+    "roof-detail": {
+      "source": {
+        "bytes": 1170880,
+        "sha256": "e02a355f9343b0685c205de854367681d337823c7a0c69ef9269c40250d97100"
+      },
+      "replay": {
+        "bytes": 1170880,
+        "sha256": "992341a37ab9d888e2e80c078645171ad552da12a7bfe7d50268eee9b0d897ee"
+      },
+      "full": {
+        "bytes": 572172,
+        "sha256": "f3287e8cd5cb2287a00af77e3af09dc6b1c2fd684e694009c62d27a3d22d9ab6"
+      },
+      "thumb": {
+        "bytes": 15866,
+        "sha256": "1d1a107b9ed7417dd5850c4afec17ae277371eb43eacbf85b10fefee06ba953c"
+      },
+      "rgba_sha256": "e5906dcaf4f3e1bf52875ebf9b650dfc7ac95cb040234d778cbd694ef67a4f6a",
+      "size": [
+        1200,
+        900
+      ],
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/43a66da05f6b749d6b873631a366cbb874d03079/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-chemical-engineering/roof-detail.png",
+      "full_path": "roof-detail.webp",
+      "thumbnail": "display/roof-detail-640.webp"
+    },
+    "top": {
+      "source": {
+        "bytes": 1072469,
+        "sha256": "01467f030ed89cb08dfe97e520edf513fabca653d0cf32cf8efb6e9624c4066b"
+      },
+      "replay": {
+        "bytes": 1072469,
+        "sha256": "2a7948e22ae22455c067d0cd80c9000ea1f1f5e980d5adc2aca7855ea0137850"
+      },
+      "full": {
+        "bytes": 446136,
+        "sha256": "6983a2a64289203120f34939687fac0613c577aa41e4a0fe6e8ada4129909fa1"
+      },
+      "thumb": {
+        "bytes": 3586,
+        "sha256": "f3160da511092d1db8f7d170577cd48c0727d3ebc5e9a9f928d77147fef2a150"
+      },
+      "rgba_sha256": "c2e21f470b1f20ddbda252fe0ba1ea609c0b18ff64328dd8fd7b07ca7081c2f9",
+      "size": [
+        1200,
+        900
+      ],
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/43a66da05f6b749d6b873631a366cbb874d03079/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-chemical-engineering/top.png",
+      "full_path": "top.webp",
+      "thumbnail": "display/top-640.webp"
+    },
+    "west": {
+      "source": {
+        "bytes": 870612,
+        "sha256": "684b8d45baa05642775111e57d00bb96ec8610d5ab07072fd615643cbc9b1287"
+      },
+      "replay": {
+        "bytes": 870612,
+        "sha256": "50691fd080e89781e2cbf34cb5b26f01aef7aa8e8386df1aec80692b735f25fd"
+      },
+      "full": {
+        "bytes": 321856,
+        "sha256": "0e67ebcc0feef6d186f865fdd61c0b8179876169a6ebfd26432d1108ae52d799"
+      },
+      "thumb": {
+        "bytes": 3282,
+        "sha256": "7d44642202858435ed6c6c311e6a6bae7a4cfa2fd4603f53c7025196231de04e"
+      },
+      "rgba_sha256": "f456a8d1cf8f7560d838c9e16507ab29eec65e4446b6f69f8e71b0c45236e39b",
+      "size": [
+        1200,
+        900
+      ],
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/43a66da05f6b749d6b873631a366cbb874d03079/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-chemical-engineering/west.png",
+      "full_path": "west.webp",
+      "thumbnail": "display/west-640.webp"
+    }
+  }
+}
