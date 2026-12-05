@@ -1,0 +1,81 @@
+{
+  "blender": "4.3.2",
+  "archive_commit": "2720333801b79207e4fba69115c3703c3877beb0",
+  "source_sha256": {
+    "model.stl": "0d6c626012aee9dccfc255e6dd8a689fe6744c7db6ef7e500e4e18898d542608",
+    "model.3mf": "cf6beee2e64d2333e95b394aba0da2d12f12b57c3d41b2916f715c7669164769",
+    "scene.blend": "a6bf4c771b593cead8ac16e561d7aac0c163cd357601acabe088faa07e26e5ae",
+    "palette.json": "99d132cdebaa16d6b490050db3eb79bfeb6abfd1c3d7e27081cf27f7562cf5c4",
+    "mesh.json": "2f1775f9a92472cec6f14ef45ed7b1a649d1aae25a66fada0fe31ae91ac59d95",
+    "render_model.py": "2daea3a600ad4a1eab85bcc34567d59db61fcadd2d5ce324c6c8c16e4652abb4",
+    "qa/render-manifest.json": "3d62d50204df0d249b4dda2375c23a6add40f648267369bc8b210eaf36bfb2ff",
+    "qa/render-reopen-validation.json": "3b12372a382cd6130b90098a67e9e19673c7b382b921051b69edfcde623b0b25"
+  },
+  "views": {
+    "front": {
+      "png_path": "previews/front.png",
+      "png_sha256": "9dba0b54063e320116fe7ef6ab7c96cc5a1c8d94925782303baf43f5f0648aa7",
+      "png_bytes": 1856615,
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/2720333801b79207e4fba69115c3703c3877beb0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%81%AF%E5%90%88%E5%A4%A7%E5%AD%B8/buildings/bajia-bus-stop-2-left-bay-segment/previews/front.png",
+      "full_path": "previews/front.webp",
+      "full_sha256": "406313fa6cd8d50f51e728cebffd2d231f755b04a7b73316ed3391dd50c7af5d",
+      "full_bytes": 694398,
+      "thumbnail": "display/front-640.webp",
+      "thumb_sha256": "f958881ef22b9d4eeb7c8505878103ba3a81402b64c52ce551a91ceab9fec4ab",
+      "thumb_bytes": 13650,
+      "rgba_sha256": "36b65e47e7c820533c0a1bda1bf12796810cf98088c030e443703374534e9c4c"
+    },
+    "rear": {
+      "png_path": "previews/rear.png",
+      "png_sha256": "37a692d2b181d6f512fafb779b5632452591f43d41acc69ea917e7c9eb70ee54",
+      "png_bytes": 1731993,
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/2720333801b79207e4fba69115c3703c3877beb0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%81%AF%E5%90%88%E5%A4%A7%E5%AD%B8/buildings/bajia-bus-stop-2-left-bay-segment/previews/rear.png",
+      "full_path": "previews/rear.webp",
+      "full_sha256": "c6432e6d9fb53451389a3b99d4e21169e8a79e1e013c55b10413ea82f2fdf6b3",
+      "full_bytes": 598798,
+      "thumbnail": "display/rear-640.webp",
+      "thumb_sha256": "8f0f45a8c9ae87ad576358ad5cd4dd9c3cc56166846b1b98daaf2a65f3355d6f",
+      "thumb_bytes": 12954,
+      "rgba_sha256": "4f60e749ee98046fa36d583c43775178fb16b51fd1dfe502b672f5ef5b10ea58"
+    },
+    "elevation": {
+      "png_path": "previews/elevation.png",
+      "png_sha256": "473bc1cef611e425bb721a8efb2a7abaac2bd5b3bc8e6bf0839119a95311414f",
+      "png_bytes": 1682353,
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/2720333801b79207e4fba69115c3703c3877beb0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%81%AF%E5%90%88%E5%A4%A7%E5%AD%B8/buildings/bajia-bus-stop-2-left-bay-segment/previews/elevation.png",
+      "full_path": "previews/elevation.webp",
+      "full_sha256": "313f7b0df7043866a1bd9bd2083958ee30ea3a97a7ba6f0639146eaca0511579",
+      "full_bytes": 498134,
+      "thumbnail": "display/elevation-640.webp",
+      "thumb_sha256": "0298db0a9d2d0038cd4b1c91e44a765b21f20afbe58ebc805d7292b79ee00cf6",
+      "thumb_bytes": 5420,
+      "rgba_sha256": "8f4872994cb3e6e26b73739b3ba37870ba6a0ee4835b4e930bcdc8fa1b3bd2ba"
+    },
+    "top": {
+      "png_path": "previews/top.png",
+      "png_sha256": "7f85c60ed30da589d26b4dfd79f1616fbda09ce2d08db806253a6306dfab8926",
+      "png_bytes": 1527992,
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/2720333801b79207e4fba69115c3703c3877beb0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%81%AF%E5%90%88%E5%A4%A7%E5%AD%B8/buildings/bajia-bus-stop-2-left-bay-segment/previews/top.png",
+      "full_path": "previews/top.webp",
+      "full_sha256": "d58218091d7b05b0fd205b25b848e3eb0b01d1bf4dc92f1a3cba8d63819364db",
+      "full_bytes": 309444,
+      "thumbnail": "display/top-640.webp",
+      "thumb_sha256": "f681c213503717040966d507420a1ce1bef003c043e6e271ded388d0883bb4c0",
+      "thumb_bytes": 2030,
+      "rgba_sha256": "67dc98d3fb651c744d753fedfa80a6ae76eac2f99fba40369df00213e6a25240"
+    },
+    "left_oblique": {
+      "png_path": "previews/left_oblique.png",
+      "png_sha256": "fec5025749aecb35d918a14cde4ce4b5059013bc72510241436aa508ad51be8a",
+      "png_bytes": 1863412,
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/2720333801b79207e4fba69115c3703c3877beb0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%81%AF%E5%90%88%E5%A4%A7%E5%AD%B8/buildings/bajia-bus-stop-2-left-bay-segment/previews/left_oblique.png",
+      "full_path": "previews/left_oblique.webp",
+      "full_sha256": "a11ed43241d7fa9a5e76fc5e7c2d62aec1f1c8896f50b7336463119291a95006",
+      "full_bytes": 692500,
+      "thumbnail": "display/left_oblique-640.webp",
+      "thumb_sha256": "9a2809e952be855cff3fcd1e1ed188bc43798acc9692c517ec254d4645aa3f72",
+      "thumb_bytes": 13542,
+      "rgba_sha256": "dc56c4676ac693261cdab030577ff6573e4b329151009e5336921b37b3c85c0e"
+    }
+  }
+}
