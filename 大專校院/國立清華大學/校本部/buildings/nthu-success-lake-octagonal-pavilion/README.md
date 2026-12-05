@@ -2,7 +2,7 @@
 
 |  |
 | :---: |
-| ![模型正面斜視](previews/front.png) |
+| [![模型正面斜視](display/front-640.webp)](previews/front.webp) |
 | 模型正面斜視 |
 
 
@@ -24,3 +24,9 @@
 - [來源](SOURCES.md)、[重建](REBUILD.md)、[品質限制](QA.md)。
 
 預覽都從實際交付網格渲染。數位網格水密不等於可直接列印；未實際試印。曲面簷底、細柱與欄、懸空梁需支撐/方向與壁厚檢查。
+
+## 現行展示圖校驗
+
+點斜視縮圖可開無失真原尺寸 WebP。[展示校驗清單](display/preview-proof.json) 記錄現行檔案與解碼像素 SHA-256。[原 PNG](https://github.com/hplin50643/taiwan-buildings-3d/blob/92f820d35504294a6c53e96a27a9cea7d2aacea4/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-success-lake-octagonal-pavilion/previews/front.png) 與[固定快照的 QA](https://github.com/hplin50643/taiwan-buildings-3d/blob/92f820d35504294a6c53e96a27a9cea7d2aacea4/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-success-lake-octagonal-pavilion/SOURCE-VISUAL-QA.json) 僅對應原圖與原交付。其餘五個重建視角與模型不變。
+
+驗證現行檔案：`sha256sum -c SHA256SUMS` 與 `python verify_display.py`。要核對重繪，可在暫存模型副本執行 `blender -b -t 4 --python-exit-code 1 --python render_model.py`，再於現行目錄執行 `python verify_display.py /暫存模型目錄`。此暫存 PNG 不提交。
