@@ -9,7 +9,7 @@ for f,k in [('release.json','stl_sha256'),('qa-topology.json','sha256'),('qa-lay
 assert json.loads((A/'qa/scene-validation.json').read_text())['scene_sha256']==sha('scene.blend')
 records=json.loads((A/'qa/render-manifest.json').read_text())['files']
 proof=json.loads((A/'previews/render-proof.json').read_text())
-migrated=('top', 'elevation')
+migrated=('top', 'elevation', 'rear', 'left_oblique')
 assert {r['path'] for r in records}=={f'previews/{name}.png' for name in ('front','rear','elevation','left_oblique','top')}
 assert len(records)==5
 expected_png=set()
