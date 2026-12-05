@@ -1,0 +1,341 @@
+{
+  "renderer": "Blender 4.3.2",
+  "archive_commit": "199e1fffff27fffbe73cd3717fcacea603c3ed0d",
+  "model_sha256": {
+    "nthu-jieying-museum.blend": "d1729827cd95e3bfa00766030715115323255742627acf0121b433c06731c019",
+    "nthu-jieying-museum.3mf": "768e1b50e1a012cbc203f2054b8e0dfbe769a37e1138f4d83cd653b4aa30bab5",
+    "nthu-jieying-museum.stl": "685a855c18d350e154d02f9808de70d995f2fb1099d268c25eb1555961e54574",
+    "mesh-data.npz": "fb54fc323af8e7c0000adc2ec3afaf16b317f78e574872c64b9200f9152ae5b4",
+    "render_model.py": "217b5e5a145acba8f48919f988c08680667aea7e24db447815664a611e5bbadf",
+    "render_homepage_preview.py": "9a738e17de3432814ce7c9849bbfa804bd4791c2b20c207564906c9b664e8cd9",
+    "verify_png_metadata.py": "e5c8a0715071f888e42cf650d0d297cd01f82862f86dfd472f6c3a7c4071a97f",
+    "reproduce.py": "2df36dfb336b26a5cca7405fe7ac9f89408e7d3d25f83cd39101fbdbce667bfc",
+    "qa/clean-public-rebuild-validation.json": "11d80850cb6b16b19007b675525c8c597bc978b82405efc8f481ed1f20dc1961"
+  },
+  "views": {
+    "east": {
+      "source_path": "previews/east.png",
+      "source_sha256": "71ed67054675af6b4f51355a34985c28cbc0715182b7202d0738c2936eb23fef",
+      "source_bytes": 1323576,
+      "source_size": [
+        1100,
+        1000
+      ],
+      "source_rgba_sha256": "54db50571a60b2f6230f3613e0ddf0a28cd3e3edf96c34bc3e3ebaf1c6f70f90",
+      "rebuilt_original_bytes_equal": true,
+      "files": {
+        "previews/east.webp": {
+          "sha256": "51b5710419f4172bd7042fc09add99259c548ad577e2c2a8c511ff75bb6daa57",
+          "bytes": 388330,
+          "size": [
+            1100,
+            1000
+          ],
+          "lossless": true
+        },
+        "display/east-640.webp": {
+          "sha256": "af350017f2ac5d7af31d27bd482d099ab30a1a5a8fa2df5da86a0650ebeb4e40",
+          "bytes": 12134,
+          "size": [
+            640,
+            582
+          ],
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/199e1fffff27fffbe73cd3717fcacea603c3ed0d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-jieying-museum/previews/east.png"
+    },
+    "front-detail": {
+      "source_path": "previews/front-detail.png",
+      "source_sha256": "01f4416a9e778c0558eb631a7c15eb66e33922c975dd95d5d1f703a701e9477c",
+      "source_bytes": 1466279,
+      "source_size": [
+        1100,
+        1000
+      ],
+      "source_rgba_sha256": "df918bcaa521891f6b6e75a8fabff76575fbab823a91d7b1ad45c15622bbeb47",
+      "rebuilt_original_bytes_equal": true,
+      "files": {
+        "previews/front-detail.webp": {
+          "sha256": "7c9fe68ffe482d7fca4a5839a1b908256977955d0db5643c2a7485a7ce8c0fba",
+          "bytes": 619754,
+          "size": [
+            1100,
+            1000
+          ],
+          "lossless": true
+        },
+        "display/front-detail-640.webp": {
+          "sha256": "9f3e0401aa52d41e31d3f349c8665935d32a4074295c54d029e824c5686017b1",
+          "bytes": 18422,
+          "size": [
+            640,
+            582
+          ],
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/199e1fffff27fffbe73cd3717fcacea603c3ed0d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-jieying-museum/previews/front-detail.png"
+    },
+    "front": {
+      "source_path": "previews/front.png",
+      "source_sha256": "83fa87258f04d804a390b9283550e144177a48e7d1c138dcf6fb627d1b344034",
+      "source_bytes": 1278626,
+      "source_size": [
+        1100,
+        1000
+      ],
+      "source_rgba_sha256": "e71110273950139092d2c759ca9897f5105d258baf31a4c69abfe2e0fe3ffd4f",
+      "rebuilt_original_bytes_equal": true,
+      "files": {
+        "previews/front.webp": {
+          "sha256": "f1ebfaaa99c438705e0b2f7d09a8764de4f0d48912797b24f9e9d9f4ad75dffb",
+          "bytes": 335212,
+          "size": [
+            1100,
+            1000
+          ],
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "sha256": "07d8537aee71477036f6fb455ede0965243006c639438f5cafcfb29810271ad3",
+          "bytes": 10132,
+          "size": [
+            640,
+            582
+          ],
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/199e1fffff27fffbe73cd3717fcacea603c3ed0d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-jieying-museum/previews/front.png"
+    },
+    "homepage-three-quarter": {
+      "source_path": "previews/homepage-three-quarter.png",
+      "source_sha256": "463f713f8255f17e42f6b7680f68cb62e8dcc86cb6e680678c67514fde68ec20",
+      "source_bytes": 1582144,
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_rgba_sha256": "d2b065334dde1f1c8c9348f780358c8ea824ec2bf966606db91ab88e586dc019",
+      "rebuilt_original_bytes_equal": true,
+      "files": {
+        "previews/homepage-three-quarter.webp": {
+          "sha256": "ce9dc9aef2f9360a2e31e0e2031323d09d37c4197dd964db00b8d41cbbca4fd9",
+          "bytes": 330516,
+          "size": [
+            1200,
+            1200
+          ],
+          "lossless": true
+        },
+        "display/homepage-three-quarter-640.webp": {
+          "sha256": "b494b8f3fe9fbdd11b54b09ce7cc0022273a4c2a0e891fcddb06dbdc158afe7e",
+          "bytes": 11092,
+          "size": [
+            640,
+            640
+          ],
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/199e1fffff27fffbe73cd3717fcacea603c3ed0d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-jieying-museum/previews/homepage-three-quarter.png"
+    },
+    "oblique": {
+      "source_path": "previews/oblique.png",
+      "source_sha256": "456674d86b9d33207eeb4dbe4a8a7858afcf372eaa818be82fe7c81769b7a12c",
+      "source_bytes": 1296729,
+      "source_size": [
+        1100,
+        1000
+      ],
+      "source_rgba_sha256": "f280af70d9f7bdde93af39ebbc78ebafd3b5a1782a95becc555211be02e6c7af",
+      "rebuilt_original_bytes_equal": true,
+      "files": {
+        "previews/oblique.webp": {
+          "sha256": "f0665f2a302123f60923b1c2b743af7e5ffd68cf4485c6b5d8c1f18df1040b1a",
+          "bytes": 386434,
+          "size": [
+            1100,
+            1000
+          ],
+          "lossless": true
+        },
+        "display/oblique-640.webp": {
+          "sha256": "b7859d4d06efdd85d8e42b969035f33a8013149f93b0b64efaaaf4929268458b",
+          "bytes": 12902,
+          "size": [
+            640,
+            582
+          ],
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/199e1fffff27fffbe73cd3717fcacea603c3ed0d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-jieying-museum/previews/oblique.png"
+    },
+    "rear-detail": {
+      "source_path": "previews/rear-detail.png",
+      "source_sha256": "5c457eedf4f969d9d81592a5e3a54fbfa832c8b04de89065de35e54a9d1a7ae2",
+      "source_bytes": 1409788,
+      "source_size": [
+        1100,
+        1000
+      ],
+      "source_rgba_sha256": "24d5151de6afcf078d046372933a77bc7ba169f5f608b13251bd5ec0c956e2d0",
+      "rebuilt_original_bytes_equal": true,
+      "files": {
+        "previews/rear-detail.webp": {
+          "sha256": "165e8f66eb331d5d353287842830be5f890f0173db3e5fe692d8202eefee85b7",
+          "bytes": 541408,
+          "size": [
+            1100,
+            1000
+          ],
+          "lossless": true
+        },
+        "display/rear-detail-640.webp": {
+          "sha256": "26ffde1284f8c0cd9b92f535bbb59f0375c96c13bbbca40947a0aa7c7bbab93f",
+          "bytes": 20504,
+          "size": [
+            640,
+            582
+          ],
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/199e1fffff27fffbe73cd3717fcacea603c3ed0d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-jieying-museum/previews/rear-detail.png"
+    },
+    "roof-oblique": {
+      "source_path": "previews/roof-oblique.png",
+      "source_sha256": "c3d7a14bff496bf8c36590c9f7fa956ea0a08b0ed0c068fe1e41c7ca2213f413",
+      "source_bytes": 1415999,
+      "source_size": [
+        1100,
+        1000
+      ],
+      "source_rgba_sha256": "319c01fd0f22d1a142717018b977e02322b2aee2bc07608b9c2b0cc872b71d38",
+      "rebuilt_original_bytes_equal": true,
+      "files": {
+        "previews/roof-oblique.webp": {
+          "sha256": "5133e2ce4bb061d49c87e8a2057db5c60684a119e4f40f1ec277301ec0129486",
+          "bytes": 538978,
+          "size": [
+            1100,
+            1000
+          ],
+          "lossless": true
+        },
+        "display/roof-oblique-640.webp": {
+          "sha256": "89c5c807bf9889642735789ddfd3d003975f354bd874952f03d88fa540eaefd5",
+          "bytes": 18502,
+          "size": [
+            640,
+            582
+          ],
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/199e1fffff27fffbe73cd3717fcacea603c3ed0d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-jieying-museum/previews/roof-oblique.png"
+    },
+    "south": {
+      "source_path": "previews/south.png",
+      "source_sha256": "66eddf482b2a8eb8fd579945607c5abf93e4a6ec2c9f2d2f3e8b4ce504e0a6c4",
+      "source_bytes": 1241900,
+      "source_size": [
+        1100,
+        1000
+      ],
+      "source_rgba_sha256": "1e5f493526f5f7214679928a42a144551e8e3c7ee28e3fd92412f535fd1da76c",
+      "rebuilt_original_bytes_equal": true,
+      "files": {
+        "previews/south.webp": {
+          "sha256": "10b60d8ccdc9618f8ff52b9fa31cdfb25e80202bd968b1b7b841be64d6d1dc77",
+          "bytes": 315084,
+          "size": [
+            1100,
+            1000
+          ],
+          "lossless": true
+        },
+        "display/south-640.webp": {
+          "sha256": "5ca7a7a6019ae2b7d84d835f9ebd9e8f555bbbbb2c9d0a00b6015fec3ee9e554",
+          "bytes": 10886,
+          "size": [
+            640,
+            582
+          ],
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/199e1fffff27fffbe73cd3717fcacea603c3ed0d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-jieying-museum/previews/south.png"
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_sha256": "3dd4966ce287933dfd504f1171fbc5c7fc8cd7433590cf85aa654802543b19b8",
+      "source_bytes": 1469200,
+      "source_size": [
+        1100,
+        1000
+      ],
+      "source_rgba_sha256": "a753ec91b1cf3e42d6f31a90cc82d2e5015d1f0a1bc7e2084c7c7773f88d7e25",
+      "rebuilt_original_bytes_equal": true,
+      "files": {
+        "previews/top.webp": {
+          "sha256": "f4ad810c123853ce9ab3465ce387128471de6be6f0f7a96ead03b818b8ce7536",
+          "bytes": 675820,
+          "size": [
+            1100,
+            1000
+          ],
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "sha256": "035c45039d73c564c7a70b2d5dc1e564f046d189fd903b30d44597384c370a6b",
+          "bytes": 12206,
+          "size": [
+            640,
+            582
+          ],
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/199e1fffff27fffbe73cd3717fcacea603c3ed0d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-jieying-museum/previews/top.png"
+    },
+    "west": {
+      "source_path": "previews/west.png",
+      "source_sha256": "7b1a06c79cd38133aef4e3ab524226b18b4d094347b90a7c51488d48207e6801",
+      "source_bytes": 1264041,
+      "source_size": [
+        1100,
+        1000
+      ],
+      "source_rgba_sha256": "c0f5ba380557d4d58793e16136ddce36af99bc787ff57aa29165bef0f0c9e915",
+      "rebuilt_original_bytes_equal": true,
+      "files": {
+        "previews/west.webp": {
+          "sha256": "39a28df0dcd3884c8bbfe0bad70b2bb3be1603ad75323bb53887c95151c66514",
+          "bytes": 328694,
+          "size": [
+            1100,
+            1000
+          ],
+          "lossless": true
+        },
+        "display/west-640.webp": {
+          "sha256": "d1bd64da764f76b4394fda6b9324cb7de1d60c2d663d795fd7a7091d9d42343b",
+          "bytes": 12290,
+          "size": [
+            640,
+            582
+          ],
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/199e1fffff27fffbe73cd3717fcacea603c3ed0d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-jieying-museum/previews/west.png"
+    }
+  },
+  "root_display_preview": {
+    "path": "docs/display/catalog/b255ef9f95de080acbf87f4d-640.webp",
+    "sha256": "b494b8f3fe9fbdd11b54b09ce7cc0022273a4c2a0e891fcddb06dbdc158afe7e"
+  }
+}

@@ -2,34 +2,26 @@
 
 ## 模型預覽
 
-| 道路側 | 道路端斜視 | 庭院側／末端 |
+| 視角一 | 視角二 | 視角三 |
 |---|---|---|
-| ![道路側](previews/front.png) | ![道路端斜視](previews/oblique.png) | ![庭院側及末端](previews/east.png) |
-| 主館端部 | 展廊外側 | 俯視 |
-| ![主館端部](previews/west.png) | ![展廊外側](previews/south.png) | ![俯視](previews/top.png) |
-| 穿越通道近景 | 庭院及展廊斜視 | 屋頂與露臺斜視 |
-| ![穿越通道近景](previews/front-detail.png) | ![庭院及展廊斜視](previews/rear-detail.png) | ![屋頂及露臺斜視](previews/roof-oblique.png) |
+| [![捷英文物館道路正面與右側三分之四代表圖](display/homepage-three-quarter-640.webp)](previews/homepage-three-quarter.webp)<br>捷英文物館道路正面與右側三分之四代表圖 | [![道路側](display/front-640.webp)](previews/front.webp)<br>道路側 | [![道路端斜視](display/oblique-640.webp)](previews/oblique.webp)<br>道路端斜視 |
+| [![庭院側及末端](display/east-640.webp)](previews/east.webp)<br>庭院側及末端 | [![主館端部](display/west-640.webp)](previews/west.webp)<br>主館端部 | [![展廊外側](display/south-640.webp)](previews/south.webp)<br>展廊外側 |
+| [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 | [![穿越通道近景](display/front-detail-640.webp)](previews/front-detail.webp)<br>穿越通道近景 | [![庭院及展廊斜視](display/rear-detail-640.webp)](previews/rear-detail.webp)<br>庭院及展廊斜視 |
+| [![屋頂及露臺斜視](display/roof-oblique-640.webp)](previews/roof-oblique.webp)<br>屋頂及露臺斜視 |  |  |
+
+點縮圖可開無失真原尺寸 WebP。十張圖均由同一套現行模型重繪核對。
 
 保留**完整相連新館**的起伏主體、不規則低層、簷下低矮山牆／保留牆形體、連續彎曲展廊、露臺、末端室外樓梯與真正穿越通道。隔著戶外空間的舊農舍是獨立背景，未收入模型；新館簷下相連的灰色低矮形體並未因此省略。
 
 **這是有限細節的原創比例近似，不是測繪、施工圖、室內模型或精確縮尺。** 表現的是公開照片可見的 **2024–2025 年已建外殼**，並以 2026 年現況樹木調查底圖核對低層相連關係；該底圖不是經認證的竣工建築圖。模型不代表已確認的 2026 年最終裝修或開放營運狀態。
 
-## 九張實際模型預覽
-
 全部從交付網格和原創純色材質渲染；不含照片貼圖。視角採建物局部座標，不聲稱精確方位。
-
 
 ## 首頁與圖鑑代表角度
 
-|  |
-| :---: |
-| ![捷英文物館道路正面與右側三分之四代表圖](previews/homepage-three-quarter.png) |
-| 捷英文物館道路正面與右側三分之四代表圖 |
-
-
 首頁與校級／校區圖鑑仍選用**同一座捷英文物館**，只改用獨立的代表視角。以聯大八甲北大門代表圖為基準：相對建築正面偏轉約 **36.87°**、俯視 **23.43°**，採正交投影與 1200 × 1200 畫布，完整保留底座。清大模型的道路側正面朝局部 −X，因此相機基底須轉換，不能直接照抄其他模型的 XYZ 座標。上述局部方向不是地理方位。
 
-原本九張建築檢視圖（含 `previews/front.png` 道路側近立面）、STL、彩色 3MF、原生 Blender、網格、9 種材質、照明與背景均不變。此代表圖只調整相機、置中與取景；不新增模型件數，也不增加列印或實體驗證聲明。
+原本九張建築檢視圖（含道路側近立面）、STL、彩色 3MF、原生 Blender、網格、9 種材質、照明與背景均不變。此代表圖只調整相機、置中與取景；不新增模型件數，也不增加列印或實體驗證聲明。
 
 使用原交付場景與網格重渲染：
 
@@ -37,7 +29,7 @@
 blender --disable-autoexec --background --factory-startup --python render_homepage_preview.py
 ```
 
-可在命令末尾加 `-- --out /path/to/output`，輸出到另一目錄。腳本先逐元素核對場景頂點、三角面與材質索引，再渲染 `previews/homepage-three-quarter.png`，不儲存或覆寫原 `.blend`。實際相機、幾何比對、完整入框與兩次獨立啟動渲染的像素／位元組一致性，見 [`qa/homepage-camera-validation.json`](qa/homepage-camera-validation.json) 與 [`qa/homepage-cover-verification.json`](qa/homepage-cover-verification.json)。`reproduce.py` 已串接此獨立 renderer，乾淨重建與 PNG 檢查涵蓋全部十張圖；原九視角的相機與產圖程式不變。
+可在命令末尾加 `-- --out /path/to/output`，輸出到另一目錄。腳本先逐元素核對場景頂點、三角面與材質索引，再渲染 `previews/homepage-three-quarter.png`，不儲存或覆寫原 `.blend`。實際相機、幾何比對、完整入框與兩次獨立啟動渲染的像素／位元組一致性，見 [`qa/homepage-camera-validation.json`](qa/homepage-camera-validation.json) 與 [`qa/homepage-cover-verification.json`](qa/homepage-cover-verification.json)。`reproduce.py` 已串接此獨立 renderer，乾淨重建的中間 PNG 檢查涵蓋全部十張圖；原九視角的相機與產圖程式不變。
 
 ## 可下載與可編輯檔
 
@@ -75,7 +67,7 @@ python reproduce.py --out ./rebuild --blender blender
 python verify_reproducibility.py --out . --blender blender
 ```
 
-此命令只複製公開程式與參數到乾淨目錄重建，再比較幾何、STL、分件資料及十張 PNG（九張建築檢視＋一張代表圖）。`reproduce.py --skip-slow-checks` 只供開發時略過較慢的自交測試與控制組，不能視為完整驗證。
+此命令只複製公開程式與參數到乾淨目錄重建，再比較幾何、STL、分件資料，核對重繪十張 PNG 的原交付雜湊和目前無失真 WebP 的解碼像素（九張建築檢視＋一張代表圖）。`reproduce.py --skip-slow-checks` 只供開發時略過較慢的自交測試與控制組，不能視為完整驗證。
 
 ## 已執行的技術驗證
 
@@ -94,3 +86,7 @@ python verify_reproducibility.py --out . --blender blender
 2024 年典禮／主體完工、2025 年工程記載及後續消防／室內優化屬不同階段；不能由典禮照片推定完全營運。2026 年取讀的參觀資訊仍表示工程維護未開放，因此本模型不冠以「已確認最終 2026 現況」。
 
 公開可瀏覽不等於影像有自由再散布授權。照片、圖面及網站內容的權利仍屬清華大學、田中央、攝影者及各出版單位；來源連結不授予重製權。本交付僅含獨立建模的幾何、原創純色材質、重建程式、技術 QA 和實際模型渲染，**不含來源照片、地圖像素、PDF 頁面、裁切或衍生貼圖**。
+
+## 現行展示圖校驗
+
+[展示證明](display/preview-proof.json) 為現行 WebP 的檔案及 RGBA 像素雜湊；[固定提交的原始 PNG 與已封存的 QA](https://github.com/hplin50643/taiwan-buildings-3d/blob/199e1fffff27fffbe73cd3717fcacea603c3ed0d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-jieying-museum/qa/clean-public-rebuild-validation.json) 只對應原 PNG 和當時的交付。可執行 `sha256sum -c SHA256SUMS` 與 `python verify_display.py`；需完整重建時使用上方命令，輸出至暫存目錄的 PNG 不提交。
