@@ -5,7 +5,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面與已見露台<br>![正面](appearance/previews/front.png) | 未見背面保守中性<br>![背面](appearance/previews/rear.png) |  |
+| [![正面與來源支持區域](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面與來源支持區域 | [![背面（外側背牆中性，保留已確認的內環與露臺配色）](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面（外側背牆中性，保留已確認的內環與露臺配色） | [![正立面](appearance/display/elevation-640.webp)](appearance/previews/elevation.webp)<br>正立面 |
+| [![頂視](appearance/display/top-640.webp)](appearance/previews/top.webp)<br>頂視 |  |  |
 
 ## 八材質外觀版（2026-10-20）
 
@@ -44,3 +45,5 @@ M6第六宿舍不屬本模型。圓廳完整外圈有局部遮擋；背側窗位
 
 ## 實際模型尺寸
 150.0 × 135.0 × 79.8 mm（X × Y × Z，含底座）。
+
+點圖可開啟原尺寸無失真 WebP。
