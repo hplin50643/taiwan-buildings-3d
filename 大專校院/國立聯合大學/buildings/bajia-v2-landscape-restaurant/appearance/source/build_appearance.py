@@ -32,6 +32,13 @@ def classify(tri):
  paint(box(14,9,47.8,89,24,1.8),6,'existing_roof_PV_pad_only_not_equipment_or_flat_roof')
  paint(hi[:,2]<=2.4001,0,'neutral_display_base_not_site_ground')
  color[color>4]-=1
+ # The latest source shows the upper middle glazing band on the rear wall.
+ # Apply an existing dark glazing color only to the two complete recessed
+ # back triangles of the central upper aperture. Do not alter the frames.
+ mask=xx(-8.5,8.5)&plane(27.0)&zz(28.0,41.0)&(n[:,1]>.99)
+ eligible=np.flatnonzero(mask)
+ assert eligible.tolist()==[3528,3533] and np.all(color[eligible]==0)
+ paint(mask,4,'rear_central_upper_recess_glazing_proxy_bounded_by_existing_triangles')
  return color,why
 
 def writezip(path,files):
@@ -57,7 +64,7 @@ def main():
  ('[Content_Types].xml',b'<?xml version="1.0" encoding="UTF-8"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="model" ContentType="application/vnd.ms-package.3dmanufacturing-3dmodel+xml"/></Types>'),
  ('_rels/.rels',b'<?xml version="1.0" encoding="UTF-8"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Target="/3D/3dmodel.model" Id="rel0" Type="http://schemas.microsoft.com/3dmanufacturing/2013/01/3dmodel"/></Relationships>'),
  ('3D/3dmodel.model',E.tostring(model,encoding='utf-8',xml_declaration=True))])
- (A/'palette.json').write_text(json.dumps({'materials':[{'id':n,'srgb':c} for n,c in PALETTE],'colors':'Official NUU V2 photo2 EXIF2025; uncalibrated proxies','scope':'Exact existing inclined beams yellow, midbands red, front concrete gray, shaft glazing and existing PV. All original front recess back triangles cross floors, so neutral rather than fake lower glass. Unknown rear/roof/equipment neutral; adjacent T2 and parking shelter excluded.'},ensure_ascii=False,indent=2)+'\n')
+ (A/'palette.json').write_text(json.dumps({'materials':[{'id':n,'srgb':c} for n,c in PALETTE],'colors':'Official NUU V2 front and rear album photos, EXIF 2025; uncalibrated material proxies','scope':'Exact existing inclined beams yellow, midbands red, front concrete gray, shaft glazing and existing PV. All original front recess back triangles cross floors, so neutral rather than fake lower glass. Only the existing central upper rear recess back uses dark glazing as a proxy; other rear/roof/equipment neutral; adjacent T2 and parking shelter excluded.'},ensure_ascii=False,indent=2)+'\n')
  (A/'face-materials.json').write_text(json.dumps({'source_stl_sha256':SOURCE_SHA,'vertices':len(v),'triangles':len(f),'original_triangle_order_unchanged':True,'face_material_indices':colors.tolist(),'face_reasons':why.tolist()},indent=2)+'\n')
  print(json.dumps({'faces':len(f),'vertices':len(v),'materials':dict(zip([x[0] for x in PALETTE],np.bincount(colors).tolist()))}))
 if __name__=='__main__':main()

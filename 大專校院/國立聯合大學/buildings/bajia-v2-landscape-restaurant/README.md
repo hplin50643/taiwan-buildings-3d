@@ -5,7 +5,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面與來源支持區域](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面與來源支持區域 | [![背面（後側與未確認屋面保留中性色）](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面（後側與未確認屋面保留中性色） | [![正立面](appearance/display/elevation-640.webp)](appearance/previews/elevation.webp)<br>正立面 |
+| [![正面與來源支持區域](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面與來源支持區域 | [![背面（只補上層中央凹背的玻璃色，其餘未核實區保留中性色）](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面（只補上層中央凹背的玻璃色，其餘未核實區保留中性色） | [![正立面](appearance/display/elevation-640.webp)](appearance/previews/elevation.webp)<br>正立面 |
 | [![頂視](appearance/display/top-640.webp)](appearance/previews/top.webp)<br>頂視 |  |  |
 
 ## 七材質外觀版（2026-10-20）
@@ -13,7 +13,7 @@
 
 [來源界線與四視角](appearance/README.md) · [表面色 3MF](appearance/nuuv2-appearance.3mf) · [可編輯場景](appearance/scene.blend)
 
-原斜柱黃色、腰帶紅色、塔樓凹背深玻璃、原 PV 藍色。正面大凹背三角面跨兩層，保守中性，不把下層入口染成整面玻璃；上層藍玻璃為明列未還原區，後側與其他屋頂中性。 原 STL 與歷史 QA 不變；這是外觀改善，不是新增幾何。原單色正面（歷史檔案留存，不作本頁預覽）／原單色背面（歷史檔案留存，不作本頁預覽）
+原斜柱黃色、腰帶紅色、塔樓凹背深玻璃、原 PV 藍色。正面大凹背三角面跨兩層，保守中性，不把下層入口染成整面玻璃；上層藍玻璃為明列未還原區，後側僅補上層中央凹背的深灰綠玻璃代理色，其他後側與未知屋頂仍中性。 原 STL 與歷史 QA 不變；這是外觀改善，不是新增幾何。原單色正面（歷史檔案留存，不作本頁預覽）／原單色背面（歷史檔案留存，不作本頁預覽）
 
 
 依官方外觀照片製作的近似列印模型。最長邊獨立設定150 mm，並非全校統一縮尺或實測模型。正面朝-Y。只建外觀，不建內部配置。
@@ -46,4 +46,4 @@ T2機電中心位於旁邊，嚴格排除。立面厚度、背面低層及背側
 ## 實際模型尺寸
 150.0 × 88.0 × 56.3 mm（X × Y × Z，含底座）。
 
-點圖可開啟原尺寸無失真 WebP。
+點圖可開啟本版原尺寸無失真 WebP。[背側補色範圍與原始資料](appearance/qa/central-rear-material-proof.json)。
