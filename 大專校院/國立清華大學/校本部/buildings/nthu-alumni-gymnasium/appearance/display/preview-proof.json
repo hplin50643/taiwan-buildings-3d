@@ -1,0 +1,68 @@
+{
+  "blender": "4.3.2",
+  "archive_commit": "a8ab0f94c9cad379702aa37ae065114bd811f3dd",
+  "source_sha256": {
+    "model.stl": "e77fbcaa88b66ab33f798d7f598ad3f90f34eef9a67334258da0479cb2c0a3b1",
+    "appearance/nthugym-appearance.3mf": "c422e5f09240eb669f56c245305882e4d7be590fe28db42c11774f99baef99f7",
+    "appearance/scene.blend": "96db7fa8337685cd1895742074f012c3ce541be56f42b570ea4e3fc71012f83b",
+    "appearance/palette.json": "5421b93343140a2422a50d183f00c436552692a7abe6a44e163ad04831af99f8",
+    "appearance/face-materials.json": "e4c1e93d1169a5d841648d6c941d6b1ac43357fb18884b5525e03da53143e9fc",
+    "appearance/source/render_continuous_walls.py": "8fb4bd1b8dad8c2afd2a0c54959c7886b0a285b0e90d48b7ed84585b25fd4548",
+    "appearance/qa-continuous-walls/render-manifest.json": "25066411a3554a91722398fb101644108422179e17cf2f3948abad7919846155",
+    "appearance/rebuild-source.zip": "e778c407a324850c5d2391476082121ef167658c3e9f7b214fc5464795871b36"
+  },
+  "views": {
+    "front": {
+      "png_path": "previews/front.png",
+      "png_sha256": "a1e729813c45954d67403d96aa1c2d517fd7439338b6eca32bca975e760066c1",
+      "png_bytes": 1543955,
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/a8ab0f94c9cad379702aa37ae065114bd811f3dd/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-alumni-gymnasium/appearance/previews/front.png",
+      "full_path": "previews/front.webp",
+      "full_sha256": "e6513d352bd7539e2b4820c4ec7d7d7eb0b037e9c9a41add48927009ecdb5d49",
+      "full_bytes": 299006,
+      "thumbnail": "display/front-640.webp",
+      "thumb_sha256": "8f0a2b21e11c160de58f16bd7ce76a0762e8a4502d09bc20161820b64329568a",
+      "thumb_bytes": 7402,
+      "rgba_sha256": "39bd7c2d1f6e2805f9440d96b5b76622f2250f7af3c42fd36fc7c53c3f4d7aab"
+    },
+    "rear": {
+      "png_path": "previews/rear.png",
+      "png_sha256": "88f4975e4ff278b59b330b854a49b48d85fc16b28cf7537062550b3710119e69",
+      "png_bytes": 1538705,
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/a8ab0f94c9cad379702aa37ae065114bd811f3dd/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-alumni-gymnasium/appearance/previews/rear.png",
+      "full_path": "previews/rear.webp",
+      "full_sha256": "9848bfc3f0c63eb8f2590d78c37ad7772054ddb70e9cfaabafc38b5338fe1067",
+      "full_bytes": 302176,
+      "thumbnail": "display/rear-640.webp",
+      "thumb_sha256": "f5d414c2ee5fd256126ad5ded25689c4194f1d1e33cb8870573da87b5486997e",
+      "thumb_bytes": 5392,
+      "rgba_sha256": "a67c6acdab40f3060b0e15088c6ad44c7e47df764e5f80e2695893ce32d17a1d"
+    },
+    "elevation": {
+      "png_path": "previews/elevation.png",
+      "png_sha256": "6ea79eea367721a572c2da253ec9f87a893375b7b56015cfa19cc77132fe6181",
+      "png_bytes": 1501276,
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/a8ab0f94c9cad379702aa37ae065114bd811f3dd/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-alumni-gymnasium/appearance/previews/elevation.png",
+      "full_path": "previews/elevation.webp",
+      "full_sha256": "94ba505623b5d0ce03a99f9679d77579cab672f03aa7e432c3a6f48c7903fc53",
+      "full_bytes": 240586,
+      "thumbnail": "display/elevation-640.webp",
+      "thumb_sha256": "2d5e48649abfc6a2398bca8aa1cf1642b224a93f7fafa581a99b08d99b5dceb2",
+      "thumb_bytes": 4066,
+      "rgba_sha256": "311d2257c7014ea93905f4f755d8193aaf3846fedbe093dcce0772957ef565c8"
+    },
+    "top": {
+      "png_path": "previews/top.png",
+      "png_sha256": "2f71e1d395ac44bc1c0ccc2b431c4a6a2329dbda9cf9e6f6456deff69af5140e",
+      "png_bytes": 1599589,
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/a8ab0f94c9cad379702aa37ae065114bd811f3dd/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-alumni-gymnasium/appearance/previews/top.png",
+      "full_path": "previews/top.webp",
+      "full_sha256": "a83382c02b25498e731e8e59cb1a0d067a8dbd612ea9f23177279fdc7b1795e3",
+      "full_bytes": 491776,
+      "thumbnail": "display/top-640.webp",
+      "thumb_sha256": "2340cefe41bc2178a83711587ee039f0608432375fe982b63a9e2429bc4de0b2",
+      "thumb_bytes": 4010,
+      "rgba_sha256": "0c61683ad241638c09aad1f2673d513cbdca16f0d71f98b57c5ab0379f641a25"
+    }
+  }
+}
