@@ -28,8 +28,8 @@
       "asset_bytes": 379192
     },
     "rear": {
-      "asset": "previews/rear.png",
-      "asset_sha": "48cb45ce948d6159b18bcb75554e12f35e2f8bf1ba7d68bcb91989397aaa9643",
+      "asset": "previews/rear.webp",
+      "asset_sha": "e3f46f38963efb5f1083196ae58e7abcd309dcc5144e7e0e8d1a0a5941393c2d",
       "source_bytes": 1626200,
       "dimensions": [
         1200,
@@ -38,7 +38,11 @@
       "rgba_sha256": "8b34dfd27250c42633ff8c073721709f78775a19cdeefc4c23d87259a43c4b2f",
       "thumb": "previews/rear-640.webp",
       "thumb_sha": "2c4877c10fb209dc9986e0d86cb0da7cb092688e3ab1155d08b153e36fbdf0e5",
-      "thumb_bytes": 8830
+      "thumb_bytes": 8830,
+      "legacy": "previews/rear.png",
+      "legacy_sha256": "48cb45ce948d6159b18bcb75554e12f35e2f8bf1ba7d68bcb91989397aaa9643",
+      "legacy_commit": "5994acc3702c2bd474f7de798adfdd266fda617d",
+      "asset_bytes": 421930
     },
     "elevation": {
       "asset": "previews/elevation.webp",
