@@ -1,0 +1,68 @@
+{
+  "blender": "4.3.2",
+  "archive_commit": "2a85594819d421346ffd650630f8c3eab323dddf",
+  "source_sha256": {
+    "model.stl": "55d99977be034a72c4b2925b92412d612314c70c0c81678ab7e08058093ffc8c",
+    "appearance/nuum1-appearance.3mf": "81bbd7ed9c52bb89cdc421d282d9c34f90ea583097f0a603a641996393725b30",
+    "appearance/scene.blend": "8e6f2ba489ceb7dad3b635ae0537621712792e48bdbbaea471e6d70587d4119c",
+    "appearance/palette.json": "e5aa10f2e8362b410577701ea52245779a51988ae21c28860ad702c0670a129a",
+    "appearance/face-materials.json": "0620b97f08b900d7a2e5a30efbdcb736be828778c4b3777767c99e0c8de1968b",
+    "appearance/source/render_appearance.py": "fbefc7f7efcec865c0b18c9427a81ef3a16294189fb487025c053c48edaf7ada",
+    "appearance/qa/render-manifest.json": "a20edc0178c1575c09ffc773fa0c633cee62cc8b53152a9461c10fc9d6bf4bc6",
+    "appearance/rebuild-source.zip": "ad27716a85f5318652e27b712faa5b327195d0e9311043b6d1a9b8e4ade7810d"
+  },
+  "views": {
+    "front": {
+      "png_path": "previews/front.png",
+      "png_sha256": "e5a15f27b0670efaafd601d05b0bbfc05002b874aba6fdb71bc0d502cf28d2fa",
+      "png_bytes": 1708750,
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/2a85594819d421346ffd650630f8c3eab323dddf/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%81%AF%E5%90%88%E5%A4%A7%E5%AD%B8/buildings/erping-m1-shuiyun-dorm/appearance/previews/front.png",
+      "full_path": "previews/front.webp",
+      "full_sha256": "8ee9aef7cfa1dfff5dfb9ed4b42203fd2766f11a142c920e7676e79a255c92b0",
+      "full_bytes": 437544,
+      "thumbnail": "display/front-640.webp",
+      "thumb_sha256": "1121106b9eda7f7307d1d75b96f61e597938bd9008563a31960d65f7ca5e970e",
+      "thumb_bytes": 17058,
+      "rgba_sha256": "6c88d2f3b41d90f26d220d69e9ad3d991b7ec06c68f4fc1c8860b59e6713ca3d"
+    },
+    "rear": {
+      "png_path": "previews/rear.png",
+      "png_sha256": "d373c32d057dbb6be6630468b36822c8131382233099a2a6126287c41777da6a",
+      "png_bytes": 1551322,
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/2a85594819d421346ffd650630f8c3eab323dddf/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%81%AF%E5%90%88%E5%A4%A7%E5%AD%B8/buildings/erping-m1-shuiyun-dorm/appearance/previews/rear.png",
+      "full_path": "previews/rear.webp",
+      "full_sha256": "0ba64da5ee700f02e8c8ed20342c3cf131cdba52e47a8d23aab8ac106247a66d",
+      "full_bytes": 339086,
+      "thumbnail": "display/rear-640.webp",
+      "thumb_sha256": "685e6f067fd667aea4c213753c362929920282e4d330e368a42c04d0ac4c18c9",
+      "thumb_bytes": 7428,
+      "rgba_sha256": "7f82d1b1d535b1e384e4bd270997f403867b366bc52133daa23e381ead03e516"
+    },
+    "elevation": {
+      "png_path": "previews/elevation.png",
+      "png_sha256": "dc688df6216772a7da51bc826861298597a632922baae642aeb2532bddb9843f",
+      "png_bytes": 1655211,
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/2a85594819d421346ffd650630f8c3eab323dddf/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%81%AF%E5%90%88%E5%A4%A7%E5%AD%B8/buildings/erping-m1-shuiyun-dorm/appearance/previews/elevation.png",
+      "full_path": "previews/elevation.webp",
+      "full_sha256": "6aff48160120c7ad2e4f4eead321a3d2a7582c3ce5173b37103bdd6a608563e2",
+      "full_bytes": 414868,
+      "thumbnail": "display/elevation-640.webp",
+      "thumb_sha256": "da372a87c6a7199199b2a96d150654f0426d3181331185619495e354f70623f0",
+      "thumb_bytes": 12884,
+      "rgba_sha256": "26488063d78b3d2d58af1abef9b632f6dc95ccdf46d1fc3e7352bd483af9d3b0"
+    },
+    "top": {
+      "png_path": "previews/top.png",
+      "png_sha256": "aefe5179adad03d9696eb17e85b82cf21f40ce91c2a468ed0c1a761e21b53321",
+      "png_bytes": 1718311,
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/2a85594819d421346ffd650630f8c3eab323dddf/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%81%AF%E5%90%88%E5%A4%A7%E5%AD%B8/buildings/erping-m1-shuiyun-dorm/appearance/previews/top.png",
+      "full_path": "previews/top.webp",
+      "full_sha256": "9af2e4323f2fa0d95280e010f6f36c06959694ae635fbe4829cecf379267419f",
+      "full_bytes": 648760,
+      "thumbnail": "display/top-640.webp",
+      "thumb_sha256": "d53588828fdd7f3f30b1f0381ae8e44882edeb72aabd8e91d9d0aac4035be55c",
+      "thumb_bytes": 5554,
+      "rgba_sha256": "b048a0e28ba538fb48f93b6f3e3c014965c6b23462396e056d00532002e643f9"
+    }
+  }
+}

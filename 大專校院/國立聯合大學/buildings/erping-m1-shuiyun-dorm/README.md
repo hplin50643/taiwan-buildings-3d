@@ -5,7 +5,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面與來源支持區域<br>![正面](appearance/previews/front.png) | 未見外側背面中性<br>![背面](appearance/previews/rear.png) |  |
+| [![正面與來源支持區域](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面與來源支持區域 | [![背面（背牆與主屋頂保留中性色）](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面（背牆與主屋頂保留中性色） | [![正立面](appearance/display/elevation-640.webp)](appearance/previews/elevation.webp)<br>正立面 |
+| [![頂視](appearance/display/top-640.webp)](appearance/previews/top.webp)<br>頂視 |  |  |
 
 ## 6 材質外觀版（2026-10-21）
 
@@ -85,3 +86,5 @@ Python 3.12 及 Blender 4.x 測試環境。先在虛擬環境執行 `python -m p
 - [校史校園規劃與歷史使用執照表](https://nuuarchives.nuu.edu.tw/p/16-1097-27990.php?Lang=zh-tw)
 
 照片權利屬原權利人，本套件不附第三方照片，也不授予第三方照片的使用權。本模型與文件為依公開證據獨立製作的近似作品，不表示校方認證。
+
+點圖可開啟原尺寸無失真 WebP。
