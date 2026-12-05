@@ -9,7 +9,7 @@ for f,k in [('release.json','stl_sha256'),('qa-topology.json','sha256'),('qa-lay
 assert json.loads((A/'qa/scene-validation.json').read_text())['scene_sha256']==sha('scene.blend')
 records=json.loads((A/'qa/render-manifest.json').read_text())['files']
 proof=json.loads((A/'previews/render-proof.json').read_text())
-migrated=('top', 'elevation', 'rear', 'left_oblique')
+migrated=('top', 'elevation', 'rear', 'left_oblique', 'front')
 assert {r['path'] for r in records}=={f'previews/{name}.png' for name in ('front','rear','elevation','left_oblique','top')}
 assert len(records)==5
 expected_png=set()
@@ -27,7 +27,7 @@ for r in records:
     else:
         assert sha(r['path'])==r['sha256'] and (A/r['path']).stat().st_size==r['bytes']
         expected_png.add(Path(r['path']).name)
-assert json.loads((A/'qa/render-reopen-validation.json').read_text())['front_sha256']==sha('previews/front.png')
+assert json.loads((A/'qa/render-reopen-validation.json').read_text())['front_sha256']==proof['views']['front']['legacy_sha256']
 assert zipfile.ZipFile(A/'model.3mf').testzip() is None
 for name,h in json.loads((A/'qa/isolated-rebuild.json').read_text())['files_identical'].items():assert sha(name)==h
 assert not list(A.rglob('*.pyc'))

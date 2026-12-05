@@ -11,8 +11,8 @@
   },
   "views": {
     "front": {
-      "asset": "previews/front.png",
-      "asset_sha": "fc95476fccb34b1124bbc90ab655d7721270ba3ff33be7638d6db77de4fdb629",
+      "asset": "previews/front.webp",
+      "asset_sha": "3fb368498de6050bde9ad3ff806d9c95f9d702bcb54e93f7cfb3e377197d7ad6",
       "source_bytes": 1609682,
       "dimensions": [
         1200,
@@ -38,7 +38,11 @@
         ],
         "ortho_scale": 195,
         "all_vertices_in_frame": true
-      }
+      },
+      "asset_bytes": 427496,
+      "legacy": "previews/front.png",
+      "legacy_sha256": "fc95476fccb34b1124bbc90ab655d7721270ba3ff33be7638d6db77de4fdb629",
+      "legacy_commit": "4ccc512070432dbe631bcef3de3acd83e06facc3"
     },
     "rear": {
       "asset": "previews/rear.webp",
