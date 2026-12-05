@@ -4,7 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![實際STL正背面](previews/front-rear.png)<br>實際STL正背面 | ![實際STL頂視](previews/top.png)<br>實際STL頂視 | ![實際STL正立面](previews/front-elevation.png)<br>實際STL正立面 |
+| [![南側與前庭](display/front-640.webp)](previews/front.webp)<br>南側與前庭 | [![北側與平頂退階（不含 B 棟）](display/rear-640.webp)](previews/rear.webp)<br>北側與平頂退階（不含 B 棟） | [![頂視](display/top-640.webp)](previews/top.webp)<br>頂視 |
+| [![南側正立面](display/front-elevation-640.webp)](previews/front-elevation.webp)<br>南側正立面 |  |  |
 
 國立東華大學壽豐校區圖書館。依官方A1–6F平面及多角度實拍自建的參數化外觀近似，完整排除B棟資訊中心長條量體。沒有擷取現成3D mesh；全校及全國仍未完成。
 
@@ -15,7 +16,7 @@
 
 - [STL模型](model.stl)，[可編輯Blender場景](scene.blend)
 - [參數化重建腳本](build_model.py)，[相依版本](requirements.txt)
-- [實際STL正立面](previews/front-elevation.png)
+- [實際STL正立面](previews/front-elevation.webp)
 - [來源及各自支持範圍](sources.json)，[生成前逐立面觀察](facade-observations.md)
 - [模型資訊](model-info.json)
 
@@ -48,8 +49,9 @@ blender -b -t 2 -P render_preview.py
 python validate_model.py
 python check_contour_validity.py
 python check_thin_features.py
-python verify_package.py
 ```
+
+上方重建在暫存副本執行，產生的 PNG 是中間檔。對已發布模型安裝 Pillow 後執行 `sha256sum -c SHA256SUMS` 和 `python verify_package.py`；可加跑 `python verify_display.py --replay /path/to/temporary-model` 對照今日 WebP 與重繪像素。原 [包裝驗證報告](package-validation.json) 是留存的歷史檔，驗證程式不覆寫它。
 
 - [原STL／獨立重建／Blend驗證](validation.json)：原法向、繞序、正體積、水密、每邊兩面、vertex link單一環、單一連通表面、無分離內腔殼、尺寸150mm，獨立重建SHA與saved Blend幾何一致
 - [0.2mm逐層輪廓](contour-validity-check.json)：z起點0.071mm，節點degree2、逐環及合成Polygon valid，遇invalid直接assert非零退出
@@ -65,6 +67,8 @@ STL以毫米匯入，底座朝下。屋簷、凹入口、柱廊與高塔開放�
 
 未做實體試印、Cura或PrusaSlicer工具路徑，數位檢查不保證可印或免支撐。
 
-2026-10-13外觀覆核通過，本機全部QA通過；凍結供獨立幾何審核，尚未發布GitHub。公開資料只含來源URL，不重新散布第三方原照片或PDF。
+2026-10-13 外觀覆核與原交付的數位 QA 記錄保留。此頁顯示已發布的歷史外觀參考模型。公開資料只含來源URL，不重新散布第三方原照片或PDF。
 
 [返回壽豐校區](../../README.md) · [返回學校圖鑑](../../../README.md)
+
+[現行 WebP 及原始 PNG 的固定版本證明](display/preview-proof.json)。原正背合圖改成同表兩張可放大的視圖，原始標註改放在圖說，不再疊加在圖片裡。

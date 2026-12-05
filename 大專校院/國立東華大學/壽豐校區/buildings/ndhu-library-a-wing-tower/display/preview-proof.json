@@ -1,0 +1,153 @@
+{
+  "renderer": "Blender 4.3.2",
+  "archive_commit": "9184bedc9766d2d31eb635fd2c1c8401329fc697",
+  "model_sha256": {
+    "model.stl": "a2794e51e9534b7ca71e2ff21fdd8d54e59c6c2ef1664758dac84b25165b0c49",
+    "scene.blend": "630ecd860e4e2d46be33664967e83af781c76ec668fc1f77443690ddbdab2d63",
+    "render_preview.py": "beef0a791364d1508634f8ef42409cac0215568be24b898d0f9e0878d62ee7fb",
+    "validation.json": "5f9caed53982b8129e6501e08fbbd620b40c4b3c10ea66de6c42cf65b418e5d1",
+    "package-validation.json": "d60b539327ccd4c30c8a11e6b594cf9f7725eb935f4aca0cf648f9c98d0b4a81",
+    "contour-validity-check.json": "5710916a2b8ec6974f8b10f73a570d70780db7dbb07c2acb16595f421d00b9c8",
+    "thin-feature-check.json": "6ae10c18188a9de50a1a1741c57722820290d3cf1d84fe524515dbcd04a24a8b",
+    "thin_canonical_v3.py": "059f7378c74a1400dcf010365ebf35df3027fd853f1c960462a233dc68ce8915"
+  },
+  "views": {
+    "front": {
+      "source_path": "previews/front.png",
+      "source_bytes": 732629,
+      "source_sha256": "b4244e4ce47a0e7ef7d581c5a7a2374de0548e7b63194c1c890ecced7c7325f9",
+      "source_rgba_sha256": "693506c545cc6b39fd0ea813d3df5215ea85d96bfbc238468ece7326c52d11bf",
+      "source_size": [
+        900,
+        700
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/9184bedc9766d2d31eb635fd2c1c8401329fc697/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%9D%B1%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E5%A3%BD%E8%B1%90%E6%A0%A1%E5%8D%80/buildings/ndhu-library-a-wing-tower/previews/front.png",
+      "files": {
+        "previews/front.webp": {
+          "bytes": 216016,
+          "size": [
+            900,
+            700
+          ],
+          "sha256": "43ee04cef35efed2c7ec3b49b8231cee59593df856f9d2aa5d8da9c39857ec0e",
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "bytes": 26650,
+          "size": [
+            640,
+            498
+          ],
+          "sha256": "2a57fdcc7b43a6b8f46db14421f36d6780b73289b1d2b7cf4f54aad5eca5d4fd",
+          "lossless": false
+        }
+      }
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_bytes": 693698,
+      "source_sha256": "51e6468ca99d5f3736659457b8f469b82e5f0738ac2e7e619e3e8b4ffaef08fe",
+      "source_rgba_sha256": "29e39645ce9c42c1699cc3cf39d47377cc529a193accd1f989e9c50a19c5fa4f",
+      "source_size": [
+        900,
+        700
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/9184bedc9766d2d31eb635fd2c1c8401329fc697/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%9D%B1%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E5%A3%BD%E8%B1%90%E6%A0%A1%E5%8D%80/buildings/ndhu-library-a-wing-tower/previews/rear.png",
+      "files": {
+        "previews/rear.webp": {
+          "bytes": 176480,
+          "size": [
+            900,
+            700
+          ],
+          "sha256": "d862ee480a48a1c69ffe12239ea95a2d7b3cba4529ae52a5863c3f3a9cf39e76",
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "bytes": 20744,
+          "size": [
+            640,
+            498
+          ],
+          "sha256": "1022aaa5d8075a4d5e7f5b830402954788e435a3201bc8a7fef3aa1031a952b4",
+          "lossless": false
+        }
+      }
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_bytes": 626864,
+      "source_sha256": "6c8576a049d70a21aa958fd85b0bc95bbb934991da0e9f43a2cb8250ec5379ac",
+      "source_rgba_sha256": "590671931bd9383b4eccccc8bd4784708c380e2dea0367d72eca002a826e69f7",
+      "source_size": [
+        900,
+        700
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/9184bedc9766d2d31eb635fd2c1c8401329fc697/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%9D%B1%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E5%A3%BD%E8%B1%90%E6%A0%A1%E5%8D%80/buildings/ndhu-library-a-wing-tower/previews/top.png",
+      "files": {
+        "previews/top.webp": {
+          "bytes": 143452,
+          "size": [
+            900,
+            700
+          ],
+          "sha256": "a5658a345ef21a166289387ff4b0fba73ee57f7c837e55955809b4f5ccff7e31",
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "bytes": 6666,
+          "size": [
+            640,
+            498
+          ],
+          "sha256": "676bce0c416927341d3584b91ca9a46a302ef056c5e8f1eb6e50ce7e90aa6a77",
+          "lossless": false
+        }
+      }
+    },
+    "front-elevation": {
+      "source_path": "previews/front-elevation.png",
+      "source_bytes": 618676,
+      "source_sha256": "7c2b02f6aab7209d680a8825fdddf87664e2475cdc6f0119e5eff35a206f1044",
+      "source_rgba_sha256": "567420e60ccd1c1682124018c76098962c27c45f7e507bd7f704e181b05f4e11",
+      "source_size": [
+        900,
+        700
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/9184bedc9766d2d31eb635fd2c1c8401329fc697/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%9D%B1%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E5%A3%BD%E8%B1%90%E6%A0%A1%E5%8D%80/buildings/ndhu-library-a-wing-tower/previews/front-elevation.png",
+      "files": {
+        "previews/front-elevation.webp": {
+          "bytes": 127842,
+          "size": [
+            900,
+            700
+          ],
+          "sha256": "9c76f6472b9772ffd4a9d5055345474b42620919ea6c5a9a906ab89ea5bae41d",
+          "lossless": true
+        },
+        "display/front-elevation-640.webp": {
+          "bytes": 9454,
+          "size": [
+            640,
+            498
+          ],
+          "sha256": "1a1c3e4d156b5f25351cf3955f2dace773865b0ee175438888c32ac9819c81e3",
+          "lossless": false
+        }
+      }
+    },
+    "front-rear": {
+      "source_path": "previews/front-rear.png",
+      "source_bytes": 176550,
+      "source_sha256": "bfb68f16ba02a367b732b1756646075e249235342ea4d38e5139cab8dc51266b",
+      "source_rgba_sha256": "31f596567d62bf1b3e21153e54d94968816bf7827c1b394dae5c20f78dd34da1",
+      "source_size": [
+        900,
+        380
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/9184bedc9766d2d31eb635fd2c1c8401329fc697/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%9D%B1%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E5%A3%BD%E8%B1%90%E6%A0%A1%E5%8D%80/buildings/ndhu-library-a-wing-tower/previews/front-rear.png",
+      "files": {}
+    }
+  },
+  "archived_collage": "Two exact bicubic 450x350 render panels; heading strip not in WebP gallery."
+}
