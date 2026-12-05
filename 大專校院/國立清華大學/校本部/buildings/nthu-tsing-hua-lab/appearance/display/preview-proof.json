@@ -1,0 +1,68 @@
+{
+  "blender": "4.3.2",
+  "archive_commit": "e436da371a17dee0426f509cfa5be5a369c8f8aa",
+  "source_sha256": {
+    "model.stl": "08cf7b5915d3a6956266e7aee58791991abe907b00a7cbc5f9d7ea294448e225",
+    "appearance/nthulab-appearance.3mf": "74b584e2fb8f1a2465267827c02fc2a0a156cd4ce3eb408441f4b9b55c8e8e35",
+    "appearance/scene.blend": "34476d426f92325d84eee32904da0890c29f5ccc7226e9413d62cb70c85fb48f",
+    "appearance/palette.json": "fd270b94dfedb01c9d36d325b6d9d337a5f9a613752afef2471a931c7c5a660d",
+    "appearance/face-materials.json": "ccd715d2bd678b9a7814df8772c76cc5d6426ff24c04ce1261a31c8f8b4882da",
+    "appearance/source/render_continuous_walls.py": "213b4e3ba7eb0c8c96fac44b1899f01fb323f3a11d48fa87d532670123659a2e",
+    "appearance/qa-continuous-walls/render-manifest.json": "1b70d96c07ae224af140d56c15466bbd737c38f879fbb492aea7ea8f13693f02",
+    "appearance/rebuild-source.zip": "49090252f95d123bb2ab1367cbad35182a7fdca938a1cbda2e5f9a51965cb833"
+  },
+  "views": {
+    "front": {
+      "png_path": "previews/front.png",
+      "png_sha256": "95d6bd7593500b25698aa604b4c1f9a7e561694975a5496757eaa20aa137653f",
+      "png_bytes": 1839228,
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/e436da371a17dee0426f509cfa5be5a369c8f8aa/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-tsing-hua-lab/appearance/previews/front.png",
+      "full_path": "previews/front.webp",
+      "full_sha256": "3d27f5bbdac6e046ec4aef261c8ebde9dbdc2bc1485f7caea3cad95f563bc338",
+      "full_bytes": 614844,
+      "thumbnail": "display/front-640.webp",
+      "thumb_sha256": "bdb284087a1f909c8200176dcd89dd2cc95b95b7b8e5a12ca22e373dab4cae47",
+      "thumb_bytes": 28312,
+      "rgba_sha256": "69abc6197f699c9cd45cd52eaab7762b7a78ed2d46c8865753980e2ed5b27a8d"
+    },
+    "rear": {
+      "png_path": "previews/rear.png",
+      "png_sha256": "87b8bcf7ef348ceea9de3c2bc33648b3e81fe2089ef853d2bc4b64a27e2449d0",
+      "png_bytes": 1620374,
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/e436da371a17dee0426f509cfa5be5a369c8f8aa/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-tsing-hua-lab/appearance/previews/rear.png",
+      "full_path": "previews/rear.webp",
+      "full_sha256": "f5cafeaac7471cb0bab72b2f5ea9bdbc4ca92afe0ae3560729b387fb47dae3f8",
+      "full_bytes": 511656,
+      "thumbnail": "display/rear-640.webp",
+      "thumb_sha256": "c09ac4dbdfa20d954c8790dca55478cda58e0c9b3107937cb10f81881f971b63",
+      "thumb_bytes": 6760,
+      "rgba_sha256": "9bf8b3d1a832c8b5b2a274421ede4b371b44982d6ce5876238fae703792f80b1"
+    },
+    "elevation": {
+      "png_path": "previews/elevation.png",
+      "png_sha256": "883e42f38b111f6dcadd4c9822c344be1b963d1b23177737e4e39e76d4e48e36",
+      "png_bytes": 1777775,
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/e436da371a17dee0426f509cfa5be5a369c8f8aa/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-tsing-hua-lab/appearance/previews/elevation.png",
+      "full_path": "previews/elevation.webp",
+      "full_sha256": "a1a961f6604c98c1e4a21b58cc16931d4996db0cd80fa6cc997fa35793ff74fe",
+      "full_bytes": 622776,
+      "thumbnail": "display/elevation-640.webp",
+      "thumb_sha256": "5c8f6f309151d0a0dc397c46b842316dba70c34a651dbc3e035edf4784f224bd",
+      "thumb_bytes": 17392,
+      "rgba_sha256": "1a41ffdc9fa962b09f3b6c25f569edb02b96af5b7e9589064599e3eb7d3b9ea0"
+    },
+    "top": {
+      "png_path": "previews/top.png",
+      "png_sha256": "d59e037db4d7a49e5e0acb6c399db4c9fee5ac974b0d1baf3a4306e3da2df525",
+      "png_bytes": 1664278,
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/e436da371a17dee0426f509cfa5be5a369c8f8aa/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-tsing-hua-lab/appearance/previews/top.png",
+      "full_path": "previews/top.webp",
+      "full_sha256": "644c75574a1bcffc1037495ac3af776038397706a495d2debeb99c1aebe638d3",
+      "full_bytes": 583230,
+      "thumbnail": "display/top-640.webp",
+      "thumb_sha256": "e051a7c022e9a00ce94908c0ac9d96571e9979543d972baacf977fa01dfb139f",
+      "thumb_bytes": 3988,
+      "rgba_sha256": "07b80af32a5f5f3365f8a403cd0101d44b6387906cbfda212f7ce36e50dd2c6f"
+    }
+  }
+}

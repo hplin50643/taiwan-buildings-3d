@@ -12,8 +12,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>![正面](previews/front.png) | 背面保持中性<br>![背面](previews/rear.png) | ![正立面](previews/elevation.png) |
-| ![頂視](previews/top.png) |  |  |
+| [![正面](display/front-640.webp)](previews/front.webp)<br>正面 | [![背面（下層側背 4 面同材質延伸為推估）](display/rear-640.webp)](previews/rear.webp)<br>背面（下層側背 4 面同材質延伸為推估） | [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |
+| [![頂視](display/top-640.webp)](previews/top.webp)<br>頂視 |  |  |
 
 [表面色 3MF](nthulab-appearance.3mf) · [可編輯 Blender](scene.blend) · [材質色表](palette.json) · [逐面指派與依據](face-materials.json) · [原 STL](../model.stl)
 
@@ -28,7 +28,7 @@
 
 [原幾何與歷史來源限制](../README.md)
 
-## 重建與核驗
+## 基底版本歷史重建（非現行配色）
 
 安裝 [依賴](source/requirements.txt)，Blender 使用 4.3.2。由本資料夾上層提供原 model.stl：
 
@@ -48,3 +48,5 @@
 尺寸仍為 150 × 118 × 114 mm；原 STL、建模程式、場景及歷史 QA 保留。原層檢與薄特徵檢查本次未重跑，不能由材質 QA 代替。
 
 3MF 是同一網格的表面色，不是各材質各自封閉的分色實體、切片專案、噴頭映射或 G-code。切片 GUI、多材料路徑與實體列印未測；柱頭、屋簷、窗框及薄邊仍須評估材料、支撐及拆除風險，沒有保證可印或免支撐。
+
+展示圖取自現行側背補色模型；點圖可開啟原尺寸無失真 WebP。如需重新校驗，先以現行 Blender 腳本在暫存工作副本生成 PNG，再執行 `appearance/source/verify_display.py`（從模型目錄），比對 WebP 的解碼像素。[預覽與歷史校驗紀錄](display/preview-proof.json)。
