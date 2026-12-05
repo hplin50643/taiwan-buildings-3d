@@ -4,8 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>![正面](previews/front.png) | 背面保持中性<br>![背面](previews/rear.png) | ![正立面](previews/elevation.png) |
-| ![頂視](previews/top.png) |  |  |
+| [![正面與來源支持區域](display/front-640.webp)](previews/front.webp)<br>正面與來源支持區域 | [![背面（塔頂箱背側局部補色）](display/rear-640.webp)](previews/rear.webp)<br>背面（塔頂箱背側局部補色） | [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |
+| [![頂視](display/top-640.webp)](previews/top.webp)<br>頂視 |  |  |
 
 [表面色 3MF](nuut2-appearance.3mf) · [可編輯 Blender](scene.blend) · [材質色表](palette.json) · [逐面指派與依據](face-materials.json) · [原 STL](../model.stl)
 
@@ -21,9 +21,13 @@
 
 [原幾何與來源限制](../README.md) · [來源覆核](qa/source-review.json)
 
+### 塔頂箱背側補色（僅既有四個三角面）
+
+[官方背側空拍](https://secretary.nuu.edu.tw/var/file/3/1003/gallery/20/1120/gallery_1120_76910_97549.jpg)顯示塔頂箱的兩個垂直面為橘棕色。現版沿用原色表，只補這兩面、共四個三角面；保留塔頂面、低棟背坡、其他未確認的外牆與灰百葉不變。另一張照片顯示紅瓦窄檐和暗色平屋面，既有幾何沒有對應分區，故不把整片背坡上色。色彩未經色卡校正，不新增招牌、屋頂開口或設備。[來源與逐面紀錄](qa/headroom-evidence.json)。
+
 ## 重建與核驗
 
-安裝 [依賴](source/requirements.txt)，Blender 使用 4.3.2。由本資料夾上層提供原 model.stl：
+安裝 [依賴](source/requirements.txt)，Blender 使用 4.3.2。在暫存複本中由本資料夾上層提供原 model.stl，避免輸出 PNG 覆寫現行展示：
 
 1. `python appearance/source/build_appearance.py`
 2. `python appearance/source/verify_exchange.py`
@@ -38,6 +42,8 @@
 
 ## 製造限制照舊
 
-尺寸仍為 150 × 100 × 96.8 mm；原 STL、建模程式、場景及歷史 QA 保留。原層檢與薄特徵檢查本次未重跑，不能由材質 QA 代替。
+尺寸仍為 150 × 100 × 96.8 mm；原 STL、基礎建模程式及歷史 QA 保留。現行 3MF、Blender 場景與預覽已同步更新。原層檢與薄特徵檢查本次未重跑，不能由材質 QA 代替。
 
 3MF 是同一網格的表面色，不是六個封閉分色實體、切片專案、噴頭映射或 G-code。切片 GUI、多材料路徑與實體列印未測；柱頭、屋簷、窗框及薄邊仍須評估材料、支撐及拆除風險，沒有保證可印或免支撐。
+
+展示縮圖及可點開的原尺寸檔案均為 WebP。四張 1200 × 1200 大圖為無失真編碼，解碼像素與新版模型獨立重繪的暫存 PNG 完全一致，不和舊版圖混用。[歷史 PNG 與校驗紀錄](display/preview-proof.json)。安裝 Pillow 後執行 `python appearance/source/verify_display.py`；若要一併核對獨立重繪，可附上暫存的 `appearance/previews` 目錄。

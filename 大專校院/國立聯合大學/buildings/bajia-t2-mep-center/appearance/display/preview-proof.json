@@ -1,0 +1,77 @@
+{
+  "blender": "4.3.2",
+  "archive_commit": "3eb3be11d83b6f7dafecf428cef130239a4065a2",
+  "generated_preview_png_is_not_archived_original": true,
+  "source_sha256": {
+    "model.stl": "9870a401cc781327f5e634a8230f60d076a10c60d5eabd8d079987c1bf145d9f",
+    "appearance/nuut2-appearance.3mf": "c0178aeefc2a7944d94fc4a4625e8f91cea9673c27883d06c9e598fa8fa54eb6",
+    "appearance/scene.blend": "3fbf1ae04bd3de9155cbe7ecea9ec0c028a18407313b1fda778869fbfc16a958",
+    "appearance/palette.json": "1f251162e11483352b469fbaf345ba70cfca06a63a8d2c7a477e05b2acc94e17",
+    "appearance/face-materials.json": "1cfb80ba3f37e5838978e8fdb795995f67aa8d823172b1ac80b8b4367cf01782",
+    "appearance/source/render_appearance.py": "a6ff96707819834690b7ed3cb11384c051789247040774c107a5196a0be751fa",
+    "appearance/qa/render-manifest.json": "6ae78b95403068f413458acc87bb59feec768056bea78adf472d2e81bc2b7b66",
+    "appearance/rebuild-source.zip": "a5a5df8f40950ff189c0a610dab65626b556c3fc5bca3532e38c7f040a74f6de"
+  },
+  "views": {
+    "front": {
+      "png_path": "previews/front.png",
+      "png_sha256": "d5b144c07b0e7302d6407c1169d58b7a0545f6e771cab0c22c3be231c3cfafad",
+      "png_bytes": 1648302,
+      "archived_png_sha256": "68627ec1a20398ad1d3ddee8849bc8c69da3fd2c1815a6d6c945eb0670ce9c61",
+      "archived_png_bytes": 1647850,
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/3eb3be11d83b6f7dafecf428cef130239a4065a2/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%81%AF%E5%90%88%E5%A4%A7%E5%AD%B8/buildings/bajia-t2-mep-center/appearance/previews/front.png",
+      "full_path": "previews/front.webp",
+      "full_sha256": "1aa92f2a3365c9041e3d3237224ccde02d7337ca605d88d6ad3cd71bfc6e3c81",
+      "full_bytes": 428826,
+      "thumbnail": "display/front-640.webp",
+      "thumb_sha256": "5e3611850a5144ffedf3dac17e0deea7c387582d69b8df6b5cd88b735030b8d8",
+      "thumb_bytes": 10910,
+      "rgba_sha256": "04619a1cc7bb8e4dd6b34742c8120341c0f8ce739c7e0eb1a1017ee53e4e0ee6"
+    },
+    "rear": {
+      "png_path": "previews/rear.png",
+      "png_sha256": "7c4cdd936178afd85fea149cf9dbda3ed44c4ad201140055b1b3fff20754e942",
+      "png_bytes": 1620475,
+      "archived_png_sha256": "c16dc05f670cce48b4382ee673adfbe4a21b98286eb542cb4444d1a1b74f0209",
+      "archived_png_bytes": 1614979,
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/3eb3be11d83b6f7dafecf428cef130239a4065a2/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%81%AF%E5%90%88%E5%A4%A7%E5%AD%B8/buildings/bajia-t2-mep-center/appearance/previews/rear.png",
+      "full_path": "previews/rear.webp",
+      "full_sha256": "496b261b8f43906ccf725b217616aae0dc34a8de0303d2e85d3a549bc59335a1",
+      "full_bytes": 424160,
+      "thumbnail": "display/rear-640.webp",
+      "thumb_sha256": "932af86f4a399acb7267ae9d389daa8d6fbfa4b747623449bce6ed8b5b605ff1",
+      "thumb_bytes": 8986,
+      "rgba_sha256": "4d1270877984421f98bf4f08d81ebfdfe20ebb241020ab73adcbe52f1154da31"
+    },
+    "elevation": {
+      "png_path": "previews/elevation.png",
+      "png_sha256": "10174db99bff209b224df7fa495b3e8b43d3529e45ab64c029cb91af51489343",
+      "png_bytes": 1605623,
+      "archived_png_sha256": "cffe2a08e62552ef9a1b38a2921f53f1a61aec35d8004234bab801e32903490f",
+      "archived_png_bytes": 1605553,
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/3eb3be11d83b6f7dafecf428cef130239a4065a2/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%81%AF%E5%90%88%E5%A4%A7%E5%AD%B8/buildings/bajia-t2-mep-center/appearance/previews/elevation.png",
+      "full_path": "previews/elevation.webp",
+      "full_sha256": "73d63129c8aad8385d8aadf80cbff47afa303a5de209e38f396ff198287aa626",
+      "full_bytes": 379294,
+      "thumbnail": "display/elevation-640.webp",
+      "thumb_sha256": "bd47f2e84f32cbdc26f54b212592664712b80b4cfc2b021fb376ddcd7c1ece49",
+      "thumb_bytes": 4452,
+      "rgba_sha256": "d7b877d85448caffe28549f5c0541d88a6f73f2a2f3e54fb9e6ad16f84794584"
+    },
+    "top": {
+      "png_path": "previews/top.png",
+      "png_sha256": "69953ef3cbda793a863bbcd7b4b6888d47803a08f9af9adf155cd0c61be5c8bc",
+      "png_bytes": 1680640,
+      "archived_png_sha256": "6ab22729f1447ccb353862dbb688f189645e76499a2b4068631d17f139386681",
+      "archived_png_bytes": 1676762,
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/3eb3be11d83b6f7dafecf428cef130239a4065a2/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%81%AF%E5%90%88%E5%A4%A7%E5%AD%B8/buildings/bajia-t2-mep-center/appearance/previews/top.png",
+      "full_path": "previews/top.webp",
+      "full_sha256": "1681b712ab3933a84c8f432dbfc355e752fd099cf85408edaf28a42ca8af4e67",
+      "full_bytes": 608472,
+      "thumbnail": "display/top-640.webp",
+      "thumb_sha256": "dedb523c3c7b5524031ccab68277dc0e7096ede3d10eb61550058e77b151c8fc",
+      "thumb_bytes": 4672,
+      "rgba_sha256": "1e615758183991139c66d8fa7ddd1d982acd5ce1e4c2b54bcf358badb34d625a"
+    }
+  }
+}

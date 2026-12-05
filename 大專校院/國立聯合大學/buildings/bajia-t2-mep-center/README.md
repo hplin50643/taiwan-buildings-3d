@@ -5,14 +5,15 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面與來源支持區域<br>![正面](appearance/previews/front.png) | 未見外側背面中性<br>![背面](appearance/previews/rear.png) |  |
+| [![正面與來源支持區域](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面與來源支持區域 | [![背面（塔頂箱背側局部補色）](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面（塔頂箱背側局部補色） | [![正立面](appearance/display/elevation-640.webp)](appearance/previews/elevation.webp)<br>正立面 |
+| [![頂視](appearance/display/top-640.webp)](appearance/previews/top.webp)<br>頂視 |  |  |
 
-## 6 材質外觀版（2026-10-21）
+## 六材質外觀｜2026-12-05 局部更新
 
 
 [來源界線與四視角](appearance/README.md) · [表面色 3MF](appearance/nuut2-appearance.3mf) · [可編輯場景](appearance/scene.blend)
 
-依官方照片限定低棟前坡瓦紅、塔樓紫灰牆與奶油橫帶、灰百葉及橘色上部；未分面的低棟牆與未知背面維持中性，不把四個簡化凹口都當玻璃。 原 STL 與歷史 QA 不變；這是外觀改善，不是新增幾何。原單色正面（歷史檔案留存，不作本頁預覽）／原單色背面（歷史檔案留存，不作本頁預覽）
+依官方照片限定低棟前坡瓦紅、塔樓紫灰牆與奶油橫帶、灰百葉及橘色上部；新增塔頂箱背側兩個垂直面沿用橘棕色；低棟牆、未確認外牆與屋面維持中性，不把四個簡化凹口都當玻璃。 原 STL 與歷史 QA 不變；這是外觀改善，不是新增幾何。原單色正面（歷史檔案留存，不作本頁預覽）／原單色背面（歷史檔案留存，不作本頁預覽）
 
 
 依官方外觀照片製作的近似列印模型。最長邊獨立設定150 mm，並非全校統一縮尺或實測模型。正面朝-Y。只建外觀，不建內部配置。
@@ -44,3 +45,5 @@
 
 ## 實際模型尺寸
 150.0 × 100.0 × 96.8 mm（X × Y × Z，含底座）。
+
+點圖可開啟原尺寸無失真 WebP。

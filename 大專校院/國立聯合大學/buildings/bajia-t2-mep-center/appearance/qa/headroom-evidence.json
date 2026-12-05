@@ -1,0 +1,36 @@
+{
+  "reviewed_at": "2026-12-05",
+  "album_url": "https://secretary.nuu.edu.tw/p/132-1003-1120.php?Lang=zh-tw",
+  "images": [
+    {
+      "url": "https://secretary.nuu.edu.tw/var/file/3/1003/gallery/20/1120/gallery_1120_6045181_97548.jpg",
+      "sha256": "64fa06d48f3368ac4f9b24b61cec8d930a98d22d2e9877c9e800a86986bc026c",
+      "date_time_original": "2025:03:10 15:48:57",
+      "observation": "另一角空拍用同棟餐廳與坡地定位；機電低棟僅見一條窄紅瓦坡鈑，與大片暗色平屋面分開。不能把模型整片背坡染成紅瓦，不作改動。"
+    },
+    {
+      "url": "https://secretary.nuu.edu.tw/var/file/3/1003/gallery/20/1120/gallery_1120_76910_97549.jpg",
+      "sha256": "b0d78cac00c22e4845a47abfa8b99112674b030a4c8704a08d0c1417ce0d91ff",
+      "date_time_original": "2025:03:10 15:49:13",
+      "observation": "空拍以湖邊道路、相鄰餐廳與塔樓定位；可辨上方橘棕色頂箱的背面／側面兩塊垂直面。照片上的標誌、設備與頂部開口不新增。"
+    },
+    {
+      "url": "https://secretary.nuu.edu.tw/var/file/3/1003/gallery/20/1120/gallery_1120_9652008_97550.jpg",
+      "sha256": "fed30386a07572a82e559460da60c324054e9718dd036822c0d0d58db4f04215",
+      "date_time_original": "2025:03:10 15:44:19",
+      "observation": "街景正面原驗證照片；保留現有前／右配色。"
+    }
+  ],
+  "observations": "僅沿既有色表延用橘棕色近似，沒有色卡或近期實地比對。",
+  "limits": "未補灰百葉、塔樓外牆、頂面與屋頂背坡；照片所見平屋面及窄紅瓦緣無法對應模型整張背坡。未試印，不含來源影像。",
+  "model_face_indices_zero_based": [
+    321,
+    323,
+    324,
+    327
+  ],
+  "material_from": 0,
+  "material_to": 5,
+  "source_stl_sha256": "9870a401cc781327f5e634a8230f60d076a10c60d5eabd8d079987c1bf145d9f",
+  "base_commit": "3eb3be11d83b6f7dafecf428cef130239a4065a2"
+}

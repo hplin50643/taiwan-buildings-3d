@@ -1,24 +1,26 @@
 {
-  "method": "Initial independent extraction and four-command rebuild; subsequent metadata-only correction validated by normalized renderer AST equivalence, actual Blender scene save/reopen, semantic content equality and material-edit roundtrip. Rendering was not rerun for this metadata-only revision.",
+  "method": "Independent rebuild from the published-source ZIP",
+  "old_frozen_QA_commit": "3eb3be11d83b6f7dafecf428cef130239a4065a2",
+  "original_STL_sha256": "9870a401cc781327f5e634a8230f60d076a10c60d5eabd8d079987c1bf145d9f",
+  "unchanged_geometry_and_palette": true,
+  "only_face_material_indices_changed": [
+    321,
+    323,
+    324,
+    327
+  ],
   "exact_sha256_matches": {
-    "palette.json": true,
-    "face-materials.json": true,
-    "nuut2-appearance.3mf": true,
-    "previews/front.png": true,
-    "previews/rear.png": true,
-    "previews/elevation.png": true,
-    "previews/top.png": true
+    "palette.json": "1f251162e11483352b469fbaf345ba70cfca06a63a8d2c7a477e05b2acc94e17",
+    "face-materials.json": "1cfb80ba3f37e5838978e8fdb795995f67aa8d823172b1ac80b8b4367cf01782",
+    "nuut2-appearance.3mf": "c0178aeefc2a7944d94fc4a4625e8f91cea9673c27883d06c9e598fa8fa54eb6",
+    "qa/exchange-validation.json": "51fd9150cd37352534acdef1d2350305540102565aadb81315b2200eb91cfd62",
+    "qa/render-manifest.json": "6ae78b95403068f413458acc87bb59feec768056bea78adf472d2e81bc2b7b66",
+    "previews/front.png": "d5b144c07b0e7302d6407c1169d58b7a0545f6e771cab0c22c3be231c3cfafad",
+    "previews/rear.png": "7c4cdd936178afd85fea149cf9dbda3ed44c4ad201140055b1b3fff20754e942",
+    "previews/elevation.png": "10174db99bff209b224df7fa495b3e8b43d3529e45ab64c029cb91af51489343",
+    "previews/top.png": "69953ef3cbda793a863bbcd7b4b6888d47803a08f9af9adf155cd0c61be5c8bc"
   },
-  "independent_exchange_and_scene_validation_passed": true,
   "scene_semantic_checks_match": true,
   "blend_binary_determinism_claimed": false,
-  "all_four_previews_visually_reviewed": true,
-  "metadata_only_revision": {
-    "renderer_AST_equivalent_except_limitation_constant": true,
-    "all_original_geometry_color_and_preview_bytes_unchanged": true,
-    "scene_mesh_materials_camera_lights_world_render_settings_equal": true,
-    "scene_property_save_reopen_verified": true,
-    "existing_material_edit_save_reopen_validation_rerun": true,
-    "rendering_rerun_for_metadata_revision": false
-  }
+  "physical_print_tested": false
 }
