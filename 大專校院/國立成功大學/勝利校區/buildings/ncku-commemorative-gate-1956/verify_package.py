@@ -9,27 +9,28 @@ for f,k in [('release.json','stl_sha256'),('qa-topology.json','sha256'),('qa-lay
 assert json.loads((A/'qa/scene-validation.json').read_text())['scene_sha256']==sha('scene.blend')
 records=json.loads((A/'qa/render-manifest.json').read_text())['files']
 proof=json.loads((A/'previews/render-proof.json').read_text())
-top=proof['views']['top']
-original_top='previews/top.png'
-current_top='previews/top.webp'
-assert top['asset']==current_top and top['legacy']==original_top
+migrated=('top', 'elevation')
 assert {r['path'] for r in records}=={f'previews/{name}.png' for name in ('front','rear','elevation','left_oblique','top')}
 assert len(records)==5
+expected_png=set()
 for r in records:
-    if r['path']==original_top:
-        assert top['old_qa']==r
-        assert top['legacy_sha256']==r['sha256'] and top['source_bytes']==r['bytes']
-        assert sha(current_top)==top['asset_sha'] and (A/current_top).stat().st_size==top['asset_bytes']
-        with Image.open(A/current_top) as im:
-            assert im.format=='WEBP' and list(im.size)==top['dimensions']
-            assert hashlib.sha256(im.convert('RGBA').tobytes()).hexdigest()==top['rgba_sha256']
+    name=Path(r['path']).stem
+    if name in migrated:
+        current=f'previews/{name}.webp'
+        view=proof['views'][name]
+        assert view['asset']==current and view['legacy']==r['path'] and view['old_qa']==r
+        assert view['legacy_sha256']==r['sha256'] and view['source_bytes']==r['bytes']
+        assert sha(current)==view['asset_sha'] and (A/current).stat().st_size==view['asset_bytes']
+        with Image.open(A/current) as im:
+            assert im.format=='WEBP' and list(im.size)==view['dimensions']
+            assert hashlib.sha256(im.convert('RGBA').tobytes()).hexdigest()==view['rgba_sha256']
     else:
-        assert sha(r['path'])==r['sha256']
-expected_png={Path(r['path']).name for r in records if r['path']!=original_top}
+        assert sha(r['path'])==r['sha256'] and (A/r['path']).stat().st_size==r['bytes']
+        expected_png.add(Path(r['path']).name)
 assert json.loads((A/'qa/render-reopen-validation.json').read_text())['front_sha256']==sha('previews/front.png')
 assert zipfile.ZipFile(A/'model.3mf').testzip() is None
 for name,h in json.loads((A/'qa/isolated-rebuild.json').read_text())['files_identical'].items():assert sha(name)==h
 assert not list(A.rglob('*.pyc'))
 assert {p.name for p in (A/'previews').glob('*.png')}==expected_png
 assert not list(A.rglob('*.jpg')) and not list(A.rglob('*.jpeg'))
-print('QA verified: four original PNGs, lossless WebP top, and no reference JPEGs.')
+print('QA verified: original render records, preview files, and lossless WebP RGBA.')
