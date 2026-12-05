@@ -41,8 +41,8 @@
       }
     },
     "rear": {
-      "asset": "previews/rear.png",
-      "asset_sha": "753c92b09a8c91b06ab07fefdfad2c9ebf3b31cadc57c9b8eb8a1f2ac8ce0b29",
+      "asset": "previews/rear.webp",
+      "asset_sha": "7bc1c27c059316d205413c00833cafd66f20525ebe8a4fb718809270121df5c1",
       "source_bytes": 1608669,
       "dimensions": [
         1200,
@@ -68,7 +68,11 @@
         ],
         "ortho_scale": 195,
         "all_vertices_in_frame": true
-      }
+      },
+      "asset_bytes": 445730,
+      "legacy": "previews/rear.png",
+      "legacy_sha256": "753c92b09a8c91b06ab07fefdfad2c9ebf3b31cadc57c9b8eb8a1f2ac8ce0b29",
+      "legacy_commit": "b31873b9a6da492a83dfcb04848b45871211c77c"
     },
     "elevation": {
       "asset": "previews/elevation.webp",
@@ -139,8 +143,8 @@
       "legacy_commit": "b285110f112958c3af4c2c4cec065108514c7564"
     },
     "left_oblique": {
-      "asset": "previews/left_oblique.png",
-      "asset_sha": "e033aad480215690c1bfebf5cd8d52d509ab6b0c4b5ce4fd99ea0964b0230b94",
+      "asset": "previews/left_oblique.webp",
+      "asset_sha": "0b7dffc9cbbbc7d3c4808c20c0a7fd57260866a41bb2a61a18011a733f5b3cb1",
       "source_bytes": 1596998,
       "dimensions": [
         1200,
@@ -166,7 +170,11 @@
         ],
         "ortho_scale": 195,
         "all_vertices_in_frame": true
-      }
+      },
+      "asset_bytes": 461124,
+      "legacy": "previews/left_oblique.png",
+      "legacy_sha256": "e033aad480215690c1bfebf5cd8d52d509ab6b0c4b5ce4fd99ea0964b0230b94",
+      "legacy_commit": "b31873b9a6da492a83dfcb04848b45871211c77c"
     }
   }
 }
