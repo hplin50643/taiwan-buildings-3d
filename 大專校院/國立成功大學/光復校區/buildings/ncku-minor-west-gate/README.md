@@ -4,8 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面斜視](display/front-640.webp)](previews/front.png)<br>正面斜視 | [![背面斜視](display/rear-640.webp)](previews/rear.png)<br>背面斜視 | [![正立面](display/elevation-640.webp)](previews/elevation.png)<br>正立面 |
-| [![頂視](display/top-640.webp)](previews/top.png)<br>頂視 | [![左側斜視](display/left_oblique-640.webp)](previews/left_oblique.png)<br>左側斜視 |  |
+| [![正面斜視](display/front-640.webp)](previews/front.webp)<br>正面斜視 | [![背面斜視](display/rear-640.webp)](previews/rear.png)<br>背面斜視 | [![正立面](display/elevation-640.webp)](previews/elevation.png)<br>正立面 |
+| [![頂視](display/top-640.webp)](previews/top.webp)<br>頂視 | [![左側斜視](display/left_oblique-640.webp)](previews/left_oblique.png)<br>左側斜視 |  |
 
 遷建後完整門樓的**照片比例近似外觀模型**：拱形通道基座、上層中央門樓、單簷歇山主屋頂、兩側後退單坡附屋與前平台。非實測、非現況調查、非古蹟修復模型。
 
@@ -23,3 +23,5 @@ Python套件見 requirements.txt；執行 `python build_model.py`、`python qa_m
 尺寸約108 ×63.5 ×108.2 mm，是展示模型正規化大小。網格封閉不等於可無支撐列印；拱洞、簷口、托架及附屋底托有懸垂。薄端測試保留失敗，需切片、支撐、方向與材料評估。**尚未實際列印，不承諾0.8mm全面通過或免支撐。**
 
 [展示圖與重繪校驗](display/README.md)。點選縮圖可查看已核對的原尺寸影像。
+
+正面斜視與頂視的原尺寸圖改用無失真 WebP；其餘三張原尺寸圖仍為 PNG。
