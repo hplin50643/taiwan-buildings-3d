@@ -71,8 +71,8 @@
       }
     },
     "elevation": {
-      "asset": "previews/elevation.png",
-      "asset_sha": "1c8f577227d7c4b62e844bdc7aec30da99b46d40327e71a7c58acfdce13eebb8",
+      "asset": "previews/elevation.webp",
+      "asset_sha": "7b771be870ffba16c98425d8cdf94384b356ab78add0e0a7eccd5f219df3b22b",
       "source_bytes": 1534564,
       "dimensions": [
         1200,
@@ -98,7 +98,11 @@
         ],
         "ortho_scale": 195,
         "all_vertices_in_frame": true
-      }
+      },
+      "asset_bytes": 438664,
+      "legacy": "previews/elevation.png",
+      "legacy_sha256": "1c8f577227d7c4b62e844bdc7aec30da99b46d40327e71a7c58acfdce13eebb8",
+      "legacy_commit": "8b50d027760f7759ec26c9a8e7cf391298db314e"
     },
     "top": {
       "asset": "previews/top.webp",
