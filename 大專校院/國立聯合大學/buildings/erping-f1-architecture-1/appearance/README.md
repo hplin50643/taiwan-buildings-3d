@@ -4,8 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>![正面](previews/front.png) | 背面保持中性<br>![背面](previews/rear.png) | ![正立面](previews/elevation.png) |
-| ![頂視](previews/top.png) |  |  |
+| [![正面與來源支持區域](display/front-640.webp)](previews/front.webp)<br>正面與來源支持區域 | [![背面（未確認外牆保持中性）](display/rear-640.webp)](previews/rear.webp)<br>背面（未確認外牆保持中性） | [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |
+| [![頂視](display/top-640.webp)](previews/top.webp)<br>頂視 |  |  |
 
 ## 本次中央入口雨庇兩端淡灰延伸（推估）
 
@@ -15,7 +15,7 @@
 
 本輪親看官方正面和斜面兩張照片，入口小雨庇前帶與側上緣灰白，頂部深暗／風化。**真雨庇是內凹頂盤與邊牆，原模型卻是 2 mm 實板**；兩端僅沿該原簡化量體作同構件色推估，不稱還原真實雨庇結構，不把頂部髒污延到側面，亦不烘入陰影。原中央入口斜坡被簡化為階梯的限制保留，不修復幾何。照片 EXIF 指向 2025-02-28，日期時區未獨立核實，非 2026 現況；未實體試印。原公開來源限度及七色代理意義保留，照片只私人研究，不入公開包。
 
-新版 QA 在 `qa-continuous-walls/`，歷史 QA 留存，更新 `PUBLIC-MODEL-SHA256SUMS`。重建 `python appearance/source/build_continuous_walls.py`（沿用 `build_current.py` 保護既有前帶）；交換驗證 `python appearance/source/verify_continuous_exchange.py`；渲染 `blender -b --python appearance/source/render_continuous_walls.py`；場景驗證 `blender -b --python appearance/source/verify_continuous_scene.py`。ZIP 含原 STL、原建模程式與必要歷史分類器，不含照片。
+新版 QA 在 `qa-continuous-walls/`，歷史 QA 留存，更新 `PUBLIC-MODEL-SHA256SUMS`。重建 `python appearance/source/build_continuous_walls.py`（沿用 `build_current.py` 保護既有前帶）；交換驗證 `python appearance/source/verify_continuous_exchange.py`；渲染 `blender -b --python appearance/source/render_continuous_walls.py`；場景驗證 `blender -b --python appearance/source/verify_continuous_scene.py`。請在暫存副本執行以上重建／渲染命令，不要覆蓋現行校驗。ZIP 含原 STL、原建模程式與必要歷史分類器，不含照片。
 
 ## 前版說明與保留限制
 
@@ -35,7 +35,7 @@
 
 ## 重建與核驗
 
-安裝 [依賴](source/requirements.txt)，Blender 使用 4.3.2。由本資料夾上層提供原 model.stl：
+安裝 [依賴](source/requirements.txt)，Blender 使用 4.3.2。請在暫存複製的模型資料夾中重建，由本資料夾上層提供原 model.stl：
 
 1. `python appearance/source/build_appearance.py`
 2. `python appearance/source/verify_exchange.py`
@@ -73,3 +73,5 @@ Source1 canopy front primary; source0 front context. Side and top surfaces exclu
 本節提及原ZIP/QA/校驗數目屬歷史記錄，不是現版ZIP清單。現版ZIP僅含原STL、必要舊建置與渲染程式、三支現版包裝／驗證程式、requirements-current.txt與本README及授權說明（如原有）。完整來源研究、照片、私人審核與廣泛校驗清單不公開。PUBLIC-MODEL-SHA256SUMS僅核當前交付產品；原QA不替代當前驗證。
 
 現版命令：`python -B appearance/source/build_current.py`、`python -B appearance/source/verify_current.py`、`blender -b -t 4 --python-exit-code 1 --python appearance/source/render_current.py`。依requirements-current.txt安裝必要依賴。直接執行舊builder會重建歷史配色。包裝程式僅執行固定本地舊程式，新增材質時只替換新材質粗糙度運算；寫模型、材質、場景、原視角PNG與當前本地QA。歷史報告先保存再還原；原不存在時只刪該次產生的舊名報告。不進行網路或憑證操作。
+
+展示縮圖及可點開的原尺寸檔案均為 WebP。四張 1200 × 1200 大圖為無失真編碼，解碼像素與已核驗原 PNG 完全一致。[歷史 PNG 與校驗紀錄](display/preview-proof.json)。安裝 Pillow 後執行 `python appearance/source/verify_display.py`；若要一併核對獨立重繪，可附上暫存的 `appearance/previews` 目錄。

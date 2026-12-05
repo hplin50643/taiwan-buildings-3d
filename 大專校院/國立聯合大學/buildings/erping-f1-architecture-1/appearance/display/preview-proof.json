@@ -1,0 +1,68 @@
+{
+  "blender": "4.3.2",
+  "archive_commit": "8b450cd4c674bdb5b23bc0d3e915b986400aa80b",
+  "source_sha256": {
+    "model.stl": "91bb0d8dc10370e1c174090be4187774a2249aa3f53aa5213c5b7b81e49204c9",
+    "appearance/nuuf1-appearance.3mf": "0db9f655c44856fa096d784b5ec0d180f0920b9858646116807000f8dc3369c3",
+    "appearance/scene.blend": "99d0d000ffe01200656cf14319f5284d54fd00bf757f8e167b0e7ef1bce4b7b1",
+    "appearance/palette.json": "1ae10267e3111f7f712f181dead0de4330ec0939909fe4ec2d260c0158965fb6",
+    "appearance/face-materials.json": "2703518015c04b74b0ead4e88b978ad3789bdab6b2757fdc61c1ec59d6d5ee3b",
+    "appearance/source/render_continuous_walls.py": "ac6b16d32dedcef4f47b9f95d2191f02e542d51ac8e96ebc476a8942f358a2fc",
+    "appearance/qa-continuous-walls/render-manifest.json": "173943d382dcc99cd58f3f3033ff3eaf1f10b98203bc2e8c23258eaa7e766e20",
+    "appearance/rebuild-source.zip": "ade58643ffb6858e5952f741256cdef5c378f10eb81f8c89b1e5d6176e5647e4"
+  },
+  "views": {
+    "front": {
+      "png_path": "previews/front.png",
+      "png_sha256": "4a9e87822820d942c5e05974bd634838315c2bee63d577e6acf0f5c1257990c9",
+      "png_bytes": 1683015,
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/8b450cd4c674bdb5b23bc0d3e915b986400aa80b/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%81%AF%E5%90%88%E5%A4%A7%E5%AD%B8/buildings/erping-f1-architecture-1/appearance/previews/front.png",
+      "full_path": "previews/front.webp",
+      "full_sha256": "77e4aa09c768f108404a843bff3d8b1fea7a801cf03336f0ea8b4be85a796851",
+      "full_bytes": 524668,
+      "thumbnail": "display/front-640.webp",
+      "thumb_sha256": "2a77af48e22eb52fb39f968022d01a3c47ca095eb5476af1cc1e326a1d975f93",
+      "thumb_bytes": 14542,
+      "rgba_sha256": "f2fde183e58f809da103d36b8cce61c0531dc61b2ef78b7a12e26172057f6068"
+    },
+    "rear": {
+      "png_path": "previews/rear.png",
+      "png_sha256": "358aa58e2cae88b816ae58e2d6da480e6babff9fdf226513f15629a823cc2cbf",
+      "png_bytes": 1583228,
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/8b450cd4c674bdb5b23bc0d3e915b986400aa80b/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%81%AF%E5%90%88%E5%A4%A7%E5%AD%B8/buildings/erping-f1-architecture-1/appearance/previews/rear.png",
+      "full_path": "previews/rear.webp",
+      "full_sha256": "d49fe5e9a9c964bab327390d94ec7e83d9ba46a2c48579288cc773698126bf48",
+      "full_bytes": 467830,
+      "thumbnail": "display/rear-640.webp",
+      "thumb_sha256": "de1b6b8c6d9d9c9c30aae70c7a27d314e208189db70a1c17393676ee9169803e",
+      "thumb_bytes": 5988,
+      "rgba_sha256": "a38b8fa02456601f0d2c074890ee8d47d03bff704a12dd476c8f931214be790e"
+    },
+    "elevation": {
+      "png_path": "previews/elevation.png",
+      "png_sha256": "91e535bedae26a0065d0c3834b6fb69842193118127d4b534373bdfd24d0d9d5",
+      "png_bytes": 1655587,
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/8b450cd4c674bdb5b23bc0d3e915b986400aa80b/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%81%AF%E5%90%88%E5%A4%A7%E5%AD%B8/buildings/erping-f1-architecture-1/appearance/previews/elevation.png",
+      "full_path": "previews/elevation.webp",
+      "full_sha256": "1ef5f52d15c50bae91748c1775f0221f78607d43b41c2b5a8a105e1499763f2d",
+      "full_bytes": 555090,
+      "thumbnail": "display/elevation-640.webp",
+      "thumb_sha256": "90f1737a426a27f6dd0242d11e3b598462ca2c699ac55e6918c6dc7b06309732",
+      "thumb_bytes": 8310,
+      "rgba_sha256": "a64cf6395faa066d1103201264ce9232ef5dbdb5319751312653a82dec4438f7"
+    },
+    "top": {
+      "png_path": "previews/top.png",
+      "png_sha256": "afc4cd620868bc972acda72acef428c37305a80a0a03d8e026f6d0274b3762fa",
+      "png_bytes": 1587079,
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/8b450cd4c674bdb5b23bc0d3e915b986400aa80b/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%81%AF%E5%90%88%E5%A4%A7%E5%AD%B8/buildings/erping-f1-architecture-1/appearance/previews/top.png",
+      "full_path": "previews/top.webp",
+      "full_sha256": "3112d1b18e18478fa4a00cb09589d346e79233123e81af75590c5deff6dc25ba",
+      "full_bytes": 426176,
+      "thumbnail": "display/top-640.webp",
+      "thumb_sha256": "c672e48fb9ad6484b375abc5d5099e8304b6846b8bd3c418c2a0425776d5ed15",
+      "thumb_bytes": 3820,
+      "rgba_sha256": "0dbbb8f8448480c608346109bbe0e2766ef876f7c78ded016221d7eef9d07e0f"
+    }
+  }
+}
