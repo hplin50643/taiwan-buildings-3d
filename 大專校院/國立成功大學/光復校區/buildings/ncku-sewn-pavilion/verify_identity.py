@@ -6,7 +6,7 @@ A=Path(__file__).resolve().parent
 forbidden=['56'+'亭','56 '+'Pavilion','Rotate '+'Truss','ncku-'+'56-rotate-truss-pavilion','成功'+'校區','NTO'+'U','Dream '+'Fountain','Orchid '+'House','台積'+'電','樹之'+'歌','夢'+'泉','銀杏'+'橋','蘭花'+'屋','ntu-'+'ginkgo','nto'+'u-'+'dream','nthu-'+'yuning']
 files=[]
 for p in sorted(A.rglob('*')):
- if not p.is_file() or p.suffix in ['.blend','.3mf','.stl','.png','.pyc'] or '__pycache__' in p.parts or p.name in ['SHA256SUMS','identity-validation.json']:continue
+ if not p.is_file() or p.suffix in ['.blend','.3mf','.stl','.png','.webp','.pyc'] or '__pycache__' in p.parts or p.name in ['SHA256SUMS','identity-validation.json']:continue
  s=p.read_text();bad=[x for x in forbidden if (re.search(r'(?<![A-Za-z])'+re.escape(x)+r'(?![A-Za-z])',s,re.I) if x.isascii() else x in s)];assert not bad,(p.relative_to(A).as_posix(),bad)
  files.append(dict(path=p.relative_to(A).as_posix(),sha256=hashlib.sha256(p.read_bytes()).hexdigest()))
 primary=['README.md','SOURCES.md','QA.md','LICENSE','build_model.py','render_model.py','sources.json','release.json']
