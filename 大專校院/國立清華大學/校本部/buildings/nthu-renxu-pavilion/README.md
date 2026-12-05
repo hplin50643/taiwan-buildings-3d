@@ -2,7 +2,7 @@
 
 |  |
 | :---: |
-| ![實際網格斜視](previews/front.png) |
+| [![實際網格斜視](display/front-640.webp)](previews/front.webp) |
 | 實際網格斜視 |
 
 
@@ -21,3 +21,9 @@
 model.3mf六種逐面材質，model.stl為相同單色三角面，scene.blend含可見實網格與隱藏可編輯構件。Python生成/驗證腳本、6個實網格渲染視角與來源說明隨包附上。
 
 **未實體試印。** 曲面傘蓋底側與圓凳下方懸垂需要切片器支撐/方向評估；水密不代表免支撐、強度或最小壁厚認證。
+
+## 現行展示圖校驗
+
+點斜視縮圖可開無失真原尺寸 WebP。[展示校驗清單](display/preview-proof.json) 記錄現行檔案與解碼像素 SHA-256。[原 PNG](https://github.com/hplin50643/taiwan-buildings-3d/blob/38bb90fa2393d84e665f1f9f97c05bb5bbf8063b/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-renxu-pavilion/previews/front.png) 與[固定快照的 QA](https://github.com/hplin50643/taiwan-buildings-3d/blob/38bb90fa2393d84e665f1f9f97c05bb5bbf8063b/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-renxu-pavilion/SOURCE-VISUAL-QA.json) 僅對應原圖與原交付。其餘五個重建視角與模型不變。
+
+驗證現行檔案：`sha256sum -c SHA256SUMS` 與 `python verify_display.py`。要核對重繪，可在暫存模型副本執行 `blender -b -t 4 --python-exit-code 1 --python render_model.py`，再於現行目錄執行 `python verify_display.py /暫存模型目錄`。此暫存 PNG 不提交。
