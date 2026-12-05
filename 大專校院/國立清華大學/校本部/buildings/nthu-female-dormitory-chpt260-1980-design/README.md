@@ -8,18 +8,20 @@ A5正向立面明註「1:3水泥粉刷 油漆二度 白色」，引線穿左四�
 
 SOUTH-APRONS-SOURCE-QA保留來源階段pending快照；完成品終審另檔。qa/south-aprons-previous與original-version原樣保留。以下24面等數字僅原版本歷史，不代表本次最終數量。
 
+## 現行模型展示
+
+| 視角一 | 視角二 | 視角三 |
+|---|---|---|
+| [![北斜視](display/preview-640.webp)](preview.webp)<br>北斜視 | [![南斜視](display/rear-640.webp)](rear.webp)<br>南斜視 | [![南面](display/front-640.webp)](front.webp)<br>南面 |
+| [![北面](display/back-640.webp)](back.webp)<br>北面 | [![西面](display/west-640.webp)](west.webp)<br>西面 | [![東面](display/east-640.webp)](east.webp)<br>東面 |
+| [![頂視](display/top-640.webp)](top.webp)<br>頂視 | [![12窗下板](display/entry-detail-640.webp)](entry-detail.webp)<br>12窗下板 | [![西端兩層](display/facade-detail-640.webp)](facade-detail.webp)<br>西端兩層 |
+| [![東端兩層](display/roof-detail-640.webp)](roof-detail.webp)<br>東端兩層 | | |
+
 ## 原版歷史說明
 
 # 清華女生宿舍CHPT260｜1980設計窗下板局部白漆
 
 **局部設計色修訂：僅北左六窗×兩層的12完整窗下板正面24原三角，由原示意材7改既有設計白族0。其餘面尚未分色校核：保原8示意材的其他指派，不追認深色馬賽克或今日實色。非竣工驗證、非現況採色，未確認今日名稱。** partial_color_incomplete=true、fully_colored_exterior=false。nthu-female-dormitory-chpt260-1980-design，同項count_delta=0；NTHU Female Dormitory CHPT260 1980 Design partial color。
-
-| 北斜視 | 南斜視 | 南面 |
-|---|---|---|
-| ![北斜視](preview.png) | ![南斜視](rear.png) | ![南面](front.png) |
-| ![北面](back.png) | ![西面](west.png) | ![東面](east.png) |
-| ![頂視](top.png) | ![12窗下板](entry-detail.png) | ![西端兩層](facade-detail.png) |
-| ![東端兩層](roof-detail.png) | | |
 
 ## 材色範圍
 
@@ -40,3 +42,9 @@ CHPT260單棟雙院落，漢光事務所/館藏作者漢寶德；A0民國69.4=19
 NTHU Female Dormitory CHPT260 1980 Design partial color. Exactly24 original north-left apron outward triangles change from originalmaterial7 to existingwhitefamily0 #D1D1C7. Twelve complete rectangles, six bays on two floors, whole y38.8 plane; all other23794 material assignments and original geometry stay unchanged. Original eight illustrative families remain, not newly certified photographic/current colors. Not a monochrome baseline or full-color completion.
 
 All36 original files are byte-identical under original-version/, including original eight-material3MF,mesh,palette,scene,tenviews andQA. HistoricalQA applies only there. No originalOBJ.1980-04 is A0design date; A5blank,not same-day/asbuilt/current. One connected two-courtyard building,count0. Original1.6vs2.6window discrepancy,R44 shallowcap conflict,unknownwaterbox and fabrication approximations retained. Colorreview does not reapprove original fullgeometry/printability. Unprinted; original private scans excluded.
+
+## 展示圖校驗
+
+[展示圖像素與來源清單](display/preview-proof.json) 記錄四通道像素 SHA-256；[原始交付快照](https://github.com/hplin50643/taiwan-buildings-3d/blob/3dea0839759de6081314b2699b83b7acdb83deb8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-female-dormitory-chpt260-1980-design/SOUTH-APRONS-FREEZE-MANIFEST.json) 綁定固定提交的 PNG 與當時檔案，並非對當前 WebP 重新簽發的 QA。
+
+驗證現行檔案可執行 `sha256sum -c SHA256SUMS` 與 `python verify_display.py`。若需重繪，請在暫存副本以 Blender 4.3.2 執行 `render_color.py`，再從現行模型目錄執行 `python verify_display.py /暫存模型目錄`；PNG 為暫存輸出，不屬現行交付。
