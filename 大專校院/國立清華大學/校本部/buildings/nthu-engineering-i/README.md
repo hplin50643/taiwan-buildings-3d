@@ -4,10 +4,10 @@
 
 | 總覽 | 背側 | 正面 |
 |---|---|---|
-|![總覽](preview.png)|![背側](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂面](top.png)|![入口](entry-detail.png)|![直橫框交會](facade-detail.png)|
-|![屋部](roof-detail.png)|||
+|[![總覽](display/preview-640.webp)](preview.webp)<br>總覽|[![背側](display/rear-640.webp)](rear.webp)<br>背側|[![正面](display/front-640.webp)](front.webp)<br>正面|
+|[![背面](display/back-640.webp)](back.webp)<br>背面|[![西側](display/west-640.webp)](west.webp)<br>西側|[![東側](display/east-640.webp)](east.webp)<br>東側|
+|[![頂面](display/top-640.webp)](top.webp)<br>頂面|[![入口](display/entry-detail-640.webp)](entry-detail.webp)<br>入口|[![直橫框交會](display/facade-detail-640.webp)](facade-detail.webp)<br>直橫框交會|
+|[![屋部](display/roof-detail-640.webp)](roof-detail.webp)<br>屋部|||
 
 ## 材色範圍
 同 `nthu-engineering-i` 原項目，same-item、count_delta=0。**原6520三角面、STL、OBJ與build_model.py字節不變**；無切面／新孔／新增幾何。
@@ -28,6 +28,12 @@
 ## 重建與 QA
 原 `build_model.py` → `colorize_model.py` → `export_appearance.py` → `validate_color.py`；Blender執行 `render_color.py` 與 `verify_color_scene.py`。
 原字節／三角multiset、閉合正體積、3MF面材、完整隔離原build＋color重建、scene重開、十圖1200×900及圖文hash皆核，程序不取代來源人工判讀。
-原單色previews/render/validation保留歷程，不冒稱新QA，沒有刪除原檔。
+原單色 previews、渲染與驗證保留為歷程，不冒稱新 QA。原彩色 PNG 可從固定交付快照追溯。
 
-本次同框側返補色的幾何與材色檢查見 `FRAME-RETURN-COLOR-QA.json`，相機及無字預覽檢查見 `FRAME-RETURN-SCENE-QA.json`。原 `INDEPENDENT-COLOR-VISUAL-QA.json`、`FREEZE-MANIFEST.json`、`hash-manifest.json` 是先前版本的審核／凍結快照，保留歷史，不代表此次76面版本的現行校驗值；本次獨立審核與檔案清單另見 `FRAME-RETURN-INDEPENDENT-QA.json`、`FRAME-RETURN-FREEZE-MANIFEST.json`。原幾何驗證及前版色彩QA亦保留。
+本次同框側返補色的幾何與材色檢查見 `FRAME-RETURN-COLOR-QA.json`，相機與預覽範圍檢查見 `FRAME-RETURN-SCENE-QA.json`。原 `INDEPENDENT-COLOR-VISUAL-QA.json`、`FREEZE-MANIFEST.json`、`hash-manifest.json` 是先前版本的審核／凍結快照，保留歷史，不代表此次76面版本的現行校驗值；本次獨立審核與檔案清單另見 `FRAME-RETURN-INDEPENDENT-QA.json`、`FRAME-RETURN-FREEZE-MANIFEST.json`。原幾何驗證及前版色彩QA亦保留。
+
+## 展示圖校驗
+
+[展示圖像素與來源清單](display/preview-proof.json) 記錄四通道像素 SHA-256；[原始交付快照](https://github.com/hplin50643/taiwan-buildings-3d/blob/b045d1a5f0748884fbd539990d08eda7b170e741/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-engineering-i/FRAME-RETURN-FREEZE-MANIFEST.json) 綁定固定提交的 PNG 與當時檔案，並非對當前 WebP 重新簽發的 QA。
+
+驗證現行檔案可執行 `sha256sum -c SHA256SUMS` 與 `python verify_display.py`。若需重繪，請在暫存副本以 Blender 4.3.2 執行 `render_color.py`，再從現行模型目錄執行 `python verify_display.py /暫存模型目錄`；PNG 為暫存輸出，不屬現行交付。
