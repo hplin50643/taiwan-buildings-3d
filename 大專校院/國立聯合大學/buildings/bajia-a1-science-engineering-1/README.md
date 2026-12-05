@@ -4,7 +4,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![七材質外觀主版正面](appearance/display/front-640.webp)](appearance/previews/front.png)<br>正面 | [![七材質外觀主版背面](appearance/display/rear-640.webp)](appearance/previews/rear.png)<br>背面 | [![七材質外觀主版屋面與太陽能板](appearance/display/roof-640.webp)](appearance/previews/roof.png)<br>屋面與太陽能板 |
+| [![七材質外觀主版正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面 | [![七材質外觀主版背面](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面 | [![七材質外觀主版屋面與太陽能板](appearance/display/roof-640.webp)](appearance/previews/roof.webp)<br>屋面與太陽能板 |
 
 依國立聯合大學公開校園地圖及外觀照片製作的近似建築模型，包含 A1a、A1b、A1c 所屬建築群。不是測繪模型，亦未做實體試印。
 
@@ -44,3 +44,5 @@
 未取得可量測的平面圖、長寬與屋高。比例來自外觀判讀；被遮蔽的立面、窗位及地形採近似處理。窗戶為淺凹槽、大型前窗保留約 0.85 mm 窗格；太陽能板簡化為帶約 0.65 mm 淺刻線的屋面凸條；空調、招牌文字、欄杆、屋面細肋、樹木與線纜省略。連廊下方填實以降低支撐需求；屋頂塔亭開口及主要中庭仍保留。STL 無材質顏色。
 
 數位檢查確認封閉水密、法向一致、單一連通實體、所有邊各接兩面、頂點連結有效、正體積、平整接地及尺寸。這不等同實體試印，也不保證所有切片器或材料皆無問題。
+
+展示與原尺寸放大均為 WebP；原尺寸採無失真格式。

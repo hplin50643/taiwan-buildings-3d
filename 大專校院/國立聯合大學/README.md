@@ -84,7 +84,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![七材質外觀主版正面](buildings/bajia-a1-science-engineering-1/appearance/display/front-640.webp)](buildings/bajia-a1-science-engineering-1/appearance/previews/front.png)<br>正面 | [![七材質外觀主版背面](buildings/bajia-a1-science-engineering-1/appearance/display/rear-640.webp)](buildings/bajia-a1-science-engineering-1/appearance/previews/rear.png)<br>背面 |  |
+| [![七材質外觀主版正面](buildings/bajia-a1-science-engineering-1/appearance/display/front-640.webp)](buildings/bajia-a1-science-engineering-1/appearance/previews/front.webp)<br>正面 | [![七材質外觀主版背面](buildings/bajia-a1-science-engineering-1/appearance/display/rear-640.webp)](buildings/bajia-a1-science-engineering-1/appearance/previews/rear.webp)<br>背面 |  |
 
 </details>
 
