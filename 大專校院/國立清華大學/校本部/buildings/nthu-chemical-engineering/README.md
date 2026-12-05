@@ -4,10 +4,10 @@
 
 | 前斜視 | 後斜視 | 正面 |
 |---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![前橫帶](entry-detail.png) | ![右橫帶](facade-detail.png) |
-| ![未完成屋面](roof-detail.png) | | |
+| [![前斜視](display/preview-640.webp)](preview.webp)<br>前斜視 | [![後斜視](display/rear-640.webp)](rear.webp)<br>後斜視 | [![正面](display/front-640.webp)](front.webp)<br>正面 |
+| [![背面](display/back-640.webp)](back.webp)<br>背面 | [![西側](display/west-640.webp)](west.webp)<br>西側 | [![東側](display/east-640.webp)](east.webp)<br>東側 |
+| [![頂視](display/top-640.webp)](top.webp)<br>頂視 | [![前橫帶](display/entry-detail-640.webp)](entry-detail.webp)<br>前橫帶 | [![右橫帶](display/facade-detail-640.webp)](facade-detail.webp)<br>右橫帶 |
+| [![未完成屋面](display/roof-detail-640.webp)](roof-detail.webp)<br>未完成屋面 | | |
 
 ## 材色範圍
 
@@ -29,7 +29,7 @@
 
 `appearance.3mf`含2展示材，`scene.blend`有實際面材，`color-mesh.npz`保原三角與material index。原STL無色、原OBJ及build字節保留。原單色README另存`ORIGINAL-MONOCHROME-README.zh-TW.md`（及原包有的README），舊previews與QA是歷程不是本次新審。
 
-依`requirements.txt`執行`python colorize_model.py`、`python export_appearance.py`、`python validate_color.py`；Blender跑`render_color.py`與`verify_color_scene.py`。原build+color全隔離重建目錄保留不刪。格式/三角multiset/封閉正體積見`COLOR-*QA.json`，重開`SCENE-QA.json`，10 張 1200×900 圖與雜湊在後續獨立審核完成後綁定目前交付 QA。先前 QA 原樣保存在 `qa/trim-return-previous/`；舊獨立色審與 FREEZE-MANIFEST 僅對應舊版本，不作本次放行依據。
+依`requirements.txt`執行`python colorize_model.py`、`python export_appearance.py`、`python validate_color.py`；Blender跑`render_color.py`與`verify_color_scene.py`。原build+color全隔離重建目錄保留不刪。格式/三角multiset/封閉正體積見`COLOR-*QA.json`，重開`SCENE-QA.json`，10 張 1200×900 展示圖已從現行模型重繪、逐像素比對，現以無失真 WebP 提供。點縮圖可看原尺寸；校驗方式見下方。先前 QA 原樣保存在 `qa/trim-return-previous/`；舊獨立色審與 FREEZE-MANIFEST 僅對應舊版本，不作本次放行依據。
 
 **未實際列印。** 2材展示不是已驗四色切片工程；支撐/薄部強度/材料映射另驗。
 
@@ -40,3 +40,9 @@ Partial historical trim-return color study only. The original 50 observed front/
 ## 本次飾帶返側核對
 
 參見 `TRIM-RETURN-SOURCE-QA.json`、`appearance-materials.json` 與 `COLOR-ASSIGNMENT-QA.json`。歷史 `INDEPENDENT-COLOR-VISUAL-QA.json`、原 FREEZE-MANIFEST 與前次 QA 保留原文及雜湊，不能當作本次獨立審核結果。
+
+## 展示圖校驗
+
+[展示圖像素與來源清單](display/preview-proof.json) 記錄四通道像素 SHA-256；[原始交付快照](https://github.com/hplin50643/taiwan-buildings-3d/blob/43a66da05f6b749d6b873631a366cbb874d03079/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-chemical-engineering/TRIM-RETURN-FREEZE-MANIFEST.json) 綁定固定提交的 PNG 與當時檔案，並非對當前 WebP 重新簽發的 QA。
+
+驗證現行檔案可執行 `sha256sum -c SHA256SUMS` 與 `python verify_display.py`。若需重繪，請在暫存副本以 Blender 4.3.2 執行 `render_color.py`，再從現行模型目錄執行 `python verify_display.py /暫存模型目錄`；PNG 為暫存輸出，不屬現行交付。

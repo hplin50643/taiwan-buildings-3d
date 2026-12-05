@@ -10,3 +10,7 @@
 [模型說明](README.md)
 
 本次仍為整修前舊公開照片版，不表示2026整修後現況或工程完成。原 chemical-engineering-era-clarification.zh-TW.md 保持原位元組。
+
+## 現行 WebP
+
+根目錄 SHA256SUMS 改核當前 WebP 與現行說明檔；[固定原始交付快照](https://github.com/hplin50643/taiwan-buildings-3d/blob/43a66da05f6b749d6b873631a366cbb874d03079/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-chemical-engineering/TRIM-RETURN-FREEZE-MANIFEST.json) 維持原 PNG、舊 README 與原校驗。未改上述任何歷史 QA。
