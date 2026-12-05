@@ -1,0 +1,68 @@
+{
+  "blender": "4.3.2",
+  "archive_commit": "13dc452dad5c3768ae0a6c88850b4a2ff0712604",
+  "source_sha256": {
+    "model.stl": "0e8e28b8b1fa8a6e96ee1859b7c445de0a4135bb980f68e03607aac9d6439260",
+    "appearance/nthuliu-appearance.3mf": "116ed43524f6f9e08c7bd6ee8cc1ed13e1631074f4ac89294056742747742d37",
+    "appearance/scene.blend": "49b3b6e98f99f77514da5a943c4fa36eab57f9a20ef2208287d2307dcec68141",
+    "appearance/palette.json": "83bab1941dcd86184ba34f8fc5dff512df2a485c318d801c5de5245a25093115",
+    "appearance/face-materials.json": "3647ebd9f34c8eb34f87f3608ed080c7fa0ab8e634f4092c875380eeb0741f10",
+    "appearance/source/render_continuous_walls.py": "0939e46a60140ae81529afe7e135fec17fa3563e938d3d826b53a794f89ec21e",
+    "appearance/qa-continuous-walls/render-manifest.json": "a7b35003f244f15e42929e4a1f097dda604b8bc28abf6f71d4fbbdb71443cc80",
+    "appearance/rebuild-source.zip": "0482383ae7eeca5d6903f0f0ac3c61f38329a130df836c39ca5479e68edd630a"
+  },
+  "views": {
+    "front": {
+      "png_path": "previews/front.png",
+      "png_sha256": "51ed9f94c707482d77e7a0c9cb63c179d25928fc54dc8be1f6e04ebc5dcc28ca",
+      "png_bytes": 1807226,
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/13dc452dad5c3768ae0a6c88850b4a2ff0712604/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-cl-liu-building/appearance/previews/front.png",
+      "full_path": "previews/front.webp",
+      "full_sha256": "ee3ad9be6a0c492ce602c2260d55644a7c414cc9dce7c47595ece2efb698ad46",
+      "full_bytes": 642454,
+      "thumbnail": "display/front-640.webp",
+      "thumb_sha256": "48bb8cbe3d931b28ff3803ba4bda26d50bead87519c3b158a5166cc861188bb5",
+      "thumb_bytes": 22422,
+      "rgba_sha256": "41e1bd9c7e9edf64f6126394b4b2fe497fd6c70fc60ac25e55230556d68b50bf"
+    },
+    "rear": {
+      "png_path": "previews/rear.png",
+      "png_sha256": "bd176fe5cf1ddcfe27affabb3f10f2679bbe43cc58f580764b195b63873cf5a6",
+      "png_bytes": 1664284,
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/13dc452dad5c3768ae0a6c88850b4a2ff0712604/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-cl-liu-building/appearance/previews/rear.png",
+      "full_path": "previews/rear.webp",
+      "full_sha256": "818bc42a3953056c407bccc9ecc82bcacdec9b2dd5c6f215f6d3c40689a02c3f",
+      "full_bytes": 526102,
+      "thumbnail": "display/rear-640.webp",
+      "thumb_sha256": "ac316794132cf6d05ed3f14420f6195a9960bb63dcdca734e5777b29c420b992",
+      "thumb_bytes": 11112,
+      "rgba_sha256": "ae2fdbdc7430193f4d76bef9a7cad914cc6efe1a378e54fffa1599c9c96ca153"
+    },
+    "elevation": {
+      "png_path": "previews/elevation.png",
+      "png_sha256": "93a9d6aa73cca70577a63881a4e8a209d222c5f233918ffafb2f2b10a7aa00ed",
+      "png_bytes": 1760748,
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/13dc452dad5c3768ae0a6c88850b4a2ff0712604/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-cl-liu-building/appearance/previews/elevation.png",
+      "full_path": "previews/elevation.webp",
+      "full_sha256": "3e42aa04b18d1d0aa8234c47272fbfad1f46f8d4e391f021c86da23faf016b60",
+      "full_bytes": 592366,
+      "thumbnail": "display/elevation-640.webp",
+      "thumb_sha256": "22188299c5e6e6c45f48c41f3d74ad15e23a28167607b48c3a3996b9203582f8",
+      "thumb_bytes": 14976,
+      "rgba_sha256": "63c9cd86221c0e5918ed8f1b7ef8b30ed4c7fa1c6645fa49b7b256358660b5b4"
+    },
+    "top": {
+      "png_path": "previews/top.png",
+      "png_sha256": "fa441ee7df8cf1b15d0a93d55427670c4d6ebc4ac01c4810273b7ca9daba77f6",
+      "png_bytes": 1852236,
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/13dc452dad5c3768ae0a6c88850b4a2ff0712604/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-cl-liu-building/appearance/previews/top.png",
+      "full_path": "previews/top.webp",
+      "full_sha256": "3ecea057aff4629ad1e276b51f504310f6ec0da5f25a359763cf5e29af80d902",
+      "full_bytes": 851796,
+      "thumbnail": "display/top-640.webp",
+      "thumb_sha256": "ff0bb76351b83d3dd2f700c1f00cf548831fd3022daee28bef6234243a8f48e2",
+      "thumb_bytes": 9964,
+      "rgba_sha256": "a9d4d10f5143a499fdf5d8672d25ab4fb717b5365b5b45c06d55ebcc527d2581"
+    }
+  }
+}
