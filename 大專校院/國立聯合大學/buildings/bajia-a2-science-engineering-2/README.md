@@ -4,14 +4,15 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面與來源支持區域<br>[![正面](../../../../docs/display/catalog/f2e4067173c0442c2c178177-640.webp)](appearance/previews/front.png) | 未見外側背面中性<br>[![背面](../../../../docs/display/catalog/2b07ab106cc89443d8434ae2-640.webp)](appearance/previews/rear.png) |  |
+| [![正面與來源支持區域](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面與來源支持區域 | [![背面（未確認外牆保持中性）](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面（未確認外牆保持中性） | [![正立面](appearance/display/elevation-640.webp)](appearance/previews/elevation.webp)<br>正立面 |
+| [![頂視](appearance/display/top-640.webp)](appearance/previews/top.webp)<br>頂視 |  |  |
 
 ## 八材質外觀
 
 
 [來源界線與四視角](appearance/README.md) · [表面色 3MF](appearance/nuua2-appearance.3mf) · [可編輯場景](appearance/scene.blend)
 
-中庭灰牆、淺結構、離散綠窗、灰綠屋面、既有藍灰光電板與草坪步道；未見外側中性，簡化高窗與磚帶差異明列，未增加或切分幾何。 配色對應既有 STL 幾何，未新增幾何。[單色幾何正面](previews/front.png)／[單色幾何背面](previews/rear.png)
+中庭灰牆、淺結構、離散綠窗、灰綠屋面、既有藍灰光電板與草坪步道；未見外側中性，簡化高窗與磚帶差異明列，未增加或切分幾何。 配色對應既有 STL 幾何，未新增幾何。單色幾何預覽保留作製造查核，不是現行展示。
 
 
 依校方竣工空拍與官方理工學院相簿的多角度照片製作，並以校區示意圖核對三翼位置。保留 U 形中庭、三側多層量體、斜屋頂、屋頂角塔、前端較低的附屬量體，中庭步道分帶，以及屋頂太陽能板。
@@ -66,3 +67,5 @@ blender -b -t 6 -P render_preview.py
 建築身分由官方圖說及清冊核對。空拍可見的中庭及屋頂為主要建模依據；未見背面、遮蔽轉角及窗帶採簡化配置。未重建室內、實際地下層、各系館精確分界、完整道路與植栽。另以校方相簿第 26–29 張照片補充太陽能板及入口外觀；未確認所有照片拍攝年月或其後外觀變更。
 
 此為非官方建築詮釋。未收錄第三方原始照片；參考資料權利屬原權利人。儲存庫僅含自行渲染的模型圖片。
+
+點圖可開啟原尺寸無失真 WebP。
