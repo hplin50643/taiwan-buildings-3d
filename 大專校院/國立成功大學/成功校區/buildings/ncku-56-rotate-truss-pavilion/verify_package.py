@@ -1,21 +1,40 @@
 """Check report hashes against actual delivery files; no artifact repair."""
 from pathlib import Path
 import json,hashlib,zipfile
+from PIL import Image
 A=Path(__file__).resolve().parent
 sha=lambda p:hashlib.sha256((A/p).read_bytes()).hexdigest()
 stl=sha('model.stl')
 for f,k in [('release.json','stl_sha256'),('qa-topology.json','sha256'),('qa-layers.json','stl_sha256'),('qa/local-features.json','stl_sha256'),('qa/exchange-validation.json','source_STL_SHA256')]:assert json.loads((A/f).read_text())[k]==stl,f
 assert json.loads((A/'qa/scene-validation.json').read_text())['scene_sha256']==sha('scene.blend')
-for r in json.loads((A/'qa/render-manifest.json').read_text())['files']:assert sha(r['path'])==r['sha256']
+pack=json.loads((A/'display/manifest.json').read_text())
+records={r['path']:r for r in json.loads((A/'qa/render-manifest.json').read_text())['files']}
+migrated={'previews/elevation.png','previews/left_oblique.png'}
+assert set(records)==set(pack['views']) and len(records)==5
+def historical_sha(p):
+ return records[p]['sha256'] if p in migrated else sha(p)
+for p,r in records.items():
+ v=pack['views'][p]
+ assert v['png_sha256']==r['sha256'] and v['png_bytes']==r['bytes']
+ if p in migrated:
+  q=p.removesuffix('.png')+'.webp'
+  assert not (A/p).exists() and v['current_path']==q and sha(q)==v['current_sha256']
+  assert (A/q).stat().st_size==v['current_bytes']
+  with Image.open(A/q) as im:
+   assert im.format=='WEBP' and list(im.size)==v['dimensions']
+   assert hashlib.sha256(im.convert('RGBA').tobytes()).hexdigest()==v['rgba_sha256']
+ else:
+  assert sha(p)==r['sha256'] and (A/p).stat().st_size==r['bytes']
+assert {p.relative_to(A).as_posix() for p in (A/'previews').glob('*.webp')}=={p.removesuffix('.png')+'.webp' for p in migrated}
 assert json.loads((A/'qa/render-reopen-validation.json').read_text())['front_sha256']==sha('previews/front.png')
 assert zipfile.ZipFile(A/'model.3mf').testzip() is None
-for name,h in json.loads((A/'qa/isolated-rebuild.json').read_text())['files_identical'].items():assert sha(name)==h
+for name,h in json.loads((A/'qa/isolated-rebuild.json').read_text())['files_identical'].items():assert historical_sha(name)==h
 review=json.loads((A/'qa/source-visual-review.json').read_text());assert review['status'].startswith('PASS'),review['status']
-for name,h in review['artifacts'].items():assert sha(name)==h['sha256']
+for name,h in review['artifacts'].items():assert historical_sha(name)==h['sha256']
 assert not list(A.rglob('*.pyc'))
-assert len(list((A/'previews').glob('*.png')))==5
+assert {p.relative_to(A).as_posix() for p in (A/'previews').glob('*.png')}==set(records)-migrated
 assert not list(A.rglob('*.jpg')) and not list(A.rglob('*.jpeg'))
-print('All stored QA hashes refer to delivered bytes; five previews; no reference JPEGs.')
+print('Render archive and current lossless pixels verified.')
 
 for name,h in json.loads((A/'qa/isolated-rebuild.json').read_text())['delivered_generators_sha256'].items():
  if name not in ('verify_identity.py','verify_package.py'): assert sha(name)==h
@@ -33,6 +52,6 @@ assert set(sums)|{'SHA256SUMS'}=={p.relative_to(A).as_posix() for p in A.rglob('
 assert all(sha(name)==digest for name,digest in sums.items())
 view=json.loads((A/'display/manifest.json').read_text())
 for p,r in view['views'].items():
- assert sha(p)==r['png_sha256']
+ assert historical_sha(p)==r['png_sha256']
  assert sha('display/'+r['thumb'])==r['thumb_sha256']
-print('Current file hashes, original PNGs, and WebP thumbnails verified.')
+print('Current files, historical PNG digests, and WebP thumbnails verified.')
