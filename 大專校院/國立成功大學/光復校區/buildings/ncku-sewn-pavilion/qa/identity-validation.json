@@ -15,7 +15,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "66892d6668d7288c7047f7215c844622494915538af9e873ca6a6effe1984422"
+      "sha256": "20c3f81bece789a271f3ec9f0e0484ba23f76075ef73cf771fce8d8bc93774a8"
     },
     {
       "path": "SOURCES.md",
@@ -28,6 +28,14 @@
     {
       "path": "check_features.py",
       "sha256": "0d77a24c2da3a5b0316204fcabc922ff611c29c9bb899c40df3abd51c26124e4"
+    },
+    {
+      "path": "display/README.md",
+      "sha256": "c7ab1d008d665c0899b9195195b391ed1afdb54bb03ebb8b6c24c03b6c3ed882"
+    },
+    {
+      "path": "display/render-proof.json",
+      "sha256": "61b211b52dbb4a752d7d8c31e7ab83037036821b0871f37c5243f31f600d422a"
     },
     {
       "path": "mesh.json",
@@ -83,7 +91,7 @@
     },
     {
       "path": "rebuild.py",
-      "sha256": "d1ebac404e5e3af76fa2a455c4a60ea93c9f721cb3803e4e7f524e4370ea876c"
+      "sha256": "6981723a5feabfaa3b4f6d4384c1d184ced55879763cf82cc0d30120f081ece4"
     },
     {
       "path": "release.json",
@@ -95,7 +103,7 @@
     },
     {
       "path": "requirements.txt",
-      "sha256": "9ff6e5a47c1fcb03cc539800c3db774a0aebf765b582eb15eb9085a0f04a6af6"
+      "sha256": "60b2578089595075a59a3e533f27489bef4e9e7a38bf40f3940742ae9f6707c5"
     },
     {
       "path": "sources.json",
@@ -107,15 +115,15 @@
     },
     {
       "path": "verify_identity.py",
-      "sha256": "eec149156ec949b7857c72376fe98cf585ffa6a58e6cfbf646c217958ab31fb2"
+      "sha256": "beae528977408c55c9ac91b0e3361c2a8dfd7233dd6833709c754e53c52e6236"
     },
     {
       "path": "verify_package.py",
-      "sha256": "e091c5c32e8ce2a067c56c7f8a24a79cbca3273a672611b39e009f60c546ac81"
+      "sha256": "e2ef9791c7774b85fc0125a28c06a2a2c5cc73434a7b21435f8f8b6ba61531ad"
     },
     {
       "path": "verify_render.py",
-      "sha256": "b09a769eabe90c2e5849e090fdd496329b0ac8cdea7113a261fd0d738915ded8"
+      "sha256": "8c60acdcff457730aa0a5abc2527180acdae267dfa519a933e803a7cf0b8d334"
     },
     {
       "path": "verify_scene.py",
