@@ -1,0 +1,280 @@
+{
+  "blender": "4.3.2",
+  "archive_commit": "3dea0839759de6081314b2699b83b7acdb83deb8",
+  "pixel_mode": "RGBA",
+  "geometry_changed": false,
+  "model_sha256": {
+    "model.stl": "509024f81f6f07eb86c0d45a53127465b26719188f50e83c4f052ecc1058fb0b",
+    "model.3mf": "504cb7633e709b4c16278ac7a5ea8f771448c05f6ec0d8442742657d8c49e637",
+    "scene.blend": "f879bca4f5ba18b6d8340e410f7a32b3d77be67f96b34276333f4085cab95000",
+    "appearance.3mf": "0428ec35c5a3acf8f51360329bd3ab26410d4f7bed9be7d71b99f3a80344c4b8",
+    "color-mesh.npz": "8fd3233e8a6e1dce1b07f99b05d608ed25339b8b4ab6d667d02c6203e790b3cb",
+    "palette.json": "16b414cac70086923803d828971377be292f04465c8fb1613d3e644b9ca077b7",
+    "render_color.py": "bf07cbb30e9034f7e883b4e2164158a4aaffaad494a766cee93dc3e3479517df",
+    "verify_color_scene.py": "ddd211f21a804d1504d00752946e0ac6c178e846b8a4e3bac926f23771e40c74",
+    "DELIVERY-QA.json": "51295441feaf5fe0f7850726be65595864c62cd0b0e2af96de4bdc5e112b0301",
+    "SOUTH-APRONS-FREEZE-MANIFEST.json": "a34590bc10256f0f5f833ac0f9a970247a7d903e2b182d8465b8c44979856596"
+  },
+  "views": {
+    "back": {
+      "source": {
+        "bytes": 784219,
+        "sha256": "f0427497fb3604be89e6c7699bcc53826c14c9ea9400bf3e38a6777bc2cabe78"
+      },
+      "replay": {
+        "bytes": 784219,
+        "sha256": "67ca176f710ac7f20f884e044741344fff2f604b28eff7a19497d14c8fa4d054"
+      },
+      "full": {
+        "bytes": 280680,
+        "sha256": "4a1f491f70e7f07c76d247e380da62980674b3f8e4a2a847f5f637cdd8074d64"
+      },
+      "thumb": {
+        "bytes": 6706,
+        "sha256": "7183c55c39ba83af8d86d89ab4a2624623138caf98ba93d84820ae48bc7b30b1"
+      },
+      "rgba_sha256": "fe84115c3af01879c07b5b536c050c9d23a8bfb1db7177946c1af45162da67fc",
+      "size": [
+        1200,
+        900
+      ],
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/3dea0839759de6081314b2699b83b7acdb83deb8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-female-dormitory-chpt260-1980-design/back.png",
+      "full_path": "back.webp",
+      "thumbnail": "display/back-640.webp"
+    },
+    "east": {
+      "source": {
+        "bytes": 774081,
+        "sha256": "e8064ac852cafe7c0e83bc3972d607f0177c22e28160a3952300de6d800a86d1"
+      },
+      "replay": {
+        "bytes": 774081,
+        "sha256": "4b415aa3cfb4ea5715a086aac251689fab17f83346376d2167041b5f282455d0"
+      },
+      "full": {
+        "bytes": 252742,
+        "sha256": "c16dddbc4686c8334e947654a188219ae00b9ff87e000cf92642c2e26fb75743"
+      },
+      "thumb": {
+        "bytes": 5764,
+        "sha256": "764355b043375c0407cefc6c17cabd7423c9f47c6a7405a415c59e9800991f69"
+      },
+      "rgba_sha256": "15af93b3d2358cf7f183519054a91f27c82d90acc29bdd7a3547e0bf9bc09e27",
+      "size": [
+        1200,
+        900
+      ],
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/3dea0839759de6081314b2699b83b7acdb83deb8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-female-dormitory-chpt260-1980-design/east.png",
+      "full_path": "east.webp",
+      "thumbnail": "display/east-640.webp"
+    },
+    "entry-detail": {
+      "source": {
+        "bytes": 1456409,
+        "sha256": "10113d88c41bf5af9fba927d3e3670d4508acc2e9649984e06d2abb284afc732"
+      },
+      "replay": {
+        "bytes": 1456409,
+        "sha256": "e55a2e2aa5078b3a13a5e41300742877dc3f6af3d5f61903df242b819c6ec07d"
+      },
+      "full": {
+        "bytes": 869472,
+        "sha256": "6698caaf8016cc0f9fdb531065afc7fbd0ab38d3db8d0eb7f610041a105e2ea1"
+      },
+      "thumb": {
+        "bytes": 16286,
+        "sha256": "5c2d82dce25de75214f9cbf93ddc7eb2116b0dcde6ae4ae48f6c71ce3b0afd33"
+      },
+      "rgba_sha256": "a9b337bf1c70db7ace23843798eb09b278a42b869387080e0c2f3f5fa488de7b",
+      "size": [
+        1200,
+        900
+      ],
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/3dea0839759de6081314b2699b83b7acdb83deb8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-female-dormitory-chpt260-1980-design/entry-detail.png",
+      "full_path": "entry-detail.webp",
+      "thumbnail": "display/entry-detail-640.webp"
+    },
+    "facade-detail": {
+      "source": {
+        "bytes": 1734229,
+        "sha256": "0d44ce450bd01d3fd43226c7d8a0ea6547691b3a5dc776eee5a578acb6ec3d27"
+      },
+      "replay": {
+        "bytes": 1734229,
+        "sha256": "638a4cff252b7cb7210e7bcee725aff756d51e7838cad0c57ff41484b329411b"
+      },
+      "full": {
+        "bytes": 1037062,
+        "sha256": "d3079947be758216dce328a2e12635f5d89ac2b8083e00aa326d75c005eaffdf"
+      },
+      "thumb": {
+        "bytes": 12788,
+        "sha256": "e170bdf9a330b1690bb9db709bf1423c06052453d7e0d5ea3feb35e8d773f8db"
+      },
+      "rgba_sha256": "b5d02e778d818b31091b8b09c45fe60693fee99032a49eb3e35208e61699df93",
+      "size": [
+        1200,
+        900
+      ],
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/3dea0839759de6081314b2699b83b7acdb83deb8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-female-dormitory-chpt260-1980-design/facade-detail.png",
+      "full_path": "facade-detail.webp",
+      "thumbnail": "display/facade-detail-640.webp"
+    },
+    "front": {
+      "source": {
+        "bytes": 804820,
+        "sha256": "7e7c91c510d483ca151a5805b6587c96ae6ffc02dd36fee02ca827aafd70c9a9"
+      },
+      "replay": {
+        "bytes": 804820,
+        "sha256": "f0565781a19b0c0083655634aeeeb3d270465dbce56fc8ecfdfeb263af58bd8d"
+      },
+      "full": {
+        "bytes": 296226,
+        "sha256": "41f86f8a6032851cb7bdc64091e0062928892e320e52bfb5c2b8900cc340fc10"
+      },
+      "thumb": {
+        "bytes": 7616,
+        "sha256": "8ce012325a07b559000f433aca7d7e9ceea3177eeb2fc356a63b920ad47d14c5"
+      },
+      "rgba_sha256": "b2bd8d8186595b9f1c9666155900b6f5629eb5af423e1dc5e66248a69ca3f6d2",
+      "size": [
+        1200,
+        900
+      ],
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/3dea0839759de6081314b2699b83b7acdb83deb8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-female-dormitory-chpt260-1980-design/front.png",
+      "full_path": "front.webp",
+      "thumbnail": "display/front-640.webp"
+    },
+    "preview": {
+      "source": {
+        "bytes": 933512,
+        "sha256": "893314ae1569dcfe61505431ecba6c9f4dbc0db1633153a8b607a9f2eb47b8ea"
+      },
+      "replay": {
+        "bytes": 933512,
+        "sha256": "1a5af84e11745f7cf667a784e2610d7294445e02b0e0d59555644e3f8cf23c5f"
+      },
+      "full": {
+        "bytes": 402188,
+        "sha256": "8995f6d08a2a79a83629f91c21af56578a3bf9f326b2463fd1167428373ab6de"
+      },
+      "thumb": {
+        "bytes": 14160,
+        "sha256": "0717f38356278dc899d8e5cdff42c51fe37e40b491c66c1fb5fe86a2a9329294"
+      },
+      "rgba_sha256": "7432ca81ecbc577cf4296977bca3ce841122db2d72b26c5308d549374cd39591",
+      "size": [
+        1200,
+        900
+      ],
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/3dea0839759de6081314b2699b83b7acdb83deb8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-female-dormitory-chpt260-1980-design/preview.png",
+      "full_path": "preview.webp",
+      "thumbnail": "display/preview-640.webp"
+    },
+    "rear": {
+      "source": {
+        "bytes": 946304,
+        "sha256": "fbbceaaf79dde305114592de351cf0d90ac7aa79f65ec06d29de7546ec881b7c"
+      },
+      "replay": {
+        "bytes": 946304,
+        "sha256": "9a17c48e4553a48d90b140fb881a615453762bff4c1af73921cf83b3ccc79260"
+      },
+      "full": {
+        "bytes": 410870,
+        "sha256": "e8e9ee9618e12b16197eeffd429e1848db5eab148b85a34d1bf60527b8a8d03e"
+      },
+      "thumb": {
+        "bytes": 14606,
+        "sha256": "4fe9058534d0b93513b32290d16d824024ce9f5e8acdc02c530edbcd0e5d61c7"
+      },
+      "rgba_sha256": "02313802225a05b9b7f5e7c3e404fe59b2d3a8c71fbc4b11ec60f4a4d0d26c21",
+      "size": [
+        1200,
+        900
+      ],
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/3dea0839759de6081314b2699b83b7acdb83deb8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-female-dormitory-chpt260-1980-design/rear.png",
+      "full_path": "rear.webp",
+      "thumbnail": "display/rear-640.webp"
+    },
+    "roof-detail": {
+      "source": {
+        "bytes": 1749422,
+        "sha256": "76f3b4b9074b8def31056abb328eeca4a06bb5a83c5ace251adf169a1209c8f7"
+      },
+      "replay": {
+        "bytes": 1749422,
+        "sha256": "784dc3c14432403a16f5d0d94183fe315243e34f193081fd62e0a2b39e0761da"
+      },
+      "full": {
+        "bytes": 1062938,
+        "sha256": "e5730c70b06dd100cb65766e5e644e8a99e493821fc6d1fb34f1e6a5a2c417b5"
+      },
+      "thumb": {
+        "bytes": 13866,
+        "sha256": "fc369bcabe18cc9481c615f82f9f92d7636a8a8fa6dac6b37c21753baa145446"
+      },
+      "rgba_sha256": "7ee49232574361df53bc01dfa7764b39a90f0960f0bf53e4607428020bda72e3",
+      "size": [
+        1200,
+        900
+      ],
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/3dea0839759de6081314b2699b83b7acdb83deb8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-female-dormitory-chpt260-1980-design/roof-detail.png",
+      "full_path": "roof-detail.webp",
+      "thumbnail": "display/roof-detail-640.webp"
+    },
+    "top": {
+      "source": {
+        "bytes": 1170741,
+        "sha256": "bb40337e4c0ec645e85fd0902439444104207e82a7986c1920d3f132a6f1fb34"
+      },
+      "replay": {
+        "bytes": 1170741,
+        "sha256": "668de341f3bb644b7f37cd52aaab2c5086cd6e3e0b2ceb8abd3b348901246dec"
+      },
+      "full": {
+        "bytes": 603988,
+        "sha256": "aef41d6ca7f7bc1ddd902fd80cc9be7344952918858b1773445606f714c17f78"
+      },
+      "thumb": {
+        "bytes": 8390,
+        "sha256": "62428b63350b8eee40a11d6c4ba7c994a6d812726ee5b24f21f571e0c857d7a2"
+      },
+      "rgba_sha256": "33911855e680fe393ca135e14ad8d101f0a98b40475e689bea111d0152e2d654",
+      "size": [
+        1200,
+        900
+      ],
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/3dea0839759de6081314b2699b83b7acdb83deb8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-female-dormitory-chpt260-1980-design/top.png",
+      "full_path": "top.webp",
+      "thumbnail": "display/top-640.webp"
+    },
+    "west": {
+      "source": {
+        "bytes": 772723,
+        "sha256": "b9ab7afdacf4944c7ead82521cb4ad5d956b6e1e1433cb5c98ec3b4b4425245f"
+      },
+      "replay": {
+        "bytes": 772723,
+        "sha256": "5e793f7a9c7cbfcb10cc3bb70c7ff5f79c3e00fdad1da3b8cc25693248b0e2ea"
+      },
+      "full": {
+        "bytes": 252250,
+        "sha256": "e90e579b937dbc6f690be5ece6d3beba2f7cd7de1a36d5f09da4d4d947afb941"
+      },
+      "thumb": {
+        "bytes": 5526,
+        "sha256": "1b1d7cd4826948136446a554787305c14422c4b64bb0ac4ebb469403e18e429b"
+      },
+      "rgba_sha256": "45435b08fee262cdb80d1b6d90b3c61ce9ed7d46b9f46ae1fb2ede07e0e88480",
+      "size": [
+        1200,
+        900
+      ],
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/3dea0839759de6081314b2699b83b7acdb83deb8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-female-dormitory-chpt260-1980-design/west.png",
+      "full_path": "west.webp",
+      "thumbnail": "display/west-640.webp"
+    }
+  }
+}
