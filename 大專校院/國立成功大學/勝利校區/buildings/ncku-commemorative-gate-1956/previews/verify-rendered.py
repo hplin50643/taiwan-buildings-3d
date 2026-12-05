@@ -18,5 +18,5 @@ for name, v in proof['views'].items():
     want = (v['dimensions'], v['rgba_sha256'])
     assert sha256(asset.read_bytes()).hexdigest() == v['asset_sha'], name
     assert sha256(thumb.read_bytes()).hexdigest() == v['thumb_sha'], name
-    assert fingerprint(asset) == want == fingerprint(Path(sys.argv[1]) / v['asset']), name
+    assert fingerprint(asset) == want == fingerprint(Path(sys.argv[1]) / v.get('legacy', v['asset'])), name
     print('OK', name)

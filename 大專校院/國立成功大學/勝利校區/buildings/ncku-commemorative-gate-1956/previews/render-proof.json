@@ -101,8 +101,8 @@
       }
     },
     "top": {
-      "asset": "previews/top.png",
-      "asset_sha": "5ff223f03fb73b8873d351a77465cf9f8a5fdf2142343a26e21d0111c316906a",
+      "asset": "previews/top.webp",
+      "asset_sha": "b6e091d986b3e517d9c51b7df91f19bcc41ba9c68241c1349e44be684b88baa1",
       "source_bytes": 1459130,
       "dimensions": [
         1200,
@@ -128,7 +128,11 @@
         ],
         "ortho_scale": 195,
         "all_vertices_in_frame": true
-      }
+      },
+      "asset_bytes": 181178,
+      "legacy": "previews/top.png",
+      "legacy_sha256": "5ff223f03fb73b8873d351a77465cf9f8a5fdf2142343a26e21d0111c316906a",
+      "legacy_commit": "b285110f112958c3af4c2c4cec065108514c7564"
     },
     "left_oblique": {
       "asset": "previews/left_oblique.png",

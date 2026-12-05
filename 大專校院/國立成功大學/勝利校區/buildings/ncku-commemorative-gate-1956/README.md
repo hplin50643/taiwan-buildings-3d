@@ -6,12 +6,12 @@
 | :---: | :---: | :---: |
 | [![西面斜視](previews/front-640.webp)](previews/front.png) | [![東面](previews/rear-640.webp)](previews/rear.png) | [![立面](previews/elevation-640.webp)](previews/elevation.png) |
 | 西面斜視 | 東面 | 立面 |
-| [![頂面](previews/top-640.webp)](previews/top.png) | [![另一斜視](previews/left_oblique-640.webp)](previews/left_oblique.png) |  |
+| [![頂面](previews/top-640.webp)](previews/top.webp) | [![另一斜視](previews/left_oblique-640.webp)](previews/left_oblique.png) |  |
 | 頂面 | 另一斜視 |  |
 
 1956 年紀念校門的**地上整體外觀近似模型**；不是測繪、修復或結構圖。官方虛擬校園將本項列在「勝利校區」，但實際位於大學路／勝利路交叉口，不是圍合校區內的一座門。
 
-點圖可開原尺寸；[縮圖與現行模型的核對記錄](previews/render-proof.json)。原始 PNG 仍供現行重建校驗使用。
+點圖可開原尺寸；[縮圖與現行模型的核對記錄](previews/render-proof.json)。頂面大圖為 1,200 × 1,200 無失真 WebP；其餘原尺寸仍為 PNG。
 
 ## 檔案與範圍
 
@@ -32,3 +32,5 @@
 ## 重建
 
 安裝 `requirements.txt` 所列 Python 套件後執行 `python build_model.py`、`python qa_model.py`、`python check_features.py`；用 Blender 背景模式執行 `render_model.py`。交換格式與場景核對腳本另見 `verify_exchange.py`、`verify_scene.py`、`verify_render.py`。原始照片未附於公開包。
+
+請在暫存副本重繪，不將產生的 PNG 放回主分支。另裝 Pillow 後，`python verify_package.py` 核對交付圖與歷史紀錄，`python previews/verify-rendered.py REPLAY_DIR` 比對重繪像素。[頂面原 PNG](https://github.com/hplin50643/taiwan-buildings-3d/blob/b285110f112958c3af4c2c4cec065108514c7564/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8/%E5%8B%9D%E5%88%A9%E6%A0%A1%E5%8D%80/buildings/ncku-commemorative-gate-1956/previews/top.png)仍可追溯。
