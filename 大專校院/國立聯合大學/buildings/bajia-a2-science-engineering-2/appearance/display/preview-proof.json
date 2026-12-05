@@ -1,0 +1,68 @@
+{
+  "blender": "4.3.2",
+  "archive_commit": "7835f9ef095962bc68e35797a975fcc601b987bf",
+  "source_sha256": {
+    "model.stl": "a886d8fc6898f95b2de9455ee9c0b1a9c8415d2b24609dccafb19c8d8cb12717",
+    "appearance/nuua2-appearance.3mf": "6b735835ce98f9b5798e01229cb2676c4c3d571b07d74ef17ba6fc05f7f5973f",
+    "appearance/scene.blend": "097eee1ab38ffe04e6814ad5e3a960599db19f3312130dac41d639ee597ba578",
+    "appearance/palette.json": "b5200ad7511f7739ea16f082e6e02e8802e0978cf1105a3cb42149862bc8c7be",
+    "appearance/face-materials.json": "4e95746cc426927eadd86a8f8b2511d6ab25e7ff727af9717cec05f9e47e87c7",
+    "appearance/source/render_appearance.py": "62f5eed22cf6f09cf4b0f7bdaab9deabe4ea0a2e9f76923acbfdf20fd29fbc6a",
+    "appearance/qa/render-manifest.json": "95bc709ea71e947aac0ecac384155eb241ea30a93050678c9f9abbe6386a8848",
+    "appearance/rebuild-source.zip": "1cc8eea431299c6f8fe05f7652258f4e19c2a2e43c23d3ad48da3a4b59314fe3"
+  },
+  "views": {
+    "front": {
+      "png_path": "previews/front.png",
+      "png_sha256": "d274d9e27f116c5762df6156b42ade25f89717e05feebc496469402a2f8d0dbf",
+      "png_bytes": 1769760,
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/7835f9ef095962bc68e35797a975fcc601b987bf/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%81%AF%E5%90%88%E5%A4%A7%E5%AD%B8/buildings/bajia-a2-science-engineering-2/appearance/previews/front.png",
+      "full_path": "previews/front.webp",
+      "full_sha256": "1e8c515e3a8297396199419d615bed1b3f94c52d9ad0b3c544eba3482adffc3a",
+      "full_bytes": 503642,
+      "thumbnail": "display/front-640.webp",
+      "thumb_sha256": "db7e7203ab6e8fa97b5743c97050ceaa6cded4d804044f308effe233cbfd86d1",
+      "thumb_bytes": 23088,
+      "rgba_sha256": "2de2d7a0d86a0814ed63834683624c071bde8cc817a727dbeeef46dab97c3468"
+    },
+    "rear": {
+      "png_path": "previews/rear.png",
+      "png_sha256": "0423749597833cd0d8bf0f1e352a1a3712dff6aa563ed73349ff2bdbc8d8ca3e",
+      "png_bytes": 1684146,
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/7835f9ef095962bc68e35797a975fcc601b987bf/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%81%AF%E5%90%88%E5%A4%A7%E5%AD%B8/buildings/bajia-a2-science-engineering-2/appearance/previews/rear.png",
+      "full_path": "previews/rear.webp",
+      "full_sha256": "738a4f671a057cfcaac09011626ce16fbea0c78749f0f47b33c838fe1302066f",
+      "full_bytes": 443770,
+      "thumbnail": "display/rear-640.webp",
+      "thumb_sha256": "f96e859becbdde9c5325674a119310747254976818943fa17158517909e30f22",
+      "thumb_bytes": 17528,
+      "rgba_sha256": "1b7c4246971efcd85b6ee9c3d1dcfe5b6e3ce99aa6c349e5cb799c340defb98c"
+    },
+    "elevation": {
+      "png_path": "previews/elevation.png",
+      "png_sha256": "b1ecf1c462338ff6a740d1792961f0514503dd65ffced5ae7f275b093c62123e",
+      "png_bytes": 1632870,
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/7835f9ef095962bc68e35797a975fcc601b987bf/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%81%AF%E5%90%88%E5%A4%A7%E5%AD%B8/buildings/bajia-a2-science-engineering-2/appearance/previews/elevation.png",
+      "full_path": "previews/elevation.webp",
+      "full_sha256": "f7990858d5698aed71e6d72936cb6b699d5674dc323536b9c9fd7155ccef9798",
+      "full_bytes": 368256,
+      "thumbnail": "display/elevation-640.webp",
+      "thumb_sha256": "6e4afff63ab286970c22164e87963f2bf556ff664cbc03b61ea82f312d709525",
+      "thumb_bytes": 11504,
+      "rgba_sha256": "6e2429f83e5f6e854d2329e84584c1d711de0c47558909bd6e903c90ec98f020"
+    },
+    "top": {
+      "png_path": "previews/top.png",
+      "png_sha256": "031ed0b4cbafb4a4851449131823119f6fdc92175041290b318363c2d0f43953",
+      "png_bytes": 1890826,
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/7835f9ef095962bc68e35797a975fcc601b987bf/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%81%AF%E5%90%88%E5%A4%A7%E5%AD%B8/buildings/bajia-a2-science-engineering-2/appearance/previews/top.png",
+      "full_path": "previews/top.webp",
+      "full_sha256": "1acc958b55ad738615a62800bb967856a922a19582c8540a365e5952175e9969",
+      "full_bytes": 883198,
+      "thumbnail": "display/top-640.webp",
+      "thumb_sha256": "26262e402503f8d8725afa648125f94f3da11fd1438c851050abe38c39e881e9",
+      "thumb_bytes": 13552,
+      "rgba_sha256": "59fa36fd6f2734dd1cee2ab4c0a90a071b1dc9e49507fdbaed06263bbceba1ba"
+    }
+  }
+}
