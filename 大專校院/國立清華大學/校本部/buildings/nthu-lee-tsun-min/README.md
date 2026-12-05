@@ -13,7 +13,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面與來源支持區域<br>![正面](appearance/previews/front.png) | 有來源花園側／廊背中性<br>![背面](appearance/previews/rear.png) |  |
+| [![正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面 | [![背面（低翼後牆為同構件推估，廊背保持中性）](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面（低翼後牆為同構件推估，廊背保持中性） | [![正立面](appearance/display/elevation-640.webp)](appearance/previews/elevation.webp)<br>正立面 |
+| [![頂視](appearance/display/top-640.webp)](appearance/previews/top.webp)<br>頂視 |  |  |
 
 ## 5 材質外觀版（2026-10-21）
 
@@ -77,6 +78,4 @@ python check_layers.py
 
 建築師攝影來源：[建築師雜誌2016年6月作品](https://www.twarchitect.org.tw/works/清華大學李存敏館/)。只用外觀攝影，不使用室內或技術配置。
 
-
-## 實際STL正背並排
-
+展示圖取自現行側背補色模型；點圖可開啟原尺寸無失真 WebP。如需重新校驗，先以現行 Blender 腳本在暫存工作副本生成 PNG，再執行 `appearance/source/verify_display.py`（從模型目錄），比對 WebP 的解碼像素。[預覽與歷史校驗紀錄](appearance/display/preview-proof.json)。
