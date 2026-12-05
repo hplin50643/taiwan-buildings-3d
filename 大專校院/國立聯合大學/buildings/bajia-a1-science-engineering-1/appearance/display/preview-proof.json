@@ -1,0 +1,53 @@
+{
+  "model": "八甲校區 A1｜聯合大學理工學院一館",
+  "source_commit": "f71c860be5a5d2e13b60e04c9060a92cec905bfa",
+  "renderer": "Blender 4.3.2; 64 samples; saved scene reopened: eight meshes, seven materials, exact original float32 projection",
+  "source_sha256": {
+    "appearance/scene.blend": "6c25be7154e4cbb4e403b0ada3be462bb26e49805f6e63005ac4ab744b7f5ea6",
+    "appearance/a1-appearance-core.3mf": "faf62558d4108f09f629a82cf0018f104f9053c595e2ab418e54a443e74bc556",
+    "appearance/source/render_appearance.py": "6711d5f4216c81c201979495c31dd1945847f807b03235d3fe5cfc0a5fb25276",
+    "appearance/validation.json": "499ee083faacc978c4fb38b55ad05221a3a92dff22b360f42e6d6fb48c369730",
+    "appearance/render-geometry-check.json": "a3a0ba8aaa5f51f18dee46cd083928600afd7c5b2b60d0f8e93a80a39e5a8ac8",
+    "multicolor/a1-four-tool-core.3mf": "a9929cb9259c3c18c87b2653af119035e35bbc26f93d72ba4332552b0d3dc5b6",
+    "multicolor/color-evidence.json": "716682df82ff014d7daa17f8732c8930d81e40de2b63179c9e149dc64c316b64"
+  },
+  "thumbnail_encoder": "Pillow 13.0.0, libwebp 1.6.0, Lanczos 640×480, quality 92 method 6",
+  "views": {
+    "front": {
+      "png_sha256": "783bd1dad115101fe275c5ca05dcf6f5a26708053d78c71c45e9f07ffbbf274b",
+      "rgba_sha256": "e2bdfe622425b275bde8306d8a6bf1be7d6bc4c20ff651bb10ee7eca2a45960c",
+      "png_bytes": 1389226,
+      "thumb_sha256": "4cf5a42f33195c50e8a24ec25e270c0a49e9be8fd441c6e929eb111b8e373f6c",
+      "thumb_bytes": 30252,
+      "thumbnail": "display/front-640.webp",
+      "historical": "https://github.com/hplin50643/taiwan-buildings-3d/blob/f71c860be5a5d2e13b60e04c9060a92cec905bfa/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%81%AF%E5%90%88%E5%A4%A7%E5%AD%B8/buildings/bajia-a1-science-engineering-1/appearance/previews/front.png",
+      "full_path": "previews/front.png",
+      "full_sha256": "783bd1dad115101fe275c5ca05dcf6f5a26708053d78c71c45e9f07ffbbf274b",
+      "full_bytes": 1389226
+    },
+    "rear": {
+      "png_sha256": "230319b46adeb53622b75dd169dbcfabc054aaf71c6c2abcbea3125395a46ded",
+      "rgba_sha256": "737301ea89f762d2fc25105ff5fddd7b21807e67b274b24c9979d09042033bce",
+      "png_bytes": 1265013,
+      "thumb_sha256": "9f14c58f1aa8e2b4230c0e006c47a90f083afb3000355a69559b2508e2248acc",
+      "thumb_bytes": 28736,
+      "thumbnail": "display/rear-640.webp",
+      "historical": "https://github.com/hplin50643/taiwan-buildings-3d/blob/f71c860be5a5d2e13b60e04c9060a92cec905bfa/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%81%AF%E5%90%88%E5%A4%A7%E5%AD%B8/buildings/bajia-a1-science-engineering-1/appearance/previews/rear.png",
+      "full_path": "previews/rear.png",
+      "full_sha256": "230319b46adeb53622b75dd169dbcfabc054aaf71c6c2abcbea3125395a46ded",
+      "full_bytes": 1265013
+    },
+    "roof": {
+      "png_sha256": "3dadf2dbd2929c6117b86926e4f7c27cfd3991b2b2a032e6586c60cfad089f07",
+      "rgba_sha256": "56ad4f734d080a895bf076eb8fc19cc0bd44542350f724e2522d3ce2f6b86c4d",
+      "png_bytes": 1383601,
+      "thumb_sha256": "d03960832847be9505e786efa8322b4c1cef62280b3a536604b1bd3e3d9f8f8a",
+      "thumb_bytes": 26440,
+      "thumbnail": "display/roof-640.webp",
+      "historical": "https://github.com/hplin50643/taiwan-buildings-3d/blob/f71c860be5a5d2e13b60e04c9060a92cec905bfa/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%81%AF%E5%90%88%E5%A4%A7%E5%AD%B8/buildings/bajia-a1-science-engineering-1/appearance/previews/roof.png",
+      "full_path": "previews/roof.png",
+      "full_sha256": "3dadf2dbd2929c6117b86926e4f7c27cfd3991b2b2a032e6586c60cfad089f07",
+      "full_bytes": 1383601
+    }
+  }
+}
