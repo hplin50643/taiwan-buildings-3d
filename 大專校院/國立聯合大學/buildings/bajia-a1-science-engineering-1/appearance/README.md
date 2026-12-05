@@ -2,9 +2,9 @@
 
 展示與建模不受四色或印表機工具數限制。此版以已核實照支持的七個細材質身分，呈現米白牆／淺框、磚橘紅貼面、灰立面、灰綠屋面、深藍太陽能板、青綠玻璃與獨立深灰展示底板。八個語意網格保留，材質可繼續編輯、細分；七種是目前資料支持的分組，不是日後色數上限。
 
-| 正面 | 背面 | 屋面與太陽能板 |
+| 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![多材質展示正面](previews/front.png) | ![多材質展示背面](previews/rear.png) | ![屋面與太陽能板分色](previews/roof.png) |
+| [![七材質外觀主版正面](display/front-640.webp)](previews/front.png)<br>正面 | [![七材質外觀主版背面](display/rear-640.webp)](previews/rear.png)<br>背面 | [![七材質外觀主版屋面與太陽能板](display/roof-640.webp)](previews/roof.png)<br>屋面與太陽能板 |
 
 [通用七材質 3MF](a1-appearance-core.3mf) · [可編輯色表](palette.json) · [可編輯展示場景](scene.blend) · [來源與配色界線](../multicolor/COLOR-EVIDENCE.zh-TW.md) · [已公開細材質表](../multicolor/color-evidence.json) · [另選四色列印合併方案](../multicolor/README.md)
 
@@ -42,3 +42,5 @@ blender -b --factory-startup --python appearance/source/verify_exchange_scene.py
 ```
 
 建檔只用 Python 標準函式庫；交換驗證使用 NumPy 與 lib3mf。驗證確認：原 XML 座標字串／三角形索引／變換完全保留、重建 SHA256 相同、單色編輯不動其他色及幾何、八區 SDK 匯入有效且有向流形、七色指派一致，並另行重開原場景對照。SDK 的幾何讀值是 float32，這與 XML 雙精度逐值保留是不同檢查；四個已知退化旗標照實列出。結果見 [交換驗證](qa/exchange-validation.json) 與 [場景對照](qa/scene-exchange-validation.json)。原場景及三張已驗預覽沒有改動，因此未重渲染、未重切片。
+
+展示用 640 px WebP 與原尺寸檔案的[校驗紀錄](display/preview-proof.json)。新版縮圖沿用同一套七材質模型，不改配色、幾何或列印檔；點圖查看原尺寸。

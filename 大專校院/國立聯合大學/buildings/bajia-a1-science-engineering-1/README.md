@@ -4,7 +4,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![A1 七材質外觀主版正面預覽](appearance/previews/front.png) | ![A1 七材質外觀主版背面預覽](appearance/previews/rear.png) |  |
+| [![七材質外觀主版正面](appearance/display/front-640.webp)](appearance/previews/front.png)<br>正面 | [![七材質外觀主版背面](appearance/display/rear-640.webp)](appearance/previews/rear.png)<br>背面 | [![七材質外觀主版屋面與太陽能板](appearance/display/roof-640.webp)](appearance/previews/roof.png)<br>屋面與太陽能板 |
 
 依國立聯合大學公開校園地圖及外觀照片製作的近似建築模型，包含 A1a、A1b、A1c 所屬建築群。不是測繪模型，亦未做實體試印。
 
