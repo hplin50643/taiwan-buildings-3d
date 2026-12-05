@@ -4,7 +4,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![七材質外觀主版正面](display/front-640.webp)](previews/front.png)<br>正面 | [![七材質外觀主版背面](display/rear-640.webp)](previews/rear.png)<br>背面 | [![七材質外觀主版屋面與太陽能板](display/roof-640.webp)](previews/roof.png)<br>屋面與太陽能板 |
+| [![七材質外觀主版正面](display/front-640.webp)](previews/front.webp)<br>正面 | [![七材質外觀主版背面](display/rear-640.webp)](previews/rear.webp)<br>背面 | [![七材質外觀主版屋面與太陽能板](display/roof-640.webp)](previews/roof.webp)<br>屋面與太陽能板 |
 
 [通用七材質 3MF](a1-appearance-core.3mf) · [可編輯色表](palette.json) · [可編輯展示場景](scene.blend) · [來源與配色界線](../multicolor/COLOR-EVIDENCE.zh-TW.md) · [已公開細材質表](../multicolor/color-evidence.json) · [另選四色列印合併方案](../multicolor/README.md)
 
@@ -44,3 +44,5 @@ blender -b --factory-startup --python appearance/source/verify_exchange_scene.py
 建檔只用 Python 標準函式庫；交換驗證使用 NumPy 與 lib3mf。驗證確認：原 XML 座標字串／三角形索引／變換完全保留、重建 SHA256 相同、單色編輯不動其他色及幾何、八區 SDK 匯入有效且有向流形、七色指派一致，並另行重開原場景對照。SDK 的幾何讀值是 float32，這與 XML 雙精度逐值保留是不同檢查；四個已知退化旗標照實列出。結果見 [交換驗證](qa/exchange-validation.json) 與 [場景對照](qa/scene-exchange-validation.json)。原場景及三張已驗預覽沒有改動，因此未重渲染、未重切片。
 
 展示用 640 px WebP 與原尺寸檔案的[校驗紀錄](display/preview-proof.json)。新版縮圖沿用同一套七材質模型，不改配色、幾何或列印檔；點圖查看原尺寸。
+
+三張原尺寸圖也已改用無失真 WebP。原 PNG 的歷史連結與校驗碼保存在[校驗紀錄](display/preview-proof.json)，重繪 PNG 僅需放於暫存。安裝 Pillow 後執行 `python appearance/source/verify_display.py` 核對；如要加入獨立重繪的檢查，將暫存 previews 目錄放在命令最後。
