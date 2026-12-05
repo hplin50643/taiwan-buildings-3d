@@ -10,8 +10,9 @@ subprocess.run([sys.executable,str(R/'build_model.py')],check=True)
 subprocess.run([args.blender,'-b','-t',args.threads,'--python-exit-code','1','--python',str(R/'render_model.py')],check=True)
 files=['model.stl','model.3mf','mesh.json','palette.json']+['previews/'+n+'.png' for n in ['front','rear','elevation','top','left_oblique']]
 hashes={}
+original=json.loads((A/'qa/isolated-rebuild.json').read_text())['files_identical']
 for n in files:
- assert (R/n).read_bytes()==(A/n).read_bytes(),n
- hashes[n]=hashlib.sha256((A/n).read_bytes()).hexdigest()
-(A/'qa/isolated-rebuild.json').write_text(json.dumps(dict(method='Independent directory geometry generation and full five-view Blender render using delivered rebuild.py, fail-on-Python-error; exact bytes',files_identical=hashes,all_five_previews_identical=True,delivered_generators_sha256={n:hashlib.sha256((A/n).read_bytes()).hexdigest() for n in ["build_model.py","render_model.py"]}),indent=2)+'\n')
+ assert (n.startswith('previews/') and not (A/n).exists()) or (R/n).read_bytes()==(A/n).read_bytes(),n
+ hashes[n]=hashlib.sha256((R/n).read_bytes()).hexdigest()
+ assert hashes[n]==original[n], n
 print('INDEPENDENT REBUILD ALL NINE ARTIFACTS EXACT')
