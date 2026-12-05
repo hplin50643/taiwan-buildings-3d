@@ -1,0 +1,280 @@
+{
+  "blender": "4.3.2",
+  "archive_commit": "4c7f6ac160c7fd655a7ce0aff54a927b4a268b25",
+  "pixel_mode": "RGBA",
+  "geometry_changed": false,
+  "model_sha256": {
+    "model.stl": "061812d33bb8aced519a7a6344d30190401af9206341c33e0796a29857fb3a90",
+    "model.obj": "5b1778e971a82882f388e5dff32d20c52ce933860b6ffa64d94f2b3f7cb2e978",
+    "scene.blend": "600a0e8c7090516ff15a74b7e056066c7a6a5d9e6bbc6d04dddb058f2c96de0d",
+    "appearance.3mf": "8026baa7a74b37fc9a55e604a018850c96f5c237e532634386bec22bc1b4d014",
+    "color-mesh.npz": "b40dec1c44a85fbb58fa05712aa8d15419c67c9304de7dcbfe839fb732f659f4",
+    "palette.json": "d4f5829a542eadd23f69c0e7790371da7386d10d87dcfe9dee9bcb2ebf71289a",
+    "render_color.py": "1aecfef324529e05a124b10a1f27a0c41d9bfe58a8b7694b0062d1009d66fbd0",
+    "verify_color_scene.py": "136d5bb1e88e1111c9828f8d1052324ac384e0e55f1694166e52bff2cbbe47c5",
+    "DELIVERY-QA.json": "c03ca7dd6195c07db568f52c88f76bc6de8b05b2a3832f1d61fa35f77ca8acfd",
+    "SOURCE-REVIEW-RECONCILIATION-FREEZE-MANIFEST.json": "26e9e625dbe71a4cf3b0061b546fdf856fd48a553007dc68646f11385a31f34c"
+  },
+  "views": {
+    "back": {
+      "source": {
+        "bytes": 786506,
+        "sha256": "19c9e00c59c2d8eb78322ff154146359b0252a977e1f221bf51e1795ca6e6c9a"
+      },
+      "replay": {
+        "bytes": 786506,
+        "sha256": "b1130a51aa891d0dba49170d878f733c17e151d2101c042906b75dee4e90e0f9"
+      },
+      "full": {
+        "bytes": 252374,
+        "sha256": "99430929aea6dff6755939b7a89e00e39076940ed7394d1ea1cb486999e302a1"
+      },
+      "thumb": {
+        "bytes": 3850,
+        "sha256": "92055808cb332b024fb32575cb183820aa4419e5e685dc5427e138927ced9248"
+      },
+      "rgba_sha256": "f85bfc2435bcf162e1d7fe8af9e924e0a11c3b0575346b8d619e2077ff91d786",
+      "size": [
+        1200,
+        900
+      ],
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/4c7f6ac160c7fd655a7ce0aff54a927b4a268b25/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-humanities-social-sciences/back.png",
+      "full_path": "back.webp",
+      "thumbnail": "display/back-640.webp"
+    },
+    "east": {
+      "source": {
+        "bytes": 767129,
+        "sha256": "11b284d908f3e0b37b546d8ada5effa3d2303818a2d3d510d47b79a297b6603a"
+      },
+      "replay": {
+        "bytes": 767129,
+        "sha256": "ba0038055345545e640962dc30fd9cada1236da5f1ba363bdff49be8205f585e"
+      },
+      "full": {
+        "bytes": 250644,
+        "sha256": "98dc02deb439bc005d3819060af8f0ed625be7816170973ca861c7f0e5badf62"
+      },
+      "thumb": {
+        "bytes": 2632,
+        "sha256": "364612b37b1cc0d255133bd26eba09db59467120addc35bd9c5a61b64eaa5071"
+      },
+      "rgba_sha256": "285b10d8f10a7a06ea0faddea2ee79e652be6aac6a90ea51e73135f5fc499301",
+      "size": [
+        1200,
+        900
+      ],
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/4c7f6ac160c7fd655a7ce0aff54a927b4a268b25/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-humanities-social-sciences/east.png",
+      "full_path": "east.webp",
+      "thumbnail": "display/east-640.webp"
+    },
+    "entry-detail": {
+      "source": {
+        "bytes": 1241451,
+        "sha256": "7418b7525bbf7fb7dd2b6760f70aa3238cbced739b96ed7f74cbf6cb6da9b0ac"
+      },
+      "replay": {
+        "bytes": 1241451,
+        "sha256": "18f9deb4ec22b11fb4dd08a2c7a0a66dfa1ef9feb5eb1954bdd3cd33e0f7fa56"
+      },
+      "full": {
+        "bytes": 640504,
+        "sha256": "56f2f05ad81ee44605409b59390f9d49e2d143c04218f1ea6f114d9028af237d"
+      },
+      "thumb": {
+        "bytes": 17730,
+        "sha256": "05db5e4cadf6992435d2b51bd98023366b21fe1028f1a203785a4f0bf998dda5"
+      },
+      "rgba_sha256": "b645bc098fec982b85efa7b6e6c31a79f9ba985d8ad770e656f812c58b80e57e",
+      "size": [
+        1200,
+        900
+      ],
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/4c7f6ac160c7fd655a7ce0aff54a927b4a268b25/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-humanities-social-sciences/entry-detail.png",
+      "full_path": "entry-detail.webp",
+      "thumbnail": "display/entry-detail-640.webp"
+    },
+    "facade-detail": {
+      "source": {
+        "bytes": 915868,
+        "sha256": "ec4bc6b40d1cf1b888aedd852c9bbc1b374a4c89777523403de829dcc0a93365"
+      },
+      "replay": {
+        "bytes": 915868,
+        "sha256": "13d169c06ca9cb849bf8f5766d883e91e83a751a4140ff783738d2d934914080"
+      },
+      "full": {
+        "bytes": 339998,
+        "sha256": "8c3d6ae9253a4a4d8c3356e2741f5835697c50231d13a0685443fd5fe1f4ffd5"
+      },
+      "thumb": {
+        "bytes": 6554,
+        "sha256": "6aa21ac60a4b7ba782e3ff4911091d43434bd7caacdff6da439a4ba88dfaf1ba"
+      },
+      "rgba_sha256": "880bfd692b15a7ad7f27191fc8b36659d284245efe5f623331e67501116870f8",
+      "size": [
+        1200,
+        900
+      ],
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/4c7f6ac160c7fd655a7ce0aff54a927b4a268b25/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-humanities-social-sciences/facade-detail.png",
+      "full_path": "facade-detail.webp",
+      "thumbnail": "display/facade-detail-640.webp"
+    },
+    "front": {
+      "source": {
+        "bytes": 822847,
+        "sha256": "4c0e618d8281edb5a079547f2bc54cff43e7945239c7f6e5b3f6c24a6f0d6357"
+      },
+      "replay": {
+        "bytes": 822847,
+        "sha256": "57874752813b04768a4d8ab004aa757cb60a8a98afe1f9cab9113ce4cd46ebc6"
+      },
+      "full": {
+        "bytes": 301310,
+        "sha256": "5f3475543b8eeb428e26fedafd56342d80392439e2029ac17741d327719d369b"
+      },
+      "thumb": {
+        "bytes": 8696,
+        "sha256": "5ea36b76419ccec0ac81b3e9e13060aa07144395669da03912205066b6fdc7b8"
+      },
+      "rgba_sha256": "e93b9b361267cd35e4ca81216a269af7cb4260ec9081b2ad1d05974bbd7eed8a",
+      "size": [
+        1200,
+        900
+      ],
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/4c7f6ac160c7fd655a7ce0aff54a927b4a268b25/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-humanities-social-sciences/front.png",
+      "full_path": "front.webp",
+      "thumbnail": "display/front-640.webp"
+    },
+    "preview": {
+      "source": {
+        "bytes": 770092,
+        "sha256": "2703ba42fb32077f49b0cd5acacae6e1d80a96978f80cdf6adf71def4fb44e2a"
+      },
+      "replay": {
+        "bytes": 770092,
+        "sha256": "95f25a9865760755ebc192f4ea4170bc22ba5d670905fab0bf70a109bf0fd83e"
+      },
+      "full": {
+        "bytes": 250218,
+        "sha256": "094ff1400b8e2194794d0105c321b42e8c324dfe3d79cd5539ba025f0f8c6fc2"
+      },
+      "thumb": {
+        "bytes": 8568,
+        "sha256": "6d33dcf8d0f0ea0495970a51d386f1cd0d147433d63a60b4cc1d9561c6179f91"
+      },
+      "rgba_sha256": "291a5fa48b1702f14d7200cbed59c1065b1971e6c720250a8e0382f5ae2d1486",
+      "size": [
+        1200,
+        900
+      ],
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/4c7f6ac160c7fd655a7ce0aff54a927b4a268b25/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-humanities-social-sciences/preview.png",
+      "full_path": "preview.webp",
+      "thumbnail": "display/preview-640.webp"
+    },
+    "rear": {
+      "source": {
+        "bytes": 739345,
+        "sha256": "1f2dab18d55977c9a3dd272c370c95767e451daa9fe38d2c0e67da2bb976f441"
+      },
+      "replay": {
+        "bytes": 739345,
+        "sha256": "c3b7fe94a15e4352574a323d6b564bca81132a9694be74805669486aee4c101c"
+      },
+      "full": {
+        "bytes": 220048,
+        "sha256": "90fa6c8c6fcd1c6f42a382edeea2d284452bfcb214d2dfd311cdcb3b7d28abb0"
+      },
+      "thumb": {
+        "bytes": 4850,
+        "sha256": "db3994a165f0a4b07d37ed62dab0f5124230c375cd957aaf16ec3d69f7b7a5b8"
+      },
+      "rgba_sha256": "0f1c42fb8b21a049a9c741dfe2a6d05b001822b242582263fb4d5dc96fa93fc5",
+      "size": [
+        1200,
+        900
+      ],
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/4c7f6ac160c7fd655a7ce0aff54a927b4a268b25/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-humanities-social-sciences/rear.png",
+      "full_path": "rear.webp",
+      "thumbnail": "display/rear-640.webp"
+    },
+    "roof-detail": {
+      "source": {
+        "bytes": 1101192,
+        "sha256": "2a8945f5e5bd2e01205039421bbc8b9cd1cb1d77595cd88dbdc82a716a486e9b"
+      },
+      "replay": {
+        "bytes": 1101192,
+        "sha256": "d9c5e6f0c3bdd377fa1cac297293c14741a9622ab9d0c8fa39da2e688ea7f24a"
+      },
+      "full": {
+        "bytes": 519870,
+        "sha256": "3ea910063c52c7a00b98f6e17330c1f364b68b400886699b266b336acf33bd45"
+      },
+      "thumb": {
+        "bytes": 13920,
+        "sha256": "70d9ad83fa657040b89968f866614aa74330176f9a5df076a7d6995c85a57ed4"
+      },
+      "rgba_sha256": "eeb5eda6aaadd01909c11f3c152a9b050e011b0482169506842ecd0efad6bcaf",
+      "size": [
+        1200,
+        900
+      ],
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/4c7f6ac160c7fd655a7ce0aff54a927b4a268b25/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-humanities-social-sciences/roof-detail.png",
+      "full_path": "roof-detail.webp",
+      "thumbnail": "display/roof-detail-640.webp"
+    },
+    "top": {
+      "source": {
+        "bytes": 980974,
+        "sha256": "b6d643c896d6bf6b13fa2267052cd5c4343ee9448c48c3ab0ca607e2f7a96737"
+      },
+      "replay": {
+        "bytes": 980974,
+        "sha256": "a05e31409eba120090f53f4c3ed83f39b016436e30dc57fcc47df935d6e49094"
+      },
+      "full": {
+        "bytes": 390172,
+        "sha256": "f3335b717351a1decf8d8d5c7a82b444f75050f2955cd758ad8202a6428e9a08"
+      },
+      "thumb": {
+        "bytes": 4914,
+        "sha256": "1856d64439d6e31eacaebb5cf85bfd55f8f17961c9bd7f440ddec68994546a78"
+      },
+      "rgba_sha256": "df1552adf7adb30014e01830619a167ccef9ba44c8ee60079ba82f70c06844e7",
+      "size": [
+        1200,
+        900
+      ],
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/4c7f6ac160c7fd655a7ce0aff54a927b4a268b25/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-humanities-social-sciences/top.png",
+      "full_path": "top.webp",
+      "thumbnail": "display/top-640.webp"
+    },
+    "west": {
+      "source": {
+        "bytes": 788769,
+        "sha256": "58c3c88221c8d95ecb522b0d7069a683f85699e00ed82b906f045a787f2fc8cd"
+      },
+      "replay": {
+        "bytes": 788769,
+        "sha256": "4ce70a251993258ead4566a5329b6f7134cc00345f45b6114facdf58cda920c5"
+      },
+      "full": {
+        "bytes": 271070,
+        "sha256": "02fefd247be7c3efae1e4b059b7f69d2873c64f7adedb866ac07970daaf838bf"
+      },
+      "thumb": {
+        "bytes": 4488,
+        "sha256": "d5350545f05ae8d4ad378857323344c1c5edbbd2822f9b04c80920f820ca0be6"
+      },
+      "rgba_sha256": "a1c676e9b9e7219eb44152c82f1aaa8381801eb5e4e2b1139bc7b50a3e7a532a",
+      "size": [
+        1200,
+        900
+      ],
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/4c7f6ac160c7fd655a7ce0aff54a927b4a268b25/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-humanities-social-sciences/west.png",
+      "full_path": "west.webp",
+      "thumbnail": "display/west-640.webp"
+    }
+  }
+}

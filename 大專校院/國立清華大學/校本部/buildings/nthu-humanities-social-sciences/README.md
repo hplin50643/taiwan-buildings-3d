@@ -2,12 +2,12 @@
 
 **局部補色未完成：僅冠前、前鐘亭柱及兩斜檐鼻端灰色；塔身、主牆與其餘未知面未完成。跨年代外觀近似，非2026全貌。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。同項目`nthu-humanities-social-sciences`／`count_delta=0`，不新增套數。
 
-| 前斜視 | 後斜視 | 正面 |
+| 視角一 | 視角二 | 視角三 |
 |---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![真檐鼻](entry-detail.png) | ![塔冠柱](facade-detail.png) |
-| ![未知屋面](roof-detail.png) | | |
+| [![前斜視](display/preview-640.webp)](preview.webp)<br>前斜視 | [![後斜視](display/rear-640.webp)](rear.webp)<br>後斜視 | [![正面](display/front-640.webp)](front.webp)<br>正面 |
+| [![背面](display/back-640.webp)](back.webp)<br>背面 | [![西側](display/west-640.webp)](west.webp)<br>西側 | [![東側](display/east-640.webp)](east.webp)<br>東側 |
+| [![頂視](display/top-640.webp)](top.webp)<br>頂視 | [![真檐鼻](display/entry-detail-640.webp)](entry-detail.webp)<br>真檐鼻 | [![塔冠柱](display/facade-detail-640.webp)](facade-detail.webp)<br>塔冠柱 |
+| [![未知屋面](display/roof-detail-640.webp)](roof-detail.webp)<br>未知屋面 | | |
 
 ## 材色範圍
 
@@ -34,7 +34,13 @@
 **未實際列印。** 2材展示不是已驗四色切片工程；材料映射、支撐與薄部強度另驗。
 
 ## 本次與歷史 QA
-本次使用 `BELFRY-RETURN-SOURCE-QA.json`、COLOR-ASSIGNMENT / COLOR-FORMAT-GEOMETRY / SCENE QA。歷史程式、來源、文件與 QA 原樣副本位於 `qa/belfry-return-previous/`；其他舊獨立審核、FREEZE及交付紀錄只對應舊版，不能作本次放行。十圖及本次獨立審核完成後才凍結，尚未發布。
+本次使用 `BELFRY-RETURN-SOURCE-QA.json`、COLOR-ASSIGNMENT / COLOR-FORMAT-GEOMETRY / SCENE QA。歷史程式、來源、文件與 QA 原樣副本位於 `qa/belfry-return-previous/`；其他舊獨立審核、FREEZE及交付紀錄只對應舊版，不能作本次放行。現行 10 張圖已自目前的模型重繪、逐像素比對。點縮圖可開原尺寸無失真 WebP；原始交付 PNG 與 QA 以固定提交留存。
 
 ## English limitations
 Retain all 12 originally colored faces. Add only 12 original bounded vertical return faces of the two front belfry posts, inferred continuous gray with the four observed front-post faces. Total 24 colored and 4,182 unknown-neutral triangles. Return colors are same-member inference, not direct individual photo confirmation. Rear posts, caps, crown returns, eave returns/tops/undersides/brackets and mixed tower/wing walls remain neutral. Shadow is not black material. Original 4,206 triangles and STL/OBJ/build bytes unchanged. The sculptural saddle remains an approximation. Cross-era references with unknown capture dates do not establish a 2026 current condition. Photos private, no texture redistribution. Not physically printed or validated multicolor slicing.
+
+## 展示圖校驗
+
+[展示圖像素與來源清單](display/preview-proof.json) 記錄四通道像素 SHA-256；[原始交付快照](https://github.com/hplin50643/taiwan-buildings-3d/blob/4c7f6ac160c7fd655a7ce0aff54a927b4a268b25/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-humanities-social-sciences/SOURCE-REVIEW-RECONCILIATION-FREEZE-MANIFEST.json) 綁定固定提交的 PNG 與當時檔案，並非對當前 WebP 重新簽發的 QA。
+
+驗證現行檔案可執行 `sha256sum -c SHA256SUMS` 與 `python verify_display.py`。若需重繪，請在暫存副本以 Blender 4.3.2 執行 `render_color.py`，再從現行模型目錄執行 `python verify_display.py /暫存模型目錄`；PNG 為暫存輸出，不屬現行交付。
