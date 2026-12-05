@@ -1,0 +1,68 @@
+{
+  "blender": "4.3.2",
+  "archive_commit": "654ddcb0b5d85e4bc43f32e9cdc0ba75278b9b33",
+  "source_sha256": {
+    "model.stl": "043b6cb6208f9b56562d007cdbcc7b69e90081bcebffb8185fde6b88bed7724b",
+    "appearance/nuuv2-appearance.3mf": "bbd64292da5ff88fcc53743aca7e050e867a0dadea98a05b377b60717b627d23",
+    "appearance/scene.blend": "996a1c00acb20b2fd27b22471bb694c33a1824da5b1801da08f17bbe4af78f55",
+    "appearance/palette.json": "bfa26ec503049d8681913bc0103b198e1becb6a1b1b8dd5c3b30fbf5ac91ccde",
+    "appearance/face-materials.json": "1f4dad855707d46043e75de9bcea6d33c7d7fad9bcff6366f147b7354ac721f1",
+    "appearance/source/render_appearance.py": "86c6742ddfbe0f26b6c803a571a5bae7fc9fbe1ace9ec57662e347d9cb258af4",
+    "appearance/qa/render-manifest.json": "1f04a2e1a38abc0ff864d27405cdb3be1d9cb4b05c93f81286ba6c7ac23db7d4",
+    "appearance/rebuild-source.zip": "5d91964beece8787dce1797b1c4c015646418a405c386791040333698e8c34eb"
+  },
+  "views": {
+    "front": {
+      "png_path": "previews/front.png",
+      "png_sha256": "5872b7b0105ff19d1df9dea73a5e0913502e227ccb0088e787d75c38871ff207",
+      "png_bytes": 1704937,
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/654ddcb0b5d85e4bc43f32e9cdc0ba75278b9b33/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%81%AF%E5%90%88%E5%A4%A7%E5%AD%B8/buildings/bajia-v2-landscape-restaurant/appearance/previews/front.png",
+      "full_path": "previews/front.webp",
+      "full_sha256": "b1749446bdf89f2b926980e96c430dd5d241037ad41be32281f9de06a2afe76f",
+      "full_bytes": 429546,
+      "thumbnail": "display/front-640.webp",
+      "thumb_sha256": "283d82cbecf0e2780ae7c129a13e3fa382cc01a55503cabff8b21a69162b9ae9",
+      "thumb_bytes": 15738,
+      "rgba_sha256": "cdc2ffdc6973564aeb4c4e2677eae77d625b6a0ae68fd060752e17f6e451a316"
+    },
+    "rear": {
+      "png_path": "previews/rear.png",
+      "png_sha256": "581692a0454c88789e71aaac6e37a657482ad1d8c07e56dfe34a86fd2a2e307d",
+      "png_bytes": 1592666,
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/654ddcb0b5d85e4bc43f32e9cdc0ba75278b9b33/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%81%AF%E5%90%88%E5%A4%A7%E5%AD%B8/buildings/bajia-v2-landscape-restaurant/appearance/previews/rear.png",
+      "full_path": "previews/rear.webp",
+      "full_sha256": "82700483508935caf90b9c122a46b1cc344fcd435e9aa9d0fcbdd984d010cfec",
+      "full_bytes": 380936,
+      "thumbnail": "display/rear-640.webp",
+      "thumb_sha256": "2062c4c55821071bef08ffe458074fb747818f3756e5cf5c29966b77e8e93373",
+      "thumb_bytes": 10862,
+      "rgba_sha256": "6fbb42b75ad18d53d4e5d07a5d8bded20368c523bfd417ab77633c5dcbdd33f4"
+    },
+    "elevation": {
+      "png_path": "previews/elevation.png",
+      "png_sha256": "9c6fde12ee0122b7a8c6f039b0118c7fa14d09104d8dde55bec9303b93a040a8",
+      "png_bytes": 1681808,
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/654ddcb0b5d85e4bc43f32e9cdc0ba75278b9b33/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%81%AF%E5%90%88%E5%A4%A7%E5%AD%B8/buildings/bajia-v2-landscape-restaurant/appearance/previews/elevation.png",
+      "full_path": "previews/elevation.webp",
+      "full_sha256": "b5b94cdde9a6f656e5a5f6f16633d202e07cc1f8a85e735b4f56e1fb84f3f00c",
+      "full_bytes": 424362,
+      "thumbnail": "display/elevation-640.webp",
+      "thumb_sha256": "8b8ef845a17103457b87b1a3fed42c782ee5dbe2ff18cb5436cda4db940376df",
+      "thumb_bytes": 9834,
+      "rgba_sha256": "31960d1878b41d2efe95330db8fe3b8a85ce56f247d99b5a478e0bc16d0d932c"
+    },
+    "top": {
+      "png_path": "previews/top.png",
+      "png_sha256": "fae948bddc30c459f47e4d2c56ae079ce0fd90b7e1248e09fee10384a356dce0",
+      "png_bytes": 1642582,
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/654ddcb0b5d85e4bc43f32e9cdc0ba75278b9b33/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%81%AF%E5%90%88%E5%A4%A7%E5%AD%B8/buildings/bajia-v2-landscape-restaurant/appearance/previews/top.png",
+      "full_path": "previews/top.webp",
+      "full_sha256": "98a280bfc1228aadd7ea68aafda0275a67928fa0165f8a50233e705fc885ae77",
+      "full_bytes": 534536,
+      "thumbnail": "display/top-640.webp",
+      "thumb_sha256": "90f1af5ea39eb58822c3ca71fbefb27ee9dc9ad996061e90715c8355d961c883",
+      "thumb_bytes": 7274,
+      "rgba_sha256": "2f3a9a2caee343d18f54b0e3df02d3cd65da612249739b0cf3f1766e0d33a01c"
+    }
+  }
+}

@@ -5,7 +5,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面與來源支持區域<br>![正面](appearance/previews/front.png) | 未見外側背面中性<br>![背面](appearance/previews/rear.png) |  |
+| [![正面與來源支持區域](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面與來源支持區域 | [![背面（後側與未確認屋面保留中性色）](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面（後側與未確認屋面保留中性色） | [![正立面](appearance/display/elevation-640.webp)](appearance/previews/elevation.webp)<br>正立面 |
+| [![頂視](appearance/display/top-640.webp)](appearance/previews/top.webp)<br>頂視 |  |  |
 
 ## 七材質外觀版（2026-10-20）
 
@@ -44,3 +45,5 @@ T2機電中心位於旁邊，嚴格排除。立面厚度、背面低層及背側
 
 ## 實際模型尺寸
 150.0 × 88.0 × 56.3 mm（X × Y × Z，含底座）。
+
+點圖可開啟原尺寸無失真 WebP。
