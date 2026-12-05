@@ -19,6 +19,11 @@ def classify(tri):
  paint(box(-68.5,56.5,-33,7,30,36)&(n[:,2]>.2)&(n[:,1]<-.1),3,'directly_observed_long_front_roof_slope_red_tile_only')
  paint(box(25.5,52.5,7.5,36.5,65,78)&((n[:,1]<-.2)|(n[:,0]>.2)),4,'existing_ventilated_collar_front_right_gray_no_added_slats')
  paint(box(26.5,51.5,8.5,35.5,77.8,96.8)&(plane(1,8.5)|plane(0,51.5)),5,'observed_orange_headroom_front_right_no_logo')
+ # Two rear/left headroom side planes confirmed in the official aerial frame.
+ # Do not recolor the geometry's false solid top, rear roof or unregistered walls.
+ rear_head=(color==0)&box(26.5,51.5,8.5,35.5,77.8,96.8)&((plane(1,35.5)&(n[:,1]>.99))|(plane(0,26.5)&(n[:,0]<-.99)))
+ assert np.flatnonzero(rear_head).tolist()==[321,323,324,327]
+ paint(rear_head,5,'official_aerial_existing_upper_headroom_rear_left_orange_proxy')
  paint(hi[:,2]<=2.4001,0,'neutral_display_base')
  return color,why
 
@@ -45,7 +50,7 @@ def main():
  ('[Content_Types].xml',b'<?xml version="1.0" encoding="UTF-8"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="model" ContentType="application/vnd.ms-package.3dmanufacturing-3dmodel+xml"/></Types>'),
  ('_rels/.rels',b'<?xml version="1.0" encoding="UTF-8"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Target="/3D/3dmodel.model" Id="rel0" Type="http://schemas.microsoft.com/3dmanufacturing/2013/01/3dmodel"/></Relationships>'),
  ('3D/3dmodel.model',E.tostring(model,encoding='utf-8',xml_declaration=True))])
- (A/'palette.json').write_text(json.dumps({'materials':[{'id':n,'srgb':c} for n,c in PALETTE],'colors':'Official T2 MEP center photo1; uncalibrated proxies','scope':'Tower front/right violetgray brick, original cream bands, front gray ventilation collar and orange headroom, directly seen front red roof slope only. Low front unsegmented cream/brick facade and four unregistered pockets neutral. No fake glass, logo, equipment or rear symmetry.'},ensure_ascii=False,indent=2)+'\n')
+ (A/'palette.json').write_text(json.dumps({'materials':[{'id':n,'srgb':c} for n,c in PALETTE],'colors':'Official T2 street front and aerial rear-left photos; uncalibrated proxies','scope':'Tower front/right violetgray brick, original cream bands, front gray ventilation collar and orange headroom, directly seen front red roof slope only. Low front unsegmented cream/brick facade and four unregistered pockets neutral. The four vertical rear/left headroom triangles extend the existing orange material as a photo-supported approximation; no new logo, equipment, roof or whole facade symmetry.'},ensure_ascii=False,indent=2)+'\n')
  (A/'face-materials.json').write_text(json.dumps({'source_stl_sha256':SOURCE_SHA,'vertices':len(v),'triangles':len(f),'original_triangle_order_unchanged':True,'face_material_indices':colors.tolist(),'face_reasons':why.tolist()},indent=2)+'\n')
  print(json.dumps({'faces':len(f),'vertices':len(v),'materials':dict(zip([x[0] for x in PALETTE],np.bincount(colors).tolist()))}))
 if __name__=='__main__':main()
