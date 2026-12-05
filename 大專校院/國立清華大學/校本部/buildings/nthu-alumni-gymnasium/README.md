@@ -13,7 +13,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面與來源支持區域<br>![正面](appearance/previews/front.png) | 未知背牆中性／屋頂同系統延伸<br>![背面](appearance/previews/rear.png) |  |
+| [![正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面 | [![背面（側背 24 面同材質延伸為推估）](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面（側背 24 面同材質延伸為推估） | [![正立面](appearance/display/elevation-640.webp)](appearance/previews/elevation.webp)<br>正立面 |
+| [![頂視](appearance/display/top-640.webp)](appearance/previews/top.webp)<br>頂視 |  |  |
 
 ## 4 材質外觀版（2026-10-21）
 
@@ -79,6 +80,4 @@ python validate_model.py
 
 重跑：`python check_layers.py`，結果在`layer-check.json`。原始外觀來源與未見背面限制保持。
 
-
-## 實際STL正背並排
-
+展示圖取自現行側背補色模型；點圖可開啟原尺寸無失真 WebP。[預覽與歷史校驗紀錄](appearance/display/preview-proof.json)。
