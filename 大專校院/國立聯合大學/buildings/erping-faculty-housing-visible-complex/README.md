@@ -5,7 +5,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面與來源支持區域<br>![正面](appearance/previews/front.png) | 女兒牆外側推估補色，其餘背面中性<br>![背面](appearance/previews/rear.png) |  |
+| [![正面與來源支持區域](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面與來源支持區域 | [![背面（女兒牆外側部分為推估，其餘背面中性）](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面（女兒牆外側部分為推估，其餘背面中性） | [![正立面](appearance/display/elevation-640.webp)](appearance/previews/elevation.webp)<br>正立面 |
+| [![頂視](appearance/display/top-640.webp)](appearance/previews/top.webp)<br>頂視 |  |  |
 
 ## 本次屋頂女兒牆外側灰白補色（推估）
 
@@ -50,9 +51,11 @@
 - scene.blend：與STL一致的可編輯網格場景（另含攝影棚地面）
 - previews/front.png、rear.png：實際STL全幅前後視圖
 - validate_model.py、validation.json：原始法線、邊、頂點連結、連通與尺寸檢查
-- rebuild-check.json、blender-stl-agreement.json、SHA256SUMS：重建與交付核對
+- rebuild-check.json、blender-stl-agreement.json、SHA256SUMS：原幾何交付紀錄（其中 SHA256SUMS 為歷史清單，現行交付請以 PUBLIC-MODEL-SHA256SUMS 為準）
 
 安裝requirements.txt後執行python build_model.py；再執行python validate_model.py model.stl --longest-edge 150 --output validation.json。Blender 4.3.2執行blender -b -t 2 -P render_preview.py可重建預覽與場景。
 
 ## 實際模型尺寸
 110.0 × 150.0 × 103.3 mm（X × Y × Z，含底座）。
+
+點圖可開啟原尺寸無失真 WebP。

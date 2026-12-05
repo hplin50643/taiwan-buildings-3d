@@ -1,0 +1,68 @@
+{
+  "blender": "4.3.2",
+  "archive_commit": "24c3e37411cd6f7307653480fbb47342c79d1a54",
+  "source_sha256": {
+    "model.stl": "0e82c74526433d5037a26c5e25ed0cababf52aa95a339250e4c5e492fccedd35",
+    "appearance/nuufac-appearance.3mf": "0dd219262ab5e2fe301761364b5de1d758812144a9ae7c626989b79b4bd32827",
+    "appearance/scene.blend": "a7d687d9f6691b5ea61e6639d9a3424f8f2124e22923aafbe810c22f8d495c3f",
+    "appearance/palette.json": "2ea0381dd1a7d44db8593eb087a84eedab42f6477ef857f03927a23786dae877",
+    "appearance/face-materials.json": "a4e3fed95323fbd05664508eea76437cbb00c7b54965f667ac17a8392966c614",
+    "appearance/source/render_continuous_walls.py": "c7d15805688e1d14c2acb20bb358d240ada0e2bae33a38ce871ac8f26547b52f",
+    "appearance/qa-continuous-walls/render-manifest.json": "a434d2136f59197c211d43eded3bee0a70f6608ce3bb74c380246ac1e92506a7",
+    "appearance/rebuild-source.zip": "dff14408d321dd11c6dd0ae80a4433d5ddeb0a66c63186032914a4069b7ba4cf"
+  },
+  "views": {
+    "front": {
+      "png_path": "previews/front.png",
+      "png_sha256": "bce53e4323de1c21b0ade651d8f1359644474a8913d7a4ad923f073dc6326b79",
+      "png_bytes": 1682716,
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/24c3e37411cd6f7307653480fbb47342c79d1a54/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%81%AF%E5%90%88%E5%A4%A7%E5%AD%B8/buildings/erping-faculty-housing-visible-complex/appearance/previews/front.png",
+      "full_path": "previews/front.webp",
+      "full_sha256": "b7ec915d895822d2209b075e3383d349473ba604781604937ee516b12df9ae46",
+      "full_bytes": 456304,
+      "thumbnail": "display/front-640.webp",
+      "thumb_sha256": "7fecaa528412206349f33736eebb0d0fa87a4dbc8d6bc630c8c957f25bada723",
+      "thumb_bytes": 13344,
+      "rgba_sha256": "deb97bb74d5df400d0aac7b3971c76190cd99f0abb852237d6e40f3c74d762b9"
+    },
+    "rear": {
+      "png_path": "previews/rear.png",
+      "png_sha256": "788585ad3704ed1b96caaa27c0042c0358c01f2f470a3207c1db1dd531f03936",
+      "png_bytes": 1632321,
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/24c3e37411cd6f7307653480fbb47342c79d1a54/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%81%AF%E5%90%88%E5%A4%A7%E5%AD%B8/buildings/erping-faculty-housing-visible-complex/appearance/previews/rear.png",
+      "full_path": "previews/rear.webp",
+      "full_sha256": "4274ce21352860a25706eca0189cb7d2d651049a328db1f2d9fce5d41fe581c3",
+      "full_bytes": 456404,
+      "thumbnail": "display/rear-640.webp",
+      "thumb_sha256": "ddfa1bc7e6a451219e1539963e13eef2d6668a90c3164c23468350615ebef530",
+      "thumb_bytes": 8206,
+      "rgba_sha256": "50e2f1ab8da8f20c5272bdecc38ebda18dfc6db9a7d848fcf121052288be6f8a"
+    },
+    "elevation": {
+      "png_path": "previews/elevation.png",
+      "png_sha256": "86e8ad82fdf91f0a29ce6de1f98521dda08396ef514cdae35b3219f6bd181f10",
+      "png_bytes": 1558478,
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/24c3e37411cd6f7307653480fbb47342c79d1a54/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%81%AF%E5%90%88%E5%A4%A7%E5%AD%B8/buildings/erping-faculty-housing-visible-complex/appearance/previews/elevation.png",
+      "full_path": "previews/elevation.webp",
+      "full_sha256": "60df1e64da9f8a910e89d71b547c6768ab8c6f9f596c549fa0d988275d867766",
+      "full_bytes": 334874,
+      "thumbnail": "display/elevation-640.webp",
+      "thumb_sha256": "3a1e673a9d781d3d9cf85c9fc97b94fd9ec1098455f09877cac7ffe5b8d9dfc8",
+      "thumb_bytes": 5476,
+      "rgba_sha256": "ed9d0dccb4d47f631bf0a3ac5274bec8cc11529f120689d40660ca504551ec05"
+    },
+    "top": {
+      "png_path": "previews/top.png",
+      "png_sha256": "87d763f9e0ff303c3155be42c929e27f1b04b02fed412ae7f070a0f7c3a1c283",
+      "png_bytes": 1778746,
+      "archived_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/24c3e37411cd6f7307653480fbb47342c79d1a54/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%81%AF%E5%90%88%E5%A4%A7%E5%AD%B8/buildings/erping-faculty-housing-visible-complex/appearance/previews/top.png",
+      "full_path": "previews/top.webp",
+      "full_sha256": "88d6956e62215975f071ed89de09d0740c15ed99543d11e19527543fa957418d",
+      "full_bytes": 664476,
+      "thumbnail": "display/top-640.webp",
+      "thumb_sha256": "16ec38573ddf190414d17aec2881077c4a3bec94afa6364c4834aa63f9144037",
+      "thumb_bytes": 7732,
+      "rgba_sha256": "19054241767dc973d70c583eb004eb1163624d7ffb1e478cb22da90dd84b25db"
+    }
+  }
+}

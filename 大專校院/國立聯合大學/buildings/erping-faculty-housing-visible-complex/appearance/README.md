@@ -4,8 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>![正面](previews/front.png) | 未見長側與背牆中性<br>![背面](previews/rear.png) | ![正立面](previews/elevation.png) |
-| ![頂視](previews/top.png) |  |  |
+| [![正面與來源支持區域](display/front-640.webp)](previews/front.webp)<br>正面與來源支持區域 | [![背面（女兒牆外側部分為推估，其餘背面中性）](display/rear-640.webp)](previews/rear.webp)<br>背面（女兒牆外側部分為推估，其餘背面中性） | [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |
+| [![頂視](display/top-640.webp)](previews/top.webp)<br>頂視 |  |  |
 
 ## 本次屋頂女兒牆外側灰白補色（推估）
 
@@ -15,7 +15,7 @@
 
 本輪親看官方空拍與近景兩張。前側女兒牆外表呈灰白，與原牆同族；**屋內側較暗且有風化，故不一併塗灰白**。未單獨看見的後段外側仍是同構件延伸推估，不是背面照片確證。原照片 EXIF 指向 2025-03-02，日期時區未獨立核實，非 2026 現況。原陽台與窗框混合、圓弧樓梯及未建管線的簡化不變；藍色集熱設備不改稱已確證太陽光電。未實體試印，照片留私人研究不入公開包。
 
-新版 QA 在 `qa-continuous-walls/`，原歷史 QA 與根 `SHA256SUMS` 留存，本次新增 `PUBLIC-MODEL-SHA256SUMS`。由根目錄重建 `python appearance/source/build_continuous_walls.py`；交換驗證 `python appearance/source/verify_continuous_exchange.py`；渲染 `blender -b --python appearance/source/render_continuous_walls.py`；場景驗證 `blender -b --python appearance/source/verify_continuous_scene.py`。ZIP 包含原 STL、建模程式及選取域，不含照片。
+新版 QA 在 `qa-continuous-walls/`，原歷史 QA 與根 `SHA256SUMS` 留存，本次新增 `PUBLIC-MODEL-SHA256SUMS`。先將模型資料夾複製到暫存位置，再由該副本根目錄重建 `python appearance/source/build_continuous_walls.py`；交換驗證 `python appearance/source/verify_continuous_exchange.py`；渲染 `blender -b --python appearance/source/render_continuous_walls.py`；場景驗證 `blender -b --python appearance/source/verify_continuous_scene.py`。ZIP 包含原 STL、建模程式及選取域，不含照片。
 
 ## 前版說明與保留限制
 
@@ -34,7 +34,7 @@
 
 [原幾何與歷史來源限制](../README.md)
 
-## 重建與核驗
+## 前版重建紀錄（非目前女兒牆補色）
 
 安裝 [依賴](source/requirements.txt)，Blender 使用 4.3.2。由本資料夾上層提供原 model.stl：
 
@@ -54,3 +54,5 @@
 尺寸仍為 110 × 150 × 103.3 mm；原 STL、建模程式、場景及歷史 QA 保留。原層檢與薄特徵檢查本次未重跑，不能由材質 QA 代替。
 
 3MF 是同一網格的表面色，不是各材質各自封閉的分色實體、切片專案、噴頭映射或 G-code。切片 GUI、多材料路徑與實體列印未測；柱頭、屋簷、窗框及薄邊仍須評估材料、支撐及拆除風險，沒有保證可印或免支撐。
+
+展示縮圖及可點開的原尺寸檔案均為 WebP。四張 1200 × 1200 大圖為無失真編碼，解碼像素與已核驗原 PNG 完全一致。[歷史 PNG 與校驗紀錄](display/preview-proof.json)。安裝 Pillow 後執行 `python appearance/source/verify_display.py`；若要一併核對獨立重繪，可附上暫存的 `appearance/previews` 目錄。
