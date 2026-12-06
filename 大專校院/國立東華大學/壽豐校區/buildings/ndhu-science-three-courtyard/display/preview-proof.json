@@ -1,0 +1,154 @@
+{
+  "renderer": "Blender 4.3.2",
+  "archive_commit": "5057fdd6649516bbeb44ea62c89141beff111aa1",
+  "model_sha256": {
+    "model.stl": "eee26057d1f2169085e804651ff10ab65bf6ac5ef7a0ced8f7f385ddd99a641c",
+    "scene.blend": "e21ab366f5bfbbb594751425d6d702ffd86eacae92624d9eb495227bf47a7f16",
+    "render_preview.py": "d2f5eafe65bfac8fe186acf4bbdd9fb91dd9748bdc42becb6d33404f5c700efe",
+    "validation.json": "2a648755e34b71ca44a515e76a53eee2e1604fcd0163cac0e7e1089a5ee9855d",
+    "package-validation.json": "3eca6f692afc75a7931e59fc329f7428ca1ca6b305c4fbc5eb9e84edaeb28fe5",
+    "contour-validity-check.json": "2c7363b229adbff51793ad215071b80ab8c24c6527e3bdc8c23579413e8f6c62",
+    "thin-feature-check.json": "c539b9c2659f952d9b6c9407802797560824a2386bb701df6adfa946a7d86f58",
+    "render_piloti.py": "0ff5f3f4b44a5035c2406b045af750390b041723a3812adedf1e51e99d299ec6",
+    "piloti-opening-check.json": "b91def48cb0bbe12a20f3b57857674bd9dda3117836c51a048ed882e32e7a277"
+  },
+  "views": {
+    "front": {
+      "source_path": "previews/front.png",
+      "source_bytes": 717128,
+      "source_sha256": "2d08c1c33ea8b796b3de75eff493a6e0e5b94cde58cb4897d3a3969529c16ab6",
+      "source_rgba_sha256": "7af9581fe3c37755fa45753866cf9ccfa242805dff8ed1a0571f4a9457f6e400",
+      "source_size": [
+        900,
+        700
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/5057fdd6649516bbeb44ea62c89141beff111aa1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%9D%B1%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E5%A3%BD%E8%B1%90%E6%A0%A1%E5%8D%80/buildings/ndhu-science-three-courtyard/previews/front.png",
+      "files": {
+        "previews/front.webp": {
+          "bytes": 172970,
+          "size": [
+            900,
+            700
+          ],
+          "sha256": "cdd090e46d4f8e20a088749a1061384d350aeaedbfa1bfd9b3809102e027e0aa",
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "bytes": 19186,
+          "size": [
+            640,
+            498
+          ],
+          "sha256": "41e287eb98ca9f121105136b5218f6228574277d7c0aedd3070c5587a83de771",
+          "lossless": false
+        }
+      }
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_bytes": 724295,
+      "source_sha256": "f018fb05abf9f4eece217d806ffbe1d3cbcc049322bd51639f7723870048b0b6",
+      "source_rgba_sha256": "fdc66dfa89d77fd437b1676d51e915d6bfe6544d8c5359b01300602bf96a6f8f",
+      "source_size": [
+        900,
+        700
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/5057fdd6649516bbeb44ea62c89141beff111aa1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%9D%B1%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E5%A3%BD%E8%B1%90%E6%A0%A1%E5%8D%80/buildings/ndhu-science-three-courtyard/previews/rear.png",
+      "files": {
+        "previews/rear.webp": {
+          "bytes": 191622,
+          "size": [
+            900,
+            700
+          ],
+          "sha256": "dac80ff4584351a96394ee0bafe036db167a7fc31717fc604e905ea6877a6018",
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "bytes": 18846,
+          "size": [
+            640,
+            498
+          ],
+          "sha256": "4a9cd6a3f5f0922ac980625f769cbdc9964891aa876077828458b4619eb06dda",
+          "lossless": false
+        }
+      }
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_bytes": 608777,
+      "source_sha256": "3af2bf3df6b055b72605639093fb557ea44a50ee7f0bebef2058b3ceb52bcf51",
+      "source_rgba_sha256": "c319f884ba1864fb55c16d517fc3dd0a1d76cf775d2af94ddcb64cd5b7fb95c6",
+      "source_size": [
+        900,
+        700
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/5057fdd6649516bbeb44ea62c89141beff111aa1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%9D%B1%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E5%A3%BD%E8%B1%90%E6%A0%A1%E5%8D%80/buildings/ndhu-science-three-courtyard/previews/top.png",
+      "files": {
+        "previews/top.webp": {
+          "bytes": 113342,
+          "size": [
+            900,
+            700
+          ],
+          "sha256": "844f60b7e0c5439fd4c356bb49306d5add0e4a6b98c4424c5cdb26ddd435eb85",
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "bytes": 4584,
+          "size": [
+            640,
+            498
+          ],
+          "sha256": "5022d4378cd532953bd18127a5521e908926d5ab1ca4e2f91788b73a6f933442",
+          "lossless": false
+        }
+      }
+    },
+    "piloti": {
+      "source_path": "previews/piloti.png",
+      "source_bytes": 677231,
+      "source_sha256": "93a4b2463a2a9babf19c9c270ce4a1b1bb5cb7b385afddeab706bb1d157d25fb",
+      "source_rgba_sha256": "bece3ac2229403b7d2b19c079ac505bdb1ac61365d1f7b7578819858b562c0e0",
+      "source_size": [
+        900,
+        620
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/5057fdd6649516bbeb44ea62c89141beff111aa1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%9D%B1%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E5%A3%BD%E8%B1%90%E6%A0%A1%E5%8D%80/buildings/ndhu-science-three-courtyard/previews/piloti.png",
+      "files": {
+        "previews/piloti.webp": {
+          "bytes": 203582,
+          "size": [
+            900,
+            620
+          ],
+          "sha256": "ec90cd9bcaa18d502bbdaa129ac2b0f56c5e80c2dea8f147d484d9ced75c84bb",
+          "lossless": true
+        },
+        "display/piloti-640.webp": {
+          "bytes": 18464,
+          "size": [
+            640,
+            441
+          ],
+          "sha256": "7348ceea0562e2555df0c09f253f6d5f803df9ff7217cc90bd77761ea54e190a",
+          "lossless": false
+        }
+      }
+    },
+    "front-rear": {
+      "source_path": "previews/front-rear.png",
+      "source_bytes": 180910,
+      "source_sha256": "91eb7ec822a95fb2d8413729310a2c04391b46c012c15e8ec95a4103185ad6a3",
+      "source_rgba_sha256": "11dd54a553cbefaf6bce90affd8f9664821cc41ba251146e33381433c717dd4f",
+      "source_size": [
+        900,
+        380
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/5057fdd6649516bbeb44ea62c89141beff111aa1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%9D%B1%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E5%A3%BD%E8%B1%90%E6%A0%A1%E5%8D%80/buildings/ndhu-science-three-courtyard/previews/front-rear.png",
+      "files": {}
+    }
+  },
+  "archived_collage": "Two exact bicubic 450x350 render panels; heading strip not in WebP gallery."
+}
