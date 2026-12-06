@@ -1,15 +1,12 @@
-# 臺大普通教學館中央高拱窗限定配色：三材質外觀版
+# 臺大普通教學館：外觀與重建
 
 沿用原 **3,424 三角面／1,682 頂點**，不改原 STL 位元、座標、面序或幾何；這是既有模型外觀改版，不增加模型包數。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 正面<br>![正面](previews/front.png) | 背面保持中性<br>![背面](previews/rear.png) | ![正立面](previews/elevation.png) |
-| ![頂視](previews/top.png) |  |  |
+[查看現行四個視角與原尺寸 WebP](../README.md#模型預覽)。
 
 [表面色 3MF](ntuputong-appearance.3mf) · [可編輯 Blender](scene.blend) · [材質色表](palette.json) · [逐面指派與依據](face-materials.json) · [原 STL](../model.stl)
 
-## 來源與配色邊界
+## 歷史三材質基準：來源與配色邊界
 
 親看臺大校園規劃單位[建築影像目錄](https://homepage.ntu.edu.tw/~cpo/about_campus_archeitectureimage.html)所列普通教學館四張完整照片 IMG_5910、5912、5915、5922，核對原單色預覽與生成器。本次檢查的是實際照片，不斷言目前頁面出版日。[精確 URL、SHA 與日期](qa/source-review.json)。nested Original 均 2010-10-16，root Modified 為 2011-01-11；不能把修改日、路徑或本次檢查日當成拍攝日。日期未獨立鑑定，不宣稱 2026 現況。來源原圖私用，不入包。
 
@@ -27,10 +24,10 @@
 
 1. `python appearance/source/build_appearance.py`
 2. `python appearance/source/verify_exchange.py`
-3. `blender -b -t 3 --python-exit-code 1 -P appearance/source/render_appearance.py`
+3. 在暫存副本執行（生成 PNG 與 QA，不提交）：`blender -b -t 3 --python-exit-code 1 -P appearance/source/render_appearance.py`
 4. `blender -b -t 3 --python-exit-code 1 -P appearance/source/verify_scene.py`
 
-[獨立重建 ZIP](rebuild-source.zip)含原 STL、四支程式及依賴，不含第三方照片；不取代原建模腳本。[逐檔 SHA256](SHA256SUMS)
+[獨立重建 ZIP](rebuild-source.zip)含原 STL、四支程式及依賴，不含第三方照片；不取代原建模腳本。[當前交付校驗](../PUBLIC-MODEL-SHA256SUMS)
 
 [交換／拓撲 QA](qa/exchange-validation.json)核對原座標與面序、全部面材質、單連通、有向水密邊、頂點 link 單環、正體積與零退化／重複面；lib3mf 嚴格讀取零警告，實際編輯單材質再存讀，其他材質及面指派不變。SDK 六位小數量化誤差另列。
 
@@ -48,3 +45,5 @@
 現版共4種材質（含本次新增灰族）；上方舊材質總數及原中性範圍是歷史版描述，本次只以本節明列的有限面域更新。
 模型與原生視角圖沿用完成候選的原bytes；不改幾何、不增加分界、不稱全棟精確配色或實體試印通過。公開預覽只含模型，不含新增圖片文字。原來源年代、工程及列印限制仍適用。先前敘述與審核屬其原版本，本段僅更新上述局部範圍。
 本次只交付模型、必要重建輸入/腳本、預覽與此說明；完整研究與獨立審核紀錄另行保留，不在本批公開。PUBLIC-MODEL-SHA256SUMS只核本次所列公開產品，舊校驗與QA不代表本次新版。
+
+現行四視角與模型使用[公開校驗](../PUBLIC-MODEL-SHA256SUMS)。[早期校驗清單的固定版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/20835ad9932eb9e3cb516a0ca2182e106e5012ac/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-putong-lecture/appearance/SHA256SUMS)不代表現行版本。

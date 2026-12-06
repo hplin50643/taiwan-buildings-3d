@@ -2,18 +2,23 @@
 
 ## 模型預覽
 
-
-| 新版模型預覽 | 新版模型預覽 | 新版模型預覽 |
+| 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![正面](appearance/previews/front.png) | ![背面](appearance/previews/rear.png) | ![正立面](appearance/previews/elevation.png) |
-| ![頂視](appearance/previews/top.png) |  |  |
+| [![正面斜視](display/front-640.webp)](appearance/previews/front.webp)<br>正面斜視 | [![背面（未見處維持中性）](display/rear-640.webp)](appearance/previews/rear.webp)<br>背面（未見處維持中性） | [![正立面](display/elevation-640.webp)](appearance/previews/elevation.webp)<br>正立面 |
+| [![俯視](display/top-640.webp)](appearance/previews/top.webp)<br>俯視 |  |  |
 
 [返回校區圖鑑](../../README.md) · [返回臺大總圖鑑](../../../README.md)
 
-## 實際 STL 正面與背面
+## 現行四材質外觀版（2026-11-14）
+
+[表面色 3MF](appearance/ntuputong-appearance.3mf) · [可編輯外觀場景](appearance/scene.blend) · [配色界線與重建](appearance/README.md)
+
+中央高拱窗外凸環 52 個三角面採淺灰，保留原拱窗及其他幾何。混磚、側牆與未核實的後側不補推測色。模型不含通往博雅教學館的空橋。 縮圖可點開原尺寸無失真 WebP。
+
+## 幾何與列印檔案
 
 
-[下載 STL](model.stl) · [Blender 場景](scene.blend) · [參數化來源](build_model.py) · [驗證結果](validation.json)
+[下載 STL](model.stl) · [原幾何驗證場景](scene.blend) · [參數化來源](build_model.py) · [驗證結果](validation.json)
 
 [新增34件列印幾何補查與細節警示](../../../qa/printability-20261013/README.md)
 
@@ -37,7 +42,7 @@
 ## 驗證與檔案
 - model.stl、model.obj；scene.blend是由實際STL匯入的可編修網格。
 - build_model.py為獨立參數來源；Python3.12，依requirements.txt裝依賴後執行python build_model.py。
-- Blender4.3.2：blender -b -t 2 -P render_preview.py。previews/front.png、rear.png、elevation.png均直接渲染交付STL。
+- Blender4.3.2：blender -b -t 2 -P render_preview.py。此流程渲染的單色圖只作幾何驗證，非本頁展示。
 - python validate_model.py：原始法向、水密、流形邊／頂點、單一連通表面、無分離封閉內殼、正體積、150mm、獨立重建SHA256及已儲存Blender/STL三角幾何一致性。結果validation.json。
 - python check_layers.py：每0.2mm水平截面幾何檢查，共 290 層，所抽樣截面全部閉合。首層採z=0.071mm避免重合平面退化，非實際列印首層設定。
 - layer-check.json另記向下超45度面積指標與各層輪廓；它不是切片器、最小壁厚測試或實體試印。閉合截面不保證擠出連續、橋接、支撐可拆、床面附著或局部細節可印。
@@ -55,3 +60,7 @@
 
 照片版權屬原權利人；沒有轉授原建築設計或照片權利。不同拍攝日期不等於已核實目前全部外觀。
 
+
+## 展示圖校驗
+
+四個角度由現行模型重新渲染，與固定版原 PNG 像素相同。[來源與像素紀錄](display/preview-proof.json) · [現行公開檔案 SHA-256](PUBLIC-MODEL-SHA256SUMS)。安裝 Pillow 後可執行 `python verify_display.py`；重繪請在暫存副本作業。
