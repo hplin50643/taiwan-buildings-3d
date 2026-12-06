@@ -5,12 +5,19 @@
 
 | 新版模型預覽 | 新版模型預覽 | 新版模型預覽 |
 | :---: | :---: | :---: |
-| ![正面](appearance/previews/front.png) | ![背面](appearance/previews/rear.png) | ![正立面](appearance/previews/elevation.png) |
-| ![頂視](appearance/previews/top.png) |  |  |
+| [![正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面 | [![背面（未確認區域維持中性）](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面（未確認區域維持中性） | [![正立面](appearance/display/elevation-640.webp)](appearance/previews/elevation.webp)<br>正立面 |
+| [![頂視](appearance/display/top-640.webp)](appearance/previews/top.webp)<br>頂視 |  |  |
 
 [返回校區圖鑑](../../README.md) · [返回臺大總圖鑑](../../../README.md)
 
-## 實際 STL 正面與背面
+## 6 材質外觀版（2026-10-21）
+
+
+[來源界線與四視角](appearance/README.md) · [表面色 3MF](appearance/ntulis-appearance.3mf) · [可編輯場景](appearance/scene.blend)
+
+灰柱與淺灰實窗裙、銀白框與離散灰玻璃、冷灰外階；左端只染來源支持凸肋，側槽非玻璃，2003 EXIF／2014 上傳日期分清。 原 STL 與歷史 QA 不變；這是外觀改善，不是新增幾何。原單色視角保留作歷史校驗，不顯示在現行圖表。
+
+## 模型與列印檔案
 
 
 [下載 STL](model.stl) · [Blender 場景](scene.blend) · [參數化來源](build_model.py) · [驗證結果](validation.json)
@@ -21,7 +28,7 @@
 官方索引代碼 M9。公開外觀近似模型，非測繪或BIM。
 
 ## 範圍與比例
-依2010校方三角度照片及系網2014正面照片的外觀近似。主要七跨正面、長邊高肋柱與平屋簷有照片支持；進深、被樹遮住的側面開口與背面未完全確認，背面留白，不重建室內。
+依2010校方三角度照片及系網照片（2014 為上傳路徑，詳外觀說明的拍攝資訊）的外觀近似。主要七跨正面、長邊高肋柱與平屋簷有照片支持；進深、被樹遮住的側面開口與背面未完全確認，背面留白，不重建室內。
 
 保留辨識特徵：抬高入口的長外階梯、七跨垂直柱列、最高窗組微尖頂、下層窗帶與側面高肋、薄平屋簷。外梯為實心台階與加厚側牆，窗框為加粗背牆浮雕。
 
@@ -54,4 +61,3 @@
 - [臺大官方建物索引，檢索標題2026-08-17](https://cpo.ntu.edu.tw/map/C_01_list.pdf)
 
 照片版權屬原權利人；沒有轉授原建築設計或照片權利。不同拍攝日期不等於已核實目前全部外觀。
-
