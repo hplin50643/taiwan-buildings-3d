@@ -1,0 +1,204 @@
+{
+  "renderer": "Blender Cycles 4.3.2",
+  "archive_commit": "09040c5d83774523f3aa26fd02342c1644cf5c38",
+  "model_sha256": {
+    "model.stl": "2d160931da13910533a3cadd604a0bc2bc3a077e78c307aaf8acd2d672e0b564",
+    "model.3mf": "41d154550eab246ca6457bf2fe8dec2a30944be963bb22086d44104d86dc57f2",
+    "scene.blend": "df0e873e42910da211f08bb3b05ba76957ffe698faefcd93762338020148a645",
+    "mesh-data.npz": "11a04120699c1cccf7d8fa9e8e696456a1ea3e620d109e54985a3306e1a832fc",
+    "render-manifest.json": "52b75e9cd1b3c4008b18fcd872d7493f905cad92330e4b9d25ff543d8288662f",
+    "BLEND-QA.json": "1dcf0f1ba17cc23c7460a3f78147497f07433328dc370952d63f30a1f27928f3",
+    "QA.json": "05df209e3c6b7829ab53cce412fc0ae87f824d909b6e823f3812dcd2f6a95553",
+    "render_model.py": "b64adc70e74ac37023700e34354f2bf3c4011676354e002e49619cd595fd40e4",
+    "visual-review.json": "031f6c372888133e19b640ca5911312ab9356d173c500de1f7a9dd451c58ac1a",
+    "rebuild-test.json": "7ab79b0313693304d8ce700bc72fb30883d176345965a0130bc9830d6d576517"
+  },
+  "views": {
+    "front": {
+      "source_path": "previews/front.png",
+      "source_bytes": 1347821,
+      "source_sha256": "e0762fdf94f7faaeab5060704a644f3765d1d6ac3394eaa1fb36afa6e61b075e",
+      "source_rgba_sha256": "821165d69e9302f8940732722475bbc50d6ae5a34f051b26c806e10cf7d59c0e",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/09040c5d83774523f3aa26fd02342c1644cf5c38/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-odeum/previews/front.png",
+      "files": {
+        "previews/front.webp": {
+          "bytes": 470622,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "a80cf26741f797180602e5f8d28742e74c8b1c197eb69ada87e7969dde88ec4f",
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "bytes": 17446,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "d174c54380aa42d3a9c0ef21555625578cc946a03af70c5fe6c99911991ee1f7",
+          "lossless": false
+        }
+      }
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_bytes": 1299515,
+      "source_sha256": "69d73b670131830ce4e8e24a05d98ba2f7c6a86fa252acfd6ed0ec0813c1da11",
+      "source_rgba_sha256": "7d8609e9342dbae7651fe2e48212db8c7b10176d29e2455e0ae8c519091eb20f",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/09040c5d83774523f3aa26fd02342c1644cf5c38/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-odeum/previews/rear.png",
+      "files": {
+        "previews/rear.webp": {
+          "bytes": 425358,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "8940aac77f08f378dba4be9e7ec6883422cd61928f981b4824b42cd3b462d642",
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "bytes": 14538,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "75b890e79259d174583d5b431222b3c3acfda76b40682c17682c3b29cdd0c5b4",
+          "lossless": false
+        }
+      }
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_bytes": 1404893,
+      "source_sha256": "d69283b36a1fb2ea3d3a87f3c6b88b28136d966b4d80448b9edc835e14e9ac87",
+      "source_rgba_sha256": "5d9170d092d4582cfff5d3f5e3089b9f9394a901a5df427b644911231caa0cff",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/09040c5d83774523f3aa26fd02342c1644cf5c38/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-odeum/previews/top.png",
+      "files": {
+        "previews/top.webp": {
+          "bytes": 579202,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "4fa50180325f94514c26ffea0de5d092a5afdf8f4c29a71a283bfa05298f44f3",
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "bytes": 6266,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "fe79e9c5222dd3961331c881fcc24af2d7985558072ff5587c98540c8fbea224",
+          "lossless": false
+        }
+      }
+    },
+    "front_elevation": {
+      "source_path": "previews/front_elevation.png",
+      "source_bytes": 1171898,
+      "source_sha256": "cc8a755a9ba5674df02899a97f9a4b72b419ff1185a45727ae5de41bc062fa09",
+      "source_rgba_sha256": "5033222f615ad8ff66799f48bd2679feeac413d562ac4df8264da5a2f1b26c09",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/09040c5d83774523f3aa26fd02342c1644cf5c38/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-odeum/previews/front_elevation.png",
+      "files": {
+        "previews/front_elevation.webp": {
+          "bytes": 280326,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "bd8bb024bc13c1e9507467ef35c635cf7c5cee3085bad9778047417a67ba9a32",
+          "lossless": true
+        },
+        "display/front_elevation-640.webp": {
+          "bytes": 6878,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "2972e9f9309e94c7d162a82b9bcae9a35131f9ccf5c609bb011737484593c5a2",
+          "lossless": false
+        }
+      }
+    },
+    "left_end": {
+      "source_path": "previews/left_end.png",
+      "source_bytes": 1204072,
+      "source_sha256": "5f120b2a69615d600b99e4ec58fa49a6dce2ef53fd2945cd433b38bc2729f74e",
+      "source_rgba_sha256": "73ff874cf9567661e37ab44409f8b7be61c04642b9234ba1390b6680bb14f9b2",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/09040c5d83774523f3aa26fd02342c1644cf5c38/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-odeum/previews/left_end.png",
+      "files": {
+        "previews/left_end.webp": {
+          "bytes": 327046,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "5a689cec887e2f5b3bc61c05620706ab319824d44a3e90ecec0abbb9e542e988",
+          "lossless": true
+        },
+        "display/left_end-640.webp": {
+          "bytes": 7004,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "c7dc67067569459c55574875a26f10e80096650f26bc41ce52d2e93297d53883",
+          "lossless": false
+        }
+      }
+    },
+    "entry_detail": {
+      "source_path": "previews/entry_detail.png",
+      "source_bytes": 1688518,
+      "source_sha256": "b38eac85eb8463389d282da53f4b04c579b6520ea828dcd5761171784531ab7a",
+      "source_rgba_sha256": "214cc4d0cb125e46174b7025d738c14b8b51117a5a0d1646af4f5ea8df93427f",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/09040c5d83774523f3aa26fd02342c1644cf5c38/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-odeum/previews/entry_detail.png",
+      "files": {
+        "previews/entry_detail.webp": {
+          "bytes": 845714,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "b6713c69096da9480ede64c6f670e86418f2ef9767b6b939de46cf1df9d3760a",
+          "lossless": true
+        },
+        "display/entry_detail-640.webp": {
+          "bytes": 22046,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "7d860b169e556d3978da747a9f9863c2b3eec2e082973502714b053fa5c89071",
+          "lossless": false
+        }
+      }
+    }
+  }
+}
