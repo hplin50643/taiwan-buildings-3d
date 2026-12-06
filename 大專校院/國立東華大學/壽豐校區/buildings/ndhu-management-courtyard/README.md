@@ -4,7 +4,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![實際STL正面與背面](previews/front-rear.png) | ![實際STL頂視](previews/top.png) |  |
+| [![南東側與圓形樓梯塔](display/front-640.webp)](previews/front.webp)<br>南東側與圓形樓梯塔 | [![北西側與背面（北牆簡化）](display/rear-640.webp)](previews/rear.webp)<br>北西側與背面（北牆簡化） | [![頂視](display/top-640.webp)](previews/top.webp)<br>頂視 |
 
 國立東華大學壽豐校區。手工參數化外觀近似，保留四翼、開放中庭、南側雙圓樓梯塔、北側高低方塔、分段坡屋頂與弧形講堂露臺。沒有擷取既有3D mesh。
 
@@ -47,8 +47,9 @@ blender -b -t 2 -P render_preview.py
 python validate_model.py
 python check_contour_validity.py
 python check_thin_features.py
-python verify_package.py
 ```
+
+上方重建在暫存副本執行，產生的 PNG 是中間檔。對已發布模型安裝 Pillow 後執行 `sha256sum -c SHA256SUMS` 和 `python verify_package.py`；可加跑 `python verify_display.py --replay /path/to/temporary-model` 對照今日 WebP 與重繪像素。原 [包裝驗證報告](package-validation.json) 是留存的歷史檔，驗證程式不覆寫它。
 
 - [原STL、獨立重建與Blend檢查](validation.json)：原始法向與繞序、正體積、水密、每邊兩面、vertex link單一環、單一連通表面殼、150mm上限；獨立暫存重建SHA一致，saved Blend與STL幾何一致
 - [0.2mm逐層輪廓](contour-validity-check.json)：固定z起點0.071mm，共242層；節點degree2閉合，個別及組合Polygon全部有效
@@ -69,3 +70,5 @@ STL以毫米匯入，底座朝下。建議先以0.2mm層高檢視；柱廊、連
 2026-10-13首版已通過外觀覆核，完整包凍結供獨立幾何審核。公開包僅含來源URL與採用說明，原始照片與PDF未重新散布。
 
 [返回壽豐校區](../../README.md) · [返回學校圖鑑](../../../README.md)
+
+[現行 WebP 及原始 PNG 的固定版本證明](display/preview-proof.json)。原正背合圖改成同表兩張可放大的視圖，原始標註改放在圖說，不再疊加在圖片裡。
