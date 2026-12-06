@@ -1,0 +1,329 @@
+{
+  "renderer": "Blender Cycles 4.3.2",
+  "archive_commit": "6c47b3ee3448c26e412b19160b1d5f33b0bd670f",
+  "model_sha256": {
+    "model.stl": "d6e367ac30bb294c31a2f63968623a995955ee4aec07e2cbbce3bf502c088e57",
+    "model.obj": "50f6313ae8eb8a53d7e6ac30fd2839e96cc9cfcdba8eea4a47688540b6fa2faf",
+    "appearance.3mf": "ee9722fc4212b421f293c4dc8a14594d5e1b2fe0653588ee996ca1d9eabd0697",
+    "scene.blend": "b80b186a0eb6a567dab2babfb1df674cce7850a1348b8fb5506a3d13f12837c0",
+    "color-mesh.npz": "43d638f8e0f6d2767785a7dfff45931085b6acd467056d3b9d363b9cfd0059ff",
+    "palette.json": "457fccb326e5e246cad456eb12928cb9b961863d656ceebe448e48863261f0de",
+    "appearance-materials.json": "45067fe4720846a633bbd001bfbcde0125fe035da5069e1a4b35b6d54745f566",
+    "render_color.py": "853ac064445d28678eb9f2763da4d9a0729c8014c53d0d6dc1922d73e8a3b309",
+    "FRAMING-QA.json": "d3c4f70caf9194019e9db58bf7c79051186bab524d0cb90df2230a12e1979c98",
+    "SCENE-QA.json": "d4876be921a195fb5a862fae8c4b246d322e8559a0bf72572c9dcf3ca941da2b",
+    "FREEZE-MANIFEST.json": "0be83181973ab94b9532039bac8b9f016eafc6fcad8f94f80cda82da056cff10"
+  },
+  "views": {
+    "preview": {
+      "source_path": "preview.png",
+      "source_bytes": 942492,
+      "source_sha256": "0bb2bf67b35eda575aa574369d7694ba146742c8b1e848e494def16329d8f0e0",
+      "source_rgba_sha256": "41592570d69e6141f7121fc8a5bd2b055a674dea1276c5b85b9a9683617aeff1",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/6c47b3ee3448c26e412b19160b1d5f33b0bd670f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-applied-mechanics-front/preview.png",
+      "files": {
+        "preview.webp": {
+          "bytes": 360228,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "a1ce27d7ae990c8591758fc49226933e27e60da9acc039ea9d9088886b9f35b6",
+          "lossless": true
+        },
+        "display/preview-640.webp": {
+          "bytes": 11222,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "f87f7c03401ce7d4fff1045d05aec596744422c2e81eb2b1e78ce6b33e6fd96a",
+          "lossless": false
+        }
+      }
+    },
+    "rear": {
+      "source_path": "rear.png",
+      "source_bytes": 880619,
+      "source_sha256": "8c4756bf32f5e85139e9f16cf1443ff4ff11f88544139607233b6ce32d37e0ac",
+      "source_rgba_sha256": "9beb47e8a712523f30ea16451d38d710cc6a3f365251223902ebd8ae2782328e",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/6c47b3ee3448c26e412b19160b1d5f33b0bd670f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-applied-mechanics-front/rear.png",
+      "files": {
+        "rear.webp": {
+          "bytes": 269632,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "cc6c8f96193e43e68638a8f52534ae0b512e120d0ad9895a7d4e50a1630b1203",
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "bytes": 4968,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "470efb2c82a5a402421e9fae5916c38091d12bf6c7a3a3190afa2fc4bdcbc092",
+          "lossless": false
+        }
+      }
+    },
+    "front": {
+      "source_path": "front.png",
+      "source_bytes": 1022860,
+      "source_sha256": "eba978e0822110b3f1d8f045bf3e75a15984a87f07392ff3fd3943e45cc205b2",
+      "source_rgba_sha256": "7a95d91a0eec8508ee1cec38bf2181b4450397ecb0a31d3e69971153856bfc18",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/6c47b3ee3448c26e412b19160b1d5f33b0bd670f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-applied-mechanics-front/front.png",
+      "files": {
+        "front.webp": {
+          "bytes": 434046,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "b0dfe4e4d228f4b8c1442e2b1660b74e387fc73982ba7bf78601a58e735a25f5",
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "bytes": 9612,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "fa9744e7b6f3936eda2e3ba7944f49fcc22dec8177e6a82db87de8fc7ae4f698",
+          "lossless": false
+        }
+      }
+    },
+    "back": {
+      "source_path": "back.png",
+      "source_bytes": 951847,
+      "source_sha256": "94e34d7c94cdb561bd127ed0d53b647fca45dae7c9fc4e60e397c946b5f32ccd",
+      "source_rgba_sha256": "57db88b62e28da337a1d77b481535e7c4e0f5bc9f27d03d1d07cb2bf0c033994",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/6c47b3ee3448c26e412b19160b1d5f33b0bd670f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-applied-mechanics-front/back.png",
+      "files": {
+        "back.webp": {
+          "bytes": 311276,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "fb1f9357594df2f9795587eff695bd33d815639d2caec56580bda4ccf23102ab",
+          "lossless": true
+        },
+        "display/back-640.webp": {
+          "bytes": 3324,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "65defb3aea8daa78318c5a0784efe0e274f78d5320ed3b69292002ba85e1700e",
+          "lossless": false
+        }
+      }
+    },
+    "west": {
+      "source_path": "west.png",
+      "source_bytes": 777573,
+      "source_sha256": "59fdb1e4a9bf7fecce7f88c645b834ccd62fbb86cd637196e539f940a81e7c87",
+      "source_rgba_sha256": "e41bab4445760bcb1f3e5d29c759c7029914890fe6bd69610e54d3901819b369",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/6c47b3ee3448c26e412b19160b1d5f33b0bd670f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-applied-mechanics-front/west.png",
+      "files": {
+        "west.webp": {
+          "bytes": 183218,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "7b79320c063a3801a9c932df86da17198920aeebaa9b00c4529f424a1d5aa975",
+          "lossless": true
+        },
+        "display/west-640.webp": {
+          "bytes": 2786,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "3acd22a455d1871ff2eeba6d9b8ef5293798da60e8835f29aa0d989ec3a68da7",
+          "lossless": false
+        }
+      }
+    },
+    "east": {
+      "source_path": "east.png",
+      "source_bytes": 774687,
+      "source_sha256": "d6a331de6faf75adf8725ee7234b4e3982bd048a694798e0f8c646872402a534",
+      "source_rgba_sha256": "3ca02670fad3b47a736284434efbd39d1d1700ae45818057324d88f3081fef7c",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/6c47b3ee3448c26e412b19160b1d5f33b0bd670f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-applied-mechanics-front/east.png",
+      "files": {
+        "east.webp": {
+          "bytes": 176222,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "c7316bffc555a7c295a1700f7af970350b79dc5aee93b96402c99a86ef2127b1",
+          "lossless": true
+        },
+        "display/east-640.webp": {
+          "bytes": 2644,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "3242cc31b3fe2cd3c39b2056244a9c355040cd7cf85a5d7048760f63859deced",
+          "lossless": false
+        }
+      }
+    },
+    "top": {
+      "source_path": "top.png",
+      "source_bytes": 1015296,
+      "source_sha256": "4fb05f2af0e83b12a3d5610209e4a7abe5bf35d3bd86cbc1634f2421896998a2",
+      "source_rgba_sha256": "43ff9f49b8bb83c8c33069ee7d74150cb1f5a266367672f5144adc5aa4becc2e",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/6c47b3ee3448c26e412b19160b1d5f33b0bd670f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-applied-mechanics-front/top.png",
+      "files": {
+        "top.webp": {
+          "bytes": 356924,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "74167cb7530e95ec4c69fadfe8014d4cf9d536f4ff5fb66488b0a433f90b25b2",
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "bytes": 3868,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "3aa313d7cb3bcc79622b3fa98cbc3828bfe6f02faaa055b75337c55b49e45573",
+          "lossless": false
+        }
+      }
+    },
+    "entry-detail": {
+      "source_path": "entry-detail.png",
+      "source_bytes": 1544546,
+      "source_sha256": "fe484414c01ef5b785cee84d6cb2decdc79508db38b38ebc0673ceef5d2c6f1f",
+      "source_rgba_sha256": "0e0b40d4474305d9ba0fe24883ef92d92de1d0a4190ef557b68a66bfce3abbff",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/6c47b3ee3448c26e412b19160b1d5f33b0bd670f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-applied-mechanics-front/entry-detail.png",
+      "files": {
+        "entry-detail.webp": {
+          "bytes": 840812,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "a2f86fdeadff9dc437f17af14889b7306f977db76bbc5a995fdf4bb868d02cfb",
+          "lossless": true
+        },
+        "display/entry-detail-640.webp": {
+          "bytes": 18910,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "7a4a1c0ecfa52d8bc1eea3995d3ac66e6df1c01cb7b63eb0f84527ba7fe61266",
+          "lossless": false
+        }
+      }
+    },
+    "facade-detail": {
+      "source_path": "facade-detail.png",
+      "source_bytes": 1562179,
+      "source_sha256": "6c28034fac623bb9ef7ab5ba3eb97f6febeaa8224195436190aff20200779e3b",
+      "source_rgba_sha256": "6dbdccc66ca2c2ee4e9763d6c3a161feb794567dd2c282cebac7be9f1cad1349",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/6c47b3ee3448c26e412b19160b1d5f33b0bd670f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-applied-mechanics-front/facade-detail.png",
+      "files": {
+        "facade-detail.webp": {
+          "bytes": 797062,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "ce5a86345048724d0e64947bc9b0f8745edf9a75833d019ddd9ea19d36c23521",
+          "lossless": true
+        },
+        "display/facade-detail-640.webp": {
+          "bytes": 14512,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "b73c52cec72d30160cf183f64f00be4d3f4287090b0dd46539ac612dd399c091",
+          "lossless": false
+        }
+      }
+    },
+    "roof-detail": {
+      "source_path": "roof-detail.png",
+      "source_bytes": 1275268,
+      "source_sha256": "49016a88a54e8d2c4f8f4e9b9163aa3833d89e88cefecdd694ee281167551bb4",
+      "source_rgba_sha256": "30cfc75019f993cff077c2ff21b629775db866f9e3603f50ea9a5a1f1d543a49",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/6c47b3ee3448c26e412b19160b1d5f33b0bd670f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-applied-mechanics-front/roof-detail.png",
+      "files": {
+        "roof-detail.webp": {
+          "bytes": 620364,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "74fcdaf6c9e5ee4a6c41d4f2f043a30dd9704bd2c6e24f5bcfd7a9c39c4e7227",
+          "lossless": true
+        },
+        "display/roof-detail-640.webp": {
+          "bytes": 13388,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "4298d1584f8e1e30ae0d1a9844ba33ea881c1020aa9a550dbaa8b6891f33e639",
+          "lossless": false
+        }
+      }
+    }
+  }
+}

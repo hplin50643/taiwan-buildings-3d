@@ -1,11 +1,11 @@
 # 臺大應用力學研究所前棟｜局部材色示意
 
-| 正前 | 後方 | 正面 |
-|---|---|---|
-|![正前斜視](preview.png)|![後方斜視](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂視](top.png)|![入口細部](entry-detail.png)|![立面細部](facade-detail.png)|
-|![屋面細部](roof-detail.png)|||
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+|[![正前斜視](display/preview-640.webp)](preview.webp)<br>正前斜視|[![後方斜視](display/rear-640.webp)](rear.webp)<br>後方斜視|[![正面](display/front-640.webp)](front.webp)<br>正面|
+|[![背面](display/back-640.webp)](back.webp)<br>背面|[![西側](display/west-640.webp)](west.webp)<br>西側|[![東側](display/east-640.webp)](east.webp)<br>東側|
+|[![頂視](display/top-640.webp)](top.webp)<br>頂視|[![入口細部](display/entry-detail-640.webp)](entry-detail.webp)<br>入口細部|[![立面細部](display/facade-detail-640.webp)](facade-detail.webp)<br>立面細部|
+|[![屋面細部](display/roof-detail-640.webp)](roof-detail.webp)<br>屋面細部|||
 
 ## 材色範圍
 
@@ -30,3 +30,9 @@
 官方來源列於 `COLOR-SOURCE-REGISTER.json`。來源照片未確認 CC／開放再散布授權，僅私人參照，不隨模型公開、不作貼圖、不保證商用。原模型授權不擴張到照片權利。來源與原包已私人保留，沒有刪檔。
 
 來源 GO／原照獨立審核不等同成品通過；本包另有原三角座標一致性、3MF、Blender 材質、隔離重建、十視角與人工視覺 QA。HEX 是未校準色族，未知區域中性是明示未完成範圍。
+
+## 展示圖與校驗
+
+10 張圖以現行模型重繪核對。點縮圖可放大為無失真原尺寸 WebP；[渲染與原 PNG 像素紀錄](display/preview-proof.json)含原圖的固定版本連結。原模型與材質未變。
+
+本目錄的現行檔案可用 `sha256sum -c SHA256SUMS`，安裝 Pillow 後再執行 `python verify_display.py` 檢查 WebP。渲染請在暫存副本執行，生成的 PNG 不需要提交。原凍結版本的[校驗表](https://github.com/hplin50643/taiwan-buildings-3d/blob/6c47b3ee3448c26e412b19160b1d5f33b0bd670f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-applied-mechanics-front/SHA256SUMS)與[凍結清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/18b1d2f072f02770d3008be2b45f95abf78253be/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-applied-mechanics-front/FREEZE-MANIFEST.json)仍可追溯。凍結清單是移除圖片內文字以前的版本，不適用於目前展示；舊中性渲染及歷史 QA 不屬於現行展示。
