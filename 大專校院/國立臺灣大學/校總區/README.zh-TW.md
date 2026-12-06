@@ -7,13 +7,13 @@
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
 | 總圖書館<br>[![總圖書館](buildings/ntu-main-library/display/preview-640.webp)](buildings/ntu-main-library/README.md) | [![第一行政大樓歷史前棟](buildings/ntu-administration/display/front-current-640.webp)](buildings/ntu-administration/README.md)<br>[第一行政大樓歷史前棟](buildings/ntu-administration/README.md) | [![文學院歷史館舍](buildings/ntu-liberal-arts/display/front-640.webp)](buildings/ntu-liberal-arts/README.md)<br>文學院歷史館舍 |
-| 舊總圖書館／校史館歷史前棟<br>[![舊總圖書館／校史館歷史前棟](buildings/ntu-old-main-library/appearance/previews/front.png)](buildings/ntu-old-main-library/README.zh-TW.md) | [![農業陳列館](buildings/ntu-agricultural-exhibition/display/front-current-640.webp)](buildings/ntu-agricultural-exhibition/display/README.md)<br>農業陳列館 |  |
+| [![舊總圖書館／校史館歷史前棟](buildings/ntu-old-main-library/display/front-640.webp)](buildings/ntu-old-main-library/README.md)<br>舊總圖書館／校史館歷史前棟 | [![農業陳列館](buildings/ntu-agricultural-exhibition/display/front-current-640.webp)](buildings/ntu-agricultural-exhibition/display/README.md)<br>農業陳列館 |  |
 
 ## 本批
 - [總圖書館](buildings/ntu-main-library/README.md)：含北側鐘塔，背面與深度簡化。
 - [第一行政大樓歷史前棟](buildings/ntu-administration/README.md)：不含南側增建。
 - [文學院歷史館舍](buildings/ntu-liberal-arts/README.md)：不含研究大樓及人文館。
-- [舊總圖書館／校史館歷史前棟](buildings/ntu-old-main-library/README.zh-TW.md)：不含後棟與後續擴建。
+- [舊總圖書館／校史館歷史前棟](buildings/ntu-old-main-library/README.md)：不含後棟與後續擴建。
 - [農業陳列館](buildings/ntu-agricultural-exhibition/README.md)：圓瓦屏風改作較粗、有背牆的淺孔。
 
 每資料夾包含獨立可重建Python來源、STL、OBJ、Blender、三張實際STL預覽、繁體中文說明及完整驗證紀錄。來源照片沒有重新散布。

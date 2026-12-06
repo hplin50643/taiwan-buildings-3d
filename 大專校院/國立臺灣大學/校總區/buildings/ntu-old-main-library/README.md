@@ -2,25 +2,20 @@
 
 ## 模型預覽
 
-
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面原幾何配色<br>![正面](appearance/previews/front.png) | 背面與未見面保持中性<br>![背面](appearance/previews/rear.png) |  |
+| [![正面斜視](display/front-640.webp)](appearance/previews/front.webp)<br>正面斜視 | [![背面（未見面維持中性）](display/rear-640.webp)](appearance/previews/rear.webp)<br>背面（未見面維持中性） | [![正立面](display/elevation-640.webp)](appearance/previews/elevation.webp)<br>正立面 |
+| [![俯視](display/top-640.webp)](appearance/previews/top.webp)<br>俯視 |  |  |
 
 [返回校區圖鑑](../../README.md) · [返回臺大總圖鑑](../../../README.md)
 
-## 最新七材質外觀版（2026-10-20）
+## 現行七材質外觀版（2026-10-20）
 
+[表面色 3MF](appearance/oldlib-appearance.3mf) · [可編輯場景](appearance/scene.blend) · [配色界線與重建](appearance/README.md)
 
-[來源界線與四視角](appearance/README.md) · [表面色 3MF](appearance/oldlib-appearance.3mf) · [可編輯場景](appearance/scene.blend)
+沿用原幾何。正面保留紅棕磚牆、中央灰石大拱及下層粉砂岩拱圈；未見側牆、後牆和平屋頂維持中性。模型只涵蓋歷史前棟，不含後棟及後來擴建。縮圖點開即原解析度無失真 WebP。
 
-依官方照片登錄紅棕磚牆、中央灰石高拱、下層粉砂岩拱圈及原窗梃；兩翼拱圈保留磚色，未見平屋頂與背面中性。原STL與歷史QA不變，不是新增幾何。原單色正面（歷史檔案留存，不作本頁預覽）／原單色背面（歷史檔案留存，不作本頁預覽）
-
-
-[下載 STL](model.stl) · [Blender 場景](scene.blend) · [參數化來源](build_model.py) · [驗證結果](validation.json)
-
-[新增34件列印幾何補查與細節警示](../../../qa/printability-20261013/README.md)
-
+[下載 STL](model.stl) · [參數化來源](build_model.py) · [原幾何驗證](validation.json) · [列印細節警示](../../../qa/printability-20261013/README.md)
 
 公開外觀照片衍生的簡化列印模型，非測繪模型。官方索引代碼：M3。
 
@@ -43,8 +38,8 @@
 
 ## 檔案及重建
 - model.stl：列印檔。model.obj：交換格式。
-- scene.blend：由交付 STL 匯入的單網格場景，可編修網格；參數化來源為 build_model.py。
-- previews/front.png、rear.png、elevation.png：直接渲染交付 STL，非概念圖。
+- scene.blend：原始幾何驗證場景；現行配色編修請使用 [外觀場景](appearance/scene.blend)。
+- 現行展示由七材質模型實際渲染。原始單色 STL 渲染只屬原幾何驗證流程，不是現行展示。
 - Python 3.12；pip install -r requirements.txt；python build_model.py。
 - Blender 4.3.2：blender -b -t 2 -P render_preview.py。
 - python validate_model.py。此檢查會在暫存目錄獨立重建及重新開啟已儲存場景，並不修補交付 STL。
@@ -57,3 +52,7 @@
 - [臺大官方臺北校區建物索引，檢索標題日期2026-08-17](https://cpo.ntu.edu.tw/map/C_01_list.pdf)
 
 來源頁的照片版權屬原權利人；本資料夾不含來源照片或校徽貼圖。腳本與幾何為依公開外觀重新製作；未授予第三方建築設計或照片的權利。
+
+## 展示圖校驗
+
+四個角度均以 Blender 4.3.2 重繪，與固定版本原 PNG 像素相同。[來源與像素紀錄](display/preview-proof.json) · [現行公開檔案 SHA-256](PUBLIC-MODEL-SHA256SUMS)。可安裝 Pillow 後執行 `python verify_display.py`；如需重繪，請在暫存副本作業。
