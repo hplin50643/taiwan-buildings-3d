@@ -1,0 +1,143 @@
+{
+  "renderer": "Blender Cycles 4.3.2",
+  "archive_commit": "9f11a8a5a29a6b5319930f33bdc3ec128e4f267e",
+  "model_sha256": {
+    "../model.stl": "4ecea8d81d75b9516a6adedc9a467d159325959f6ea79ccab3c14cca0ec4615d",
+    "../model.obj": "43f1c06a8a102c141eb7a387469a952f19ceba2146c9c4aa22eaf9f26c95dff9",
+    "../scene.blend": "618b92303b8569fe6b2a14df108fc25e2f68cda253584ac1efdbfbd301b9c65b",
+    "geology-appearance.3mf": "6907824e4bda329d8314f2bac684ec8fb0a20f9baba7c5854eafd0c5abe26395",
+    "scene.blend": "dc49c507f1a6fc7c67ca47cc3a3af5c5ed54f32cd52f8565467d56c5037c2b99",
+    "face-materials.json": "0f4e6aff0d300c2f05045991dfdae1b0f7c2310e36ba19faa0dbc41829a7e499",
+    "palette.json": "c377ea0a823a91b4c2009a6ce25a91bb032f3301436fffbcd44ad7c13e5ce72c",
+    "qa-step-continuation/render-manifest.json": "a1ebd1f11ace55412289b4d6581c8ccd75ac2ba9f62defb81788113e0f25f073",
+    "qa-step-continuation/scene-validation.json": "706ff6ac83b696d71201b42768060514aca5103b9faa1d80c473307d232ed3a8",
+    "qa-step-continuation/exchange-validation.json": "b5cc7b04e0ba425ff69bded08119eba350b67add078656280b8e3684a3620492",
+    "rebuild-source.zip": "6f0cb97ef1f7c84d5ba20628ef097ac456724087a02bdae391c06598f8f6d6f5"
+  },
+  "views": {
+    "front": {
+      "source_path": "previews/front.png",
+      "source_bytes": 1639563,
+      "source_sha256": "9ec595d05f32f683168b72a47c8a28bffbdf07bf1f8a5f5d06022e28b4a68f68",
+      "source_rgba_sha256": "58c545b50594c78aaacb52d377c2062e58e4666884df47065feb0e9e79ad4248",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/9f11a8a5a29a6b5319930f33bdc3ec128e4f267e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-geology-front/appearance/previews/front.png",
+      "files": {
+        "previews/front.webp": {
+          "bytes": 365226,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "da22cd5190664c35e094e8ed4dbb372968a51e3ecd2298092ba6028ed61c0340",
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "bytes": 14220,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "9a19a00fddb0771129f0345b26f75a9ea3a936271fd980f537afd33746ceab37",
+          "lossless": false
+        }
+      }
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_bytes": 1524532,
+      "source_sha256": "f6c23feceb480affc6fd3547c921c9e24f3cc5b4364681fe643a249df4c5b016",
+      "source_rgba_sha256": "48eb3f19e9c2a7f31363e1de79376046c083e1f6672cc7a1291a01def5664715",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/9f11a8a5a29a6b5319930f33bdc3ec128e4f267e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-geology-front/appearance/previews/rear.png",
+      "files": {
+        "previews/rear.webp": {
+          "bytes": 247498,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "f90f7dd22b3c24470f798a09758518a0424b83029daccc6b577caf251ce3e891",
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "bytes": 4882,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "cf8d023a3dc9bd1e77a403fae3044d422908b99389c2fd76b6e5a0e3fa9fa82d",
+          "lossless": false
+        }
+      }
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_bytes": 1520703,
+      "source_sha256": "75da473959a051bd8bb276cb7af60b840f6fd40445e09ee2aad1a96c6a98e4d6",
+      "source_rgba_sha256": "5b5b6845cf22342192691b1f7fd58e9ae5895e31dc1e5d34a3317d79100eb15e",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/9f11a8a5a29a6b5319930f33bdc3ec128e4f267e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-geology-front/appearance/previews/top.png",
+      "files": {
+        "previews/top.webp": {
+          "bytes": 306158,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "af9d56ebe7a8bf1e162793d3650c5c4dcdce18c1bd379f18575588a85fbdc2a5",
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "bytes": 3532,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "f01b9477ced1eaf509568280b0e318bc65f1911d23c9a6e0db251545c32eab6a",
+          "lossless": false
+        }
+      }
+    },
+    "elevation": {
+      "source_path": "previews/elevation.png",
+      "source_bytes": 1642923,
+      "source_sha256": "7c1ebeee706bd9c4577fe3deb6ffc02ebd17884723c78428791b7b7c007b7f08",
+      "source_rgba_sha256": "727fd6fd5f425590c6f7b2e68b433c59a5b707b1a3a1f1ae01543ae2658ec507",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/9f11a8a5a29a6b5319930f33bdc3ec128e4f267e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-geology-front/appearance/previews/elevation.png",
+      "files": {
+        "previews/elevation.webp": {
+          "bytes": 393858,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "2e0ceeb6dcbdea7bea790641e9c0f2bc90b5d4cc6788998b15e7f6321209e294",
+          "lossless": true
+        },
+        "display/elevation-640.webp": {
+          "bytes": 16686,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "efa98eb0a6adc13ead41d526e5120d2caa37e7c6f8f8ca424b5c75a7ee4c0b9c",
+          "lossless": false
+        }
+      }
+    }
+  }
+}
