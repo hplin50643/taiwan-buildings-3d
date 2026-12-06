@@ -1,0 +1,122 @@
+{
+  "renderer": "Blender 4.3.2",
+  "archive_commit": "aa124812fe0cf23da15329e90216f545ae68d7ac",
+  "model_sha256": {
+    "model.stl": "a4034f111673889072177fc5e3b2add90474f43eb97095a51db4ecd2ffea1c18",
+    "scene.blend": "40bab272455e63221d6751fe93cea5284007b1f7d40a3d832a73d3e6462e1b11",
+    "render_preview.py": "38804bba9d5aff0f25b31b5fa014147ee96397e284af20e927641db516a53e44",
+    "validation.json": "dc06ee55447b4baefe90296750675817f709356c7c7f46e9dceb600f95519dc7",
+    "package-validation.json": "6fc135bc7fc76ec9488c335184e5b14ccc1092ed87267d54ad57b53751ef2a1d",
+    "contour-validity-check.json": "b900b2b00ba80dcc472918edd9d107ac50f9490678fb4c1369e1ef81213c600e",
+    "thin-feature-check.json": "5048f245c78759f374de153edea35c35c4abdcae0252be512bd02deaefdfc30d",
+    "thin_canonical_v3.py": "059f7378c74a1400dcf010365ebf35df3027fd853f1c960462a233dc68ce8915"
+  },
+  "views": {
+    "front": {
+      "source_path": "previews/front.png",
+      "source_bytes": 703102,
+      "source_sha256": "ed86565f658dcda373bcb792efd9a68392c0dd45751bb70eaac82ab141ba18e3",
+      "source_rgba_sha256": "a8aaec6c806548e0b99edcb239b82a06d16cb047f85f6040d9e5bd7ce33fb45b",
+      "source_size": [
+        900,
+        700
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/aa124812fe0cf23da15329e90216f545ae68d7ac/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%9D%B1%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E5%A3%BD%E8%B1%90%E6%A0%A1%E5%8D%80/buildings/ndhu-arts-a-wing-tower-segment/previews/front.png",
+      "files": {
+        "previews/front.webp": {
+          "bytes": 165126,
+          "size": [
+            900,
+            700
+          ],
+          "sha256": "61bacd84e4735e828b92d1b9f1ea36cd868f2810335f6de374e13f6b274de347",
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "bytes": 17476,
+          "size": [
+            640,
+            498
+          ],
+          "sha256": "b1d706e5b8199468575c1359b8d460ca5993c49b695ea44450022088f1569f9d",
+          "lossless": false
+        }
+      }
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_bytes": 718147,
+      "source_sha256": "c618be32711e50cfd993f15753997e5dcae0a8fe1af858a142292252e290bb1a",
+      "source_rgba_sha256": "d6890bd0afb5c43b51fd474e6a46ee7ea90a206a5baafd8ab77095d98b848ca8",
+      "source_size": [
+        900,
+        700
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/aa124812fe0cf23da15329e90216f545ae68d7ac/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%9D%B1%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E5%A3%BD%E8%B1%90%E6%A0%A1%E5%8D%80/buildings/ndhu-arts-a-wing-tower-segment/previews/rear.png",
+      "files": {
+        "previews/rear.webp": {
+          "bytes": 180094,
+          "size": [
+            900,
+            700
+          ],
+          "sha256": "ae23b455eaaf21d7fe048f281c8d1e9119c81c842580617c48ca6e6d90ce828c",
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "bytes": 19718,
+          "size": [
+            640,
+            498
+          ],
+          "sha256": "6732d186c30435e580f1d1a3e864b74d94da266c815e960f2aba62f626b40c6f",
+          "lossless": false
+        }
+      }
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_bytes": 626332,
+      "source_sha256": "2d862e7b09ae932402b34d56845603e21ea234409a55a819a77fdd113928a234",
+      "source_rgba_sha256": "961e27fd52d9a06b59bf4662505c8a6b529d7f2c64e7408526030dc36a949819",
+      "source_size": [
+        900,
+        700
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/aa124812fe0cf23da15329e90216f545ae68d7ac/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%9D%B1%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E5%A3%BD%E8%B1%90%E6%A0%A1%E5%8D%80/buildings/ndhu-arts-a-wing-tower-segment/previews/top.png",
+      "files": {
+        "previews/top.webp": {
+          "bytes": 113702,
+          "size": [
+            900,
+            700
+          ],
+          "sha256": "d9c35fd2ccdc9c1976658bcc9c91116e64bae6acfc7002cdc16291bea5cfdb00",
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "bytes": 6238,
+          "size": [
+            640,
+            498
+          ],
+          "sha256": "11e4fc0ad7c97c54a7a1ee8b9ea53b2e315f636edf18d3c733d039b48e20b368",
+          "lossless": false
+        }
+      }
+    },
+    "front-rear": {
+      "source_path": "previews/front-rear.png",
+      "source_bytes": 156967,
+      "source_sha256": "248006c1fed05145399cd9590d93f7382f15fa68bd4d338e553f52b8bed93e73",
+      "source_rgba_sha256": "3b3e53b23a8b0f79025f3ff309471d496e5a4439a69245c8ee82fb2d3e332a86",
+      "source_size": [
+        900,
+        380
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/aa124812fe0cf23da15329e90216f545ae68d7ac/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%9D%B1%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E5%A3%BD%E8%B1%90%E6%A0%A1%E5%8D%80/buildings/ndhu-arts-a-wing-tower-segment/previews/front-rear.png",
+      "files": {}
+    }
+  },
+  "archived_collage": "Two exact bicubic 450x350 render panels; heading strip not in WebP gallery."
+}
