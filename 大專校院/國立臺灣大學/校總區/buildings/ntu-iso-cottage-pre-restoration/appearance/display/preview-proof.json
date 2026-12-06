@@ -1,0 +1,141 @@
+{
+  "renderer": "Blender Cycles 4.3.2",
+  "archive_commit": "7ff819bafcfac589cba87efb4312aecbcde7feb6",
+  "model_sha256": {
+    "../model.stl": "0e3847ed2b9b2872275f247a28d9ea0bb077d2c6bde62551a153fbfefbe77839",
+    "../model.obj": "a74151511fafa3ae36d16d1ce57584399fadaf44c4955951e81eff5807857454",
+    "../scene.blend": "8de0ffd4d3d6d78b1eb4f9c5eb3631c305c6527355b950aa74b6047e531ededc",
+    "ntuiso-appearance.3mf": "d75ec57200440f1a840bbe18c0f4925e552a86558d94f71e18afa01d4bcd924a",
+    "scene.blend": "3cc4c522b5a7a3715ec00c9ce1a66c76dd07992d20d12405a8240b42cdb35407",
+    "face-materials.json": "6d209a79cde2288b086b51875a1a1120619f8f78c28416c4f72942a0b832e4d9",
+    "palette.json": "e9485aaecf45ec8de55664698599e2bc3843decd66a11917b780f4b8ea3377d1",
+    "qa/render-manifest.json": "043f73251dd0bdf79eb3a1298e6c8e8e9bd83430e78920eb8a43ac27f4dafea9",
+    "rebuild-source.zip": "2eab3943689322e6f2960775852b1aee4cc92be09ac141a3952c8754dedfa814"
+  },
+  "views": {
+    "front": {
+      "source_path": "previews/front.png",
+      "source_bytes": 1547868,
+      "source_sha256": "c481644bb674bc4d01b86ff7c1db88ec37ae3d0ec49cf4b7f428c428ef7fa8e5",
+      "source_rgba_sha256": "675172615ec7644b9156f0d0daaf5118954c05b37cf6bfb5738dfc751e60982e",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/7ff819bafcfac589cba87efb4312aecbcde7feb6/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-iso-cottage-pre-restoration/appearance/previews/front.png",
+      "files": {
+        "previews/front.webp": {
+          "bytes": 240934,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "71304e7a2c799b1a2340316d58b423bcd6a7e06c782d787c620c607231db3c16",
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "bytes": 6400,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "bab4ea6578a69586ea493c70cafab054e6f9a125d382411ccdf29180c5818e2f",
+          "lossless": false
+        }
+      }
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_bytes": 1529847,
+      "source_sha256": "1eff39fdf4fcad8aa8c8ee805fe089034b0303e82759299ebe5b92b8e649a84b",
+      "source_rgba_sha256": "b1365f1ccc1fb326f8005c67c15e4841324e6b492b53ea43e12af97bc9f681cb",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/7ff819bafcfac589cba87efb4312aecbcde7feb6/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-iso-cottage-pre-restoration/appearance/previews/rear.png",
+      "files": {
+        "previews/rear.webp": {
+          "bytes": 221572,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "95e5a6c20ebc3421f76b5cb6344a472a752496d50d0b174dbe3a59e554c51744",
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "bytes": 5384,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "6e837cff8ff188a78f4458bf878e47b747134aa764e7283ecb6389d424ca7de1",
+          "lossless": false
+        }
+      }
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_bytes": 1570527,
+      "source_sha256": "6be03ff55f9d22700670e9a433d34e905740dc7578bf687d7405028c76f393c4",
+      "source_rgba_sha256": "3f3b90e5b6cc5c306f24c6b5bba5af3fa513bf60119fea66c086b5b8e1596ce3",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/7ff819bafcfac589cba87efb4312aecbcde7feb6/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-iso-cottage-pre-restoration/appearance/previews/top.png",
+      "files": {
+        "previews/top.webp": {
+          "bytes": 344300,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "037be686598d20e58036c0472f5f32cd46b01ccb43a9ed0efded78782eaeba19",
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "bytes": 3420,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "64ad33f004c7b85fbbeaceefbcabf867a26aa45bd12e948275e9a19392de14f9",
+          "lossless": false
+        }
+      }
+    },
+    "elevation": {
+      "source_path": "previews/elevation.png",
+      "source_bytes": 1528800,
+      "source_sha256": "dee9300408f4bb25bb0edd3a269ad3574ab2a8def3262409fa25239b4222c44c",
+      "source_rgba_sha256": "f96ca715ed22ce80b79228a4a7f932468e4df54844b88bd5b7417d00419f6370",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/7ff819bafcfac589cba87efb4312aecbcde7feb6/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-iso-cottage-pre-restoration/appearance/previews/elevation.png",
+      "files": {
+        "previews/elevation.webp": {
+          "bytes": 220486,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "c052f738865923e4a303b647b0a1aef8de644da59b294f040cd9decb3f4ec886",
+          "lossless": true
+        },
+        "display/elevation-640.webp": {
+          "bytes": 4848,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "a8ae78c26dd473e858d5bff76a19a7e03632f1211479643a5567dbb0f1c6aa94",
+          "lossless": false
+        }
+      }
+    }
+  }
+}

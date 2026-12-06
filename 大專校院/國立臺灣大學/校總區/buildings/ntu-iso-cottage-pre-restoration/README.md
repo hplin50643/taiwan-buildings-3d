@@ -1,16 +1,23 @@
-# 國立臺灣大學 磯永吉紀念室（2026修繕前外觀）
+# 國立臺灣大學 磯永吉紀念室（修繕前外觀）
 
 ## 模型預覽
 
 
 | 新版模型預覽 | 新版模型預覽 | 新版模型預覽 |
 | :---: | :---: | :---: |
-| ![正面](appearance/previews/front.png) | ![背面](appearance/previews/rear.png) | ![正立面](appearance/previews/elevation.png) |
-| ![頂視](appearance/previews/top.png) |  |  |
+| [![正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面 | [![背面（後窗有來源，混合實牆維持中性）](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面（後窗有來源，混合實牆維持中性） | [![正立面](appearance/display/elevation-640.webp)](appearance/previews/elevation.webp)<br>正立面 |
+| [![頂視](appearance/display/top-640.webp)](appearance/previews/top.webp)<br>頂視 |  |  |
 
 [返回校區圖鑑](../../README.md) · [返回臺大總圖鑑](../../../README.md)
 
-## 實際 STL 正面與背面
+## 6 材質外觀版（2026-10-21）
+
+
+[來源界線與四視角](appearance/README.md) · [表面色 3MF](appearance/ntuiso-appearance.3mf) · [可編輯場景](appearance/scene.blend)
+
+雙官方歷史照支持炭灰主屋與附屋瓦頂、灰褐左木板及淡藍灰廊柱；前後混合實牆中性，後窗有來源，不稱修繕完成現況。 原 STL 與歷史 QA 不變；這是外觀改善，不是新增幾何。原單色視角留作歷史校驗，不顯示在現行圖表。
+
+## 模型與列印檔案
 
 
 [下載 STL](model.stl) · [Blender 場景](scene.blend) · [參數化來源](build_model.py) · [驗證結果](validation.json)
@@ -21,6 +28,8 @@
 官方索引代碼 S62。公開外觀近似模型，非測繪或BIM。
 
 ## 範圍與比例
+本模型呈現修繕前外觀，參考照片的拍攝日期不詳；2026-10-13 是來源查閱日。依[臺大總務處工程說明](https://ga.ntu.edu.tw/main_ch/docDetail/2626/2606/44558/20260106)，工程於 2025 年 12 月開始，預計 2028 年 3 月完工。[臺大博物館群](https://booking-campus-museum.ntu.edu.tw/docDetail.aspx?docid=71&pid=8&uid=10006)另公告暫停開放與導覽至 2029 年 6 月；重新開放以後續公告為準。
+
 明確為修繕前外觀近似，不預測完工形貌。臺大總務處2026文資頁仍列施工中，並公開改善前外觀；與博物館群另一側斜角交叉比對。前後木窗/門分組、屋身深度及低附棟比例目測，細木斜撐、瓦片、構件腐朽和內部均不重現。
 
 保留辨識特徵：長切妻屋頂、抬高木廊、連續廊柱、單層長窗門、山牆端粗木板格紋，以及另一長面末端的低附棟。前後立面不同，沒有複製同一排窗。
@@ -52,4 +61,3 @@
 - [臺大官方建物索引，檢索標題2026-08-17](https://cpo.ntu.edu.tw/map/C_01_list.pdf)
 
 照片版權屬原權利人；沒有轉授原建築設計或照片權利。不同拍攝日期不等於已核實目前全部外觀。
-
