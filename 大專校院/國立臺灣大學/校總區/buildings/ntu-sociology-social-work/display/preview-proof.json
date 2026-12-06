@@ -1,0 +1,414 @@
+{
+  "camera": {
+    "model_sha256": {
+      "scene.blend": "5bfaabe957f73d024bd23824646131996ff1dd33a27b272bacc138e6b46c592e",
+      "color-mesh.npz": "0870ee694efd18ab57d61ce07cc635d9dd43adf5312f3d7719a073aee3416ad4",
+      "model.stl": "be0c69744e1fe1881149bf38b4264a790417104f39fe9be738a8b3474cc1cca1",
+      "model-colored.3mf": "fde11882bd50307349004a7f832973e1c037052f583b40a9be8bb9b128f18698"
+    },
+    "blender_version": "4.3.2",
+    "samples": 48,
+    "device": "CPU",
+    "size": [
+      1200,
+      900
+    ],
+    "material_counts": {
+      "0": 214,
+      "1": 3030
+    },
+    "historical_npz_to_current_blend_indices": [
+      637,
+      652,
+      759,
+      774,
+      881,
+      896
+    ],
+    "current_3mf_and_blend_match": true,
+    "views": {
+      "front": {
+        "location": [
+          220.0,
+          -330.0,
+          230.0
+        ],
+        "rotation": [
+          1.1138381958007812,
+          6.283438125365137e-08,
+          0.5880027413368225
+        ],
+        "orthographic_scale": 258.4928894042969,
+        "projected_bounds": [
+          0.16416671872138977,
+          0.8358337879180908,
+          0.15998762845993042,
+          0.7873265743255615
+        ],
+        "detail_deliberately_cropped": false
+      },
+      "rear": {
+        "location": [
+          210.0,
+          350.0,
+          225.0
+        ],
+        "rotation": [
+          1.133118987083435,
+          -7.979019223114392e-09,
+          2.601173162460327
+        ],
+        "orthographic_scale": 194.0,
+        "projected_bounds": [
+          0.05180535838007927,
+          0.9481948614120483,
+          0.06604121625423431,
+          0.8423702716827393
+        ],
+        "detail_deliberately_cropped": false
+      },
+      "elevation": {
+        "location": [
+          0.0,
+          -550.0,
+          35.0
+        ],
+        "rotation": [
+          1.5707964897155762,
+          -0.0,
+          0.0
+        ],
+        "orthographic_scale": 172.0,
+        "projected_bounds": [
+          0.06395348906517029,
+          0.9360465407371521,
+          0.22868143022060394,
+          0.8062009215354919
+        ],
+        "detail_deliberately_cropped": false
+      },
+      "left": {
+        "location": [
+          -405.0,
+          -229.0,
+          253.0
+        ],
+        "rotation": [
+          1.1308578252792358,
+          1.0628104263332716e-07,
+          -1.0561823844909668
+        ],
+        "orthographic_scale": 205.61878967285156,
+        "projected_bounds": [
+          0.13419610261917114,
+          0.8658038973808289,
+          0.06041576713323593,
+          0.8872403502464294
+        ],
+        "detail_deliberately_cropped": false
+      },
+      "right": {
+        "location": [
+          370.0,
+          -260.0,
+          240.0
+        ],
+        "rotation": [
+          1.1415205001831055,
+          -6.606062186165218e-08,
+          0.9582588076591492
+        ],
+        "orthographic_scale": 196.10000610351562,
+        "projected_bounds": [
+          0.09652545303106308,
+          0.9034744501113892,
+          0.050734445452690125,
+          0.906438410282135
+        ],
+        "detail_deliberately_cropped": false
+      },
+      "top": {
+        "location": [
+          0.0,
+          0.0,
+          550.0
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "orthographic_scale": 173.0,
+        "projected_bounds": [
+          0.06647399067878723,
+          0.9335260391235352,
+          0.16088631749153137,
+          0.8391136527061462
+        ],
+        "detail_deliberately_cropped": false
+      },
+      "band-undersides-detail": {
+        "location": [
+          -29.0,
+          -170.0,
+          2.0
+        ],
+        "rotation": [
+          1.8546812534332275,
+          1.9713159105094746e-08,
+          -0.20284514129161835
+        ],
+        "orthographic_scale": 74.0,
+        "projected_bounds": [
+          -0.6914685964584351,
+          1.5335696935653687,
+          -0.6981614828109741,
+          1.0226104259490967
+        ],
+        "detail_deliberately_cropped": true
+      }
+    }
+  },
+  "archive_commit": "7bae33932c6f065ff8bb0af5b5b210c43921bb21",
+  "history": {
+    "README.md": "https://github.com/hplin50643/taiwan-buildings-3d/blob/7bae33932c6f065ff8bb0af5b5b210c43921bb21/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-sociology-social-work/README.md",
+    "COLOR-RELEASE-MANIFEST.json": "https://github.com/hplin50643/taiwan-buildings-3d/blob/7bae33932c6f065ff8bb0af5b5b210c43921bb21/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-sociology-social-work/COLOR-RELEASE-MANIFEST.json",
+    "independent-verification.json": "https://github.com/hplin50643/taiwan-buildings-3d/blob/7bae33932c6f065ff8bb0af5b5b210c43921bb21/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-sociology-social-work/independent-verification.json",
+    "SCENE-QA.json": "https://github.com/hplin50643/taiwan-buildings-3d/blob/7bae33932c6f065ff8bb0af5b5b210c43921bb21/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-sociology-social-work/SCENE-QA.json",
+    "DELIVERY-QA.json": "https://github.com/hplin50643/taiwan-buildings-3d/blob/7bae33932c6f065ff8bb0af5b5b210c43921bb21/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-sociology-social-work/DELIVERY-QA.json",
+    "ORIGINAL-MONOCHROME-README.md": "https://github.com/hplin50643/taiwan-buildings-3d/blob/7bae33932c6f065ff8bb0af5b5b210c43921bb21/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-sociology-social-work/ORIGINAL-MONOCHROME-README.md"
+  },
+  "views": {
+    "front": {
+      "current_rgba_sha256": "1aac5ac4a46ecf9cfc6b84e249acb3e616b2e84c1620af78622331aaacb2425d",
+      "size": [
+        1200,
+        900
+      ],
+      "replay_png": "front.png",
+      "archive_path": "previews/front.png",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/7bae33932c6f065ff8bb0af5b5b210c43921bb21/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-sociology-social-work/previews/front.png",
+      "archive_bytes": 1007124,
+      "archive_sha256": "2eb323e0ac77026e5b077b24ba8b615b8b046d5f1a1c20b96cf8ece64c8a33be",
+      "archive_rgba_sha256": "ecef948eb7246a812e5b690de3caddbaba957b464f8d95738f24b5450b9a4b72",
+      "files": {
+        "display/front-640.webp": {
+          "bytes": 8772,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "b02b8f6de2a8635fe5f313423ed6e973fc72aa36103d7df374b10e21005effdf",
+          "lossless": false
+        },
+        "previews/front.webp": {
+          "bytes": 274102,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "441d3ddf4bab6a2d8eb662a2acb46ffe679a52892e5bc6319948825b0a5b94da",
+          "lossless": true
+        }
+      }
+    },
+    "rear": {
+      "current_rgba_sha256": "f0a02dc3adc4e340abcedb93b0513a6e496faf5344115229f30eb31cb5af3526",
+      "size": [
+        1200,
+        900
+      ],
+      "replay_png": "rear.png",
+      "archive_path": "previews/rear.png",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/7bae33932c6f065ff8bb0af5b5b210c43921bb21/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-sociology-social-work/previews/rear.png",
+      "archive_bytes": 943014,
+      "archive_sha256": "fd0031e794ee134c65d6f8f39059f9a75ba4ae2e7368cca57d9a065e3dd63495",
+      "archive_rgba_sha256": "fc5e842cdbb331803669ad24c47739fbdef9641b072a967e7022317d675b9b02",
+      "files": {
+        "display/rear-640.webp": {
+          "bytes": 6380,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "75e22627e5cf0c9eed49207143925edd369d219230aec8017cac60f883c6a289",
+          "lossless": false
+        },
+        "previews/rear.webp": {
+          "bytes": 356082,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "252ae5113966a410b6b7acc9beb68197ff3803d2d074bdacd94906c47d11ce53",
+          "lossless": true
+        }
+      }
+    },
+    "elevation": {
+      "current_rgba_sha256": "e54542f7d61908b69a56fb189cdd505042a120295cad77bb6d55532b9e65f8ec",
+      "size": [
+        1200,
+        900
+      ],
+      "replay_png": "elevation.png",
+      "archive_path": "previews/elevation.png",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/7bae33932c6f065ff8bb0af5b5b210c43921bb21/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-sociology-social-work/previews/elevation.png",
+      "archive_bytes": 953153,
+      "archive_sha256": "909c9ded5749620fe7e3c403b88b4ef62863a0800b11712c54ba2b01b40c2a14",
+      "archive_rgba_sha256": "1491c403cfae035adf1cd0ba0536a08b2ced1438e2f88205a74cec7b8ffa45f6",
+      "files": {
+        "display/elevation-640.webp": {
+          "bytes": 8366,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "2b72f11e81d27369ca40ca273490580bcd6e30fafbdc01af75d76bb13afc7793",
+          "lossless": false
+        },
+        "previews/elevation.webp": {
+          "bytes": 374360,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "944468bd242c4fe88de1bfd699b832104293096d2efd98a38dca75249016f9a9",
+          "lossless": true
+        }
+      }
+    },
+    "left": {
+      "current_rgba_sha256": "f348c9bbe0dd847f5e5c44088e52e9f336ef78e6adc784b938674467422b8d05",
+      "size": [
+        1200,
+        900
+      ],
+      "replay_png": "left.png",
+      "archive_path": "previews/left.png",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/7bae33932c6f065ff8bb0af5b5b210c43921bb21/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-sociology-social-work/previews/left.png",
+      "archive_bytes": 1025845,
+      "archive_sha256": "04731b950cd102ad648f565e09e3145a2d66328e4acc3e40d8f5cfce6e4ceb29",
+      "archive_rgba_sha256": "3275bdcc916a84e97938560679467e335bf224c7de221f235f21a8fd153aa97b",
+      "files": {
+        "display/left-640.webp": {
+          "bytes": 14460,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "20189d4427c9379c8494bea0de25a7a011f5662f4d803ba055587921c3e371eb",
+          "lossless": false
+        },
+        "previews/left.webp": {
+          "bytes": 381204,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "5d54b6b714ae97c34bdc8098e1606db32a52827c7856aeda1d6493d273479eef",
+          "lossless": true
+        }
+      }
+    },
+    "right": {
+      "current_rgba_sha256": "62335a52519306d6543ac2974debd13fd15a30779e0e108ffe67e2ab6f323584",
+      "size": [
+        1200,
+        900
+      ],
+      "replay_png": "right.png",
+      "archive_path": "previews/right.png",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/7bae33932c6f065ff8bb0af5b5b210c43921bb21/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-sociology-social-work/previews/right.png",
+      "archive_bytes": 979420,
+      "archive_sha256": "ff7121a01d3679b1dd8a8cf3115f9b36c4ceb408055d71b54f0c775f8c13b6d8",
+      "archive_rgba_sha256": "34adf3c01afd7b7ac2095323e34ba47fd66097bc4c472b05a80cfdf7e40a0645",
+      "files": {
+        "display/right-640.webp": {
+          "bytes": 10026,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "eb27de2e20466a63b99a12e08ea7987e677786c1851e147b68a50ae1af92c23b",
+          "lossless": false
+        },
+        "previews/right.webp": {
+          "bytes": 390056,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "2679705f6d30263bef561378bcf52c21c484956f39e07f1a2d3ddeddebac2a70",
+          "lossless": true
+        }
+      }
+    },
+    "top": {
+      "current_rgba_sha256": "2c72e06623d5d2d64988d65688cc65618001690aded1e724465d06338b1aaf81",
+      "size": [
+        1200,
+        900
+      ],
+      "replay_png": "top.png",
+      "archive_path": "previews/top.png",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/7bae33932c6f065ff8bb0af5b5b210c43921bb21/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-sociology-social-work/previews/top.png",
+      "archive_bytes": 1111183,
+      "archive_sha256": "08f6b590018359249a3852e3178c6fbad0e2e28a700d56c4e28d7e559905d385",
+      "archive_rgba_sha256": "390c96bb26f39cbe33eb79408badbe102c4aafad9097f3babe3e08ef3526bbf1",
+      "files": {
+        "display/top-640.webp": {
+          "bytes": 4022,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "887f7c5c2bac99cdb79d20d46aad1ef5f3406a77386f0bfb2df63d534f1be123",
+          "lossless": false
+        },
+        "previews/top.webp": {
+          "bytes": 423328,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "a96f2620e7dc2930e5d01d7956c47714d6951b3b030784ddb98622135a6c1040",
+          "lossless": true
+        }
+      }
+    },
+    "band-undersides-detail": {
+      "current_rgba_sha256": "b80dd837b5ae433e973f76478f8ab647d6b14ced40ea94c41165ba65e9839e63",
+      "size": [
+        1200,
+        900
+      ],
+      "replay_png": "band-undersides-detail.png",
+      "archive_path": "previews/band-undersides-detail.png",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/7bae33932c6f065ff8bb0af5b5b210c43921bb21/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-sociology-social-work/previews/band-undersides-detail.png",
+      "archive_bytes": 1531756,
+      "archive_sha256": "a930aef3d21886da40cc2783638bcd142e716a35eec7c84655310000b37e3f3c",
+      "archive_rgba_sha256": "e287acc56d32adb7a652367c8190467da8089a33759123a6b06d8a9ecb33e39d",
+      "files": {
+        "display/band-undersides-detail-640.webp": {
+          "bytes": 13242,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "b143b867396f9f8514ef200e76d5673720040dcfdc770263ccaeee1a14ceba81",
+          "lossless": false
+        },
+        "previews/band-undersides-detail.webp": {
+          "bytes": 737516,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "707fc813822436b41a3603ae8ee2515809dbfb492b98db688ce84deb41c5b238",
+          "lossless": true
+        }
+      }
+    }
+  }
+}

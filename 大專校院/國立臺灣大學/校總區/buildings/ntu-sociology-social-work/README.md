@@ -4,17 +4,17 @@
 
 三道原水平帶底面的 6 個原三角，沿用低飽和灰。本次不增加套數、不改原始 STL 幾何，未補部位不代表實景材色。未實體試印。
 
-[彩色 3MF](model-colored.3mf) · [可編輯 Blend](scene.blend) · [原 STL](model.stl) · [本版 3MF 相容性查核](3MF-COMPATIBILITY-QA.json) · [原建模與場景查核（歷史）](independent-verification.json) · [公開版清單](COLOR-RELEASE-MANIFEST.json) · [SHA256SUMS](SHA256SUMS)
+[彩色 3MF](model-colored.3mf) · [可編輯 Blend](scene.blend) · [原 STL](model.stl) · [本版 3MF 相容性查核](3MF-COMPATIBILITY-QA.json) · [原建模與場景查核（歷史）](https://github.com/hplin50643/taiwan-buildings-3d/blob/7bae33932c6f065ff8bb0af5b5b210c43921bb21/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-sociology-social-work/independent-verification.json) · [現行檔案清單](display/release-files.json) · [SHA256SUMS](SHA256SUMS)
 
 | 現版模型預覽 | 現版模型預覽 | 現版模型預覽 |
 | :---: | :---: | :---: |
-| ![前斜視／正面](previews/front.png)<br>前斜視／正面 | ![後斜視](previews/rear.png)<br>後斜視 | ![立面](previews/elevation.png)<br>立面 |
-| ![頂視](previews/top.png)<br>頂視 | ![左側](previews/left.png)<br>左側 | ![右側](previews/right.png)<br>右側 |
-| ![水平帶底面細節](previews/band-undersides-detail.png)<br>水平帶底面細節 |  |  |
+| [![前斜視](display/front-640.webp)](previews/front.webp)<br>前斜視 | [![後斜視](display/rear-640.webp)](previews/rear.webp)<br>後斜視 | [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |
+| [![左側](display/left-640.webp)](previews/left.webp)<br>左側 | [![右側](display/right-640.webp)](previews/right.webp)<br>右側 | [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 |
+| [![水平帶底面細節](display/band-undersides-detail-640.webp)](previews/band-undersides-detail.webp)<br>水平帶底面細節 |  |  |
 
-3MF 交付版僅補一個物件預設材質索引，嚴格 SDK 可讀取並在私有副本改色存回重開；原逐面色值、網格、Blender 與預覽不變。[公開相容化程式](source/normalize_3mf_compat.py)可重做此格式步驟。舊查核僅為建模檔案歷史，本版嚴格互通以新版相容性查核為準。
+先前的 3MF 相容化僅補一個物件預設材質索引，嚴格 SDK 可讀取並在私有副本改色存回重開；原逐面色值、網格、Blender 與預覽不變。[公開相容化程式](source/normalize_3mf_compat.py)可重做此格式步驟。舊查核僅為建模檔案歷史，本版嚴格互通以新版相容性查核為準。
 
-上級索引原代表圖保持原檔；新版彩色渲染請以上表為準。新色適用範圍及試印限制如下。下方舊版本導覽及資料只為歷史保存，舊面數、舊預覽與舊驗證不代表現版；以本章下載與公開版清單為準。
+校級與校區封面使用現行 Blender 場景的原代表相機重繪。單棟七張圖也從同一場景重繪；各角度的構圖可和歷史渲染不同，不把兩次渲染當同一組像素。
 
 工作區中斷後由固定GitHub基底 `8f90ae2478f00cce6832a07de537f7d333f6dbc0` 重新取得並查證製作，不是舊完成包位元恢復。
 
@@ -24,33 +24,12 @@
 
 模型為外觀近似，不是施工或測繪資料；攝影日期與現況未確立，色值不是材料量測。公開候選僅模型、預覽及來源URL/限制，私人照片或PDF不隨包公開。
 
-`scene.blend`可編輯；`model-colored.3mf`是逐面外觀交換，不代表已拆分多料實體。`model.stl`／`model.obj`為原幾何；`face-colors.json`、`domain.json`、`palette.json`記錄材料面域。六張全景及一張低仰角水平帶底面detail在previews。低仰角圖僅為補充檢視，不改正式scene的原相機；灰與中性灰相近，不以預覽亮度當成量測色。完整重建腳本和基底保存在私人備份。
+`scene.blend`可編輯；`model-colored.3mf`是逐面外觀交換，不代表已拆分多料實體。`model.stl`／`model.obj`為原幾何；`face-colors.json`、`domain.json`、`palette.json`記錄材料面域。六張全景及一張裁切的低仰角水平帶底面細節在上表。低仰角圖僅為補充檢視，不改正式scene的原相機；灰與中性灰相近，不以預覽亮度當成量測色。完整重建腳本和基底保存在私人備份。
 
 未做GUI切片、實體試印、支撐或組裝驗證。原建構程式不自動產生本次補色。
 
 ## 新版檢核限制
 獨立驗證確認4個原材質、Camera、world、燈光、hidden backdrop、FONT curves及節點與可讀持久設定保留。僅6面及其背後索引由1改0、輸出路徑改動。Blender 4.3.2讀取UV Sculpt懸空工具指標會崩潰，因此該子域排除；執行期依賴圖及session欄位也排除，不宣稱全檔位元一致。
-
-## 歷史版導覽與說明
-
-**局部補色未完成：僅中央三道獨立水平帶與左外格網局部補灰；磚牆、山牆與窗背未完成，入口基座及未知面仍中性。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。同項目 `ntu-sociology-social-work`／`count_delta=0`，不新增套數。
-
-| 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![前橫帶](entry-detail.png) | ![左格網](facade-detail.png) |
-| ![未完成山牆](roof-detail.png) | | |
-
-## 材色範圍
-
-中央三道原凸水平帶正向面y=-29.6，共6三角；照片可證左側格網向外x=-69的202三角，合208面為低飽和暖淺灰石材近似。其餘3036面未知中性，**不是實景灰色證明**。
-
-依原幾何的真正外平面與各原box組合之投影聯集重新判讀，不盲抄來源face index。776個共面連通域全部材色一致，不centroid切色、不生成任何新邊界。橫帶及格網側返不自動推定同色。
-
-中央山牆灰面和下方磚牆在原y=-28融合成共面，完整中性，不按z64取上部三角。入口門廊跨灰石上段與深色基底，原無物材界，整件中性。窗背／門格／圓窗背混框、簾、玻璃及實板，不能全黑或白。主牆灰框／腰帶／基座未有分面，不能全磚紅；屋頂、背面、基座與遮蔽面中性。
-
-原3244三角、坐標、尺寸、STL、OBJ及build字節均不變，沒有新增窗框或修補幾何。既有原模型省略未核背面，不鏡射正門；補色不追認原幾何或稱完整現況。
 
 ## 來源與權利
 
@@ -58,14 +37,14 @@
 
 未確認CC授權，照片私存、不公開或作貼圖；原圖權利不被repo license取代，不保證商用。展示色不是精確色票。植物、人像、招牌不建模。
 
-## 檔案與重建
+## 預覽重建與歷史核對
 
-`appearance.3mf`含2展示材，`scene.blend`實際面材／相機，`color-mesh.npz`原三角及material index。原STL自身無色、原OBJ未補材且兩者字節保留。
+使用 Blender 4.3.2 在暫存目錄重繪，不覆寫模型或提交中間 PNG。現行 3MF 和 Blend 的材色逐面相符；既存 NPZ 是前版材色，現行模型相對它只變更同三道水平帶底面的六個面。
 
-依`requirements.txt`執行`python colorize_model.py`、`python export_appearance.py`、`python validate_color.py`；Blender執行`render_color.py`及`verify_color_scene.py`。完整原build+color隔離重建保留、不自動刪。原件私存；兩個`ORIGINAL-MONOCHROME-README*`、舊`previews/`、舊QA／SHA清單是單色歷程，不是本次補色QA。
+~~~bash
+blender -b -t 5 scene.blend --python-exit-code 1 -P render_verified_previews.py -- --model "$PWD" --out /tmp/ntu-e9-previews
+python3 verify_display.py --replay /tmp/ntu-e9-previews
+sha256sum -c SHA256SUMS
+~~~
 
-## QA與列印限制
-
-原STL／三角multiset、封閉正體積、3MF索引及隔離重建見`COLOR-*QA.json`；重開見`SCENE-QA.json`；10張1200×900圖及三欄/hash見`DELIVERY-QA.json`。人工視看另交父終審。
-
-**未實際列印。** 2展示材非驗證過四色列印工程，切片、材料映射、支撐及薄部強度另驗，不保證直接多料成功。
+像素校驗需安裝 Pillow。點縮圖可開無失真大圖；[相機、模型與像素校驗](display/preview-proof.json)保留原 PNG 的固定歷史位置及校驗值。舊 PNG、舊展示與技術報告不代表現行預覽；[原發布清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/7bae33932c6f065ff8bb0af5b5b210c43921bb21/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-sociology-social-work/COLOR-RELEASE-MANIFEST.json)、[舊畫廊](https://github.com/hplin50643/taiwan-buildings-3d/blob/7bae33932c6f065ff8bb0af5b5b210c43921bb21/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-sociology-social-work/README.md)與[原單色說明](https://github.com/hplin50643/taiwan-buildings-3d/blob/7bae33932c6f065ff8bb0af5b5b210c43921bb21/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-sociology-social-work/ORIGINAL-MONOCHROME-README.md)依原始版本保存。

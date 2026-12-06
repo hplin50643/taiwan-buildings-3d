@@ -1,0 +1,346 @@
+{
+  "archive_commit": "7bae33932c6f065ff8bb0af5b5b210c43921bb21",
+  "package": "ntu-sociology-social-work",
+  "files": [
+    {
+      "path": "3MF-COMPATIBILITY-QA.json",
+      "size": 906,
+      "sha256": "ac504e2a3f778179ddf307414d8f397ec2511dce5607a633acda045a4b194f1e"
+    },
+    {
+      "path": "COLOR-ASSIGNMENT-QA.json",
+      "size": 227,
+      "sha256": "9e2cefa0ee638e3214898bc3a2a904ebed6274d26a72cf32522aff58389c4c5e"
+    },
+    {
+      "path": "COLOR-FORMAT-GEOMETRY-QA.json",
+      "size": 1253,
+      "sha256": "5ee679afcd86939a5ac212b29173e25096b79ef8036adf3d5544b051c7fc2fa8"
+    },
+    {
+      "path": "COLOR-RELEASE-MANIFEST.json",
+      "size": 6073,
+      "sha256": "c1535946e8510dbf1ce8e0c3a5a37c5995a6153ccc857c5a9ea3f87fedc4b4ca"
+    },
+    {
+      "path": "COLOR-SOURCE-REGISTER.json",
+      "size": 2734,
+      "sha256": "eae1759e5395fdf4678a928bb62605b517f4e109c96cd247586db03cf89dbcf7"
+    },
+    {
+      "path": "DELIVERY-QA.json",
+      "size": 2788,
+      "sha256": "6524ff1f95f1527c9041cc33476cb5da70549bcde2f10a3901af4e2c4bad3dcb"
+    },
+    {
+      "path": "FRAMING-QA.json",
+      "size": 1019,
+      "sha256": "701b934e514eef6951ca50543c7a3111fb0851d8308d42a18437bfc9507fabab"
+    },
+    {
+      "path": "INDEPENDENT-COLOR-VISUAL-QA.json",
+      "size": 3613,
+      "sha256": "dcf6ab7afb14f0f2d84369cb4ad9a71a8fd1e5710f838660dda8d04f6263536d"
+    },
+    {
+      "path": "NO-TEXT-QA.json",
+      "size": 1650,
+      "sha256": "ac075e935921ebdd13fc03db9f0a2be3c6083137d3c4fd4c240ff5bd1c1f16b5"
+    },
+    {
+      "path": "ORIGINAL-MONOCHROME-README.md",
+      "size": 3752,
+      "sha256": "b8521e6e525bccda9bd33a1a7a6ce1003fc38a09a2b86b2094da76721b2917b2"
+    },
+    {
+      "path": "ORIGINAL-MONOCHROME-README.zh-TW.md",
+      "size": 3435,
+      "sha256": "981e37f3866c72140c5f4fd9bc5b430ce01f19687684758173541a2b7d9bd2f4"
+    },
+    {
+      "path": "README.md",
+      "size": 6268,
+      "sha256": "0fb12d605c8cd4e392e9481d31674f324c891dfd3cedba046f7e1cdda7f0a250"
+    },
+    {
+      "path": "SCENE-QA.json",
+      "size": 502,
+      "sha256": "ae188cde0ca995905d9383ea227b792e262ec43f0ce217a279c8b57050d104cd"
+    },
+    {
+      "path": "appearance-materials.json",
+      "size": 3480,
+      "sha256": "3e4bd977ce7a24407161920ffec11976ccbf8be27ee91a8b41dcd95f85901a23"
+    },
+    {
+      "path": "appearance.3mf",
+      "size": 30293,
+      "sha256": "fde11882bd50307349004a7f832973e1c037052f583b40a9be8bb9b128f18698"
+    },
+    {
+      "path": "back.png",
+      "size": 884405,
+      "sha256": "6390752f7ddd56f88481fe0e5fde94f5fcf0f1e889b8bea06958f87ad29ebc0d"
+    },
+    {
+      "path": "build_model.py",
+      "size": 3523,
+      "sha256": "71f86148119a6177d94625404a9826a3811722de515f277e59f17890569ef199"
+    },
+    {
+      "path": "check_layers.py",
+      "size": 3062,
+      "sha256": "73cfedd2adae5f4e52cafdd11c62454286f22b099c20616d43256a46314863c3"
+    },
+    {
+      "path": "color-mesh.npz",
+      "size": 19897,
+      "sha256": "0870ee694efd18ab57d61ce07cc635d9dd43adf5312f3d7719a073aee3416ad4"
+    },
+    {
+      "path": "colorize_model.py",
+      "size": 2801,
+      "sha256": "e41cf882be9852f243ef49918b2eacee1d051bc9a6f74ef90e35b4ccb564095e"
+    },
+    {
+      "path": "continuation-sources.json",
+      "size": 1248,
+      "sha256": "4b69364e388f00ca5daf4af8a5b529dcf02e774ec03142c637419bc44999ffbe"
+    },
+    {
+      "path": "display/band-undersides-detail-640.webp",
+      "size": 13242,
+      "sha256": "b143b867396f9f8514ef200e76d5673720040dcfdc770263ccaeee1a14ceba81"
+    },
+    {
+      "path": "display/elevation-640.webp",
+      "size": 8366,
+      "sha256": "2b72f11e81d27369ca40ca273490580bcd6e30fafbdc01af75d76bb13afc7793"
+    },
+    {
+      "path": "display/front-640.webp",
+      "size": 8772,
+      "sha256": "b02b8f6de2a8635fe5f313423ed6e973fc72aa36103d7df374b10e21005effdf"
+    },
+    {
+      "path": "display/left-640.webp",
+      "size": 14460,
+      "sha256": "20189d4427c9379c8494bea0de25a7a011f5662f4d803ba055587921c3e371eb"
+    },
+    {
+      "path": "display/preview-proof.json",
+      "size": 15186,
+      "sha256": "ff5452031e86c5f917b49ca3c19dfdc3a19c7f9158d585e982f253bda78c3d8c"
+    },
+    {
+      "path": "display/rear-640.webp",
+      "size": 6380,
+      "sha256": "75e22627e5cf0c9eed49207143925edd369d219230aec8017cac60f883c6a289"
+    },
+    {
+      "path": "display/right-640.webp",
+      "size": 10026,
+      "sha256": "eb27de2e20466a63b99a12e08ea7987e677786c1851e147b68a50ae1af92c23b"
+    },
+    {
+      "path": "display/top-640.webp",
+      "size": 4022,
+      "sha256": "887f7c5c2bac99cdb79d20d46aad1ef5f3406a77386f0bfb2df63d534f1be123"
+    },
+    {
+      "path": "domain.json",
+      "size": 674,
+      "sha256": "231de5d21d5cb5f5f3339a3d2e987f34ed672ed0cb63af3585b8f7e60f8f9c0f"
+    },
+    {
+      "path": "east.png",
+      "size": 749170,
+      "sha256": "480b29b7ce060e6cb70764047c064a7d7c43fd8f0c9facc8239ce23487325989"
+    },
+    {
+      "path": "entry-detail.png",
+      "size": 1580281,
+      "sha256": "421cf7e41750b9b11d4f7153129b9633e02491225b4e57260fe717dc17e316fb"
+    },
+    {
+      "path": "exchange-validation.json",
+      "size": 279,
+      "sha256": "b948f0c05208a82ccee667815a380d71747130347ae598f5631d391a937f33e5"
+    },
+    {
+      "path": "export_appearance.py",
+      "size": 1747,
+      "sha256": "67ded34c56b1994077f9f8b51dcf6124cd10c28d9cc3168dbb3b3b7e805a9981"
+    },
+    {
+      "path": "facade-detail.png",
+      "size": 1300620,
+      "sha256": "e958c12fa7044ac571b7e52ddb4833930443c14dc0705dfdb5d9146af378e0a0"
+    },
+    {
+      "path": "face-colors.json",
+      "size": 9794,
+      "sha256": "64bab494cd29689d89c5e2f1cc9fc914a7656336799eb9577c1012d819fe877d"
+    },
+    {
+      "path": "front.png",
+      "size": 938207,
+      "sha256": "9c5d8ba65358e387ed53a917a05a0e3c1efc99a349eeab44049a454e324a318a"
+    },
+    {
+      "path": "independent-verification.json",
+      "size": 1951,
+      "sha256": "29fd0448b68254e8ab4aa2a54015d00dea3efd918a8cf0221cf23c02b3c669fe"
+    },
+    {
+      "path": "layer-check.json",
+      "size": 56847,
+      "sha256": "23a65858ad5ef64bba102f84dedf123450e39d6824c20c28216caab2450669ae"
+    },
+    {
+      "path": "model-colored.3mf",
+      "size": 30293,
+      "sha256": "fde11882bd50307349004a7f832973e1c037052f583b40a9be8bb9b128f18698"
+    },
+    {
+      "path": "model-info.json",
+      "size": 1085,
+      "sha256": "761114ed54357793dfdd1d7db4990004527ee3ba6786a53248a5f660f8bf77ad"
+    },
+    {
+      "path": "model.obj",
+      "size": 109843,
+      "sha256": "bef657ed2cd548d03511a24719de8baf0a3e7ab7303e39583482bf3cd038a765"
+    },
+    {
+      "path": "model.stl",
+      "size": 162284,
+      "sha256": "be0c69744e1fe1881149bf38b4264a790417104f39fe9be738a8b3474cc1cca1"
+    },
+    {
+      "path": "palette.json",
+      "size": 231,
+      "sha256": "712b46e8a66c19edb014be60f10230b41d997b5faedb2ee7dad282dca744219b"
+    },
+    {
+      "path": "preview.png",
+      "size": 851386,
+      "sha256": "6975503066fa64d1ba951d8f6e08f7084760696adcb67c27ec37a24490662982"
+    },
+    {
+      "path": "previews/band-undersides-detail.webp",
+      "size": 737516,
+      "sha256": "707fc813822436b41a3603ae8ee2515809dbfb492b98db688ce84deb41c5b238"
+    },
+    {
+      "path": "previews/elevation.webp",
+      "size": 374360,
+      "sha256": "944468bd242c4fe88de1bfd699b832104293096d2efd98a38dca75249016f9a9"
+    },
+    {
+      "path": "previews/front.webp",
+      "size": 274102,
+      "sha256": "441d3ddf4bab6a2d8eb662a2acb46ffe679a52892e5bc6319948825b0a5b94da"
+    },
+    {
+      "path": "previews/left.webp",
+      "size": 381204,
+      "sha256": "5d54b6b714ae97c34bdc8098e1606db32a52827c7856aeda1d6493d273479eef"
+    },
+    {
+      "path": "previews/rear.webp",
+      "size": 356082,
+      "sha256": "252ae5113966a410b6b7acc9beb68197ff3803d2d074bdacd94906c47d11ce53"
+    },
+    {
+      "path": "previews/right.webp",
+      "size": 390056,
+      "sha256": "2679705f6d30263bef561378bcf52c21c484956f39e07f1a2d3ddeddebac2a70"
+    },
+    {
+      "path": "previews/top.webp",
+      "size": 423328,
+      "sha256": "a96f2620e7dc2930e5d01d7956c47714d6951b3b030784ddb98622135a6c1040"
+    },
+    {
+      "path": "rear.png",
+      "size": 810306,
+      "sha256": "51558a4f8a315b314fe415f3168523e34e0f57ba2395a90ced049187b54372be"
+    },
+    {
+      "path": "render_color.py",
+      "size": 7271,
+      "sha256": "095a93f1abac3f060b38e29ad63da89f21b789f10ab7b3b5bed84d9f31b18c6a"
+    },
+    {
+      "path": "render_preview.py",
+      "size": 3189,
+      "sha256": "a7affadb2e5b57e8c947b144cbc80b6a9e5a8bb8ae40246438c6951c99d23482"
+    },
+    {
+      "path": "render_verified_previews.py",
+      "size": 4574,
+      "sha256": "be06b0327dad9657fce50c6f698acbfc5d7b3229568746a049d4e48085d951d6"
+    },
+    {
+      "path": "requirements.txt",
+      "size": 46,
+      "sha256": "7d4a2da23f7b50809b7c98b274035bf5ea9c0a5a3b4a9726a01f32722200c193"
+    },
+    {
+      "path": "roof-detail.png",
+      "size": 1552732,
+      "sha256": "283b5044790857d0742383c743b96b6c7ff522597ba4a717676f7fb2f308195f"
+    },
+    {
+      "path": "scene.blend",
+      "size": 150923,
+      "sha256": "5bfaabe957f73d024bd23824646131996ff1dd33a27b272bacc138e6b46c592e"
+    },
+    {
+      "path": "source-model-comparison.json",
+      "size": 630,
+      "sha256": "72c6eba8812e25787b3b80cc87d6b0331a3b8f6a96aa729071ccad1c9d3a9136"
+    },
+    {
+      "path": "source/normalize_3mf_compat.py",
+      "size": 2534,
+      "sha256": "a3d6acce960aa5190c017da53047699e07cbefdc7365eafc745962a0636499d3"
+    },
+    {
+      "path": "top.png",
+      "size": 1044987,
+      "sha256": "50fa70643bb0d54e97ca3bcbf253a399094182657a64f54b6eaebef1e7a7bdc9"
+    },
+    {
+      "path": "validate_color.py",
+      "size": 3498,
+      "sha256": "7d5d2cea60a8a9bb990f19381de4ec0d54a19f9a7bc4303c1864fc6ec716f407"
+    },
+    {
+      "path": "validate_model.py",
+      "size": 5222,
+      "sha256": "38d38e2f58f0030e765c7130bb9469028b9bb1b6462315bfe2b6b2a9cacd3e95"
+    },
+    {
+      "path": "validation.json",
+      "size": 1513,
+      "sha256": "4fd787688864c5bd67d8f3e567dcfb9bb66791e6b9db634807c90a06648acdd9"
+    },
+    {
+      "path": "verify_color_scene.py",
+      "size": 2097,
+      "sha256": "338e1ff72f3cdddf253d8040ae70b351af0e5eebcc52e98a62423f3217cc00ba"
+    },
+    {
+      "path": "verify_display.py",
+      "size": 1589,
+      "sha256": "02488c75de0e1187d71afcf5f16f37ac03fc430dcccb5f920a4977294910f848"
+    },
+    {
+      "path": "west.png",
+      "size": 784647,
+      "sha256": "ef80c9a189955958b30b6bcb1fcada4d97e0d11c5aa639fc48fdfabb2f89d31c"
+    }
+  ]
+}
