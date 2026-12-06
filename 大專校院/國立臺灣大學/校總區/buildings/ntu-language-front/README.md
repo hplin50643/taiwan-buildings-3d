@@ -5,12 +5,21 @@
 
 | 新版模型預覽 | 新版模型預覽 | 新版模型預覽 |
 | :---: | :---: | :---: |
-| ![正面](appearance/previews/front.png) | ![背面](appearance/previews/rear.png) | ![正立面](appearance/previews/elevation.png) |
-| ![頂視](appearance/previews/top.png) |  |  |
+| [![正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面 | [![背面（未確認區域維持中性）](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面（未確認區域維持中性） | [![正立面](appearance/display/elevation-640.webp)](appearance/previews/elevation.webp)<br>正立面 |
+| [![頂視](appearance/display/top-640.webp)](appearance/previews/top.webp)<br>頂視 |  |  |
 
 [返回校區圖鑑](../../README.md) · [返回臺大總圖鑑](../../../README.md)
 
-## 實際 STL 正面與背面
+## 現行 6 材質外觀版
+
+
+現行版另將入口 5 階踏面與前立的 28 面作灰色近似。 幾何未變，並非現況測色或實體試印。
+
+[來源界線與四視角](appearance/README.md) · [表面色 3MF](appearance/ntulang-appearance.3mf) · [可編輯場景](appearance/scene.blend)
+
+僅既有灰帶間兩條上層完整面採磚色；底層牆、混合門廊柱與頂層磚灰帶中性，深上凹灣非玻璃，不改幾何或產生斜色界。 原 STL 與歷史 QA 不變；這是外觀改善，不是新增幾何。原單色視角留作歷史校驗，不顯示在現行圖表。
+
+## 模型與列印檔案
 
 
 [下載 STL](model.stl) · [Blender 場景](scene.blend) · [參數化來源](build_model.py) · [驗證結果](validation.json)
@@ -60,4 +69,3 @@
 - python check_valid_sections.py：0.2mm間距、z=0.071mm起，全部個別輪廓及組合多邊形均須closed/valid，沒有polygon repair。結果valid-sections.json。
 - python thin_canonical_v2.py：1mm間距有效截面作0.8mm參考opening；這是輔助特徵指標，不是全面壁厚、切片器或實體試印。
 - 薄篩84層，最大面積損失0.1422%，超過1%指標層0個。
-

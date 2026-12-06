@@ -1,0 +1,143 @@
+{
+  "renderer": "Blender Cycles 4.3.2",
+  "archive_commit": "ce79f5e06c6773a29ea025f6d1dbf051f347217c",
+  "model_sha256": {
+    "../model.stl": "2cff1b6eb73f9cfb419d7298460adef5379b08bcc1ab73ef1a481b16546b7e17",
+    "../model.obj": "33eba9e153091d93544504b1debba42b9b4a7c2d0981c897b553128a3ebce903",
+    "../scene.blend": "e9207ad85f1a8a1c8f8c2a1ca152c9d18f64aa8771e175ba6633d48a22e08d38",
+    "herbarium-appearance.3mf": "139f9cac70ba8a83790b1aa974d957a8865c14e1b9384f408237e460e160d4c2",
+    "scene.blend": "b4749f3a6f9c6a7738f3efca5511e47110450ef2be9ab541864074b311af80bf",
+    "face-materials.json": "33c82325c5b28395713b8f654feb51a7da82b69184b8cf921d286417ef884cdf",
+    "palette.json": "6a314a6d54e88ffe83b6639309aca4fdda185eb65f0bb20495a238792674c0ce",
+    "qa-step-continuation/render-manifest.json": "beb1f75cbe9237253b91c08488ba53a11b40a84cd969bdf9bb6f7fa51d8ae503",
+    "qa-step-continuation/scene-validation.json": "2e4aa03ab645b8a031c746e7ea983f24f64723352c6383ee97b26086321a5aee",
+    "qa-step-continuation/exchange-validation.json": "1e2875ef2b09ff5a2aa981be3fd7ce8bcfaa5b75db0c8eed035fc7d45eb20cba",
+    "rebuild-source.zip": "5c8b315140b23b9f93b9aa689ce6d4d8d8b634abbfc9c749a8313e6bfe5d0f86"
+  },
+  "views": {
+    "front": {
+      "source_path": "previews/front.png",
+      "source_bytes": 1664604,
+      "source_sha256": "c9175cc82736479debd03e602d214f61512b158f7b8b58877cada726562f30c0",
+      "source_rgba_sha256": "33ac06ed113262b78bc531d649909d42aa7ab000fd27ac670989962e0372e22e",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/ce79f5e06c6773a29ea025f6d1dbf051f347217c/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-herbarium-main/appearance/previews/front.png",
+      "files": {
+        "previews/front.webp": {
+          "bytes": 415150,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "097abb8d86fad03b8f5fb5086e7a45997bf7e17cf2427f089ac7f73d1fae92a5",
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "bytes": 14594,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "ef2a9b7558881fc30997eec84485f91551a3774bdba59fc85f90120ba0b5eb7a",
+          "lossless": false
+        }
+      }
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_bytes": 1653991,
+      "source_sha256": "58e82a05628b2465145035ac3d252a1dddecfdd9f6308aa17100a99fd618a1f5",
+      "source_rgba_sha256": "ee987319c5351062cc5bd37fb13c0757543aaa8b1b8a98ea77ff9da9fb187d19",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/ce79f5e06c6773a29ea025f6d1dbf051f347217c/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-herbarium-main/appearance/previews/rear.png",
+      "files": {
+        "previews/rear.webp": {
+          "bytes": 404824,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "c47af0c32f369aa305272ed80dc092d646f591b39c01432ee0447e0dc0736d97",
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "bytes": 12866,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "012a5c4c3fa2042bfa8028f98962623c1d287665cb1acc5165234dc2d18c79a7",
+          "lossless": false
+        }
+      }
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_bytes": 1541176,
+      "source_sha256": "221ec2e2bf6692dc956978dd364c388de602dcdd66a62a1c8eb33b0041ed856a",
+      "source_rgba_sha256": "cc2d9d381fe62b4fbf4daed723a0c0456196d0ab249be0e61d0863b096d64236",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/ce79f5e06c6773a29ea025f6d1dbf051f347217c/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-herbarium-main/appearance/previews/top.png",
+      "files": {
+        "previews/top.webp": {
+          "bytes": 333958,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "6938ed1ffb0b4bb56709861aaee31d27b083918777eeabb08faf57e472e69d08",
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "bytes": 2950,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "b27687c80f6f4fc10f02d268c119cc863a0ac3672fea2c32d326a4611aef9369",
+          "lossless": false
+        }
+      }
+    },
+    "elevation": {
+      "source_path": "previews/elevation.png",
+      "source_bytes": 1635289,
+      "source_sha256": "5684f0cd41da050106bb09c4b067abda2fba10c47cbb8631b5dc144b27fa7f2f",
+      "source_rgba_sha256": "70e049e666fc645df568a1421a01df3c37875f2b3b5600343ab1095454ae6485",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/ce79f5e06c6773a29ea025f6d1dbf051f347217c/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-herbarium-main/appearance/previews/elevation.png",
+      "files": {
+        "previews/elevation.webp": {
+          "bytes": 421414,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "41f21725764a09a892c339cfe0f901421d00afb3538431218009fd54ca05a7d2",
+          "lossless": true
+        },
+        "display/elevation-640.webp": {
+          "bytes": 14474,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "33ff40f8a4036334880df71b3132d3195db8bc31e16fe05779627c3f2a54c91d",
+          "lossless": false
+        }
+      }
+    }
+  }
+}
