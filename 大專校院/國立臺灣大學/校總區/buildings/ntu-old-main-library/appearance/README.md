@@ -1,11 +1,8 @@
-# 臺大舊總圖書館：七材質外觀版
+# 臺大舊總圖書館歷史前棟：外觀與重建
 
 沿用原 **4,426 三角面／2,215 頂點**，不改原 STL 位元、座標、面序或幾何；這是既有模型外觀改版，不增加模型包數。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 正面<br>![正面](previews/front.png) | 背面保持中性<br>![背面](previews/rear.png) | ![正立面](previews/elevation.png) |
-| ![頂視](previews/top.png) |  |  |
+[查看現行四個視角與原尺寸 WebP](../README.md#模型預覽)。
 
 [表面色 3MF](oldlib-appearance.3mf) · [可編輯 Blender](scene.blend) · [材質色表](palette.json) · [逐面指派與依據](face-materials.json) · [原 STL](../model.stl)
 
@@ -24,21 +21,25 @@
 
 ## 重建與核驗
 
-安裝 [依賴](source/requirements.txt)，Blender 使用 4.3.2。由本資料夾上層提供原 model.stl：
+安裝 [依賴](source/requirements.txt)，Blender 使用 4.3.2。由本資料夾上層提供原 model.stl，並在暫存作業目錄先建立 `appearance/previews` 與 `appearance/qa-recess-continuation`：
 
 1. `python appearance/source/build_appearance.py`
 2. `python appearance/source/verify_exchange.py`
-3. `blender -b -t 3 --python-exit-code 1 -P appearance/source/render_appearance.py`
+3. 在暫存副本重繪（生成 PNG 與 QA 紀錄，不提交）：`blender -b -t 3 --python-exit-code 1 -P appearance/source/render_appearance.py`
 4. `blender -b -t 3 --python-exit-code 1 -P appearance/source/verify_scene.py`
 
-[獨立重建 ZIP](rebuild-source.zip)含原 STL、四支程式及依賴，不含第三方照片；不取代原建模腳本。[逐檔 SHA256](SHA256SUMS)
+[獨立重建 ZIP](rebuild-source.zip)含原 STL、四支程式及依賴，不含第三方照片；不取代原建模腳本。[當前交付校驗](../PUBLIC-MODEL-SHA256SUMS)
 
 [交換／拓撲 QA](qa/exchange-validation.json)核對原座標與面序、全部面材質、單連通、有向水密邊、頂點 link 單環、正體積與零退化／重複面；lib3mf 嚴格讀取零警告，實際編輯單材質再存讀，其他材質及面指派不變。SDK 六位小數量化誤差另列。
 
-[Blender 存讀與編輯](qa/scene-validation.json) · [渲染記錄](qa/render-manifest.json) · [獨立重建](qa/rebuild-validation.json)
+[Blender 存讀與編輯](qa/scene-validation.json) · [原 PNG 渲染紀錄](qa/render-manifest.json) · [獨立重建](qa/rebuild-validation.json)
 
 ## 製造限制照舊
 
 尺寸仍為 150 × 68.85 × 45 mm；原 STL、建模程式、場景及歷史 QA 保留。原層檢與薄特徵檢查本次未重跑，不能由材質 QA 代替。
 
 3MF 是同一網格的表面色，不是七個封閉分色實體、切片專案、噴頭映射或 G-code。切片 GUI、多材料路徑與實體列印未測；拱形門廊、原窗梃、浮雕窗框及薄邊仍須評估材料、支撐及拆除風險，沒有保證可印或免支撐。
+
+[臺大校史館特展](https://historygallery.ntu.edu.tw/%E6%99%BA%E6%85%A7%E7%9A%84%E5%8E%9F%E9%84%89/stories.html)區分歷史前棟、後棟及不同時期的增建，並收錄各向立面圖。立面圖用來確認建物範圍，不用來推定未見面的顏色。
+
+原 PNG 可透過[圖檔追溯表](../display/preview-proof.json)在固定提交取回；[整理前校驗清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/399024eb339786c9d2155029431b7352189a6bc7/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-old-main-library/appearance/SHA256SUMS)只適用整理前版本。
