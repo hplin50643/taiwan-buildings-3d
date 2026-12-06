@@ -2,10 +2,11 @@
 
 ## 模型預覽
 
-
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 前段有限配色<br>![窗背與柱腳有限配色](appearance/previews/front.png) | 人為截斷背面維持中性<br>![截斷背面並非真實後立面](appearance/previews/rear.png) |  |
+| [![正面斜視](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面斜視 | [![後斜視（人為截斷面）](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>後斜視（人為截斷面） |  |
+
+可點縮圖放大。現行無失真 WebP 的 RGBA 像素及尺寸與同一版模型重繪一致。[校驗與原 PNG 固定版本](appearance/display/preview-proof.json)。
 
 ## 本次六個灰柱腳的朝內垂直面延色
 
@@ -17,29 +18,25 @@
 
 來源為校方圖書資訊大樓導覽 https://www.npu.edu.tw/tour/Details.aspx?Parser=13%2C4%2C34%2C%2C%2C%2C4 與原正／側照片（原 SOURCES.md 保留）。導覽頁 2018-08-29 為異動日期，不是拍攝日期；照片拍攝日期未知，不宣稱 2026 現況，未色卡校準。私人原照片不加入公開包。
 
-原幾何製造限制、裁切範圍及歷史 QA 保留。本次 strict 3MF／封閉流形與精確交換 PASS 不是實體試印、全域壁厚或支撐保證。root 的 STL、OBJ、scene、生成器、預覽與歷史校驗檔完全不動。新彩色版本在 appearance；歷史 appearance/qa、原 source 程式、rebuild-source.zip、SHA256SUMS、SOURCES 等原樣保留，仍記錄原版本。palette 的歷史 scope 也保留，新增範圍以本段及 appearance/qa-continuous-plinth 為準。
+原幾何製造限制、裁切範圍及歷史 QA 保留。本次 strict 3MF／封閉流形與精確交換 PASS 不是實體試印、全域壁厚或支撐保證。root 的 STL、OBJ、scene、生成器、預覽與歷史校驗檔完全不動。新彩色版本在 appearance；歷史 appearance/qa、原 rebuild-source.zip、SHA256SUMS、SOURCES 等原樣保留，仍記錄原版本。palette 的歷史 scope 也保留，新增範圍以本段及 appearance/qa-continuous-plinth 為準。
 
-新 mesh-data.npz、face-materials.json、npu-library-rotunda-front-appearance.3mf、scene.blend 及十張 previews 經精確交換、Blender 獨立材質／頂點編輯再存重開、原 scene 重渲染逐 bytes 核對。材料名稱、RGBA、shader 色與粗糙度保留。原五相機加左側、背立面、兩個低角度柱廊視角和底視，均完整框入局部模型；人工背截面不代表實景背立面。
+現行 mesh-data.npz、face-materials.json、npu-library-rotunda-front-appearance.3mf、scene.blend 以及原十張預覽經精確交換、Blender 獨立材質／頂點編輯再存重開、原 scene 重渲染驗證；現行放大圖改驗解碼後 RGBA 像素。材料名稱、RGBA、shader 色與粗糙度保留。原五相機加左側、背立面、兩個低角度柱廊視角和底視，均完整框入局部模型；人工背截面不代表實景背立面。
 
-新 QA 在 appearance/qa-continuous-plinth，當前 hashes 在 CONTINUATION-SHA256SUMS，兩份獨審及新輸出補核原樣納入。重建 python appearance/source/build_continuous_plinth.py，交換驗證 verify_continuous_exchange.py；Blender 執行 render_continuous_plinth.py 與 verify_continuous_scene.py。新 rebuild-continuous-source.zip 已隔離精確重建並重跑 strict 交換驗證。僅本地準備，不能解讀為已上傳。
+新 QA 在 appearance/qa-continuous-plinth，當前 hashes 在 CONTINUATION-SHA256SUMS，兩份獨審及新輸出補核原樣納入。重建 python appearance/source/build_continuous_plinth.py，交換驗證 verify_continuous_exchange.py；Blender 執行 render_continuous_plinth.py 與 verify_continuous_scene.py。新 rebuild-continuous-source.zip 已隔離精確重建並重跑 strict 交換驗證。現行 Blender 場景查核改用 WebP 像素；系統 Python 需有 Pillow，可用 `PREVIEW_VERIFY_PYTHON` 指定執行檔。
 
 本輪全部原物件屬性與完整材質定義皆保留，僅 12 個指定面的材質指派延伸；原 palette scope 保留歷史文字，現行範圍以本節為準。舊校驗表與 QA 保留歷史 bytes，根 PUBLIC-MODEL-SHA256SUMS 與 appearance/CONTINUATION-SHA256SUMS 為現行校驗。
 
 ## 前版說明與保留限制
 
-## 圓弧入口前段有限配色（2026-10-22）
+### 圓弧入口前段有限配色（2026-10-22）
 
-[配色五視角、來源與限制](appearance/README.md) · [表面色3MF](appearance/npu-library-rotunda-front-appearance.3mf) · [可編輯Blender](appearance/scene.blend)
-
+[配色完整視角、來源與限制](appearance/README.md) · [表面色3MF](appearance/npu-library-rotunda-front-appearance.3mf) · [可編輯Blender](appearance/scene.blend)
 
 僅五完整窗位×兩列的80個窗背原面，以及六個既有柱腳外側36面配色。原幾何未分出實景藍綠遮棚，連續簷線保持中性、不整圈染色；其餘4806面中性。局部身份、4922原三角面、全部STL bytes與歷史QA不變，不增套數，不擴成全館。官方照片拍攝日期未知，不代表2026現況。3MF是單網格表面色、不是分色封閉實體或切片G-code；支撐與橋接限制保留，未實體試印。官方照片不再散布。
 
-
 **局部模型，不是全館。** 本件僅涵蓋向校內廣場突出的圓弧入口前段，後侧主館、樓梯塔、兩翼、連通廊道均不在範圍。背面 y=0 mm 為人為截斷素面，不是真實背立面。攝影日期未知的官方導覽照片、樓層配置圖與2026會議附件共同支持外觀；不宣稱2026全館最新現況或工程測繪。
 
-
 正立面（歷史檔案留存，不作本頁預覽） · 頂視（歷史檔案留存，不作本頁預覽） · [STL](model.stl) · [可編輯Blender網格](scene.blend)
-
 
 ## 依據與取捨
 - 兩列玻璃窗以凹窗加加粗十字框表現，前弧每列7個窗位（5個完整窗＋直徑截面左右端各半窗，不是7個完整窗），最上列是全深開口，未填成玻璃或淺凹框。

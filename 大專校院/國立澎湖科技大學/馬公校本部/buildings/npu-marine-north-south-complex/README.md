@@ -4,14 +4,12 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![候選組裝模型](appearance/previews/front.png) |  |  |
+| [![組裝正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>組裝正面 | [![背向](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背向 | [![俯視](appearance/display/top-640.webp)](appearance/previews/top.webp)<br>俯視 |
+| [![拆件示意](appearance/display/exploded-640.webp)](appearance/previews/exploded.webp)<br>拆件示意 |  |  |
+
+可點縮圖放大。現行無失真 WebP 的 RGBA 像素及尺寸與同一版模型重繪一致。[校驗與原 PNG 固定版本](appearance/display/preview-proof.json)。
 
 外觀研究／拆件列印候選。北棟4F、南棟3F、轉折二樓架空連廊與北端單層國際會議廳合為一包；這是有估計與製造簡化的外觀模型，未實印或試合。來源、幾何、裝配與檔案條件 GO；有界切片補核已完成，未取得無支撐實體製造放行。
-
-
-| 背向 | 俯視 | 拆件 |
-|---|---|---|
-| ![背向](appearance/previews/rear.png) | ![俯視](appearance/previews/top.png) | ![拆件](appearance/previews/exploded.png) |
 
 北棟入口上方3/4F突出翼保留下方兩層通空和六根模型柱；橋底9mm通空、不加整片院地底板。會議廳只有低主體和估計坡頂，沒有2/3F房間，4F不延伸。南側S1附屬只做低入口平台／回折坡道足跡／兩短階，沒有猜作通往2F的外梯。
 

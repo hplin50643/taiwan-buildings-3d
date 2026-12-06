@@ -1,0 +1,326 @@
+{
+  "renderer": "Blender Cycles 4.3.2",
+  "archive_commit": "c7ae07e03e569d525d82c1d7e3ffc373324f8a5d",
+  "model_sha256": {
+    "npu-library-rotunda-front-appearance.3mf": "3a0c774f61731b96481f2af2451eecb73b714dd9b7a78a9417fe6e8375962d21",
+    "scene.blend": "b97375beeacbabd1f886f5b0615cc09293664e637c6d60b32a0a31163ebfa256",
+    "face-materials.json": "d69d5611c4324454a546085d02630aa60357439f0847f2355adb4fbc9c3649e4",
+    "palette.json": "41b317988ff969822603ae2d5d26b37a9a548ec9e2ed455f8cfdc8303c5bd97c",
+    "qa-continuous-plinth/render-manifest.json": "bd28d5c7cdff8d2370711b74ca72c37fb9a05c90bb86a42b086f8d98b7ab4917",
+    "qa-continuous-plinth/scene-validation.json": "c04b0922552dade07af2bb699a6c4fc0b455bed4123d27a90a7659edbc148da1",
+    "mesh-data.npz": "838090a34fed58a93744998f828470b2fc29b05d9ed7cf4d2e2bec00201f2ca4",
+    "../model.stl": "e0ea088d1f0731101ec94be59c75105435bcfb5ba3c80fc0429eec612dbc6b3e"
+  },
+  "views": {
+    "arcade-left": {
+      "source_path": "previews/arcade-left.png",
+      "source_bytes": 1566640,
+      "source_sha256": "2058cb9e977563fd4fa7103402332268b3a093eedb81d37e1830a81be085ba9e",
+      "source_rgba_sha256": "4d64f239af7d46f21e4ffc37b3e10866f95964c066301b2edcd53ced562c70e0",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/c7ae07e03e569d525d82c1d7e3ffc373324f8a5d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%BE%8E%E6%B9%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E5%85%AC%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npu-library-rotunda-front/appearance/previews/arcade-left.png",
+      "files": {
+        "previews/arcade-left.webp": {
+          "bytes": 280612,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "3676a321624b59ee76744617270f1d98af2afd92064343490b16fbab11523bb2",
+          "lossless": true
+        },
+        "display/arcade-left-640.webp": {
+          "bytes": 7222,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "dca0b601fef6e9318d84486a57b88e5004b69dd3fb5a36511b2f20bacface283",
+          "lossless": false
+        }
+      }
+    },
+    "arcade-right": {
+      "source_path": "previews/arcade-right.png",
+      "source_bytes": 1596219,
+      "source_sha256": "f6bda2085c646527fd897192a7a7d7bc186862baf6856f8537c49667cd1f4067",
+      "source_rgba_sha256": "38d05cbc4b2cbb5d87efa14ff93083fc244dd405de4a65f494e7987ab6ea5004",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/c7ae07e03e569d525d82c1d7e3ffc373324f8a5d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%BE%8E%E6%B9%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E5%85%AC%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npu-library-rotunda-front/appearance/previews/arcade-right.png",
+      "files": {
+        "previews/arcade-right.webp": {
+          "bytes": 299936,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "ff1a5463cb8f36f717517d65180578d46dddd54b39ec601ff6ef352c634d770b",
+          "lossless": true
+        },
+        "display/arcade-right-640.webp": {
+          "bytes": 6734,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "8923a0f4fcf76523577a0f718f92295a995fcc0d47e58a07ea64e986296b7864",
+          "lossless": false
+        }
+      }
+    },
+    "back-elevation": {
+      "source_path": "previews/back-elevation.png",
+      "source_bytes": 1543334,
+      "source_sha256": "7d25b1309c6764499a188fcb401d5b981dad8be1fb45d52a7e715817c6f685e3",
+      "source_rgba_sha256": "6b8b36167e747c24d2b03cd85c498856fd3170262e6f02249b5ed88ac9300f66",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/c7ae07e03e569d525d82c1d7e3ffc373324f8a5d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%BE%8E%E6%B9%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E5%85%AC%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npu-library-rotunda-front/appearance/previews/back-elevation.png",
+      "files": {
+        "previews/back-elevation.webp": {
+          "bytes": 302282,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "f5eb46eb40732317084e238bad2ef00e5d1bf3ec7e5c09133d28726adc551992",
+          "lossless": true
+        },
+        "display/back-elevation-640.webp": {
+          "bytes": 3544,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "c2de27542f2ac4dc732f2f939bc05aa758f4131f8327bf228f322f421acb3108",
+          "lossless": false
+        }
+      }
+    },
+    "elevation": {
+      "source_path": "previews/elevation.png",
+      "source_bytes": 1727186,
+      "source_sha256": "8440dde0a52bc95c9de2f87764469f2ac23ab63ce91470a034436df3af964d26",
+      "source_rgba_sha256": "bc411e95f5b98d99da1347959ffb6e3bb058ad39efdd1b1e328552e781d2ca5b",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/c7ae07e03e569d525d82c1d7e3ffc373324f8a5d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%BE%8E%E6%B9%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E5%85%AC%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npu-library-rotunda-front/appearance/previews/elevation.png",
+      "files": {
+        "previews/elevation.webp": {
+          "bytes": 608120,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "48a3f312bcbc29ee16470f850628ed9105a95404c941a2e6b46ed0db647267ca",
+          "lossless": true
+        },
+        "display/elevation-640.webp": {
+          "bytes": 12040,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "78da4de49071e26bad7982017b33fb1b7428f2010edb9a854f4121117d6cb95e",
+          "lossless": false
+        }
+      }
+    },
+    "front": {
+      "source_path": "previews/front.png",
+      "source_bytes": 1688697,
+      "source_sha256": "0d11cdf76c62ede1ab9beaad82dd0922c70d20ea377dd812aca62d7a0e4fa341",
+      "source_rgba_sha256": "3c9556701482fde047d1b83abbe9fd65e0fdf251d461de7e40e039a3d3dcd987",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/c7ae07e03e569d525d82c1d7e3ffc373324f8a5d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%BE%8E%E6%B9%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E5%85%AC%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npu-library-rotunda-front/appearance/previews/front.png",
+      "files": {
+        "previews/front.webp": {
+          "bytes": 450514,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "a8b25566ea33fec2ec6653993802816831bfc2e21b71829f77baff8f9fe2a7cc",
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "bytes": 11120,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "4f58cd6890674376ebfe2190b5aa05b7eaf402a2c943bd1c145d0873b409ba78",
+          "lossless": false
+        }
+      }
+    },
+    "left": {
+      "source_path": "previews/left.png",
+      "source_bytes": 1595976,
+      "source_sha256": "accdb3d796530ef5c1ec0f99da09ab83479cc06403d1554135b9f9ff8e94de09",
+      "source_rgba_sha256": "a76dce357258359f5992b1ceb2f84c22b76dfb41d59f8915d231aa296c266c4d",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/c7ae07e03e569d525d82c1d7e3ffc373324f8a5d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%BE%8E%E6%B9%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E5%85%AC%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npu-library-rotunda-front/appearance/previews/left.png",
+      "files": {
+        "previews/left.webp": {
+          "bytes": 302064,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "0b63005552d39103097caba61646b0cdd1004a451fdaf7b2973f17f262f48fc0",
+          "lossless": true
+        },
+        "display/left-640.webp": {
+          "bytes": 7250,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "21985e98b6ea08ffe8fd2c95a16d9799cf0dbbae658c877de9e12258ddf1baf4",
+          "lossless": false
+        }
+      }
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_bytes": 1617794,
+      "source_sha256": "80d587449b269ecd0752acdec63ace712b0acde84f47633e135e4e54e65c0c3c",
+      "source_rgba_sha256": "49880c894dffc980fc7516510f36d40b18413d2b556438c00234cbfef6fe28e1",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/c7ae07e03e569d525d82c1d7e3ffc373324f8a5d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%BE%8E%E6%B9%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E5%85%AC%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npu-library-rotunda-front/appearance/previews/rear.png",
+      "files": {
+        "previews/rear.webp": {
+          "bytes": 387958,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "21d84ee1a17023656716db1b9bfa91c288ee5b8133132e08ad548a8563e9fa01",
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "bytes": 6898,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "68878e5daf129e053e7ec848ecf9ead308a450aa4fe722a7245fb19226556a3f",
+          "lossless": false
+        }
+      }
+    },
+    "side": {
+      "source_path": "previews/side.png",
+      "source_bytes": 1683478,
+      "source_sha256": "8afc3d4e1da10159713e64e8f66a32cbe134e05c418b6283ae902d5a2249df0d",
+      "source_rgba_sha256": "144855e58be6c11a037b98d21c249809ffec3e6eda6ea926b82c0a9b59f3fdbb",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/c7ae07e03e569d525d82c1d7e3ffc373324f8a5d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%BE%8E%E6%B9%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E5%85%AC%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npu-library-rotunda-front/appearance/previews/side.png",
+      "files": {
+        "previews/side.webp": {
+          "bytes": 427546,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "bddc911ac90fa5ca250485c955517c28fd114f42bf5ad85b6a9add21e102ee5e",
+          "lossless": true
+        },
+        "display/side-640.webp": {
+          "bytes": 8420,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "3e06d18dfb0e07083e9bf8bb27ef72046db1cdfe45750f412d37debf7b4691ca",
+          "lossless": false
+        }
+      }
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_bytes": 1626724,
+      "source_sha256": "bc0007ec6e1c45e8082c09e12ca56cc45807fe8ca6a465f4d6a870d0615cb677",
+      "source_rgba_sha256": "7312092f8030f279cd129ff1ef31641c5283bdd5ed664d420696da23bd73d2f0",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/c7ae07e03e569d525d82c1d7e3ffc373324f8a5d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%BE%8E%E6%B9%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E5%85%AC%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npu-library-rotunda-front/appearance/previews/top.png",
+      "files": {
+        "previews/top.webp": {
+          "bytes": 444154,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "c43828de549aedb0df5b37d955997fb54faef4d4edf486f3534037aebe892821",
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "bytes": 5396,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "923225ff205981c7a69f115d0bf8ed6473416cd89b5aa27ba7f0772e866ed6a4",
+          "lossless": false
+        }
+      }
+    },
+    "underside": {
+      "source_path": "previews/underside.png",
+      "source_bytes": 1618703,
+      "source_sha256": "526907f8f96076c607ea5b5b99e798269b5ba2cea10ae69ddc220afe75cc0d45",
+      "source_rgba_sha256": "4505f01510820ba62ff0c6383722c09ce38e2d38b5133f6812f93a2fc7d3117c",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/c7ae07e03e569d525d82c1d7e3ffc373324f8a5d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%BE%8E%E6%B9%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E5%85%AC%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npu-library-rotunda-front/appearance/previews/underside.png",
+      "files": {
+        "previews/underside.webp": {
+          "bytes": 365458,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "d0bc38e9bf43343ec99b75dad3e636ac8231c8c7420e2f735dd572ca6e4b57c2",
+          "lossless": true
+        },
+        "display/underside-640.webp": {
+          "bytes": 9288,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "ac32ba6ff5290bb03d7119e256e110b04161909500aa862c3f046b4fc8108961",
+          "lossless": false
+        }
+      }
+    }
+  }
+}
