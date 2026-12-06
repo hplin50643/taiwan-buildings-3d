@@ -2,11 +2,10 @@
 
 ## 模型預覽
 
-| 正面斜視 | 正立面 | 背面斜視 |
-|---|---|---|
-| ![正面](previews/front.png) | ![正立面](previews/front_elevation.png) | ![背面](previews/rear.png) |
-| 左側 | 俯視 | 入口細節 |
-| ![左側](previews/left_end.png) | ![俯視](previews/top.png) | ![入口](previews/entry_detail.png) |
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![正面斜視](display/front-640.webp)](previews/front.webp)<br>正面斜視 | [![正立面](display/front_elevation-640.webp)](previews/front_elevation.webp)<br>正立面 | [![背面斜視](display/rear-640.webp)](previews/rear.webp)<br>背面斜視 |
+| [![左側](display/left_end-640.webp)](previews/left_end.webp)<br>左側 | [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 | [![入口細節](display/entry_detail-640.webp)](previews/entry_detail.webp)<br>入口細節 |
 
 ## 範圍與重要限制
 
@@ -35,3 +34,9 @@
 ## 下載與導覽
 
 [STL](model.stl) · [3MF](model.3mf) · [Blender](scene.blend) · [重建](REBUILD.md) · [返回花蓮市區](../../README.md)
+
+## 圖片與校驗
+
+六個角度由現行模型重繪。WebP 縮圖可點開無失真原尺寸圖；[渲染與原 PNG 像素紀錄](display/preview-proof.json)含固定版本連結。原 STL、3MF、Blender 與可編修部件未更動。
+
+在套件目錄安裝 Pillow 後可執行 `sha256sum -c SHA256SUMS` 與 `python verify_display.py`。重繪請在暫存副本執行，生成的 PNG 不需提交。
