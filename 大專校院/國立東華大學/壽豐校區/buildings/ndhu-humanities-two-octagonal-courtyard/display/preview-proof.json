@@ -1,0 +1,159 @@
+{
+  "renderer": "Blender 4.3.2",
+  "archive_commit": "a0e89eb9fe148ad8965081267282f7a66dba45a7",
+  "model_sha256": {
+    "model.stl": "1c7ce3f56c3ccbcd7fd7b49e15ce081ece18e6743336db81e19c0fd62d3f0c48",
+    "scene.blend": "3910fa4a3dcd95389e6b3404927cc886df08a78b9ec937c0905fc7ff509732d5",
+    "render_preview.py": "edaa280dab356507fa5ffd8712fa317c1d43ecc1f99888f0ab965f62e85fb332",
+    "validation.json": "fd02a9b6707ccefc5ae1dc8b43b015229490c4dcac03df7824f9ca162c480235",
+    "package-validation.json": "e8012e2bb3dd6d9c13250b43ba538828cfa099bd6a3eb994e323dd039eb418d8",
+    "contour-validity-check.json": "25e61875746c6d17070c58e6bfa6fcc3833cc5ad0e450c1a4ea6ec2a228e5779",
+    "thin-feature-check.json": "4a74adeb9e45cb97a207356f2cdf632a092f6bb291aaafeb9038f53d32d4810f",
+    "render_courtyard.py": "a156b15228ee925a54c492778797d30f81ed61bf7a5666caafcea33640ed2923",
+    "gallery-opening-check.json": "85fabbdd0949edd1eb094a16793434a1adb6a399aa1c5a226a80d7c3c7e690f4",
+    "curved-glass-body-check.json": "f5c957f7a38cc69e103b376aac14c8935a4298fa0df59e9e921218f9fd8f0607",
+    "render_crown_views.py": "47f8f1292a045046cb101ade57c1e599357273e6a8145cee1aa85e0053e0f766",
+    "surface-colors.3mf": "95a4065b8ec59aada97b453d0ebddda909afabea34a97f4aa4fbab48e040fda7",
+    "surface-colors.npz": "c7bee1ff95d368d0c0104b6dc303755f1270cdc75fba5816315659958adbc3e4",
+    "surface-palette.json": "61ecd5c68ef6b5056b2ee00b86a77ed827e13e3f8bb0d5853d0c3fbc4dcc39cd"
+  },
+  "views": {
+    "front": {
+      "source_path": "previews/front.png",
+      "source_bytes": 624758,
+      "source_sha256": "0d4b35e65210f5031e308cb8cec5295d031059fa10a7a011ef2c3567c5591a9b",
+      "source_rgba_sha256": "af6b5a43ddf22a4d96ba4009b3c3535b752e346ab333200cdcaac1fde0129d8a",
+      "source_size": [
+        900,
+        700
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/a0e89eb9fe148ad8965081267282f7a66dba45a7/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%9D%B1%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E5%A3%BD%E8%B1%90%E6%A0%A1%E5%8D%80/buildings/ndhu-humanities-two-octagonal-courtyard/previews/front.png",
+      "files": {
+        "previews/front.webp": {
+          "bytes": 254990,
+          "size": [
+            900,
+            700
+          ],
+          "sha256": "d3645538f0a1f0c5accd35123fce0e07ca5ecb60200e85c43007c44abea7bafc",
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "bytes": 29234,
+          "size": [
+            640,
+            498
+          ],
+          "sha256": "907f1f859e8e0419a5291b62eaa9f2288a2024e4d6a3ae3d420a6597fcaf97a7",
+          "lossless": false
+        }
+      }
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_bytes": 610386,
+      "source_sha256": "4bb2fc5698a973b05b6b2059d595c52fda6331efb7ef75141951ee3468000f2f",
+      "source_rgba_sha256": "82252eb7895021e95139a49413cd3883f742640404b0b3eee81c64f17aa36d41",
+      "source_size": [
+        900,
+        700
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/a0e89eb9fe148ad8965081267282f7a66dba45a7/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%9D%B1%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E5%A3%BD%E8%B1%90%E6%A0%A1%E5%8D%80/buildings/ndhu-humanities-two-octagonal-courtyard/previews/rear.png",
+      "files": {
+        "previews/rear.webp": {
+          "bytes": 224164,
+          "size": [
+            900,
+            700
+          ],
+          "sha256": "594b476f760bfba7de3057d40f265c709dd2b07613f9025cfd44aa1508f84537",
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "bytes": 25910,
+          "size": [
+            640,
+            498
+          ],
+          "sha256": "87cd9f3a18a00c2a1ea8ddaa01e274e13197f00765c4a17de7ff2342ef28198a",
+          "lossless": false
+        }
+      }
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_bytes": 498589,
+      "source_sha256": "5d481543442d1c040eeaf9041b604bd0148b68401640481385ff1249a5f31907",
+      "source_rgba_sha256": "344c12b8c6b7f9052678a5feae7d389ef8fc88a80cacc6ecdcc8d17bc4d664ad",
+      "source_size": [
+        900,
+        700
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/a0e89eb9fe148ad8965081267282f7a66dba45a7/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%9D%B1%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E5%A3%BD%E8%B1%90%E6%A0%A1%E5%8D%80/buildings/ndhu-humanities-two-octagonal-courtyard/previews/top.png",
+      "files": {
+        "previews/top.webp": {
+          "bytes": 137794,
+          "size": [
+            900,
+            700
+          ],
+          "sha256": "e23fe0a2e33d9f7bbad41f0c2e1d60dfd53c63a3dc24bb3148c00937e3b0e700",
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "bytes": 7512,
+          "size": [
+            640,
+            498
+          ],
+          "sha256": "c13fb90cd8de42de2b39df0d1c81dabf019d910c53540740c3f141986a87b0c5",
+          "lossless": false
+        }
+      }
+    },
+    "courtyard": {
+      "source_path": "previews/courtyard.png",
+      "source_bytes": 820653,
+      "source_sha256": "3ad183d50c235c2023d51df035fb000167a31e39146e45cfcd877f14738c37e2",
+      "source_rgba_sha256": "098b150bcca72afbf88f08c80cad6e168ed85dbb7cc20451e525c7d25cf0612b",
+      "source_size": [
+        900,
+        700
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/a0e89eb9fe148ad8965081267282f7a66dba45a7/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%9D%B1%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E5%A3%BD%E8%B1%90%E6%A0%A1%E5%8D%80/buildings/ndhu-humanities-two-octagonal-courtyard/previews/courtyard.png",
+      "files": {
+        "previews/courtyard.webp": {
+          "bytes": 352772,
+          "size": [
+            900,
+            700
+          ],
+          "sha256": "91d8b3fd3865e7edbc4d5bd9d2b58a287660600245f7e866de0cb03f8a201c45",
+          "lossless": true
+        },
+        "display/courtyard-640.webp": {
+          "bytes": 44516,
+          "size": [
+            640,
+            498
+          ],
+          "sha256": "cd371f2c53a943ef61ec66b1075aa47e7dbcff51e8120038a3b684b77830b3ea",
+          "lossless": false
+        }
+      }
+    },
+    "front-rear": {
+      "source_path": "previews/front-rear.png",
+      "source_bytes": 916785,
+      "source_sha256": "f6c3aae4572f5c1e363d4becb0bdf9c271f733760fc5c8761c2d82a2114771d2",
+      "source_rgba_sha256": "f2aac41ba71b2ac33f940d205d0a14ad870369381eec12cf45b72a955899b635",
+      "source_size": [
+        1800,
+        700
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/a0e89eb9fe148ad8965081267282f7a66dba45a7/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%9D%B1%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E5%A3%BD%E8%B1%90%E6%A0%A1%E5%8D%80/buildings/ndhu-humanities-two-octagonal-courtyard/previews/front-rear.png",
+      "files": {}
+    }
+  },
+  "archived_collage": "Two exact unresized 900x700 rendered panels from the 2026-11-18 color scene."
+}

@@ -7,7 +7,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![實際交付STL正背](previews/front-rear.png) | ![實際交付STL頂視](previews/top.png) |  |
+| [![東面入口與八角高塔](display/front-640.webp)](previews/front.webp)<br>東面入口與八角高塔 | [![西南背面與後翼](display/rear-640.webp)](previews/rear.webp)<br>西南背面與後翼 | [![頂視](display/top-640.webp)](previews/top.webp)<br>頂視 |
+| [![中庭斜弧玻璃罩近景](display/courtyard-640.webp)](previews/courtyard.webp)<br>中庭斜弧玻璃罩近景 |  |  |
 
 國立東華大學壽豐校區。自行編寫參數式外觀近似模型，依官方完成實拍及各樓層平面，未擷取現成mesh。全校及全國尚未完成。
 
@@ -35,9 +36,9 @@
 
 2006–2017完成外觀實拍參考版，不是2026震後現況測繪。官方現行提供B1–4F平面，PDF metadata不能證明2026每個立面皆未變。2026-06-23公告人社二館地下室第二講堂牆面改善，原定7/1–24；日期經過不作竣工證據。全校災後工程另有理工一館D拆除／異地重建及B舊山牆拆除、行政／圖書館補強等，本模型不套用他館現況。
 
-## 重建與數位QA
+## 原幾何重建與數位 QA（另用暫存副本）
 
-Python 3.12、Blender 4.3.2以上：
+以下為原幾何 [固定版本流程](https://github.com/hplin50643/taiwan-buildings-3d/blob/8f90ae2478f00cce6832a07de537f7d333f6dbc0/%E5%9C%8B%E7%AB%8B%E6%9D%B1%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E5%A3%BD%E8%B1%90%E6%A0%A1%E5%8D%80/buildings/ndhu-humanities-two-octagonal-courtyard/README.md)；要核對現行公開色版，使用下節現行校驗。Python 3.12、Blender 4.3.2 以上：
 
 ```sh
 python build_model.py
@@ -48,21 +49,20 @@ python check_thin_features.py
 python check_gallery_opening.py
 python check_curved_glass_body.py
 blender -b -t 2 -P render_courtyard.py
-python verify_package.py
 ```
+
+原幾何的重建及腳本請從上方固定版本取得，不要覆寫現行色版。產生的 PNG 是暫存中間檔。對已發布模型安裝 Pillow 後執行 `sha256sum -c PUBLIC-MODEL-SHA256SUMS` 和 `python verify_package.py`；可加跑 `python verify_display.py --replay /path/to/temporary-model` 對照今日 WebP 與重繪像素。原 [包裝驗證報告](package-validation.json) 是留存的歷史檔，驗證程式不覆寫它。
 
 - [原STL／獨立重建／Blend全檢](validation.json)：原法向與繞序、正體積、水密、每邊2面、vertex links單環、單一連通表面、無分離內腔殼、最長150mm；獨立暫存重建SHA及保存Blend幾何一致。
 - [0.2mm輪廓](contour-validity-check.json)：z=0.071mm開始，358層全部degree2閉合，個別及合成Polygon全valid。
 - [canonical v3薄特徵](thin-feature-check.json)：1mm間距、0.8mm opening參考寬度，72層最大面積損失0.863%；不是全面壁厚證明。
 - [canonical原檔](thin_canonical_v3.py) SHA256 059f7378c74a1400dcf010365ebf35df3027fd853f1c960462a233dc68ce8915；[wrapper](check_thin_features.py)不改演算法，增加防沿用、STL SHA綁定及1%門檻。
 - [斜廊原STL射線](gallery-opening-check.json)及[腳本](check_gallery_opening.py)：跨中z8及18.5mm射線穿過±6mm全空；柱位z8有一實心區間；z20.5跨中與柱位均為連續梁板。
-- [包裝驗證](package-validation.json)、[歷史版雜湊](SHA256SUMS)。任何invalid直接非零退出；不以buffer(0)、make_valid或修復STL掩蓋。
+- [包裝驗證](package-validation.json)、[歷史版雜湊](https://github.com/hplin50643/taiwan-buildings-3d/blob/8f90ae2478f00cce6832a07de537f7d333f6dbc0/%E5%9C%8B%E7%AB%8B%E6%9D%B1%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E5%A3%BD%E8%B1%90%E6%A0%A1%E5%8D%80/buildings/ndhu-humanities-two-octagonal-courtyard/SHA256SUMS)。任何invalid直接非零退出；不以buffer(0)、make_valid或修復STL掩蓋。
 
 ## 斜弧玻璃罩專項
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| ![actual STL近院落](previews/courtyard.png) |  |  |
+[中庭斜弧玻璃罩全尺寸圖](previews/courtyard.webp)可放大檢視；原始 PNG 與像素校驗留有固定版本紀錄。
 
 低玻璃罩為縮徑斜截錐近似，加上第二弧段和實心頂面；玻璃細框省略／粗化，不用空環代替罩體。[原STL射線檢查](curved-glass-body-check.json)及[重跑腳本](check_curved_glass_body.py)確認：垂直線只交z0底座和z14.9頂面；由B翼穿至罩面只交外界兩面，兩者融合。罩體前緣z5位於y=-25.47649、z12退至y=-26.65349，保留向內斜面。近圖由[渲染腳本](render_courtyard.py)讀保存STL網格產生，不改幾何。
 
@@ -72,7 +72,7 @@ python verify_package.py
 
 ## 版本
 
-2026-10-13外觀覆核通過；本機包凍結供獨立幾何審核，尚未發布GitHub。原照片及PDF不隨公開包重新散布。
+2026-10-13外觀覆核通過；原幾何包留作獨立審核紀錄。原照片及PDF不隨公開包重新散布。
 
 [返回校區](../../README.md) · [返回學校](../../../README.md)
 
@@ -97,8 +97,12 @@ unzip baseline-rebuild-inputs.zip -d baseline
 blender -b -t 2 -P rebuild_crown_cheeks.py -- baseline rebuilt
 blender -b -t 2 -P render_crown_views.py -- rebuilt
 python finalize_previews.py rebuilt
+# 回到現行套件，選擇性核對暫存色版重繪：
+python verify_display.py --replay /path/to/rebuilt
 ```
 
 Blender 4.3.2（內建 numpy）；最後一步 Python 3 + Pillow。隔離重建已驗 STL／NPZ／3MF／palette／change JSON byte 相同及完整場景 RNA 等價。3MF strict SDK 零警告並已私副本改材寫回；Blend 私副本頂點與單面材質另存重開通過，公開檔 hash 未變。
 
-原 front/rear/top/courtyard 保持 900×700 設定與原相機，front-rear 為兩圖 1800×700 並排。公開圖僅移除 PNG text metadata，不改像素；私人同相機東南近景與 12 面射線樣點另保存於私人審核。未做實體試印或新切片驗證。本修訂在本地完成，發布狀態另行確認。
+原 front/rear/top/courtyard 保持 900×700 設定與原相機，front-rear 為兩圖 1800×700 並排。現行全尺寸 WebP 與重繪及原 PNG 的解碼像素相同；私人同相機東南近景與 12 面射線樣點另保存於私人審核。未做實體試印或新切片驗證。現行公開檔附有 WebP 與相符的 SHA-256。
+
+[現行 WebP 及原始 PNG 的固定版本證明](display/preview-proof.json)。原正背合圖改成同表兩張可獨立放大的視圖；本批未再擴大補色範圍。
