@@ -5,7 +5,7 @@
 ## 本批
 - [總圖書館](../../校總區/buildings/ntu-main-library/README.md)：含北側鐘塔，背面與深度簡化。
 - [第一行政大樓歷史前棟](../../校總區/buildings/ntu-administration/README.md)：不含南側增建。
-- [文學院歷史館舍](../../校總區/buildings/ntu-liberal-arts/README.zh-TW.md)：不含研究大樓及人文館。
+- [文學院歷史館舍](../../校總區/buildings/ntu-liberal-arts/README.md)：不含研究大樓及人文館。
 - [舊總圖書館／校史館歷史前棟](../../校總區/buildings/ntu-old-main-library/README.zh-TW.md)：不含後棟與後續擴建。
 - [農業陳列館](../../校總區/buildings/ntu-agricultural-exhibition/README.md)：圓瓦屏風改作較粗、有背牆的淺孔。
 
