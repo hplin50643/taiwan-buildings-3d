@@ -1,0 +1,141 @@
+{
+  "renderer": "Blender Cycles 4.3.2",
+  "archive_commit": "7ff819bafcfac589cba87efb4312aecbcde7feb6",
+  "model_sha256": {
+    "../model.stl": "e736d9054cb5673b206ef24b07877a681839b7e47ee80e2f71de07e384f294e7",
+    "../model.obj": "3b00aaa6ad3c3b117239cefca5519dca2e96dcc431481f28569269cd79fbe64f",
+    "../scene.blend": "e62a619fa7a04066ab7fec9ddbaff678e12d55a4714fda544345c0bd2dc47463",
+    "ntufood-appearance.3mf": "b5175711892bf70e0d7d8c7e3eb81b36c940f16e0373a4e0c41b0ea19173068f",
+    "scene.blend": "4adef78b11f2f7e68e0dfa47cf8f4f10f2297333f4be5e57373a6ab46cf9f81f",
+    "face-materials.json": "6c102a881e368df45f245a33e4d5814b9569623fd8274f556791c501caa8ca84",
+    "palette.json": "26be8a144d13e919798b800fe53eb47dfa5be157f64e6761a0179fc5289a359f",
+    "qa/render-manifest.json": "5668fa25ccb58c1daad43c7c446082055824e8b02b652ef1b1f3cb9b51b3b7ce",
+    "rebuild-source.zip": "5ab67a99347b5b2451d736dada8041ea458396fc06e2f43c8c37a0afbbbe9fc1"
+  },
+  "views": {
+    "front": {
+      "source_path": "previews/front.png",
+      "source_bytes": 1676993,
+      "source_sha256": "66cc766b3433526ec1eb95f4057e60e4d31aa62bb7a9a9cf02f95858f743bdfd",
+      "source_rgba_sha256": "7fb50062641ed75c74388e9c4a7f3315207287106188c2207e455a3a523b3b9e",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/7ff819bafcfac589cba87efb4312aecbcde7feb6/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-food-science-front/appearance/previews/front.png",
+      "files": {
+        "previews/front.webp": {
+          "bytes": 426834,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "59b1d92c144a29a892dca94938a6d0545bf106abff284394aec646c0cf352508",
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "bytes": 15042,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "da7341318541d6fc47ffceaa5c01e03adf0165e3e01e0daca888e60a69c05559",
+          "lossless": false
+        }
+      }
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_bytes": 1557077,
+      "source_sha256": "f3c0c108321f88583e961c1e8e9a6c203d1c037eece33b1809635615616d39ff",
+      "source_rgba_sha256": "9f5ce235c806d489e11cc079b1555030d06c2ee164c1e5ac526205ada9bd1181",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/7ff819bafcfac589cba87efb4312aecbcde7feb6/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-food-science-front/appearance/previews/rear.png",
+      "files": {
+        "previews/rear.webp": {
+          "bytes": 300658,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "e3cbe86e207019bf30e84725bc43802caa6a191e58a73a2c0617406297c1105e",
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "bytes": 4932,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "67fbe98ddf09618ac06091d216f27421ed1353e957b6143260ca5fc81251202f",
+          "lossless": false
+        }
+      }
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_bytes": 1551270,
+      "source_sha256": "620321e4c43bb8d4f1a9084938a926306796e6463e0b66a4b7d5e915e25df4ab",
+      "source_rgba_sha256": "01559847fa3a823107b858bc010f7089a8682fb9dfc19d2314b60caa4266d837",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/7ff819bafcfac589cba87efb4312aecbcde7feb6/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-food-science-front/appearance/previews/top.png",
+      "files": {
+        "previews/top.webp": {
+          "bytes": 357804,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "3fd6b080c7a3ffc8d75ba384d74f0a3bdec1110a2875480e2cd71e78cf8375d8",
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "bytes": 2994,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "30c1892d3ebc789ec598c7fbac4011e0a185646a62f5ab58127f9d9750f34d24",
+          "lossless": false
+        }
+      }
+    },
+    "elevation": {
+      "source_path": "previews/elevation.png",
+      "source_bytes": 1646060,
+      "source_sha256": "78d3c9da2bc8a5b1235a288127e6b767630fefc4808b97584f421ae90eb7c84c",
+      "source_rgba_sha256": "be0a5dd5c4ff213c9a0d5a9c928d73a19518d392dc55c378d6f81d5ada47332b",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/7ff819bafcfac589cba87efb4312aecbcde7feb6/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-food-science-front/appearance/previews/elevation.png",
+      "files": {
+        "previews/elevation.webp": {
+          "bytes": 441860,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "2f0ceb69ecc27c0145a9ded535e82f05ca500d140f8b0b218f621426320b205f",
+          "lossless": true
+        },
+        "display/elevation-640.webp": {
+          "bytes": 10438,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "37e6a18527a4f2b9ad9d0a8436b17ff24ea45e5b81ace12b427ceb182024306d",
+          "lossless": false
+        }
+      }
+    }
+  }
+}

@@ -5,12 +5,19 @@
 
 | 新版模型預覽 | 新版模型預覽 | 新版模型預覽 |
 | :---: | :---: | :---: |
-| ![正面](appearance/previews/front.png) | ![背面](appearance/previews/rear.png) | ![正立面](appearance/previews/elevation.png) |
-| ![頂視](appearance/previews/top.png) |  |  |
+| [![正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面 | [![背面（未確認區域維持中性）](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面（未確認區域維持中性） | [![正立面](appearance/display/elevation-640.webp)](appearance/previews/elevation.webp)<br>正立面 |
+| [![頂視](appearance/display/top-640.webp)](appearance/previews/top.webp)<br>頂視 |  |  |
 
 [返回校區圖鑑](../../README.md) · [返回臺大總圖鑑](../../../README.md)
 
-## 實際 STL 正面與背面
+## 4 材質外觀版（2026-10-21）
+
+
+[來源界線與四視角](appearance/README.md) · [表面色 3MF](appearance/ntufood-appearance.3mf) · [可編輯場景](appearance/scene.blend)
+
+正面與左端紅褐磁磚、灰綠離散窗背及銀灰窗梃；入口實心橫帶不是玻璃，不補字牌或鄰接研發館，未知側後屋頂中性。 原 STL 與歷史 QA 不變；這是外觀改善，不是新增幾何。原單色視角留作歷史校驗，不顯示在現行圖表。
+
+## 模型與列印檔案
 
 
 [下載 STL](model.stl) · [Blender 場景](scene.blend) · [參數化來源](build_model.py) · [驗證結果](validation.json)
@@ -59,4 +66,3 @@
 - python check_valid_sections.py：0.2mm間距、z=0.071mm起，全部個別輪廓及組合Polygon必須closed/valid，不以修復吞掉自交；valid-sections.json。
 - python thin_canonical_v2.py：每1mm的閉合有效截面作0.8mm參考opening，結果thin-feature-check.json。不是最小壁厚量測、真正切片或試印；尖端和曲線邊緣也會有損失。
 - 本件71個薄篩截面，最大面積損失0.0356%，超過1%指標層0個。不能由此保證所有細節可印。
-
