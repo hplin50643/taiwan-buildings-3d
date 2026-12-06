@@ -1,0 +1,202 @@
+{
+  "renderer": "Blender Cycles 4.3.2",
+  "archive_commit": "fc539216ec88fe1cee100856c1ee36e815820dc0",
+  "model_sha256": {
+    "model.stl": "3c692193b7e89bb4f9459c100238f48a4cb09fffa3e276304f0c02768b63b975",
+    "model.3mf": "95279d1e3f54ae9c7ca4d269ee3050a799197c7a25093ef2d50355a25945f349",
+    "scene.blend": "2d55cea246254c36be6c6aaa69b5da03d045662c33d628b182db81d0631a5d6b",
+    "mesh-data.npz": "1d081512bc99e65298f66f1c5dcd5aa076c964e0053e39431239da1f61a12ce6",
+    "render_model.py": "c9b3ac3fec1eed8bee544ee05652794f4a49ffefeb7a690a60871f85bc1bb648",
+    "render-manifest.json": "e435dc367061a7b3550dae7023032b8cedd16e5c32762886e090b709d67981eb",
+    "QA.json": "7783a52a2abf68b984ce917313b22b2973e477a30d350bb37530ab496c67e890",
+    "BLEND-QA.json": "4900076bd350c51b2b926e29c6d4e92eca36f93fcbc8f06eec0dfc2fda310f60"
+  },
+  "views": {
+    "front": {
+      "source_path": "previews/front.png",
+      "source_bytes": 1362440,
+      "source_sha256": "07dd4824e71ae560d43a33dca552c4959ba95b80684b822cbdb2f3b0d172e5fd",
+      "source_rgba_sha256": "061261fccc42a0dac683672b2b71b159f909e930c479b8083790d56b8d4442e2",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/fc539216ec88fe1cee100856c1ee36e815820dc0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%9D%B1%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E8%8A%B1%E8%93%AE%E5%B8%82%E5%8D%80/buildings/ndhu-artopia-exterior-study/previews/front.png",
+      "files": {
+        "previews/front.webp": {
+          "bytes": 533644,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "3c486d75e7bcda78ebf572628c87a99a467bde3dbb44a0afc981b962eb42be8d",
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "bytes": 17636,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "f23ee825591693ec092cbce0778a4870e16199988c7f9b9e0af99e64aa2f42f1",
+          "lossless": false
+        }
+      }
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_bytes": 1221983,
+      "source_sha256": "1e4bd8e23895c5b7233cc0a20b75cbd31a1679246cba7868b4d4d851404aba43",
+      "source_rgba_sha256": "15d419a67f346e0bf20f7b3f74e97954d5140923d0748965854c88814d0f6996",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/fc539216ec88fe1cee100856c1ee36e815820dc0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%9D%B1%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E8%8A%B1%E8%93%AE%E5%B8%82%E5%8D%80/buildings/ndhu-artopia-exterior-study/previews/rear.png",
+      "files": {
+        "previews/rear.webp": {
+          "bytes": 338460,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "ee19a5df41f6e385560ca552a797f173b0b2b7fa5fc74600edaa89e0b86bcd53",
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "bytes": 7688,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "594d87a9422711d5085fff559915dde3f04e0aaaaf0cdddaef7648a2717a6303",
+          "lossless": false
+        }
+      }
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_bytes": 995661,
+      "source_sha256": "ac372fbac15cdfc993e6ab1f444f9c98c7f0795ffa703aec517e8cfd8a0f729e",
+      "source_rgba_sha256": "01349b8768ae5ad0c245e1607580837ddde6bf8f1866b7163029c5bdf5325df4",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/fc539216ec88fe1cee100856c1ee36e815820dc0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%9D%B1%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E8%8A%B1%E8%93%AE%E5%B8%82%E5%8D%80/buildings/ndhu-artopia-exterior-study/previews/top.png",
+      "files": {
+        "previews/top.webp": {
+          "bytes": 340790,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "0aba1cfe864061da773b3e7908782611ff3afd6ddf2aa2a5d9d8cc04e1130e5b",
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "bytes": 5260,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "520647ddc35b8cba007ed197a27b2302f204c5970b414de1a3696c6e192bb462",
+          "lossless": false
+        }
+      }
+    },
+    "front_elevation": {
+      "source_path": "previews/front_elevation.png",
+      "source_bytes": 1339352,
+      "source_sha256": "86ad249dbdf3657616ab84ebf50e9b481b58060ca661f8c865b6d953ac4919a1",
+      "source_rgba_sha256": "6e8898466ceaa1ad63f7794a9be582baaa636c5784530376f4ff9e75e20ea23b",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/fc539216ec88fe1cee100856c1ee36e815820dc0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%9D%B1%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E8%8A%B1%E8%93%AE%E5%B8%82%E5%8D%80/buildings/ndhu-artopia-exterior-study/previews/front_elevation.png",
+      "files": {
+        "previews/front_elevation.webp": {
+          "bytes": 476262,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "1b9a848b3625a817823c23b3bf6471044d435e47adbd92e09c7999406c632793",
+          "lossless": true
+        },
+        "display/front_elevation-640.webp": {
+          "bytes": 11350,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "48f1b1b913fd7ffdda4031ec772bdb3c62e40b6f3d37ffc6e5847b940403e69c",
+          "lossless": false
+        }
+      }
+    },
+    "left_end": {
+      "source_path": "previews/left_end.png",
+      "source_bytes": 1230420,
+      "source_sha256": "2b4a874c94b9e2be44c9b67f7130d4fa41a6b8abe09bb65b7623dbb86602b1cf",
+      "source_rgba_sha256": "a7d5fa504ccbe2ff308dc4a15cab37c468b43bdb610e7aedfc2137bc902193b2",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/fc539216ec88fe1cee100856c1ee36e815820dc0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%9D%B1%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E8%8A%B1%E8%93%AE%E5%B8%82%E5%8D%80/buildings/ndhu-artopia-exterior-study/previews/left_end.png",
+      "files": {
+        "previews/left_end.webp": {
+          "bytes": 311958,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "8ef888733467b3dd06c23afb3a5e63be8e83b6c48a3165d6e41c2563e61e9841",
+          "lossless": true
+        },
+        "display/left_end-640.webp": {
+          "bytes": 5072,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "1a8b03a72b3fec37187027966f95046ddf738e59555e9a0549f4269da3125ba3",
+          "lossless": false
+        }
+      }
+    },
+    "entry_detail": {
+      "source_path": "previews/entry_detail.png",
+      "source_bytes": 1549402,
+      "source_sha256": "9476c3105b307d4dee139300108f51ad08dc0e32274ac023488060d37d7197b8",
+      "source_rgba_sha256": "e89539e042f45c96d887f3cc404c7c1cf687d0f828716b51b2b2bfacacbd79ac",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/fc539216ec88fe1cee100856c1ee36e815820dc0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%9D%B1%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E8%8A%B1%E8%93%AE%E5%B8%82%E5%8D%80/buildings/ndhu-artopia-exterior-study/previews/entry_detail.png",
+      "files": {
+        "previews/entry_detail.webp": {
+          "bytes": 787768,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "dc61ae881e3e5e4b9bb3ef3a817dbe542fa4ec3eae0360d57ae558e6c70d0efc",
+          "lossless": true
+        },
+        "display/entry_detail-640.webp": {
+          "bytes": 14638,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "a59e193dc6e750223509e78108be7b78cc2682eec20f9706369b1458d1c44d6e",
+          "lossless": false
+        }
+      }
+    }
+  }
+}

@@ -1,6 +1,6 @@
 {
   "slug": "ndhu-artopia-exterior-study",
-  "suggested_repo_path": "國立東華大學/花蓮市區/buildings/ndhu-artopia-exterior-study",
+  "suggested_repo_path": "大專校院/國立東華大學/花蓮市區/buildings/ndhu-artopia-exterior-study",
   "status": "source-limited simplified exterior research model; geometry reviewed; not measured or trial printed",
   "files": [
     {
@@ -20,13 +20,18 @@
     },
     {
       "path": "README.md",
-      "size": 3239,
-      "sha256": "2b54f369c81b80dbdeb60ef5548f14e96496f0ccbbfaa9bc3941c9a1a26159cd"
+      "size": 3901,
+      "sha256": "a3e74d2b2e53b4698aaed91ceb3fa6380f245d8d5a14d64abe166711db09857a"
     },
     {
       "path": "REBUILD.md",
       "size": 339,
       "sha256": "15b1315e6f638289a4164b9508c10a027330a33c5b528a3999d2460e104d43cf"
+    },
+    {
+      "path": "SHA256SUMS",
+      "size": 3393,
+      "sha256": "89eee0e085ca661a6514ed5cbc61958c45ea1bb4485be50580c77ae4991a1d3e"
     },
     {
       "path": "SOURCES.md",
@@ -47,6 +52,41 @@
       "path": "construction-parts.json",
       "size": 72358,
       "sha256": "b7c0b7fb4f0aa33824f07a9091ca928df437d7ed3ec756c9bc10d3ae241bbdd7"
+    },
+    {
+      "path": "display/entry_detail-640.webp",
+      "size": 14638,
+      "sha256": "a59e193dc6e750223509e78108be7b78cc2682eec20f9706369b1458d1c44d6e"
+    },
+    {
+      "path": "display/front-640.webp",
+      "size": 17636,
+      "sha256": "f23ee825591693ec092cbce0778a4870e16199988c7f9b9e0af99e64aa2f42f1"
+    },
+    {
+      "path": "display/front_elevation-640.webp",
+      "size": 11350,
+      "sha256": "48f1b1b913fd7ffdda4031ec772bdb3c62e40b6f3d37ffc6e5847b940403e69c"
+    },
+    {
+      "path": "display/left_end-640.webp",
+      "size": 5072,
+      "sha256": "1a8b03a72b3fec37187027966f95046ddf738e59555e9a0549f4269da3125ba3"
+    },
+    {
+      "path": "display/preview-proof.json",
+      "size": 8006,
+      "sha256": "ef7ac2ef5639ef374e5d7060edd02f9dbf9ebc04132653220af54b7873d208dc"
+    },
+    {
+      "path": "display/rear-640.webp",
+      "size": 7688,
+      "sha256": "594d87a9422711d5085fff559915dde3f04e0aaaaf0cdddaef7648a2717a6303"
+    },
+    {
+      "path": "display/top-640.webp",
+      "size": 5260,
+      "sha256": "520647ddc35b8cba007ed197a27b2302f204c5970b414de1a3696c6e192bb462"
     },
     {
       "path": "editable-parts.json",
@@ -84,34 +124,34 @@
       "sha256": "209d49803dcabe60107e224a2ac37211a047968ba5871830e7e9cf9b32b07d41"
     },
     {
-      "path": "previews/entry_detail.png",
-      "size": 1549402,
-      "sha256": "9476c3105b307d4dee139300108f51ad08dc0e32274ac023488060d37d7197b8"
+      "path": "previews/entry_detail.webp",
+      "size": 787768,
+      "sha256": "dc61ae881e3e5e4b9bb3ef3a817dbe542fa4ec3eae0360d57ae558e6c70d0efc"
     },
     {
-      "path": "previews/front.png",
-      "size": 1362440,
-      "sha256": "07dd4824e71ae560d43a33dca552c4959ba95b80684b822cbdb2f3b0d172e5fd"
+      "path": "previews/front.webp",
+      "size": 533644,
+      "sha256": "3c486d75e7bcda78ebf572628c87a99a467bde3dbb44a0afc981b962eb42be8d"
     },
     {
-      "path": "previews/front_elevation.png",
-      "size": 1339352,
-      "sha256": "86ad249dbdf3657616ab84ebf50e9b481b58060ca661f8c865b6d953ac4919a1"
+      "path": "previews/front_elevation.webp",
+      "size": 476262,
+      "sha256": "1b9a848b3625a817823c23b3bf6471044d435e47adbd92e09c7999406c632793"
     },
     {
-      "path": "previews/left_end.png",
-      "size": 1230420,
-      "sha256": "2b4a874c94b9e2be44c9b67f7130d4fa41a6b8abe09bb65b7623dbb86602b1cf"
+      "path": "previews/left_end.webp",
+      "size": 311958,
+      "sha256": "8ef888733467b3dd06c23afb3a5e63be8e83b6c48a3165d6e41c2563e61e9841"
     },
     {
-      "path": "previews/rear.png",
-      "size": 1221983,
-      "sha256": "1e4bd8e23895c5b7233cc0a20b75cbd31a1679246cba7868b4d4d851404aba43"
+      "path": "previews/rear.webp",
+      "size": 338460,
+      "sha256": "ee19a5df41f6e385560ca552a797f173b0b2b7fa5fc74600edaa89e0b86bcd53"
     },
     {
-      "path": "previews/top.png",
-      "size": 995661,
-      "sha256": "ac372fbac15cdfc993e6ab1f444f9c98c7f0795ffa703aec517e8cfd8a0f729e"
+      "path": "previews/top.webp",
+      "size": 340790,
+      "sha256": "0aba1cfe864061da773b3e7908782611ff3afd6ddf2aa2a5d9d8cc04e1130e5b"
     },
     {
       "path": "rebuild-test.json",
@@ -154,6 +194,11 @@
       "sha256": "32b8a5280e4f7644d5a4b9fc8fa2169fd474ce11d29b22cdbbfeaa4faee873a3"
     },
     {
+      "path": "verify_display.py",
+      "size": 1425,
+      "sha256": "b482c1299b7281e110b9282b60fe2d1d7a74601b19ad490262398e5f514227bf"
+    },
+    {
       "path": "verify_scene.py",
       "size": 888,
       "sha256": "f7d59d96368dda5490b76ace2b8e619fd6880dbfe6196d4da4c44d0727461300"
@@ -162,11 +207,6 @@
       "path": "visual-review.json",
       "size": 944,
       "sha256": "de0ea3296d53f95348121ff30355b7c2f92e04190acbb3fc8b1e6fdbe01c26b5"
-    },
-    {
-      "path": "SHA256SUMS",
-      "size": 2659,
-      "sha256": "682c4ae06410775a9b03b39711d1b039ffc6d355c0c6dbb061003355e435850b"
     }
   ],
   "excluded": [
@@ -174,5 +214,6 @@
     "all private reference originals"
   ],
   "source_dedupe_head": "f3cd3084c795e3a4363083a7889e3a7725a591ae",
-  "revision": "v2"
+  "revision": "v2",
+  "preview_scope": "Current model unchanged; six WebP views verified against a pinned render."
 }
