@@ -12,6 +12,24 @@ for name,col in [('Cream walls',(.79,.70,.50,1)),('Slate roofs',(.16,.21,.25,1))
  mat=bpy.data.materials.new(name);mat.diffuse_color=col;model.data.materials.append(mat)
 for p in model.data.polygons:
  c=p.center;p.material_index=2 if c.z<3.0 else (1 if p.normal.z>.1 and c.z>32 and not (c.x>37 and c.y>10) else (3 if abs(c.x)<18 and c.y<-51 and c.z<28 else 0))
+# Historical reference: NDHU archive photograph 2006-12-06, north pavilion/walkway.
+# Only top surfaces of the pavilion cap and north walkway roof are corrected.
+# Don't extend the finish to unknown vertical faces, tower or wing roofs.
+roof = bpy.data.materials.new('North pavilion and walkway pale stone roof')
+roof.diffuse_color = (.62,.61,.58,1)
+model.data.materials.append(roof)
+for p in model.data.polygons:
+ corners = [model.data.vertices[i].co for i in p.vertices]
+ xs,ys,zs = ([co[i] for co in corners] for i in (0,1,2))
+ pavilion = (min(xs)>=39.999 and max(xs)<=62.001 and
+             min(ys)>=50.999 and max(ys)<=73.001 and
+             min(zs)>=10.399 and max(zs)<=13.701)
+ walkway = (min(xs)>=-63.001 and max(xs)<=63.001 and
+            min(ys)>=58.249 and max(ys)<=65.751 and
+            max(abs(z-11.9) for z in zs)<.001)
+ if p.material_index == 0 and p.normal.z>.15 and (pavilion or walkway):
+  p.material_index = len(model.data.materials)-1
+
 target_z=(min(v.co.z for v in model.data.vertices)+max(v.co.z for v in model.data.vertices))/2
 scene=bpy.context.scene
 scene.render.engine='BLENDER_WORKBENCH';scene.display.shading.light='STUDIO';scene.display.shading.studiolight_rotate_z=.35

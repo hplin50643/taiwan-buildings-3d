@@ -1,0 +1,127 @@
+{
+  "renderer": "Blender 4.3.2",
+  "archive_commit": "82859c2c2af77437c7a397f4c81705500c86c5db",
+  "model_sha256": {
+    "model.stl": "b62d3a014af4f7dcc082142c9de87893f31077160dc2cee6c8f91b13d5273bac",
+    "scene.blend": "651e77b07264126d75810e7c4fe91de327aa3d4714d409fba8e2df3fe271ce0b",
+    "render_preview.py": "eb6ce80ec96b72f756298bc7cf8db24f5123cffefd9cfdec3d875bbc98bf80d2",
+    "validation.json": "6bebb5953c928bae1223b9482c47556de3ba4d199810b437d6ff459f194b54ca",
+    "package-validation.json": "f69395b427c6bd2f12113fc590aff4762a40c3f6e106bdf6cf29c18376d44b94",
+    "contour-validity-check.json": "a4b3e359b28f20fff6f244548025f455e87b3b8592da7f44ce21e9710b3f214c",
+    "thin-feature-check.json": "f5ae6d41fddb3ff621756d33ad388f1334d88b10eb9860ddafc9cde1c3708182",
+    "thin_canonical_v3.py": "059f7378c74a1400dcf010365ebf35df3027fd853f1c960462a233dc68ce8915",
+    "display/material-proof.json": "eb96e85107e970c6262f07e4b198793b3bcde379f65ca02082d52258e10e9bb9"
+  },
+  "views": {
+    "front": {
+      "source_path": "previews/front.png",
+      "source_bytes": 741996,
+      "source_sha256": "ec5b85d23e7b6b0f4d8b6e5e1f86e423d92a23eaf211c9f7b00bd5424d0ae084",
+      "source_rgba_sha256": "7bf5bd1e44b97a88dab9931a770c8d9c444acbc80b1facc3d355fe2e4326324b",
+      "source_size": [
+        900,
+        700
+      ],
+      "current_rgba_sha256": "8b6082896410e929f50eca53dc5e673dc542aad7dfc581fa58742ee4a1d40061",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/82859c2c2af77437c7a397f4c81705500c86c5db/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%9D%B1%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E5%A3%BD%E8%B1%90%E6%A0%A1%E5%8D%80/buildings/ndhu-administration-courtyard/previews/front.png",
+      "files": {
+        "previews/front.webp": {
+          "bytes": 213146,
+          "size": [
+            900,
+            700
+          ],
+          "sha256": "e9889487f94fdfb89671682ae3c7251d3151cc3366b6c15b5ee4e117f90ce4d7",
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "bytes": 25664,
+          "size": [
+            640,
+            498
+          ],
+          "sha256": "53f14dea79bf3140491c053107db8bbe0e490b24e8ce7e91d2962104295c211d",
+          "lossless": false
+        }
+      }
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_bytes": 743223,
+      "source_sha256": "61a02af6869c60540727fcb7b42d84bc313c4446806aa4240179c0aec892ac0e",
+      "source_rgba_sha256": "984ae0d976786ed7ef1bf8894276fbfa3af9c783fe31b80248db37bfcd886fbe",
+      "source_size": [
+        900,
+        700
+      ],
+      "current_rgba_sha256": "0ce22f069670739b50d18f93c54101a7b09efbf03fb133c04156b1790e4f8c9b",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/82859c2c2af77437c7a397f4c81705500c86c5db/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%9D%B1%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E5%A3%BD%E8%B1%90%E6%A0%A1%E5%8D%80/buildings/ndhu-administration-courtyard/previews/rear.png",
+      "files": {
+        "previews/rear.webp": {
+          "bytes": 210100,
+          "size": [
+            900,
+            700
+          ],
+          "sha256": "8517fe3a1e93257fc280ee4da8e982a931f8cc134ddf6a0f16f5e794f6c3d7b8",
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "bytes": 23820,
+          "size": [
+            640,
+            498
+          ],
+          "sha256": "2ca0a5a79a86ed1c050f05e8302554c23a4204627bb29f548c9ecd38cc37d19c",
+          "lossless": false
+        }
+      }
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_bytes": 618634,
+      "source_sha256": "df6b363553af0d49681c018f80f9d27ee9ab6b5af3292c596c4c797ace333d50",
+      "source_rgba_sha256": "0acf19f22ef8c00966384ad83fcf72131fdc241b2b442c48f09a4f1d68afb477",
+      "source_size": [
+        900,
+        700
+      ],
+      "current_rgba_sha256": "9c065cb035ef0dcbe77e16b93dbc4fdb7f1ba9c2d926f9fac9cd5ddd5d5cacce",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/82859c2c2af77437c7a397f4c81705500c86c5db/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%9D%B1%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E5%A3%BD%E8%B1%90%E6%A0%A1%E5%8D%80/buildings/ndhu-administration-courtyard/previews/top.png",
+      "files": {
+        "previews/top.webp": {
+          "bytes": 104500,
+          "size": [
+            900,
+            700
+          ],
+          "sha256": "59fa4b8112f8d954c13e5c7825ee530a97653e3a70a70bbad735a7248bbf4111",
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "bytes": 4498,
+          "size": [
+            640,
+            498
+          ],
+          "sha256": "fcc40adffe700d14aec16a33f5d14505f961b9d9f90b1f4d512072071034737d",
+          "lossless": false
+        }
+      }
+    },
+    "front-rear": {
+      "source_path": "previews/front-rear.png",
+      "source_bytes": 198426,
+      "source_sha256": "c59a0236f91e9742176499ce732abfb5c1eec26c2aa00c547ee331140d0d02c6",
+      "source_rgba_sha256": "ad6a3aff7dab58c43a13fa5dcdfb07f497f8df4df360b30326ebc5d1bffeed07",
+      "source_size": [
+        900,
+        380
+      ],
+      "current_rgba_sha256": null,
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/82859c2c2af77437c7a397f4c81705500c86c5db/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%9D%B1%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E5%A3%BD%E8%B1%90%E6%A0%A1%E5%8D%80/buildings/ndhu-administration-courtyard/previews/front-rear.png",
+      "files": {}
+    }
+  },
+  "archived_collage": "Two exact bicubic 450x350 render panels; heading strip not in WebP gallery."
+}
