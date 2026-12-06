@@ -1,0 +1,174 @@
+{
+  "renderer": "Blender 4.3.2",
+  "archive_commit": "f396956bb88392bf88494adbf52fc99a6d2ce599",
+  "model_sha256": {
+    "scene.blend": "e928e0ffbdff320bb8f7025bc04dcea48583695c9235664ba8adec1aa99d6409",
+    "model.stl": "daa5184861895bf938997e8f5d89e97e5c298924f7cc723c23fbccdbd1142d83",
+    "model.3mf": "9cbce89ea35981b09a53cbb53c4bb48218e272b74fae5fd2c1e52e94ddb242fa",
+    "mesh.json": "8f01e787e411669f9ade0a5e1246225e7537e315c1a86cc9e12ce99e05ff7da8",
+    "palette.json": "95dcc4c6dbe2f3354c0a2c3198b5b276218492c1c030a27985bcdc6120fc9ccb",
+    "render_model.py": "5125ea4b6dcc48c9c05fd07a5158bf938012a868daef04efc83e5c57acc39afb",
+    "build_model.py": "bc0121f15bb5d96f178b4f9a0c1f072123c2b409a2e3896a9ef7b59608076920",
+    "qa/render-manifest.json": "a51434d12b4558e4e432551483bc7b404f24db5b003666a585d509a4c3dde247",
+    "qa/isolated-rebuild.json": "8416c8ec602f2309332cd0ea848e13bd7641fd447de996a0cd6de5c90c9f342f",
+    "qa/render-reopen-validation.json": "747d7f83209e33e824340fb7669ce4667835f6bf9af6c30031d95f57835f2936",
+    "qa/source-visual-review.json": "97a0a3fb75025c5f88d619ff9e8e69df42339d9e93e462368a1ca8b801af9a98"
+  },
+  "views": {
+    "front": {
+      "source_path": "previews/front.png",
+      "source_bytes": 1779571,
+      "source_sha256": "b898d3055374eee3ef139eaebbbd7292a98a20d1343cb9ad6c4fe047802e0767",
+      "source_rgba_sha256": "1351f232956c51b3e01c180276149b9f8ff090339c5fbaa2ec926fe6aa43811c",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/f396956bb88392bf88494adbf52fc99a6d2ce599/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%BA%AA%E9%A0%AD%E5%AF%A6%E9%A9%97%E6%9E%97/buildings/ntu-xitou-tree-song/previews/front.png",
+      "files": {
+        "previews/front.webp": {
+          "bytes": 558726,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "59988711402f119fadb0416cea64d8f2aca38060e01d7b26ca1c81c95935c4e4",
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "bytes": 20994,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "79a46f3e2b65e428b25e32ea0af7129c54bd03b1af71a0f0be5f0dd603ebb490",
+          "lossless": false
+        }
+      }
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_bytes": 1806345,
+      "source_sha256": "9f4da665f72374704329a7fc21fd843a0dac0f78dffa89183432ac084dac2619",
+      "source_rgba_sha256": "e6f4d0c6a6ccf4ed0b2ec7230bf69e413d28173190d4b0d7f7335f6ea80ad5aa",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/f396956bb88392bf88494adbf52fc99a6d2ce599/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%BA%AA%E9%A0%AD%E5%AF%A6%E9%A9%97%E6%9E%97/buildings/ntu-xitou-tree-song/previews/rear.png",
+      "files": {
+        "previews/rear.webp": {
+          "bytes": 567234,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "776df8a41488c887e8cedf3e3bf35fae1a51d257a4c4f2f9406a90415b1a110d",
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "bytes": 31498,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "5f43ea2048be82dbc7a9327d315d0ff7b2682d945058e29ac7fb152d66770708",
+          "lossless": false
+        }
+      }
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_bytes": 1546112,
+      "source_sha256": "620dc55bf31e3d4026e78d93d6768a34aea0aa59abf3278bcc7515bbcc72ef46",
+      "source_rgba_sha256": "6a69e1990460a06fcb1c7121c9503e2789cc42a1d486d9dc5a93f8d40356cea3",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/f396956bb88392bf88494adbf52fc99a6d2ce599/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%BA%AA%E9%A0%AD%E5%AF%A6%E9%A9%97%E6%9E%97/buildings/ntu-xitou-tree-song/previews/top.png",
+      "files": {
+        "previews/top.webp": {
+          "bytes": 376392,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "254ec2dec16a4c1624062937f01f2fed347691a975b6f5fd8aa1fbd90e7fadd0",
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "bytes": 4698,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "e046a1ed2c27d6ff18f3ec35b63af28b306ae74dcfc9b06f07afd7020813b9db",
+          "lossless": false
+        }
+      }
+    },
+    "elevation": {
+      "source_path": "previews/elevation.png",
+      "source_bytes": 1669902,
+      "source_sha256": "74be318f62b3afe2c34daca4606eb9984f1b7ac6651b48c0d4ff27b8f8317cc3",
+      "source_rgba_sha256": "d6ec7c8084fa90b0085eea0866989af81ea74182bb7a504c0adb626851dfc24d",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/f396956bb88392bf88494adbf52fc99a6d2ce599/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%BA%AA%E9%A0%AD%E5%AF%A6%E9%A9%97%E6%9E%97/buildings/ntu-xitou-tree-song/previews/elevation.png",
+      "files": {
+        "previews/elevation.webp": {
+          "bytes": 515052,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "db96ed3350f875ff3e3edf2a87d0ea77472f04a99a6d42ce32ed081b24eced49",
+          "lossless": true
+        },
+        "display/elevation-640.webp": {
+          "bytes": 14116,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "5c9569977b469d0a9c281166032fa575fa8803bcbc5513430cf2832cbb16a407",
+          "lossless": false
+        }
+      }
+    },
+    "left_oblique": {
+      "source_path": "previews/left_oblique.png",
+      "source_bytes": 1696472,
+      "source_sha256": "e5c9de313731a79cd91f22af7c9dd70a71a1db9ff364830069ce7e6ea673ad35",
+      "source_rgba_sha256": "0b7ae72f176aacf8e5388fdc8a01b3a212503186f4102097b2ffb876eaf90f21",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/f396956bb88392bf88494adbf52fc99a6d2ce599/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%BA%AA%E9%A0%AD%E5%AF%A6%E9%A9%97%E6%9E%97/buildings/ntu-xitou-tree-song/previews/left_oblique.png",
+      "files": {
+        "previews/left_oblique.webp": {
+          "bytes": 456686,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "8e0fda927a93e3b3c1f489de6aee1bc406d4433e2062eded4c5dfdd6c13dfec8",
+          "lossless": true
+        },
+        "display/left_oblique-640.webp": {
+          "bytes": 11934,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "cab92eee4019af1ae914c0383248a928b0c25aa0c264450d0dc4f93c1bd2b765",
+          "lossless": false
+        }
+      }
+    }
+  }
+}
