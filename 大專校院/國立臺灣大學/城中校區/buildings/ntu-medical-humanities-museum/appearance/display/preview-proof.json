@@ -1,0 +1,143 @@
+{
+  "renderer": "Blender Cycles 4.3.2",
+  "archive_commit": "9f11a8a5a29a6b5319930f33bdc3ec128e4f267e",
+  "model_sha256": {
+    "../model.stl": "931bee1b74562d474606610a63bc63bb96c6da3fe0da8ce9f1b6c9af0d3d8718",
+    "../model.obj": "fd6284a86fb8ab88ba71a6b8959b33cc5e47b46d01acbf684a0286e341ec730e",
+    "../scene.blend": "9559aa4c10c3965d00340eaa968cc01cc849cc6e442af8e28337f549b95606d1",
+    "medical-appearance.3mf": "75c51a45442d1e0a5b140b0bc1fbc22e1a5d46a0a2c652a024ecceda876aef3d",
+    "scene.blend": "f5ad31dd474f822e0520debf1f3374116448e47c45c609571874cf1ecc602930",
+    "face-materials.json": "a606fa10b8f0a456e5d9a439909b842d8da62e8f0cf5a87c816e8c47e92b8523",
+    "palette.json": "a41819816c988f701b29150fdaad27f26ff3a266210dc947781f0311a93beeb9",
+    "qa-step-continuation/render-manifest.json": "35fc302b14ac14a2c5a0122395649bc7ec281d758ee7193c6a4be01dc1b8f01c",
+    "qa-step-continuation/scene-validation.json": "ce146d25c229c5071b482f1b821eceddcc584bb56a03f54ce6928ea82ebf1495",
+    "qa-step-continuation/exchange-validation.json": "7892aa2cb7d2f4624ed2691f08e1430d6002488f475693456d2105d63a3069c8",
+    "rebuild-source.zip": "f65f3bed1bd86f8953b4083b888cd382087d16aad6643cb516ac370fc3116104"
+  },
+  "views": {
+    "front": {
+      "source_path": "previews/front.png",
+      "source_bytes": 1622959,
+      "source_sha256": "5f72e39599eebc7704dc74b3e14b468767f5c5bc1710cdcb241bcc52ac731ece",
+      "source_rgba_sha256": "0094a207a05386bb8f382be5b3b72da80220be377a4423a1ab88c3aef033d335",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/9f11a8a5a29a6b5319930f33bdc3ec128e4f267e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E5%9F%8E%E4%B8%AD%E6%A0%A1%E5%8D%80/buildings/ntu-medical-humanities-museum/appearance/previews/front.png",
+      "files": {
+        "previews/front.webp": {
+          "bytes": 358332,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "6350b4b90af318326b61bd96cf667199b5f4f6924ef831b05be6d7614cca88a0",
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "bytes": 10060,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "43c57aa1b696fdfdcda6a1879218f4ff143b084db06eb8a39985fe229dd4e6d4",
+          "lossless": false
+        }
+      }
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_bytes": 1584624,
+      "source_sha256": "4dba9aa8236751dcdd75a61f1f08551646a3279f0fdd00cecc1ce9a69181f563",
+      "source_rgba_sha256": "444bbd9d37bffd7ef2fb5fd2f33f30db19f8dc03d3e31e2aa044dab8f2e087fb",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/9f11a8a5a29a6b5319930f33bdc3ec128e4f267e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E5%9F%8E%E4%B8%AD%E6%A0%A1%E5%8D%80/buildings/ntu-medical-humanities-museum/appearance/previews/rear.png",
+      "files": {
+        "previews/rear.webp": {
+          "bytes": 334824,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "979f4782940c4eda0a98bed5c2c087fb974c8e273e3ed4a0ca6290d5d25694f9",
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "bytes": 6298,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "af0f96cb6d541c51f2c0bd8dcb358e1e0355a8d454c0a554534512a4dde7341c",
+          "lossless": false
+        }
+      }
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_bytes": 1699932,
+      "source_sha256": "d6e61cec1a6bb008d5fda73216b32707d1fa66d371fb24d1b00ae392233c0821",
+      "source_rgba_sha256": "2a2d8c22517bdfb91e3b039a7aa9fbb56cb406d8f3f4d74088f24c6b64f256eb",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/9f11a8a5a29a6b5319930f33bdc3ec128e4f267e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E5%9F%8E%E4%B8%AD%E6%A0%A1%E5%8D%80/buildings/ntu-medical-humanities-museum/appearance/previews/top.png",
+      "files": {
+        "previews/top.webp": {
+          "bytes": 617138,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "beb686bf063f54ef3b4d5673c666fd60c28475a6bcd3189c11043013579db6e1",
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "bytes": 4834,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "25c2653e4bd9eaaf406faa95d5533421faa9ed331cafd63e9b9a1f4fcfeea14f",
+          "lossless": false
+        }
+      }
+    },
+    "elevation": {
+      "source_path": "previews/elevation.png",
+      "source_bytes": 1603130,
+      "source_sha256": "8dc02dd58b08dedb10072d7cda75fcc73fa8bb7bb7dcad721a9c23f4c48728c7",
+      "source_rgba_sha256": "6a993d05b814b471346be2964fe36f3208854fcd8f0cde7a7a3d31f336feb855",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/9f11a8a5a29a6b5319930f33bdc3ec128e4f267e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E5%9F%8E%E4%B8%AD%E6%A0%A1%E5%8D%80/buildings/ntu-medical-humanities-museum/appearance/previews/elevation.png",
+      "files": {
+        "previews/elevation.webp": {
+          "bytes": 349484,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "093bf298ebcd8df8428a5ccb9fb868b4a93eb7485c1ddac8f9718a3c0317c33f",
+          "lossless": true
+        },
+        "display/elevation-640.webp": {
+          "bytes": 8706,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "3edd6a48d85879a8cbd31feba00bc5c2407d8f9a9f8c0779c9c0a1db8c8946ba",
+          "lossless": false
+        }
+      }
+    }
+  }
+}
