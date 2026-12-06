@@ -1,0 +1,174 @@
+{
+  "renderer": "Blender 4.3.2",
+  "archive_commit": "99bd2a0db4b892fc08cd850cbea023d62bb9aa54",
+  "model_sha256": {
+    "scene.blend": "ae9e5c472a6676e467e03d656b9eaaad504c7dc4a304886a239be5f395e69aea",
+    "model.stl": "15cbc1fdf9043fa85d38f8477434dbb6c59f20070f2d12d16f3c878adc4fd43e",
+    "model.3mf": "ee5074e9c2b61e7687466a32783ebcce7a0aff7cbd5a586e0c7daa43b30504fe",
+    "mesh.json": "f8f2483dbda494e7a3314c86e7744c690b6764acd64b9de47294221f981ee8d0",
+    "palette.json": "f70a78da381e8dab03692997126ef70f46e42e4d28f7e8bb34e55032717c69b2",
+    "render_model.py": "d1c0c56e4dbc7c267ded940753bea345bc4defebe942b42eca46c2a33ac7c5d5",
+    "build_model.py": "fd9ba6bdb1acb252d32fc1ad78921aa863c00b7ccadb63226c49a155f9e253bf",
+    "qa/render-manifest.json": "dc69732ca34d2ef5d5afe8f81d81d6f21b3d46e314b619e4e58610410f8f0a01",
+    "qa/isolated-rebuild.json": "fb0d51a9c36094387b88e0bd6db7541a8fa22ecdfb682523bd1226192d821978",
+    "qa/render-reopen-validation.json": "92e3b201860332a95ea74cb80bbc95e3ccd71b700d03a08ee2038442bff4ab14",
+    "qa/source-visual-review.json": "b162db1afb50fca39263e700b9dc9db0a4fe4d6383315e31b6699fb7c2b16887"
+  },
+  "views": {
+    "front": {
+      "source_path": "previews/front.png",
+      "source_bytes": 1818865,
+      "source_sha256": "9493ad109c44e5cdac89a01472c9d408a5d25bb27d0f33a2ecfc195802439bce",
+      "source_rgba_sha256": "9484e874072ec0dba4c5964712f3c73ab054bae86d8bd8af9decac7b17ca65d4",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/99bd2a0db4b892fc08cd850cbea023d62bb9aa54/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E5%9F%8E%E4%B8%AD%E6%A0%A1%E5%8D%80/buildings/ntu-hospital-bam-wood-hut-2018/previews/front.png",
+      "files": {
+        "previews/front.webp": {
+          "bytes": 540078,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "8bedc43b4f6a6b79d189bff55a288177d763695d4c764d8d2671322bc04dfd87",
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "bytes": 27316,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "1aee6d0f4605660c80ea721c356b03d21f42447b0d9445dabbec2311da61e298",
+          "lossless": false
+        }
+      }
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_bytes": 1750821,
+      "source_sha256": "489b53ab285f862028590eaf62ef615164f077825aab253229b419359f2019a8",
+      "source_rgba_sha256": "c825e959c1fcf0facd6e69b2b1f3c2f5b14460aec830aa8763b3cbd469d085a7",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/99bd2a0db4b892fc08cd850cbea023d62bb9aa54/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E5%9F%8E%E4%B8%AD%E6%A0%A1%E5%8D%80/buildings/ntu-hospital-bam-wood-hut-2018/previews/rear.png",
+      "files": {
+        "previews/rear.webp": {
+          "bytes": 437316,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "8caed3fba551ec150b2e5785ebd519e1c5bb488053cdbcd47d840f87a273a866",
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "bytes": 20218,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "6a27645191303575a4212eb0b9d8670e5d4e1fef210f304e594992a825566240",
+          "lossless": false
+        }
+      }
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_bytes": 1753007,
+      "source_sha256": "025e456cb5a023b082aa0f02875d82bc8e5172a9968af2db9e15bae68873fed6",
+      "source_rgba_sha256": "817aa122ea97912e45bebeb2602a4b3d5b39b013603e0191f28ba77160755251",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/99bd2a0db4b892fc08cd850cbea023d62bb9aa54/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E5%9F%8E%E4%B8%AD%E6%A0%A1%E5%8D%80/buildings/ntu-hospital-bam-wood-hut-2018/previews/top.png",
+      "files": {
+        "previews/top.webp": {
+          "bytes": 583038,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "3f5440fc60b78e3717c4dabafbf1ea18e1e96325cf5a2b9254e4c07b84fa028d",
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "bytes": 9956,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "3257ea268238e3d97c45792b8a0935aa84ee2e06442fd70b8e6ef0119eda8f2e",
+          "lossless": false
+        }
+      }
+    },
+    "elevation": {
+      "source_path": "previews/elevation.png",
+      "source_bytes": 1583394,
+      "source_sha256": "816d027feace72bdb3800bfe8e54e16648b6cb38e7a33d1675af56f7141a6453",
+      "source_rgba_sha256": "3f2e56d3bfdd112e6feeaee9e4de4de44be64cebf1dd49fbac51da6cbcc874b6",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/99bd2a0db4b892fc08cd850cbea023d62bb9aa54/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E5%9F%8E%E4%B8%AD%E6%A0%A1%E5%8D%80/buildings/ntu-hospital-bam-wood-hut-2018/previews/elevation.png",
+      "files": {
+        "previews/elevation.webp": {
+          "bytes": 343504,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "5b659255c04bfd246e0315271fdca2ec937ae0683ab049f73289b4bfe4d7eef4",
+          "lossless": true
+        },
+        "display/elevation-640.webp": {
+          "bytes": 12460,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "f195b0de5f9753d61437d4537f09715e6c11eaff968e16af37e084caf30d2f12",
+          "lossless": false
+        }
+      }
+    },
+    "left_oblique": {
+      "source_path": "previews/left_oblique.png",
+      "source_bytes": 1690105,
+      "source_sha256": "b3b8b4b5cfa7612c2db4d3b4172ac73f15fd0902ad154746f0869e7953446624",
+      "source_rgba_sha256": "6659a82b74aab80979f75e35647991769fd89afaa6ee0c3a386e20c6d07fd4e3",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/99bd2a0db4b892fc08cd850cbea023d62bb9aa54/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E5%9F%8E%E4%B8%AD%E6%A0%A1%E5%8D%80/buildings/ntu-hospital-bam-wood-hut-2018/previews/left_oblique.png",
+      "files": {
+        "previews/left_oblique.webp": {
+          "bytes": 389644,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "3bd18483e6c1a79f4aca098eec1f243facc37929593919ca422156e0bd5b1485",
+          "lossless": true
+        },
+        "display/left_oblique-640.webp": {
+          "bytes": 19186,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "93ae901413c69cc2aff98031b7d1093e07bf061d630ba31502d8abdf13d27904",
+          "lossless": false
+        }
+      }
+    }
+  }
+}

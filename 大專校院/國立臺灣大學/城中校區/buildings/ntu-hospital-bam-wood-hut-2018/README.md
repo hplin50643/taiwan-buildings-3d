@@ -4,8 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![竹木隧道完整最終網格視圖](previews/front.png)<br>正面 | ![後面](previews/rear.png)<br>後面 | ![側立面](previews/elevation.png)<br>側立面 |
-| ![俯視](previews/top.png)<br>俯視 | ![斜視](previews/left_oblique.png)<br>斜視 |   |
+| [![竹木隧道完整最終網格視圖](display/front-640.webp)](previews/front.webp)<br>正面 | [![後面](display/rear-640.webp)](previews/rear.webp)<br>後面 | [![側立面](display/elevation-640.webp)](previews/elevation.webp)<br>側立面 |
+| [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 | [![斜視](display/left_oblique-640.webp)](previews/left_oblique.webp)<br>斜視 |   |
 
 **臺大醫院場域／城中校區，不是臺大校總區。** 依王銘顯建築師事務所2018完工照片與典型剖面製作的完整外觀近似。建築位於臺北市徐州路2號會議中心前廣場；此包只含獨立亭體及其原有抬高平台／小階，不含會議中心或醫院大樓。**重建的是2018歷史外觀，不宣稱2026仍存在或狀態未變。**
 
@@ -40,11 +40,11 @@
 | `build_model.py` / `render_model.py` | 原始參數生成與五視圖渲染 |
 | `mesh.json` / `palette.json` | 精確幾何與逐面材質對照 |
 | `qa_model.py` / `check_features.py` / `verify_*.py` | 原始拓樸、全局切層、局部實體／空氣、格式往返與hash檢核 |
-| `rebuild.py` | 全新目錄獨立重建核心4檔及5PNG，逐檔bytes比較 |
+| `rebuild.py` | 在新目錄重建四個核心檔，比對五張暫存 PNG 與無失真 WebP 的像素 |
 | `SOURCES.md` / `sources.json` | 來源連結、日期界線、作者及逐圖用途；沒有原始照片／圖紙 |
 | `QA.md` / `qa/` / `qa-*.json` / `SHA256SUMS` | 檢核數值、限制及檔案hash |
 
-[正面](previews/front.png) · [後面](previews/rear.png) · [側立面](previews/elevation.png) · [俯視](previews/top.png) · [斜視](previews/left_oblique.png)
+[正面](previews/front.webp) · [後面](previews/rear.webp) · [側立面](previews/elevation.webp) · [俯視](previews/top.webp) · [斜視](previews/left_oblique.webp)
 
 五圖皆由交付的最終網格渲染，沒有原照合成、示意圖替代或後製補構件。
 
@@ -55,11 +55,10 @@ python build_model.py
 python qa_model.py
 python check_features.py
 python verify_exchange.py
-blender -b -t 8 --python-exit-code 1 --python render_model.py
 blender -b -t 8 --python-exit-code 1 --python verify_scene.py
 blender -b -t 8 --python-exit-code 1 --python verify_render.py
 python rebuild.py --output ../independent-new --threads 8
 python verify_package.py
 ```
 
-CPU Cycles、seed0、96 samples、不降噪；PNG僅去除文字／日期metadata，不改像素。獨立重建要求全新目錄；不保證跨Blender版本或計算環境bytes相同。修改幾何或材質後須重跑全部QA及來源視覺審查。建築及來源權利不隨原創模型授權轉移，見[LICENSE](LICENSE)。
+`rebuild.py` 須指定不存在的新輸出目錄。四個核心模型檔逐位元比對；五張暫存 PNG 逐張檢查尺寸與 RGBA 像素。現行展示只發佈 WebP，點縮圖可開原尺寸無失真圖。修改模型後須重新渲染並更新來源審核，[原 PNG 與 WebP 校驗](display/preview-proof.json)保留舊證據。不同軟硬體不保證相同結果；仍使用 CPU Cycles、seed 0、96 samples、不降噪。交付 Blend 幾何材質另驗，不能保證跨路徑 Blend 位元相同。建築及來源權利不隨原創模型授權移轉，詳見[LICENSE](LICENSE)。
