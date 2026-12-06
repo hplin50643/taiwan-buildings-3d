@@ -4,11 +4,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![彩色外觀母版](previews/front.png) |  |  |
+| [![組裝正面](display/front-640.webp)](previews/front.webp)<br>組裝正面 | [![背向](display/rear-640.webp)](previews/rear.webp)<br>背向 | [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 |
+| [![拆件示意](display/exploded-640.webp)](previews/exploded.webp)<br>拆件示意 |  |  |
 
-| 背向 | 俯視 | 分件示意 |
-|---|---|---|
-| ![背向](previews/rear.png) | ![俯視](previews/top.png) | ![分件](previews/exploded.png) |
+可點縮圖放大。現行無失真 WebP 的 RGBA 像素及尺寸與同一版模型重繪一致。[校驗與原 PNG 固定版本](display/preview-proof.json)。 [原渲染紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/c7ae07e03e569d525d82c1d7e3ffc373324f8a5d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%BE%8E%E6%B9%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E5%85%AC%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npu-marine-north-south-complex/appearance/previews/render-manifest.json)以 PNG 為記錄；現行完整性用 WebP。重繪請在暫存副本執行原渲染程式，然後由現行外觀目錄執行 `python verify_display.py --replay <暫存的appearance目錄>`（需 Pillow）。暫存 PNG 不提交。
 
 ## 選擇檔案
 
@@ -38,11 +37,11 @@
 
 ## 編輯與重建
 
-在 palette.json 修改色值後，以 Python 執行 appearance/source/build_appearance.py，可直接重用原 STL 數值生成 9 個 3MF；再以 Blender 執行 appearance/source/render_appearance.py 更新場景及 4 張預覽。程式不下載參考照片，不需要重建幾何或重切片。
+在 palette.json 修改色值後，以 Python 執行 appearance/source/build_appearance.py，可直接重用原 STL 數值生成 9 個 3MF；再以 Blender 執行 appearance/source/render_appearance.py 在暫存副本重建場景及 4 張中間 PNG。程式不下載參考照片，不需要重建幾何或重切片。
 
 [交換驗證](qa/exchange-validation.json)以獨立 XML 解析與 lib3mf 2.5.0 嚴格匯入核對 9 檔，零警告；所配送的 3MF 三角形頂點值／順序與原 STL 精確相同。SDK 調色再匯出的測試保留材質身份與面指派，但其預設 6 位小數序列化產生最大約 0.000003815 mm 座標差，該測試檔不配送。建議改調色盤後用本包生成器重建，勿假定任意軟體重存會逐位相同。組裝矩陣經 SDK 的 float32 讀取也有已量測微小差異，詳見同份報告。
 
-[場景重開驗證](qa/scene-validation.json)確認新場景與原公開 scene.blend 的 10 件全部頂點、三角形索引及變換完全相同。Linux Blender 4.3.2 讀較新原場景會出現版本警告；原檔未改寫，新材質／預覽不宣稱與舊版本像素一致。[預覽紀錄](previews/render-manifest.json)保留實際版本、無損去除 metadata 與完整取景檢查。
+[場景重開驗證](qa/scene-validation.json)確認新場景與原公開 scene.blend 的 10 件全部頂點、三角形索引及變換完全相同。Linux Blender 4.3.2 讀較新原場景會出現版本警告；原檔未改寫，新材質／預覽不宣稱與舊版本像素一致。[歷史 PNG 預覽紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/c7ae07e03e569d525d82c1d7e3ffc373324f8a5d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%BE%8E%E6%B9%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E5%85%AC%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npu-marine-north-south-complex/appearance/previews/render-manifest.json)保留實際版本、無損去除 metadata 與完整取景檢查。
 
 已測的是 SDK 與數值交換，未測各款 GUI 匯入、噴頭映射、實際列印、黏結、試合或支撐清除。原 2D overlay 失敗、薄尖端、微量重疊、長沿邊缺承托等證據仍在[獨立整合覆核](../qa/independent-review/README.md)，沒有因新增顏色而消失。
 

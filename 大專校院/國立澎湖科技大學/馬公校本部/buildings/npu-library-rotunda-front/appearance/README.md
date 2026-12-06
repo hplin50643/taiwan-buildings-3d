@@ -1,8 +1,13 @@
 # 國立澎湖科技大學｜圖書資訊大樓圓弧入口前段有限配色
 
-| 前斜視 | 後斜視 | 正立面 |
-|---|---|---|
-| ![](previews/front.png) | ![](previews/rear.png) | ![](previews/elevation.png) |
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![正面斜視](display/front-640.webp)](previews/front.webp)<br>正面斜視 | [![後斜視（人為截斷面）](display/rear-640.webp)](previews/rear.webp)<br>後斜視（人為截斷面） | [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |
+| [![左側](display/left-640.webp)](previews/left.webp)<br>左側 | [![側視](display/side-640.webp)](previews/side.webp)<br>側視 | [![背立面（人為截斷面）](display/back-elevation-640.webp)](previews/back-elevation.webp)<br>背立面（人為截斷面） |
+| [![左柱廊](display/arcade-left-640.webp)](previews/arcade-left.webp)<br>左柱廊 | [![右柱廊](display/arcade-right-640.webp)](previews/arcade-right.webp)<br>右柱廊 | [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 |
+| [![底視](display/underside-640.webp)](previews/underside.webp)<br>底視 |  |  |
+
+可點縮圖放大。現行無失真 WebP 的 RGBA 像素及尺寸與同一版模型重繪一致。[校驗與原 PNG 固定版本](display/preview-proof.json)。 [原渲染紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/c7ae07e03e569d525d82c1d7e3ffc373324f8a5d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%BE%8E%E6%B9%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E5%85%AC%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npu-library-rotunda-front/appearance/qa-continuous-plinth/render-manifest.json)以 PNG 為記錄；現行完整性用 WebP。重繪請在暫存副本執行原渲染程式，然後由現行外觀目錄執行 `python verify_display.py --replay <暫存的appearance目錄>`（需 Pillow）。暫存 PNG 不提交。
 
 ## 本次六個灰柱腳的朝內垂直面延色
 
@@ -14,11 +19,11 @@
 
 來源為校方圖書資訊大樓導覽 https://www.npu.edu.tw/tour/Details.aspx?Parser=13%2C4%2C34%2C%2C%2C%2C4 與原正／側照片（原 SOURCES.md 保留）。導覽頁 2018-08-29 為異動日期，不是拍攝日期；照片拍攝日期未知，不宣稱 2026 現況，未色卡校準。私人原照片不加入公開包。
 
-原幾何製造限制、裁切範圍及歷史 QA 保留。本次 strict 3MF／封閉流形與精確交換 PASS 不是實體試印、全域壁厚或支撐保證。root 的 STL、OBJ、scene、生成器、預覽與歷史校驗檔完全不動。新彩色版本在 appearance；歷史 appearance/qa、原 source 程式、rebuild-source.zip、SHA256SUMS、SOURCES 等原樣保留，仍記錄原版本。palette 的歷史 scope 也保留，新增範圍以本段及 qa-continuous-plinth 為準。
+原幾何製造限制、裁切範圍及歷史 QA 保留。本次 strict 3MF／封閉流形與精確交換 PASS 不是實體試印、全域壁厚或支撐保證。root 的 STL、OBJ、scene、生成器、預覽與歷史校驗檔完全不動。新彩色版本在 appearance；歷史 appearance/qa、原 rebuild-source.zip、SHA256SUMS、SOURCES 等原樣保留，仍記錄原版本。palette 的歷史 scope 也保留，新增範圍以本段及 qa-continuous-plinth 為準。
 
-新 mesh-data.npz、face-materials.json、npu-library-rotunda-front-appearance.3mf、scene.blend 及十張 previews 經精確交換、Blender 獨立材質／頂點編輯再存重開、原 scene 重渲染逐 bytes 核對。材料名稱、RGBA、shader 色與粗糙度保留。原五相機加左側、背立面、兩個低角度柱廊視角和底視，均完整框入局部模型；人工背截面不代表實景背立面。
+現行 mesh-data.npz、face-materials.json、npu-library-rotunda-front-appearance.3mf、scene.blend 以及原十張預覽經精確交換、Blender 獨立材質／頂點編輯再存重開、原 scene 重渲染驗證；現行放大圖改驗解碼後 RGBA 像素。材料名稱、RGBA、shader 色與粗糙度保留。原五相機加左側、背立面、兩個低角度柱廊視角和底視，均完整框入局部模型；人工背截面不代表實景背立面。
 
-新 QA 在 qa-continuous-plinth，當前 hashes 在 CONTINUATION-SHA256SUMS，兩份獨審及新輸出補核原樣納入。重建 python appearance/source/build_continuous_plinth.py，交換驗證 verify_continuous_exchange.py；Blender 執行 render_continuous_plinth.py 與 verify_continuous_scene.py。新 rebuild-continuous-source.zip 已隔離精確重建並重跑 strict 交換驗證。僅本地準備，不能解讀為已上傳。
+新 QA 在 qa-continuous-plinth，當前 hashes 在 CONTINUATION-SHA256SUMS，兩份獨審及新輸出補核原樣納入。重建 python appearance/source/build_continuous_plinth.py，交換驗證 verify_continuous_exchange.py；Blender 執行 render_continuous_plinth.py 與 verify_continuous_scene.py。新 rebuild-continuous-source.zip 已隔離精確重建並重跑 strict 交換驗證。現行 Blender 場景查核改用 WebP 像素；系統 Python 需有 Pillow，可用 `PREVIEW_VERIFY_PYTHON` 指定執行檔。
 
 本輪全部原物件屬性與完整材質定義皆保留，僅 12 個指定面的材質指派延伸；原 palette scope 保留歷史文字，現行範圍以本節為準。舊校驗表與 QA 保留歷史 bytes，根 PUBLIC-MODEL-SHA256SUMS 與 appearance/CONTINUATION-SHA256SUMS 為現行校驗。
 
@@ -35,13 +40,7 @@
 - **藍綠遮棚HOLD**：照片有柱間分段遮棚，但原幾何是連續樓板／簷線，未具分段及下斜邊界。故不切面、不整圈亂染。冠環頂排透空，不塗成玻璃；退縮低廊無真實門框，不當整面玻璃。
 - 全部判界要求三頂點同在既有邊界；不使用重心色帶、不改幾何、不加照片貼圖或不存在細節。
 
-## 五個實際網格視角
-相機名稱不是地理方位；均由交付3MF與逐面材質渲染，非AI效果圖。
-
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 側視<br>![](previews/side.png) | 頂視<br>![](previews/top.png) |  |
+相機名稱不是地理方位；目前預覽由交付模型重繪，非 AI 效果圖。
 
 ## 可攜重建
 將原model.stl置於appearance上層，依source/requirements.txt安裝依賴，Blender 4.3.2：
@@ -61,10 +60,9 @@ lib3mf strict零警告並實際改單色、存檔重開；Blender實際改材質
 
 底座朝下，柱廊、水平門窗上緣及冠環開口可能需支撐／橋接，先試切片局部。3MF僅單網格表面色，不是分色封閉實體、噴頭映射、切片工程或G-code。FFF GUI、材料路徑、支撐移除及實體試印未測，不保證免支撐或任意機器可印。
 
-[逐檔雜湊](SHA256SUMS) · [權利說明](LICENSE-NOTICE.md)
+[現行逐檔雜湊](CONTINUATION-SHA256SUMS) · [舊版校驗表](https://github.com/hplin50643/taiwan-buildings-3d/blob/c7ae07e03e569d525d82c1d7e3ffc373324f8a5d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%BE%8E%E6%B9%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E5%85%AC%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npu-library-rotunda-front/appearance/SHA256SUMS) · [權利說明](LICENSE-NOTICE.md)
 
 原STL SHA256：e0ea088d1f0731101ec94be59c75105435bcfb5ba3c80fc0429eec612dbc6b3e
-
 
 ## 2026-11-13 有限外觀修正｜模型交付版
 # 澎科圖書資訊大樓前圓廳頂冠外垂直緣近似背景

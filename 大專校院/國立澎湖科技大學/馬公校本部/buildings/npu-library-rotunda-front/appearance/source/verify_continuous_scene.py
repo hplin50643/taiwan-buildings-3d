@@ -1,5 +1,5 @@
 from pathlib import Path
-import bpy,numpy as np,json,hashlib,tempfile,struct
+import bpy,numpy as np,json,hashlib,tempfile,struct,os,subprocess
 R=Path(__file__).resolve().parents[1];Q=R/'qa-continuous-plinth';d=np.load(R/'mesh-data.npz');pal=[(p['id'],p['srgb'])for p in json.loads((R/'palette.json').read_text())['materials']];name='NPU Library partial rotunda entrance appearance'
 def get():return bpy.data.objects[name]
 def geometry(o):
@@ -26,5 +26,13 @@ def clean(raw):
   pos+=n+12
  return out
 with tempfile.TemporaryDirectory()as td:
- p=Path(td)/'preview.png';bpy.context.scene.render.filepath=str(p);bpy.ops.render.render(write_still=True);assert clean(p.read_bytes())==(R/'previews/front.png').read_bytes()
+ p=Path(td)/'preview.png';bpy.context.scene.render.filepath=str(p);bpy.ops.render.render(write_still=True)
+ if (R/'previews/front.webp').is_file():
+  # Decode both formats using Pillow in the system Python, not Blender's bundled Python.
+  subprocess.run([os.environ.get('PREVIEW_VERIFY_PYTHON','python3'),'-c',
+   'from PIL import Image; import sys; a,b=(Image.open(p).convert("RGBA") for p in sys.argv[1:]); sys.exit(0 if (a.size,a.tobytes()) == (b.size,b.tobytes()) else 1)',
+   str(p),str(R/'previews/front.webp')],check=True)
+ else:
+  # Historical source archive has the former PNG fixture.
+  assert clean(p.read_bytes())==(R/'previews/front.png').read_bytes()
 (Q/'scene-validation.json').write_text(json.dumps(dict(vertices=len(d['vertices']),triangles=len(d['faces']),original_vertices_faces_and_assignments_exact=True,palette_srgb_exact=True,blender_material_names_match_legacy_63byte_truncation=True,full_names_retained_in_palette_and_3MF=True,single_material_edit_save_reopen=True,single_vertex_edit_save_reopen=True,reopened_render_matches_preview=True,one_architectural_mesh=True,no_extra_display_meshes=True,no_external_assets=True,scene_sha256=hashlib.sha256((R/'scene.blend').read_bytes()).hexdigest(),physical_print_tested=False),indent=2)+'\n')
