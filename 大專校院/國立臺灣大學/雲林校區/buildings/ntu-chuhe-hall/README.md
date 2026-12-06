@@ -5,12 +5,19 @@
 
 | 新版模型預覽 | 新版模型預覽 | 新版模型預覽 |
 | :---: | :---: | :---: |
-| ![正面](appearance/previews/front.png) | ![背面](appearance/previews/rear.png) | ![正立面](appearance/previews/elevation.png) |
-| ![頂視](appearance/previews/top.png) |  |  |
+| [![正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面 | [![草坪側（來源支持木屏，混合牆中性）](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>草坪側（來源支持木屏，混合牆中性） | [![正立面](appearance/display/elevation-640.webp)](appearance/previews/elevation.webp)<br>正立面 |
+| [![頂視](appearance/display/top-640.webp)](appearance/previews/top.webp)<br>頂視 |  |  |
 
 [返回校區圖鑑](../../README.md) · [返回臺大總圖鑑](../../../README.md)
 
-## 實際 STL 正面與背面
+## 5 材質外觀版（2026-10-21）
+
+
+[來源界線與四視角](appearance/README.md) · [表面色 3MF](appearance/ntuchuhe-appearance.3mf) · [可編輯場景](appearance/scene.blend)
+
+依 2019／2022／2023 官方照片，僅原斜翼木屏、入口與凸窗木框、奶白簷框及獨立凸窗背；主牆木灰混面、入口格柵玻璃混面、後百葉與未知屋坡均中性，不假造綠布棚。 原 STL 與歷史 QA 不變；這是外觀改善，不是新增幾何。原單色視角留作歷史校驗，不顯示在現行圖表。
+
+## 模型與列印檔案
 
 
 [下載 STL](model.stl) · [Blender 場景](scene.blend) · [參數化來源](build_model.py) · [驗證結果](validation.json)
@@ -54,4 +61,3 @@
 - 鋤禾館位於雲林分部，不屬臺北校區建物索引；身份由上列官方分部與中心資料核對。
 
 照片版權屬原權利人；沒有轉授原建築設計或照片權利。不同拍攝日期不等於已核實目前全部外觀。
-

@@ -1,0 +1,201 @@
+{
+  "renderer": "Blender Cycles 4.3.2",
+  "archive_commit": "343d9269597692b3b3a7c4d9a630777997d2b25d",
+  "model_sha256": {
+    "model.stl": "165ec5f0e9b000315bd776758cf3f013cb0b2c4e98b6f3743fa18079fdc53894",
+    "model.3mf": "b0173d2b00692cf50ac5973e6374b0298c79c562b627d2e43a19f04ce2919b1b",
+    "scene.blend": "bda2a1fa88f5352f661794ba83e7c7ee253679164cd8cfe1ae65b5ded952d69f",
+    "mesh-data.npz": "66bc85ebaee8e9bcfa5c417769a7b2f18f8b38b2071652a272aa1ea116b53a04",
+    "render-manifest.json": "4f9da456168ab27044c78dbf4029c48cf32c24d450ade0f46418ab1c3a23d212",
+    "independent-review.json": "47b5fcd23af2bfceb6afcc4d01005e5345aa8bf775570a962ec8bb8f4ef13a22",
+    "QA.json": "454ce7134a1edbcfa13d1793b7f2099d82ddcf4c6cff928bb911f115b68d41fe"
+  },
+  "views": {
+    "front": {
+      "source_path": "previews/front.png",
+      "source_bytes": 1364212,
+      "source_sha256": "d9bdde657635cfaf96f253335e11d6058a24b50f8d31dd9e6422db60f39c4bf3",
+      "source_rgba_sha256": "8cdaa12e62d0086d52534f956c376706c867ace45ee2ff2c5d61b4a300530045",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/343d9269597692b3b3a7c4d9a630777997d2b25d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-luming-main-historical/previews/front.png",
+      "files": {
+        "previews/front.webp": {
+          "bytes": 489844,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "12d7e30c392bf5175a46ece61b47799e87fe42e74036922db4fb1c81a3587b3d",
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "bytes": 20910,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "f0f3cabf8e96f9c248860f0f50c303db8aae11f1e49cf101938d55402ec29284",
+          "lossless": false
+        }
+      }
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_bytes": 1256479,
+      "source_sha256": "fcf00f0c4c37c15bd4ef4c43d6d6828f20d05de9a0c2e3c16c0a84efd575e12b",
+      "source_rgba_sha256": "acfdd967727fb0946f977552ccd46771a9e1905a43f348177b41ebcdce0ade30",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/343d9269597692b3b3a7c4d9a630777997d2b25d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-luming-main-historical/previews/rear.png",
+      "files": {
+        "previews/rear.webp": {
+          "bytes": 404824,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "79723fcd21e10fdec74468d37c049dfeca6a2d49d0de1e6f99bc558d25f44654",
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "bytes": 7406,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "eb769d9426cbf026bc8dea8368002169837dbd4175aeb3169d272ab9b27ca783",
+          "lossless": false
+        }
+      }
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_bytes": 1307797,
+      "source_sha256": "2ded4afad21badc0b7102c0b72000bbe2da398d38f513c2f04fede6a0c864c75",
+      "source_rgba_sha256": "e6c0e3b7ff8f9fdfc227730e6faa24029f63b237c60f387b50cfaab69975029a",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/343d9269597692b3b3a7c4d9a630777997d2b25d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-luming-main-historical/previews/top.png",
+      "files": {
+        "previews/top.webp": {
+          "bytes": 388288,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "cee2d550d5aacfc5b2da4c0ca359d0806d84d260bad216164194f8c8a0146e29",
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "bytes": 4630,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "193bdb60bca8caaf4df6e9523a5354235232e08b7fc26db19c4f21abee0f19c9",
+          "lossless": false
+        }
+      }
+    },
+    "front_elevation": {
+      "source_path": "previews/front_elevation.png",
+      "source_bytes": 1227709,
+      "source_sha256": "d7da7df454db1ddc02da4dde1301f4ddf45b280eb47c825e6d5279bbf5ded531",
+      "source_rgba_sha256": "4c4f8a76254af3053171e66ba23cbb9f7b7d33e889f78b1b0d6c5b5d6f1bbd73",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/343d9269597692b3b3a7c4d9a630777997d2b25d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-luming-main-historical/previews/front_elevation.png",
+      "files": {
+        "previews/front_elevation.webp": {
+          "bytes": 320888,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "f44e7a882441b28e854e54867e2be0edce8c8929b4b37632da5782ff5570966f",
+          "lossless": true
+        },
+        "display/front_elevation-640.webp": {
+          "bytes": 13178,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "c935e1f97e9c9d0d9e66a72899d1aac182f0a84dbfa53b388d3f684d3497cc63",
+          "lossless": false
+        }
+      }
+    },
+    "left_end": {
+      "source_path": "previews/left_end.png",
+      "source_bytes": 1242770,
+      "source_sha256": "d9be058bea240c6688cdf1cc59d8b85bca9c5270e7ff45a23d10b0378d389784",
+      "source_rgba_sha256": "b7358422023512e05a29efb80aa009d08922a67486cf2d3310fd92decff444bb",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/343d9269597692b3b3a7c4d9a630777997d2b25d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-luming-main-historical/previews/left_end.png",
+      "files": {
+        "previews/left_end.webp": {
+          "bytes": 362612,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "c1f07bd1fc367c5cd220e155bb3e6c7975ac1e2f405f51fac545774b1d472a15",
+          "lossless": true
+        },
+        "display/left_end-640.webp": {
+          "bytes": 14306,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "57561a35f9c9ecadc1eb409e2593e15d06291248936b721e89f978a93877f54b",
+          "lossless": false
+        }
+      }
+    },
+    "entry_detail": {
+      "source_path": "previews/entry_detail.png",
+      "source_bytes": 1666335,
+      "source_sha256": "9ce5fc9ed2706a54b065915a2f3271b1dcbe15bfb1fca2242d440ca5b81d99c0",
+      "source_rgba_sha256": "29aa5da8c6bd711b3b715ff45e5b7eaa3e5f8b2daf51f7300e85a11ef19d49a1",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/343d9269597692b3b3a7c4d9a630777997d2b25d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-luming-main-historical/previews/entry_detail.png",
+      "files": {
+        "previews/entry_detail.webp": {
+          "bytes": 871170,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "54d6ca11dc87a1c92e9024b83673547953b54bf51ce4c8b3eaebfca53145c5e5",
+          "lossless": true
+        },
+        "display/entry_detail-640.webp": {
+          "bytes": 32998,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "26e50288f64b6c3c7bd44030cf235c8656e277162e06822f2a72936589565e33",
+          "lossless": false
+        }
+      }
+    }
+  }
+}

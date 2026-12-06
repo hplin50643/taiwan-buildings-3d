@@ -6,4 +6,4 @@
 
 | 建築一 | 建築二 | 建築三 |
 |---|---|---|
-| [![鋤禾館（雲林分部農業育成推廣中心）](buildings/ntu-chuhe-hall/appearance/previews/front.png)](buildings/ntu-chuhe-hall/README.md)<br>[鋤禾館（雲林分部農業育成推廣中心）](buildings/ntu-chuhe-hall/README.md) |  |  |
+| [<img src="buildings/ntu-chuhe-hall/appearance/display/front-640.webp" alt="鋤禾館（雲林分部農業育成推廣中心）" width="220">](buildings/ntu-chuhe-hall/README.md)<br>[鋤禾館（雲林分部農業育成推廣中心）](buildings/ntu-chuhe-hall/README.md) |  |  |

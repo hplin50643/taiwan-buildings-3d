@@ -4,11 +4,10 @@
 
 以下為本模型實際網格的六視圖渲染，不是來源照片；歷史範圍與近似限制請見下文。
 
-| 前側 | 正立面 | 側面 |
-| --- | --- | --- |
-| ![前側](previews/front.png) | ![正立面](previews/front_elevation.png) | ![側面](previews/left_end.png) |
-| 背側 | 俯視 | 入口細節 |
-| ![背側](previews/rear.png) | ![俯視](previews/top.png) | ![入口細節](previews/entry_detail.png) |
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![前側](display/front-640.webp)](previews/front.webp)<br>前側 | [![正立面](display/front_elevation-640.webp)](previews/front_elevation.webp)<br>正立面 | [![側面](display/left_end-640.webp)](previews/left_end.webp)<br>側面 |
+| [![背側](display/rear-640.webp)](previews/rear.webp)<br>背側 | [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 | [![入口細節](display/entry_detail-640.webp)](previews/entry_detail.webp)<br>入口細節 |
 
 原創程序化多色展示模型，**不是全館群完整重建、不是 2026 現況、不是實測模型**。
 來源是臺大 2001 校園規劃報告第 60 頁的規劃足跡關係，與不同年代的實際外觀照片。可辨認的主館長方量體、淺雙坡屋頂與寬挑簷、三組折面壁飾、紅柱門廊、側露台及外梯均以照片為準；沒有把規劃案室內改造、曲線動線或新增附屬當作已落成。
@@ -19,7 +18,7 @@
 - scene.blend：一個可見聯集網格；隱藏集合保留每項原創構件，可編輯；勿將所有重疊構件一起列印。
 - previews/：6 張以實際網格生成的 Blender 渲染，非來源照片。
 - build_model.py / render_model.py / validate_model.py / verify_scene.py：可離線重建；依賴與完整命令見 REBUILD.md。
-- QA.json / BLEND-QA.json / independent-review.json：格式、幾何及獨立來源視覺審核各自列項。
+- QA.json / BLEND-QA.json：格式、幾何核對；[歷史來源視覺審核](https://github.com/hplin50643/taiwan-buildings-3d/blob/343d9269597692b3b3a7c4d9a630777997d2b25d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-luming-main-historical/independent-review.json)附當時的圖片紀錄。
 - **外觀展示近似：非實測、非2026現況或試印合格宣告。**
 
 ## 必讀限制
@@ -31,6 +30,10 @@
 6. **未實體試印**。網格閉合不等於可免支撐列印；簷口、門廊與欄杆需要切片檢查、支撐及最小線寬評估。微細錐面/窗框可能低於某些噴嘴能力；縮放、顏色指定、分件與支撐由印製者確認。沒有負責結構安全或施工用途。
 
 詳細來源與證據分級見 SOURCES.md；重建後必須重跑 QA、視覺檢查與雜湊，不沿用舊審核宣稱。
+
+## 展示圖校驗
+
+六張圖由現行網格重繪，RGBA 像素與原圖一致。點縮圖可開啟無失真大圖；[像素校驗與固定歷史來源](display/preview-proof.json)記錄尺寸、原 PNG 檔與雜湊。PNG 只在暫存重建時生成。
 
 ## 模型下載
 

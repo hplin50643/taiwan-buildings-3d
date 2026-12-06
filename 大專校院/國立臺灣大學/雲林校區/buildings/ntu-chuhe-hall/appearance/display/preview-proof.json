@@ -1,0 +1,141 @@
+{
+  "renderer": "Blender Cycles 4.3.2",
+  "archive_commit": "343d9269597692b3b3a7c4d9a630777997d2b25d",
+  "model_sha256": {
+    "../model.stl": "896d817270e39a1e9037c4eb8fe46392c6d3be517d97d8c6a0dc4c3e0e24b2f0",
+    "../model.obj": "4b48ed912e1326c3082da3d819cdf84499cca6112685b60c89bba1329230c98d",
+    "../scene.blend": "191f6676d5c6c32f60fb7d313f1f54fcc158087d774646718629c5e7a889b164",
+    "ntuchuhe-appearance.3mf": "6865599bf1c49264789d481a270c8b26652c1b11c01a83d6f6bbac0e70fa9110",
+    "scene.blend": "518ab5f354fc3d97d917edc79de1da3e25acfd618e1a940281145338d21565c5",
+    "face-materials.json": "2f1a926da1fc41590ac23f394fd68de528480154639d2a8e7a70c4493f4a31a8",
+    "palette.json": "06eec0018cc428bfc442c33122f2a4f0c3786a528f5576e800ff3a2b0953d7bb",
+    "qa/render-manifest.json": "d962c8cbc4e6bfebf2b6a14fb911e475bc54d5f07a97f78215dbab8babb919e7",
+    "rebuild-source.zip": "87d9d45a5fce33adb981cb5f57173de5652140d989f834a09b68da7a6a999eac"
+  },
+  "views": {
+    "front": {
+      "source_path": "previews/front.png",
+      "source_bytes": 1561883,
+      "source_sha256": "07e2f81bdaf9be818778c1016bd4e6afb28ce6bdee0e8db4bbe95a83a7e833ea",
+      "source_rgba_sha256": "f0054f02b68e9a8d297c166b2eac5ee2dba48b25d276b67a530bf61e0f6b68de",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/343d9269597692b3b3a7c4d9a630777997d2b25d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E9%9B%B2%E6%9E%97%E6%A0%A1%E5%8D%80/buildings/ntu-chuhe-hall/appearance/previews/front.png",
+      "files": {
+        "previews/front.webp": {
+          "bytes": 272196,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "3dfc44bdb78f15aa57815ffd30a74f9943b257983748f89c599bd41d3aa200da",
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "bytes": 6820,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "c65b2b13588333dec08958d6d3af7737923aea7e540706c236b9da18d4df94a5",
+          "lossless": false
+        }
+      }
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_bytes": 1580250,
+      "source_sha256": "bd7d88b763dbcc27b2f7955a0147474c22e1391b2c97277dd98f2e9886315614",
+      "source_rgba_sha256": "99fd66313b277e76b138bcb61db4a83a0f3357b02b44b2489e636ac36deb3f29",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/343d9269597692b3b3a7c4d9a630777997d2b25d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E9%9B%B2%E6%9E%97%E6%A0%A1%E5%8D%80/buildings/ntu-chuhe-hall/appearance/previews/rear.png",
+      "files": {
+        "previews/rear.webp": {
+          "bytes": 286156,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "33ee0af074ec4a4935a8ca12f9f9e0f8090d933f6556ef9aa823b8b08c14e6cd",
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "bytes": 7984,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "1ce43f4a535c1d74527e953d378e4f10480f6cc5bcf989097337ecaeb49a7925",
+          "lossless": false
+        }
+      }
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_bytes": 1614479,
+      "source_sha256": "80048cb5d6d3ae702f716dd96819baa28ff7b5118eb49aba6b60d5e418916edb",
+      "source_rgba_sha256": "e4cfa706309167f54716f5f64694ab3deed6445e84850658f2c88ff2cebd695a",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/343d9269597692b3b3a7c4d9a630777997d2b25d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E9%9B%B2%E6%9E%97%E6%A0%A1%E5%8D%80/buildings/ntu-chuhe-hall/appearance/previews/top.png",
+      "files": {
+        "previews/top.webp": {
+          "bytes": 438872,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "446b5ae59d2678b6eba250a42b4e93e4df05d02a1e1d9f4bfc697f5b30fe7d2f",
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "bytes": 4422,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "66da9dc10bcde5a0782ef12cf6b8df03cbd6d9b9a2901b1d16109d4d24dbd122",
+          "lossless": false
+        }
+      }
+    },
+    "elevation": {
+      "source_path": "previews/elevation.png",
+      "source_bytes": 1522602,
+      "source_sha256": "8a1b0acdf59a1637bbc8442425cabf564c5c4b48d8e866cb7c7e8840f07aefd9",
+      "source_rgba_sha256": "69baab76154ab364440161c0278d61004c848e319d4933dd5c2af28ba8f0bef8",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/343d9269597692b3b3a7c4d9a630777997d2b25d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E9%9B%B2%E6%9E%97%E6%A0%A1%E5%8D%80/buildings/ntu-chuhe-hall/appearance/previews/elevation.png",
+      "files": {
+        "previews/elevation.webp": {
+          "bytes": 232780,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "baadfeb5b18b09ff0ffe8de6152d583aaa85428532e04d00f32591bc11fcf60d",
+          "lossless": true
+        },
+        "display/elevation-640.webp": {
+          "bytes": 4316,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "681b7e378e10b6cc1da237de21a7446d364c022ea865a842888c8c216279048a",
+          "lossless": false
+        }
+      }
+    }
+  }
+}
