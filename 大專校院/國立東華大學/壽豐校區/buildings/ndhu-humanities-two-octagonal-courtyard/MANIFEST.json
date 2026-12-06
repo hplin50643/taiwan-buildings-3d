@@ -1,5 +1,6 @@
 {
-  "scope": "2026-11-18 verified model, release packaging only; prior QA not rerun. Historical remote checksums untouched and not a current hash list.",
+  "scope": "Current verified WebP and 2026-11-18 color model; geometry and materials unchanged.",
+  "archive_commit": "a0e89eb9fe148ad8965081267282f7a66dba45a7",
   "files": [
     {
       "file": "QA-summary.json",
@@ -8,8 +9,8 @@
     },
     {
       "file": "README.md",
-      "bytes": 9063,
-      "sha256": "9bc0aa655a0e506526e94b14e0966de8cb87f3b0ad4bfceaf981f8f59f038af8"
+      "bytes": 10679,
+      "sha256": "4abde2129336a8e16a57639c51b9700931ccb88af11e671c42078bb4a5b528d7"
     },
     {
       "file": "baseline-inputs.json",
@@ -32,6 +33,31 @@
       "sha256": "1470d5cb8a1a79564e930172d405d6edfc773c51ed1f2d774ee4012510e32dff"
     },
     {
+      "file": "display/courtyard-640.webp",
+      "bytes": 44516,
+      "sha256": "cd371f2c53a943ef61ec66b1075aa47e7dbcff51e8120038a3b684b77830b3ea"
+    },
+    {
+      "file": "display/front-640.webp",
+      "bytes": 29234,
+      "sha256": "907f1f859e8e0419a5291b62eaa9f2288a2024e4d6a3ae3d420a6597fcaf97a7"
+    },
+    {
+      "file": "display/preview-proof.json",
+      "bytes": 7027,
+      "sha256": "3e685aceed8d96fd14d36b726fb9c71b973b5fd0a99fd987d47382f124a6f1bb"
+    },
+    {
+      "file": "display/rear-640.webp",
+      "bytes": 25910,
+      "sha256": "87cd9f3a18a00c2a1ea8ddaa01e274e13197f00765c4a17de7ff2342ef28198a"
+    },
+    {
+      "file": "display/top-640.webp",
+      "bytes": 7512,
+      "sha256": "c13fb90cd8de42de2b39df0d1c81dabf019d910c53540740c3f141986a87b0c5"
+    },
+    {
       "file": "facade-observations.json",
       "bytes": 2980,
       "sha256": "ab51b76be8de675b950a89c5f96110bf3db67f78fcc7efab283ae6a5e77f8015"
@@ -47,29 +73,24 @@
       "sha256": "1c7ce3f56c3ccbcd7fd7b49e15ce081ece18e6743336db81e19c0fd62d3f0c48"
     },
     {
-      "file": "previews/courtyard.png",
-      "bytes": 820653,
-      "sha256": "3ad183d50c235c2023d51df035fb000167a31e39146e45cfcd877f14738c37e2"
+      "file": "previews/courtyard.webp",
+      "bytes": 352772,
+      "sha256": "91d8b3fd3865e7edbc4d5bd9d2b58a287660600245f7e866de0cb03f8a201c45"
     },
     {
-      "file": "previews/front-rear.png",
-      "bytes": 916785,
-      "sha256": "f6c3aae4572f5c1e363d4becb0bdf9c271f733760fc5c8761c2d82a2114771d2"
+      "file": "previews/front.webp",
+      "bytes": 254990,
+      "sha256": "d3645538f0a1f0c5accd35123fce0e07ca5ecb60200e85c43007c44abea7bafc"
     },
     {
-      "file": "previews/front.png",
-      "bytes": 624758,
-      "sha256": "0d4b35e65210f5031e308cb8cec5295d031059fa10a7a011ef2c3567c5591a9b"
+      "file": "previews/rear.webp",
+      "bytes": 224164,
+      "sha256": "594b476f760bfba7de3057d40f265c709dd2b07613f9025cfd44aa1508f84537"
     },
     {
-      "file": "previews/rear.png",
-      "bytes": 610386,
-      "sha256": "4bb2fc5698a973b05b6b2059d595c52fda6331efb7ef75141951ee3468000f2f"
-    },
-    {
-      "file": "previews/top.png",
-      "bytes": 498589,
-      "sha256": "5d481543442d1c040eeaf9041b604bd0148b68401640481385ff1249a5f31907"
+      "file": "previews/top.webp",
+      "bytes": 137794,
+      "sha256": "e23fe0a2e33d9f7bbad41f0c2e1d60dfd53c63a3dc24bb3148c00937e3b0e700"
     },
     {
       "file": "rebuild_crown_cheeks.py",
@@ -120,6 +141,16 @@
       "file": "surface-palette.json",
       "bytes": 1858,
       "sha256": "61ecd5c68ef6b5056b2ee00b86a77ed827e13e3f8bb0d5853d0c3fbc4dcc39cd"
+    },
+    {
+      "file": "verify_display.py",
+      "bytes": 1408,
+      "sha256": "925e7d961bd4c25a57b0136ff9e840800fa78c04ddca174fc29baafcd576c42f"
+    },
+    {
+      "file": "verify_package.py",
+      "bytes": 1510,
+      "sha256": "3355bfa9827bf92f831cedfcc3d5c181ecea39b4e7be22699def463c626baa9c"
     }
   ]
 }
