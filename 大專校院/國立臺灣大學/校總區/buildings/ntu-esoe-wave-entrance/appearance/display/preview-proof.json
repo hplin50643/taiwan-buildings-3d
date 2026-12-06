@@ -1,0 +1,141 @@
+{
+  "renderer": "Blender Cycles 4.3.2",
+  "archive_commit": "8a76d558082e215993e9440601cf387bfb625a97",
+  "model_sha256": {
+    "../model.stl": "eca2a97497c30c0ace8acd6384142b8937507caf058445039234cb8da448356f",
+    "../model.obj": "eb80ae62a4616490c739754c317c55184aeacf53a8068627b1bf3092df0bcddb",
+    "../scene.blend": "2469f8bc7702e05373bca8c31cd334afbf58a396c46068ee5d557ee3967602e7",
+    "ntuesoe-appearance.3mf": "81f9d5d1e41bed7e4798cb7d9d001b7d6e2a0681250da9aacb9a05c4b2308fd3",
+    "scene.blend": "667bd7d98d246cb91b7af944dd35d8855f0a6e6b11bbb5bc95d9d380ff9e47ef",
+    "face-materials.json": "b815d72b3d93f9421c76b4c7bf065dfe8d35fe8774ff9326ac805c7077a6f892",
+    "palette.json": "eadfcc5c6b02a7def33797d96fd001102dd83cec72b5a8d01f3de08a5585fb1d",
+    "qa/render-manifest.json": "e52a355d0b3faf6a27539a0bb19c19da393957a553efbd7b61a225e374a463c4",
+    "rebuild-source.zip": "cd6b68d7fdbbbe065f96037467422b1f03fdc607485ddcb500e146cf99426c48"
+  },
+  "views": {
+    "front": {
+      "source_path": "previews/front.png",
+      "source_bytes": 1636721,
+      "source_sha256": "98bad4178136471e2ba4672ce2bb7fbb76c92dc3f89a43b75db860ad3740d00c",
+      "source_rgba_sha256": "02d82fa58f13f0ed15a008e9125d6669c1bb3370ab8bbb7171e86d58454d1e49",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/8a76d558082e215993e9440601cf387bfb625a97/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-esoe-wave-entrance/appearance/previews/front.png",
+      "files": {
+        "previews/front.webp": {
+          "bytes": 380612,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "6444d46894b2eb0141bb39471cef7138aa18408979fb0492dd7c5b6c3d4ff371",
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "bytes": 11778,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "a6578b624bfea6a7908c88dc86c9f7710f541129fc41899bb2ede12b879c4727",
+          "lossless": false
+        }
+      }
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_bytes": 1567676,
+      "source_sha256": "e3de0a8ce98a3db86390442ee32b4ad098f56e4cdf834a3fae22c54d2ba95a90",
+      "source_rgba_sha256": "2c89cb268ad94ee6e1af4ae7f152fbaf1bd1f19ee549e31d863ea3f4ce5dff59",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/8a76d558082e215993e9440601cf387bfb625a97/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-esoe-wave-entrance/appearance/previews/rear.png",
+      "files": {
+        "previews/rear.webp": {
+          "bytes": 302524,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "db056f2a7c2f335122778776aa2163728075ad09b3095c9efa3571e1fd09aeaf",
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "bytes": 6146,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "f39aeee26f678b72ab05da05eb2229d4cf19e45702a4d31848734e9f65750581",
+          "lossless": false
+        }
+      }
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_bytes": 1591059,
+      "source_sha256": "e45c14c8fc7e283cd3deb1eea82d8e5663587ec6cb1f473190cc7a45666d6aa2",
+      "source_rgba_sha256": "8e231bf5bc1f1ea49fd54ad0ec4fe6075eea2fd3ce8df192f802201ba2b28e30",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/8a76d558082e215993e9440601cf387bfb625a97/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-esoe-wave-entrance/appearance/previews/top.png",
+      "files": {
+        "previews/top.webp": {
+          "bytes": 426728,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "a8e978ed363fb420705960d709a40822a8d5752a7b34b93d3e7442eea97f4a32",
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "bytes": 4116,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "5bbf5c85c76b2c5fde8ba6c02cf07ad7c189aaf1f4484654b53b896b7da75470",
+          "lossless": false
+        }
+      }
+    },
+    "elevation": {
+      "source_path": "previews/elevation.png",
+      "source_bytes": 1592160,
+      "source_sha256": "4c3d6a90dfca2c579bcd97d76276a19bb2af7c885188fb4a1230b2e6044085da",
+      "source_rgba_sha256": "861aef63e8d73f85f56575d1d5934606d9b048b3aabf4dc8a11271645253097b",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/8a76d558082e215993e9440601cf387bfb625a97/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-esoe-wave-entrance/appearance/previews/elevation.png",
+      "files": {
+        "previews/elevation.webp": {
+          "bytes": 347170,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "89488479f0bae40376c9625b05c7f6ed6ae79d24aa08737e18a590fd08b42372",
+          "lossless": true
+        },
+        "display/elevation-640.webp": {
+          "bytes": 11446,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "f7e35c292417fd3bfc20ba7005ee2c8f37c8470cf818ee4dcbf8909ac016d18b",
+          "lossless": false
+        }
+      }
+    }
+  }
+}

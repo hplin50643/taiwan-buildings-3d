@@ -5,12 +5,19 @@
 
 | 新版模型預覽 | 新版模型預覽 | 新版模型預覽 |
 | :---: | :---: | :---: |
-| ![正面](appearance/previews/front.png) | ![背面](appearance/previews/rear.png) | ![正立面](appearance/previews/elevation.png) |
-| ![頂視](appearance/previews/top.png) |  |  |
+| [![正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面 | [![背面（未確認區域維持中性）](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面（未確認區域維持中性） | [![正立面](appearance/display/elevation-640.webp)](appearance/previews/elevation.webp)<br>正立面 |
+| [![頂視](appearance/display/top-640.webp)](appearance/previews/top.webp)<br>頂視 |  |  |
 
 [返回校區圖鑑](../../README.md) · [返回臺大總圖鑑](../../../README.md)
 
-## 實際 STL 正面與背面
+## 6 材質外觀版（2026-10-21）
+
+
+[來源界線與四視角](appearance/README.md) · [表面色 3MF](appearance/ntuesoe-appearance.3mf) · [可編輯場景](appearance/scene.blend)
+
+依官方來源為奶油寬實牆板、灰波端與柱、銀窗框及離散窗賦色；未知曲面屋頂、右端和後面中性，通風孔不當玻璃。 原 STL 與歷史 QA 不變；這是外觀改善，不是新增幾何。原單色視角保留作歷史校驗，不顯示在現行圖表。
+
+## 模型與列印檔案
 
 
 [下載 STL](model.stl) · [Blender 場景](scene.blend) · [參數化來源](build_model.py) · [驗證結果](validation.json)
@@ -61,4 +68,3 @@
 - python check_valid_sections.py：278 個 0.2 mm 間距截面，每個輪廓及其組合多邊形均須 closed/valid，不使用 polygon repair；結果 valid-sections.json。
 - python thin_canonical_v2.py：56 個 1 mm 間距截面作 0.8 mm 參考寬度形態學 opening，最大面積損失 0.0396%，沒有超過 1% 指標層。這是新增輔助幾何篩檢，並非全面壁厚測量、工具路徑或試印。
 - 舊版僅保留追溯，不作本版列印附件。支撐與切片器檢視仍不可省略。
-
