@@ -1,0 +1,140 @@
+{
+  "renderer": "Blender Cycles 4.3.2",
+  "archive_commit": "30b0cde2e8187b5afcc0b66cf44edd9b68761e00",
+  "model_sha256": {
+    "wenhui-appearance.3mf": "7df20cc82d50c554c77c2e1fc327d8f412279465797afb797454da9562c40f71",
+    "scene.blend": "d1ed4df9e10a2ba91cf5e5f080f01da7be5d1b880332e340e88135282c40ed8b",
+    "face-materials.json": "a4f935b1b4efc7b62b44b0579713607ae89dda35363e4a822aec52afe6ef2e55",
+    "palette.json": "174623c82b04cbd4872aefb84cd41e8351c2fe96dea89138a6437b9dafbc5cc1",
+    "../model.stl": "b9d4bd923b530d2ce1cca72748c607223e1b905a017f1ef39d987b166a1202cb",
+    "qa/continuous-wall-render-manifest.json": "5f04944aab9a88ba4c401f830c525a8754df804b0328fefed29af9c655369635",
+    "qa/continuous-wall-scene.json": "721bcab5519114ad4ead5461ffef757aeb1cb193896627600a81f90ecdf0ef88",
+    "qa/continuous-wall-verification.json": "51022f547839c2b05a87c33680823c3759337b9b6a2f20794d4a2a74f8f8f7d8"
+  },
+  "views": {
+    "front": {
+      "source_path": "previews/front.png",
+      "source_bytes": 1666345,
+      "source_sha256": "9e5e6c0b36de9168c01d162a8f410463c2f77b5537baf733ba76717b4ca2497b",
+      "source_rgba_sha256": "53148e4780dd23b885e398be58389d28fdfb2fb0db4553123756c61ad487715d",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/30b0cde2e8187b5afcc0b66cf44edd9b68761e00/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E5%92%8C%E5%B9%B3%E6%A0%A1%E5%8D%80I/buildings/ntnu-wenhui-gable-corridor-segment/appearance/previews/front.png",
+      "files": {
+        "previews/front.webp": {
+          "bytes": 437618,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "b6899b25d475dc0f7fb8c0bb17b6b11530d8060c531b6f0fa939d3fadc83cd40",
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "bytes": 12260,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "79aeccf571902f9d7f73896fa5b1b95ed96afab3f15e83600d1cb346529c8038",
+          "lossless": false
+        }
+      }
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_bytes": 1597218,
+      "source_sha256": "ebe1eae0e9a635c10bb3c194694690dbb0d8a0a3f193658bcadc3d0e3128d30a",
+      "source_rgba_sha256": "bcf1ed83d483b440322fccf7b803e9c4ba26ea8308b2d5332e98dd502e209e7a",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/30b0cde2e8187b5afcc0b66cf44edd9b68761e00/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E5%92%8C%E5%B9%B3%E6%A0%A1%E5%8D%80I/buildings/ntnu-wenhui-gable-corridor-segment/appearance/previews/rear.png",
+      "files": {
+        "previews/rear.webp": {
+          "bytes": 336750,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "d6ceb44aeb14da6d3cb438bffbd0904172e5a5749eaf253c8e2532c2aa81739c",
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "bytes": 7194,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "72bbd8bb6d7544b25cc09a0c8d54d9da387b12820a404094b9810806337a4e61",
+          "lossless": false
+        }
+      }
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_bytes": 1650076,
+      "source_sha256": "402b13f63c40e4b58b9bf79133020beb647fd8f32bff73e17de4ba19225268f1",
+      "source_rgba_sha256": "b4f1997db623652c5160f6010d094b003570dfa5a9af1e2b91a647f089748ab0",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/30b0cde2e8187b5afcc0b66cf44edd9b68761e00/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E5%92%8C%E5%B9%B3%E6%A0%A1%E5%8D%80I/buildings/ntnu-wenhui-gable-corridor-segment/appearance/previews/top.png",
+      "files": {
+        "previews/top.webp": {
+          "bytes": 453156,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "e30e7675207810ac7342fcf513b3eaaeaea6cc57c1e2e947b9d475ca7ffc6a6f",
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "bytes": 2982,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "914c31a74d151a78a2165e4d8f92cf88f2793d64ca2c41cc8a8fddbbf09eaa72",
+          "lossless": false
+        }
+      }
+    },
+    "elevation": {
+      "source_path": "previews/elevation.png",
+      "source_bytes": 1584293,
+      "source_sha256": "9201416f6a01676c2478725d73fbcb8206e969e3e74c80f6f4f55d1926b5c74b",
+      "source_rgba_sha256": "068629e06a5f28387a8fec921d27a51a2648b1d6bb6d337836610bb1a940915b",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/30b0cde2e8187b5afcc0b66cf44edd9b68761e00/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E5%92%8C%E5%B9%B3%E6%A0%A1%E5%8D%80I/buildings/ntnu-wenhui-gable-corridor-segment/appearance/previews/elevation.png",
+      "files": {
+        "previews/elevation.webp": {
+          "bytes": 365118,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "29963af53babd54298af85bfd703e4a8c8c579a69a6e2f3f7e12cc8a88202253",
+          "lossless": true
+        },
+        "display/elevation-640.webp": {
+          "bytes": 9698,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "96f811fde119530540f04cfb0585e5fb6772360973c64088618664ff611f5456",
+          "lossless": false
+        }
+      }
+    }
+  }
+}

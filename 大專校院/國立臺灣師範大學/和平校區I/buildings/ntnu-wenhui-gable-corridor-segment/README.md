@@ -8,27 +8,22 @@
 
 重建目前版：`python appearance/source/build_continuous_wall.py`，`blender -b -t 2 -P appearance/source/render_continuous_wall.py`。下方舊版配色範圍／QA為歷史記錄，不代表此次重跑全部歷史流程。
 
-
 ## 模型預覽
-
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面原幾何配色<br>![正面](appearance/previews/front.png) | 背面保持中性<br>![背面](appearance/previews/rear.png) |  |
+| [![正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面 | [![背面截面維持中性](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面截面維持中性 |  |
+
+現行 WebP 大圖與本版模型重新渲染的 RGBA 像素及尺寸一致；可點縮圖放大。[校驗資料](appearance/display/preview-proof.json)包含原 PNG 與固定歷史檔案。
 
 國立臺灣師範大學 · 和平校區I · 校圖 H105  
 這是依公開外觀照片自建的局部近似模型，**不是完整單棟、測繪模型或2026現況複製品**。未使用第三方3D mesh。
 
-## 最新六材質外觀版（2026-10-20）
-
+## 六材質外觀與來源範圍
 
 [來源界線與四視角](appearance/README.md) · [表面色 3MF](appearance/wenhui-appearance.3mf) · [可編輯場景](appearance/scene.blend)
 
-只對2011／2023官方照片可登錄山牆與最前廊柱配色；屋頂大面、背面及深廊中性。原STL與歷史QA不變，不是新增幾何。原單色正面（歷史檔案留存，不作本頁預覽）／原單色背面（歷史檔案留存，不作本頁預覽）
-
-
-俯視（歷史檔案留存，不作本頁預覽） · 正立面（歷史檔案留存，不作本頁預覽）
-
+只對2011／2023官方照片可登錄山牆與最前廊柱配色；屋頂大面、背面及深廊中性。原STL與歷史QA不變，不是新增幾何。
 
 ## 下載與重建
 
