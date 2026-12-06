@@ -64,3 +64,7 @@
 獨立研究者逐張檢視五張正式mesh圖與來源，**PASS_SOURCE_BOUND_VISUAL_APPROXIMATION**；`qa/source-visual-review.json`綁STL及5PNG的bytes與SHA256。此項僅是來源限定的外觀近似審查，不是現場尺寸、2026現況或列印成功認證。後編織表面、木條／板縫數及支腳估值，平滑屋面、內拱天花與斜井內段省略，均已揭露。
 
 `verify_package.py`核對QA引用hash；`SHA256SUMS`列全檔。外部封裝及Library整包回讀另核ZIP完整bytes、每member bytes／CRC／SHA256及xattrs。**第三方原照片、圖紙與裁圖沒有公開。**
+
+## WebP 移轉後的驗證
+
+上方 PNG 的逐位元結果是發布當時的歷史基準。現行四個核心模型檔保持原樣，五張無失真 WebP 的像素、尺寸及原 PNG 的固定歷史路徑見[校驗清單](display/preview-proof.json)。重建 PNG 只在新目錄或暫存在驗證時產生，不列入發佈。

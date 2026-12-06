@@ -4,8 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![同一交付網格的入口及凸窗斜視](previews/front.png)<br>入口／凸窗斜視 | ![盲後牆／盲短端](previews/rear.png)<br>盲後牆／盲短端 | ![入口正立面](previews/elevation.png)<br>入口正立面 |
-| ![俯視](previews/top.png)<br>俯視 | ![凸窗端斜視](previews/left_oblique.png)<br>凸窗端斜視 |  |
+| [![同一交付網格的入口及凸窗斜視](display/front-640.webp)](previews/front.webp)<br>入口／凸窗斜視 | [![盲後牆／盲短端](display/rear-640.webp)](previews/rear.webp)<br>盲後牆／盲短端 | [![入口正立面](display/elevation-640.webp)](previews/elevation.webp)<br>入口正立面 |
+| [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 | [![凸窗端斜視](display/left_oblique-640.webp)](previews/left_oblique.webp)<br>凸窗端斜視 |  |
 
 **42㎡單棟展示木屋的完整外觀近似；臺大校外溪頭實驗林，不是臺北校總區，也不是溪頭全園區。** 依2019報導竣工資料、設計者提供的照片與圖紙，以及實際承包商照片重建。所有尺寸均為比例推估，沒有現場測繪；個別照片日期未知，不宣稱2026現況。
 
@@ -46,14 +46,14 @@
 | `build_model.py`、`render_model.py` | 原始參數建模、實際交付mesh五視圖 |
 | `mesh.json`、`palette.json` | 精確幾何／材質映射 |
 | `qa_model.py`、`check_features.py`、`verify_*.py` | 原始拓樸、全局切層、局部薄件、空區與格式驗證 |
-| `rebuild.py` | 隔離重建核心4檔＋5PNG並比較bytes |
+| `rebuild.py` | 在新目錄重建四個核心檔，比對五張暫存 PNG 與無失真 WebP 的像素 |
 | `QA.md`、`qa/`、`qa-*.json` | 數值證據、獨立來源終審、所有警告 |
 | `SOURCES.md`、`sources.json` | 來源作者、日期、用途與私有原圖hash，不含原圖 |
 | `SHA256SUMS` | 全包檔案SHA256 |
 
 ## 五個真實最終網格視圖
 
-[入口／凸窗斜視](previews/front.png) · [盲後牆／盲短端](previews/rear.png) · [入口正立面](previews/elevation.png) · [俯視](previews/top.png) · [凸窗端斜視](previews/left_oblique.png)
+[入口／凸窗斜視](previews/front.webp) · [盲後牆／盲短端](previews/rear.webp) · [入口正立面](previews/elevation.webp) · [俯視](previews/top.webp) · [凸窗端斜視](previews/left_oblique.webp)
 
 
 全部由同一交付網格渲染，非原照片拼貼、AI概念圖或實印成品照片。
@@ -67,13 +67,12 @@ python build_model.py
 python qa_model.py
 python check_features.py
 python verify_exchange.py
-blender -b -t 8 --python-exit-code 1 --python render_model.py
 blender -b -t 8 --python-exit-code 1 --python verify_scene.py
 blender -b -t 8 --python-exit-code 1 --python verify_render.py
 python rebuild.py --output ../independent-new --threads 8
 python verify_package.py
 ```
 
-`rebuild.py`要求新目錄；同環境CPU Cycles seed0、96 samples、無降噪，核心4檔及5PNG bytes一致。僅去除PNG文字／日期metadata，不改像素。Blend幾何材質另驗，不宣稱跨路徑Blend本體bytes一致；不同軟硬體版本也不保證圖像bytes相同。修改模型後需更新release、重跑QA及來源審查，不沿用舊hash。
+`rebuild.py` 須指定不存在的新輸出目錄。四個核心模型檔逐位元比對；五張暫存 PNG 逐張檢查尺寸與 RGBA 像素。現行展示只發佈 WebP，點縮圖可開原尺寸無失真圖。修改模型後須重新渲染並更新來源審核，[原 PNG 與 WebP 校驗](display/preview-proof.json)保留舊證據。不同軟硬體不保證相同的渲染結果；交付 Blend 幾何材質另驗，不保證跨路徑 Blend 位元相同。
 
 [來源](SOURCES.md) · [QA](QA.md) · [原創產生物授權](LICENSE)。本包不含第三方原始照片、圖紙或裁圖。
