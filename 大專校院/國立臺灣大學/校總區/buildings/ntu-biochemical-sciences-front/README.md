@@ -3,15 +3,19 @@
 ## 模型預覽
 
 
-| 新版模型預覽 | 新版模型預覽 | 新版模型預覽 |
+| 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![正面](appearance/previews/front.png) | ![背面](appearance/previews/rear.png) | ![正立面](appearance/previews/elevation.png) |
-| ![頂視](appearance/previews/top.png) |  |  |
+| [![正面](display/front-640.webp)](appearance/previews/front.webp)<br>正面 | [![背面（未核部分保留中性）](display/rear-640.webp)](appearance/previews/rear.webp)<br>背面（未核部分保留中性） | [![正立面](display/elevation-640.webp)](appearance/previews/elevation.webp)<br>正立面 |
+| [![俯視](display/top-640.webp)](appearance/previews/top.webp)<br>俯視 |  |  |
 
 [返回校區圖鑑](../../README.md) · [返回臺大總圖鑑](../../../README.md)
 
-## 實際 STL 正面與背面
+## 模型下載與外觀限制
 
+
+[表面色 3MF](appearance/ntubiochem-appearance.3mf) · [可編輯彩色 Blender](appearance/scene.blend) · [材質與來源界線](appearance/README.md)
+
+正面紅磁磚與遮陽板、雨棚及已補灰的入口踏面照現行模型；未知側後保持中性，不含後擴建。
 
 [下載 STL](model.stl) · [Blender 場景](scene.blend) · [參數化來源](build_model.py) · [驗證結果](validation.json)
 
@@ -55,3 +59,6 @@
 
 照片版權屬原權利人；沒有轉授原建築設計或照片權利。不同拍攝日期不等於已核實目前全部外觀。
 
+## 展示圖校驗
+
+四張縮圖可點開無失真原尺寸 WebP。[像素與既有版本證據](display/preview-proof.json)。安裝 Pillow 後執行 `python verify_display.py`；如需重新渲染，請在暫存副本產出 PNG，並以 `python verify_display.py --replay 路徑` 比對解碼像素。不改模型或歷史工程校驗，不代表已試印。

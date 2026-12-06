@@ -4,8 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>![正面](previews/front.png) | 背面保持中性<br>![背面](previews/rear.png) | ![正立面](previews/elevation.png) |
-| ![頂視](previews/top.png) |  |  |
+| [![正面](../display/front-640.webp)](previews/front.webp)<br>正面 | [![背面（未核部分保留中性）](../display/rear-640.webp)](previews/rear.webp)<br>背面（未核部分保留中性） | [![正立面](../display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |
+| [![俯視](../display/top-640.webp)](previews/top.webp)<br>俯視 |  |  |
 
 [表面色 3MF](ntubiochem-appearance.3mf) · [可編輯 Blender](scene.blend) · [材質色表](palette.json) · [逐面指派與依據](face-materials.json) · [原 STL](../model.stl)
 
@@ -20,7 +20,7 @@
 - 主屋頂、側牆頂面、未知兩端背側與底座中性。只作原歷史前棟，未見後擴建量體不加入。
 - 原 STL、建模腳本、原場景與歷史 QA 不變，本版不是新增幾何，不宣稱實體列印成功。
 
-[原幾何與歷史來源限制](../README.zh-TW.md)
+[原幾何與歷史來源限制](../README.md)
 
 ## 重建與核驗
 
@@ -49,3 +49,7 @@
 現版共7種材質（含本次新增灰族）；上方舊材質總數及原中性範圍是歷史版描述，本次只以本節明列的有限面域更新。
 模型與原生視角圖沿用完成候選的原bytes；不改幾何、不增加分界、不稱全棟精確配色或實體試印通過。公開預覽只含模型，不含新增圖片文字。原來源年代、工程及列印限制仍適用。先前敘述與審核屬其原版本，本段僅更新上述局部範圍。
 本次只交付模型、必要重建輸入/腳本、預覽與此說明；完整研究與獨立審核紀錄另行保留，不在本批公開。PUBLIC-MODEL-SHA256SUMS只核本次所列公開產品，舊校驗與QA不代表本次新版。
+
+現行展示已換成無失真原圖 WebP 與縮圖。[像素紀錄](../display/preview-proof.json)連回固定提交的 PNG。既有渲染紀錄仍對應當時暫存 PNG；目前只用 WebP 展示。
+
+2026-10-21 的歷史校驗表保留於[固定提交](https://github.com/hplin50643/taiwan-buildings-3d/blob/6cb338a2c91748b1ce6f4eea4ac4a53f28d01b96/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-biochemical-sciences-front/appearance/SHA256SUMS)。2026-11-14 局部踏面變更以現行公開交付校驗為準。

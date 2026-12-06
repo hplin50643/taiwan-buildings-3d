@@ -4,8 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>![正面](previews/front.png) | 背牆中性／低翼屋面同系統延伸<br>![背面](previews/rear.png) | ![正立面](previews/elevation.png) |
-| ![頂視](previews/top.png) |  |  |
+| [![正面](../display/front-640.webp)](previews/front.webp)<br>正面 | [![背面（未核部分保留中性）](../display/rear-640.webp)](previews/rear.webp)<br>背面（未核部分保留中性） | [![正立面](../display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |
+| [![俯視](../display/top-640.webp)](previews/top.webp)<br>俯視 |  |  |
 
 [表面色 3MF](ntuemuseum-appearance.3mf) · [可編輯 Blender](scene.blend) · [材質色表](palette.json) · [逐面指派與依據](face-materials.json) · [原 STL](../model.stl)
 
@@ -19,7 +19,7 @@
 - 實體階梯、階梯狀護牆及平台灰混凝土，不是新增金屬欄杆。低翼斜屋面由 2024 左上外觀支持炭灰瓦代理，背向斜面為同一屋頂系統的有界材料延伸、不是背面實拍證實；未見主屋頂及未知側後中性，沒有瓦紋或額外設備。
 - 全部以完整原三角面賦材質，不切面、不改原 STL、腳本、場景及歷史 QA；不是新增幾何，不宣稱實體列印成功。
 
-[原幾何與歷史來源限制](../README.zh-TW.md)
+[原幾何與歷史來源限制](../README.md)
 
 ## 重建與核驗
 
@@ -41,3 +41,5 @@
 尺寸仍為 150 × 81 × 49 mm；原 STL、建模程式、場景及歷史 QA 保留。原層檢與薄特徵檢查本次未重跑，不能由材質 QA 代替。
 
 3MF 是同一網格的表面色，不是各材質各自封閉的分色實體、切片專案、噴頭映射或 G-code。切片 GUI、多材料路徑與實體列印未測；柱頭、屋簷、窗框及薄邊仍須評估材料、支撐及拆除風險，沒有保證可印或免支撐。
+
+現行展示已換成無失真原圖 WebP 與縮圖。[像素紀錄](../display/preview-proof.json)連回固定提交的 PNG。既有渲染紀錄仍對應當時暫存 PNG；目前只用 WebP 展示。
