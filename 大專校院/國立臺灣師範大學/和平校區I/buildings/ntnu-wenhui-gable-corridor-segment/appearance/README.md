@@ -4,8 +4,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>![正面](previews/front.png) | 背截面中性、左牆連續推估<br>![背面](previews/rear.png) | ![正立面](previews/elevation.png) |
-| ![頂視](previews/top.png) |  |  |
+| [![正面](display/front-640.webp)](previews/front.webp)<br>正面 | [![背面截面維持中性](display/rear-640.webp)](previews/rear.webp)<br>背面截面維持中性 | [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |
+| [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 |  |  |
+
+現行 WebP 大圖與本版模型重新渲染的 RGBA 像素及尺寸一致；可點縮圖放大。[校驗資料](display/preview-proof.json)包含原 PNG 與固定歷史檔案。 [原版渲染記錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/30b0cde2e8187b5afcc0b66cf44edd9b68761e00/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E5%92%8C%E5%B9%B3%E6%A0%A1%E5%8D%80I/buildings/ntnu-wenhui-gable-corridor-segment/appearance/qa/continuous-wall-render-manifest.json)仍以原 PNG 核對。若需重建畫面，先複製整套至暫存，在暫存的模型根目錄執行原渲染命令，再從現行發布的 appearance 目錄執行 `python verify_display.py --replay <暫存的appearance目錄>`（需 Pillow）。中間 PNG 不必加入儲存庫。
 
 [表面色 3MF](wenhui-appearance.3mf) · [可編輯 Blender](scene.blend) · [材質色表](palette.json) · [逐面指派與依據](face-materials.json) · [原 STL](../model.stl)
 
