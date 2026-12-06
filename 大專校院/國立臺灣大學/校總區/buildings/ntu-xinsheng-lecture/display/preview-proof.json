@@ -1,0 +1,329 @@
+{
+  "renderer": "Blender Cycles 4.3.2",
+  "comparison": "Decoded RGBA exact after re-render; Blender textual metadata differs; original PNG SHA-256 retained for archive verification.",
+  "archive_commit": "91d9bc616523c1cf2ad8bc83eaca4dd1dbd18095",
+  "model_sha256": {
+    "model.stl": "80ff9dc2d73fa0f4ad340dc49eaa53a8e223a1a6559a98b8cd29c8536b935bf4",
+    "model.obj": "bd401164207fd8c1963d51cd29c4aa972186f27871d5319e1a333c0b973a5ded",
+    "appearance.3mf": "954844285368ed682f866652521114fcfb9ebbbb93b7006550b02a34fa1e471f",
+    "scene.blend": "011bd987e0135ec7287fd743a2ad04e02db8077335fbb5a6afe3c26228a27425",
+    "palette.json": "9222c06ad25dca5aa2fc921300f51698f72cc8974c0baf3733f2c68d687a0086",
+    "color-mesh.npz": "0e9a3f241a35c833964a81e0985bde12ffdf989aaa36bdd84ef34d75b63c5bc2",
+    "render_color.py": "6fd188673a09ba54c9600115dcf783c6fa115c4b86be9952c0cdaf4e1ee6852e",
+    "NO-TEXT-QA.json": "3d1cb19d0c42b6a18498a526b8c854f429fdf012f458cb7687099cf6e5d4a2ef",
+    "DELIVERY-QA.json": "fd507d4a83e57d351bae2256a2490cc0798a14fc6c17e73620d130922b211367",
+    "FREEZE-MANIFEST.json": "0221fa72530da0443dc12143c77340d302a39652443a83f6b9b939e202066888"
+  },
+  "views": {
+    "preview": {
+      "source_path": "preview.png",
+      "source_bytes": 974360,
+      "source_sha256": "558dcc3551c1b9c82c74feb008fe4174408a14718ef5d14d3a17dbfde9b3a836",
+      "source_rgba_sha256": "788e72912a479b1918ce84a44f819965098a0f03179ce64c8c96af2a51be8664",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/91d9bc616523c1cf2ad8bc83eaca4dd1dbd18095/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-xinsheng-lecture/preview.png",
+      "files": {
+        "preview.webp": {
+          "bytes": 376352,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "138b41eacb5fdf851c6306c63d468f281b8fcfabe2687137067b5f3017a78125",
+          "lossless": true
+        },
+        "display/preview-640.webp": {
+          "bytes": 14302,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "ab7b8bcff13a0cd49871e6725168ed0e20ae18c4384b05196ca57793b640bb26",
+          "lossless": false
+        }
+      }
+    },
+    "rear": {
+      "source_path": "rear.png",
+      "source_bytes": 837775,
+      "source_sha256": "82ce54102b6781038f7245949c7b7781849f2b45f2c73f7f8110f9e288603a72",
+      "source_rgba_sha256": "45b2dc9e593d3682dd9cfb95a99bf7e43c3d3c1c4b157b6f870a12fd87c04537",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/91d9bc616523c1cf2ad8bc83eaca4dd1dbd18095/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-xinsheng-lecture/rear.png",
+      "files": {
+        "rear.webp": {
+          "bytes": 248284,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "1972508a3a5cd37dc1952408dd8092508f7e0679abe2cea517c82231dfcffe54",
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "bytes": 4608,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "9e8ff0c9da8eb43f04bc4853b2e8e1ba9b08b1d478d19247c3fadebfbefcae31",
+          "lossless": false
+        }
+      }
+    },
+    "front": {
+      "source_path": "front.png",
+      "source_bytes": 921216,
+      "source_sha256": "7537c61d168683b7c8d1e7c6dff114d01dd5f53d1eea0ac52d7b66e2c025513b",
+      "source_rgba_sha256": "6034929a81009d7d814353544165248dd1deba4e15b1469b3442d87ab84ee4b4",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/91d9bc616523c1cf2ad8bc83eaca4dd1dbd18095/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-xinsheng-lecture/front.png",
+      "files": {
+        "front.webp": {
+          "bytes": 370020,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "930f0634c23e6ec98b12d3cb4b2827755833680de06233f513d411123d3634ea",
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "bytes": 10218,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "6f1737403d8d35cb2cf611eb832027759da6f5fd844cf2ce26ea639d3216ad76",
+          "lossless": false
+        }
+      }
+    },
+    "back": {
+      "source_path": "back.png",
+      "source_bytes": 807762,
+      "source_sha256": "7c11ad62a622d1b17411a0a1d50dc61f7ff5f6990b5e9374ddcddc4bc866c610",
+      "source_rgba_sha256": "a99905a5239d0713bac84779fa5789ecd81d48f3e658f43ea68dd4d0b16562e6",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/91d9bc616523c1cf2ad8bc83eaca4dd1dbd18095/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-xinsheng-lecture/back.png",
+      "files": {
+        "back.webp": {
+          "bytes": 205638,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "3b92c50561de902542627c4f17df6b2abe0ffa9f205063538dec2ba1317ab02a",
+          "lossless": true
+        },
+        "display/back-640.webp": {
+          "bytes": 1800,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "c46420ecf826b5130703cef7d9fc850d2e3c3ad3e81053c9effe7a8d1cfd2c58",
+          "lossless": false
+        }
+      }
+    },
+    "west": {
+      "source_path": "west.png",
+      "source_bytes": 670215,
+      "source_sha256": "78f17c88ccfa779c6089d6c44502717c6a2551ae32315a0bccdbed42f2e61b82",
+      "source_rgba_sha256": "d4a113bca4e0043b60804baf0c77329d94971ce44eafd859dc6738536a08c1cc",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/91d9bc616523c1cf2ad8bc83eaca4dd1dbd18095/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-xinsheng-lecture/west.png",
+      "files": {
+        "west.webp": {
+          "bytes": 112280,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "3fcbb60e169222288c9cdd3f9c69cb220b2b7b853f3a86cd6d69f012a41a6ee6",
+          "lossless": true
+        },
+        "display/west-640.webp": {
+          "bytes": 1816,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "7bdaa6b6713941140cf9dccf79e8ad7b8408f32bd964a0f3f76b078369077cae",
+          "lossless": false
+        }
+      }
+    },
+    "east": {
+      "source_path": "east.png",
+      "source_bytes": 669014,
+      "source_sha256": "970a5363a3a7bc550a292081d32a096bf32a8b54722e805373b1e98ca44551c8",
+      "source_rgba_sha256": "bdceeefbad3fbf888a53ec3fc29587e8987d029d4a61a04dc6067caac826a701",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/91d9bc616523c1cf2ad8bc83eaca4dd1dbd18095/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-xinsheng-lecture/east.png",
+      "files": {
+        "east.webp": {
+          "bytes": 112006,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "b83ebc9197fc8ac12a66e31fd43bf43206143e6ad2ea8f64f1705b0b743ce527",
+          "lossless": true
+        },
+        "display/east-640.webp": {
+          "bytes": 1790,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "e2ab0f26f7955c243b5ca477d6b9e9ff8bb753a65add8bd9e80e6a9d22382132",
+          "lossless": false
+        }
+      }
+    },
+    "top": {
+      "source_path": "top.png",
+      "source_bytes": 937439,
+      "source_sha256": "3dfcf8b74daee9f2415812e1f6e46307c9ccc2f6fe2c187cc39ae66187afcbc8",
+      "source_rgba_sha256": "7f59f04bc2acbd29e316f185c53e3ff4e3e3c91665f48d62950c2687ddc57d2a",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/91d9bc616523c1cf2ad8bc83eaca4dd1dbd18095/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-xinsheng-lecture/top.png",
+      "files": {
+        "top.webp": {
+          "bytes": 300644,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "99ace6a9bc568cd4160f3fe67010942c5ac79e884c99ed6352edba68ed7b1a22",
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "bytes": 3124,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "d31005da0a794f3826eee2b87b5573e3367e603e7996435cdc3c10705f5ebff9",
+          "lossless": false
+        }
+      }
+    },
+    "entry-detail": {
+      "source_path": "entry-detail.png",
+      "source_bytes": 1757246,
+      "source_sha256": "09eb0b926fcd11a5ed093f941fdd1e7e4572bf6738f66605164a21db0c2026af",
+      "source_rgba_sha256": "3ae1bec29cc637542530b875d02f5ecf21952c4c22825281c39650a1bc8b7eae",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/91d9bc616523c1cf2ad8bc83eaca4dd1dbd18095/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-xinsheng-lecture/entry-detail.png",
+      "files": {
+        "entry-detail.webp": {
+          "bytes": 1015746,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "cd3562b1d9f2a13d24aa3d74fa070a184b9afd86bca43eb740d6364e82ceee5d",
+          "lossless": true
+        },
+        "display/entry-detail-640.webp": {
+          "bytes": 26002,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "01a905276ee5c6864393fe4705d97734f528dfa560b024dff97ff813bd5d1c50",
+          "lossless": false
+        }
+      }
+    },
+    "corridor-detail": {
+      "source_path": "corridor-detail.png",
+      "source_bytes": 1735691,
+      "source_sha256": "1ad47282a995c069fe9a5305dc0d84bd064b2020cb90414d997ee347cc0d4fd8",
+      "source_rgba_sha256": "88e9e523d59435ef5172c29102bba0575b56d2cb297851ec3ebed20f03448b4f",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/91d9bc616523c1cf2ad8bc83eaca4dd1dbd18095/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-xinsheng-lecture/corridor-detail.png",
+      "files": {
+        "corridor-detail.webp": {
+          "bytes": 993510,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "ab42eb7f1d84c1620a7de0bffac95f7fe87fa9588bcf2ed1f56226c8e84937c8",
+          "lossless": true
+        },
+        "display/corridor-detail-640.webp": {
+          "bytes": 22590,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "b09972e05d760e8405ebd6e3860a246f9668fa582e49998affb8e89c976403fc",
+          "lossless": false
+        }
+      }
+    },
+    "roof-detail": {
+      "source_path": "roof-detail.png",
+      "source_bytes": 1022886,
+      "source_sha256": "60767564d3f40ba58ab57465e568d4cf51f662d8e8f50f79adc322984e981f27",
+      "source_rgba_sha256": "70edff0f67cf9519aa5e0b0a217dfc50b06fd61c59b2554c8ed884a4c3ccda11",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/91d9bc616523c1cf2ad8bc83eaca4dd1dbd18095/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-xinsheng-lecture/roof-detail.png",
+      "files": {
+        "roof-detail.webp": {
+          "bytes": 361962,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "8a14887128d84ddde768e4b466f08f28873c7863d28a6d63c25567fcd2dc2cca",
+          "lossless": true
+        },
+        "display/roof-detail-640.webp": {
+          "bytes": 5714,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "d935ac8cc89b0b3d3f179f28b1112822b4a24f326aea046920ff7145d2f264e6",
+          "lossless": false
+        }
+      }
+    }
+  }
+}

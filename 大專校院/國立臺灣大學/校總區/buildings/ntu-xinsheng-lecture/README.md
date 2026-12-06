@@ -4,12 +4,12 @@
 
 **原幾何與原 STL／OBJ／建模程式位元組不變；3518 三角面，150 × 69 × 58.6 mm；count_delta = 0。** 本次為既有照片近似模型補材質，不是重新測繪或增加建築套數。參考校方 2010 照片目錄及 2018 會議場地照片，個別拍攝日未確證，不稱 2026 即時現況。
 
-| 整體 | 後向 | 正向 |
-|---|---|---|
-| ![整體](preview.png) | ![後向](rear.png) | ![正向](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂面](top.png) | ![入口](entry-detail.png) | ![廊帶](corridor-detail.png) |
-| ![屋面](roof-detail.png) |  |  |
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![整體斜視](display/preview-640.webp)](preview.webp)<br>整體斜視 | [![背斜視](display/rear-640.webp)](rear.webp)<br>背斜視 | [![正面](display/front-640.webp)](front.webp)<br>正面 |
+| [![背面](display/back-640.webp)](back.webp)<br>背面 | [![西側](display/west-640.webp)](west.webp)<br>西側 | [![東側](display/east-640.webp)](east.webp)<br>東側 |
+| [![俯視](display/top-640.webp)](top.webp)<br>俯視 | [![入口細節](display/entry-detail-640.webp)](entry-detail.webp)<br>入口細節 | [![廊帶細節](display/corridor-detail-640.webp)](corridor-detail.webp)<br>廊帶細節 |
+| [![屋面細節](display/roof-detail-640.webp)](roof-detail.webp)<br>屋面細節 |  |  |
 
 ## 材質範圍與限制
 
@@ -36,22 +36,11 @@
 
 原照、原頁與裁圖只私人研究，不隨模型公開、不作照片紋理；模型授權不包含第三方照片或建築設計權利，不保證商業使用。詳 COLOR-SOURCE-REGISTER.json。
 
-## 原模型說明與限制（仍有效）
-
-# 國立臺灣大學 新生教學館
-
-## 模型預覽
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 正面<br>![實際STL正面](previews/front.png) | 背面<br>![實際STL背面](previews/rear.png) |  |
+## 原幾何與列印限制
 
 [返回校區圖鑑](../../README.md) · [返回臺大總圖鑑](../../../README.md)
 
-## 實際 STL 正面與背面
-
-
-[下載 STL](model.stl) · [Blender 場景](scene.blend) · [參數化來源](build_model.py) · [驗證結果](validation.json)
+[下載 STL](model.stl) · [彩色 Blender 場景](scene.blend) · [參數化來源](build_model.py) · [驗證結果](validation.json)
 
 [新增34件列印幾何補查與細節警示](../../../qa/printability-20261013/README.md)
 
@@ -73,9 +62,9 @@
 - 未實際列印；未用PrusaSlicer、Cura等生成工具路徑。不宣稱無支撐或無風險可印。
 
 ## 驗證與檔案
-- model.stl、model.obj；scene.blend是由實際STL匯入的可編修網格。
+- model.stl、model.obj；現行 scene.blend 是由同一幾何建立的可編修彩色場景。
 - build_model.py為獨立參數來源；Python3.12，依requirements.txt裝依賴後執行python build_model.py。
-- Blender4.3.2：blender -b -t 2 -P render_preview.py。previews/front.png、rear.png、elevation.png均直接渲染交付STL。
+- 原單色 STL 工程檢視、校驗與其快照保留，不作現行展示；請勿在現行資料夾執行舊腳本覆寫彩色場景。
 - python validate_model.py：原始法向、水密、流形邊／頂點、單一連通表面、無分離封閉內殼、正體積、150mm、獨立重建SHA256及已儲存Blender/STL三角幾何一致性。結果validation.json。
 - python check_layers.py：每0.2mm水平截面幾何檢查，共 293 層，所抽樣截面全部閉合。首層採z=0.071mm避免重合平面退化，非實際列印首層設定。
 - layer-check.json另記向下超45度面積指標與各層輪廓；它不是切片器、最小壁厚測試或實體試印。閉合截面不保證擠出連續、橋接、支撐可拆、床面附著或局部細節可印。
@@ -93,3 +82,7 @@
 - [臺大官方建物索引，檢索標題2026-08-17](https://cpo.ntu.edu.tw/map/C_01_list.pdf)
 
 照片版權屬原權利人；沒有轉授原建築設計或照片權利。不同拍攝日期不等於已核實目前全部外觀。
+
+## WebP 與核對方式
+
+十張現行模型縮圖可點開無失真原尺寸 WebP。[像素、模型雜湊與固定原圖](display/preview-proof.json)。安裝 Pillow 後執行 `python verify_display.py`，並可在暫存副本執行原彩色渲染器，以 `python verify_display.py --replay 暫存資料夾` 核對 PNG 中間檔像素，不需把 PNG 加回。既有 QA 與 [原始凍結清冊](https://github.com/hplin50643/taiwan-buildings-3d/blob/91d9bc616523c1cf2ad8bc83eaca4dd1dbd18095/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-xinsheng-lecture/FREEZE-MANIFEST.json)記錄原版本，不將其當作現行 WebP 校驗；從 [固定版本的單色工程說明](https://github.com/hplin50643/taiwan-buildings-3d/blob/91d9bc616523c1cf2ad8bc83eaca4dd1dbd18095/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-xinsheng-lecture/README.zh-TW.md)追溯舊圖。
