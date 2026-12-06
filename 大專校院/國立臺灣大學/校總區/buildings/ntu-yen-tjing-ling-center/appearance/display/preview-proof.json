@@ -1,0 +1,141 @@
+{
+  "renderer": "Blender Cycles 4.3.2",
+  "archive_commit": "857883b44032e388143b6036d576bf45c0221c54",
+  "model_sha256": {
+    "../model.stl": "9a27d2f8fb8f4dc75fa5ef59e35c959ba8b04fc041635b824b79544780de3bfb",
+    "../model.obj": "6b70143d17c214d70d87b5bd3f5bd718c2c579dc68cd6e9686c71e39fd742dd7",
+    "../scene.blend": "7ea4b64f3422092c2b2d8960b71947c878b1e436a3a590495fe3a6f3e5d70e1d",
+    "ntuyen-appearance.3mf": "792be7d1fe4c0b3ef461adfff087696bb6b93b6385d1443af49e81e6e7c04cf1",
+    "scene.blend": "47325c9c7345795fafafe1c2ce3a35a492454ade0d93815c468057fadaaaf921",
+    "face-materials.json": "a6770e069906621adc60dd28890d25417179da468f4782f1e6918aabf213d28f",
+    "palette.json": "0982f97a7f98fb75ab9c21b3262fcc80c6a9826546102f02f76d05fe7a437817",
+    "qa/render-manifest.json": "0785b7b416ed9458c221b598733221b598bc20e874e20196bb69691b29a77eea",
+    "rebuild-source.zip": "9d9402cc401d4e78e7f98d2c259a0726d135413e115c9d1839f0ec9ce5606cfc"
+  },
+  "views": {
+    "front": {
+      "source_path": "previews/front.png",
+      "source_bytes": 1734914,
+      "source_sha256": "18cfecef9dad03fd1017f2cb9d8b86a4f15069ebe95d0c40231da1fbb97fc2a8",
+      "source_rgba_sha256": "27f50848349ad24a502d6fc80560788e1d263178c4f3e8351ca1370125532f15",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/857883b44032e388143b6036d576bf45c0221c54/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-yen-tjing-ling-center/appearance/previews/front.png",
+      "files": {
+        "previews/front.webp": {
+          "bytes": 499364,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "8c6f36b7a23c71be3de2a33b4bf03e326f56fd21440c18492bbe4efb616b2d07",
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "bytes": 24448,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "d32572ff2c8ecdde438edc89cd015ee45be24cfe170e70705f6d1a5e9f59771a",
+          "lossless": false
+        }
+      }
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_bytes": 1623137,
+      "source_sha256": "14564b68cabfd1108f86159dcf035f78719b3e47c367ae3ba84dc58f57b314d1",
+      "source_rgba_sha256": "b1a0cc8b176bf4927af5717f9a765b992ed0cf29b96c174714b457c8dd1c04e2",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/857883b44032e388143b6036d576bf45c0221c54/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-yen-tjing-ling-center/appearance/previews/rear.png",
+      "files": {
+        "previews/rear.webp": {
+          "bytes": 371570,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "5ba47a977e3c3fcfdac2d7661ee4d0c0ab0ef67ca3c799219f4504605e9b80e6",
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "bytes": 9346,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "11c67835317492d58b9662d65038fbeb1497fe1c6f67310a74912e52a1f60934",
+          "lossless": false
+        }
+      }
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_bytes": 1583824,
+      "source_sha256": "06839e91588cc713432ed93fb417501a0d35ead24aee6ce8f0b7ac39900ae07d",
+      "source_rgba_sha256": "5b2e26ff9c4a315acd3f9aadfbd5ed30fd44099bda823137b1bf976ff6673590",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/857883b44032e388143b6036d576bf45c0221c54/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-yen-tjing-ling-center/appearance/previews/top.png",
+      "files": {
+        "previews/top.webp": {
+          "bytes": 379144,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "a4148b1cba5e66adbefd925e55633c0319a632c596f30f2d2495cb925947665b",
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "bytes": 3272,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "a074e345daaee69cbabf68e20773a01241da288842ed91fdd91916d541693546",
+          "lossless": false
+        }
+      }
+    },
+    "elevation": {
+      "source_path": "previews/elevation.png",
+      "source_bytes": 1746845,
+      "source_sha256": "8cd5c4b44652fa33a09f9d5bb8859b2e26e191b333b3e2b154b9ceaddda034bc",
+      "source_rgba_sha256": "9f10b36001972a7ca332dce80456f8f7789b14d5e6f3f74c8d2423b921fc0542",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/857883b44032e388143b6036d576bf45c0221c54/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-yen-tjing-ling-center/appearance/previews/elevation.png",
+      "files": {
+        "previews/elevation.webp": {
+          "bytes": 540034,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "fdd89a1d6026a2c8529bef74f7443264db3502f4ef1fdffa65064ba0deecfc40",
+          "lossless": true
+        },
+        "display/elevation-640.webp": {
+          "bytes": 11150,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "33588fdc35bba0ac0101a93b5bb45ef26d576b6131da7330ea44060e57faa6ca",
+          "lossless": false
+        }
+      }
+    }
+  }
+}

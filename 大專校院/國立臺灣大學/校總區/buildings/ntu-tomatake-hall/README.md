@@ -3,9 +3,10 @@
 ## 模型預覽
 
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+| 新版模型預覽 | 新版模型預覽 | 新版模型預覽 |
 | :---: | :---: | :---: |
-| 正面原幾何配色<br>![正面](appearance/previews/front.png) | 背面與未見面保持中性<br>![背面](appearance/previews/rear.png) |  |
+| [![正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面 | [![背面（未確認區域維持中性）](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面（未確認區域維持中性） | [![正立面](appearance/display/elevation-640.webp)](appearance/previews/elevation.webp)<br>正立面 |
+| [![頂視](appearance/display/top-640.webp)](appearance/previews/top.webp)<br>頂視 |  |  |
 
 [返回校區圖鑑](../../README.md) · [返回臺大總圖鑑](../../../README.md)
 
@@ -14,7 +15,7 @@
 
 [來源界線與四視角](appearance/README.md) · [表面色 3MF](appearance/tomatake-appearance.3mf) · [可編輯場景](appearance/scene.blend)
 
-依官方歷史正面及右斜面影像登錄赭棕磚、原灰構造帶、原窗梃與凹背玻璃。只配可分離外凸門柱磚面，連體拱額不畫假對角分界；原入口盲凹背中性，不假造玻璃門。左側、後方與屋頂中性。原STL與歷史QA不變，不是新增幾何。原單色正面（歷史檔案留存，不作本頁預覽）／原單色背面（歷史檔案留存，不作本頁預覽）
+依官方歷史正面及右斜面影像登錄赭棕磚、原灰構造帶、原窗梃與凹背玻璃。只配可分離外凸門柱磚面，連體拱額不畫假對角分界；原入口盲凹背中性，不假造玻璃門。左側、後方與屋頂中性。原STL與歷史QA不變，不是新增幾何。原單色視角留作歷史校驗，不顯示在現行圖表。
 
 
 [下載 STL](model.stl) · [Blender 場景](scene.blend) · [參數化來源](build_model.py) · [驗證結果](validation.json)

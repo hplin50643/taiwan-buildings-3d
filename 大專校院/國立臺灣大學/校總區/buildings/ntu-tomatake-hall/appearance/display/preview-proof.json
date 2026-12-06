@@ -1,0 +1,141 @@
+{
+  "renderer": "Blender Cycles 4.3.2",
+  "archive_commit": "857883b44032e388143b6036d576bf45c0221c54",
+  "model_sha256": {
+    "../model.stl": "2ba44177087b169f85d0245a9102eaf3f65bde3e979c19213f2fd25015f96d49",
+    "../model.obj": "3e0f697fd762435386e1c889db3dafc2e77f3ef9015497fc28c46ab491bfbfd4",
+    "../scene.blend": "081975a48588a188b05c601df7f17b45c226134e0981d8d008afb2c3f05c6536",
+    "tomatake-appearance.3mf": "1abf8d5ad092e150e2660c2080f770801d755146e0b872af60daabc570717d0a",
+    "scene.blend": "a0211bb628b47bc5e00761289fa4a7040a99d6195c64dc0eb2001383efcf2ce1",
+    "face-materials.json": "0c6443e774d4f8c942d666f165bbecf0904549c711dc2ae4d8d29c8f2ea1c536",
+    "palette.json": "9708a12c9e04538328d1ad2430318fb128c51627fe35c6a65143562a1f8dc318",
+    "qa/render-manifest.json": "0edd4272bcf2ba31ad04d3aa714b9cf7f4cd5c8af153b4b250b4225cb4e2865e",
+    "rebuild-source.zip": "f469752182a126e94543c59fcd09845b8cbe64ec092ec62b982ceee5e2291d4c"
+  },
+  "views": {
+    "front": {
+      "source_path": "previews/front.png",
+      "source_bytes": 1696818,
+      "source_sha256": "afbb64af633b250ffc9e2f67b271341a0749c4341ab91a61280ea831b8a9a4cd",
+      "source_rgba_sha256": "bb38bd717992e66ff9ceaf730648a45dc5accd6c33bb51ccc2c7e6d1c5087fb7",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/857883b44032e388143b6036d576bf45c0221c54/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-tomatake-hall/appearance/previews/front.png",
+      "files": {
+        "previews/front.webp": {
+          "bytes": 437520,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "7fe5a2e06232bc4e7492e99a7ed63d69accb3b59e073450f9d270a0173589a66",
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "bytes": 17672,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "685df0fe1a6a18d5d13843e7f63f76d60dfdacd100c3bfc8c44675d5d1d36302",
+          "lossless": false
+        }
+      }
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_bytes": 1562907,
+      "source_sha256": "943afb9059e93d79c0c4142dd621a1e76972d5a3709bc5318e95bac63044c4a1",
+      "source_rgba_sha256": "a4bc59b1f761af5a25d569566b59ef964defd14633051ef956944c6be086aba2",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/857883b44032e388143b6036d576bf45c0221c54/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-tomatake-hall/appearance/previews/rear.png",
+      "files": {
+        "previews/rear.webp": {
+          "bytes": 305416,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "5a5a49f785af944e179e844382a4b86a501bec2557a7d334010abbd5fdd671dd",
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "bytes": 6594,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "5b9e885067c87b2ab13545aae7eaed578234d19f78864638fb5eb10b919ebe55",
+          "lossless": false
+        }
+      }
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_bytes": 1551287,
+      "source_sha256": "5875bfbf6c586c0fb6c7c9ec76b1804b6d533fdf9d145dfb6e9a1a7242645584",
+      "source_rgba_sha256": "fca30cb472c6334bf260ac231a051b3d514441283918fae25fe7dfeada514bc1",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/857883b44032e388143b6036d576bf45c0221c54/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-tomatake-hall/appearance/previews/top.png",
+      "files": {
+        "previews/top.webp": {
+          "bytes": 348306,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "04fe0f4effa7dbfbb99d7b30161d1338c55713a1c5bed493a8be64bd460ab7f8",
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "bytes": 3210,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "7a88e3adc109f869e6b53dc20ae7e7fa804a7b3fed06044e2066d36de56a5dd3",
+          "lossless": false
+        }
+      }
+    },
+    "elevation": {
+      "source_path": "previews/elevation.png",
+      "source_bytes": 1636711,
+      "source_sha256": "a077437cd854c6dc5d782adcec89e3f291db92ec1c1cb713675940e10315953f",
+      "source_rgba_sha256": "7424ae02ab736d31f637df2ba272f318699d00de66e743374858b9bd14e75e3c",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/857883b44032e388143b6036d576bf45c0221c54/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-tomatake-hall/appearance/previews/elevation.png",
+      "files": {
+        "previews/elevation.webp": {
+          "bytes": 411968,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "658b20a376d30ad3cf9b9940e90d416ddf374d058b2988b85304899e183e8500",
+          "lossless": true
+        },
+        "display/elevation-640.webp": {
+          "bytes": 13738,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "5e29f49787ac657890ffef84c60a21bac484c6e2756911491af8b52998327499",
+          "lossless": false
+        }
+      }
+    }
+  }
+}
