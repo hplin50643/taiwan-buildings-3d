@@ -1,4 +1,4 @@
-# 臺大博雅教學館｜上窗側返材色指派撤回勘誤
+# 國立臺灣大學 博雅教學館
 
 局部補色未完成。本次不是新增磚色：只將上15窗左右垂直返面60原三角（30完整共面域）從原metal index4撤回未知中性index6。原846配色降為786，原246中性增為306，1092原三角、STL／OBJ／build與七材色票不變。窗背、水平返面、陽台、主前149中性面及其餘索引全部不動。
 
@@ -10,22 +10,18 @@
 ## 有限原域與QA
 所有頂點必須落在原上15窗(x=-8,6,20,34,48；z=29,39,49)側平面 x±2.9、y[-27,-26.1]、z至z+6，法向向洞內。全30完整共面域不拆三角。原兩個混材共面域的面集合與逐面索引精確保持，僅聲稱無新增混域，不宣稱全館零混域。
 
-REVEAL-WITHDRAWAL-SOURCE-QA固定pending-final來源快照；最終獨審另檔。原文件及QA原字節存qa/reveal-withdrawal-previous，舊統計與舊放行不代表本次。3MF、隔離重建、十圖與scene為本次QA，七展示材非已驗多料切片；原工程/列印/近似限制全保留，未實體試印。未發布。
-
-## 原版本說明（以下材色與統計為歷史版本，本次以前述撤回範圍為準）
-
-# 國立臺灣大學｜博雅教學館：原幾何補彩色
+REVEAL-WITHDRAWAL-SOURCE-QA固定pending-final來源快照；最終獨審另檔。原文件及QA原字節存qa/reveal-withdrawal-previous，舊統計與舊放行不代表本次。3MF、隔離重建、十圖與scene為本次QA，七展示材非已驗多料切片；原工程/列印/近似限制全保留，未實體試印。
 
 ## 彩色模型預覽
 
 **同一項目材色更新（count_delta = 0），原 1092 三角面不變。照片雖證主前牆上部為磚，原大三角跨上磚／下框界線，故主前平面整面保中性，避免假斜色；僅可分的前緣返面保磚色。不是全館精確實景色復原。**
 
-| 正面斜視 | 背面斜視 | 正面 |
-|---|---|---|
-| ![預覽](preview.png) | ![背斜](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂面](top.png) | ![入口](entry-detail.png) | ![立面](facade-detail.png) |
-| ![後坡](roof-detail.png) |  |  |
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![正面斜視](display/preview-640.webp)](preview.webp)<br>正面斜視 | [![背面斜視](display/rear-640.webp)](rear.webp)<br>背面斜視 | [![正面](display/front-640.webp)](front.webp)<br>正面 |
+| [![背面](display/back-640.webp)](back.webp)<br>背面 | [![西側](display/west-640.webp)](west.webp)<br>西側 | [![東側](display/east-640.webp)](east.webp)<br>東側 |
+| [![俯視](display/top-640.webp)](top.webp)<br>俯視 | [![入口細節](display/entry-detail-640.webp)](entry-detail.webp)<br>入口細節 | [![立面細節](display/facade-detail-640.webp)](facade-detail.webp)<br>立面細節 |
+| [![後坡細節](display/roof-detail-640.webp)](roof-detail.webp)<br>後坡細節 |  |  |
 
 ## 材色範圍與限制
 
@@ -49,7 +45,7 @@ blender -b -t 6 --python render_color.py
 blender -b --python-exit-code 1 --python verify_color_scene.py
 ```
 
-沿原 requirements 安裝 NumPy、trimesh、manifold3d，另使用 Blender 4.3.2。隔離重建目錄保留不刪除。新 QA 為 COLOR-FORMAT-GEOMETRY-QA.json、SCENE-QA.json、DELIVERY-QA.json、INDEPENDENT-COLOR-VISUAL-QA.json；原單色 previews、render_preview.py 和舊檢查檔保留為歷程，不當本次材色重建入口。七全景有完整邊界檢查；三細景刻意局部構圖。
+沿原 requirements 安裝 NumPy、trimesh、manifold3d，另使用 Blender 4.3.2。隔離重建目錄保留不刪除。現行模型以 [撤色交付核對](REVEAL-WITHDRAWAL-DELIVERY-QA.json) 與 [獨立覆核](REVEAL-WITHDRAWAL-INDEPENDENT-QA.json) 為準；原單色 previews、render_preview.py 和舊檢查檔保留為歷程，不當本次材色重建入口。七全景有完整邊界檢查；三細景刻意局部構圖。
 
 ## 色源與權利
 
@@ -57,24 +53,11 @@ blender -b --python-exit-code 1 --python verify_color_scene.py
 
 原照／網頁與核圖私人保存，原圖不隨模型公開，不作貼圖。未見通用 CC 授權；保留各原作者、臺大及 Harvard 來源權利，不把專案開源授權套於照片、不保證商用權利已清。Harvard 頁面此次存取失敗，但已成功取得原直圖，只依實際取得圖片核色。
 
-## 原模型說明與歷程
-
-以下保留原說明；本次材色入口以上文優先，舊單色預覽保留為歷程。
-
-# 國立臺灣大學 博雅教學館
-
-## 模型預覽
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 正面<br>![實際STL正面](previews/front.png) | 背面<br>![實際STL背面](previews/rear.png) |  |
+## 原幾何與列印限制
 
 [返回校區圖鑑](../../README.md) · [返回臺大總圖鑑](../../../README.md)
 
-## 實際 STL 正面與背面
-
-
-[下載 STL](model.stl) · [Blender 場景](scene.blend) · [參數化來源](build_model.py) · [驗證結果](validation.json)
+[下載 STL](model.stl) · [彩色 Blender 場景](scene.blend) · [參數化來源](build_model.py) · [驗證結果](validation.json)
 
 [新增34件列印幾何補查與細節警示](../../../qa/printability-20261013/README.md)
 
@@ -96,9 +79,9 @@ blender -b --python-exit-code 1 --python verify_color_scene.py
 - 未實際列印；未用PrusaSlicer、Cura等生成工具路徑。不宣稱無支撐或無風險可印。
 
 ## 驗證與檔案
-- model.stl、model.obj；scene.blend是由實際STL匯入的可編修網格。
+- model.stl、model.obj；現行 scene.blend 為同一幾何的可編修彩色場景。
 - build_model.py為獨立參數來源；Python3.12，依requirements.txt裝依賴後執行python build_model.py。
-- Blender4.3.2：blender -b -t 2 -P render_preview.py。previews/front.png、rear.png、elevation.png均直接渲染交付STL。
+- 原單色輸出及其校驗仍作工程紀錄，不作現行展示。
 - python validate_model.py：原始法向、水密、流形邊／頂點、單一連通表面、無分離封閉內殼、正體積、150mm、獨立重建SHA256及已儲存Blender/STL三角幾何一致性。結果validation.json。
 - python check_layers.py：每0.2mm水平截面幾何檢查，共 316 層，所抽樣截面全部閉合。首層採z=0.071mm避免重合平面退化，非實際列印首層設定。
 - layer-check.json另記向下超45度面積指標與各層輪廓；它不是切片器、最小壁厚測試或實體試印。閉合截面不保證擠出連續、橋接、支撐可拆、床面附著或局部細節可印。
@@ -113,3 +96,7 @@ blender -b --python-exit-code 1 --python verify_color_scene.py
 - [臺大官方建物索引，檢索標題2026-08-17](https://cpo.ntu.edu.tw/map/C_01_list.pdf)
 
 照片版權屬原權利人；沒有轉授原建築設計或照片權利。不同拍攝日期不等於已核實目前全部外觀。
+
+## WebP 與校驗
+
+十個視角可點開無失真原尺寸圖。[像素與模型檔案證據](display/preview-proof.json)連回固定版原 PNG。安裝 Pillow 後執行 `python verify_display.py`，或用 `--replay 暫存資料夾` 核對原程式重繪的 PNG 像素；PNG 中間檔不需提交。[校驗範圍](CHECKSUM-SCOPE.md)另載歷史 QA 與新展示的區別。

@@ -1,0 +1,329 @@
+{
+  "renderer": "Blender Cycles 4.3.2",
+  "comparison": "Exact decoded RGBA against current render; archival PNG SHA is separately verified.",
+  "archive_commit": "25599d947987d8e7d32374b89386099ac4e07e20",
+  "model_sha256": {
+    "model.stl": "5bc3c76a42c666bd6360ab1af6abe5a70795dc6eab512843b66e2e7a4587d85f",
+    "model.obj": "808fa52209a71cb571852ade709efbcccb0434a8e45cb14a5cc8adda7705ffaa",
+    "appearance.3mf": "73d05464f84ee05629c25dc6b86a17746deba62a61a044c468819f16c129d3e0",
+    "scene.blend": "c34326f8c846638a9b10497402eb1c6af9c3050ead4f622cb2915011b6f826c0",
+    "color-mesh.npz": "f9f8526ef238fc53c5454cdefc15c14fdd2705269228c84c2efda5d284057dad",
+    "palette.json": "d817db708310eeadd173559a25980afc6f2ffabb0f22ab6bdd6e9bc843308d7a",
+    "render_color.py": "b757450c98ba9ae0e855ea6caee7fe351caad22374e29c0b229665bd0902d869",
+    "REVEAL-WITHDRAWAL-DELIVERY-QA.json": "59d570ed1754b103679f115c5af5d83ff216ddb1f50de886ce61fd7f91079f7b",
+    "REVEAL-WITHDRAWAL-INDEPENDENT-QA.json": "457b524b30740831d4dd1dbc65796962c2d8089be6de190c11615a0218e2b233",
+    "REVEAL-WITHDRAWAL-FREEZE-MANIFEST.json": "7c960a66889a7bd93ab0fe9c6575959b2eb9ffd46fc4b5534602f77a9b71e719"
+  },
+  "views": {
+    "preview": {
+      "source_path": "preview.png",
+      "source_bytes": 882625,
+      "source_sha256": "f3508539cf26f05cde5529af2f989d55b88fb9cd02401de4d2e1387efdfb0609",
+      "source_rgba_sha256": "0079250dda42fa0b632822a965d46964541e49b9b922f7d979b22e7f3041c6d6",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/25599d947987d8e7d32374b89386099ac4e07e20/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-boya-lecture/preview.png",
+      "files": {
+        "preview.webp": {
+          "bytes": 320664,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "75a9b0c760bf7e8d51f59d114088459f6fb58962a0b9a2ea57c17fbd55f00fa7",
+          "lossless": true
+        },
+        "display/preview-640.webp": {
+          "bytes": 9480,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "0c0aaed0684e028fb524f43ecd199b1d2c2014e04828364418dc3f1d04e43685",
+          "lossless": false
+        }
+      }
+    },
+    "rear": {
+      "source_path": "rear.png",
+      "source_bytes": 799805,
+      "source_sha256": "1ba3caaa83894bcccd65954bac8b2ffecb1a3d88c73aa939ae3cfc16feeaa0b7",
+      "source_rgba_sha256": "ddc9ccf9259cefd6d59aefb60e0cad74dcc685dc013c5dddc58b1fa13260d757",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/25599d947987d8e7d32374b89386099ac4e07e20/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-boya-lecture/rear.png",
+      "files": {
+        "rear.webp": {
+          "bytes": 226492,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "fff018bd3f7f46a9885d5b051c78fced1c34b0d14e560cf8a9fc795da8c839df",
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "bytes": 4682,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "a66ef8732e81ffa6bbb9eecc0efe41ea487e070f8614ae79841de630989a35a3",
+          "lossless": false
+        }
+      }
+    },
+    "front": {
+      "source_path": "front.png",
+      "source_bytes": 819122,
+      "source_sha256": "b6282592b9b62db80e8ccc03b1508a74416677af54a69488112f94a9168a0618",
+      "source_rgba_sha256": "30c3979a6e0a0bf42d2140915b29ec7678342c83a3f62215739e3d8d16bea3e3",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/25599d947987d8e7d32374b89386099ac4e07e20/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-boya-lecture/front.png",
+      "files": {
+        "front.webp": {
+          "bytes": 260706,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "367232306ecca2dae2b6c46f815683f514b4033cd29aef3072774b958c7e9b14",
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "bytes": 5012,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "5d2deb3f68d91626fb9203a9b954ecd8da04e6836e12499eb093f7a1c8469a50",
+          "lossless": false
+        }
+      }
+    },
+    "back": {
+      "source_path": "back.png",
+      "source_bytes": 779008,
+      "source_sha256": "0bfda6c10641ed1f2be685789a26175bb619a678dc660763b67078869c42983d",
+      "source_rgba_sha256": "2c2681a4d586ad4aaf1afdff9960718b5730ebfd4b56907d40c29771e2931053",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/25599d947987d8e7d32374b89386099ac4e07e20/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-boya-lecture/back.png",
+      "files": {
+        "back.webp": {
+          "bytes": 195562,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "328af42c476bf6a6bf9d837149261b6f5f87cbb3c636cbb5342373756179f4a6",
+          "lossless": true
+        },
+        "display/back-640.webp": {
+          "bytes": 2574,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "bb25d8b7b6b84e53cef97fc2fe6026ccd46c664c7c7964d504283f52911b2735",
+          "lossless": false
+        }
+      }
+    },
+    "west": {
+      "source_path": "west.png",
+      "source_bytes": 795950,
+      "source_sha256": "b40161afc5c06e4c3572db42ea0ad9164b1653e8aeec096b0e6d51535f5df62b",
+      "source_rgba_sha256": "73e45e4313ad71f66ba7839ec318e26eb4ef76559fb8b4cb9ecac2ebef5de4db",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/25599d947987d8e7d32374b89386099ac4e07e20/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-boya-lecture/west.png",
+      "files": {
+        "west.webp": {
+          "bytes": 229064,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "6efa14e44ef8099cf1648d9e7c6091ab6e8a0ceced7db4d8f8bef15fa1bfa06a",
+          "lossless": true
+        },
+        "display/west-640.webp": {
+          "bytes": 4062,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "74aae54dc94d6f8a3aaf1f50b097c7cf3ff5d5bbd7187717a11a83819e69fc40",
+          "lossless": false
+        }
+      }
+    },
+    "east": {
+      "source_path": "east.png",
+      "source_bytes": 770356,
+      "source_sha256": "6a4a2082b3f270808db6eb4ee5f5c50c4018e60c61a37aaaf0235cfe74d97e75",
+      "source_rgba_sha256": "89d7728144ccd219d4512e9222cf912be958e96e514c336b6ed51287bf316c16",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/25599d947987d8e7d32374b89386099ac4e07e20/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-boya-lecture/east.png",
+      "files": {
+        "east.webp": {
+          "bytes": 180024,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "ff4f1fa0aed376fe9c2adbd219e3d76e10d54a5b8a720cfbf3ce16d037dd95ee",
+          "lossless": true
+        },
+        "display/east-640.webp": {
+          "bytes": 2358,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "6a818dcf6971a242d1d583d1ae862c380f452cf148a1e2781d3a60badd911d8d",
+          "lossless": false
+        }
+      }
+    },
+    "top": {
+      "source_path": "top.png",
+      "source_bytes": 1027556,
+      "source_sha256": "825230e116bdd65138c3717f87a852a3ddbcf162c6bb2cf6af3b1b497477b098",
+      "source_rgba_sha256": "287a27e0e801dfbeb10ece8ed82b7f570c30fe0dd7652470c52b32d52cc5e787",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/25599d947987d8e7d32374b89386099ac4e07e20/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-boya-lecture/top.png",
+      "files": {
+        "top.webp": {
+          "bytes": 353930,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "19fc4ab1cc6d68616429cf6298d352ce0ebb74e643cbe94e30f3db61b79d167e",
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "bytes": 3462,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "2b836eae7256baf100fa4b20f69d35162fccd18e0d2a12cb8c104761b57253ff",
+          "lossless": false
+        }
+      }
+    },
+    "entry-detail": {
+      "source_path": "entry-detail.png",
+      "source_bytes": 1494277,
+      "source_sha256": "bf5024e4b4beb36b564de09d79e30c81fb03762b306addc30253a58a86b36754",
+      "source_rgba_sha256": "6be77f40fcd5d24d84cb0cab998eb93a7fd0495aa96251d84d53f9fc5a1ba4dc",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/25599d947987d8e7d32374b89386099ac4e07e20/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-boya-lecture/entry-detail.png",
+      "files": {
+        "entry-detail.webp": {
+          "bytes": 843352,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "64e7254e301e733b9fd53e0495f3e8c5f173b3fab55d2ca9dd542c621071e3f3",
+          "lossless": true
+        },
+        "display/entry-detail-640.webp": {
+          "bytes": 20812,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "4c93e3f8ca9cd36aa05cc0524a5851cdebcfcacb4db60a80f9a741c8f5292e78",
+          "lossless": false
+        }
+      }
+    },
+    "facade-detail": {
+      "source_path": "facade-detail.png",
+      "source_bytes": 1448382,
+      "source_sha256": "80500a64d3b7d781138e2aa40e323a0766d1660e4b5f4c3fc32065307ce38a2f",
+      "source_rgba_sha256": "cb3ae05db090b303823872e3f122dba6d90eac3151cfc5ca19cf8b9a781e5344",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/25599d947987d8e7d32374b89386099ac4e07e20/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-boya-lecture/facade-detail.png",
+      "files": {
+        "facade-detail.webp": {
+          "bytes": 741872,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "43befc0cc95f1e1d805c859d7fb88123e6b3901bff34de9b653958ece4e149be",
+          "lossless": true
+        },
+        "display/facade-detail-640.webp": {
+          "bytes": 14796,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "544282e51c81cbbdf968465b10b7d6c3f53ec09bf54990cce2b4e4021d7d6839",
+          "lossless": false
+        }
+      }
+    },
+    "roof-detail": {
+      "source_path": "roof-detail.png",
+      "source_bytes": 1354045,
+      "source_sha256": "c0a38908e6a42c52d20b10b07d4359eee6b9a9760e00d9ff29b63be0d7266e68",
+      "source_rgba_sha256": "620d8bf31a7e508ae73fdc25a1669d4fb2c9c20afa170d0aa64b917e67a179a4",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/25599d947987d8e7d32374b89386099ac4e07e20/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-boya-lecture/roof-detail.png",
+      "files": {
+        "roof-detail.webp": {
+          "bytes": 656746,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "d4174e18d14f29436350fc4d7b259ebb38e66ad78296baff7610fe3449b586d6",
+          "lossless": true
+        },
+        "display/roof-detail-640.webp": {
+          "bytes": 13472,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "9703617f3bdec7f49a669a7a8d389a4ff5e5b9d7e53172f1e09ff350da9c068b",
+          "lossless": false
+        }
+      }
+    }
+  }
+}
