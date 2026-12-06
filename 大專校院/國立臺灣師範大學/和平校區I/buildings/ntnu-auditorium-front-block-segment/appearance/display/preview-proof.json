@@ -1,0 +1,140 @@
+{
+  "renderer": "Blender Cycles 4.3.2",
+  "archive_commit": "d3c82c510d61b15901c90654a3d2731b1caff6c4",
+  "model_sha256": {
+    "auditorium-appearance.3mf": "c08bdcaf0f56b5fa021e942b732a8909e80166fc5421f06fd8acf8016121781d",
+    "scene.blend": "87b2487fbfcaa93725f8c10996903401ddb0b2a9f62a448aef575381afff31ab",
+    "face-materials.json": "99a474c06c08d9fca9edafbdec3c214112955a41ce5ad5c2352c003a6c66c6ed",
+    "palette.json": "bf7917217a0e427c8864deaf7259e365c9eb590f6963721ebd4e0631be1ef5a2",
+    "../model.stl": "d34b42ed9d423aae22e582488c4c17c94775d21cde894f4a03a4a905c20f11bb",
+    "qa/continuous-cornice-render-manifest.json": "f9bdd1e9cae27634629320d30de1eaf31e1aa73ff6e58866a86987e483d98e75",
+    "qa/continuous-cornice-scene.json": "721bcab5519114ad4ead5461ffef757aeb1cb193896627600a81f90ecdf0ef88",
+    "qa/continuous-cornice-verification.json": "bae8e475f876a1ff6dade5c4e2d9c19da8c006b78741e10128cd93817ec694a5"
+  },
+  "views": {
+    "front": {
+      "source_path": "previews/front.png",
+      "source_bytes": 1756687,
+      "source_sha256": "1eb313af0ec6a92a57771547a0226d580a95ddf41e7ae6cf4528cd5be807ffbe",
+      "source_rgba_sha256": "bc7331c96ba1036263b37f7438f57b7cdc4be66f3f8f8e2e77619ff860650535",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d3c82c510d61b15901c90654a3d2731b1caff6c4/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E5%92%8C%E5%B9%B3%E6%A0%A1%E5%8D%80I/buildings/ntnu-auditorium-front-block-segment/appearance/previews/front.png",
+      "files": {
+        "previews/front.webp": {
+          "bytes": 498734,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "6e7234f09a1cb3cbcfa13832363dc4aa198218ab469742e580065250c34adfa8",
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "bytes": 19544,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "cefc1af730fb3b91cac41e96f5cee9c1681ba4bb8c6fd3533832bcec40a97b7c",
+          "lossless": false
+        }
+      }
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_bytes": 1566075,
+      "source_sha256": "9d84f6b1866f47a494958b7d6eeaf38c1fe8a1230faea3fc91a9e45398a7eaad",
+      "source_rgba_sha256": "c7468052614c6f23cf820aa6f387220a6231ff7ae3cb1ba8096cac117c82fdac",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d3c82c510d61b15901c90654a3d2731b1caff6c4/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E5%92%8C%E5%B9%B3%E6%A0%A1%E5%8D%80I/buildings/ntnu-auditorium-front-block-segment/appearance/previews/rear.png",
+      "files": {
+        "previews/rear.webp": {
+          "bytes": 310904,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "82e3ced727806d97e2f1c5ecf487dd57759f230a4dbbc9c9d1380a10c92723ae",
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "bytes": 5384,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "d1cb765a4f3e7776e9058bdce69c0a595d7a031dd74b9d026cbdf7ec2de1d920",
+          "lossless": false
+        }
+      }
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_bytes": 1601504,
+      "source_sha256": "4511fb2d969cb2d7f3919a6cafd6b4f2e957933ad151ccea4fd47e0e2b3c4768",
+      "source_rgba_sha256": "20aa797eec69829de322205d34d218799ddf072ca9859222a2744b5a9c32be07",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d3c82c510d61b15901c90654a3d2731b1caff6c4/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E5%92%8C%E5%B9%B3%E6%A0%A1%E5%8D%80I/buildings/ntnu-auditorium-front-block-segment/appearance/previews/top.png",
+      "files": {
+        "previews/top.webp": {
+          "bytes": 387460,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "bce1db757fcb6560ce9452ba284b2a59e841880d9309531789772960c4909ada",
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "bytes": 4066,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "6a78b295d461aa0962b65cb5835b0eb47fdf9f860be3c77dd85ff77ac198eb42",
+          "lossless": false
+        }
+      }
+    },
+    "elevation": {
+      "source_path": "previews/elevation.png",
+      "source_bytes": 1757896,
+      "source_sha256": "7c998052981d849eedaa686607f0591bdb1748cb2589009cb69a493b10077454",
+      "source_rgba_sha256": "d809fb2c6c7d7493c2daec48e9eb46501de3730fa1b771d86f742b3e34f34fdb",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d3c82c510d61b15901c90654a3d2731b1caff6c4/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E5%92%8C%E5%B9%B3%E6%A0%A1%E5%8D%80I/buildings/ntnu-auditorium-front-block-segment/appearance/previews/elevation.png",
+      "files": {
+        "previews/elevation.webp": {
+          "bytes": 558376,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "7cf136821e5518422ddb6180022e370caf7a5fe76b44758cf47fdf3b0664833a",
+          "lossless": true
+        },
+        "display/elevation-640.webp": {
+          "bytes": 17782,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "569c1c0efedfd832a365da1a02df90ed9cb2471bc37a2728e600a32d1d1536e2",
+          "lossless": false
+        }
+      }
+    }
+  }
+}
