@@ -1,0 +1,141 @@
+{
+  "renderer": "Blender Cycles 4.3.2",
+  "archive_commit": "6cb338a2c91748b1ce6f4eea4ac4a53f28d01b96",
+  "model_sha256": {
+    "model.stl": "6eb741451da41c9fa6c8689e4cf6784232a769d8503c76d914834f0cd6f115de",
+    "model.obj": "b52059591da5b9ba1a967e980c6bd732371083a59813415c57af04b80cc2a397",
+    "scene.blend": "ece94f815e8d5bdacaf690c2155288cad8f50d90a99ff8bb25d6b11260dfe04f",
+    "appearance/scene.blend": "cae86d38e59dbb7cbd50277d660e61d702206d02b32733084d696f4abeb20b88",
+    "appearance/palette.json": "d31ee6159ecb09814d92e9ed9a2f6f7503bbae8a666d41de8c631ccc45867ffb",
+    "appearance/face-materials.json": "b9eac0374c157d275dcbad76812aca96746301ec2d72a2fa3ba28f71c22a286a",
+    "appearance/source/build_appearance.py": "06943a4dbd55192e46b0f1e7be0272562085d2ddca75cfec72bfcbb86b0b53e6",
+    "appearance/source/render_appearance.py": "f55af9776226fa503baed10f60366860cd99590f3010113d1eb1a42db9338f2a",
+    "appearance/ntubiochem-appearance.3mf": "1eb4c4a0726bb9d33e97eb67437c34013095baddd85ae1adcee5e8db7f0ecfe7"
+  },
+  "views": {
+    "front": {
+      "source_path": "appearance/previews/front.png",
+      "source_bytes": 1697580,
+      "source_sha256": "643ad8f007ea7993f899f0c45393896cc040150c1f365948415bb54685d0da6e",
+      "source_rgba_sha256": "2a5856600c4c28d91d65fcd642c43a5b0eb2f395789f457eb6ce395a9175352e",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/6cb338a2c91748b1ce6f4eea4ac4a53f28d01b96/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-biochemical-sciences-front/appearance/previews/front.png",
+      "files": {
+        "appearance/previews/front.webp": {
+          "bytes": 454952,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "fb52da3946f4eca873d846161e217b075ef2f35a401d0268611af429ec8c7d62",
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "bytes": 14180,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "2dcc87755836f104f467298ec1c335226a0601b396b74ed1604d2a08b47cc1d8",
+          "lossless": false
+        }
+      }
+    },
+    "rear": {
+      "source_path": "appearance/previews/rear.png",
+      "source_bytes": 1564999,
+      "source_sha256": "313a6c9690ce1b2d9fce0a98462cd609f6b6a01f24014a165985ccedab5644b0",
+      "source_rgba_sha256": "6723e32103dcb31ba01edc43107734af83119913d2f302769c86f06b315c10e8",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/6cb338a2c91748b1ce6f4eea4ac4a53f28d01b96/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-biochemical-sciences-front/appearance/previews/rear.png",
+      "files": {
+        "appearance/previews/rear.webp": {
+          "bytes": 322688,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "f4b966eb9dac88699ac1f345f15005ffdd10a644dfaa6e3b042a9062c52294ce",
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "bytes": 5372,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "4bb89420f46756a7d312342bf251474204aa2d959845645b57513978fdce5fef",
+          "lossless": false
+        }
+      }
+    },
+    "elevation": {
+      "source_path": "appearance/previews/elevation.png",
+      "source_bytes": 1682345,
+      "source_sha256": "a027c008672fec5655a521ec5bf134c8b4fd68460fcfd6405d6bf8a9ee245cb5",
+      "source_rgba_sha256": "4dd660bfa11d613ad6db442a49122a6ea8d120aaf1181bd804d17a655a49100c",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/6cb338a2c91748b1ce6f4eea4ac4a53f28d01b96/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-biochemical-sciences-front/appearance/previews/elevation.png",
+      "files": {
+        "appearance/previews/elevation.webp": {
+          "bytes": 444962,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "8ddaf6ab3c1223e5164976d1f8e2845dbe9c5c4dbf42d9a6bd2f933ac3a66302",
+          "lossless": true
+        },
+        "display/elevation-640.webp": {
+          "bytes": 9022,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "261f8ef87abcb844e078efd04568f1de7a8866f5194b6af5a2d197929154f972",
+          "lossless": false
+        }
+      }
+    },
+    "top": {
+      "source_path": "appearance/previews/top.png",
+      "source_bytes": 1607605,
+      "source_sha256": "e9119a171f3ff57473523d6fd655a668ea238d38b4439d570eb9fa3f56bc58a1",
+      "source_rgba_sha256": "0c6cb978189c0b8246e3f3b20709db2d169347f8a8570617dc5aa2a31e27bbf9",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/6cb338a2c91748b1ce6f4eea4ac4a53f28d01b96/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-biochemical-sciences-front/appearance/previews/top.png",
+      "files": {
+        "appearance/previews/top.webp": {
+          "bytes": 448490,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "b6aa8b33f4a0c2d4a048a510ffab6d0080b573d4cd5f550afad68e0398180165",
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "bytes": 4420,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "acc723d776e2deae12a6ef8691f8743d56c72e2396ddb9205c7113f6f404d8b2",
+          "lossless": false
+        }
+      }
+    }
+  }
+}

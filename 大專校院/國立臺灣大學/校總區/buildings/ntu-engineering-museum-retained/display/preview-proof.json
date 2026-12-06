@@ -1,0 +1,141 @@
+{
+  "renderer": "Blender Cycles 4.3.2",
+  "archive_commit": "6cb338a2c91748b1ce6f4eea4ac4a53f28d01b96",
+  "model_sha256": {
+    "model.stl": "812aec55c6eca33e588f0c594b6b95928a2e8d9c95f9ac5a8bbecd4b6132076e",
+    "model.obj": "3d9fa922755e121aaff6a2a999073cc6f21454d5483c850f7fe1118f19f604d6",
+    "scene.blend": "8ca786ff6ae68c7c6084c928e9ec383d6b324511f0fb034c663554fc08d8fc82",
+    "appearance/scene.blend": "063112c2b0467d84796f9bbf5a427a8bd0213efb391d1a6d6eef306f84d1561e",
+    "appearance/palette.json": "2992f4d6c18cb3e0e2cd5ec42868c37fdb6b6260a06ac715a2ce030cb2cd0451",
+    "appearance/face-materials.json": "09b8383ad01577d94b36d1d61c77f65d6a500516e85c73b0124cd218f988a5e3",
+    "appearance/source/build_appearance.py": "6e7f189790bed1818f91333c091901749cff937600f8f08954afb92a79dda529",
+    "appearance/source/render_appearance.py": "553f2b1b69feab3ad2593f6da4dcb217d1a5970ddd3492458bf451462158e977",
+    "appearance/ntuemuseum-appearance.3mf": "a3ff9e0b810eff99291de2c405b2abd864378e8a39b589746b48f52ba60a9576"
+  },
+  "views": {
+    "front": {
+      "source_path": "appearance/previews/front.png",
+      "source_bytes": 1591936,
+      "source_sha256": "6f2c3b439a7e11a1fe64a1df9d5474df66124ce0b3b32bfc0ad6d5da60e92184",
+      "source_rgba_sha256": "af940c463f7fbec8dfac99d6277a46b79b9e800d2e8fea12778155b4b83aa3b9",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/6cb338a2c91748b1ce6f4eea4ac4a53f28d01b96/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-engineering-museum-retained/appearance/previews/front.png",
+      "files": {
+        "appearance/previews/front.webp": {
+          "bytes": 309664,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "9c07889f0fe5f0788437f4d0562b4b01547182107d3a8d202ec92e3dbbb20c13",
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "bytes": 10332,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "76d3961a25c37b124e81e3a744fb246b4b1d3cb2c81ac37158ac49d271ad8b59",
+          "lossless": false
+        }
+      }
+    },
+    "rear": {
+      "source_path": "appearance/previews/rear.png",
+      "source_bytes": 1536878,
+      "source_sha256": "ee54a3b761a2d16a91adcc9c874afe38a9d9c518d02e5395250d6dad0b3dda4a",
+      "source_rgba_sha256": "7ffd9f8a00e5132f859b5addb893ae53f74969a41460ffdcebc712b7b6d6028a",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/6cb338a2c91748b1ce6f4eea4ac4a53f28d01b96/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-engineering-museum-retained/appearance/previews/rear.png",
+      "files": {
+        "appearance/previews/rear.webp": {
+          "bytes": 236440,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "84fb8b25c29a82381fcb628fb4f5f93567544caa6e3d3e16307274786d7db534",
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "bytes": 4840,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "7827fd3977ef1979410b63e8ee4a4384629ba1af0d15b591e41e910a733b506f",
+          "lossless": false
+        }
+      }
+    },
+    "elevation": {
+      "source_path": "appearance/previews/elevation.png",
+      "source_bytes": 1572024,
+      "source_sha256": "74bfebf30b088eafd8d2b163c9d749878718404eba285c3c6ca83c44ddd36526",
+      "source_rgba_sha256": "73488a2f7a2c3cab911caa60f68545d14bd800c4c331eadb11ac03de5f7d023f",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/6cb338a2c91748b1ce6f4eea4ac4a53f28d01b96/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-engineering-museum-retained/appearance/previews/elevation.png",
+      "files": {
+        "appearance/previews/elevation.webp": {
+          "bytes": 309050,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "4847d71b5c513e49a6c6726b58477b8c6befc1872667659ea9c1179ef12485bd",
+          "lossless": true
+        },
+        "display/elevation-640.webp": {
+          "bytes": 9662,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "ad57a95b72287a2d1234d57230aee0aa87d66b750964a34d308c19121012635f",
+          "lossless": false
+        }
+      }
+    },
+    "top": {
+      "source_path": "appearance/previews/top.png",
+      "source_bytes": 1595674,
+      "source_sha256": "928d88ed27abdfad4df1ba454f4be75bc3dd8aedf243f9422ea509ef8645afb6",
+      "source_rgba_sha256": "12dc24862e8bebdbb7003311b82d87226ccfbdae3cb4a4e0890d029eb6396bb6",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/6cb338a2c91748b1ce6f4eea4ac4a53f28d01b96/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-engineering-museum-retained/appearance/previews/top.png",
+      "files": {
+        "appearance/previews/top.webp": {
+          "bytes": 383744,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "2a2394a5ebb5d0102fcc65e27f2b551dc62e4db1c447a2a2a6df6f66ace1c81c",
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "bytes": 4338,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "cf2442386bb34aad8cf3cb480c9c854bac851b13e5c87efcb8018b9b7791bab4",
+          "lossless": false
+        }
+      }
+    }
+  }
+}
