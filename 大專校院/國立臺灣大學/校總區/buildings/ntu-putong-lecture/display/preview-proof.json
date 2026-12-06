@@ -1,0 +1,141 @@
+{
+  "renderer": "Blender Cycles 4.3.2",
+  "archive_commit": "20835ad9932eb9e3cb516a0ca2182e106e5012ac",
+  "model_sha256": {
+    "model.stl": "e787eed05e65220adfc6118c4da2cf82c4a7b3247c258df38b3de592241ad8fb",
+    "model.obj": "4c738f7cf82051bce9b49ad6e4ce1d00034cce21237e03a3db6c5674becf1c86",
+    "scene.blend": "6a50715226ca482eb8ebfe088992f15962b057b2351d762b97c888ee94a5e5ec",
+    "appearance/ntuputong-appearance.3mf": "bda0cedf708ff5f3b8d6e6b4228b9ea13f8689bcf76e4641a6a4a028fc2ab416",
+    "appearance/scene.blend": "3c65e05e3784fcdaf8a1c4eea67037ddb38bd26d549c262bcde8d7642e6f2949",
+    "appearance/palette.json": "bc738854785b2417f43e35e19a393efcb2b0ffc87a2c130444c60e971d5c08d4",
+    "appearance/face-materials.json": "7bb06a823c0b276930c03da0b9b930324735297c0d142d152c06119b2858a368",
+    "appearance/rebuild-source.zip": "bf865f697d5cc5b8738bdfa9b2c95c4ea26f5f65f41272896d0c3d23072753f0",
+    "appearance/source/render_appearance.py": "25fd61b143201b5b73cd65609c1cd40d44a34ab17d248af8a7f30a595040688e"
+  },
+  "views": {
+    "front": {
+      "source_path": "appearance/previews/front.png",
+      "source_bytes": 1603266,
+      "source_sha256": "d50fa7dbf91d0182eec06e9be2bbff2e947b6be6a4eb03fcb23a1a350081f8d3",
+      "source_rgba_sha256": "4ad2f6c0c330212ac2520b7dde830af87805fb6dc7a40a732815fa2cc035c8fd",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/20835ad9932eb9e3cb516a0ca2182e106e5012ac/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-putong-lecture/appearance/previews/front.png",
+      "files": {
+        "appearance/previews/front.webp": {
+          "bytes": 338406,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "1eaf4a29cbdd3cda6313778dff9ce201d57c645a064bd6cf79c7e120fd36c511",
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "bytes": 8648,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "95fa103c2b735b7e93b7c76b00992f340f7595795aa7b4d86b038e887b0fd3bb",
+          "lossless": false
+        }
+      }
+    },
+    "rear": {
+      "source_path": "appearance/previews/rear.png",
+      "source_bytes": 1548418,
+      "source_sha256": "4dca88cc88d0ba19b595ab67068a1375bfc94940276cad4dd851a3428e67e7db",
+      "source_rgba_sha256": "c4a017a43610d04b22c23dfd33a615e9d2436f4341e33943e559793b3bdfee09",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/20835ad9932eb9e3cb516a0ca2182e106e5012ac/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-putong-lecture/appearance/previews/rear.png",
+      "files": {
+        "appearance/previews/rear.webp": {
+          "bytes": 278208,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "ee6d879476065d45bcfb4eb33865873a81957f1aa0014ec68593819d19588636",
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "bytes": 5044,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "ff4990c8c47fec9e1a750d4f6dfba35c0c6c08210d810adf9c5fbe9e5f69d41d",
+          "lossless": false
+        }
+      }
+    },
+    "elevation": {
+      "source_path": "appearance/previews/elevation.png",
+      "source_bytes": 1609440,
+      "source_sha256": "710bee5b722a777be4ff3551d5b2a5289f990068d50610c5b6b565c4878e5be2",
+      "source_rgba_sha256": "cfa9ef7359a7956dd8d2d9e118cd8c1c40ae3fa91a052d7ff4071889c28682ef",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/20835ad9932eb9e3cb516a0ca2182e106e5012ac/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-putong-lecture/appearance/previews/elevation.png",
+      "files": {
+        "appearance/previews/elevation.webp": {
+          "bytes": 357638,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "2968e5427ea3bbb92162b71d7bcdb270dcc23d769e945322ed36b4c94f2bf4dd",
+          "lossless": true
+        },
+        "display/elevation-640.webp": {
+          "bytes": 7774,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "7763615367374f725ceb1a7df7b2b28a53a299c51406273398bce729d1dec201",
+          "lossless": false
+        }
+      }
+    },
+    "top": {
+      "source_path": "appearance/previews/top.png",
+      "source_bytes": 1581353,
+      "source_sha256": "cf5eecbbe24ca10d679ed6667b005d58f1e367dbedfee437cd31b7e158ef20b3",
+      "source_rgba_sha256": "9d517b5a8394819daa76c5f2e42dcb0054148d9ad95fc2c93ffd0a43072dc642",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/20835ad9932eb9e3cb516a0ca2182e106e5012ac/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-putong-lecture/appearance/previews/top.png",
+      "files": {
+        "appearance/previews/top.webp": {
+          "bytes": 412428,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "51bafaaa1f3c8c6854c068d3506f22ec7371819b3ed1285d36e32e6380d4600a",
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "bytes": 3920,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "7d409c8438f7aa8178795496793d35ee3798e2f2aeee51a940c2471db73f554b",
+          "lossless": false
+        }
+      }
+    }
+  }
+}
