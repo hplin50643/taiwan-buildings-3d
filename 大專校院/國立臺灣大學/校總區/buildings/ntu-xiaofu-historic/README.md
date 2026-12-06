@@ -4,11 +4,10 @@
 
 以下為本模型實際網格的六視圖渲染，不是來源照片；歷史範圍與近似限制請見下文。
 
-| 前側 | 正立面 | 側面 |
-| --- | --- | --- |
-| ![前側](previews/front.png) | ![正立面](previews/front_elevation.png) | ![側面](previews/left_end.png) |
-| 背側 | 俯視 | 入口細節 |
-| ![背側](previews/rear.png) | ![俯視](previews/top.png) | ![入口細節](previews/entry_detail.png) |
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![前側](display/front-640.webp)](previews/front.webp)<br>前側 | [![正立面](display/front_elevation-640.webp)](previews/front_elevation.webp)<br>正立面 | [![側面](display/left_end-640.webp)](previews/left_end.webp)<br>側面 |
+| [![背側](display/rear-640.webp)](previews/rear.webp)<br>背側 | [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 | [![入口細節](display/entry_detail-640.webp)](previews/entry_detail.webp)<br>入口細節 |
 
 **外觀展示近似：非實測、非2026現況或試印合格宣告。**
 
@@ -25,6 +24,10 @@
 `model.stl` 單色；`model.3mf` 五種基礎材質索引；`scene.blend` 可編輯隱藏原始部件與可見合併體；`previews/` 六張實際渲染。列印請用合併模型，不要把重疊的隱藏構件一起列印。細肋與懸挑仍須依噴嘴、材料與方向試印；幾何封閉不保證可直接列印。
 
 證據見 SOURCES.md、parameters-evidence.json；重建見 REBUILD.md；完整性見 QA.json、BLEND-QA.json、manifest.json。參考照片和掃描圖不在交付封包內。
+
+## 展示圖校驗
+
+六張圖由現行網格重繪，RGBA 像素與原圖一致。點縮圖可開啟無失真大圖；[像素校驗](display/preview-proof.json)記錄原 PNG 及固定歷史來源。[歷史重建紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/09040c5d83774523f3aa26fd02342c1644cf5c38/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-xiaofu-historic/rebuild-test.json)與[歷史影像審核](https://github.com/hplin50643/taiwan-buildings-3d/blob/09040c5d83774523f3aa26fd02342c1644cf5c38/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-xiaofu-historic/visual-review.json)不改寫。
 
 ## 模型下載
 

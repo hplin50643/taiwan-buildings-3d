@@ -1,0 +1,204 @@
+{
+  "renderer": "Blender Cycles 4.3.2",
+  "archive_commit": "09040c5d83774523f3aa26fd02342c1644cf5c38",
+  "model_sha256": {
+    "model.stl": "0ab75681e39d7f203bd576e7a876bee9d0cd627c423336e36e634af43201f6ed",
+    "model.3mf": "9de9af4e6d88103cdbf680ae3cb07438c39642d58099fdd888ca374bc2f3a824",
+    "scene.blend": "d4f647ddb7357cf10cf59a97c40f1a6dd6261c4bb978f1503e303fce5bd88ff7",
+    "mesh-data.npz": "34f78cebe02273aef68e16df4febb320bfc79a2b62abf6dfe4c04b000de5b418",
+    "render-manifest.json": "8c8cbdbe51c0a3a4265ac1f997ba8a5f107d8be4633657990518cf17743c7cd4",
+    "BLEND-QA.json": "941d0973c1bb3586224bce48a4f7a6b900eb3264f7b5d1f2da1584831fd506f1",
+    "QA.json": "e03e1038db07b0944a002124b1cf786af559d99a58b7ce139471faea1e1e1566",
+    "render_model.py": "6c5c47dc6d395f7b7b9e5dabe27d85325fa7a29322248ed4cea4bb3810207ba8",
+    "visual-review.json": "a3a1a2e87cf9dc1aa15d74622c449324752c551805b1f15151c7e2db6feacea9",
+    "rebuild-test.json": "7f9476e7603165ad236abaf2ede1434fee10bd127d77e398145bd43a968e4dee"
+  },
+  "views": {
+    "front": {
+      "source_path": "previews/front.png",
+      "source_bytes": 1288848,
+      "source_sha256": "588c8f3a7ebfaa97c271e8852dfb39d711f5a7ee6d39fdf66809e581b3968a5b",
+      "source_rgba_sha256": "7e48eacf12e8cd54b19e85fe1564927509d971f31a7ba1166492a8396828e0c3",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/09040c5d83774523f3aa26fd02342c1644cf5c38/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-xiaofu-historic/previews/front.png",
+      "files": {
+        "previews/front.webp": {
+          "bytes": 451102,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "34f08e4fb869a4cfacd065e8dba29f749ccbdbc66ef3b50ad9ee3ee47c967553",
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "bytes": 13230,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "12a0400ec4c5fd7a5b7a00c1623e496e339aa8c5ee9060fe892279abcc7ec728",
+          "lossless": false
+        }
+      }
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_bytes": 1249192,
+      "source_sha256": "1c21d0cb93e958d45873a5a2f919b582bf1c1295f8868031987859d34eef6fa7",
+      "source_rgba_sha256": "b1c8d0e937e787f1581176c05dc9f3621811c9ea440511769d15e9b92718e6b1",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/09040c5d83774523f3aa26fd02342c1644cf5c38/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-xiaofu-historic/previews/rear.png",
+      "files": {
+        "previews/rear.webp": {
+          "bytes": 415598,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "1868339b83fafc3ea46c92f40bdb4f8fa53583a84e61c0f4157038662399aa7f",
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "bytes": 8026,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "151fd222b2571f8fc874ec51120edd5bd42998b221017a732569565f15cff21f",
+          "lossless": false
+        }
+      }
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_bytes": 1430306,
+      "source_sha256": "dcbc74b2444b107f6fc0643f06b7b9004c686a92856fe6c00aead17275c771a2",
+      "source_rgba_sha256": "b516ae7e04a38d7ce4a8de2abd9ab38c2d51805bd899c002f6592adc02e71f61",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/09040c5d83774523f3aa26fd02342c1644cf5c38/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-xiaofu-historic/previews/top.png",
+      "files": {
+        "previews/top.webp": {
+          "bytes": 588996,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "f4d7203f948d0a5635f9c52f2619b46b52b13bf92099634a8af2b3394deab07a",
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "bytes": 6604,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "dafe022357344db32dcc33b1a877ff2c2106fadd5ad2b9ca5d489877a2b1ecff",
+          "lossless": false
+        }
+      }
+    },
+    "front_elevation": {
+      "source_path": "previews/front_elevation.png",
+      "source_bytes": 1154405,
+      "source_sha256": "a2b6b897899607a1c1c982af3d594497d8a58004daf79a531fb19e60685f0814",
+      "source_rgba_sha256": "deadf8c7a073cae31e3d8cfb65beb589a461b1b19dde8c822cd5a4225ca3cba7",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/09040c5d83774523f3aa26fd02342c1644cf5c38/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-xiaofu-historic/previews/front_elevation.png",
+      "files": {
+        "previews/front_elevation.webp": {
+          "bytes": 261700,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "af2aec726b5ed0dcfe2a5a0cae3c6c5d54b1fd98474925695637da1f395464d4",
+          "lossless": true
+        },
+        "display/front_elevation-640.webp": {
+          "bytes": 6790,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "fa5dab2f45a011d45c27eb9553ddb439bf93624f3c5ad156d599db4f2582372a",
+          "lossless": false
+        }
+      }
+    },
+    "left_end": {
+      "source_path": "previews/left_end.png",
+      "source_bytes": 1120083,
+      "source_sha256": "ba5558aea40b08fba039d7265b698efcfcdf0ecf85621c4dd6c814827ddb5b17",
+      "source_rgba_sha256": "0f5c4cd7e86db6a36a871d5c2f2194e37f4a557d418a6509ead558d4f6df7f7a",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/09040c5d83774523f3aa26fd02342c1644cf5c38/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-xiaofu-historic/previews/left_end.png",
+      "files": {
+        "previews/left_end.webp": {
+          "bytes": 190262,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "74862b6ac9d436dc4f4e82d8db6fbe6c13a63c488c23a7af5334cd9068556d4c",
+          "lossless": true
+        },
+        "display/left_end-640.webp": {
+          "bytes": 2236,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "ade63d07842c8b63ab887b6b987fcef9761ae96bad4e474eff07a3d23b1dc552",
+          "lossless": false
+        }
+      }
+    },
+    "entry_detail": {
+      "source_path": "previews/entry_detail.png",
+      "source_bytes": 1752246,
+      "source_sha256": "ee8a596856b0a65ad5f548b03ac93f7f1e1a43c2778843edaeb959b498c25c78",
+      "source_rgba_sha256": "11155d2a93254eec524afa6326afc3c69040ad37d3d0ca5e81ddbaebdafdd9c8",
+      "source_size": [
+        1200,
+        900
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/09040c5d83774523f3aa26fd02342c1644cf5c38/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-xiaofu-historic/previews/entry_detail.png",
+      "files": {
+        "previews/entry_detail.webp": {
+          "bytes": 1028666,
+          "size": [
+            1200,
+            900
+          ],
+          "sha256": "0da2fe064ebbdc035adc8648bf378d1fabaead02c3455743914479fae3a960e0",
+          "lossless": true
+        },
+        "display/entry_detail-640.webp": {
+          "bytes": 25134,
+          "size": [
+            640,
+            480
+          ],
+          "sha256": "7607ef1f275565423e682ba2589c29b4453387a96e5788acebbf31b0070ecbb8",
+          "lossless": false
+        }
+      }
+    }
+  }
+}

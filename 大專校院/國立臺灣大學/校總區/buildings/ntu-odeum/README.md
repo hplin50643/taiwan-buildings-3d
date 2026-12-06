@@ -4,7 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![前側實際模型](previews/front.png) | ![背側實際模型](previews/rear.png) |  |
+| [![前側](display/front-640.webp)](previews/front.webp)<br>前側 | [![背側](display/rear-640.webp)](previews/rear.webp)<br>背側 | [![正立面](display/front_elevation-640.webp)](previews/front_elevation.webp)<br>正立面 |
+| [![側面](display/left_end-640.webp)](previews/left_end.webp)<br>側面 | [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 | [![入口細節](display/entry_detail-640.webp)](previews/entry_detail.webp)<br>入口細節 |
 
 **外觀展示近似：非實測、非2026現況或試印合格宣告。**
 
@@ -22,12 +23,14 @@
 ## 檔案與驗證
 model.stl：單一閉合實體；model.3mf：相同幾何及11色基礎材質；scene.blend：相同可見網格＋隱藏可編輯分件；previews/：6張實際網格渲染；build_model.py/render_model.py及requirements.txt/REBUILD.md可重建。
 
-QA.json檢查拓樸及跨格式一致，BLEND-QA.json驗證場景一致，visual-review.json為獨立來源/外觀審核。通過不等於可直接列印；細框約0.27～0.48mm，可能小於噴嘴需求，未驗支撐/切片/材質映射，**未實體試印**。縮放需重新評估最小厚度。
+QA.json檢查拓樸及跨格式一致，BLEND-QA.json驗證場景一致，[歷史來源與外觀審核](https://github.com/hplin50643/taiwan-buildings-3d/blob/09040c5d83774523f3aa26fd02342c1644cf5c38/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-odeum/visual-review.json)保留當時紀錄。通過不等於可直接列印；細框約0.27～0.48mm，可能小於噴嘴需求，未驗支撐/切片/材質映射，**未實體試印**。縮放需重新評估最小厚度。
 
-只公開自製幾何、腳本、文件與渲染；來源照片/PDF留私人參考區，未嵌入BLEND或包入ZIP。上傳待核時不重複發布、不假造commit。
+只公開自製幾何、腳本、文件與渲染；來源照片/PDF留私人參考區，未嵌入BLEND或包入ZIP。
 
-## 實際模型預覽與下載
+## 展示圖校驗
 
+六張圖由現行網格重繪，RGBA 像素與原圖一致。點縮圖可開啟無失真大圖；[像素校驗](display/preview-proof.json)記錄原 PNG 及固定歷史來源。[歷史重建紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/09040c5d83774523f3aa26fd02342c1644cf5c38/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-odeum/rebuild-test.json)與[歷史影像審核](https://github.com/hplin50643/taiwan-buildings-3d/blob/09040c5d83774523f3aa26fd02342c1644cf5c38/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-odeum/visual-review.json)不改寫。
 
+## 模型下載
 
 [STL](model.stl) · [11色3MF](model.3mf) · [Blender場景](scene.blend) · [來源與限制](SOURCES.md) · [重建](REBUILD.md) · [返回校區](../../README.md)
