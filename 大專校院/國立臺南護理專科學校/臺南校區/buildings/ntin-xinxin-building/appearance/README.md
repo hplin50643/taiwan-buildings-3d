@@ -8,11 +8,11 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![左前斜視](previews/front.png) | ![右前斜視](previews/front-right.png) | ![正立面](previews/elevation.png) |
+| [![左前斜視](display/front-640.webp)](previews/front.webp)<br>左前斜視 | [![右前斜視](display/front-right-640.webp)](previews/front-right.webp)<br>右前斜視 | [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |
 | 左前斜視 | 右前斜視 | 正立面 |
-| ![背面](previews/rear.png) | ![左側](previews/left.png) | ![右側](previews/right.png) |
+| [![背面](display/rear-640.webp)](previews/rear.webp)<br>背面 | [![左側](display/left-640.webp)](previews/left.webp)<br>左側 | [![右側](display/right-640.webp)](previews/right.webp)<br>右側 |
 | 背面（保留中性） | 左側 | 右側 |
-| ![頂視](previews/top.png) | ![底視](previews/underside.png) | ![上廊近景](previews/gallery-detail.png) |
+| [![頂視](display/top-640.webp)](previews/top.webp)<br>頂視 | [![底視](display/underside-640.webp)](previews/underside.webp)<br>底視 | [![上廊近景](display/gallery-detail-640.webp)](previews/gallery-detail.webp)<br>上廊近景 |
 | 頂視（僅前坡灰色） | 底視 | 上廊材質近景 |
 
 ## 檔案與可編修性
@@ -55,6 +55,8 @@ python source/rebuild.py --stl ../model.stl --out ../appearance-rebuild \
 ```
 
 若工具分屬不同 Python 環境，兩個 interpreter 參數分別指定。驗證用 Blender 4.3.2，Cycles CPU、32 samples、seed 0；不同渲染版本不保證逐像素相同。腳本先驗原 STL 位元組雜湊與每個原面範圍，再輸出 3MF／Blend／九圖；不重新執行幾何生成器。凍結包不可覆寫。
+
+重繪中間 PNG 只放暫存；公開大圖是無失真 WebP。執行 `python -B source/verify_webp.py --replay ../appearance-rebuild` 核對現行檔案與獨立重繪的 RGBA。舊 PNG 專用封裝和比較程式只適用於[發布前的封存](https://github.com/hplin50643/taiwan-buildings-3d/blob/6a68024733df520677442ea7f8465410bc20f0d1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8D%97%E8%AD%B7%E7%90%86%E5%B0%88%E7%A7%91%E5%AD%B8%E6%A0%A1/%E8%87%BA%E5%8D%97%E6%A0%A1%E5%8D%80/buildings/ntin-xinxin-building/appearance/README.md)；原 QA 報告仍照舊保留。
 
 ## 已驗證項目與列印限制
 

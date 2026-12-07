@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "scope": "NTIN Xin-Xin bounded original-face appearance; additive appearance subtree only; original package remains untouched",
-  "repository": "root50643/taiwan-buildings-3d",
-  "destination": "國立臺南護理專科學校/臺南校區/buildings/ntin-xinxin-building/appearance",
+  "scope": "Current same original-face appearance with lossless WebP and 640 px display thumbnails",
+  "repository": "hplin50643/taiwan-buildings-3d",
+  "destination": "大專校院/國立臺南護理專科學校/臺南校區/buildings/ntin-xinxin-building/appearance",
   "baseline_package_rechecked_ref": "7e898c9e4231d05ef1715b807d8093a0137ba036",
   "original_stl_sha256": "d9b3a2a55439f8d7a8650942128def62f7f7d9ca505aa71c31b3ff2c4e22b161",
   "original_triangles": 3114,
@@ -13,8 +13,58 @@
   "files": [
     {
       "path": "README.md",
-      "bytes": 6888,
-      "sha256": "0a33c9794642864bb40c53de4273e318e2055db6322a228ea49a2ff3575e42d0"
+      "bytes": 7858,
+      "sha256": "3512e1e7ba5b2480d3f48f304498d36e72b92cd159548f46ac34d58d71e7c6ea"
+    },
+    {
+      "path": "display/elevation-640.webp",
+      "bytes": 8388,
+      "sha256": "46129697ac756e83fff6a909c0561086da3114926d7c11facc3fd8e3646a844a"
+    },
+    {
+      "path": "display/front-640.webp",
+      "bytes": 11666,
+      "sha256": "8af0a0a3611e41674e2c0fe5a71e08bb727c57dfb60d895a70c9c4471dac43b5"
+    },
+    {
+      "path": "display/front-right-640.webp",
+      "bytes": 11404,
+      "sha256": "78449d90b4eb90f798ba220852b3a160f271e1a1ea0d48210777834c5aae194d"
+    },
+    {
+      "path": "display/gallery-detail-640.webp",
+      "bytes": 20584,
+      "sha256": "b192d8fa6644bc2d9814d5d4cdea0bedb0720095bef156e8c72243d5c503507e"
+    },
+    {
+      "path": "display/left-640.webp",
+      "bytes": 8180,
+      "sha256": "a88eefee8bd244f8744300a364c058a3d89f84b550fa1b0397e96bc8af3f77ed"
+    },
+    {
+      "path": "display/rear-640.webp",
+      "bytes": 5576,
+      "sha256": "7fdd95a3e962973023c0f56515fd76c17d837a28bc8cfb63a33bc02398cb1cec"
+    },
+    {
+      "path": "display/render-proof.json",
+      "bytes": 9494,
+      "sha256": "8917447da41806fc33b11eb4b0b40236b97c15f2ef8082658fa91f37a71ab297"
+    },
+    {
+      "path": "display/right-640.webp",
+      "bytes": 8160,
+      "sha256": "1e4738dcd87601e66b830ff20830f3ed9de4c208b6bdb573fcbe35b3fe1c1ab1"
+    },
+    {
+      "path": "display/top-640.webp",
+      "bytes": 3488,
+      "sha256": "1d7b62076d672e50915c2d941c75d9a4e6de9d6e756ce9ca4b7bec6f384ba595"
+    },
+    {
+      "path": "display/underside-640.webp",
+      "bytes": 9960,
+      "sha256": "89ffdb916c4f79cd4cd4a4d44a4697d9a918ca070a3690bed03727f4c6b75014"
     },
     {
       "path": "face-materials.csv",
@@ -47,49 +97,49 @@
       "sha256": "3522ebaf49d0d1ed4e070f875f497dca3a5e906436a1b1de9b11d09109b26fcd"
     },
     {
-      "path": "previews/elevation.png",
-      "bytes": 1248185,
-      "sha256": "4b62b5c67dc9e8939fa8627ecc39de2d07ea1ad18fe4d6338da7cdcdefdd0246"
+      "path": "previews/elevation.webp",
+      "bytes": 334394,
+      "sha256": "b4cd4f1f8327f58589704599eaf3b51f5a1dc4fcdbec5f5965f2beb257b5833d"
     },
     {
-      "path": "previews/front-right.png",
-      "bytes": 1290269,
-      "sha256": "2519e2a38b79f8048bcd5bfca41aa343f99646780f80d610dd7d6cc39c44fbee"
+      "path": "previews/front-right.webp",
+      "bytes": 365094,
+      "sha256": "ab53aaf0c54a0b8f29c134790766a90e70c0139bda0980ba06c8f76c9fe18718"
     },
     {
-      "path": "previews/front.png",
-      "bytes": 1291615,
-      "sha256": "a159ca8f418ab190fe55ede8c39e34754647a1f934be92e81a6320feecd2ef50"
+      "path": "previews/front.webp",
+      "bytes": 362368,
+      "sha256": "b89f757ebf498dcf1fd780af0c9a73e2089c3311c6f1756caff20d8bc723e3cb"
     },
     {
-      "path": "previews/gallery-detail.png",
-      "bytes": 1641958,
-      "sha256": "c6e590ad18ae3fda34b2daa6f283198e2dec1792d62739b798544b0e50a08e6d"
+      "path": "previews/gallery-detail.webp",
+      "bytes": 861178,
+      "sha256": "56a1aa32afc8c6ab3491fa0850bbf3e4e79ba7ac21b7284e05147ea9a540c5b8"
     },
     {
-      "path": "previews/left.png",
-      "bytes": 1334643,
-      "sha256": "a368a1c41217d6168853ab56eae9b5a129e81a277752d450e5d21e88935e8e40"
+      "path": "previews/left.webp",
+      "bytes": 390426,
+      "sha256": "1f1b59cc34a8ac33b7156d0d3d3370a575ef255cb8649ad6d31304d64eaf0759"
     },
     {
-      "path": "previews/rear.png",
-      "bytes": 1203099,
-      "sha256": "a5895ce2206032d20682e583532936f18b81dc269a7c442f267928f41d325677"
+      "path": "previews/rear.webp",
+      "bytes": 306112,
+      "sha256": "f15c6f98549111966022163b8778518138c56dc1f47d32de5c09eababd829c6e"
     },
     {
-      "path": "previews/right.png",
-      "bytes": 1339042,
-      "sha256": "90f5cf1dc3c00c0bef67e55904fbe5bfaa1f54cd78ef224355e9212b162d3315"
+      "path": "previews/right.webp",
+      "bytes": 394262,
+      "sha256": "dcf72694adca3dc218bd330524c35c87097347ec78ace266b3b76a499d5c4647"
     },
     {
-      "path": "previews/top.png",
-      "bytes": 1201262,
-      "sha256": "23cdf919080ce4de3a969b6708cddf776eef557bd005a30c1a67e42ebba3ddab"
+      "path": "previews/top.webp",
+      "bytes": 327988,
+      "sha256": "c8cb5a5f8e35056a2b5535d56f2f92bbd76807d93005205bab4b40e106de3b55"
     },
     {
-      "path": "previews/underside.png",
-      "bytes": 1262276,
-      "sha256": "97fc0f177d02a5e86b7121484263360f80800e80446967aa3d6b69053e296cd4"
+      "path": "previews/underside.webp",
+      "bytes": 351122,
+      "sha256": "936b6615e03f707cfc7cb8566b66153b6b80f4f59a124db8fb8c0ee24d9289c7"
     },
     {
       "path": "qa/3mf-validation.json",
@@ -187,10 +237,16 @@
       "sha256": "e71062e8aad57449af645f2783cd3ca382beac26e05c1797577fa14bfade52d0"
     },
     {
+      "path": "source/verify_webp.py",
+      "bytes": 1687,
+      "sha256": "11bd142499d273283f7b2a2cd44e724981a77e1106f083e974cd00a111c5170d"
+    },
+    {
       "path": "sources.json",
       "bytes": 5208,
       "sha256": "64311c0e00a1d69b7b4c6e298d24e070ca1e6ac077e95063ff3765663fd3f5f1"
     }
   ],
-  "manifest_and_checksum_file_excluded_from_payload_list": true
+  "manifest_and_checksum_file_excluded_from_payload_list": true,
+  "historic_manifest": "https://github.com/hplin50643/taiwan-buildings-3d/blob/6a68024733df520677442ea7f8465410bc20f0d1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8D%97%E8%AD%B7%E7%90%86%E5%B0%88%E7%A7%91%E5%AD%B8%E6%A0%A1/%E8%87%BA%E5%8D%97%E6%A0%A1%E5%8D%80/buildings/ntin-xinxin-building/appearance/MANIFEST.json"
 }
