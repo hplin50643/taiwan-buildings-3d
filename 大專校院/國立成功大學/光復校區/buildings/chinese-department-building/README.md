@@ -6,7 +6,7 @@
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
 | [![正面斜視](display/front-640.webp)](display/front.webp)<br>正面斜視 | [![背面斜視](display/rear-640.webp)](display/rear.webp)<br>背面斜視 | [![正立面](display/elevation-640.webp)](display/elevation.webp)<br>正立面 |
-| [![頂視](display/top-640.webp)](appearance/previews/top.png)<br>頂視 |  |  |
+| [![頂視](display/top-640.webp)](display/top.webp)<br>頂視 |  |  |
 
 第十一批，光復校區。尺寸 104 × 150 × 34 mm，含底座最長邊150 mm；每件獨立比例。
 
