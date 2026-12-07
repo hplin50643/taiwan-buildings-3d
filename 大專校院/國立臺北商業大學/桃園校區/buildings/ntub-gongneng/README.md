@@ -2,16 +2,16 @@
 
 ## 模型預覽
 
-
-| 新版模型預覽 | 新版模型預覽 | 新版模型預覽 |
+| 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![正面](appearance/previews/front.png) | ![左側](appearance/previews/left.png) | ![右側](appearance/previews/right.png) |
-| ![背面](appearance/previews/rear.png) | ![俯視](appearance/previews/top.png) |  |
+| [![正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面 | [![左側](appearance/display/left-640.webp)](appearance/previews/left.webp)<br>左側 | [![右側](appearance/display/right-640.webp)](appearance/previews/right.webp)<br>右側 |
+| [![背面](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面 | [![俯視](appearance/display/top-640.webp)](appearance/previews/top.webp)<br>俯視 |  |
+
+可點縮圖開啟無失真大圖。[現行重繪與像素校驗](appearance/display/preview-proof.json)。
 
 **全形量體近似，局部立面未核；不是精確全館測繪，亦不代表2026年現況。**
 
 官方環境照片與2022–2024光電資料混合，非單一日期現況。各館獨立比例，尺寸均由照片估計，沒有固定建築比例尺。第三方原照片與PDF不包含於公開包。
-
 
 ## 已保留的外觀
 - 公能樓為B棟，圖書、行政、資訊、會議用途在同棟，不重複計棟。
