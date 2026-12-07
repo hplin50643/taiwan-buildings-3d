@@ -2,10 +2,12 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![前右視角](previews/front.png)<br>前右視角 | ![後左](previews/rear.png)<br>後左 | ![右立面](previews/elevation.png)<br>右立面 |
-| ![正立面](previews/side.png)<br>正立面 | ![俯視](previews/top.png)<br>俯視 |  |
+| [![前右視角（屋頂限域配色）](display/front-640.webp)](previews/front.webp)<br>前右視角（屋頂限域配色） | [![後左（後牆維持中性）](display/rear-640.webp)](previews/rear.webp)<br>後左（後牆維持中性） | [![右立面](display/elevation-640.webp)](previews/elevation.webp)<br>右立面 |
+| [![正立面](display/side-640.webp)](previews/side.webp)<br>正立面 | [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 |  |
 
-[後左](previews/rear.png) · [右立面](previews/elevation.png) · [正立面](previews/side.png) · [俯視](previews/top.png)
+可點縮圖開啟無失真大圖。[現行重繪與像素校驗](display/preview-proof.json)。
+
+[後左](previews/rear.webp) · [右立面](previews/elevation.webp) · [正立面](previews/side.webp) · [俯視](previews/top.webp)
 
 ## 本次九道白屋頂橫肋薄側面補色
 
@@ -23,7 +25,6 @@
 
 大林校本部既有L形圖書館，不是成均館、校門或其他學校建物。原4378面中，大型金屬覆蓋及九道橫肋頂面190個完整三角採柔白 #D9DAD5；前上層與入口向前紅坡各4面採紅褐 #984A4E。其餘4180面保持中性 #AAA79F。中性意為未確認，不代表實物皆灰色；不是全棟材質復原或2026現況。
 
-
 ## 來源與全頂點邊界
 親看官方地面VR圖書館node1正面9塊tile完整拼接及官方node5航照原圖拼接。地面節點datetime=2023/9/18 下午02:41是系統欄位，不冒充EXIF攝影日；航照1970/1/1無效預設，確切攝影年未知。不同來源不聲稱同年；不聲稱白頂於2023已存在或2026現況已核。色碼為未校色視覺代理，非實測色票。
 
@@ -38,7 +39,6 @@
 
 驗證含lib3mf strict零警告、實際材質修改/存檔/重開、Blender實際材質修改/存檔/重開與其他材質/幾何保留。乾淨重建3MF、映射、色盤及五PNG逐byte比對；Blend僅語義一致，不宣稱binary決定性。3MF為單網格整面表面色，非分色封閉體、G-code或多色FFF保證；未切片器/實體試印。原OSM比例及目估外觀限制不變，不供施工。
 
-
 ## 2026-11-13 有限外觀修正｜模型交付版
 
 原右gable +X外向完整6面0→既有紅族2，總紅14面/白190/中性4174，4378面幾何及原3材值保持。全頂點解析原斜平面及整三角支承扣端cap/servicecrown，未切界。原頂平、內坡、端框、左屋均不擴色；只紅底近似，照片可見細灰接縫/肋原未建，不聲稱完整材紋或測繪。
@@ -46,3 +46,5 @@
 模型、材質、原生視角圖與必要重建程式沿用完成候選，未改幾何或新切材界，不代表全館精確復色、現況或實體試印通過。原來源年代、工程與列印限制仍適用，舊說明與審核僅屬各自版本，本段更新上述局部範圍。
 
 本次只公開模型、必要重建輸入／腳本、預覽與說明；完整來源、比較及研究審核不隨本批交付。根目錄PUBLIC-MODEL-SHA256SUMS僅校驗所列當前產品，舊表不驗證新版。重建ZIP只含必要重建檔與本說明；歷史來源及QA連結指儲存庫既有文件，非ZIP內的新增審核附件。
+
+請在暫存副本從模型根目錄以 Blender 4.3.2 執行 `appearance/source/render_continuous_walls.py`，再用發布版的 `python appearance/verify_display.py --replay <暫存 appearance 目錄>`（需 Pillow）核對無失真 WebP 的 RGBA；重繪的中間 PNG 不入庫。 [轉換前說明與原 PNG 紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/acc21fbb1ea73958e76f9a8f0f00df6c32ae4df2/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%8D%97%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E5%A4%A7%E6%9E%97%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nhu-wujinzang-library/appearance/README.md)。

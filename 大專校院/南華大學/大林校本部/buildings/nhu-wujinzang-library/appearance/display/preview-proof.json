@@ -1,0 +1,171 @@
+{
+  "renderer": "Blender Cycles 4.3.2",
+  "archive_commit": "acc21fbb1ea73958e76f9a8f0f00df6c32ae4df2",
+  "model_sha256": {
+    "nhu-library-roofs-appearance.3mf": "4bbc88db4b93068f2880431d3d76b814f5cbfcb285d3c870c379e30904d0fc71",
+    "scene.blend": "94c8105108f99fb94ca9022c462602aafcf0b57aedd3e43edad0dd3090af37ea",
+    "face-materials.json": "2cf043f6836086490e4e4507f09e4ae9eabe06498b02b9ba3b5d2e8a91492773",
+    "palette.json": "ef734a107b48db4ddf8ecbe67ea86de2516f0463493c508ee5589cb1b456c47d",
+    "../model.stl": "99af38ad78e375e04fae9217193b2c9f22335a646d1679c05e3ab7641a3a5d75",
+    "source/render_continuous_walls.py": "7fe94e89b450c06a64dd3729d2b171156df6092a2b9f51f4a277a4d560f39c4c",
+    "source/verify_continuous_scene.py": "ae7ee19cee7a8b4d07686cb7c5bfbd604f82bd40a250ddb17df21a6836f87777",
+    "display/render-replay.json": "3f00573f0dbce1d65ccd5f0b45455b888f119718837003d76afffd908891457d"
+  },
+  "views": {
+    "elevation": {
+      "source_path": "previews/elevation.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "49b6daf36730df4e6c28079bebbfe78a01035b19524b5f1f491e2b081ddad5f6",
+      "source_bytes": 1511923,
+      "source_rgba_sha256": "4121d79c422d9a81dd1c9812e21a5f9baf5f8c958c87926912dad2344a591ace",
+      "files": {
+        "previews/elevation.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "5b2f84a4416d6b83ae3058e525a409ce38fb56addd48c5d3f82bb883c7a11110",
+          "bytes": 201498,
+          "lossless": true
+        },
+        "display/elevation-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "52e49f6e632c051cdb651e28351178b4be3cc27eed7c71d8ec92d0c63dd0e479",
+          "bytes": 5168,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/acc21fbb1ea73958e76f9a8f0f00df6c32ae4df2/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%8D%97%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E5%A4%A7%E6%9E%97%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nhu-wujinzang-library/appearance/previews/elevation.png"
+    },
+    "front": {
+      "source_path": "previews/front.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "234a53e497d0686f2241a7f7dd8dca94cd3563ea1c0d56666012e369ed4e71a5",
+      "source_bytes": 1581725,
+      "source_rgba_sha256": "4a235e1395860a952f685310294c7d2dc9e9b4dcd14a69a4c40eb974189a692a",
+      "files": {
+        "previews/front.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "92accf630c361aed8fdd8eefe490c5a3f07b0f421621095c5f52e333a3e01a49",
+          "bytes": 279520,
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "c9502c35d69a149a11990a2feebb4a4ad49f076ce1c38d9f4fac10a463d6d305",
+          "bytes": 11080,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/acc21fbb1ea73958e76f9a8f0f00df6c32ae4df2/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%8D%97%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E5%A4%A7%E6%9E%97%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nhu-wujinzang-library/appearance/previews/front.png"
+    },
+    "side": {
+      "source_path": "previews/side.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "240b4cbb52b50f94f59f0ed02084793e0170d9a49360c68279b69592a054860e",
+      "source_bytes": 1525484,
+      "source_rgba_sha256": "6d7ba23e30b7ecdcaeaef2841fe741da0a9362cf4a0808ef8c0c4bfef98547eb",
+      "files": {
+        "previews/side.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "f8ae0c331fa0ec428414837ca49ca906bbf3a2271a34df68d6b2375221b246c3",
+          "bytes": 203276,
+          "lossless": true
+        },
+        "display/side-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "cf182f96883ece90646114050a80fbfba03e54b6953f490b28cb5697e7ff7e9d",
+          "bytes": 5398,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/acc21fbb1ea73958e76f9a8f0f00df6c32ae4df2/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%8D%97%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E5%A4%A7%E6%9E%97%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nhu-wujinzang-library/appearance/previews/side.png"
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "52ee9edc36ce4466fa80a7c3fdaf60534ede8bc5199226138aa5eb0500a71eb7",
+      "source_bytes": 1723200,
+      "source_rgba_sha256": "4c100aa8f9fc86f3a548de8ab6c86f3fa4d541007873d66e8f91e1afac5a4c6c",
+      "files": {
+        "previews/top.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "e8ab66e8212420551c2045bd29f9deae507545b7ca9f362951c59bd1ac854acb",
+          "bytes": 600912,
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "19e5722bc4293212d82b51475f9d0052d3652c090650a4cdeab551c7ca29322c",
+          "bytes": 7494,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/acc21fbb1ea73958e76f9a8f0f00df6c32ae4df2/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%8D%97%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E5%A4%A7%E6%9E%97%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nhu-wujinzang-library/appearance/previews/top.png"
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "546e6e1c27cee737af3863735de0b9cad37fa93427274a1e999ac8d97417200d",
+      "source_bytes": 1577688,
+      "source_rgba_sha256": "7263fd563f519b5f4a0acc118655b68ab36342c8315ad49e67720fbcb5b93a4a",
+      "files": {
+        "previews/rear.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "f6ef437ba33ee7eef2a346613b28f95b83b20c7bb5cf729ed31acf079d658f82",
+          "bytes": 288838,
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "0fcc9c9304c5dae1ccc189b1c4bf546f7d01c64100db253ae299e98adcb1487d",
+          "bytes": 8740,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/acc21fbb1ea73958e76f9a8f0f00df6c32ae4df2/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%8D%97%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E5%A4%A7%E6%9E%97%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nhu-wujinzang-library/appearance/previews/rear.png"
+    }
+  }
+}
