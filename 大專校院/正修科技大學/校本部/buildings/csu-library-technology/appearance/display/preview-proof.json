@@ -1,0 +1,172 @@
+{
+  "renderer": "Blender Cycles 4.3.2",
+  "archive_commit": "e988b6a65884f1febedc5ba391707ed53bb8573e",
+  "model_sha256": {
+    "csu-library-technology-appearance.3mf": "1047303349a5700c202a3467b5520c831dde7174ce46c75ddaa9d9f9aa9bbccb",
+    "scene.blend": "538ee356ca3eb694efb65a4f26753fa5f5fd3a7488c05a93cce90bb5965054f5",
+    "face-materials.json": "310f4cfa356e7e9b842f6e915d612967877fc78f5cffd94e50f5ed00909f2fb4",
+    "palette.json": "adec3c72508ee6364c71eb4778e720c5b16d3a38a41d88d61d2313df70852d83",
+    "../model.stl": "edb390f84447a873ddcbfc2522f2e12d952b78248a4594983fa5bc4d00b7a50c",
+    "source/render_appearance.py": "020f555510cefa5d6b71a2871f3671e9628425f596867a2c6ca02eede2ef96e7",
+    "source/verify_scene.py": "7419dc8b2de1bbbea2a80ff533d2275559df9bd47184b14d9472aeffcee09c28",
+    "display/render-replay.json": "d2c99b58c7866ca9c7db58880d4945e1d5473a19273586fe33f1907e2cd1eb85",
+    "display/scene-replay.json": "3327d94a2bdc0369f712228e658c75148a29e60d0fa384e688969c68c8eec2ff"
+  },
+  "views": {
+    "left": {
+      "source_path": "previews/left.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "fefa795ac52ddb9b7e582e633225f3cfe82ba48afc8fc2e4ce66a5c501a30d53",
+      "source_bytes": 1557859,
+      "source_rgba_sha256": "1e406d1d702fc7f0ba43ba6d393313f746a1105fb454b7a4eceeddd07dff350d",
+      "files": {
+        "previews/left.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "41c4d068abe68d5948ecd77e4caf0673704d6e45daa984a88cdd1db788c1f0f9",
+          "bytes": 235230,
+          "lossless": true
+        },
+        "display/left-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "2c68f08cc4da008492bda72f5eab539ac18dfe2aea748bab74695b40e598abd7",
+          "bytes": 6856,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/e988b6a65884f1febedc5ba391707ed53bb8573e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%AD%A3%E4%BF%AE%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/csu-library-technology/appearance/previews/left.png"
+    },
+    "front": {
+      "source_path": "previews/front.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "c39beca5b177faec60c0416ae9a1075065e89f83bf257022f51bc0864ca1c1d0",
+      "source_bytes": 1629501,
+      "source_rgba_sha256": "bbdbf6b14742a1b22f194592168e2515fd24fc2811be69468ab38082a9c2a2a6",
+      "files": {
+        "previews/front.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "e44d4e84499e38afbdc7ff71178c54fe5eee734e0cc5e395b512dbce79434ebc",
+          "bytes": 323978,
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "b95e4924a1091a3f43f5ad29568f9a57237735ba720f87c9e75dcb479da8ee0a",
+          "bytes": 12028,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/e988b6a65884f1febedc5ba391707ed53bb8573e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%AD%A3%E4%BF%AE%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/csu-library-technology/appearance/previews/front.png"
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "30dd3eda7e1671035b9ec78ec50519a787d9e3b06d9f23b4a0b89ceac1af1154",
+      "source_bytes": 1579129,
+      "source_rgba_sha256": "c2cea837d27177401bb8182d0237b5700cfa319c74054f7ca6df2eea34c60811",
+      "files": {
+        "previews/top.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "b9c17b7590842f6181809fc60ce7f98d0d1ed84980dfe9158fc0817a02f807da",
+          "bytes": 296398,
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "82dd5790b50de1a7bf0b393c63f691d7f2c9b12ff3b5bbb0ea1ea6bb1fd3cda4",
+          "bytes": 5730,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/e988b6a65884f1febedc5ba391707ed53bb8573e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%AD%A3%E4%BF%AE%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/csu-library-technology/appearance/previews/top.png"
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "3c545d278130d67cae3db372950ce3190a37c6f558fa040ae08ca896d0e8bc7e",
+      "source_bytes": 1562615,
+      "source_rgba_sha256": "0259818232bc085872f0a43addef43328054715845f4ad03c56e6670982abe43",
+      "files": {
+        "previews/rear.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "d65f3447718c7c15702936ef1f588576071ddda89586c0c4e9319d3522bbc8cd",
+          "bytes": 259242,
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "f4adc41d10f0aa092f9f3b3797d2309675f0ba99a3f04833c75836dbcb6c4b9f",
+          "bytes": 5082,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/e988b6a65884f1febedc5ba391707ed53bb8573e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%AD%A3%E4%BF%AE%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/csu-library-technology/appearance/previews/rear.png"
+    },
+    "right": {
+      "source_path": "previews/right.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "d1515607d6293dca3c205f3a820697a37f1055db603059571d37d91bd54e3f8d",
+      "source_bytes": 1568296,
+      "source_rgba_sha256": "bef4ccd54351bf7142e26bae2054bc4eaabbacdcf90f3cc985935248c90f50aa",
+      "files": {
+        "previews/right.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "1aaad7c43e01b4f4855e5ab2a6b0f4fbf4114f6ece44c54145a1ccebf76cd481",
+          "bytes": 250820,
+          "lossless": true
+        },
+        "display/right-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "527572f2f03e4ff6f69111409b53ca82765866ad2e0a426ce0f93c493f51bc5b",
+          "bytes": 7458,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/e988b6a65884f1febedc5ba391707ed53bb8573e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%AD%A3%E4%BF%AE%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/csu-library-technology/appearance/previews/right.png"
+    }
+  }
+}

@@ -4,13 +4,15 @@
 
 - [彩色3MF](csu-library-technology-appearance.3mf)：單網格、全部原頂點與原面、兩個獨立可改材質。
 - [可編輯Blender](scene.blend)：原面不變；隔離副本實改材質／頂點、保存／重開檢查。
-- [正面](previews/front.png)・[左側](previews/left.png)・[右側](previews/right.png)・[背面](previews/rear.png)・[俯視](previews/top.png)
+- [正面](previews/front.webp)・[左側](previews/left.webp)・[右側](previews/right.webp)・[背面](previews/rear.webp)・[俯視](previews/top.webp)
 - [可重建來源ZIP](rebuild-source.zip)：解壓後依序執行 appearance/source/build_appearance.py、verify_exchange.py，再用 Blender --background --python 執行 render_appearance.py、verify_scene.py。numpy、lib3mf 2.5.0、Blender 4.3.2。
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>![正面](previews/front.png) | 左側<br>![左側](previews/left.png) | 右側<br>![右側](previews/right.png) |
-| 背面<br>![背面](previews/rear.png) | 俯視<br>![俯視](previews/top.png) |  |
+| [![正面](display/front-640.webp)](previews/front.webp)<br>正面 | [![左側](display/left-640.webp)](previews/left.webp)<br>左側 | [![右側](display/right-640.webp)](previews/right.webp)<br>右側 |
+| [![背面](display/rear-640.webp)](previews/rear.webp)<br>背面 | [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 |  |
+
+可點縮圖開啟無失真大圖。[現行重繪與像素校驗](display/preview-proof.json)。
 
 ## 有限範圍
 逆原150°旋轉與1.209283792097708等比縮放，以實叉積外法向及全部三頂點測試110個有限平面／原48-chord段；local容差3e−5。沒有centroid近似、切三角、分割或新增玻璃幾何。普通32窗因白肋／冷氣混界拒絕；壁畫、下D筒樹遮域、框、環、灰頭、百葉、opaque牆、低閱讀台、屋頂、底座與其他面均不染。證據色界不宣稱材料接縫。原模型未描繪壁畫，本次未刪改藝術圖紋。
@@ -22,3 +24,5 @@
 
 ## 來源與權利
 見[SOURCES.md](SOURCES.md)與[LICENSE-NOTICE.md](LICENSE-NOTICE.md)。原影像只私下觀察，不附照片、裁圖、貼圖、壁畫或原刊文字。2024來源不等於2026現況。技術完成不等於第三方權利清除或法律適用保證。
+
+請在暫存副本從模型根目錄以 Blender 4.3.2 執行 `appearance/source/render_appearance.py`，再用發布版的 `python appearance/verify_display.py --replay <暫存 appearance 目錄>`（需 Pillow）核對無失真 WebP 的 RGBA。現行 `appearance/source/verify_scene.py` 也以 WebP 像素驗證，不提交重繪的中間 PNG。 [遷移前說明與驗證紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/e988b6a65884f1febedc5ba391707ed53bb8573e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%AD%A3%E4%BF%AE%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/csu-library-technology/appearance/README.md)。
