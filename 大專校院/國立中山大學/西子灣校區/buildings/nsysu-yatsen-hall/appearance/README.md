@@ -4,13 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>![正面](previews/front.png) | 背面<br>![背面](previews/rear.png) |  |
-
-[正立面](previews/elevation.png) · [側面](previews/side.png) · [俯視](previews/top.png)
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 正立面<br>![正立面](previews/elevation.png) | 側面<br>![側面](previews/side.png) | 俯視<br>![俯視](previews/top.png) |
+| [![正面](display/front-640.webp)](previews/front.webp)<br>正面 | [![背面](display/rear-640.webp)](previews/rear.webp)<br>背面 |  |
+| [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 | [![側面](display/side-640.webp)](previews/side.webp)<br>側面 | [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 |
 
 ## 範圍與限制
 官方未標年的完整實拍2、3支持正面上部磚牆51面與門廊前磚欄板2面，合計53個原完整三角採低飽和磚紅 #AE6C58；其餘3057面保持中性 #AAA79F。此為模型既有**磚牆主平面粗外觀代理**，不是細外皮精密還原。窄灰壓頂、字樣、磚縫及污漬未建，沒有切面造色條；屋頂水平面仍為中性。弧洞內表面、側背、白梁柱、玻璃陰影、底座均不擴染；側牆灰裙基界面不清，整片不選。
@@ -22,7 +17,7 @@
 ## 重建
 Python安裝 source/requirements.txt，同層上級放原model.stl。執行 python source/build_appearance.py、python source/verify_material_boundaries.py、python source/verify_exchange.py；Blender 4.3.2 執行 blender -b -t 2 -P source/render_appearance.py，再 blender -b -t 2 -P source/verify_scene.py。交換strict零warning並真edit-save-reopen；Blend可編輯材質。乾淨第二目錄3MF/maps/palette/五PNG逐bytes一致，Blend以語義一致驗證，不宣稱二進位一致。
 
-[交換QA](qa/exchange-validation.json) · [Blend QA](qa/scene-validation.json) · [獨立重建QA](qa/rebuild-validation.json) · [校驗碼](SHA256SUMS) · [權利說明](LICENSE-NOTICE.md)
+[交換QA](qa/exchange-validation.json) · [Blend QA](qa/scene-validation.json) · [獨立重建QA](qa/rebuild-validation.json) · [舊版校驗碼](https://github.com/hplin50643/taiwan-buildings-3d/blob/6ecd8f1b5019a226b02d7dd8502d47af00889ae1/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%B8/%E8%A5%BF%E5%AD%90%E7%81%A3%E6%A0%A1%E5%8D%80/buildings/nsysu-yatsen-hall/appearance/SHA256SUMS) · [現行校驗清單](../PUBLIC-MODEL-SHA256SUMS) · [權利說明](LICENSE-NOTICE.md)
 
 
 ## 2026-11-13 有限外觀修正｜模型交付版
@@ -37,3 +32,5 @@ Python安裝 source/requirements.txt，同層上級放原model.stl。執行 pyth
 原7格梁數量/梁寬厚/端點均粗代理，無逐點測繪，細接縫/燈具未建，不以陰影判異材。原3110面及原2材、其餘3080indices（含53舊磚面）保持。兩照未標年，2020整建新聞不證照片年代或2026現況。原工程限制與未知背頂保留，非新製造QA/切片或試印。
 模型與原生視角圖沿用完成候選的原bytes；不改幾何、不增加分界、不稱全棟精確配色或實體試印通過。公開預覽只含模型，不含新增圖片文字。原來源年代、工程及列印限制仍適用。先前敘述與審核屬其原版本，本段僅更新上述局部範圍。
 本次只交付模型、必要重建輸入/腳本、預覽與此說明；完整研究與獨立審核紀錄另行保留，不在本批公開。PUBLIC-MODEL-SHA256SUMS只核本次所列公開產品，舊校驗與QA不代表本次新版。
+
+現行展示的 [像素驗證與原圖紀錄](display/preview-proof.json) 對應上列五張視角，小圖可點開無失真 WebP。重繪請在暫存模型副本先建立 `appearance/qa-beam-continuation`，用 Blender 4.3.2 執行原渲染腳本，再執行 `python appearance/verify_display.py --replay <暫存副本的 appearance 路徑>`（需要 Pillow）。中間 PNG 不提交。

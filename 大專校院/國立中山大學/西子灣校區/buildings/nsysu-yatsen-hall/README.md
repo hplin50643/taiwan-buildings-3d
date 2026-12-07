@@ -5,7 +5,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![前上磚牆及前欄板粗外觀代理](appearance/previews/front.png) |  |  |
+| [![前上磚牆及前欄板粗外觀代理](appearance/display/front-640.webp)](appearance/previews/front.webp) |  |  |
 
 ## 前上磚牆與門廊前欄板限域配色（2026-10-22）
 
