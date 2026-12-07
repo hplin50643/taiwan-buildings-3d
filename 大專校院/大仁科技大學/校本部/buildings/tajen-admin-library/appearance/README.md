@@ -2,8 +2,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>![正面](previews/front.png) | 左面<br>![左面](previews/left.png) | 右面<br>![右面](previews/right.png) |
-| 背面<br>![背面](previews/rear.png) | 頂面<br>![頂面](previews/top.png) |  |
+| [![正面](display/front-640.webp)](previews/front.webp)<br>正面 | [![左面](display/left-640.webp)](previews/left.webp)<br>左面 | [![右面](display/right-640.webp)](previews/right.webp)<br>右面 |
+| [![背面](display/rear-640.webp)](previews/rear.webp)<br>背面 | [![頂面](display/top-640.webp)](previews/top.webp)<br>頂面 |  |
+
+點縮圖可開啟無失真大圖。[現行模型與圖片校驗](display/preview-proof.json)。
 
 ## 本次獨立東低翼北牆有限延色
 
@@ -17,7 +19,7 @@
 
 原模型製造風險、簡化、短段與切片問題及歷史 QA 全保留；本次 strict 3MF／封閉流形／精確交換 PASS 不是實體試印、全域壁厚或支撐保證。root 的原 STL、OBJ、scene、生成器、預覽與校驗檔不動。新彩色版本位於 appearance；歷史 appearance/qa、舊 source 程式、rebuild-source.zip、SHA256SUMS、SOURCES 原樣保留，仍描述原 450 色面版本。palette 內歷史 scope 也不改，現版延色範圍以本段及 qa-continuous-lowwing 為準。
 
-新 mesh-data.npz、face-materials.json、tajen-admin-library-appearance.3mf、scene.blend 與十張 previews 經精確交換與 Blender 獨立材質／頂點改存重開、原 scene 重渲染核對。新 QA 在 qa-continuous-lowwing，當前 hashes 在 CONTINUATION-SHA256SUMS；兩份獨審原樣納入。以 python appearance/source/build_continuous_lowwing.py 重建，verify_continuous_exchange.py 驗證；Blender 執行 render_continuous_lowwing.py 與 verify_continuous_scene.py。新 rebuild-continuous-source.zip 隔離精確重建與 strict 交換驗證。此為本地準備，不能解讀為已上傳。
+新 mesh-data.npz、face-materials.json、tajen-admin-library-appearance.3mf、scene.blend 與十張 previews 經精確交換與 Blender 獨立材質／頂點改存重開、原 scene 重渲染核對。新 QA 在 qa-continuous-lowwing，當前 hashes 在 CONTINUATION-SHA256SUMS；兩份獨審原樣納入。以 python appearance/source/build_continuous_lowwing.py 重建，verify_continuous_exchange.py 驗證；Blender 執行 render_continuous_lowwing.py 與 verify_continuous_scene.py。新 rebuild-continuous-source.zip 隔離精確重建與 strict 交換驗證。
 
 本輪全部原物件屬性與完整材質定義皆保留，僅 2 個指定面的材質指派延伸；原 palette scope 保留歷史文字，現行範圍以本節為準。舊校驗表與 QA 保留歷史 bytes，根 PUBLIC-MODEL-SHA256SUMS 與 appearance/CONTINUATION-SHA256SUMS 為現行校驗。
 
@@ -26,9 +28,8 @@
 既有模型的局部材質改善，新增模型套數為零；不是整樓全彩復原，也不是2026現況調查。
 
 - [三材質3MF](tajen-admin-library-appearance.3mf) · [可編輯Blender](scene.blend) · [材質表](palette.json) · [逐面對照](face-materials.json)
-- [正面](previews/front.png) · [左面](previews/left.png) · [右面](previews/right.png) · [背面](previews/rear.png) · [頂面](previews/top.png)
+- [正面](previews/front.webp) · [左面](previews/left.webp) · [右面](previews/right.webp) · [背面](previews/rear.webp) · [頂面](previews/top.webp)
 - [來源與年代](SOURCES.md) · [授權說明](LICENSE-NOTICE.md) · [重建原始碼包](rebuild-source.zip)
-
 
 4096個原三角面保留座標與面序，原STL bytes完全不動。僅官方照片支持的東低翼連續粉色外皮162面／1420.309600平方毫米，以及南／東實有凹入暗窗背288面／3082.914176平方毫米；合計450面／4503.223776平方毫米，其餘3646面維持中性。147有限群組全部三頂點須在同一有限平面及邊界內，實際叉積法向吻合；逐組驗證canonical原面序，4個原本無面的群組維持0面。不以中心點選取、切面、重三角化或新增玻璃。
 
@@ -37,5 +38,7 @@
 ## 原始幾何與製造警示完整保留
 原模型是照片近似，不是完整圖面測繪。北方未知窗省略、屋頂尺度高度不確定、柱廊粗略且部分推測。本次配色不修復原幾何或製造限制。原39局部截面損失、1054作者短首段樣本、2331獨立密樣短首段仍然存在；長支撐根不能抹去短首段，非角點損失不為零。南／東窗淺浮雕與東帶最小尺度限制保留。原QA.md早期pending與independent-review.md後續serial402接受屬不同歷史階段，不能改寫成這次無條件全通過。本輪未重跑完整壁厚、自交、切片器或實體試印，交換材質／拓撲檢查不等於製造保證。
 
-## 重建與交換驗證
+## 前版重建與交換驗證（歷史）
 appearance上層保留原model.stl，安裝source/requirements.txt；執行 `python source/build_appearance.py`、`python source/verify_exchange.py`，再用Blender執行 `source/render_appearance.py` 與 `source/verify_scene.py`。固定Cycles CPU種子生成完整五圖，PNG移除時間metadata。乾淨重建比較3MF、map、palette及五圖bytes；Blend比較真頂點與材質語義，不宣稱Blend二進位一致。兩格式皆實際編輯材質存讀，Blend另實際編輯頂點存讀並從交付檔reopen render核對。
+
+在暫存副本用 Blender 4.3.2 執行 `source/render_continuous_lowwing.py`，再執行 `python3 verify_display.py --replay <暫存 appearance 路徑>`（需 Pillow）檢查所有重繪像素。歷史 QA、校驗及重建包不改；原新版展示 PNG 的固定提交連結與原始 SHA-256 見[圖片校驗](display/preview-proof.json)。

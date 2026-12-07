@@ -1,0 +1,327 @@
+{
+  "renderer": "Blender 4.3.2 Cycles",
+  "archive_commit": "88e0385d52c0f57b4b621a27ba22be3059593c98",
+  "model_sha256": {
+    "tajen-admin-library-appearance.3mf": "7f3612c830a0279c7e76b92d71831afed09776198c625f2e8e8ae3916c40bc49",
+    "scene.blend": "693d15a2619ac96425910922036efa0f1cb7c458a26549fac9f4f846fbe88c17",
+    "palette.json": "b61455413c0cb1aa16ff9453d6cd5ddcdf78a9a39ed2a086f0b0eb122b39ff16",
+    "mesh-data.npz": "bdd93be9dd82213c2a7a3ef7b97987da509cc83bee42fdae699b7f37318f6f35",
+    "../model.stl": "d333eef2bd3b2deeb6493fb582ff671d1c5004bb55424ebb84ed0e689b2526f6",
+    "source/render_continuous_lowwing.py": "066e2671c55fb42587a2b9094512a74cc685e8b33ada41aad16d93a09e1824bd",
+    "source/verify_continuous_scene.py": "686d2d7996d8a74f873839fe4833e4a250e6882c0b5f4e59caa5630c92ce4d89",
+    "qa-continuous-lowwing/render-manifest.json": "556ca761248763afb42161e50cf6c2037326c8ca915676260abebd9807fb8747",
+    "face-materials.json": "4337afbcc66a7f250b9f739cf8a2a714fcfaee12154e5930d3fb4b0107fb00f9"
+  },
+  "views": {
+    "back-elevation": {
+      "source_path": "previews/back-elevation.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_rgba_sha256": "92fdadc414b220df54801ccf6fa7feee3ff90d3b678b6e438e9112d3cfe36fa4",
+      "source_bytes": 1565166,
+      "source_sha256": "2f943b7bf50f40dfbd067a93007fea800256761b4b672126801d6b11989e80c2",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/88e0385d52c0f57b4b621a27ba22be3059593c98/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%A4%A7%E4%BB%81%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tajen-admin-library/appearance/previews/back-elevation.png",
+      "files": {
+        "previews/back-elevation.webp": {
+          "bytes": 321204,
+          "sha256": "f1f1418657e9f2bb60b3a2681c2a577aaf1bf759be7adf91e5c5230632203b7c",
+          "size": [
+            1200,
+            1200
+          ],
+          "lossless": true
+        },
+        "display/back-elevation-640.webp": {
+          "bytes": 4196,
+          "sha256": "2cb239b7ebd3df203ecbb2c8eee925b03bc7250a09b94bb37a05a956aa1b676a",
+          "size": [
+            640,
+            640
+          ],
+          "lossless": false
+        }
+      }
+    },
+    "east-side": {
+      "source_path": "previews/east-side.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_rgba_sha256": "80710fdff624278435b80cce29f63f8ad6f62c7c161aba38fa1058b8468cd31c",
+      "source_bytes": 1632390,
+      "source_sha256": "1a4140491addb74b3e8fa69ae13e3ed70f8055a7180814ef65a05779f50da4f1",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/88e0385d52c0f57b4b621a27ba22be3059593c98/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%A4%A7%E4%BB%81%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tajen-admin-library/appearance/previews/east-side.png",
+      "files": {
+        "previews/east-side.webp": {
+          "bytes": 392378,
+          "sha256": "4207aa9514e9dd543a17343fc61f1fde551b02171ffb31b1eb62b554946e93d8",
+          "size": [
+            1200,
+            1200
+          ],
+          "lossless": true
+        },
+        "display/east-side-640.webp": {
+          "bytes": 8764,
+          "sha256": "70fe6573173bda910e0d24ffefbd4d3bbc0671590ec40c7bf5620a21974562d8",
+          "size": [
+            640,
+            640
+          ],
+          "lossless": false
+        }
+      }
+    },
+    "front": {
+      "source_path": "previews/front.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_rgba_sha256": "e08590ee35f4865612ee52900adc4da03d4bf8c453ded02e6813c8cf1ece77e3",
+      "source_bytes": 1747745,
+      "source_sha256": "e3a5caf9be0c93071cd2299bc2ebb515880925cf5d44f0d7dca0b2fa2105d1ca",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/88e0385d52c0f57b4b621a27ba22be3059593c98/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%A4%A7%E4%BB%81%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tajen-admin-library/appearance/previews/front.png",
+      "files": {
+        "previews/front.webp": {
+          "bytes": 490738,
+          "sha256": "ad080424279052ab4c0a149be8a3ebb6e8429e2665a45acf2f9ac05061e36094",
+          "size": [
+            1200,
+            1200
+          ],
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "bytes": 16124,
+          "sha256": "d006bf00e55b064243d2f529e6126f9ea02f5f36939fd6c141099696ad343661",
+          "size": [
+            640,
+            640
+          ],
+          "lossless": false
+        }
+      }
+    },
+    "left": {
+      "source_path": "previews/left.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_rgba_sha256": "775949cb072e070adb5c2c42b55d5cb4ef6480a2151bab39614324109710227d",
+      "source_bytes": 1689185,
+      "source_sha256": "52a295f35db782c946fa92060365b76399856b40c82e5a9d7c296354d48f9ec6",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/88e0385d52c0f57b4b621a27ba22be3059593c98/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%A4%A7%E4%BB%81%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tajen-admin-library/appearance/previews/left.png",
+      "files": {
+        "previews/left.webp": {
+          "bytes": 443968,
+          "sha256": "1711999e3f761f00cbc60589ce5210a6fe06add4b25fc97df0596de4d07cd62f",
+          "size": [
+            1200,
+            1200
+          ],
+          "lossless": true
+        },
+        "display/left-640.webp": {
+          "bytes": 12900,
+          "sha256": "6d6f8a6437ceb96cbf706921d4ee7735f1ba1ce83f25cfa242018b73d0b741be",
+          "size": [
+            640,
+            640
+          ],
+          "lossless": false
+        }
+      }
+    },
+    "lowwing-front": {
+      "source_path": "previews/lowwing-front.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_rgba_sha256": "9d9779e1133a4f1a790dbcd936b123377d5d7d4203e8111da9d0693403b4cefc",
+      "source_bytes": 1731451,
+      "source_sha256": "8867370bb27a666222be781d4cdb5b2b0003017d49673337325d20506c3b27e0",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/88e0385d52c0f57b4b621a27ba22be3059593c98/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%A4%A7%E4%BB%81%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tajen-admin-library/appearance/previews/lowwing-front.png",
+      "files": {
+        "previews/lowwing-front.webp": {
+          "bytes": 490184,
+          "sha256": "5e7c08d8ecb61f71ad94ac9bc6094303d526f6de10e23f9d142bc2abe3097da5",
+          "size": [
+            1200,
+            1200
+          ],
+          "lossless": true
+        },
+        "display/lowwing-front-640.webp": {
+          "bytes": 15810,
+          "sha256": "5da44c869580109e0ed8411ef1d42fcfc9dfdc16e74cb97ff61e380b839c2e3a",
+          "size": [
+            640,
+            640
+          ],
+          "lossless": false
+        }
+      }
+    },
+    "lowwing-rear": {
+      "source_path": "previews/lowwing-rear.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_rgba_sha256": "ea6f50b14be3d0b1f4015a9c5e4a570c02d45c373432ae6420229bc4da633024",
+      "source_bytes": 1671042,
+      "source_sha256": "5d9798fa33906c9925830f4542961e2ed4488817074450c2189c0d639bfc32f5",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/88e0385d52c0f57b4b621a27ba22be3059593c98/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%A4%A7%E4%BB%81%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tajen-admin-library/appearance/previews/lowwing-rear.png",
+      "files": {
+        "previews/lowwing-rear.webp": {
+          "bytes": 436812,
+          "sha256": "1fc806d8e90a97a95626181c526964f6ff1ff412c2d7282c46c8af7086bb90c9",
+          "size": [
+            1200,
+            1200
+          ],
+          "lossless": true
+        },
+        "display/lowwing-rear-640.webp": {
+          "bytes": 11584,
+          "sha256": "dc7e5912c3b94b94dd48ab551b73188c1804917119451b0bf46d3eb62923af68",
+          "size": [
+            640,
+            640
+          ],
+          "lossless": false
+        }
+      }
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_rgba_sha256": "3d597efc904ae67f097b7777d89e980bed5856017cd46720a94f7b22396a3114",
+      "source_bytes": 1686549,
+      "source_sha256": "57510fd7cc941d7dc41c44b34fcfe899870c92b253cb29e17e2d1aa433f85202",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/88e0385d52c0f57b4b621a27ba22be3059593c98/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%A4%A7%E4%BB%81%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tajen-admin-library/appearance/previews/rear.png",
+      "files": {
+        "previews/rear.webp": {
+          "bytes": 446896,
+          "sha256": "0b3b2e9ed39701cd7a743781d1f30f2791889759dc1f04be18887d27ccbdd092",
+          "size": [
+            1200,
+            1200
+          ],
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "bytes": 12300,
+          "sha256": "90e932bf81bdae0d63a976502cbee33bffad6c8c0b2159710cbcf75a05d19fc0",
+          "size": [
+            640,
+            640
+          ],
+          "lossless": false
+        }
+      }
+    },
+    "right": {
+      "source_path": "previews/right.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_rgba_sha256": "87adc3a3cd09ec60b6031b35e20d3cd5c0ca1fe17b57d217b6d2084ea32431ec",
+      "source_bytes": 1678697,
+      "source_sha256": "378e724b95d74d000a8022b52397f468d65dea010cf510559a8657b57fee023f",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/88e0385d52c0f57b4b621a27ba22be3059593c98/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%A4%A7%E4%BB%81%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tajen-admin-library/appearance/previews/right.png",
+      "files": {
+        "previews/right.webp": {
+          "bytes": 431226,
+          "sha256": "afc65a7593b9bca871db14e7731d06e0d1a27f8a49ad2d6f015679220b944221",
+          "size": [
+            1200,
+            1200
+          ],
+          "lossless": true
+        },
+        "display/right-640.webp": {
+          "bytes": 11814,
+          "sha256": "25939fac084a0b78d263feb30a93f88a6dcd9344b850c554ca626eef62955129",
+          "size": [
+            640,
+            640
+          ],
+          "lossless": false
+        }
+      }
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_rgba_sha256": "335aaf4c5c8f3b2d24a28ce4d12063b1a52764056ef8a543ea68b23252f7a729",
+      "source_bytes": 1715884,
+      "source_sha256": "2ee3640e26a1adc72db21c0c85ffde1fafaa15125c41f0c2ea59bf75860209ea",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/88e0385d52c0f57b4b621a27ba22be3059593c98/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%A4%A7%E4%BB%81%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tajen-admin-library/appearance/previews/top.png",
+      "files": {
+        "previews/top.webp": {
+          "bytes": 613452,
+          "sha256": "14e092b0f79a8fdb9c0ccbc5b348546632be4d23e517f4a20db2c2a1e8a2f9fa",
+          "size": [
+            1200,
+            1200
+          ],
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "bytes": 5426,
+          "sha256": "fa180941432122eb2011c5aeb689b86d8777d6ecfa477fc8ba0f60bed9c7c2d2",
+          "size": [
+            640,
+            640
+          ],
+          "lossless": false
+        }
+      }
+    },
+    "underside": {
+      "source_path": "previews/underside.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_rgba_sha256": "cfd86f8ccf4f9638e31e92edd96042c1432f6a17551fe8ad9cf4e44beef6a762",
+      "source_bytes": 1654272,
+      "source_sha256": "9d57587097c4338a053a8c070c508b66ad0f86bfff797af96e23b7d4716557cb",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/88e0385d52c0f57b4b621a27ba22be3059593c98/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%A4%A7%E4%BB%81%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tajen-admin-library/appearance/previews/underside.png",
+      "files": {
+        "previews/underside.webp": {
+          "bytes": 431614,
+          "sha256": "bfa7108110de8e83f2e05e3d7f7093f61602be37145beacab30aee919b3ea2cd",
+          "size": [
+            1200,
+            1200
+          ],
+          "lossless": true
+        },
+        "display/underside-640.webp": {
+          "bytes": 9700,
+          "sha256": "67ca258f8e63207c9e893dbae98a042a333e781bbc7467a42bf067a903d73118",
+          "size": [
+            640,
+            640
+          ],
+          "lossless": false
+        }
+      }
+    }
+  }
+}

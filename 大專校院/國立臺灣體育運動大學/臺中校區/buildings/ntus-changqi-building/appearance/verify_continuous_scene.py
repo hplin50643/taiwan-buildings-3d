@@ -1,5 +1,6 @@
 """Blender-side scene readback and material edit/save/reopen check."""
 from pathlib import Path
+import os, subprocess
 import bpy,json,hashlib,zipfile,xml.etree.ElementTree as E,tempfile,numpy as np
 A=Path(__file__).resolve().parent;NS={'m':'http://schemas.microsoft.com/3dmanufacturing/core/2015/02'}
 def lin(v):return v/12.92 if v<=.04045 else ((v+.055)/1.055)**2.4
@@ -32,5 +33,5 @@ with tempfile.TemporaryDirectory() as td:
   n=struct.unpack('>I',raw[pos:pos+4])[0];kind=raw[pos+4:pos+8]
   if kind not in [b'tEXt',b'zTXt',b'iTXt',b'eXIf']:clean+=raw[pos:pos+n+12]
   pos+=n+12
- assert clean==(A/'previews/front.png').read_bytes()
-(A/'qa-continuous-walls/scene-validation.json').write_text(json.dumps({'scene_sha256':hashlib.sha256((A/'ntus-changqi-appearance.blend').read_bytes()).hexdigest(),'vertices':len(v),'triangles':len(f),'original_triangle_geometry_exact':True,'material_names_and_srgb_verified':True,'material_count':len(pal),'all_palette_materials_used':True,'identity_transform':True,'single_material_edit_save_reopen_verified':True,'single_vertex_edit_save_reopen_verified':True,'reopened_scene_render_matches_preview_bytes':True,'other_materials_and_geometry_preserved_on_edit':True,'external_assets_or_embedded_scripts':0,'physical_print_tested':False},indent=2)+'\n')
+ subprocess.run([os.environ.get('BUILDING_PREVIEW_PYTHON', 'python3'), str(A/'verify_display.py'), '--replay-front', str(p)], check=True)
+(A/'display/scene-replay.json').write_text(json.dumps({'scene_sha256':hashlib.sha256((A/'ntus-changqi-appearance.blend').read_bytes()).hexdigest(),'vertices':len(v),'triangles':len(f),'original_triangle_geometry_exact':True,'material_names_and_srgb_verified':True,'material_count':len(pal),'all_palette_materials_used':True,'identity_transform':True,'single_material_edit_save_reopen_verified':True,'single_vertex_edit_save_reopen_verified':True,'reopened_scene_render_matches_lossless_webp_rgba':True,'other_materials_and_geometry_preserved_on_edit':True,'external_assets_or_embedded_scripts':0,'physical_print_tested':False},indent=2)+'\n')
