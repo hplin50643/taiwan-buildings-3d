@@ -1,0 +1,267 @@
+{
+  "blender": "4.3.2",
+  "samples": 48,
+  "archive_commit": "4a4c3358179cf45f2e30e35dff00e1d43f9aa8ab",
+  "model_sha256": {
+    "scene.blend": "de5b98f391b07834e9c10eeddea3b4722e7cf04acd54933caf1e42588d5cf3d6",
+    "model.stl": "ebecf2597fbc17fd0faf5a8bcd3ac13d1d9511d70a9600c5c09084ddbd26d879",
+    "appearance.3mf": "79cd03c3d3e5ada5cd7ea1d8349a7c72df3bec729b07a7de0d12cef0928edacb",
+    "color-mesh.npz": "f95e4aa60ba357ad8546e80ce91f965429c21d0ce9d140538c361e94fa430a18",
+    "palette.json": "f26556a4b7254aaf530ea3bd9a6b79e42a8e9d92c0f976d3a57189d7a1c4af26",
+    "rebuild-continuous-columns.zip": "6f3b87eee2c88127080e3f0cd7520d5a3cfbf3a7ac9d474b02b07d0c1af9bfc1",
+    "render_continuous_columns.py": "cdc50d29441225b319411b622d7df97c115af1af33726aaff3cadd6fd5800e2b",
+    "qa-continuous-walls/render-manifest.json": "d20e1699e891763b08a7ead87e610c15be40c7b7bc77509ed34e85ac2bb12641"
+  },
+  "views": {
+    "preview": {
+      "source_path": "preview.png",
+      "source_bytes": 729095,
+      "source_sha256": "252a55756b2a0053ce873d0b6409d57dba48da2c875321d942ff35aabbb9a2a4",
+      "source_rgba_sha256": "c95fb38a8b371d9e0be834005fe17c47f25254404b7c7dcbefb4389eddf138e7",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/4a4c3358179cf45f2e30e35dff00e1d43f9aa8ab/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%95%B7%E6%A6%AE%E5%A4%A7%E5%AD%B8/%E6%AD%B8%E4%BB%81%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cjcu-gymnasium/preview.png",
+      "full": {
+        "path": "display/preview.webp",
+        "bytes": 223514,
+        "sha256": "dcbecd96973454c05cd914a3eeb6929d3182ea7c398d341405176731dc44d4a4",
+        "size": [
+          1200,
+          900
+        ]
+      },
+      "thumb": {
+        "path": "display/preview-640.webp",
+        "bytes": 5454,
+        "sha256": "438c7d40dfc26bdbdbe8b2afee2987cc91ab7482d721b5fe1336c39765830023",
+        "size": [
+          640,
+          480
+        ]
+      }
+    },
+    "rear": {
+      "source_path": "rear.png",
+      "source_bytes": 688084,
+      "source_sha256": "ae05c9baba0314e2a3af465ccd43810d64394c0d81d74289e6887282554131f9",
+      "source_rgba_sha256": "79a036d05afc96075e67a0388c3640f5ef526d90819444cd3f10f0be7d22fa62",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/4a4c3358179cf45f2e30e35dff00e1d43f9aa8ab/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%95%B7%E6%A6%AE%E5%A4%A7%E5%AD%B8/%E6%AD%B8%E4%BB%81%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cjcu-gymnasium/rear.png",
+      "full": {
+        "path": "display/rear.webp",
+        "bytes": 182812,
+        "sha256": "7c8454491f5eccd31b89d04707b5aa2945964a5cfc097244589da5c0a1529b06",
+        "size": [
+          1200,
+          900
+        ]
+      },
+      "thumb": {
+        "path": "display/rear-640.webp",
+        "bytes": 3856,
+        "sha256": "f23259eca7211f41547d7d3b891a1d4681f3f3fd5d53e3a63da13e55e8c98771",
+        "size": [
+          640,
+          480
+        ]
+      }
+    },
+    "front": {
+      "source_path": "front.png",
+      "source_bytes": 756620,
+      "source_sha256": "521150897bbb3027518517fd7a09e3c546e85c0a66675dce95e986060625b467",
+      "source_rgba_sha256": "923839ec85f68cd6089a3ac25dcf1b0b9462ad40e6a7cdd575317cd2d9e14d42",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/4a4c3358179cf45f2e30e35dff00e1d43f9aa8ab/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%95%B7%E6%A6%AE%E5%A4%A7%E5%AD%B8/%E6%AD%B8%E4%BB%81%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cjcu-gymnasium/front.png",
+      "full": {
+        "path": "display/front.webp",
+        "bytes": 249152,
+        "sha256": "1fc809a27eb3fb35945a8bbc79b48f131b0fe467c814b9bf33a3a69c4473e868",
+        "size": [
+          1200,
+          900
+        ]
+      },
+      "thumb": {
+        "path": "display/front-640.webp",
+        "bytes": 5494,
+        "sha256": "9776bc370f1d8be63dd26103293bec032a0ca6aec7c186e25c08f23da2524adf",
+        "size": [
+          640,
+          480
+        ]
+      }
+    },
+    "back": {
+      "source_path": "back.png",
+      "source_bytes": 726339,
+      "source_sha256": "35dc470c0588841741da3738de30abd611a6ee8dcd1d91330d06ccff42c3ba17",
+      "source_rgba_sha256": "a08db4f1708d2311b301d019ef2101d6ca9ced2a78670febec66620766dc90e2",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/4a4c3358179cf45f2e30e35dff00e1d43f9aa8ab/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%95%B7%E6%A6%AE%E5%A4%A7%E5%AD%B8/%E6%AD%B8%E4%BB%81%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cjcu-gymnasium/back.png",
+      "full": {
+        "path": "display/back.webp",
+        "bytes": 211048,
+        "sha256": "76ccfd4b06b0cf7da2eda00065621a8aad9901c58121c3ac6a28afd5f80721ce",
+        "size": [
+          1200,
+          900
+        ]
+      },
+      "thumb": {
+        "path": "display/back-640.webp",
+        "bytes": 2780,
+        "sha256": "547c530d4d4f2e5183458bc24242fa70e6c43ca65344a047c34a4668b8d9573a",
+        "size": [
+          640,
+          480
+        ]
+      }
+    },
+    "west": {
+      "source_path": "west.png",
+      "source_bytes": 750613,
+      "source_sha256": "92d50a8c1efb9f84ad9825e784d722b670f72deac9e85fffe2667da5c5393853",
+      "source_rgba_sha256": "d18efc97a81d4f6af3e48026eb6f4dcce01776c19cbc45347a179ec7fe7ea3ea",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/4a4c3358179cf45f2e30e35dff00e1d43f9aa8ab/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%95%B7%E6%A6%AE%E5%A4%A7%E5%AD%B8/%E6%AD%B8%E4%BB%81%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cjcu-gymnasium/west.png",
+      "full": {
+        "path": "display/west.webp",
+        "bytes": 234522,
+        "sha256": "621f417c80682a1e0bfda5ef94f5fe8304403b005e309ff3c89c9bb31f480e47",
+        "size": [
+          1200,
+          900
+        ]
+      },
+      "thumb": {
+        "path": "display/west-640.webp",
+        "bytes": 3154,
+        "sha256": "3dab59b0d3eef542661229dc1179ffc5585aa8d005f1d0afc3eb93bfb6c6adef",
+        "size": [
+          640,
+          480
+        ]
+      }
+    },
+    "east": {
+      "source_path": "east.png",
+      "source_bytes": 741356,
+      "source_sha256": "be3835b98c90a57128fd575c263dbc3499d518d0d57a86efa6445ea758fce56f",
+      "source_rgba_sha256": "27ce85d99b1fbeb3cf2b9e589323ec4a0c9bfb5ab3df13d4200b50280a11d03e",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/4a4c3358179cf45f2e30e35dff00e1d43f9aa8ab/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%95%B7%E6%A6%AE%E5%A4%A7%E5%AD%B8/%E6%AD%B8%E4%BB%81%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cjcu-gymnasium/east.png",
+      "full": {
+        "path": "display/east.webp",
+        "bytes": 231944,
+        "sha256": "b7faf5343da815b4cfd401689012b0d0ee00e508eafb81391f48aa432987db6d",
+        "size": [
+          1200,
+          900
+        ]
+      },
+      "thumb": {
+        "path": "display/east-640.webp",
+        "bytes": 3132,
+        "sha256": "94543388613e49bc5403db2079b7af7567704a963669c82a2383af378e58207b",
+        "size": [
+          640,
+          480
+        ]
+      }
+    },
+    "top": {
+      "source_path": "top.png",
+      "source_bytes": 938010,
+      "source_sha256": "864c3b5d031d30f48934fcfbae01f76b6eb90a4bf56fddafdea96ebfe175fd1f",
+      "source_rgba_sha256": "1ebd9e29717956c7911d74d2f2509077906d8264485d4c90848aaeecf5f52ebf",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/4a4c3358179cf45f2e30e35dff00e1d43f9aa8ab/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%95%B7%E6%A6%AE%E5%A4%A7%E5%AD%B8/%E6%AD%B8%E4%BB%81%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cjcu-gymnasium/top.png",
+      "full": {
+        "path": "display/top.webp",
+        "bytes": 344704,
+        "sha256": "5cd94ff20e03770f5b6c9185023ba27535bbd0cb054fb2cecbbefb0e83e137f6",
+        "size": [
+          1200,
+          900
+        ]
+      },
+      "thumb": {
+        "path": "display/top-640.webp",
+        "bytes": 3716,
+        "sha256": "53be771b6984ff852399ec9ef3cae9a98a3d84af46ca3bb7f39908b12c491ea7",
+        "size": [
+          640,
+          480
+        ]
+      }
+    },
+    "entry-detail": {
+      "source_path": "entry-detail.png",
+      "source_bytes": 1678716,
+      "source_sha256": "2ecbed90b6a767497478245052b353e0ebc95a0af2cd01911192f204ef0e9a29",
+      "source_rgba_sha256": "5d03dd2b41aeea04eb4a87f245a317ba1a2a83d984eeef87564043050e101f7a",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/4a4c3358179cf45f2e30e35dff00e1d43f9aa8ab/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%95%B7%E6%A6%AE%E5%A4%A7%E5%AD%B8/%E6%AD%B8%E4%BB%81%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cjcu-gymnasium/entry-detail.png",
+      "full": {
+        "path": "display/entry-detail.webp",
+        "bytes": 957330,
+        "sha256": "2d2b8622399e3907dc3ca580459dd50195ec6678a6074d8afb6b5b4a249679f8",
+        "size": [
+          1200,
+          900
+        ]
+      },
+      "thumb": {
+        "path": "display/entry-detail-640.webp",
+        "bytes": 20226,
+        "sha256": "43a7f4567fc128aa0d0b32151febf4564e82a5dedc4e8d0820fc33a285e30342",
+        "size": [
+          640,
+          480
+        ]
+      }
+    },
+    "facade-detail": {
+      "source_path": "facade-detail.png",
+      "source_bytes": 1695762,
+      "source_sha256": "9e1d37eec7c6c564ce9e781237665384a49526448195a00e7e09359e129a5ba0",
+      "source_rgba_sha256": "25f245d1fe3b7f3020a8de90b6bb064fdac549afd7d5790eb0adf1e859040b5e",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/4a4c3358179cf45f2e30e35dff00e1d43f9aa8ab/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%95%B7%E6%A6%AE%E5%A4%A7%E5%AD%B8/%E6%AD%B8%E4%BB%81%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cjcu-gymnasium/facade-detail.png",
+      "full": {
+        "path": "display/facade-detail.webp",
+        "bytes": 973586,
+        "sha256": "6983d5f5990c058d02115776b3da4db13de500558e8d4178ab0778eacbdd8725",
+        "size": [
+          1200,
+          900
+        ]
+      },
+      "thumb": {
+        "path": "display/facade-detail-640.webp",
+        "bytes": 24598,
+        "sha256": "20eb7f5bdea1d41150e8d5703d3e84358baa800bf34185d2b85c044fdce66695",
+        "size": [
+          640,
+          480
+        ]
+      }
+    },
+    "roof-detail": {
+      "source_path": "roof-detail.png",
+      "source_bytes": 1650062,
+      "source_sha256": "780cece8909608e48cd22a7e67bca45c793b003794b8630473704516394d630e",
+      "source_rgba_sha256": "22c01cb7206602ace70aa361952ef2918b6831958cf285f11fb141ed2c764efb",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/4a4c3358179cf45f2e30e35dff00e1d43f9aa8ab/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%95%B7%E6%A6%AE%E5%A4%A7%E5%AD%B8/%E6%AD%B8%E4%BB%81%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cjcu-gymnasium/roof-detail.png",
+      "full": {
+        "path": "display/roof-detail.webp",
+        "bytes": 929620,
+        "sha256": "03a2bf6aae6ae22e5303e37237904752bb8d3682444a81386b3f412b005a9560",
+        "size": [
+          1200,
+          900
+        ]
+      },
+      "thumb": {
+        "path": "display/roof-detail-640.webp",
+        "bytes": 16798,
+        "sha256": "1f8982875388ca5a0841f0feef01803126e48513434bffc966fea2b19c0be5fa",
+        "size": [
+          640,
+          480
+        ]
+      }
+    }
+  }
+}
