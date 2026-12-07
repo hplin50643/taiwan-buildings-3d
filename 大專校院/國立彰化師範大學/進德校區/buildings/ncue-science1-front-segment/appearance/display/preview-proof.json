@@ -1,0 +1,140 @@
+{
+  "renderer": "Blender Cycles 4.3.2",
+  "archive_commit": "af3d40eac76b5c973864bb73ab478728501e4c88",
+  "model_sha256": {
+    "ncuescience-appearance.3mf": "f6e9c3251222ca9267d9a256610a4c54b9314a3ff98a94dd4203923b1ff48859",
+    "scene.blend": "c130b8939b0d0f6dd4a343fa90847b6b3ed78a0c829087ce4332c7185a424bef",
+    "face-materials.json": "86aa94daa95c9daf6d21b61c05d72caa6ba6e50317dadbdd4087ca88a55f32f8",
+    "palette.json": "af16ddd7c11778e4e5d20df93e15505ea4c2c8abacda633aa1f660875f5e8a2f",
+    "../model.stl": "411378a2928baeae22fee669c309d96f81dc73bc3f9984882decc54fdd26270d",
+    "source/render_current.py": "61daef8b975e5e5ff255fc915a7815de35f297d2282ae127ef82999f0419735b",
+    "source/verify_scene.py": "108ee1c8d6074c66321671d83a02da022e1fcaa2cdc1975e0430520975bc787d",
+    "display/render-replay.json": "835593bff09718d67c325749549f420db902f779641a41ebbfd92a37bdd10c7d"
+  },
+  "views": {
+    "elevation": {
+      "source_path": "previews/elevation.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "75a57dcbc0388629117b9ac7df163e40c0f7b61d5da61136d969a7c5544e1600",
+      "source_bytes": 1787863,
+      "source_rgba_sha256": "304bee0a4aabc560500be2b32bd36a25c5021e99b454ada302279783a8515c3f",
+      "files": {
+        "previews/elevation.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "f9dd705d0eb011433fd627f95267bc9f72c8119bb02960d0f97bdcde7137b6da",
+          "bytes": 634370,
+          "lossless": true
+        },
+        "display/elevation-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "4a995ba3a1384b5e2bcdac7921238867532a7df05dc3e53bf99a9b59ac3a9884",
+          "bytes": 14080,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/af3d40eac76b5c973864bb73ab478728501e4c88/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%BD%B0%E5%8C%96%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E9%80%B2%E5%BE%B7%E6%A0%A1%E5%8D%80/buildings/ncue-science1-front-segment/appearance/previews/elevation.png"
+    },
+    "front": {
+      "source_path": "previews/front.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "574a67095864289edad856a455f1a167767ff9d81036ac9746ce6bf3edab1e63",
+      "source_bytes": 1768838,
+      "source_rgba_sha256": "416ba55f4fbc7cbfce0fd2c11a4e3f1f882c5bb08d8b54b41454642bad353174",
+      "files": {
+        "previews/front.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "0eba80a7e9e7169c442909add6b551bdabec2a5aa3e3591270db0ef711a17647",
+          "bytes": 488732,
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "0c35cb8630f57674195a1c94984fc8eb532afcf164369ba2fb129281bcd10be3",
+          "bytes": 16542,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/af3d40eac76b5c973864bb73ab478728501e4c88/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%BD%B0%E5%8C%96%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E9%80%B2%E5%BE%B7%E6%A0%A1%E5%8D%80/buildings/ncue-science1-front-segment/appearance/previews/front.png"
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "3774db27f58be25681007b574e53e94052a747730e79001490f114f784530cda",
+      "source_bytes": 1530312,
+      "source_rgba_sha256": "b413576360c59fb94aa4686497e86c38e36c60e10fb894a703402fd2988330ae",
+      "files": {
+        "previews/top.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "e283dd5adc7ded195ef015121b96a3d9b0e65f51ab39780180783f33ddba8ee6",
+          "bytes": 255622,
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "6c9aaf0795ecd6ace5fc03544a5f9ebc421eedbe989794da29c45a3f01ad2d14",
+          "bytes": 2834,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/af3d40eac76b5c973864bb73ab478728501e4c88/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%BD%B0%E5%8C%96%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E9%80%B2%E5%BE%B7%E6%A0%A1%E5%8D%80/buildings/ncue-science1-front-segment/appearance/previews/top.png"
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "82ed93f4f1c78b8521ea76a9eae3cfe929124957841003d2eeb1e55ed44c6fea",
+      "source_bytes": 1570053,
+      "source_rgba_sha256": "d971406789e78cfd15dab0d06fe8548750f847d1e6a0e379d4c123e7405cfa8a",
+      "files": {
+        "previews/rear.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "cffbb43b3560afb240a3d0530e0d2d25e8396d14769bf609c1a3a0fa26e000cd",
+          "bytes": 335120,
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "778ec11bb1690cd11872ab37d3d0013ae615613683af0390bec2ef97f88df8f9",
+          "bytes": 5780,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/af3d40eac76b5c973864bb73ab478728501e4c88/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%BD%B0%E5%8C%96%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E9%80%B2%E5%BE%B7%E6%A0%A1%E5%8D%80/buildings/ncue-science1-front-segment/appearance/previews/rear.png"
+    }
+  }
+}
