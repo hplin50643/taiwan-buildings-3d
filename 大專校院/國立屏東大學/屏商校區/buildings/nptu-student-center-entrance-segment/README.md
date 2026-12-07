@@ -2,21 +2,19 @@
 
 ## 模型預覽
 
-
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面與來源支持區域<br>![正面](appearance/previews/front.png) | 未見外側背面中性<br>![背面](appearance/previews/rear.png) |  |
+| [![正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面 | [![背面保持中性](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面保持中性 |  |
+
+現行 WebP 大圖與本版模型重新渲染的 RGBA 像素及尺寸一致；可點縮圖放大。[校驗資料](appearance/display/preview-proof.json)包含原 PNG 與固定歷史檔案。
 
 ## 3 材質外觀版（2026-10-21）
 
-
 [來源界線與四視角](appearance/README.md) · [表面色 3MF](appearance/nptustudententry-appearance.3mf) · [可編輯場景](appearance/scene.blend)
 
-依 2010／2019 官方來源，只將既有入口白折板、框柱與橄欖灰階梯踏面及正面賦色；上層深槽與下層混合門廊不冒充玻璃，未見側背與屋頂保持中性。 原 STL 與歷史 QA 不變；這是外觀改善，不是新增幾何。原單色正面（歷史檔案留存，不作本頁預覽）／原單色背面（歷史檔案留存，不作本頁預覽）
-
+依 2010／2019 官方來源，只將既有入口白折板、框柱與橄欖灰階梯踏面及正面賦色；上層深槽與下層混合門廊不冒充玻璃，未見側背與屋頂保持中性。 原 STL 與歷史 QA 不變；這是外觀改善，不是新增幾何。
 
 這是依公開完成照片自建的局部外觀模型，非全館測繪、全校模型或精確比例復原。所屬實體建物：**活動中心**。
-
 
 ## 外觀範圍
 
@@ -37,7 +35,7 @@
 - [可編輯 Blender 場景](scene.blend)：由交付STL匯入的一個網格，不是完整建築CAD/BIM；參數建模來源為 [build_model.py](build_model.py)。
 - [套件版本](requirements.txt)、[渲染腳本](render_preview.py)、[來源與限制](sources.json)、[檔案SHA](SHA256SUMS.txt)。
 - Python 3.12：pip install -r requirements.txt，接著 python build_model.py。
-- Blender 4.3.2：blender -b -t 2 -P render_preview.py。圖像皆從實際交付STL渲染，沒有示意mesh替代。
+- Blender 4.3.2：blender -b -t 2 -P render_preview.py。此命令只重建原單色技術預覽；本頁展示由現行可編輯彩色模型重繪。
 
 ## 列印與驗證
 

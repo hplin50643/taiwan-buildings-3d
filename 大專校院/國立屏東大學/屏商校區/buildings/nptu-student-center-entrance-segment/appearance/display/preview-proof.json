@@ -1,0 +1,140 @@
+{
+  "renderer": "Blender Cycles 4.3.2",
+  "archive_commit": "0e73830fbd1d02cdd3e439727d6700ac0debb0d4",
+  "model_sha256": {
+    "nptustudententry-appearance.3mf": "eaebae43244f391a53c9e39f391b45712110a21f588e3ec8b3c78240642701fd",
+    "scene.blend": "d6a66ae676f86fdee31ba6babe943e94aade469c2cca4f4d22f697f2c68d596b",
+    "face-materials.json": "8dd1323cbe36d5b9c74f0256d080ddb70c05452b8b05607387b524ff4ac5b2b3",
+    "palette.json": "51db0ef351dab1938b05551be168246244e560ff2a39ff70d9f2d318c3846e49",
+    "../model.stl": "76196ab0f25795798da178fef416d2bc39d3dd968e7e33f4032a1b263c258673",
+    "qa/render-manifest.json": "bac10c6fecccd7dc5b7ff58ee1df8c03f6bb0e7ee48a9c7b8e8bdf428a24fa89",
+    "qa/scene-validation.json": "49b3cfb7e53d640d17d82b596c8aa88de0ec74861ac989d5e9e018f7eb3d7ecd",
+    "source/render_appearance.py": "d782f545d726a9cc11b61ea43f8cd12bc527ddbc1d72d2506b3d0b8abc759797"
+  },
+  "views": {
+    "elevation": {
+      "source_path": "previews/elevation.png",
+      "source_bytes": 1622258,
+      "source_sha256": "78392cee6e118ecb814398050c3224e824efbd0efd9dd045becc387e7975a6f9",
+      "source_rgba_sha256": "7966304e0376d1f77e4214b2b05dc496854465d2641fd4edd55994cf44494819",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/0e73830fbd1d02cdd3e439727d6700ac0debb0d4/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%B1%8F%E6%9D%B1%E5%A4%A7%E5%AD%B8/%E5%B1%8F%E5%95%86%E6%A0%A1%E5%8D%80/buildings/nptu-student-center-entrance-segment/appearance/previews/elevation.png",
+      "files": {
+        "previews/elevation.webp": {
+          "bytes": 354460,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "5d8f3e159bf74958e2e445e9e0fea14beb25326c8e50d199e1b61c2071b6470b",
+          "lossless": true
+        },
+        "display/elevation-640.webp": {
+          "bytes": 7076,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "a0bbde91b295dc118dd58cef88f4c3d962de7eeba865a3c81e333b5cabb8030d",
+          "lossless": false
+        }
+      }
+    },
+    "front": {
+      "source_path": "previews/front.png",
+      "source_bytes": 1646134,
+      "source_sha256": "fd6914612a285fec0ed64bfe176a6f9f63e9660d508745220f4a555f203023ec",
+      "source_rgba_sha256": "2a0305041ae00b0236831aa439847f83c017b0e070eb0891b8e95bc3bc385524",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/0e73830fbd1d02cdd3e439727d6700ac0debb0d4/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%B1%8F%E6%9D%B1%E5%A4%A7%E5%AD%B8/%E5%B1%8F%E5%95%86%E6%A0%A1%E5%8D%80/buildings/nptu-student-center-entrance-segment/appearance/previews/front.png",
+      "files": {
+        "previews/front.webp": {
+          "bytes": 374904,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "e35c1f5c58716f482757e31fe923a64b12e0de95c79e20fa5f744b80f6bc7e5d",
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "bytes": 10604,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "5934d869a0f56aa0c57307aa7f30e5ac5521c693e9394b0f59d04256c550945b",
+          "lossless": false
+        }
+      }
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_bytes": 1571731,
+      "source_sha256": "151bad8681b4edf915d6ca377701ee733e0a927725db82961d12ed41bc47a3fd",
+      "source_rgba_sha256": "9aa6e41cd4f41bec0c3a08284f493451efd5f7341f9f3d800e94b9a238b37a77",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/0e73830fbd1d02cdd3e439727d6700ac0debb0d4/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%B1%8F%E6%9D%B1%E5%A4%A7%E5%AD%B8/%E5%B1%8F%E5%95%86%E6%A0%A1%E5%8D%80/buildings/nptu-student-center-entrance-segment/appearance/previews/rear.png",
+      "files": {
+        "previews/rear.webp": {
+          "bytes": 298116,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "a9799cd5203700a24e0b8224f228eae79bf2f7172b7c147524f3d967aed25922",
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "bytes": 4966,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "14a091875c4bca6fee511bc5ffc4cf8cc074846ff1b5da0f87830b9dd10838e7",
+          "lossless": false
+        }
+      }
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_bytes": 1577971,
+      "source_sha256": "66a6a30b9f0d4eba0a4652d4da30b4a3d9e42b8bbed5de72be8230610f0db208",
+      "source_rgba_sha256": "819f1b92b51944a58388b5ffe5f13331b1e9ad15b418414d53e58b2591867c6d",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/0e73830fbd1d02cdd3e439727d6700ac0debb0d4/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%B1%8F%E6%9D%B1%E5%A4%A7%E5%AD%B8/%E5%B1%8F%E5%95%86%E6%A0%A1%E5%8D%80/buildings/nptu-student-center-entrance-segment/appearance/previews/top.png",
+      "files": {
+        "previews/top.webp": {
+          "bytes": 427250,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "834507b75556a0896525e2508583fefe741c7f2dfd132592fefb68d20d9cb379",
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "bytes": 4364,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "3c0909561e7153efb7616c587147917f6cd3d6713db3f7fba8b857d412fdb707",
+          "lossless": false
+        }
+      }
+    }
+  }
+}

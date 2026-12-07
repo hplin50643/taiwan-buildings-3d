@@ -1,0 +1,78 @@
+{
+  "blender": "4.3.2",
+  "samples": 48,
+  "resolution": [
+    1200,
+    1200
+  ],
+  "files": [
+    {
+      "path": "previews/front.png",
+      "bytes": 1751513,
+      "sha256": "f895d662c772809ae8e865d63d5088cfed67a6b1b97a07d6b31fc95dd8e58cc3",
+      "camera": [
+        -195,
+        -240,
+        175
+      ],
+      "target": [
+        0,
+        0,
+        66
+      ],
+      "ortho_scale": 235,
+      "all_vertices_in_frame": true
+    },
+    {
+      "path": "previews/rear.png",
+      "bytes": 1596403,
+      "sha256": "5e6d9ef58c6ab78fa68c44a87a511112914eb39a61dc951f4b8fb4c4618b905b",
+      "camera": [
+        195,
+        240,
+        175
+      ],
+      "target": [
+        0,
+        0,
+        66
+      ],
+      "ortho_scale": 235,
+      "all_vertices_in_frame": true
+    },
+    {
+      "path": "previews/elevation.png",
+      "bytes": 1713265,
+      "sha256": "633f7f0aec2cc3cfa6e18f7bc38440a324a7b6cf3730bac1ebc7eb84cd488f86",
+      "camera": [
+        0,
+        -290,
+        66
+      ],
+      "target": [
+        0,
+        0,
+        66
+      ],
+      "ortho_scale": 190,
+      "all_vertices_in_frame": true
+    },
+    {
+      "path": "previews/top.png",
+      "bytes": 1644972,
+      "sha256": "56afb4a56bc0f6069fdf0c4706335cbfb99b565f00f142fbecccacaa63e311ad",
+      "camera": [
+        0,
+        0,
+        350
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "ortho_scale": 180,
+      "all_vertices_in_frame": true
+    }
+  ]
+}
