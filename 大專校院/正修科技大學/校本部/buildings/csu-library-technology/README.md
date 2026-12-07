@@ -2,11 +2,12 @@
 
 ## 模型預覽
 
-
-| 新版模型預覽 | 新版模型預覽 | 新版模型預覽 |
+| 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![正面](appearance/previews/front.png) | ![左側](appearance/previews/left.png) | ![右側](appearance/previews/right.png) |
-| ![背面](appearance/previews/rear.png) | ![俯視](appearance/previews/top.png) |  |
+| [![正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面 | [![左側](appearance/display/left-640.webp)](appearance/previews/left.webp)<br>左側 | [![右側](appearance/display/right-640.webp)](appearance/previews/right.webp)<br>右側 |
+| [![背面](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面 | [![俯視](appearance/display/top-640.webp)](appearance/previews/top.webp)<br>俯視 |  |
+
+可點縮圖開啟無失真大圖。[現行重繪與像素校驗](appearance/display/preview-proof.json)。
 
 本件包括中央白曲頂、鐘端波頂翼、D形弧筒端平頂第三翼、背側高弧突與內院雙層閱讀弧面／低露台。以2017多面照片為主、2024正射與前空拍交叉核輪廓，非測繪復原。整校尚未完成，本件不代表全校。
 
@@ -16,7 +17,6 @@
 - 三翼進退不對稱；高屋頂正射視差不當大懸挑。主白頂名義43m、主峰43.8m等數字只為比例候選，不是實測高度。
 - 全背面細窗沒有足夠來源，保守省略；2024增設PV未納入。局部1–3F平面只是圖書館使用區，不能把整棟10F用途當三層。
 - 曲頂與端簷、細框、環板、柱根皆列印加厚／背接；鐘冠局部截峰、鐘面圓槽及鐘端細窗縮小、D頭極細上百葉省略。淺刻抽象玻璃分格不代表精確建築立面。
-
 
 ## 列印限制與驗證
 

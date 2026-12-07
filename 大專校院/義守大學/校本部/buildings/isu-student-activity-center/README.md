@@ -2,11 +2,12 @@
 
 ## 模型預覽
 
-
-| 新版模型預覽 | 新版模型預覽 | 新版模型預覽 |
+| 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![入口正面](appearance/previews/front.png) | ![花園側](appearance/previews/left.png) | ![東側](appearance/previews/right.png) |
-| ![背面](appearance/previews/rear.png) | ![俯視](appearance/previews/top.png) |  |
+| [![入口正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>入口正面 | [![花園側](appearance/display/left-640.webp)](appearance/previews/left.webp)<br>花園側 | [![東側](appearance/display/right-640.webp)](appearance/previews/right.webp)<br>東側 |
+| [![背面](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面 | [![俯視](appearance/display/top-640.webp)](appearance/previews/top.webp)<br>俯視 |  |
+
+可點縮圖開啟無失真大圖。[現行重繪與像素校驗](appearance/display/preview-proof.json)。
 
 ## 本次東池側上兩條磚帶同族延色
 
@@ -22,9 +23,7 @@
 
 2022正面/西側照片與2024全屋頂為主要依據，2009池側及官方其他角度補證的完整主體有界近似；不是測繪、同年完整復原或全校完成。
 
-
 頂圖（歷史檔案留存，不作本頁預覽） · 側東（歷史檔案留存，不作本頁預覽） · 側西（歷史檔案留存，不作本頁預覽） · 正立向（歷史檔案留存，不作本頁預覽） · 斜俯視（歷史檔案留存，不作本頁預覽）
-
 
 ## 檔案與尺度
 - [model.stl](model.stl)：毫米，含底座150×145×66.550003mm，底座朝下。

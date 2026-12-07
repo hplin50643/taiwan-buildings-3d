@@ -1,0 +1,172 @@
+{
+  "renderer": "Blender Cycles 4.3.2",
+  "archive_commit": "e988b6a65884f1febedc5ba391707ed53bb8573e",
+  "model_sha256": {
+    "isu-student-activity-center-appearance.3mf": "3224ad331cbd0d120cc726adcaeee1cafca6e100e97beec42715c7efe4543565",
+    "scene.blend": "a5d46dccc5e16070b9cb4284ffe46bb29ab74500287effbcae8b079c039a6741",
+    "face-materials.json": "1b9f9bbb0ef86665363784d0b81425f0fd02a6e72ea37b05f425c8dcaa428e3b",
+    "palette.json": "daee1a13a7d69342172da8b5da5937b4bbec567002dcea3823a4847d9264c372",
+    "../model.stl": "e4fbac9f7a983850267a3f57d710e6af2ca94d5f67295be2c384c48fc0c54b4b",
+    "source/render_continuous_walls.py": "ee2548895fef98a726825a65be87faf37584794ede95cd09fb39fd9c37c19f0e",
+    "source/verify_continuous_scene.py": "7a8c29b779f87fd3a50c166e891653928c2b32f7702f2b746f224824e9d3c5be",
+    "display/render-replay.json": "88181c4439600aca294d2c7b04ace7edc1902efbe9e9b0557b29d646e30ddcba",
+    "display/scene-replay.json": "1bb89dacffb2a0a6f976866dee58b3f8c2024c0c58e1ac2aedda0daeeeae9f3a"
+  },
+  "views": {
+    "left": {
+      "source_path": "previews/left.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "8e1905b6fca5fd7d80c1dc60bb684a272609ab878af924df4c2b4d6c99969a09",
+      "source_bytes": 1632442,
+      "source_rgba_sha256": "d5932dd9f35ae57987740accef4dabb490cddad46d67058a2ee83be0f2f04f15",
+      "files": {
+        "previews/left.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "7122e8c142dac11684267c57ed5304ad84c1a6d76c83e2f9f2c83135de56c1d9",
+          "bytes": 358548,
+          "lossless": true
+        },
+        "display/left-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "bc83fdb0e35686e5b1d1995b89ec846e7d6ad862642546905e14dc9ed1e61fa3",
+          "bytes": 12494,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/e988b6a65884f1febedc5ba391707ed53bb8573e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%BE%A9%E5%AE%88%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/isu-student-activity-center/appearance/previews/left.png"
+    },
+    "front": {
+      "source_path": "previews/front.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "37d8b8a58eea786f151c5ceefd963ce905d333a3aa772ea05bf16fa1edf71d12",
+      "source_bytes": 1673804,
+      "source_rgba_sha256": "665fe6a33647fb04b5705229abb260a1b2d0bb500af7280957885048ce1c0b48",
+      "files": {
+        "previews/front.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "1a1ec91c0f925ecd097b1a5e467ae0d3f17cf20779d8e0bc49d92d6c8cf7fa94",
+          "bytes": 407396,
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "97435c90f22ef07a51eba266b12d3ee5adad439cfcf64987f3d171b3bf1d9d3a",
+          "bytes": 15780,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/e988b6a65884f1febedc5ba391707ed53bb8573e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%BE%A9%E5%AE%88%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/isu-student-activity-center/appearance/previews/front.png"
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "d34528e966aaf4d7169c9290e9f229e5e544760b82305960c4b06387ebe3a64f",
+      "source_bytes": 1621648,
+      "source_rgba_sha256": "995589b261d0cb524ca68697a7d741fdd92204f49579e09f9e35cf1fbc7b3689",
+      "files": {
+        "previews/top.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "1f35ee021048eb613c243da57c6594347c57f4c0e1661540fcdddb6031d42b10",
+          "bytes": 380816,
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "ad8207399ff12adf8fd9c1c86236a1994ffd64f1e9e9f78965a780503be54c30",
+          "bytes": 4100,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/e988b6a65884f1febedc5ba391707ed53bb8573e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%BE%A9%E5%AE%88%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/isu-student-activity-center/appearance/previews/top.png"
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "1ae8d7113c6a67834cc76b56b7e0ace5a2b9095d9ee3e4d74a3fc69278b11744",
+      "source_bytes": 1603183,
+      "source_rgba_sha256": "65de026aaef8253a022a1ef51cce3f1be1de2540d7c1fd0a4da2226530f68376",
+      "files": {
+        "previews/rear.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "b37ca504219993214884f2437898e5fba2ec2978ec374cd41445a0a5a616bd74",
+          "bytes": 319216,
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "4019ec64ce4555386cf672f3ebfeb7257ea2ccb724f3ead15a632361425c87c0",
+          "bytes": 10148,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/e988b6a65884f1febedc5ba391707ed53bb8573e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%BE%A9%E5%AE%88%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/isu-student-activity-center/appearance/previews/rear.png"
+    },
+    "right": {
+      "source_path": "previews/right.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "22cbfa7dc02159ef3a5021d0d9462ad18bd37ed76cca2da34e34bffdaa3f05c2",
+      "source_bytes": 1639506,
+      "source_rgba_sha256": "f4a4ac4ab013643ffc0831295fab2860eee4b52d547a80eebe8367ee477332ba",
+      "files": {
+        "previews/right.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "e7a0bf7601ba861af89de587cf428fe35a8be8adf14b84de568ad03f1185465c",
+          "bytes": 351124,
+          "lossless": true
+        },
+        "display/right-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "00e4a5866ba7714d4d5149a69f2b68de021ff2473c3edb1b355489ff076adcfa",
+          "bytes": 12146,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/e988b6a65884f1febedc5ba391707ed53bb8573e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%BE%A9%E5%AE%88%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/isu-student-activity-center/appearance/previews/right.png"
+    }
+  }
+}

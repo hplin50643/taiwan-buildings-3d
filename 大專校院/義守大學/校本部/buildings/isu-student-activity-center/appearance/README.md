@@ -2,8 +2,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 入口正面<br>![入口正面](previews/front.png) | 花園側<br>![花園側](previews/left.png) | 東側<br>![東側](previews/right.png) |
-| 背面<br>![背面](previews/rear.png) | 俯視<br>![俯視](previews/top.png) |  |
+| [![入口正面](display/front-640.webp)](previews/front.webp)<br>入口正面 | [![花園側](display/left-640.webp)](previews/left.webp)<br>花園側 | [![東側](display/right-640.webp)](previews/right.webp)<br>東側 |
+| [![背面](display/rear-640.webp)](previews/rear.webp)<br>背面 | [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 |  |
+
+可點縮圖開啟無失真大圖。[現行重繪與像素校驗](display/preview-proof.json)。
 
 ## 本次東池側上兩條磚帶同族延色
 
@@ -21,9 +23,8 @@
 
 - [彩色3MF](isu-student-activity-center-appearance.3mf)：單網格、全部原頂點、兩個可獨立改色材質。
 - [Blender原生可編輯檔](scene.blend)：全部原面；材質與頂點實際修改／保存／重開驗證。
-- [入口正面](previews/front.png)・[花園側](previews/left.png)・[東側](previews/right.png)・[背面](previews/rear.png)・[俯視](previews/top.png)
+- [入口正面](previews/front.webp)・[花園側](previews/left.webp)・[東側](previews/right.webp)・[背面](previews/rear.webp)・[俯視](previews/top.webp)
 - [重建原始碼ZIP](rebuild-source.zip)：解壓後依序執行 appearance/source/build_appearance.py、verify_exchange.py，再用 Blender --background --python 執行 render_appearance.py、verify_scene.py。Python numpy、lib3mf 2.5.0、Blender 4.3.2。
-
 
 ## 嚴格範圍
 四個有限外牆平面，原三角形三頂點與實際外法向全部落域才選取。框窗、白色橫帶、窗洞側壁、下牆與柱、入口山牆與門廊、屋頂、東側與背面、底座全不染。窗灰是未確認的原中性，不代表白色玻璃。不新增磚縫貼圖、切面或幾何。前／花園與東／背的配色分界是證據範圍，不宣稱真實建築材料接縫。
@@ -37,3 +38,5 @@
 
 ## 來源與權利
 見 [SOURCES.md](SOURCES.md) 和 [LICENSE-NOTICE.md](LICENSE-NOTICE.md)。照片僅私下觀察，不附圖像、照片像素、貼圖或藝術品。2022是官方caption年而非EXIF攝年，不推論2026現況。技術完成不等於第三方權利清除或法律適用保證。
+
+請在暫存副本從模型根目錄以 Blender 4.3.2 執行 `appearance/source/render_continuous_walls.py`，再用發布版的 `python appearance/verify_display.py --replay <暫存 appearance 目錄>`（需 Pillow）核對無失真 WebP 的 RGBA。現行 `appearance/source/verify_continuous_scene.py` 也以 WebP 像素驗證，不提交重繪的中間 PNG。 [遷移前說明與驗證紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/e988b6a65884f1febedc5ba391707ed53bb8573e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%BE%A9%E5%AE%88%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/isu-student-activity-center/appearance/README.md)。
