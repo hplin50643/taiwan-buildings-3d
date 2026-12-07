@@ -1,0 +1,140 @@
+{
+  "renderer": "Blender Cycles 4.3.2",
+  "archive_commit": "b552b9fcb86ac2d888f22945b9a6ac34a550e36e",
+  "model_sha256": {
+    "huayu-appearance.3mf": "a82a555c2fe91064780181898f66c1213131509d56ff1bdcc2cc4575921689c0",
+    "scene.blend": "65831b6861a9b33e478861b98a9d0a2da96c2a72d7bba6e1743734c8ffeae949",
+    "face-materials.json": "c93a10ff77cb04aaccad16e4801399aaf9b815ae500ec191e6bf4cc6408da7b1",
+    "palette.json": "8663c0cf6a12c9809e6773362968495cf20754fbb4e646f819a3bb8811a79afb",
+    "../model.stl": "f00727291f2ad83bf84b95f260ab252fa5089c47b2a0d52b6fd8ee97d038382e",
+    "source/render_appearance.py": "31dbf7823755c7258723713c18c2dad12a6864d14fdc192fb8e00aff3859840d",
+    "source/verify_scene.py": "63a3a1de0f9985e5cc316d4801da7fce8a52bd21e15690e47154b6e8d9f6b924",
+    "display/render-replay.json": "503b6a396c678ec4458604d6598f971a651220c780e39fe5113a733fb3505036"
+  },
+  "views": {
+    "elevation": {
+      "source_path": "previews/elevation.png",
+      "source_size": [
+        1400,
+        1000
+      ],
+      "source_sha256": "e55d3c71807039e8b5d76a3f5ce03625c0a614656089bebd45296c31dcc3944f",
+      "source_bytes": 1555594,
+      "source_rgba_sha256": "3e78bac34a5152761d7200dfd25fc89945139dc598b0ded27f3ed84ead67d4b1",
+      "files": {
+        "previews/elevation.webp": {
+          "size": [
+            1400,
+            1000
+          ],
+          "sha256": "90586b2a51ca6a76337e68abc76f4cff5f113adcbf791a13b84dd1af3b8647de",
+          "bytes": 383238,
+          "lossless": true
+        },
+        "display/elevation-640.webp": {
+          "size": [
+            640,
+            457
+          ],
+          "sha256": "ba4ac1de4e93afb9f457e5f6d5280cb3e173a156544f16e64ad483252dafee10",
+          "bytes": 8282,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/b552b9fcb86ac2d888f22945b9a6ac34a550e36e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-huayu-chapel/appearance/previews/elevation.png"
+    },
+    "front": {
+      "source_path": "previews/front.png",
+      "source_size": [
+        1400,
+        1000
+      ],
+      "source_sha256": "b8aacc6dcc95b8b991de986e75a3b5495f5a4bf629901904e85c0b1f4447b98b",
+      "source_bytes": 1571088,
+      "source_rgba_sha256": "5f1d80136b52c702de0815697d9b1cdeca187159d7c7690b9e6593bbc2130c28",
+      "files": {
+        "previews/front.webp": {
+          "size": [
+            1400,
+            1000
+          ],
+          "sha256": "783b9638a5fae42431cc10f880eb63dd17f530a60e1d3dafbccaab1cdd678eaf",
+          "bytes": 412810,
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "size": [
+            640,
+            457
+          ],
+          "sha256": "729c412ff9a8553c6994ffb27b36ca9dd8b95cd6d673c9fab73fdf751cac163f",
+          "bytes": 10430,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/b552b9fcb86ac2d888f22945b9a6ac34a550e36e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-huayu-chapel/appearance/previews/front.png"
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_size": [
+        1400,
+        1000
+      ],
+      "source_sha256": "93d50fd8855e5733b09d9cbcb1a7e185df109462c4c0ab9592654e0b6d8e26c4",
+      "source_bytes": 1524697,
+      "source_rgba_sha256": "29dfb8dcdd34216b3a78c21f2bede3be625abdf23378c68a2a527b2894295ca6",
+      "files": {
+        "previews/top.webp": {
+          "size": [
+            1400,
+            1000
+          ],
+          "sha256": "64728be37ac61ca85611dd183c2e2f3519b0e436633d2f7187cf9113d2555c7f",
+          "bytes": 489650,
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "size": [
+            640,
+            457
+          ],
+          "sha256": "f259b0715a20af93843525eb7187959219c8c94c29e237c29e82dd4f47e95a90",
+          "bytes": 5192,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/b552b9fcb86ac2d888f22945b9a6ac34a550e36e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-huayu-chapel/appearance/previews/top.png"
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_size": [
+        1400,
+        1000
+      ],
+      "source_sha256": "ada32284bb67f4f3eb43908260994ff1e87fd95fc325668704a8b87d087e4bca",
+      "source_bytes": 1485088,
+      "source_rgba_sha256": "88969b95d4125e29134e1522ea83efadf9196534eba9655df3e39dc00ef39f5a",
+      "files": {
+        "previews/rear.webp": {
+          "size": [
+            1400,
+            1000
+          ],
+          "sha256": "8afcc92c0ebe1fe8b5817f098f033782883904493c265c137d3380d99287b530",
+          "bytes": 343412,
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "size": [
+            640,
+            457
+          ],
+          "sha256": "0a594037cc32f1ec0351a50b1993044d807220b229a68bbb704815abf224cc49",
+          "bytes": 5520,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/b552b9fcb86ac2d888f22945b9a6ac34a550e36e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-huayu-chapel/appearance/previews/rear.png"
+    }
+  }
+}

@@ -4,10 +4,12 @@
 
 **原 STL 的 1,196 頂點／2,448 面與檔案位元完整保留。** 為避免原大三角面跨越磚白界線後出現假三角色塊，本外觀交換版僅共面細分為 **1,476 頂點／3,008 面**。沒有新增體積或空間結構，外包絡相同；**不是原三角面數／面序不變**。
 
-| 模型預覽 | 模型預覽 |
-| :---: | :---: |
-| ![正面](previews/front.png)<br>正面，兩堂主要磚白區與短門廊頂 | ![背面](previews/rear.png)<br>背面，未確認材料保持中性 |
-| ![頂視](previews/top.png)<br>頂視，大屋面未證材料中性 | ![正立面](previews/elevation.png)<br>正投影，兩個入口的不同朝向 |
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![正面，已配色範圍](display/front-640.webp)](previews/front.webp)<br>正面，已配色範圍 | [![背面，未確認區保持中性](display/rear-640.webp)](previews/rear.webp)<br>背面，未確認區保持中性 | [![頂視](display/top-640.webp)](previews/top.webp)<br>頂視 |
+| [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |  |  |
+
+可點縮圖開啟無失真大圖。[現行重繪與像素校驗](display/preview-proof.json)。
 
 ## 下載與編輯
 
@@ -46,3 +48,5 @@ float64 Manifold 雙向差體積約 +2.09×10⁻¹² 與 −2.39×10⁻¹² mm³
 ## 重建
 
 source/build_appearance.py 使用 numpy／shapely 2.2+，從原 STL 與 palette.json 建立共面細分、3MF 及逐面對應。source/verify_surface.py 使用 numpy／trimesh／manifold3d，獨立檢查外包絡及位元一致的交換檔重建。source/verify_exchange.py 使用 numpy／lib3mf 驗證通用 3MF 與材質編輯。Blender 4.3.2 執行 source/render_appearance.py 生成四圖／scene，再執行 source/verify_scene.py。[四圖與渲染紀錄](qa/render-manifest.json)。沒有重建或覆寫原 STL。
+
+現行展示從暫存副本重繪。以 Blender 4.3.2 執行 `source/render_appearance.py`，再以發布版的 `python verify_display.py --replay <暫存 appearance 目錄>`（需 Pillow）核對四張全尺寸 WebP 的 RGBA；中間 PNG 不提交。原 3MF、Blender 檔、重建與製造限制不變。 [歷史渲染與重建說明](https://github.com/hplin50643/taiwan-buildings-3d/blob/b552b9fcb86ac2d888f22945b9a6ac34a550e36e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-huayu-chapel/appearance/README.md)。

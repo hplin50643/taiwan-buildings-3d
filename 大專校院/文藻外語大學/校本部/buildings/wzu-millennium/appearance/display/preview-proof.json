@@ -1,0 +1,140 @@
+{
+  "renderer": "Blender Cycles 4.3.2",
+  "archive_commit": "b552b9fcb86ac2d888f22945b9a6ac34a550e36e",
+  "model_sha256": {
+    "millennium-appearance.3mf": "355d45817c033b5c00046f71ba9bf421129298736f0613c4bfc0e6f76d20a3e7",
+    "scene.blend": "3d94906f7062f7ed8a4876cfd93d874dca082be68e64730b7d0e013b95b31e0a",
+    "face-materials.json": "9b136be04b467223650d5ca82bdb78cd80769a54b8bd762275ce9d4e943cb043",
+    "palette.json": "60bb04e49ffc7054fd81fa109cf33b5f9d2ff515434afd7d231b491654934d75",
+    "../model.stl": "ba8cec3cadb311a60aad2ea0efd669c761f98a9f73b4df87c5ffbf29009d216a",
+    "source/render_appearance.py": "e8b28e82856f948fcb39b3a61922c599c1811c43e527301fefded2468e796269",
+    "source/verify_scene.py": "f9de0853eb391a627a433a2a07597b8b3a8af4a94b960ef4082a4a9e009db7c6",
+    "display/render-replay.json": "aa789dabf7fba6171c0ea3a0858d65ba45aff9792aa6717150f06b74bb3b9a06"
+  },
+  "views": {
+    "elevation": {
+      "source_path": "previews/elevation.png",
+      "source_size": [
+        1400,
+        1000
+      ],
+      "source_sha256": "021a5ffa4972e34e9591e9cf21608f1da37bb8b10151a0db4f098cc85a458dec",
+      "source_bytes": 1627840,
+      "source_rgba_sha256": "51d50d6353099596252dcc28f860edab9cb7b8b6767d9aea92a8577ae72786f4",
+      "files": {
+        "previews/elevation.webp": {
+          "size": [
+            1400,
+            1000
+          ],
+          "sha256": "2321d828588410e880fb9403fc4ad53a61607415454864486cdade1ed740188c",
+          "bytes": 596460,
+          "lossless": true
+        },
+        "display/elevation-640.webp": {
+          "size": [
+            640,
+            457
+          ],
+          "sha256": "a44e1da0ed877d37b6371add1b4f8f544ca80b5ec8b9be0112e4f20a41f7dcea",
+          "bytes": 16826,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/b552b9fcb86ac2d888f22945b9a6ac34a550e36e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-millennium/appearance/previews/elevation.png"
+    },
+    "front": {
+      "source_path": "previews/front.png",
+      "source_size": [
+        1400,
+        1000
+      ],
+      "source_sha256": "878421c992b52413bcf5bf6aa03ebb5011d42d69137bca52b78ecb6f3a7242f3",
+      "source_bytes": 1659920,
+      "source_rgba_sha256": "3cd1922706944f8ebf43def0d6f133ee5951bd3b7c42bbe80cce6bb26c8c8195",
+      "files": {
+        "previews/front.webp": {
+          "size": [
+            1400,
+            1000
+          ],
+          "sha256": "b0e0252549658c29b984bf80cc01008cd5f2c1d2cb32b0b8972a5ac53073d0df",
+          "bytes": 506166,
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "size": [
+            640,
+            457
+          ],
+          "sha256": "16e5ea649ff15c9d1e14837d28a7b7356f65f4a7c04767b13d26a91fba8cc39c",
+          "bytes": 20354,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/b552b9fcb86ac2d888f22945b9a6ac34a550e36e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-millennium/appearance/previews/front.png"
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_size": [
+        1400,
+        1000
+      ],
+      "source_sha256": "20033067fe27a291f5f9925b5d891b7a8e582b8fa14647fc0b81fad614feb692",
+      "source_bytes": 1523605,
+      "source_rgba_sha256": "2a540a6d9d846c2babec58d4959033fb7ca35c5cb31ef6957eb1271e89a3891d",
+      "files": {
+        "previews/top.webp": {
+          "size": [
+            1400,
+            1000
+          ],
+          "sha256": "46aba16913943053aea8f23d4f157c419564b40de81eda80209c410db997f72c",
+          "bytes": 453260,
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "size": [
+            640,
+            457
+          ],
+          "sha256": "36a41515da874596a75aac40c76396519cdb45ea622c2647564f51e3df691a4a",
+          "bytes": 4554,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/b552b9fcb86ac2d888f22945b9a6ac34a550e36e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-millennium/appearance/previews/top.png"
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_size": [
+        1400,
+        1000
+      ],
+      "source_sha256": "f6c553cd23d150955be0cdf147c7702b8a08d10fb5fee171593cb594d0774053",
+      "source_bytes": 1507549,
+      "source_rgba_sha256": "7dceb1eddbe987dfcc8980d9cb5bcef4bedabddbe6e472ead82d92588a2ed1ba",
+      "files": {
+        "previews/rear.webp": {
+          "size": [
+            1400,
+            1000
+          ],
+          "sha256": "ba4b617fa67578abbd5a78dc6f7610b303f9ed1a2647614023e9115da7138e4a",
+          "bytes": 390558,
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "size": [
+            640,
+            457
+          ],
+          "sha256": "b175b6d8d6b6fb3dff682f6075f7043b875fc056547aaa6f7e4ab05d31405c0e",
+          "bytes": 6026,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/b552b9fcb86ac2d888f22945b9a6ac34a550e36e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-millennium/appearance/previews/rear.png"
+    }
+  }
+}

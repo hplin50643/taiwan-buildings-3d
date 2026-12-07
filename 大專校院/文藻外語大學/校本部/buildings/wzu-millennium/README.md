@@ -2,13 +2,13 @@
 
 ## 模型預覽
 
-
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![實際STL正面](appearance/previews/front.png) | ![實際STL背面](appearance/previews/rear.png) |  |
+| [![正面，已配色範圍](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面，已配色範圍 | [![背面，未確認區保持中性](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面，未確認區保持中性 |  |
+
+可點縮圖開啟無失真大圖。[現行重繪與像素校驗](appearance/display/preview-proof.json)。
 
 校本部／公開外觀近似模型。每棟独立縮放，最長尺寸含底板150mm；並非各館同一比例。實際尺寸：150.00 × 86.00 × 102.80 mm。
-
 
 ## 最新配色與下載
 
@@ -44,5 +44,4 @@ STL SHA-256：ba8cec3cadb311a60aad2ea0efd669c761f98a9f73b4df87c5ffbf29009d216a
 ## 歷史單色記錄
 
 原 scene.blend、render_preview.py 與三張單色圖完整保留：正面（歷史檔案留存，不作本頁預覽）、背面（歷史檔案留存，不作本頁預覽）、立面（歷史檔案留存，不作本頁預覽）。它們是原模型重建及製造檢查的歷史證據；最新配色展示位於 appearance/。原薄篩沒有超過 1% 損失的抽樣層，不代表列印保證，亦未被本次外觀 QA 重新測試。
-
 

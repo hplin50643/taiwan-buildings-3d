@@ -2,10 +2,12 @@
 
 依校方同一正面實照，將全棟暖石色改善為紅磚主體、灰水平帶與塔面、深色窗洞及可見窄塔頂橘瓦。**2,668 頂點、5,340 三角面沿用原 STL，座標及面序完全不變，未作共面細分。** 六個可編輯材質身份，不限制四色；仍是文藻既有 17 包之一，不增加校數或包數。
 
-| 模型預覽 | 模型預覽 |
-| :---: | :---: |
-| ![正面](previews/front.png)<br>正面：已配色正面與中性側面 | ![背面](previews/rear.png)<br>背面：未知面維持中性 |
-| ![頂視](previews/top.png)<br>頂視：只有三個窄塔頂的朝前坡面配色 | ![正立面](previews/elevation.png)<br>正立面：原磚牆、窄帶、窗凹幾何 |
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![正面，已配色範圍](display/front-640.webp)](previews/front.webp)<br>正面，已配色範圍 | [![背面，未確認區保持中性](display/rear-640.webp)](previews/rear.webp)<br>背面，未確認區保持中性 | [![頂視](display/top-640.webp)](previews/top.webp)<br>頂視 |
+| [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |  |  |
+
+可點縮圖開啟無失真大圖。[現行重繪與像素校驗](display/preview-proof.json)。
 
 ## 下載與編輯
 
@@ -39,3 +41,5 @@
 [3MF 嚴格匯入／改色往返](qa/exchange-validation.json)、[scene 重開](qa/scene-validation.json)、[四圖紀錄](qa/render-manifest.json)。XML 與 lib3mf 逐面對比原 STL float32 座標和面序，完全一致；嚴格匯入零警告、單網格有效且流形。單一材質改色往返保留其他顏色及全部面指派；SDK 測試寫出最大量化差約 0.00000190735 mm，零退化面。測試改色檔不交付，交付 3MF 與原 STL 幾何完全一致。
 
 標準 Python 執行 source/build_appearance.py，由原 STL 及 palette.json 重建通用 3MF／逐面清單，位元一致重建已驗證。Blender 4.3.2 執行 source/render_appearance.py 生成四圖與 scene，再執行 source/verify_scene.py；source/verify_exchange.py 使用 numpy/lib3mf 作獨立對照與單材質編輯往返。這些新增外觀交換 QA 不取代歷史製造檢查。
+
+現行展示從暫存副本重繪。以 Blender 4.3.2 執行 `source/render_appearance.py`，再以發布版的 `python verify_display.py --replay <暫存 appearance 目錄>`（需 Pillow）核對四張全尺寸 WebP 的 RGBA；中間 PNG 不提交。原 3MF、Blender 檔、重建與製造限制不變。 [歷史渲染與重建說明](https://github.com/hplin50643/taiwan-buildings-3d/blob/b552b9fcb86ac2d888f22945b9a6ac34a550e36e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-millennium/appearance/README.md)。
