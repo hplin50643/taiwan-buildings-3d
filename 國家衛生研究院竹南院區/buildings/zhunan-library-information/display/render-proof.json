@@ -65,7 +65,16 @@
         "path": "front-current-640.webp",
         "same_prior_inline_bytes": false
       },
-      "archived_png_relative": "../appearance/previews/front.png"
+      "historical_png": {
+        "path_after_scratch_render": "previews/front.png",
+        "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/94d5b0b5086834ab0537c5ccb9324878c3254970/%E5%9C%8B%E5%AE%B6%E8%A1%9B%E7%94%9F%E7%A0%94%E7%A9%B6%E9%99%A2%E7%AB%B9%E5%8D%97%E9%99%A2%E5%8D%80/buildings/zhunan-library-information/appearance/previews/front.png",
+        "bytes": 1637732,
+        "sha256": "52acd93a156d253330357364db82151cc1e21d669b715297568a279a5a30f337",
+        "size": [
+          1200,
+          1200
+        ]
+      }
     },
     "rear": {
       "camera": {
@@ -112,7 +121,16 @@
         "path": "rear-current-640.webp",
         "same_prior_inline_bytes": false
       },
-      "archived_png_relative": "../appearance/previews/rear.png"
+      "historical_png": {
+        "path_after_scratch_render": "previews/rear.png",
+        "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/94d5b0b5086834ab0537c5ccb9324878c3254970/%E5%9C%8B%E5%AE%B6%E8%A1%9B%E7%94%9F%E7%A0%94%E7%A9%B6%E9%99%A2%E7%AB%B9%E5%8D%97%E9%99%A2%E5%8D%80/buildings/zhunan-library-information/appearance/previews/rear.png",
+        "bytes": 1614210,
+        "sha256": "c4355b50b24c43cdc8090f712b6f45c58f2905c6bd3768f5a30d1877e276aa9f",
+        "size": [
+          1200,
+          1200
+        ]
+      }
     },
     "elevation": {
       "camera": {
@@ -159,7 +177,16 @@
         "path": "elevation-current-640.webp",
         "same_prior_inline_bytes": false
       },
-      "archived_png_relative": "../appearance/previews/elevation.png"
+      "historical_png": {
+        "path_after_scratch_render": "previews/elevation.png",
+        "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/94d5b0b5086834ab0537c5ccb9324878c3254970/%E5%9C%8B%E5%AE%B6%E8%A1%9B%E7%94%9F%E7%A0%94%E7%A9%B6%E9%99%A2%E7%AB%B9%E5%8D%97%E9%99%A2%E5%8D%80/buildings/zhunan-library-information/appearance/previews/elevation.png",
+        "bytes": 1573921,
+        "sha256": "caf5068b2550b5fe2274f2403080c0a3a675d4699e6225775ce5734cea9d6c48",
+        "size": [
+          1200,
+          1200
+        ]
+      }
     },
     "top": {
       "camera": {
@@ -206,7 +233,16 @@
         "path": "top-current-640.webp",
         "same_prior_inline_bytes": false
       },
-      "archived_png_relative": "../appearance/previews/top.png"
+      "historical_png": {
+        "path_after_scratch_render": "previews/top.png",
+        "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/94d5b0b5086834ab0537c5ccb9324878c3254970/%E5%9C%8B%E5%AE%B6%E8%A1%9B%E7%94%9F%E7%A0%94%E7%A9%B6%E9%99%A2%E7%AB%B9%E5%8D%97%E9%99%A2%E5%8D%80/buildings/zhunan-library-information/appearance/previews/top.png",
+        "bytes": 1620933,
+        "sha256": "3622001ed9e2ac30ca8f154d891acf0091ab0e29051de380ebe3e84300f0591a",
+        "size": [
+          1200,
+          1200
+        ]
+      }
     },
     "institution_catalog_thumbnail": {
       "from": "front",
@@ -219,7 +255,6 @@
     }
   },
   "display_only": true,
-  "no_files_deleted": true,
   "exact_source_commit": "bd5c27e11d1ba0c3f9ac7c19fb3ec6ea145ab133",
   "source_native_paths": {
     "native_blend_sha256": "../appearance/scene.blend",
@@ -227,8 +262,17 @@
     "retained_original_stl_sha256": "../model.stl",
     "retained_original_obj_sha256": "../model.obj"
   },
-  "untouched_technical_checksums": {
-    "SHA256SUMS": 12,
-    "appearance/SHA256SUMS": 21
+  "publication": {
+    "model_paths": {
+      "native_blend_sha256": "../appearance/scene.blend",
+      "exchange_3mf_sha256": "../appearance/nhrilib-appearance.3mf",
+      "retained_original_stl_sha256": "../model.stl",
+      "retained_original_obj_sha256": "../model.obj"
+    },
+    "historical_render_proof": "https://github.com/hplin50643/taiwan-buildings-3d/blob/94d5b0b5086834ab0537c5ccb9324878c3254970/%E5%9C%8B%E5%AE%B6%E8%A1%9B%E7%94%9F%E7%A0%94%E7%A9%B6%E9%99%A2%E7%AB%B9%E5%8D%97%E9%99%A2%E5%8D%80/buildings/zhunan-library-information/display/render-proof.json",
+    "historical_render_manifest": "https://github.com/hplin50643/taiwan-buildings-3d/blob/94d5b0b5086834ab0537c5ccb9324878c3254970/%E5%9C%8B%E5%AE%B6%E8%A1%9B%E7%94%9F%E7%A0%94%E7%A9%B6%E9%99%A2%E7%AB%B9%E5%8D%97%E9%99%A2%E5%8D%80/buildings/zhunan-library-information/appearance/qa/render-manifest.json",
+    "historical_appearance_checksums": "https://github.com/hplin50643/taiwan-buildings-3d/blob/94d5b0b5086834ab0537c5ccb9324878c3254970/%E5%9C%8B%E5%AE%B6%E8%A1%9B%E7%94%9F%E7%A0%94%E7%A9%B6%E9%99%A2%E7%AB%B9%E5%8D%97%E9%99%A2%E5%8D%80/buildings/zhunan-library-information/appearance/SHA256SUMS",
+    "display_pngs_retired_from_main": 4,
+    "root_historical_monochrome_and_all_model_geometry_and_material_preserved": true
   }
 }
