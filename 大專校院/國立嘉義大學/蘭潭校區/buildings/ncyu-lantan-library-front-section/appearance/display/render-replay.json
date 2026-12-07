@@ -1,0 +1,40 @@
+{
+  "blender": "4.3.2",
+  "resolution": [
+    1200,
+    1200
+  ],
+  "evidence": "Independently measured completed renderer outputs. The upstream renderer saved all images but its final report write failed because the scratch QA directory was missing. These are measured output records, not the upstream manifest.",
+  "files": [
+    {
+      "path": "previews/elevation.png",
+      "bytes": 1615768,
+      "sha256": "4a50b9e1646c5d9329a2bfd21f65924543897be38eae8e280997bf828a1070a5",
+      "rgba_sha256": "76aaf199da0cb0a0ed828bc49db582980b586460e3c89d4fc133e6d79d7f5d74"
+    },
+    {
+      "path": "previews/front.png",
+      "bytes": 1685577,
+      "sha256": "0026daf045a96e1c3bb42d4c0840380e13068cb9ad87000da5bc813a5e9e64ed",
+      "rgba_sha256": "545f869d77f397604f90b3cd9acb02ec11e864479f20254c36602347153f2a63"
+    },
+    {
+      "path": "previews/rear.png",
+      "bytes": 1602514,
+      "sha256": "cbd8dd930bfb618f6de1efb5391fbe4914bf9bbe7b7ab68b42586cef62fcdef7",
+      "rgba_sha256": "68e169a6d585c879a64e253700c5a3a17fc5b65406b4cb400867341fe02a9840"
+    },
+    {
+      "path": "previews/side.png",
+      "bytes": 1642243,
+      "sha256": "0f739aab1b73bd393c019899f364c4bc01725888185b6684e11b41767ebc5c4a",
+      "rgba_sha256": "11646bad1a9b57c67f2d17be4a56d263bbc12d04789295c6db9fa474fe8468b3"
+    },
+    {
+      "path": "previews/top.png",
+      "bytes": 1543079,
+      "sha256": "019860ca7b22360bec89b10085f64c2d4b7eb69151bb6444270b07962aa78273",
+      "rgba_sha256": "7cdba25a63c1d3c82847e8928df3a50b0c550d2052a70f150d19a850144860b1"
+    }
+  ]
+}
