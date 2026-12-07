@@ -2,8 +2,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 東入口側<br>![東入口](previews/front.png) | 西側：本次未確認材質<br>![西側](previews/rear.png) | ![東立面](previews/elevation.png) |
-| ![頂視](previews/top.png) |  |  |
+| [![東面入口側](display/front-640.webp)](previews/front.webp)<br>東面入口側 | [![西面背側：未確認面中性](display/rear-640.webp)](previews/rear.webp)<br>西面背側：未確認面中性 | [![東立面](display/elevation-640.webp)](previews/elevation.webp)<br>東立面 |
+| [![頂視](display/top-640.webp)](previews/top.webp)<br>頂視 |  |  |
+
+可點縮圖開啟無失真大圖。[現行渲染與像素校驗](display/preview-proof.json)。
 
 ## 本次東門廊額枋與小簷兩側淺石色延伸（推估）
 
@@ -18,7 +20,6 @@
 ## 前版說明與保留限制
 
 在原 **32,106 三角面／16,031 頂點**上直接配色，座標、面序、幾何和原 STL 位元不變；沒有細分、加建或新增模型包。原模型仍是跨來源有界近似，不是測量 BIM。
-
 
 [表面色 3MF](ttu-appearance.3mf) · [可編輯 Blender 場景](scene.blend) · [色表](palette.json) · [逐面分類與理由](face-materials.json) · [原 STL](../model.stl)
 
@@ -59,7 +60,6 @@
 
 3MF 是一個網格的顯示色，不是六個封閉色塊、切片工程、噴頭映射或 G-code；未測切片 GUI、多材料工具路徑或實體列印，沒有保證免支撐可印。舊 README 的候選／未發布文字是原幾何工作歷程，本次外觀交付與核驗另列於此，不改寫歷史 QA。
 
-
 ## 2026-11-14 有限外觀修正｜模型交付版
 
 來源：https://news.darden.virginia.edu/articles/darden-executive-program-alumnus-rotunda-taipei
@@ -72,3 +72,5 @@
 本次只公開模型、必要重建輸入／腳本、預覽與說明；完整來源、比較及研究審核不隨本批交付。根目錄PUBLIC-MODEL-SHA256SUMS僅校驗所列當前產品，舊表不驗證新版。重建ZIP只含必要重建檔與本說明；歷史來源及QA連結指儲存庫既有文件，非ZIP內的新增審核附件。
 
 現版共有 6 個顯示材質（含未知中性色）；以上保留段落的材質數與舊 QA 結果屬歷史版本，現版以當前 palette.json／face-materials.json 為準，不代表封閉分色實體或列印認證。
+
+在暫存副本用 `appearance/source/render_continuous_walls.py` 重繪，再以 `python appearance/verify_display.py --replay <暫存 appearance 路徑>` 驗證四個視角的無失真 WebP（需 Pillow）；重繪 PNG 不提交。原模型與歷史 QA 不變。
