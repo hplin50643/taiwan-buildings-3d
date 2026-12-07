@@ -2,11 +2,11 @@
 
 ## 模型預覽
 
+| [![街側與退縮屋頂](display/front-640.webp)](previews/front.webp) | [![長街面](display/front_elevation-640.webp)](previews/front_elevation.webp) | [![中庭側](display/rear-640.webp)](previews/rear.webp) |
+| :---: | :---: | :---: |
 | 街側與退縮屋頂 | 長街面 | 中庭側 |
-|---|---|---|
-| ![街側與退縮屋頂](previews/front.png) | ![長街面](previews/front_elevation.png) | ![中庭側](previews/rear.png) |
+| [![圓街角與短街面](display/left_end-640.webp)](previews/left_end.webp) | [![屋頂俯視](display/top-640.webp)](previews/top.webp) | [![中庭入口細節](display/entry_detail-640.webp)](previews/entry_detail.webp) |
 | 圓街角與短街面 | 屋頂俯視 | 中庭入口細節 |
-| ![圓街角與短街面](previews/left_end.png) | ![屋頂俯視](previews/top.png) | ![中庭入口細節](previews/entry_detail.png) |
 
 ## 範圍與來源
 
@@ -37,3 +37,5 @@ STL 是無色一體網格；3MF 保留材質；scene.blend 保留實際合併網
 ## 下載與導覽
 
 [STL](model.stl) · [3MF](model.3mf) · [Blender](scene.blend) · [重建](REBUILD.md) · [返回臺灣地標](../README.md)
+
+縮圖可點開全尺寸無失真 WebP。[現行畫面校驗](preview-webp.json) · [原始 PNG 和原版校驗紀錄](https://github.com/hplin50643/taiwan-buildings-3d/tree/bfa8fe0d69dbd3f4007145ad8b2314a799a2868e/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/chiayi-art-museum-b-new-wing-exterior-study)。

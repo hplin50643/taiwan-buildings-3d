@@ -18,13 +18,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 3015,
-      "sha256": "793e35a577bd500587a38bb43ce1ad507e4d09772c6be5dbd32920a67e344c94"
+      "bytes": 3508,
+      "sha256": "9e57303a9a10896fc3855496ffc2155fa476030b6d34062a34023bef004b03c3"
     },
     {
       "path": "REBUILD.md",
-      "bytes": 411,
-      "sha256": "ac591672725bc8075c18e86bcc960aea166e6b2890a2e34cbc269f895987dfd4"
+      "bytes": 995,
+      "sha256": "733df76ff19340a9b2f007fe0453862fec9168a4778c436eb403049fa0f78451"
     },
     {
       "path": "SOURCES.md",
@@ -45,6 +45,36 @@
       "path": "construction-parts.json",
       "bytes": 264466,
       "sha256": "c8fe41eb5b3549a5098ff3ae6f824a24f845abc0f69a6ed97f996f18d41dcc20"
+    },
+    {
+      "path": "display/entry_detail-640.webp",
+      "bytes": 22862,
+      "sha256": "038a753a05abb51e18eaa7d8a07c0cff341d72f57f59d38a75bb5347c872f671"
+    },
+    {
+      "path": "display/front-640.webp",
+      "bytes": 15966,
+      "sha256": "ba2bf99940ef6a52382df28f3cf5ba3f32dd79f5efd1856e05f91d4e50588880"
+    },
+    {
+      "path": "display/front_elevation-640.webp",
+      "bytes": 10596,
+      "sha256": "228e12ecc10830739cf47f4a7e5388e48bdb628085a7f60ea59a0856e19efe62"
+    },
+    {
+      "path": "display/left_end-640.webp",
+      "bytes": 6528,
+      "sha256": "16904e72d0d66115c2e5e83aff145fa4278b9ca511cd9b668c3c4aee174c8c09"
+    },
+    {
+      "path": "display/rear-640.webp",
+      "bytes": 8632,
+      "sha256": "5ffd6c9b18c9fc0d7125d358ba41bdc3abc0d505dc69c9d3ee9981af5c3a874a"
+    },
+    {
+      "path": "display/top-640.webp",
+      "bytes": 3728,
+      "sha256": "b69fc2b513d6e3828247ffefa481a0ff217e0a900b5dcdf07d615437493c117d"
     },
     {
       "path": "editable-parts.json",
@@ -82,34 +112,39 @@
       "sha256": "21b027f9e925a84e2bbd80b53f1dee6fb7a153fb58b8671c2b6d2b402cbdf45a"
     },
     {
-      "path": "previews/entry_detail.png",
-      "bytes": 1562887,
-      "sha256": "9496c06d3675a19d1c700665f551f02db7cfacf2e2989e633b0fcd4a3438daeb"
+      "path": "preview-webp.json",
+      "bytes": 8519,
+      "sha256": "17e1bb065808805d9f7e2d87998a0b527160061c92bebda3c03b3488b6e25f88"
     },
     {
-      "path": "previews/front.png",
-      "bytes": 1277449,
-      "sha256": "a693800dd9a06fca869ae01ac71dd6672848e2f4800754dc94a315296974db84"
+      "path": "previews/entry_detail.webp",
+      "bytes": 752228,
+      "sha256": "5a24596b7bbc4cb59c7d1f31ca545f36c34019509b2ea646e9c6029e4d503ae2"
     },
     {
-      "path": "previews/front_elevation.png",
-      "bytes": 1229053,
-      "sha256": "734f3e609de3a01e3da4e6ecd84537b17608a9de7bf01cf82b39e08bb135a1ef"
+      "path": "previews/front.webp",
+      "bytes": 376616,
+      "sha256": "d131c1805ce7e190bd5f0962e8704be7b0dab61d41f709db207f875934333266"
     },
     {
-      "path": "previews/left_end.png",
-      "bytes": 1172812,
-      "sha256": "bd0466f9eda601ce57c529e7a4a2406c1a26b92026176250e18fb1b1f8b36365"
+      "path": "previews/front_elevation.webp",
+      "bytes": 367040,
+      "sha256": "1a27118f2df2080aa22fcc31fa5f2e63f671246cc4350325569899379188eab7"
     },
     {
-      "path": "previews/rear.png",
-      "bytes": 1149463,
-      "sha256": "d1ce7793d59a8f6c2afd898d9cfc7297415ae5c97d71be35b129e1b29ee61d51"
+      "path": "previews/left_end.webp",
+      "bytes": 233658,
+      "sha256": "12808a72107c1ab7e65c0e2b96209e3b68a90da1107ccd02f5bd8f40c5bbab27"
     },
     {
-      "path": "previews/top.png",
-      "bytes": 1179779,
-      "sha256": "273bce6458a399ef4765c52710da2c4c3731ad3ccc1b6f53f80169ea083afc00"
+      "path": "previews/rear.webp",
+      "bytes": 257982,
+      "sha256": "1e50abf50d824e0c1c0f026c91a186c0a291e3b3ea6ec60de811573d53f35de3"
+    },
+    {
+      "path": "previews/top.webp",
+      "bytes": 300794,
+      "sha256": "26b92dc0622428351001575143aa7a31c4a518b6bc93a47481cee4b40a26b481"
     },
     {
       "path": "rebuild-test.json",
@@ -152,6 +187,11 @@
       "sha256": "32b8a5280e4f7644d5a4b9fc8fa2169fd474ce11d29b22cdbbfeaa4faee873a3"
     },
     {
+      "path": "verify_display.py",
+      "bytes": 2501,
+      "sha256": "7acd9edd1974ff91d4baf1d4e5232691e9ba2fe93f9a8f224f638177273a7784"
+    },
+    {
       "path": "verify_scene.py",
       "bytes": 888,
       "sha256": "f7d59d96368dda5490b76ace2b8e619fd6880dbfe6196d4da4c44d0727461300"
@@ -163,8 +203,8 @@
     },
     {
       "path": "SHA256SUMS",
-      "bytes": 2659,
-      "sha256": "cd6e987b3c60be1e0b68eeeb5a087b2b59c0fda4e03d634c16576021f973b017"
+      "bytes": 3384,
+      "sha256": "2fbd38a6b14687002165458a01596ab0f7e40f40caaaaca78d5412661f48920f"
     }
   ],
   "exclusions": [
