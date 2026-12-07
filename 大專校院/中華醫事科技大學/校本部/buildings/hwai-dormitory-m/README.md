@@ -2,11 +2,12 @@
 
 ## 模型預覽
 
-
-| 新版模型預覽 | 新版模型預覽 | 新版模型預覽 |
+| 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![正面](appearance/previews/front.png) | ![左面](appearance/previews/left.png) | ![右面](appearance/previews/right.png) |
-| ![背面](appearance/previews/rear.png) | ![頂面](appearance/previews/top.png) |  |
+| [![正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面 | [![左面](appearance/display/left-640.webp)](appearance/previews/left.webp)<br>左面 | [![右面](appearance/display/right-640.webp)](appearance/previews/right.webp)<br>右面 |
+| [![背面](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面 | [![頂面](appearance/display/top-640.webp)](appearance/previews/top.webp)<br>頂面 |  |
+
+可點縮圖開啟無失真大圖；圖片與現行模型重繪的 RGBA 像素及尺寸一致。[校驗與歷史來源](appearance/display/preview-proof.json)。
 
 依[學校2019簡報第42頁](https://virtual.lchs.kh.edu.tw/guide/108-0306a/108hwai.pdf)公開實景重建，並用[現行官方校圖](https://www.hwai.edu.tw/p/405-1000-35523%2Cc93.php?Lang=zh-tw)及[校史](https://www.hwai.edu.tw/p/16-1000-35517.php?Lang=zh-tw)核對十層M棟。H第一宿舍为另一棟，未重複計入。模型保留寬中央玻璃帶、兩側小陽臺、左側成對窗、階梯屋頂與凹入口。
 

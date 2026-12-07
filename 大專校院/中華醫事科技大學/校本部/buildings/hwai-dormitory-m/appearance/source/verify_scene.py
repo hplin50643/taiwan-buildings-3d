@@ -24,13 +24,21 @@ bpy.ops.wm.open_mainfile(filepath=str(A/'scene.blend'));ob=[x for x in bpy.data.
 with tempfile.TemporaryDirectory() as td:
  p=Path(td)/'vertex-edit.blend';bpy.ops.wm.save_as_mainfile(filepath=str(p));bpy.ops.wm.open_mainfile(filepath=str(p));o=[x for x in bpy.data.objects if x.type=='MESH'][0];vv=np.array([list(p.co) for p in o.data.vertices]);want=v.copy();want[0,0]+=.125;assert np.array_equal(vv,want);assert [p.material_index for p in o.data.polygons]==colors
 bpy.ops.wm.open_mainfile(filepath=str(A/'scene.blend'));check_mesh([x for x in bpy.data.objects if x.type=='MESH'][0])
-# Render from saved/reopened delivery scene, strip nondeterministic metadata, compare bytes.
-import struct
+# Compare decoded RGBA pixels from the reopened scene with the lossless WebP.
+def rgba_pixels(path):
+ im=bpy.data.images.load(str(path),check_existing=False)
+ try:
+  w,h=im.size
+  assert (w,h)==(1200,1200) and im.channels==4 and im.colorspace_settings.name=='sRGB'
+  pixels=np.empty(w*h*4,dtype=np.float32)
+  im.pixels.foreach_get(pixels)
+  return pixels
+ finally:
+  bpy.data.images.remove(im)
 with tempfile.TemporaryDirectory() as td:
- p=Path(td)/'front.png';bpy.context.scene.render.filepath=str(p);bpy.ops.render.render(write_still=True);raw=p.read_bytes();clean=raw[:8];pos=8
- while pos<len(raw):
-  n=struct.unpack('>I',raw[pos:pos+4])[0];kind=raw[pos+4:pos+8]
-  if kind not in [b'tEXt',b'zTXt',b'iTXt',b'eXIf']:clean+=raw[pos:pos+n+12]
-  pos+=n+12
- assert clean==(A/'previews/front.png').read_bytes()
-(A/'qa-step-continuation/scene-validation.json').write_text(json.dumps({'scene_sha256':hashlib.sha256((A/'scene.blend').read_bytes()).hexdigest(),'vertices':len(v),'triangles':len(f),'original_triangle_geometry_exact':True,'material_names_and_srgb_verified':True,'material_count':len(pal),'all_palette_materials_used':True,'identity_transform':True,'single_material_edit_save_reopen_verified':True,'single_vertex_edit_save_reopen_verified':True,'reopened_scene_render_matches_front_bytes':True,'other_materials_and_geometry_preserved_on_edit':True,'external_assets_or_embedded_scripts':0,'physical_print_tested':False},indent=2)+'\n')
+ p=Path(td)/'front.png'
+ bpy.context.scene.render.image_settings.file_format='PNG'
+ bpy.context.scene.render.filepath=str(p)
+ bpy.ops.render.render(write_still=True)
+ assert np.array_equal(rgba_pixels(p),rgba_pixels(A/'previews/front.webp')), 'Rendered RGBA differs from the released WebP'
+(A/'qa-step-continuation/scene-validation.json').write_text(json.dumps({'scene_sha256':hashlib.sha256((A/'scene.blend').read_bytes()).hexdigest(),'vertices':len(v),'triangles':len(f),'original_triangle_geometry_exact':True,'material_names_and_srgb_verified':True,'material_count':len(pal),'all_palette_materials_used':True,'identity_transform':True,'single_material_edit_save_reopen_verified':True,'single_vertex_edit_save_reopen_verified':True,'reopened_scene_render_matches_front_webp_rgba':True,'other_materials_and_geometry_preserved_on_edit':True,'external_assets_or_embedded_scripts':0,'physical_print_tested':False},indent=2)+'\n')
