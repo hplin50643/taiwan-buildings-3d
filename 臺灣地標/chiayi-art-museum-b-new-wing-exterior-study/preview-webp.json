@@ -1,0 +1,221 @@
+{
+  "parent_commit": "bfa8fe0d69dbd3f4007145ad8b2314a799a2868e",
+  "renderer": "Blender 4.3.2 CPU Cycles; checked current mesh and six independent views",
+  "catalog": {
+    "path": "docs/display/catalog/2cf61b51a3f103ad272957c7-640.webp",
+    "sha256": "3bf5bb516f11e2a80d2f4abc9bd2867eaa85263af6244bd1026bc3129e864e20",
+    "exact_front_thumbnail": true
+  },
+  "views": {
+    "front": {
+      "source": {
+        "path": "previews/front.png",
+        "commit": "bfa8fe0d69dbd3f4007145ad8b2314a799a2868e",
+        "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/bfa8fe0d69dbd3f4007145ad8b2314a799a2868e/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/chiayi-art-museum-b-new-wing-exterior-study/previews/front.png",
+        "sha256": "14e8970241d7a21bcc3458ffb69f67e2f28325bdfb3761c3c6e2e14c5c18f3b7",
+        "bytes": 1262702,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "rgba_sha256": "51b4412a5204bbae6ed4505e0ae7317381d6b5bb32a63fe937633d53468b52da",
+        "replay_png_bytes_identical": false
+      },
+      "full": {
+        "path": "previews/front.webp",
+        "sha256": "03324955d6acff7b450ac91e5f4ae57c806bb5027f6814254db60804d9ddaa6b",
+        "bytes": 410770,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "alpha_sha256": "ecbc9c6a8ce5483b759d5f8f640f5af587ae63113ab58abaf95ed4f288203311"
+      },
+      "thumbnail": {
+        "path": "display/front-640.webp",
+        "sha256": "3bf5bb516f11e2a80d2f4abc9bd2867eaa85263af6244bd1026bc3129e864e20",
+        "bytes": 14394,
+        "dimensions": [
+          640,
+          480
+        ],
+        "alpha_sha256": "a682fa570213181c0f6fd50f7da5ef6f263c855222c8f7441f19227d925383a3"
+      }
+    },
+    "front_elevation": {
+      "source": {
+        "path": "previews/front_elevation.png",
+        "commit": "bfa8fe0d69dbd3f4007145ad8b2314a799a2868e",
+        "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/bfa8fe0d69dbd3f4007145ad8b2314a799a2868e/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/chiayi-art-museum-b-new-wing-exterior-study/previews/front_elevation.png",
+        "sha256": "6a2f5b1d1aea9056f7abd09c040e65204135b40dda001586c39806c75d40cfb1",
+        "bytes": 1247306,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "rgba_sha256": "7983557532891014a2ab4b703017cdea406f76f4c88cf775f2f9eb364ec30825",
+        "replay_png_bytes_identical": false
+      },
+      "full": {
+        "path": "previews/front_elevation.webp",
+        "sha256": "1216dd61cf466886cb953a253a857b4158452ec6497f5f3f6f1cf45efe658221",
+        "bytes": 401756,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "alpha_sha256": "ecbc9c6a8ce5483b759d5f8f640f5af587ae63113ab58abaf95ed4f288203311"
+      },
+      "thumbnail": {
+        "path": "display/front_elevation-640.webp",
+        "sha256": "ab399a2867098339ce86663d277dc4150c5d9ab173fd4f680e67d54d1a30f173",
+        "bytes": 13534,
+        "dimensions": [
+          640,
+          480
+        ],
+        "alpha_sha256": "a682fa570213181c0f6fd50f7da5ef6f263c855222c8f7441f19227d925383a3"
+      }
+    },
+    "rear": {
+      "source": {
+        "path": "previews/rear.png",
+        "commit": "bfa8fe0d69dbd3f4007145ad8b2314a799a2868e",
+        "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/bfa8fe0d69dbd3f4007145ad8b2314a799a2868e/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/chiayi-art-museum-b-new-wing-exterior-study/previews/rear.png",
+        "sha256": "a2d3a1e94cce3bfdfeae102365889a81fe8de2f0755374dda078248c92cbdd26",
+        "bytes": 1245520,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "rgba_sha256": "d517cb59ebf03bcba873ddc7ef6d208b618a7327dedb0c413108e4ddbe127193",
+        "replay_png_bytes_identical": false
+      },
+      "full": {
+        "path": "previews/rear.webp",
+        "sha256": "e7501f03696ec220b4fa16676805c72eec61c792196aa2082317f8c6e0d39403",
+        "bytes": 346828,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "alpha_sha256": "ecbc9c6a8ce5483b759d5f8f640f5af587ae63113ab58abaf95ed4f288203311"
+      },
+      "thumbnail": {
+        "path": "display/rear-640.webp",
+        "sha256": "c3dc74f3b571d6ca57959fb4e8ef0bd1891db375b7ade422061dd379714486c8",
+        "bytes": 11592,
+        "dimensions": [
+          640,
+          480
+        ],
+        "alpha_sha256": "a682fa570213181c0f6fd50f7da5ef6f263c855222c8f7441f19227d925383a3"
+      }
+    },
+    "left_end": {
+      "source": {
+        "path": "previews/left_end.png",
+        "commit": "bfa8fe0d69dbd3f4007145ad8b2314a799a2868e",
+        "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/bfa8fe0d69dbd3f4007145ad8b2314a799a2868e/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/chiayi-art-museum-b-new-wing-exterior-study/previews/left_end.png",
+        "sha256": "233f3cd3a8db17c96a367bd42198814de6b6c372dd2160c34e3d3d2a4c02c961",
+        "bytes": 1236875,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "rgba_sha256": "322187f784b7ef088f3efbfafe07496bd9d55e163b444e2433ace8395680d6c7",
+        "replay_png_bytes_identical": false
+      },
+      "full": {
+        "path": "previews/left_end.webp",
+        "sha256": "02dc239dbd6a58fcb185a9ac442fbbe5603ff0b5b86e15b01c221a74fc7be59d",
+        "bytes": 317636,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "alpha_sha256": "ecbc9c6a8ce5483b759d5f8f640f5af587ae63113ab58abaf95ed4f288203311"
+      },
+      "thumbnail": {
+        "path": "display/left_end-640.webp",
+        "sha256": "0f968fb62e2fb32928291a637c7a739c816c8eed328006cfa348b75ca4fd13ad",
+        "bytes": 12696,
+        "dimensions": [
+          640,
+          480
+        ],
+        "alpha_sha256": "a682fa570213181c0f6fd50f7da5ef6f263c855222c8f7441f19227d925383a3"
+      }
+    },
+    "top": {
+      "source": {
+        "path": "previews/top.png",
+        "commit": "bfa8fe0d69dbd3f4007145ad8b2314a799a2868e",
+        "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/bfa8fe0d69dbd3f4007145ad8b2314a799a2868e/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/chiayi-art-museum-b-new-wing-exterior-study/previews/top.png",
+        "sha256": "510cd9f56910e0dd75a4ec0a971c3f1d05e9044a7a40c5cbe7f97d3069012f29",
+        "bytes": 1316735,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "rgba_sha256": "94da580498d53cf3b7c7a43f4ef63b27f7d80a4b78f8857b953e7f9ff02347ac",
+        "replay_png_bytes_identical": false
+      },
+      "full": {
+        "path": "previews/top.webp",
+        "sha256": "e2edf85ce70ccc7905a40d4a12fe7c89ad5d3f8573a3d209343723c2274c6905",
+        "bytes": 487544,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "alpha_sha256": "ecbc9c6a8ce5483b759d5f8f640f5af587ae63113ab58abaf95ed4f288203311"
+      },
+      "thumbnail": {
+        "path": "display/top-640.webp",
+        "sha256": "f279c235b09d1a4afcdd9d371b336699778213ee75c30094c934cd63fc3f68ab",
+        "bytes": 7882,
+        "dimensions": [
+          640,
+          480
+        ],
+        "alpha_sha256": "a682fa570213181c0f6fd50f7da5ef6f263c855222c8f7441f19227d925383a3"
+      }
+    },
+    "entry_detail": {
+      "source": {
+        "path": "previews/entry_detail.png",
+        "commit": "bfa8fe0d69dbd3f4007145ad8b2314a799a2868e",
+        "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/bfa8fe0d69dbd3f4007145ad8b2314a799a2868e/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/chiayi-art-museum-b-new-wing-exterior-study/previews/entry_detail.png",
+        "sha256": "19c7d15e911e3d5db7c9d1bdc361f7f923725052f6b5fc3d286d5c2853cf2c8c",
+        "bytes": 1562146,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "rgba_sha256": "8c3fc453ec26e2aa156192875aade62d80dec2b747b947e0e084f1ff4172c5f9",
+        "replay_png_bytes_identical": false
+      },
+      "full": {
+        "path": "previews/entry_detail.webp",
+        "sha256": "67297b90170907f1c2deaf4c9373b16cedc0e7858371bab10f9484c98990966f",
+        "bytes": 777562,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "alpha_sha256": "ecbc9c6a8ce5483b759d5f8f640f5af587ae63113ab58abaf95ed4f288203311"
+      },
+      "thumbnail": {
+        "path": "display/entry_detail-640.webp",
+        "sha256": "c2353f5bcefd9f786a57a7fb3e0ee04279a4308df5142f48147f1a1b4f519f08",
+        "bytes": 16272,
+        "dimensions": [
+          640,
+          480
+        ],
+        "alpha_sha256": "a682fa570213181c0f6fd50f7da5ef6f263c855222c8f7441f19227d925383a3"
+      }
+    }
+  }
+}
