@@ -1,12 +1,62 @@
 {
   "schema": "public-appearance-exact-allowlist-v1",
-  "target": "國立體育大學/桃園校區/buildings/ntsu-arena/appearance",
+  "target": "大專校院/國立體育大學/桃園校區/buildings/ntsu-arena/appearance",
   "scope": "Limited material-family illustration on exact 30648 original face records; 23862 approved colors and 6786 neutral. No geometry, order or corner changes. Not full-color/current-condition/print certification.",
   "files": [
     {
       "path": "README.md",
-      "bytes": 9095,
-      "sha256": "ec3481f233041bcb3e7be34b0a18a22df0d918c6c03c4aab94936e59e13a271d"
+      "bytes": 10021,
+      "sha256": "5709915e71b35a994ad3f64d8542ed05732584f69a90e4fa57739650d3f448e0"
+    },
+    {
+      "path": "display/elevation-640.webp",
+      "bytes": 12304,
+      "sha256": "e91ded349847986da6063c678a944853b6882ad9d95b644e475c4261d5743d3a"
+    },
+    {
+      "path": "display/front-640.webp",
+      "bytes": 12542,
+      "sha256": "63297c7a93970258327a0ee66d1a6dbcfc92e4f0c22adb577e4e84c32ebd43f8"
+    },
+    {
+      "path": "display/front-right-640.webp",
+      "bytes": 11292,
+      "sha256": "8cae2a9e9d3273e8c1ae723996d8aaea2f48b6293704379a11d58d35d9f1d853"
+    },
+    {
+      "path": "display/left-640.webp",
+      "bytes": 10344,
+      "sha256": "819912f36347d93e6252303a7e03bfd35dbb5bcbe300fe95fb24299266439b21"
+    },
+    {
+      "path": "display/rear-640.webp",
+      "bytes": 9306,
+      "sha256": "406d3ccb605c7d3cefa63300c5bf6c94bbefc3f7edec028ac818860630c845f7"
+    },
+    {
+      "path": "display/render-proof.json",
+      "bytes": 8984,
+      "sha256": "ac9281c0f2627369bf66795c7f95a54bd777b9e1421dc5065938bfba1480c85a"
+    },
+    {
+      "path": "display/right-640.webp",
+      "bytes": 10552,
+      "sha256": "e40203d8fc834c6306dbc5dce2c288ed686534a06fdc841048589a452b5a401f"
+    },
+    {
+      "path": "display/rim-detail-640.webp",
+      "bytes": 19092,
+      "sha256": "b1c6e8d0752b174ef5a8c6e0370756d0c22c363c41a206c17458562c1ccc9fb6"
+    },
+    {
+      "path": "display/top-640.webp",
+      "bytes": 6620,
+      "sha256": "05765e86c14d02d99b9e94ca5666f9c294a5b3ff47e8484b756cc5851877c427"
+    },
+    {
+      "path": "display/underside-640.webp",
+      "bytes": 7526,
+      "sha256": "341eeac69c20484fa2e7b54e711c731ccfda336afc51f2d9731748658c0e2c72"
     },
     {
       "path": "face-materials.csv",
@@ -34,49 +84,49 @@
       "sha256": "daa61ad9b42fb96a487d04490df2e7ad48de793cd285aa568ce6a8d3fb4ed56b"
     },
     {
-      "path": "previews/elevation.png",
-      "bytes": 1230392,
-      "sha256": "3f18fb1acb3589ade31907e86376964a26dc54a34da81cf45b4f8305e3218da1"
+      "path": "previews/elevation.webp",
+      "bytes": 337078,
+      "sha256": "6da62cec2c816584d3e335c79e3cda96e5dfe60f3c7f5f739d2b7c81c416a727"
     },
     {
-      "path": "previews/front-right.png",
-      "bytes": 1244772,
-      "sha256": "1c28268d6ed975da4ce5a8e658f2eaa45ed61b61329af74283b2a2435740946e"
+      "path": "previews/front-right.webp",
+      "bytes": 337142,
+      "sha256": "8d3a79a1088878ba39297cc280789a141f2c6fda3d8330b918cb16fdd671d414"
     },
     {
-      "path": "previews/front.png",
-      "bytes": 1282836,
-      "sha256": "9bdf853fdffe806c934885de569c69cb2dbbb2587a6d3f961404f83b60a83fae"
+      "path": "previews/front.webp",
+      "bytes": 388858,
+      "sha256": "964451246dd27525c1ac7f6e290ff4b325d12a76bc952b12011c2a2922cb3b98"
     },
     {
-      "path": "previews/left.png",
-      "bytes": 1225026,
-      "sha256": "5a8a1e34288da88a40c216d20cafe1f0a74c5ec838e713d2f97690b713816079"
+      "path": "previews/left.webp",
+      "bytes": 334602,
+      "sha256": "5d8ce99118e525b27cab9d65c031db2e0de54eef762d0d4f6fbaa5fb12784ea6"
     },
     {
-      "path": "previews/rear.png",
-      "bytes": 1228388,
-      "sha256": "064cbfa4b38ecf316c00915255cf34abc2d5e704cfccb98ac05bbe659be15e4b"
+      "path": "previews/rear.webp",
+      "bytes": 333956,
+      "sha256": "2308e29d34f9a5e107494dea24f1cdf56e74b3d8436d07ce443e1cff899d9585"
     },
     {
-      "path": "previews/right.png",
-      "bytes": 1222143,
-      "sha256": "4a1855fc95e1d5222a8088763d6f7a0144c258ded6891914578313591bd364fa"
+      "path": "previews/right.webp",
+      "bytes": 334014,
+      "sha256": "0448303b3a3ea5fb4f5f732de731f85e20b86199e076e1c7fed07aa8e0574c2e"
     },
     {
-      "path": "previews/rim-detail.png",
-      "bytes": 1609154,
-      "sha256": "aa667dc76d3c00653343f7dff07430fb163a979d24b71cbb6dad389e4508c10f"
+      "path": "previews/rim-detail.webp",
+      "bytes": 841638,
+      "sha256": "c4e0388b64d9da40e139cd3fbf229b22a40ec68bfcb21aea34d973d0417dfaa3"
     },
     {
-      "path": "previews/top.png",
-      "bytes": 1361790,
-      "sha256": "4f89c0da83778b7e555a5c25ac9ff111d76cc59ab9f06f10c25526613876ee11"
+      "path": "previews/top.webp",
+      "bytes": 489686,
+      "sha256": "43083bf25440d81c504f73918e6050ca5b69a56e5ab1abc892b4373ee823de5c"
     },
     {
-      "path": "previews/underside.png",
-      "bytes": 1222719,
-      "sha256": "6c52b71ffca17e253d9f7c668d2b883f572c70703d7cc390f235a3a410656d93"
+      "path": "previews/underside.webp",
+      "bytes": 317646,
+      "sha256": "03db06acf95da1186387dd2d5b3d02e6cd235738e15c6a723d3a2f319120dfe0"
     },
     {
       "path": "qa/3mf-negative-controls.json",
@@ -185,8 +235,8 @@
     },
     {
       "path": "source/verify_package.py",
-      "bytes": 2475,
-      "sha256": "2830131332504286f2ff0140952ce0cb9c345dc8f13feb995139e7727ae3d4c4"
+      "bytes": 2637,
+      "sha256": "c1011f106d01d64190a587e7e420fabf53ba5d5ab4b4331b207362b5c7c0f630"
     },
     {
       "path": "source/verify_path_buffers.py",
@@ -194,11 +244,17 @@
       "sha256": "47fc490fbc40d59930a5666325e3fffe0bdc891ed428b3fa468e1a9d6e179a3a"
     },
     {
+      "path": "source/verify_webp.py",
+      "bytes": 1688,
+      "sha256": "cc328cef0d488ebe7d338b327d931c1185a1a71111c7e778dffea0289776adc4"
+    },
+    {
       "path": "sources.json",
       "bytes": 4208,
       "sha256": "b1882c8e02715d7039b51af91d33d05535efec73b90af4bae92c3f4066abee66"
     }
   ],
-  "payload_file_count": 39,
-  "payload_bytes": 20032382
+  "payload_file_count": 50,
+  "payload_bytes": 12231113,
+  "historic_manifest": "https://github.com/hplin50643/taiwan-buildings-3d/blob/18d9b029a71dd99f695b5bc8db25ed9d10b1a801/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-arena/appearance/MANIFEST.json"
 }

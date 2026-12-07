@@ -14,6 +14,9 @@ for name,e in listed.items():
   assert raw[:8]==b'\x89PNG\r\n\x1a\n';i=8
   while i<len(raw):
    n=struct.unpack_from('>I',raw,i)[0];assert raw[i+4:i+8]not in (b'tEXt',b'zTXt',b'iTXt',b'eXIf',b'tIME');i+=12+n
+ if path.suffix=='.webp':
+  from PIL import Image
+  with Image.open(path) as im:assert im.format=='WEBP' and not (set(im.info)&{'icc_profile','exif','xmp'}),name
  if path.suffix=='.3mf':
   with zipfile.ZipFile(path)as z:
    assert set(z.namelist())=={'[Content_Types].xml','_rels/.rels','3D/3dmodel.model'}

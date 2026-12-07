@@ -5,7 +5,7 @@
 
 | 有限材料左前斜視 | 有限材料正立面 | 後側玻璃維持未知中性 |
 | :---: | :---: | :---: |
-| ![綜合體育館有限材料示意](appearance/previews/front.png) | ![綜合體育館正立面材料示意](appearance/previews/elevation.png) | ![後側玻璃維持中性](appearance/previews/rear.png) |
+| [![綜合體育館有限材料示意](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>綜合體育館有限材料示意 | [![綜合體育館正立面材料示意](appearance/display/elevation-640.webp)](appearance/previews/elevation.webp)<br>綜合體育館正立面材料示意 | [![後側玻璃維持中性](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>後側玻璃維持中性 |
 
 **範圍：既有外觀全形近似（後勤細節未核）。此為自建可列印外觀近似，不是测繪成果。**
 
