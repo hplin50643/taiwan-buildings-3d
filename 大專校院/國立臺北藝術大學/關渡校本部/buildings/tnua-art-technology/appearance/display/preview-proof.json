@@ -1,0 +1,173 @@
+{
+  "renderer": "Blender Cycles 4.3.2",
+  "archive_commit": "567291eec20f062cb558b3d6825069612e82b296",
+  "model_sha256": {
+    "../model.stl": "4a51b6d9724d837b5f756df0dea2b826f48ce68ad5cc5fc621090b3df9873aab",
+    "scene.blend": "97b024e8a4ab3b9b944e90408edbccc669112012cb7b776e9f8468b82d5a5889",
+    "palette.json": "5f5b174bb54b7af8209e37ece3adda53dfc02683720df401cede65c062b97c71",
+    "face-materials.json": "1d97dc3a032ec924e2a4c7df8f648804adf0f86420636e4eee37d331f10da215",
+    "tnua-art-technology-appearance.3mf": "18762003f877eb1ea3379ee7bdfbf3a331c88242a0ecb08cf4eb34a30ae2c002",
+    "source/render_appearance.py": "485ae8eb18c07887dd9bd9e5f269cef1a8056953a7b157b1a272d77a33ccf620",
+    "source/verify_exchange.py": "54c7b1be65c44a2a17692af523390593b3499fd972cbc6ab0711f9da7a9b6433",
+    "source/verify_scene.py": "a6316ccac1e5abeb07748437a07b10896bdfbe87dbeaa528d50d1f99be7b6b51",
+    "display/render-replay.json": "a34239a22614bc04a9c6c26154e5c18effde04bcd193e5767e9bfb6b7b563707",
+    "display/scene-replay.json": "5f73e21df0148207f542504a7ce1089476025168969b66bca096a9b49f29d971"
+  },
+  "views": {
+    "left": {
+      "source_path": "previews/left.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "ad75d594271b67ce8f36318db154d46b717bebf13cbf18f16c285a3e815de60c",
+      "source_bytes": 1661466,
+      "source_rgba_sha256": "c2e835083acc5778fefde24d16b7de151ddf9979d4ec081cc14c297982272e0d",
+      "files": {
+        "previews/left.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "46c04f10ca4b7e240048f45a8d61eb57ba3eb1e232c841e1557e8ab19fe1a18d",
+          "bytes": 405876,
+          "lossless": true
+        },
+        "display/left-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "a3a4d220018610c048a0b1d145556e2f09603ec95b22c8fb932d6a1fdc44149f",
+          "bytes": 11336,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/567291eec20f062cb558b3d6825069612e82b296/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%97%9D%E8%A1%93%E5%A4%A7%E5%AD%B8/%E9%97%9C%E6%B8%A1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tnua-art-technology/appearance/previews/left.png"
+    },
+    "front": {
+      "source_path": "previews/front.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "81790ab88704cce633f35734683986957896e440486d2a71d209da0daf183d9c",
+      "source_bytes": 1672140,
+      "source_rgba_sha256": "972eff492c989e17c1a9e8b100b4a7a534c23587c87252e1c55156223af111e0",
+      "files": {
+        "previews/front.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "158b2f95d0c0d22e701a7e62554ab8fb76f639159e9a78bf027a5524d81e7ded",
+          "bytes": 411368,
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "64880fd5bcaf20ac89a9b974c5098db930a87e51bfd25818f09734c5490aa4b0",
+          "bytes": 11970,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/567291eec20f062cb558b3d6825069612e82b296/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%97%9D%E8%A1%93%E5%A4%A7%E5%AD%B8/%E9%97%9C%E6%B8%A1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tnua-art-technology/appearance/previews/front.png"
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "63fb757308c9c9fbe552c6f07b94691081683242b29dce24cac4417b5aa9c5ec",
+      "source_bytes": 1602231,
+      "source_rgba_sha256": "1504bff730ebf05b68ffb81c956a9ea88b55066a36b6f1f1cb1828f98ad39f3c",
+      "files": {
+        "previews/top.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "4ea4c55d9b8043e12d54f05dddd0c996166600c77868969a36ffd562e272a816",
+          "bytes": 383624,
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "e6b3e663edfa93f924441058286b3fea4ff2a879b74d23d997c01d39cae9f043",
+          "bytes": 4170,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/567291eec20f062cb558b3d6825069612e82b296/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%97%9D%E8%A1%93%E5%A4%A7%E5%AD%B8/%E9%97%9C%E6%B8%A1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tnua-art-technology/appearance/previews/top.png"
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "c68a806a1422c9f9adb9dcfef00754390bf6bb187fc7da3d97395ce6eded9d23",
+      "source_bytes": 1673163,
+      "source_rgba_sha256": "a4d9a79560725ddb4594a826b83127b814aee2aca6808eed79a6191cd87f047a",
+      "files": {
+        "previews/rear.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "3259beccbc13bf9b5ff1d2bb0bcba82b51f3ebe35244ecf1fe7d05b1b792d3fc",
+          "bytes": 433884,
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "53087de2e24f35784c20c62ee75cd87f52fa02f579001dfee54f29f97fe30413",
+          "bytes": 11012,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/567291eec20f062cb558b3d6825069612e82b296/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%97%9D%E8%A1%93%E5%A4%A7%E5%AD%B8/%E9%97%9C%E6%B8%A1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tnua-art-technology/appearance/previews/rear.png"
+    },
+    "right": {
+      "source_path": "previews/right.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "0277a86b24f6a6391603c06cfdec27a5d7fa5e7cab9823bcfa7589570a61cb50",
+      "source_bytes": 1685984,
+      "source_rgba_sha256": "4ce4636c9563794b1d86c65546d7b82534754711160082cd911bf5d7fd3fd8e6",
+      "files": {
+        "previews/right.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "fb9aab4a0315966879d0aefea44d0942ce320fe01f9ace4bbbc3b598497e1882",
+          "bytes": 417820,
+          "lossless": true
+        },
+        "display/right-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "9e981e8e77f2370921aad9cbe454f6b75b27c1b2f6f5397e755dd47b59d3045c",
+          "bytes": 12024,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/567291eec20f062cb558b3d6825069612e82b296/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%97%9D%E8%A1%93%E5%A4%A7%E5%AD%B8/%E9%97%9C%E6%B8%A1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tnua-art-technology/appearance/previews/right.png"
+    }
+  }
+}
