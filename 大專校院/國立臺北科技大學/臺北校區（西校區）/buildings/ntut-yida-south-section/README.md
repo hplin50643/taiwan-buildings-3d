@@ -2,18 +2,17 @@
 
 ## 模型預覽
 
-
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面與來源支持區域<br>![正面](appearance/previews/front.png) | 來源支持外長牆／未知頂面中性<br>![背面](appearance/previews/rear.png) |  |
+| [![正面與來源支持區域](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面與來源支持區域 | [![來源支持外長牆／未知頂面中性](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>來源支持外長牆／未知頂面中性 |  |
+
+可點縮圖開啟無失真大圖。[現行重繪與像素校驗](appearance/display/preview-proof.json)。
 
 ## 6 材質外觀版（2026-10-21）
-
 
 [來源界線與四視角](appearance/README.md) · [表面色 3MF](appearance/ntutyida-appearance.3mf) · [可編輯場景](appearance/scene.blend)
 
 廣角與柱廊近照分別註冊外長牆及內廊：白牆窗框與鋼棚、灰八角柱、黑窄踢腳及鏽紅牌匾，未加文字；未知屋頂、混色簷邊、北截面保持中性，僅既有南端六開間段。 原 STL 與歷史 QA 不變；這是外觀改善，不是新增幾何。原單色正面（歷史檔案留存，不作本頁預覽）／原單色背面（歷史檔案留存，不作本頁預覽）
-
 
 國立臺北科技大學／臺北校區（西校區）
 
@@ -27,9 +26,7 @@
 
 ## 實際 STL 預覽
 
-
 頂視圖（歷史檔案留存，不作本頁預覽） · 正立面（歷史檔案留存，不作本頁預覽）
-
 
 ## 已保留的外觀
 

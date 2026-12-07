@@ -12,18 +12,17 @@
 
 ## 模型預覽
 
-
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面與來源支持區域<br>![正面](appearance/previews/front.png) | 原截段封閉面中性<br>![背面](appearance/previews/rear.png) |  |
+| [![正面與來源支持區域](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面與來源支持區域 | [![原截段封閉面保持中性](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>原截段封閉面保持中性 |  |
+
+可點縮圖開啟無失真大圖。[現行重繪與像素校驗](appearance/display/preview-proof.json)。
 
 ## 4 材質外觀版（2026-10-21）
-
 
 [來源界線與四視角](appearance/README.md) · [表面色 3MF](appearance/ntutpioneer-appearance.3mf) · [可編輯場景](appearance/scene.blend)
 
 僅72遮陽盒前百葉與淺槽淡金米色、64真窗凹底與原十字框灰綠暗灰；盒側頂、牆、頂冠暗孔及混合低層玻璃中性。背面是原截段封閉面，不是整棟背立面，後側橘柱未加入。 原 STL 與歷史 QA 不變；這是外觀改善，不是新增幾何。原單色正面（歷史檔案留存，不作本頁預覽）／原單色背面（歷史檔案留存，不作本頁預覽）
-
 
 國立臺北科技大學／臺北校區（南校區）
 
@@ -37,9 +36,7 @@
 
 ## 實際 STL 預覽
 
-
 頂視圖（歷史檔案留存，不作本頁預覽） · 北向正立面（歷史檔案留存，不作本頁預覽）
-
 
 ## 特徵與簡化
 
@@ -53,7 +50,7 @@
 
 ## 檔案與重建
 
-[model.stl](model.stl) · [scene.blend](scene.blend) · [build_model.py](build_model.py) · [requirements.txt](requirements.txt) · [sources.json](sources.json) · [SHA256SUMS](SHA256SUMS)
+[model.stl](model.stl) · [scene.blend](scene.blend) · [build_model.py](build_model.py) · [requirements.txt](requirements.txt) · [sources.json](sources.json) · [原單色版 SHA256SUMS（舊版）](https://github.com/hplin50643/taiwan-buildings-3d/blob/140e60dfdad4512c5278e8f86814b6d81f37bc6d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80%EF%BC%88%E5%8D%97%E6%A0%A1%E5%8D%80%EF%BC%89/buildings/ntut-pioneer-north-section/SHA256SUMS) · [現行公開包 SHA256](PUBLIC-MODEL-SHA256SUMS)
 
 scene.blend含交付STL的可編輯三角網格；參數重建來源為Python腳本。Python 3.12及Blender 4.3.2或相容版：
 
