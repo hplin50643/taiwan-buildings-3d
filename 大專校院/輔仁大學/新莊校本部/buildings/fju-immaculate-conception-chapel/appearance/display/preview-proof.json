@@ -1,0 +1,171 @@
+{
+  "renderer": "Blender Cycles 4.3.2 CPU 48",
+  "archive_commit": "bed610ba2455a80f509e3849d6a4477c9b9f630d",
+  "model_sha256": {
+    "../model.stl": "0cf88a615d0e75320ebf600917e47a73d57c06433935277829b43e2c5c8e209e",
+    "scene.blend": "9e66b5e69eb856c475a8c6cb469fca908ea0b2156241462496c1c4d2d6c670b2",
+    "fju-immaculate-conception-chapel-appearance.3mf": "4fbf56cd816d02bec1e62622d04f3328ff4e4f6afafa1e3bd0f8aa94665a0a7d",
+    "face-materials.json": "f2639e3bfdde1b331eab56a9c81cc01fc11595258a11ff51a9616c2699932548",
+    "palette.json": "80ceecf63ee6045ab2df8d1d0634b0d6d50503ceb071d895aba903a0e482b2f1",
+    "source/render_appearance.py": "e7a3b6b730c877910a1d14634de031eea713564ad0b6abdf8ac9f0b94a45a27f",
+    "source/verify_scene.py": "96b2c3026b3129931436a27f41de2de344a37eb51ace7015a4b1861c61edac74",
+    "display/verified-render.json": "bbd74cd5453b70ae7bf129ac75c6fc827799dca09c7c5a2956a995a9ca716917"
+  },
+  "views": {
+    "elevation": {
+      "source_path": "previews/elevation.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "497a281bb92df491a93bedd1a3e4032fc089a5d54d377cb84a2c0609f1d6a9ed",
+      "source_bytes": 1569372,
+      "source_rgba_sha256": "cea04f77aed7db32c264c9fb7fb8aabfb9d86196c5cf9e7485586ea3ba54cb65",
+      "files": {
+        "previews/elevation.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "823744d53be2cdb7662052d351fff264f21e1cf8ff9bf232d33fdbe292d2d8cd",
+          "bytes": 287038,
+          "lossless": true
+        },
+        "display/elevation-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "03632fe9ce63951eb5930c921df243776174ac13f4878b4a7ba6f521e2aa2b7f",
+          "bytes": 5848,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/bed610ba2455a80f509e3849d6a4477c9b9f630d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8/%E6%96%B0%E8%8E%8A%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/fju-immaculate-conception-chapel/appearance/previews/elevation.png"
+    },
+    "front": {
+      "source_path": "previews/front.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "0fd95f1c9ec75697f93c6ff0bfb557ecbcce6e9ef6a65ca5d865f3034c0262a5",
+      "source_bytes": 1574801,
+      "source_rgba_sha256": "fcb4f18c0838131c0f04eac1b5451e9e94f599cfdc70be91f6087ef07d518567",
+      "files": {
+        "previews/front.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "39ceee0d8dea2045b4cc76ed096a83f7c3e387e2688c62247ebf8c4b2dc26090",
+          "bytes": 285260,
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "0061d6cecb5725b026b7ca67a337f94f649e09d140fc99aed937d6fd7e932c6e",
+          "bytes": 7636,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/bed610ba2455a80f509e3849d6a4477c9b9f630d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8/%E6%96%B0%E8%8E%8A%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/fju-immaculate-conception-chapel/appearance/previews/front.png"
+    },
+    "side": {
+      "source_path": "previews/side.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "e17fb1aad5e3bd1e207956f21d04d6b2a6dc93e2e7e0d6b9a08a042abded58a0",
+      "source_bytes": 1554918,
+      "source_rgba_sha256": "298081134221084dae10e57599b01fd75c4baf94580c435aee6fff31082b6f03",
+      "files": {
+        "previews/side.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "d554c8fe52e4a94e0b4872b52b20906288ce544f9c70304345ff6571a1968fcc",
+          "bytes": 251202,
+          "lossless": true
+        },
+        "display/side-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "91e6d5a77b0ce266afbdbb1bfa01ea6b1e6cd1d84543a524433485cb65fe9072",
+          "bytes": 4196,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/bed610ba2455a80f509e3849d6a4477c9b9f630d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8/%E6%96%B0%E8%8E%8A%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/fju-immaculate-conception-chapel/appearance/previews/side.png"
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "8de933b5791c2f3423d8b77325b20a29579d3f21cd0d5a1b49156b981bdf6929",
+      "source_bytes": 1639901,
+      "source_rgba_sha256": "8c52d29fa92c9f29ab2a46be62b655fbbdd16586cb66580612e8d188394906e0",
+      "files": {
+        "previews/top.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "685fa041f200b1ff7c74a9350bc87ea0c73e01ca2dcd75b8e2ae86dabb4356e4",
+          "bytes": 472528,
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "b4d026788693513ef7dc20d9f1af3933d8b7665589f98b21d1affc037e31453b",
+          "bytes": 5960,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/bed610ba2455a80f509e3849d6a4477c9b9f630d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8/%E6%96%B0%E8%8E%8A%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/fju-immaculate-conception-chapel/appearance/previews/top.png"
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "92613ec5009531e89c23ef0b8e3761663bd94af3231df3f24bbd2c63114d14d7",
+      "source_bytes": 1554652,
+      "source_rgba_sha256": "fd8aea6aaba933649f9823dabfdd5464c53b042b0c0f50ce8c93d98d475934ce",
+      "files": {
+        "previews/rear.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "44dc582ba82a1adef7ae2883d17d9452ca80dfe3b0caf152f7aa727f9b264f9b",
+          "bytes": 269764,
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "27f6841e7d06ed6d20651a16551f9c227f35791e2d9960b20d6e55c3fcc4988e",
+          "bytes": 5402,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/bed610ba2455a80f509e3849d6a4477c9b9f630d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8/%E6%96%B0%E8%8E%8A%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/fju-immaculate-conception-chapel/appearance/previews/rear.png"
+    }
+  }
+}

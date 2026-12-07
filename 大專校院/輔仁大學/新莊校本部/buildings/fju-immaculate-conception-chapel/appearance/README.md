@@ -21,7 +21,11 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 前斜<br>![前斜](previews/front.png) | 正面<br>![正面](previews/elevation.png) | 側面<br>![側面](previews/side.png) |
-| 背面<br>![背面](previews/rear.png) | 俯視<br>![俯視](previews/top.png) |  |
+| [![前斜：白柱和柱帽前臉](display/front-640.webp)](previews/front.webp)<br>前斜：白柱和柱帽前臉 | [![背面](display/rear-640.webp)](previews/rear.webp)<br>背面 | [![正面](display/elevation-640.webp)](previews/elevation.webp)<br>正面 |
+| [![側面](display/side-640.webp)](previews/side.webp)<br>側面 | [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 |  |
+
+可點縮圖開啟無失真大圖。[現行渲染與像素校驗](display/preview-proof.json)。
 
 QA含lib3mf strict零警告、真材質修改存檔重開、Blender材質修改存檔重開、乾淨重建、幾何精確比對。原製造QA未重算，不主張FFF或物理列印已測。照片不隨包分發。
+
+使用現版渲染程式在暫存副本重繪，再以 `python appearance/verify_display.py --replay <暫存 appearance 路徑>` 驗證五張無失真 WebP 的解碼像素（需 Pillow）；重繪產出的 PNG 不進主分支。歷史 QA 保留。
