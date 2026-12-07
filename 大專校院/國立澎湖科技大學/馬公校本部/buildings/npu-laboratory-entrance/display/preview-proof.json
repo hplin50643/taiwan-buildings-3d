@@ -1,0 +1,234 @@
+{
+  "renderer": "Blender Cycles 4.3.2",
+  "archive_commit": "2c8dcd441b3ba2f7c2f0b33007ceb26fa5f7877a",
+  "model_sha256": {
+    "appearance.3mf": "51018b37598b9426d70f0e4a53650616dbbe36d43a6c00a785b968fbfbbb1ad5",
+    "appearance.blend": "f8cebfc010facc3996902c7ad1cf0f85820817e3c973748fa2a423e2e3bad9fe",
+    "model.stl": "9abd56d1630b1c003c09583dc3db6d37fded1a66171c9442d791f5866f880479",
+    "scene.blend": "69413ccc9a6d79bbe3e8293f17358fa78d6421c2b27b77da814405516b7f2ecf",
+    "appearance-materials.json": "e01430b2b19695b65c99b7c402c73cc829f00a59fd92db217ff6672d79e1eebe",
+    "render-cameras.json": "6f6dc5e4adb1f1aa184c1da3775f16bd279e3597559f8b4a85aa0888dd97dc7c",
+    "render_review.py": "860749f9b47ef460be2631bb25dbf8f5712994dc2f8dbaf69ae95f21a5756acf",
+    "RAIN-BEAM-DELIVERY-QA.json": "b4cd3d240b566874a013e326172dbc4a1d6d9985c051b317e9d32335646d8119",
+    "RAIN-BEAM-INDEPENDENT-QA.json": "86a18de4d7f88eae67de92f2c045382f47e709db4559dea0fd4cd4aa98d516d7"
+  },
+  "views": {
+    "elevation": {
+      "source_path": "appearance/elevation.png",
+      "source_bytes": 922545,
+      "source_sha256": "576ceb2308c06298ebed80e5a9e998524359ad7736ff61854e185b8d84a1f22a",
+      "source_rgba_sha256": "5963210f26d55ef06792acf8320f6af265a45b3ec253c71a2e1d3e924acbfc99",
+      "source_size": [
+        900,
+        800
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/2c8dcd441b3ba2f7c2f0b33007ceb26fa5f7877a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%BE%8E%E6%B9%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E5%85%AC%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npu-laboratory-entrance/appearance/elevation.png",
+      "files": {
+        "appearance/elevation.webp": {
+          "bytes": 348618,
+          "size": [
+            900,
+            800
+          ],
+          "sha256": "a39efadaac936e720a5f62b968115ff7d571ccad0826b0ce32a191e633fa2a85",
+          "lossless": true
+        },
+        "display/elevation-640.webp": {
+          "bytes": 15972,
+          "size": [
+            640,
+            569
+          ],
+          "sha256": "a231d439ef2c8ce28f294a6cb24ea138e9e49307f4169b84146510c5edd76ad9",
+          "lossless": false
+        }
+      }
+    },
+    "front": {
+      "source_path": "appearance/front.png",
+      "source_bytes": 932468,
+      "source_sha256": "35f60cab1b03a9360995438478108c5b35485ac17ea2e1a3fdcf98b7d4a5f89d",
+      "source_rgba_sha256": "2792f0ffbb180e4bd7bd2485eb1a1febec55d764d877a46ed2b435910b604810",
+      "source_size": [
+        900,
+        800
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/2c8dcd441b3ba2f7c2f0b33007ceb26fa5f7877a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%BE%8E%E6%B9%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E5%85%AC%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npu-laboratory-entrance/appearance/front.png",
+      "files": {
+        "appearance/front.webp": {
+          "bytes": 326300,
+          "size": [
+            900,
+            800
+          ],
+          "sha256": "28d51fe0071a78922f1eeafa3f72d9bc24b62a4cf85d6bc0506e26de96da1fd2",
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "bytes": 19552,
+          "size": [
+            640,
+            569
+          ],
+          "sha256": "347fd127c43f1d8d58cca88836f888c62d1259425a24f80085487cbffe0b8dc5",
+          "lossless": false
+        }
+      }
+    },
+    "left": {
+      "source_path": "appearance/left.png",
+      "source_bytes": 837919,
+      "source_sha256": "858a73adde47a3ac7782cd19f816e8668a07feca1e6291aad22b96cc7e85b343",
+      "source_rgba_sha256": "e44aaaa7b5cd72ec1cb40634a52873b201a40d00c88f6845201bce07e48febfd",
+      "source_size": [
+        900,
+        800
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/2c8dcd441b3ba2f7c2f0b33007ceb26fa5f7877a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%BE%8E%E6%B9%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E5%85%AC%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npu-laboratory-entrance/appearance/left.png",
+      "files": {
+        "appearance/left.webp": {
+          "bytes": 223094,
+          "size": [
+            900,
+            800
+          ],
+          "sha256": "a4637ed46799da165e2988f0ee21634d7936ade16187d87be3c841dba8bde536",
+          "lossless": true
+        },
+        "display/left-640.webp": {
+          "bytes": 5226,
+          "size": [
+            640,
+            569
+          ],
+          "sha256": "6719ea7ec3fd3891ba135dd1d10c5baf11e02f8b2596a91894b93503ba22288d",
+          "lossless": false
+        }
+      }
+    },
+    "rear": {
+      "source_path": "appearance/rear.png",
+      "source_bytes": 823136,
+      "source_sha256": "8f503b2d808d8c87259af8bc7d49e7d5590fdcee2a87d8214b7352a0fe77bad6",
+      "source_rgba_sha256": "70dea73f739df28355efa83c9c1688e2001da1131f7352ee8e192cf6e45dc37d",
+      "source_size": [
+        900,
+        800
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/2c8dcd441b3ba2f7c2f0b33007ceb26fa5f7877a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%BE%8E%E6%B9%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E5%85%AC%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npu-laboratory-entrance/appearance/rear.png",
+      "files": {
+        "appearance/rear.webp": {
+          "bytes": 218584,
+          "size": [
+            900,
+            800
+          ],
+          "sha256": "474d2df9a848e947fa730df7723cdff2ee989569eb0f1f313c4b25f9f44e3041",
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "bytes": 6782,
+          "size": [
+            640,
+            569
+          ],
+          "sha256": "0aa4f15dcaf11f889b9fa75e72a6bd87b2a52e08e6e43c618341967d776068c4",
+          "lossless": false
+        }
+      }
+    },
+    "right": {
+      "source_path": "appearance/right.png",
+      "source_bytes": 852039,
+      "source_sha256": "315e20f257e2c7781c875f87ae753fd059e1fb2b88207bbf2b39a472d971dd46",
+      "source_rgba_sha256": "38ee34dd0ad8554aeffd63511805e0b9605f72cde58bc8e87093d5a49c1b6fbc",
+      "source_size": [
+        900,
+        800
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/2c8dcd441b3ba2f7c2f0b33007ceb26fa5f7877a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%BE%8E%E6%B9%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E5%85%AC%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npu-laboratory-entrance/appearance/right.png",
+      "files": {
+        "appearance/right.webp": {
+          "bytes": 230828,
+          "size": [
+            900,
+            800
+          ],
+          "sha256": "9f4617d6a198c934efc82419696868138e7afc9ef405e0f6f10e1bf279743bb3",
+          "lossless": true
+        },
+        "display/right-640.webp": {
+          "bytes": 5828,
+          "size": [
+            640,
+            569
+          ],
+          "sha256": "e570643cdb52864e19ddd855536c3dbbea38063b306ae3bac45ae0bce49cb8c4",
+          "lossless": false
+        }
+      }
+    },
+    "source-angle": {
+      "source_path": "appearance/source-angle.png",
+      "source_bytes": 909020,
+      "source_sha256": "d5f51b1245b08edb22a56427766072add06a1092af2b521f7e88eba7b4b868e6",
+      "source_rgba_sha256": "6e0b6c2cde714c277ca782032a2e38f84fe471d9dba55c1454514da00ccba4bf",
+      "source_size": [
+        900,
+        800
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/2c8dcd441b3ba2f7c2f0b33007ceb26fa5f7877a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%BE%8E%E6%B9%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E5%85%AC%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npu-laboratory-entrance/appearance/source-angle.png",
+      "files": {
+        "appearance/source-angle.webp": {
+          "bytes": 290934,
+          "size": [
+            900,
+            800
+          ],
+          "sha256": "ce62c2805d9669c4e9aabdd7d89c8de363ef94ec7078d2668f71f97a70425b36",
+          "lossless": true
+        },
+        "display/source-angle-640.webp": {
+          "bytes": 15516,
+          "size": [
+            640,
+            569
+          ],
+          "sha256": "9e0c0fe4845a6e0814f06555969a3868a6c1fe87157c0ed72c65b470c5466c40",
+          "lossless": false
+        }
+      }
+    },
+    "top": {
+      "source_path": "appearance/top.png",
+      "source_bytes": 838889,
+      "source_sha256": "7594cd6e8684529697cb55ff2160f8d12dc8978e24b4d4b201b6f8eae05dfe7d",
+      "source_rgba_sha256": "a27bae2bc89427a72bed00c152cc3fb8ffb8761b401b8fcb2aa1e2b10b77f2eb",
+      "source_size": [
+        900,
+        800
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/2c8dcd441b3ba2f7c2f0b33007ceb26fa5f7877a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%BE%8E%E6%B9%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E5%85%AC%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npu-laboratory-entrance/appearance/top.png",
+      "files": {
+        "appearance/top.webp": {
+          "bytes": 240750,
+          "size": [
+            900,
+            800
+          ],
+          "sha256": "6c3d88b73de5a699b1458eb5555568791f4056754acc40ab9ca0141d39a958a1",
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "bytes": 4660,
+          "size": [
+            640,
+            569
+          ],
+          "sha256": "d883987f57df1b9a13269c6459f6e9acec0495a4e76f529b13073eb7cadec5f9",
+          "lossless": false
+        }
+      }
+    }
+  }
+}

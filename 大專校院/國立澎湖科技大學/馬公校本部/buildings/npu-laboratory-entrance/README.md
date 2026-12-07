@@ -1,30 +1,17 @@
 # 國立澎湖科技大學｜實驗大樓入口門廊暨前兩層立面段
 
-## 模型預覽
+## 現行彩色模型
+這是實驗大樓入口門廊暨前兩層立面的局部模型，不是全館。後方、左右與頂端是人工裁切，不代表實景背立面或屋頂。
 
+[彩色 3MF](appearance.3mf) · [彩色 Blender](appearance.blend) · [原幾何 STL](model.stl) · [原幾何 Blender](scene.blend)
 
-| 新彩色斜前 | 新彩色同來源低視角 | 新彩色正面 |
+| 現行模型預覽 | 現行模型預覽 | 現行模型預覽 |
 | :---: | :---: | :---: |
-| ![新彩色斜前](appearance/front.png) | ![新彩色低視角](appearance/source-angle.png) | ![新彩色正立面](appearance/elevation.png) |
-| 新彩色背面（人工終止面） | 新彩色上視（非全館屋頂） | 彩色下載 |
-| ![新彩色背面](appearance/rear.png) | ![新彩色上視](appearance/top.png) | [彩色 3MF](appearance.3mf) · [彩色 Blender](appearance.blend) |
+| [![正面斜視](display/front-640.webp)](appearance/front.webp)<br>正面斜視 | [![低視角](display/source-angle-640.webp)](appearance/source-angle.webp)<br>低視角 | [![正立面](display/elevation-640.webp)](appearance/elevation.webp)<br>正立面 |
+| [![背面（人工截斷）](display/rear-640.webp)](appearance/rear.webp)<br>背面（人工截斷） | [![俯視（局部）](display/top-640.webp)](appearance/top.webp)<br>俯視（局部） | [![左側](display/left-640.webp)](appearance/left.webp)<br>左側 |
+| [![右側](display/right-640.webp)](appearance/right.webp)<br>右側 |  |  |
 
-### v2：補回真實階梯端面的同材質
-
-49 個原中性三角面補為原階梯石材色。原 x=-68 人工側切面規則誤含伸出前方的階梯左端；本次以完整三角面對原階梯輪廓驗證，只修階梯端面。左端色是同構件材料連續性推估，非照片逐面確認。原 2,196 個有色面、全部材料數值與幾何不變。
-
-45 個中性面保留：33 個底座面與 12 個真正人工側／背／頂封口面，未當成真實立面補色。原門窗均保留，無增窗或補字。
-
-[左側](appearance/left.png) · [右側](appearance/right.png) · [來源與限制](APPEARANCE.md) · [九圖審核](appearance-review-v2/color-continuity-review.json) · [數位 QA 重跑](appearance-review-v2/original-qa-rerun-summary.json)
-
-原 scene.blend、STL、五張 previews 與歷史 QA 保留。本輪重新下載並親看官方入口近照，拍攝日未知，不稱 2026 現況；其餘舊來源未重讀。只在本機準備，尚未發布，最新 HEAD 未重查。
-
-
-**局部外觀模型，不是全館、不是整棟兩層樓。** 範圍僅入口兩圓柱深門廊、後方前兩層玻璃立面、右側雨棚及上方大挑梁。廣場照片另見更高退縮窗帶、山牆與斜屋頂；本件全部排除。背面 y=20 mm、左右及上邊界是人工截斷，不能讀成真實背立面或屋頂。
-
-
-[STL](model.stl) · [可編輯Blender網格](scene.blend) · 同來源低視角（歷史檔案留存，不作本頁預覽） · 正立面（歷史檔案留存，不作本頁預覽） · 頂視（歷史檔案留存，不作本頁預覽）
-
+點縮圖可看無失真大圖。七個視角均由同版彩色模型重新渲染，WebP 大圖與原 PNG 的解碼 RGBA 像素及尺寸相同。[現行檔案校驗](SHA256SUMS) · [圖片校驗與固定版原 PNG](display/preview-proof.json) · [歷史證據與重繪方法](CHECKSUM-SCOPE.md)。
 
 ## 來源與建模範圍
 - 官方門口近照與1F平面入口前緣兩個圓形柱位交叉核對，做2支主要圓柱；細門窗梃不計主柱。
@@ -41,7 +28,7 @@
 數位QA不等同實體試印、Cura／Prusa工具路徑或最小壁厚保證，不宣稱免支撐。
 
 ## 重建
-Python 3.12與requirements.txt；Blender 4.3.2。自建基本體和布林運算，未下載第三方mesh。scene.blend為交付STL匯入後的可編修網格；所有PNG直接從交付STL渲染。
+Python 3.12與requirements.txt；Blender 4.3.2。自建基本體和布林運算，未下載第三方mesh。scene.blend為交付STL匯入後的可編修網格。這一段是原單色模型的重建流程，不是現行彩色展示圖的生成流程。
 
 ```sh
 python build_model.py
@@ -60,6 +47,6 @@ python check_recess_rays.py
 - [範圍／特徵核对](scope-feature-check.json) · [來源](sources.json) · [方法及限制](QA.md)
 
 
-## 右雨棚前橫梁上端三完整原域修正 v3
+## 本版外觀範圍
 僅6面（2194,2199,2200,2209,2212,2213）改為原深框材5，涵蓋前橫梁z=44.5至44.6上唇正/背面及z=44.6頂面3個完整連通共面域。原分類的高度門檻與板近似容差將同一橫梁上端誤套牆磁磚/雨棚板色；原生成器證明完整域均屬此橫梁。官方照片支持前橫梁深框家族，頂及背唇為明示同構件延伸推估，非直接逐面照片色證。兩端融合板/梁域、上方建築梁底與主牆混合域均不改，不切割任何網格。
-其餘2284面與8項原材值、geometry、transform、原STL/scene及五張previews保持。原v2階梯49面修正不變，舊QA/影像保留為原版本；本次7張原生900×800圖與2張恢復本次基線面索引的比較由render_review.py寫入appearance與appearance-review-v3，舊v2記錄未重寫。原照片日期、局部模型、缺失小構件與列印支撐限制全部保留。不聲稱新造完整建築、已試印或已發布。來源照片私人保存，不附公開包。新審核RAIN-BEAM-INDEPENDENT-QA.json，源審快照RAIN-BEAM-SOURCE-QA.json。
+其餘2284面與8項原材值、geometry、transform、原STL/scene及五張previews保持。原v2階梯49面修正不變，舊QA/影像保留為原版本；原渲染程式可從現行彩色模型重產七張 900 × 800 PNG，另產兩張原配色比較。現行展示用無失真 WebP，原比較與舊版紀錄保留。原照片日期、局部模型、缺失小構件與列印支撐限制全部保留。不聲稱新造完整建築、已試印。來源照片私人保存，不附公開包。[v3 獨立審核](https://github.com/hplin50643/taiwan-buildings-3d/blob/2c8dcd441b3ba2f7c2f0b33007ceb26fa5f7877a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%BE%8E%E6%B9%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E5%85%AC%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npu-laboratory-entrance/RAIN-BEAM-INDEPENDENT-QA.json) · [來源審核快照](https://github.com/hplin50643/taiwan-buildings-3d/blob/2c8dcd441b3ba2f7c2f0b33007ceb26fa5f7877a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%BE%8E%E6%B9%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E5%85%AC%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npu-laboratory-entrance/RAIN-BEAM-SOURCE-QA.json) · [階梯端面補色沿革](https://github.com/hplin50643/taiwan-buildings-3d/blob/2c8dcd441b3ba2f7c2f0b33007ceb26fa5f7877a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%BE%8E%E6%B9%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E5%85%AC%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npu-laboratory-entrance/APPEARANCE.md)。
