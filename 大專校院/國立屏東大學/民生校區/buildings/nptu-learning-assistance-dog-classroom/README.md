@@ -2,21 +2,19 @@
 
 ## 模型預覽
 
-
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面與來源支持區域<br>![正面](appearance/previews/front.png) | 背牆中性／來源支持屋坡<br>![背面](appearance/previews/rear.png) |  |
+| [![正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面 | [![背牆中性／來源支持屋坡](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背牆中性／來源支持屋坡 |  |
+
+現行 WebP 大圖與本版模型重新渲染的 RGBA 像素及尺寸一致；可點縮圖放大。[校驗資料](appearance/display/preview-proof.json)包含原 PNG 與固定歷史檔案。
 
 ## 6 材質外觀版（2026-10-21）
 
-
 [來源界線與四視角](appearance/README.md) · [表面色 3MF](appearance/nptudog-appearance.3mf) · [可編輯場景](appearance/scene.blend)
 
-依官方2018–2019照片限定白側板、紅磚基腳與深灰屋坡；三角山牆不是屋面，混合門及受圍籬遮擋背牆中性，原後屋坡穿出的水平牆頂保留中性並揭露。 原 STL 與歷史 QA 不變；這是外觀改善，不是新增幾何。原單色正面（歷史檔案留存，不作本頁預覽）／原單色背面（歷史檔案留存，不作本頁預覽）
-
+依官方2018–2019照片限定白側板、紅磚基腳與深灰屋坡；三角山牆不是屋面，混合門及受圍籬遮擋背牆中性，原後屋坡穿出的水平牆頂保留中性並揭露。 原 STL 與歷史 QA 不變；這是外觀改善，不是新增幾何。
 
 依官方完成照片自建的外觀近似模型。實體建物為**學習輔助犬訓練教室**；不代表精確測繪、全校完成或所有附屬設施皆已收錄。
-
 
 ## 已保留的外觀
 

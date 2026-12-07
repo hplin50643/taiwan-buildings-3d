@@ -1,0 +1,140 @@
+{
+  "renderer": "Blender Cycles 4.3.2",
+  "archive_commit": "acc21893a6982dea74c680deab9904ff1dffa3b8",
+  "model_sha256": {
+    "nptuwuyu-appearance.3mf": "f880432eab1e597696f9334c2e35c685032e1b6b103d5bfd593e0957f496756f",
+    "scene.blend": "7db3c439b86d216a1f6594d82c4b54ef2d32a26c69c6c2ef54947eb598031ff7",
+    "face-materials.json": "12836d45fb76672efcd03e7603ecdff73a31056e5a3e4b2b9f56d484764bbd89",
+    "palette.json": "26cb9fca308fb2f7cda12e2a7b4aa9aff2d211ea50d6a5be8c913055cbdfeebd",
+    "../model.stl": "aa716930ffe333cd99e2adb6dc4f58ecb3bd3b1852a2ae96892a48b82b19aa6d",
+    "display/render-replay.json": "0371ab3bd74fcd3d752e473f95230fb170ab770543c206fc5e3b963ccdec5cad",
+    "display/scene-replay.json": "fc9b3f14318de7d307a91d8d5c639096d3f8e2ab9bbf74c6652e09330cbf5215",
+    "source/render_appearance.py": "1feb1eac623b9ad326f6f71633733ad956803b0a951ae5ae225f944514310db0"
+  },
+  "views": {
+    "elevation": {
+      "source_path": "previews/elevation.png",
+      "source_bytes": 1806194,
+      "source_sha256": "8abaa7b0d41397e1f568e7ffad8deeb0a1434caf591b03cafc863602e91ee01b",
+      "source_rgba_sha256": "c680c41d2ad8ccb5e2703822ea1e3eee343db1b0e73995246e1d1cf0b545bd10",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/acc21893a6982dea74c680deab9904ff1dffa3b8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%B1%8F%E6%9D%B1%E5%A4%A7%E5%AD%B8/%E6%B0%91%E7%94%9F%E6%A0%A1%E5%8D%80/buildings/nptu-wuyu-courtyard-complex/appearance/previews/elevation.png",
+      "files": {
+        "previews/elevation.webp": {
+          "bytes": 689374,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "575dd4092e925fc87a2ae62aac4e8edaec4abf44f2741ad1e34f0e8112b5a65c",
+          "lossless": true
+        },
+        "display/elevation-640.webp": {
+          "bytes": 17068,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "1b4ef93f7d0df49fb6f9d81bb1e3724cec8b7f7337c9c35a13a6fc6a05f7461e",
+          "lossless": false
+        }
+      }
+    },
+    "front": {
+      "source_path": "previews/front.png",
+      "source_bytes": 1767145,
+      "source_sha256": "1b416e2d35aaa5dbc2fe31ac75cbcedf958dbaaf6982b81882438c6db28ef9a7",
+      "source_rgba_sha256": "0f070a78482fa2f096d03b883cda85a7dc51422a17836961290b772fffa44247",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/acc21893a6982dea74c680deab9904ff1dffa3b8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%B1%8F%E6%9D%B1%E5%A4%A7%E5%AD%B8/%E6%B0%91%E7%94%9F%E6%A0%A1%E5%8D%80/buildings/nptu-wuyu-courtyard-complex/appearance/previews/front.png",
+      "files": {
+        "previews/front.webp": {
+          "bytes": 558224,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "7bbc390558db75c38873688f7a74a4f6864713406696246acc104523dc024677",
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "bytes": 17212,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "517f7aa044ff3b9fc803a9d97eafd03171f1134d49ba811bd078dd28e4becb54",
+          "lossless": false
+        }
+      }
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_bytes": 1685108,
+      "source_sha256": "6a7a965ced4f3f01587eeed29d3737219ff02975f2cd916033f38e47977fb52b",
+      "source_rgba_sha256": "cea227934051dfde7f0b0d51c63256e4c41a6d77f363d44e463aaca23ae26ad1",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/acc21893a6982dea74c680deab9904ff1dffa3b8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%B1%8F%E6%9D%B1%E5%A4%A7%E5%AD%B8/%E6%B0%91%E7%94%9F%E6%A0%A1%E5%8D%80/buildings/nptu-wuyu-courtyard-complex/appearance/previews/rear.png",
+      "files": {
+        "previews/rear.webp": {
+          "bytes": 489672,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "5a8bcd9fcd638ab112b8051cb902aaea840dbeea995862a4fcf26c8c6d75a2d2",
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "bytes": 10770,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "7d0394a30a5c5952882b9a2d3ac2daf8d8a1efa550277a88163192170c054628",
+          "lossless": false
+        }
+      }
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_bytes": 1821103,
+      "source_sha256": "f61bca74dc3d34e648013affb673da264d26afeac4afe83e5bc5c9a3235c0bda",
+      "source_rgba_sha256": "83fe931225ca86f61748787039824af4231f535cd155a017b92780608c5a5756",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/acc21893a6982dea74c680deab9904ff1dffa3b8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%B1%8F%E6%9D%B1%E5%A4%A7%E5%AD%B8/%E6%B0%91%E7%94%9F%E6%A0%A1%E5%8D%80/buildings/nptu-wuyu-courtyard-complex/appearance/previews/top.png",
+      "files": {
+        "previews/top.webp": {
+          "bytes": 697788,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "f23a3ee6bb7ddf444942a9041416551443e109491098e0410d2efe81574d268c",
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "bytes": 7340,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "f9bb2a700da772ddffbb14b370fd06c0fb902b26cf1ab6bb9f16fcf21e0d6762",
+          "lossless": false
+        }
+      }
+    }
+  }
+}

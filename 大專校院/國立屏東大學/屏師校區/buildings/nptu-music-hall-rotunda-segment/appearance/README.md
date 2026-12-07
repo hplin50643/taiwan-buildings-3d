@@ -4,8 +4,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>![正面](previews/front.png) | 背面保持中性<br>![背面](previews/rear.png) | ![正立面](previews/elevation.png) |
-| ![頂視](previews/top.png) |  |  |
+| [![正面](display/front-640.webp)](previews/front.webp)<br>正面 | [![背面與未知屋頂保持中性](display/rear-640.webp)](previews/rear.webp)<br>背面與未知屋頂保持中性 | [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |
+| [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 |  |  |
+
+現行 WebP 大圖與本版模型重新渲染的 RGBA 像素及尺寸一致；可點縮圖放大。[校驗資料](display/preview-proof.json)包含原 PNG 與固定歷史檔案。 [本版重繪紀錄](display/render-replay.json) · [本版場景核驗](display/scene-replay.json)記錄來源 PNG 的尺寸與檔案雜湊。若需重建畫面，先複製整套至暫存，在暫存的模型根目錄執行原渲染命令，再從現行發布的 appearance 目錄執行 `python verify_display.py --replay <暫存的appearance目錄>`（需 Pillow）。中間 PNG 不必加入儲存庫。
 
 [表面色 3MF](nptu-appearance.3mf) · [可編輯 Blender](scene.blend) · [材質色表](palette.json) · [逐面指派與依據](face-materials.json) · [原 STL](../model.stl)
 
@@ -24,6 +26,8 @@
 
 ## 重建與核驗
 
+重繪只在暫存副本執行；先備妥 `appearance/previews` 與 `appearance/qa-rim-continuation` 資料夾，勿將輸出的 PNG 或場景覆寫至發布包。
+
 安裝 [依賴](source/requirements.txt)，Blender 使用 4.3.2。由本資料夾上層提供原 model.stl：
 
 1. `python appearance/source/build_appearance.py`
@@ -31,18 +35,17 @@
 3. `blender -b -t 3 --python-exit-code 1 -P appearance/source/render_appearance.py`
 4. `blender -b -t 3 --python-exit-code 1 -P appearance/source/verify_scene.py`
 
-[獨立重建 ZIP](rebuild-source.zip)含原 STL、四支程式及依賴，不含第三方照片；不取代原建模腳本。[逐檔 SHA256](SHA256SUMS)
+[獨立重建 ZIP](rebuild-source.zip)含原 STL、四支程式及依賴，不含第三方照片；不取代原建模腳本。[現行校驗](../PUBLIC-MODEL-SHA256SUMS) · [前版清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/acc21893a6982dea74c680deab9904ff1dffa3b8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%B1%8F%E6%9D%B1%E5%A4%A7%E5%AD%B8/%E5%B1%8F%E5%B8%AB%E6%A0%A1%E5%8D%80/buildings/nptu-music-hall-rotunda-segment/appearance/SHA256SUMS)
 
-[交換／拓撲 QA](qa/exchange-validation.json)核對原座標與面序、全部面材質、單連通、有向水密邊、頂點 link 單環、正體積與零退化／重複面；lib3mf 嚴格讀取零警告，實際編輯單材質再存讀，其他材質及面指派不變。SDK 六位小數量化誤差另列。
+[前版交換／拓撲 QA](https://github.com/hplin50643/taiwan-buildings-3d/blob/acc21893a6982dea74c680deab9904ff1dffa3b8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%B1%8F%E6%9D%B1%E5%A4%A7%E5%AD%B8/%E5%B1%8F%E5%B8%AB%E6%A0%A1%E5%8D%80/buildings/nptu-music-hall-rotunda-segment/appearance/qa/exchange-validation.json)核對原座標與面序、全部面材質、單連通、有向水密邊、頂點 link 單環、正體積與零退化／重複面；lib3mf 嚴格讀取零警告，實際編輯單材質再存讀，其他材質及面指派不變。SDK 六位小數量化誤差另列。
 
-[Blender 存讀與編輯](qa/scene-validation.json) · [渲染記錄](qa/render-manifest.json) · [獨立重建](qa/rebuild-validation.json)
+[現行 Blender 存讀與編輯](display/scene-replay.json) · [前版 PNG 渲染紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/acc21893a6982dea74c680deab9904ff1dffa3b8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%B1%8F%E6%9D%B1%E5%A4%A7%E5%AD%B8/%E5%B1%8F%E5%B8%AB%E6%A0%A1%E5%8D%80/buildings/nptu-music-hall-rotunda-segment/appearance/qa/render-manifest.json) · [前版獨立重建紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/acc21893a6982dea74c680deab9904ff1dffa3b8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%B1%8F%E6%9D%B1%E5%A4%A7%E5%AD%B8/%E5%B1%8F%E5%B8%AB%E6%A0%A1%E5%8D%80/buildings/nptu-music-hall-rotunda-segment/appearance/qa/rebuild-validation.json)
 
 ## 製造限制照舊
 
 尺寸仍為 150 × 125 × 77.8 mm；原 STL、建模程式、場景及歷史 QA 保留。原層檢與薄特徵檢查本次未重跑，不能由材質 QA 代替。
 
 3MF 是同一網格的表面色，不是六個封閉分色實體、切片專案、噴頭映射或 G-code。切片 GUI、多材料路徑與實體列印未測；長立肋、放大柱頭、曲面凹窗及圓形挑簷仍須評估材料、支撐及拆除風險，沒有保證可印或免支撐。
-
 
 ## 2026-11-13 有限外觀修正｜模型交付版
 # 音樂館白冠緣端點有限補色

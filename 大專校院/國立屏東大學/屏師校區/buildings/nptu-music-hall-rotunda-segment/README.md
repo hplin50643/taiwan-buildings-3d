@@ -2,20 +2,19 @@
 
 ## 模型預覽
 
-
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面原幾何配色<br>![正面](appearance/previews/front.png) | 背面與未知屋頂保持中性<br>![背面](appearance/previews/rear.png) |  |
+| [![正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面 | [![背面與未知屋頂保持中性](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面與未知屋頂保持中性 |  |
+
+現行 WebP 大圖與本版模型重新渲染的 RGBA 像素及尺寸一致；可點縮圖放大。[校驗資料](appearance/display/preview-proof.json)包含原 PNG 與固定歷史檔案。
 
 這是依公開完成照片自建的局部外觀模型，非全館測繪、全校模型或精確比例復原。所屬實體建物：**音樂館**。
 
-## 最新六材質外觀版（2026-10-20）
-
+## 六材質外觀與來源範圍
 
 [來源界線與四視角](appearance/README.md) · [表面色 3MF](appearance/nptu-appearance.3mf) · [可編輯場景](appearance/scene.blend)
 
-依官方照片登錄淡玫瑰實牆、白色柱肋、深灰藍凹窗與灰色橫帶；中央實牆不當玻璃，屋頂與未知背面中性。原STL與歷史QA不變，不是新增幾何。原單色正面（歷史檔案留存，不作本頁預覽）／原單色背面（歷史檔案留存，不作本頁預覽）
-
+依官方照片登錄淡玫瑰實牆、白色柱肋、深灰藍凹窗與灰色橫帶；中央實牆不當玻璃，屋頂與未知背面中性。原STL與歷史QA不變，不是新增幾何。
 
 ## 外觀範圍
 
@@ -36,7 +35,7 @@
 - [可編輯 Blender 場景](scene.blend)：由交付STL匯入的一個網格，不是完整建築CAD/BIM；參數建模來源為 [build_model.py](build_model.py)。
 - [套件版本](requirements.txt)、[渲染腳本](render_preview.py)、[來源與限制](sources.json)、[檔案SHA](SHA256SUMS.txt)。
 - Python 3.12：pip install -r requirements.txt，接著 python build_model.py。
-- Blender 4.3.2：blender -b -t 2 -P render_preview.py。圖像皆從實際交付STL渲染，沒有示意mesh替代。
+- Blender 4.3.2：blender -b -t 2 -P render_preview.py。此命令只重建原單色技術預覽；本頁展示由現行可編輯彩色模型重繪。
 
 ## 列印與驗證
 

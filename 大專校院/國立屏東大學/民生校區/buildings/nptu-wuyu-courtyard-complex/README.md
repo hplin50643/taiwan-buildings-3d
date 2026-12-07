@@ -2,21 +2,19 @@
 
 ## 模型預覽
 
-
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面與來源支持區域<br>![正面](appearance/previews/front.png) | 來源支持後幕牆／其餘中性<br>![背面](appearance/previews/rear.png) |  |
+| [![正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面 | [![來源支持後幕牆／其餘中性](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>來源支持後幕牆／其餘中性 |  |
+
+現行 WebP 大圖與本版模型重新渲染的 RGBA 像素及尺寸一致；可點縮圖放大。[校驗資料](appearance/display/preview-proof.json)包含原 PNG 與固定歷史檔案。
 
 ## 4 材質外觀版（2026-10-21）
 
-
 [來源界線與四視角](appearance/README.md) · [表面色 3MF](appearance/nptuwuyu-appearance.3mf) · [可編輯場景](appearance/scene.blend)
 
-僅來源支持中央前後幕牆、後弧窗、塔內側與上部離散窗凹，以及入口銀灰屋坡；主石牆、混合陽台、肩部通風百葉、低翼與未知區域中性。跨年來源研究，不宣稱完整現況還原。 原 STL 與歷史 QA 不變；這是外觀改善，不是新增幾何。原單色正面（歷史檔案留存，不作本頁預覽）／原單色背面（歷史檔案留存，不作本頁預覽）
-
+僅來源支持中央前後幕牆、後弧窗、塔內側與上部離散窗凹，以及入口銀灰屋坡；主石牆、混合陽台、肩部通風百葉、低翼與未知區域中性。跨年來源研究，不宣稱完整現況還原。 原 STL 與歷史 QA 不變；這是外觀改善，不是新增幾何。
 
 依官方完成照片自建的外觀近似模型。實體建物為**五育樓**；不代表精確測繪、全校完成或所有附屬設施皆已收錄。
-
 
 ## 已保留的外觀
 
