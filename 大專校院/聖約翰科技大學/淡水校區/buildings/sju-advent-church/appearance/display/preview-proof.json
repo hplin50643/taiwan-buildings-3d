@@ -1,0 +1,327 @@
+{
+  "renderer": "Blender 4.3.2 Workbench",
+  "archive_commit": "11fe0151cc6bc35b60e05d382887708bd8e25e75",
+  "model_sha256": {
+    "sju-advent-church-materials.3mf": "bd40c2993536ced35305faeb58224cff7740bd4618ebc983f024deb3a5959501",
+    "scene.blend": "fe3960f48142af198dd2c37d726f1ca94c2f8fe545ff491b17ac4dbc0f365f77",
+    "continuation-material-manifest.json": "a614aa89c4f9d22ec1d96a60898a6539428b76a78e12ad7d4cd1d5f7b764c212",
+    "mesh-data.npz": "ead3f9ae6ca7ce4cfc3a4e46513220195c94d607cde2a7f531fd077dda96719f",
+    "../model.stl": "899833cab3d36540de1455757b2b1119f5d4563a8f0bede4f16286f036f04652",
+    "source/render_continuous_rearjamb.py": "27c5196f6416271b919c5216ae9022186e56a283b15bd3b6ee869a56ea9924ab",
+    "source/verify_continuous_scene.py": "79ae98fd172ed126036f13b697b240e58ccd6e115d82eb89f93e77ea0a373316",
+    "qa-continuous-rearjamb/render-manifest.json": "966e7828cebcbe7172fbd79589d3491d992c12d6a402ca44aea9a5cd5c3aefa8",
+    "face-materials.json": "42c7a95c81fc1f971d69f60555b9de467a9a52cb6322db52141184a1c82a821d"
+  },
+  "views": {
+    "front": {
+      "source_path": "previews/front.png",
+      "source_size": [
+        1200,
+        900
+      ],
+      "source_rgba_sha256": "1a994bc6c4e7c45ecb7aefd53ad4ed311d13441a53fd735e93e009d2836c2cc1",
+      "source_bytes": 1138080,
+      "source_sha256": "5be729ff2ef8a5ed6c8098a7daba0231ca0dc6a3a8c93d540abd85052cd3126c",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/11fe0151cc6bc35b60e05d382887708bd8e25e75/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%81%96%E7%B4%84%E7%BF%B0%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E5%8D%80/buildings/sju-advent-church/appearance/previews/front.png",
+      "files": {
+        "previews/front.webp": {
+          "bytes": 289876,
+          "sha256": "f818c57001e52a8d393a2fddd86797adec0492664c89b24b5b4edd9d086c87d9",
+          "size": [
+            1200,
+            900
+          ],
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "bytes": 11100,
+          "sha256": "631069552215b1687c802d2bfc8e2e49a43aad7414077d436dab577f4153043b",
+          "size": [
+            640,
+            480
+          ],
+          "lossless": false
+        }
+      }
+    },
+    "front-elevation": {
+      "source_path": "previews/front-elevation.png",
+      "source_size": [
+        1200,
+        900
+      ],
+      "source_rgba_sha256": "788654a482c3c399bb2e28aaf55ec61818468cf42beb71b90e481daeae9d4e04",
+      "source_bytes": 1032782,
+      "source_sha256": "42c9b7d9708ae8c92b10e06610cf82d750fa93b2621e7ab2c1b5a479c7782fa5",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/11fe0151cc6bc35b60e05d382887708bd8e25e75/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%81%96%E7%B4%84%E7%BF%B0%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E5%8D%80/buildings/sju-advent-church/appearance/previews/front-elevation.png",
+      "files": {
+        "previews/front-elevation.webp": {
+          "bytes": 221718,
+          "sha256": "9d069efd156febd120ba833c07ad360c3995db1c531ab10177f701a90541445c",
+          "size": [
+            1200,
+            900
+          ],
+          "lossless": true
+        },
+        "display/front-elevation-640.webp": {
+          "bytes": 4978,
+          "sha256": "f343054c9087dfa81401478fbe0ccfaeb6d5524eca150e6f899d2519fe8106b5",
+          "size": [
+            640,
+            480
+          ],
+          "lossless": false
+        }
+      }
+    },
+    "front-low": {
+      "source_path": "previews/front-low.png",
+      "source_size": [
+        1200,
+        900
+      ],
+      "source_rgba_sha256": "26a965dded9eb3471ae2926f7f294e3031156ada6aad88cdf1ab5eec58090c80",
+      "source_bytes": 1079227,
+      "source_sha256": "0dfe07d370236a006b3bf3c4b3f397ff1b878e5c0dc9facf31a3ef4a2c8ffc4e",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/11fe0151cc6bc35b60e05d382887708bd8e25e75/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%81%96%E7%B4%84%E7%BF%B0%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E5%8D%80/buildings/sju-advent-church/appearance/previews/front-low.png",
+      "files": {
+        "previews/front-low.webp": {
+          "bytes": 237424,
+          "sha256": "bee8e92b491a250dfe2843625b60ba13b53d232b36a420eda1686520c2b3f6bb",
+          "size": [
+            1200,
+            900
+          ],
+          "lossless": true
+        },
+        "display/front-low-640.webp": {
+          "bytes": 8574,
+          "sha256": "e10181d12320c0b4a87c1f5085ad1cdeeda7b6429b16cdaf7f3dc6f24897c6a5",
+          "size": [
+            640,
+            480
+          ],
+          "lossless": false
+        }
+      }
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_size": [
+        1200,
+        900
+      ],
+      "source_rgba_sha256": "44adb47ac8341d42a0a8acd0ce0e204e64c692be79fb99ee2ca990c6a79a7958",
+      "source_bytes": 1120539,
+      "source_sha256": "585064e3c11146c9845b1aa30495d5a3042b90eed41bec2f9beb647c9cd7c2a8",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/11fe0151cc6bc35b60e05d382887708bd8e25e75/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%81%96%E7%B4%84%E7%BF%B0%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E5%8D%80/buildings/sju-advent-church/appearance/previews/rear.png",
+      "files": {
+        "previews/rear.webp": {
+          "bytes": 265120,
+          "sha256": "48fa007bdad53adcf6e601036d0dff1c0ea3f378c25e62e972c2980388fd4d61",
+          "size": [
+            1200,
+            900
+          ],
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "bytes": 9166,
+          "sha256": "594437eaf810adfd17bdcc6d9afbac52d06e13d0a6c52d1ac28f5210bce0cd53",
+          "size": [
+            640,
+            480
+          ],
+          "lossless": false
+        }
+      }
+    },
+    "rear-elevation": {
+      "source_path": "previews/rear-elevation.png",
+      "source_size": [
+        1200,
+        900
+      ],
+      "source_rgba_sha256": "1194022aecdb4205cb682eb9afdaf49099416147690d4a515aa78bbe2028b362",
+      "source_bytes": 1033021,
+      "source_sha256": "e6b9892c3b653f173e317f6ac02d19d418f4b5b8348c68df671c897f7c8cd693",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/11fe0151cc6bc35b60e05d382887708bd8e25e75/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%81%96%E7%B4%84%E7%BF%B0%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E5%8D%80/buildings/sju-advent-church/appearance/previews/rear-elevation.png",
+      "files": {
+        "previews/rear-elevation.webp": {
+          "bytes": 205820,
+          "sha256": "c693335b2a8b962f8187586afd9cedef1938f2d3b3201880920aca469e4c258c",
+          "size": [
+            1200,
+            900
+          ],
+          "lossless": true
+        },
+        "display/rear-elevation-640.webp": {
+          "bytes": 3690,
+          "sha256": "88aaece445b9114e062b54e826094dd786e68e3a0c774da03eb997900917876a",
+          "size": [
+            640,
+            480
+          ],
+          "lossless": false
+        }
+      }
+    },
+    "rear-low": {
+      "source_path": "previews/rear-low.png",
+      "source_size": [
+        1200,
+        900
+      ],
+      "source_rgba_sha256": "9b4b6d668cc1db3fa6933a88cbf4f9af42c5e07c4cfd435bcd725d8a1b9db6de",
+      "source_bytes": 1073808,
+      "source_sha256": "65621d726eaf67a20c38ad9e7733f962ffceafa7ef47135391d62839ea0dfe66",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/11fe0151cc6bc35b60e05d382887708bd8e25e75/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%81%96%E7%B4%84%E7%BF%B0%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E5%8D%80/buildings/sju-advent-church/appearance/previews/rear-low.png",
+      "files": {
+        "previews/rear-low.webp": {
+          "bytes": 215664,
+          "sha256": "a1ead68f734e3998b48615a3eb7e393609c0a65c974755caa45c75cbe0482a51",
+          "size": [
+            1200,
+            900
+          ],
+          "lossless": true
+        },
+        "display/rear-low-640.webp": {
+          "bytes": 7364,
+          "sha256": "45388a0a448eedf2cb427e2ad005546cb70746f9d5937a9525cff5e904366b0d",
+          "size": [
+            640,
+            480
+          ],
+          "lossless": false
+        }
+      }
+    },
+    "side-minus-x": {
+      "source_path": "previews/side-minus-x.png",
+      "source_size": [
+        1200,
+        900
+      ],
+      "source_rgba_sha256": "5a9a6ec708654d3007425c30ae1a439f77f601236e0101307e07030492b4ea8c",
+      "source_bytes": 1131560,
+      "source_sha256": "a5ed7f741c96b36640ac6edb595d7deed009d8825c118314083bbf7cee875a2b",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/11fe0151cc6bc35b60e05d382887708bd8e25e75/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%81%96%E7%B4%84%E7%BF%B0%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E5%8D%80/buildings/sju-advent-church/appearance/previews/side-minus-x.png",
+      "files": {
+        "previews/side-minus-x.webp": {
+          "bytes": 306438,
+          "sha256": "e4dbc7ae8850b95b791d7c033f78a33cb74f93d320873ec2f83c4d475139064a",
+          "size": [
+            1200,
+            900
+          ],
+          "lossless": true
+        },
+        "display/side-minus-x-640.webp": {
+          "bytes": 9408,
+          "sha256": "ba2647e003a61d6eb45e4af7d0526cc49bf1b6da677286c0b471bc55169926d7",
+          "size": [
+            640,
+            480
+          ],
+          "lossless": false
+        }
+      }
+    },
+    "side-plus-x": {
+      "source_path": "previews/side-plus-x.png",
+      "source_size": [
+        1200,
+        900
+      ],
+      "source_rgba_sha256": "6d929aa1be5b691a15fae18de316f4cdd70e3c32134c957757a33619d59c8499",
+      "source_bytes": 1128756,
+      "source_sha256": "dd7240c4e1d4f254bc30208e4f4543921a8b66a2b8c010f0723ee122d7b5d546",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/11fe0151cc6bc35b60e05d382887708bd8e25e75/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%81%96%E7%B4%84%E7%BF%B0%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E5%8D%80/buildings/sju-advent-church/appearance/previews/side-plus-x.png",
+      "files": {
+        "previews/side-plus-x.webp": {
+          "bytes": 297506,
+          "sha256": "c49aa53cf2ba4451dd31ad3c6db9bd1bb51c85d9e948e8cc72d3be390c76fac1",
+          "size": [
+            1200,
+            900
+          ],
+          "lossless": true
+        },
+        "display/side-plus-x-640.webp": {
+          "bytes": 9598,
+          "sha256": "178858baf43e61983baec70235994029c6d9bf270b8b7ddfdc0ba3db8562da60",
+          "size": [
+            640,
+            480
+          ],
+          "lossless": false
+        }
+      }
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_size": [
+        1200,
+        900
+      ],
+      "source_rgba_sha256": "47e81770bdfdfa997244cf44aa5fdab460133b06c25d1b2c9d91da93cdc284fa",
+      "source_bytes": 1161735,
+      "source_sha256": "64852b7e565235bb41de35ee4a47eb216b45aec7a9aaaeea1121f46010ec0ad8",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/11fe0151cc6bc35b60e05d382887708bd8e25e75/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%81%96%E7%B4%84%E7%BF%B0%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E5%8D%80/buildings/sju-advent-church/appearance/previews/top.png",
+      "files": {
+        "previews/top.webp": {
+          "bytes": 272710,
+          "sha256": "f8cd1eca4128b4024ed029963c5accba9b078a53d09c61d82aad50ce086018ae",
+          "size": [
+            1200,
+            900
+          ],
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "bytes": 5242,
+          "sha256": "ad333b5c4f772940be41691aa6cb09be538d3ccf3c379b1b3aa9c81bfe5492f4",
+          "size": [
+            640,
+            480
+          ],
+          "lossless": false
+        }
+      }
+    },
+    "underside": {
+      "source_path": "previews/underside.png",
+      "source_size": [
+        1200,
+        900
+      ],
+      "source_rgba_sha256": "88549bf173dcaeec60b3068efaf36ed551bb1dc85e387cb58ae7dee2d998f669",
+      "source_bytes": 1067700,
+      "source_sha256": "c1d2a82d0b92e23fe74d4b8ba350f1fb9d4936d1c363bd93a8b6c4b070b41a59",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/11fe0151cc6bc35b60e05d382887708bd8e25e75/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%81%96%E7%B4%84%E7%BF%B0%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E5%8D%80/buildings/sju-advent-church/appearance/previews/underside.png",
+      "files": {
+        "previews/underside.webp": {
+          "bytes": 171354,
+          "sha256": "666f7edad5d4f8268f0dd0e5ff72f6e5f03ce5d241e74c02f13cf1e7913ba894",
+          "size": [
+            1200,
+            900
+          ],
+          "lossless": true
+        },
+        "display/underside-640.webp": {
+          "bytes": 6580,
+          "sha256": "103a865ba0b63e8b7e607168b86eb64c97400342bd35f2e71e01f5d164d431ad",
+          "size": [
+            640,
+            480
+          ],
+          "lossless": false
+        }
+      }
+    }
+  }
+}
