@@ -1,0 +1,140 @@
+{
+  "renderer": "Blender Cycles 4.3.2",
+  "archive_commit": "1c2ba0fcc347f1b3cb3defcce5bc2f541fb060ac",
+  "model_sha256": {
+    "nthueducation-appearance.3mf": "be7a41ffe638279b1c23ea90e2abdb7949fe0c39db8b1368ec58add37937372b",
+    "scene.blend": "66997b6a9a732d3dfbd46c3b4528f11364fce382ca785257354ff59e9cba6e93",
+    "face-materials.json": "7171e6e4dcd0c8cd3e6100085bf444f64ecd5c7f4f5a14bc57faed9bfdbc0516",
+    "palette.json": "0e254a6fa5388313a226ee7738bd45b720c57e1def5af5a6d7ed3d05c9a6dab4",
+    "../model.stl": "11dc6a3a98557b467d7fc37847674267298d8c4ef629ca547e93997f84d1971f",
+    "source/render_appearance.py": "b404bfbcf122bf3a0979568cb97e0590957a0b156331c1088e338d83fc7c2783",
+    "source/verify_scene.py": "e3e8ecc905b5fd1e0444a460b39461fd4ad95db715dbd4d670d000066be45ad9",
+    "display/render-replay.json": "6ea8bfb2a2ff2a950fef7d51651212285ef71f4e981765ea823bf375177b7169"
+  },
+  "views": {
+    "elevation": {
+      "source_path": "previews/elevation.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "364dd31d5072525e943c8abbec7a97dca6fd1ca1353a542eeeaaa243d9f8ffd3",
+      "source_bytes": 1556912,
+      "source_rgba_sha256": "5ac0b02dcb92ac13e56fe7ab2a244c8baae9f3ef0b15faf1c6698153dfbef5e1",
+      "files": {
+        "previews/elevation.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "f8757d3e10ed67d03cf15b4e9b2d01dfc31a3eeb1c5b471612945fbba13dbd3e",
+          "bytes": 280180,
+          "lossless": true
+        },
+        "display/elevation-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "d66c8acc9855eb27dff8ce600dc6fe392c602835770962a614d1a3e15d65f609",
+          "bytes": 8536,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/1c2ba0fcc347f1b3cb3defcce5bc2f541fb060ac/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-education-building/appearance/previews/elevation.png"
+    },
+    "front": {
+      "source_path": "previews/front.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "01e48b1dfebfac10ae69d59fe5ec9b12df2fc07f096dfac7097795f0be510f57",
+      "source_bytes": 1622431,
+      "source_rgba_sha256": "c473b9428f679d5c92a3359d07ef9a7579c9614c6f50fa116403553703c9204e",
+      "files": {
+        "previews/front.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "27455951ae2f8f314f5764e1905b4a23a358a6e16ff6b594862b920de5c6c238",
+          "bytes": 353784,
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "00491e4736693801fdf68422364ebc7a73037b8d5d54d4f54a371199d643bc61",
+          "bytes": 12066,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/1c2ba0fcc347f1b3cb3defcce5bc2f541fb060ac/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-education-building/appearance/previews/front.png"
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "56ac02c56ed7bcf6f6acc0be8e262d031b0fef4274cba485b56e6db7249b653e",
+      "source_bytes": 1586123,
+      "source_rgba_sha256": "fbe79d4658e9e1f0458ce09c0ede0cf51f6238770a3ad163365aa4f3713ed807",
+      "files": {
+        "previews/top.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "25d4089983120319682827d6c06f73fd722841d6f64ad791062b70a5ab2b97c1",
+          "bytes": 461334,
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "868f75e9faed0e43906169ff085cb5a1112cff7d9b19d196c9ee7aee65b5b012",
+          "bytes": 3874,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/1c2ba0fcc347f1b3cb3defcce5bc2f541fb060ac/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-education-building/appearance/previews/top.png"
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "e0953a089973447f199a83ab4d5ef6416b6ca7422120ccacd41196efac6b42ae",
+      "source_bytes": 1543948,
+      "source_rgba_sha256": "e166dd51583441390ba3a5d2585871c2be39c10ccf1ec76cc92edd34713c6882",
+      "files": {
+        "previews/rear.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "50d8164c72534459ad80287ee92f4fca975fae82366b2a054f879dc454eba64a",
+          "bytes": 268708,
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "d7bf17d345c626d8a729f97f4d0340f1f9bdcda890d40a019915189067ce9ff6",
+          "bytes": 6252,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/1c2ba0fcc347f1b3cb3defcce5bc2f541fb060ac/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-education-building/appearance/previews/rear.png"
+    }
+  }
+}
