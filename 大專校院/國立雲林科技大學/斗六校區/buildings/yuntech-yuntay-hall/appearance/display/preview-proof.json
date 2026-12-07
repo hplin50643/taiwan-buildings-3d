@@ -1,0 +1,140 @@
+{
+  "renderer": "Blender Cycles 4.3.2",
+  "archive_commit": "a04601281a886fc44aa8871dbc7504f38991e705",
+  "model_sha256": {
+    "yuntay-appearance.3mf": "87987915836644572e916b66e0288882a103e1da13b7cf994b853c2cdfadf5c7",
+    "scene.blend": "61af726b708e1ebb970dfea4afda0b443956aea04aa970db9b879864e978dd33",
+    "face-materials.json": "f5d9511fac8e8684d36c39a973585d7f9a6bd2bff7bbf5f1a1da08547023da2f",
+    "palette.json": "62d3a2e41af73787c9e055d02a19c864450fcf20746bbf962015f2bc11197e3a",
+    "../model.stl": "73602a6aab74bdad2c33cae24543ab33ca4be653ca9943dddb4daa0be28a1c0b",
+    "qa/render-manifest.json": "bf007dcf9cf5b1441cdbc93894fdebd9cdc5f4aa32bcb9606bbdeb0343ea43ae",
+    "qa/scene-validation.json": "534fa0ec9bb66079b06beb2f7390b0ce1c3348e890961891b9fa21f06aa2817a",
+    "source/render_appearance.py": "ac15594ac3e41603623d2032c8fa90d5e848532c50198718618bf467451579d7"
+  },
+  "views": {
+    "elevation": {
+      "source_path": "previews/elevation.png",
+      "source_bytes": 1505098,
+      "source_sha256": "f980c06521b4d5505d49ca5c02e38e314d7b9b36385b363b9966731f7f9c45b1",
+      "source_rgba_sha256": "de1d45f64b58ff5b83df5274870b1dd3fd1df008205f299dcf002150d073d68a",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/a04601281a886fc44aa8871dbc7504f38991e705/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%9B%B2%E6%9E%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%96%97%E5%85%AD%E6%A0%A1%E5%8D%80/buildings/yuntech-yuntay-hall/appearance/previews/elevation.png",
+      "files": {
+        "previews/elevation.webp": {
+          "bytes": 219584,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "4fbdb1f2d2711373785dbe2aac1126ed24adfa62b8ba7910ab19fa01730f541b",
+          "lossless": true
+        },
+        "display/elevation-640.webp": {
+          "bytes": 6870,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "dc30771281c2da3741a979ca10f86ec40b297ea682ae744a72f5a4dd9c046982",
+          "lossless": false
+        }
+      }
+    },
+    "front": {
+      "source_path": "previews/front.png",
+      "source_bytes": 1619351,
+      "source_sha256": "6c987d21662bdfe798fd3e3eddf94d5afea40a7b885f8315c7ca3c97e0fe3be0",
+      "source_rgba_sha256": "c399fff1fd03d4a302d1555d6f488191f715b235db47b8b2565a53257abc4a04",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/a04601281a886fc44aa8871dbc7504f38991e705/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%9B%B2%E6%9E%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%96%97%E5%85%AD%E6%A0%A1%E5%8D%80/buildings/yuntech-yuntay-hall/appearance/previews/front.png",
+      "files": {
+        "previews/front.webp": {
+          "bytes": 392074,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "01dd30fb5b8536b3b8630bd3f7fc893dc5b3edaf11bb1e2727e99738041a0c94",
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "bytes": 12160,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "60453c9dcb4e63479001761d6d0dca3c8b32c3c88908c0effdff1709cdd9e855",
+          "lossless": false
+        }
+      }
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_bytes": 1562503,
+      "source_sha256": "02a7a58a3f7d50c03fb221916a6c220f50a8a36bcab82c07dc2e44e8b8181824",
+      "source_rgba_sha256": "772ccef96511074588e5b219a5f75c8e7882b6f9fc28603d0f4baa350fc98abe",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/a04601281a886fc44aa8871dbc7504f38991e705/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%9B%B2%E6%9E%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%96%97%E5%85%AD%E6%A0%A1%E5%8D%80/buildings/yuntech-yuntay-hall/appearance/previews/rear.png",
+      "files": {
+        "previews/rear.webp": {
+          "bytes": 330696,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "bb379f62aaa2b2ca44a57eb9ac85899bca5eb423902f91e993d1f624189ead48",
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "bytes": 8398,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "9ea9e6fa40094db7fe4fa5bdd94862bc5b7f8e035f7576c7894f9d9d5b89bc1b",
+          "lossless": false
+        }
+      }
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_bytes": 1737730,
+      "source_sha256": "d666d3550072a63c53ced883515b063771840a2c794d5ee351c1da282a0d7024",
+      "source_rgba_sha256": "5c8d31ec67eeb5151e1bef7ec3a2a347c9dba84032c1022b3e6ab3e430643a8c",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/a04601281a886fc44aa8871dbc7504f38991e705/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%9B%B2%E6%9E%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%96%97%E5%85%AD%E6%A0%A1%E5%8D%80/buildings/yuntech-yuntay-hall/appearance/previews/top.png",
+      "files": {
+        "previews/top.webp": {
+          "bytes": 688726,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "692954bbffa39a79a2947faa537d2fa4ca37aa03c666b7d1275da518ef4f3235",
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "bytes": 10164,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "8094f4acb577899b903c7b27ca0517aa0d0f4ce88c117c0bde958817117fbe7a",
+          "lossless": false
+        }
+      }
+    }
+  }
+}

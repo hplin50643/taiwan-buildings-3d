@@ -1,0 +1,140 @@
+{
+  "renderer": "Blender Cycles 4.3.2",
+  "archive_commit": "a04601281a886fc44aa8871dbc7504f38991e705",
+  "model_sha256": {
+    "student-appearance.3mf": "8215cf567012cf1443014102a1ccda0c3f69f34314f857e55af313e0e8d8e094",
+    "scene.blend": "734e39c33f4209f5595d041d67d0e529f53e01bee693568d0196348050df6672",
+    "face-materials.json": "7484888a45586fb3e086040dc8b8c44b414c0bd55c9b41c7345e392d0945537f",
+    "palette.json": "e6a09e144531f38bf11af09c54c01289a82c0f6cbfa8deff5e4317e4295f2983",
+    "../model.stl": "ba9cfaf8c0c6518e8c5225d3c8116a134a0153007a51037e4344181e02328cd2",
+    "qa/render-manifest.json": "75bc05ac5eae55732a915d8d623a121c56f57095fdf1926e9207834af52ffbd9",
+    "qa/scene-validation.json": "693975f926612ac50768ea8826a72dbf37070e60354476f99fa33d3d59744354",
+    "source/render_appearance.py": "d80be3327c847d0aa3b4c43ac7aef8b81e70541f5c22d571e24ab91c515ed4c2"
+  },
+  "views": {
+    "elevation": {
+      "source_path": "previews/elevation.png",
+      "source_bytes": 1493175,
+      "source_sha256": "557e6c51be620239f2340491b0054b2741ef7ca16e7c3f9358d015c4d6c46f1e",
+      "source_rgba_sha256": "d92d85c573f950a189ce478285a3557227d775d55d2ca2969da6e8a65f0c80d3",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/a04601281a886fc44aa8871dbc7504f38991e705/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%9B%B2%E6%9E%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%96%97%E5%85%AD%E6%A0%A1%E5%8D%80/buildings/yuntech-student-activity-center/appearance/previews/elevation.png",
+      "files": {
+        "previews/elevation.webp": {
+          "bytes": 177650,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "e84959a0f6fa3cc57f0f3b8ab69bb29bb1814723959cdb3e950bc2323d890460",
+          "lossless": true
+        },
+        "display/elevation-640.webp": {
+          "bytes": 5574,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "6cc2b7ee66ad7b8626e280e55677dc65dacdd22b138b713b9b6c6ce3def33c3a",
+          "lossless": false
+        }
+      }
+    },
+    "front": {
+      "source_path": "previews/front.png",
+      "source_bytes": 1566664,
+      "source_sha256": "4fa52a242e28367ecbf21de8eb9cf965fd01e5c25bc1016ea13748381e2620fd",
+      "source_rgba_sha256": "1ea27c74df3d7e2f0fa47757c1e98dce46492033b598e5f30e9ca4e12c05ecd8",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/a04601281a886fc44aa8871dbc7504f38991e705/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%9B%B2%E6%9E%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%96%97%E5%85%AD%E6%A0%A1%E5%8D%80/buildings/yuntech-student-activity-center/appearance/previews/front.png",
+      "files": {
+        "previews/front.webp": {
+          "bytes": 268760,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "cf538e8f91717026eb195a611ae3ff11347e18549659cdf365d182d1672b7ee1",
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "bytes": 9506,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "24dc917d4711987f81b6d8a0cada659382662331c4bf13516959b91348768ccc",
+          "lossless": false
+        }
+      }
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_bytes": 1575796,
+      "source_sha256": "0705005f2e0e16cacddaae4bbc20bcf77150ce647d8edfccbcd765f4f553d0b4",
+      "source_rgba_sha256": "4d86d5500ced390027b285312c88f8a4f6792d64557349534baf5ce1d176118d",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/a04601281a886fc44aa8871dbc7504f38991e705/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%9B%B2%E6%9E%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%96%97%E5%85%AD%E6%A0%A1%E5%8D%80/buildings/yuntech-student-activity-center/appearance/previews/rear.png",
+      "files": {
+        "previews/rear.webp": {
+          "bytes": 275612,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "8aae03c4bb1647ba41129847b4aa9547823e4837a5f9c311a06a095fb084e235",
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "bytes": 11194,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "dc34663f6716d2ad69d35caa47cc946a34ea189d349e6b039a12efc590a23400",
+          "lossless": false
+        }
+      }
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_bytes": 1567478,
+      "source_sha256": "67fd61fa9e699bf644c290331d322fcb011d15ff88c8d9ed8c18f25cfa664577",
+      "source_rgba_sha256": "06497ef8e4fd0ae4aa0c20f4138ece9ea466458f971f4c39941c7a8144024fae",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/a04601281a886fc44aa8871dbc7504f38991e705/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%9B%B2%E6%9E%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%96%97%E5%85%AD%E6%A0%A1%E5%8D%80/buildings/yuntech-student-activity-center/appearance/previews/top.png",
+      "files": {
+        "previews/top.webp": {
+          "bytes": 367880,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "aafe5a17623064fa81de7a0d7b22feb7c611b55971729114d4d838444015bb2a",
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "bytes": 5832,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "ae7da92faef6a6a4b9f8edc44a39340abaaa95291fa2459affbacdebe832d96c",
+          "lossless": false
+        }
+      }
+    }
+  }
+}
