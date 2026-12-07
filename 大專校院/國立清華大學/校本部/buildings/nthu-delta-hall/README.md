@@ -10,18 +10,17 @@
 
 ## 模型預覽
 
-
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面與來源支持區域<br>![正面](appearance/previews/front.png) | 未知後牆中性／來源支持右側<br>![背面](appearance/previews/rear.png) |  |
+| [![正面與來源支持區域](appearance/../display/front-640.webp)](appearance/../display/front.webp)<br>正面與來源支持區域 | [![未知背牆及屋頂保持中性](appearance/../display/rear-640.webp)](appearance/../display/rear.webp)<br>未知背牆及屋頂保持中性 |  |
+
+可點縮圖開啟無失真大圖。[現行重繪與像素校驗](appearance/display/preview-proof.json)。
 
 ## 6 材質外觀版（2026-10-21）
-
 
 [來源界線與四視角](appearance/README.md) · [表面色 3MF](appearance/nthudelta-appearance.3mf) · [可編輯場景](appearance/scene.blend)
 
 依官方照片限定淡桃直框、橘紅入口框與側盒、灰柱及離散窗色；混合灰帶主牆和白內門廊凹背中性，保留原薄層警戒。 原 STL 與歷史 QA 不變；這是外觀改善，不是新增幾何。原單色正面（歷史檔案留存，不作本頁預覽）／原單色背面（歷史檔案留存，不作本頁預覽）
-
 
 公開外觀照片導出的獨立桌上建築小模型。類別：**外觀近似，不是測繪模型**。校本部；首批的一件，不代表全校已完成。
 
@@ -70,7 +69,6 @@ python validate_model.py
 
 原始碼只依賴同資料夾檔案；不依賴製作機器的絕對路徑。驗證會自行從乾淨暫存目錄重建STL；原檔不經自動修復。
 
-
 ## 列印幾何 v2（2026-10-13）
 
 台達館：將入口凹槽前緣延伸，移除原z6.5–7.1mm台階交界0.25mm深薄唇；右側最前窗口凹槽向外角延伸，移除原0.25mm窄角片。主量體、前框柱、圓柱與外觀其他部分不變。235層薄篩警戒仍來自0.7mm名義寬的大凹口附牆窗格、0.8mm入口附牆窗格；分別嵌入背牆約0.25/0.55mm，不是獨立承重柱。可因噴嘴寬度而合併/漏印，仍須實際切片預覽。
@@ -78,7 +76,3 @@ python validate_model.py
 此版另存，不覆寫製作端原版。16項網格驗證通過、乾淨重建SHA相同、Blend/STL一致；全部535個0.2mm抽樣輪廓閉合。最大0.8mm XY開運算損失面積11.80619mm²。檢查強制輪廓度數2及多邊形有效，不默默跳過斷環。薄篩不是全面壁厚證明，未正式切片、未G-code、未實體試印。
 
 重跑：`python check_layers.py`，結果在`layer-check.json`。原始外觀來源與未見背面限制保持。
-
-
-## 實際STL正背並排
-
