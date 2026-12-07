@@ -6,8 +6,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正向六材質外觀<br>![正向](buildings/szmc-multifunction-activity-center/appearance/previews/front.png) |  |  |
+| [![樹人醫專｜多功能活動中心](../../../docs/display/catalog/5aaf6fd3c685e6c6c9e187b2-640.webp)](buildings/szmc-multifunction-activity-center/README.md)<br>**[樹人醫專｜多功能活動中心](buildings/szmc-multifunction-activity-center/README.md)** · [其他視角](buildings/szmc-multifunction-activity-center/appearance/README.md) |  |  |
 
 [模型與來源限制](buildings/szmc-multifunction-activity-center/README.md) · [數位QA](buildings/szmc-multifunction-activity-center/QA.md)
 
 [通用可編輯彩色 3MF](buildings/szmc-multifunction-activity-center/appearance/szmc-appearance.3mf) · [來源與配色限制](buildings/szmc-multifunction-activity-center/appearance/README.md)。不限制四色，未見背面保留中性；原 STL 與製造證據不變，尚未 FFF／實印驗證。
+
+現行檔案請使用[模型公開檔案校驗](buildings/szmc-multifunction-activity-center/PUBLIC-MODEL-SHA256SUMS)。本層的 `SHA256SUMS.txt` 是前版留存，不適用於現行預覽。

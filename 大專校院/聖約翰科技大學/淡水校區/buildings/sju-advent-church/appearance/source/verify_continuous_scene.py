@@ -1,3 +1,4 @@
+import os, subprocess
 from pathlib import Path
 import bpy,numpy as np,json,hashlib,tempfile,struct
 R=Path(__file__).resolve().parents[1];Q=R/'qa-continuous-rearjamb';d=np.load(R/'mesh-data.npz');pal=[(p['id'],p['hex'])for p in json.loads((R/'material-manifest.json').read_text())['materials']];name='SJU_Advent_Church_Original_Faces'
@@ -26,5 +27,5 @@ def clean(raw):
   pos+=n+12
  return out
 with tempfile.TemporaryDirectory()as td:
- p=Path(td)/'preview.png';bpy.context.scene.render.filepath=str(p);bpy.ops.render.render(write_still=True);assert clean(p.read_bytes())==(R/'previews/front.png').read_bytes()
-(Q/'scene-validation.json').write_text(json.dumps(dict(vertices=len(d['vertices']),triangles=len(d['faces']),original_vertices_faces_and_assignments_exact=True,palette_srgb_exact=True,blender_material_names_match_legacy_63byte_truncation=True,full_names_retained_in_palette_and_3MF=True,single_material_edit_save_reopen=True,single_vertex_edit_save_reopen=True,reopened_render_matches_preview=True,one_architectural_mesh=True,no_extra_display_meshes=True,no_external_assets=True,scene_sha256=hashlib.sha256((R/'scene.blend').read_bytes()).hexdigest(),physical_print_tested=False),indent=2)+'\n')
+ p=Path(td)/'preview.png';bpy.context.scene.render.filepath=str(p);bpy.ops.render.render(write_still=True);subprocess.run([os.environ.get('BUILDING_PREVIEW_PYTHON', 'python3'), str(R/'verify_display.py'), '--replay-front', str(p)], check=True)
+(R/'display/scene-replay.json').write_text(json.dumps(dict(vertices=len(d['vertices']),triangles=len(d['faces']),original_vertices_faces_and_assignments_exact=True,palette_srgb_exact=True,blender_material_names_match_legacy_63byte_truncation=True,full_names_retained_in_palette_and_3MF=True,single_material_edit_save_reopen=True,single_vertex_edit_save_reopen=True,reopened_render_matches_lossless_webp_rgba=True,one_architectural_mesh=True,no_extra_display_meshes=True,no_external_assets=True,scene_sha256=hashlib.sha256((R/'scene.blend').read_bytes()).hexdigest(),physical_print_tested=False),indent=2)+'\n')

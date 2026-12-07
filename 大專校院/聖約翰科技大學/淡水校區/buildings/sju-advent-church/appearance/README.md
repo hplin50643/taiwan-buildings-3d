@@ -2,7 +2,12 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>![正面](previews/front.png) | 背面<br>![背面](previews/rear.png) |  |
+| [![有限證據配色正面](display/front-640.webp)](previews/front.webp)<br>有限證據配色正面 | [![有限證據配色背面](display/rear-640.webp)](previews/rear.webp)<br>有限證據配色背面 | [![正立面](display/front-elevation-640.webp)](previews/front-elevation.webp)<br>正立面 |
+| [![後立面](display/rear-elevation-640.webp)](previews/rear-elevation.webp)<br>後立面 | [![左側（−X）](display/side-minus-x-640.webp)](previews/side-minus-x.webp)<br>左側（−X） | [![右側（+X）](display/side-plus-x-640.webp)](previews/side-plus-x.webp)<br>右側（+X） |
+| [![頂視](display/top-640.webp)](previews/top.webp)<br>頂視 | [![正面低視角](display/front-low-640.webp)](previews/front-low.webp)<br>正面低視角 | [![背面低視角](display/rear-low-640.webp)](previews/rear-low.webp)<br>背面低視角 |
+| [![底部](display/underside-640.webp)](previews/underside.webp)<br>底部 |  |  |
+
+點縮圖可開啟無失真大圖。[現行模型與圖片校驗](display/preview-proof.json)。
 
 ## 本次後向上窄槽白殼垂直側壁延色
 
@@ -31,20 +36,14 @@
 
 [回原模型](../README.md)
 
-
 此層只為原有 **3,972 個三角面**指定材質；未切面、未重建、未縮放、未改動原 `model.stl`、原 Blend 或原預覽。不是新增建物，也不表示全校或整棟外觀均獲驗證。
 
 ## 交付
 
 - [scene.blend](scene.blend)：可編修單一網格，8 個命名材質；每面保留 `original_stl_face_id` 與 `evidence_region_id`。
 - [sju-advent-church-materials.3mf](sju-advent-church-materials.3mf)：真正的 3MF Core `basematerials` 與逐三角面材質屬性，毫米；不是改副檔名的 STL，也不是只在 Blender 顯色。未提供特定切片器的噴頭/耗材分派；軟體可能忽略顯示色，使用者仍須自行確認。
-- [左側](previews/side-minus-x.png)、[右側](previews/side-plus-x.png)、[頂視](previews/top.png)、[正面低視角](previews/front-low.png)、[背面低視角](previews/rear-low.png)。左右為模型 ±X；正面為 −Y，不是已測定的東西南北。
+- [左側](previews/side-minus-x.webp)、[右側](previews/side-plus-x.webp)、[頂視](previews/top.webp)、[正面低視角](previews/front-low.webp)、[背面低視角](previews/rear-low.webp)。左右為模型 ±X；正面為 −Y，不是已測定的東西南北。
 - [逐面對照](face-materials.json)、[材質與證據區域](material-manifest.json)、[公開來源與限制](sources.json)。所有照片僅供私下研究，**未附原圖、裁圖或照片貼圖**。
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 左側<br>![左側](previews/side-minus-x.png) | 右側<br>![右側](previews/side-plus-x.png) | 頂視<br>![頂視](previews/top.png) |
-| 正面低視角<br>![正面低視角](previews/front-low.png) | 背面低視角<br>![背面低視角](previews/rear-low.png) |  |
 
 ## 配色依據與未知部分
 
@@ -91,3 +90,5 @@ blender -b -t 4 --python-exit-code 1 -P appearance/source/verify_scene.py
 - [渲染記錄](render-manifest.json)、[視覺核對](visual-review.json)、[檔案雜湊](SHA256SUMS)。
 
 **本次沒有重新實體試印或執行切片器工具路徑。** 原尺寸 150 × 150 × 83.08 mm、底座 3 mm、約 1:219.8 不變。原模型 52 整層及 436 跨層原 Polygon 樣本 opening 損失 >1% 的既有限定例外仍存在；不能宣稱零薄損、全域最小壁厚已通過或免支撐。外簷／門廊懸挑與細十架仍要實際切片確認，不可任意縮小。本層的幾何相等證據不取代原 QA，也不提高原幾何可信度。
+
+在暫存副本用 Blender 4.3.2 執行 `source/render_continuous_rearjamb.py`，再執行 `python3 verify_display.py --replay <暫存 appearance 路徑>`（需 Pillow）檢查所有重繪像素。歷史 QA、校驗及重建包不改；原新版展示 PNG 的固定提交連結與原始 SHA-256 見[圖片校驗](display/preview-proof.json)。

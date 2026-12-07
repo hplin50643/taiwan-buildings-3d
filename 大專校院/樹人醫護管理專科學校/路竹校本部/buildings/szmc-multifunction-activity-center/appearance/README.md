@@ -2,7 +2,12 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 可見街側／草坪側外觀<br>![外觀正向](previews/front.png) | 背面幾何，顏色未確認區保留中性<br>![背面](previews/rear.png) |  |
+| [![草坪側六材質外觀](display/front-640.webp)](previews/front.webp)<br>草坪側六材質外觀 | [![右折板斜返邊限域配色](display/rear-640.webp)](previews/rear.webp)<br>右折板斜返邊限域配色 | [![正立面](display/front-elevation-640.webp)](previews/front-elevation.webp)<br>正立面 |
+| [![後立面](display/back-elevation-640.webp)](previews/back-elevation.webp)<br>後立面 | [![模型東側](display/east-640.webp)](previews/east.webp)<br>模型東側 | [![模型西側](display/west-640.webp)](previews/west.webp)<br>模型西側 |
+| [![頂視](display/top-640.webp)](previews/top.webp)<br>頂視 | [![穿廊與玻璃凹面局部](display/porch-detail-640.webp)](previews/porch-detail.webp)<br>穿廊與玻璃凹面局部 | [![右折板斜返邊局部](display/rightreturn-detail-640.webp)](previews/rightreturn-detail.webp)<br>右折板斜返邊局部 |
+| [![後側屋頂](display/roof-rear-640.webp)](previews/roof-rear.webp)<br>後側屋頂 |  |  |
+
+點縮圖可開啟無失真大圖。[現行模型與圖片校驗](display/preview-proof.json)。
 
 ## 本次右端白折板斜返邊有限延色
 
@@ -26,11 +31,6 @@
 
 保留既有 2016 建物模型的全部 3172 三角面，依 2017 年公開空拍可見部位補上近似色。**六個可編輯材質身份，不限制四色；未見背面保留中性灰，並非已確認其實際色。**
 
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 頂視<br>![頂視](previews/top.png) | 穿廊與既有玻璃凹面局部<br>![穿廊局部](previews/porch-detail.png) |  |
-
 ## 下載與編輯
 - [通用表面色 3MF](szmc-appearance.3mf)：1 個原網格、1562 頂點、3172 三角面；原 STL float32 座標與面序逐面相同。毫米單位，與原模型相同座標原點。
 - [可編輯 Blender 外觀 scene](scene.blend)、[六材質調色表](palette.json)、[逐面材質與角色](face-materials.json)。
@@ -47,7 +47,9 @@
 - 仍適用[原模型尺寸及簡化](../README.md)與[原製造 QA](../QA.md)的全部限制，包含 46 個跨層薄損樣本、兩個斜屋角及柱角特定例外。沒有以配色推翻或重跑歷史製造證據。
 - 未做新的 FFF 切片、支撐分析或實體試印，屋簷／穿廊／外梯仍有待驗風險，不保證無支撐列印。
 
-## 必要檢查與重建
+## 必要檢查與重建（歷史版本）
 [交換驗證](qa/exchange-validation.json)、[scene 驗證](qa/scene-validation.json)、[來源與外觀覆核](qa/source-appearance-review.json)、[預覽資訊](qa/render-manifest.json)。lib3mf 2.5.0 嚴格載入零警告；實際單一材質改色往返保留其餘材質與指派，SDK 預設六位小數寫出最大座標量化 0.0000076294 mm、零退化面。這份測試改色檔不交付，交付 3MF 本身與原 STL 座標完全相同。
 
 標準 Python 執行 source/build_appearance.py 可由原 STL 與 palette.json 重建 3MF／面材質清單；Blender 4.3.2 執行 source/render_appearance.py 可生成四圖及 scene，再執行 source/verify_scene.py。source/verify_exchange.py 使用已安裝 numpy/lib3mf。原圖不需嵌入重建，沒有新增軟體或字型資產。
+
+在暫存副本用 Blender 4.3.2 執行 `source/render_continuous_rightreturn.py`，再執行 `python3 verify_display.py --replay <暫存 appearance 路徑>`（需 Pillow）檢查所有重繪像素。歷史 QA、校驗及重建包不改；原新版展示 PNG 的固定提交連結與原始 SHA-256 見[圖片校驗](display/preview-proof.json)。
