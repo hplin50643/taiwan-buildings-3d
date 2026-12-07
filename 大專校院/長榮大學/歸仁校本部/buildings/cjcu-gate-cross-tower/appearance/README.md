@@ -2,8 +2,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正斜視<br>![正斜視](previews/front.png) | 後斜視（背向寬面同材質推論）<br>![後斜視](previews/rear.png) | 寬面立面<br>![寬面立面](previews/elevation.png) |
-| 窄側<br>![窄側](previews/side.png) | 頂面<br>![頂面](previews/top.png) |  |
+| [![正向寬面](display/front-640.webp)](previews/front.webp)<br>正向寬面 | [![背向寬面：同材質推論](display/rear-640.webp)](previews/rear.webp)<br>背向寬面：同材質推論 | [![寬面立面](display/elevation-640.webp)](previews/elevation.webp)<br>寬面立面 |
+| [![窄側](display/side-640.webp)](previews/side.webp)<br>窄側 | [![頂面](display/top-640.webp)](previews/top.webp)<br>頂面 |  |
+
+可點縮圖開啟無失真大圖。[現行渲染與像素校驗](display/preview-proof.json)。
 
 ## 本次鐘塔門柱背向寬面同材質延續
 
@@ -13,7 +15,7 @@
 
 官方文字與空照支持既有紅褐塔板及淺色邊緣。本次背向寬面明示為同一塔板的同材質推論，不是獨立背面照片確證，亦不是量測色值或 2026 現況。原模型仍屬簡化近似造型，非測繪、施工圖或實體試印。參考圖片僅供私人審核，不加入公開包。
 
-新版 QA 在 `qa-continuous-walls/`，歷史 QA 保留。新版重建 `python appearance/source/build_continuous_walls.py`；交換驗證使用 `verify_continuous_exchange.py`；Blender 背景執行 `render_continuous_walls.py` 與 `verify_continuous_scene.py`。來源 ZIP 含原 STL、建模腳本與有限域，不含照片。根預覽與歷史說明可能仍反映原版中性造型；本節及 appearance 新預覽記錄此次補色範圍。原製造限制完整保留。
+新版 QA 在 `qa-continuous-walls/`，歷史 QA 保留。新版重建 `python appearance/source/build_continuous_walls.py`；交換驗證使用 `verify_continuous_exchange.py`；Blender 背景執行 `render_continuous_walls.py` 與 `verify_webp_scene.py`（需 Pillow；原驗證腳本作歷史用途）。來源 ZIP 含原 STL、建模腳本與有限域，不含照片。根預覽與歷史說明可能仍反映原版中性造型；本節及 appearance 新預覽記錄此次補色範圍。原製造限制完整保留。
 
 ## 前版說明與保留限制
 
@@ -29,5 +31,6 @@
 - 五圖：[正斜視](previews/front.png)、[後斜視](previews/rear.png)、[寬面立面](previews/elevation.png)、[窄側](previews/side.png)、[頂面](previews/top.png)。
 - [來源](SOURCES.md)、[許可](LICENSE-NOTICE.md)。
 
-
 原 model.stl 與 appearance 同父層。Python（numpy 2.3.5、lib3mf 2.5.0）依序執行 source/build_appearance.py、source/verify_exchange.py、source/verify_material_boundaries.py；Blender 4.3.2 執行 source/render_appearance.py、source/verify_scene.py。重建另於乾淨目錄進行，核對 3MF、maps、五 PNG bytes；Blend 核語義，不宣稱二進位確定性。驗證含 strict lib3mf 真材質修改存讀與 Blender 真材質／頂點修改存讀及重開渲染。
+
+使用現版渲染程式在暫存副本重繪，再以 `python appearance/verify_display.py --replay <暫存 appearance 路徑>` 驗證五張無失真 WebP 的解碼像素（需 Pillow）；重繪產出的 PNG 不進主分支。歷史 QA 保留。
