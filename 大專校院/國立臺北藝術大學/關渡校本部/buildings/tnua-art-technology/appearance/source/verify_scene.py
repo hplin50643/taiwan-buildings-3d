@@ -26,11 +26,15 @@ with tempfile.TemporaryDirectory() as td:
 bpy.ops.wm.open_mainfile(filepath=str(A/'scene.blend'));check_mesh([x for x in bpy.data.objects if x.type=='MESH'][0])
 # Render from saved/reopened delivery scene, strip nondeterministic metadata, compare bytes.
 import struct
+import subprocess
 with tempfile.TemporaryDirectory() as td:
- p=Path(td)/'front.png';bpy.context.scene.render.filepath=str(p);bpy.ops.render.render(write_still=True);raw=p.read_bytes();clean=raw[:8];pos=8
- while pos<len(raw):
-  n=struct.unpack('>I',raw[pos:pos+4])[0];kind=raw[pos+4:pos+8]
-  if kind not in [b'tEXt',b'zTXt',b'iTXt',b'eXIf']:clean+=raw[pos:pos+n+12]
-  pos+=n+12
- assert clean==(A/'previews/front.png').read_bytes()
-(A/'qa/scene-validation.json').write_text(json.dumps({'scene_sha256':hashlib.sha256((A/'scene.blend').read_bytes()).hexdigest(),'vertices':len(v),'triangles':len(f),'original_triangle_geometry_exact':True,'material_names_and_srgb_verified':True,'material_count':len(pal),'all_palette_materials_used':True,'identity_transform':True,'single_material_edit_save_reopen_verified':True,'single_vertex_edit_save_reopen_verified':True,'reopened_scene_render_matches_front_bytes':True,'other_materials_and_geometry_preserved_on_edit':True,'external_assets_or_embedded_scripts':0,'physical_print_tested':False},indent=2)+'\n')
+ p=Path(td)/'front.png';bpy.context.scene.render.filepath=str(p);bpy.ops.render.render(write_still=True)
+ code = """
+from PIL import Image
+import sys
+with Image.open(sys.argv[1]) as a, Image.open(sys.argv[2]) as b:
+ assert a.format=='PNG' and b.format=='WEBP' and a.size==b.size==(1200,1200)
+ assert a.convert('RGBA').tobytes()==b.convert('RGBA').tobytes(), 'Rendered RGBA differs from the released WebP'
+"""
+ subprocess.run(['python3','-c',code,str(p),str(A/'previews/front.webp')],check=True)
+(A/'qa/scene-validation-webp.json').write_text(json.dumps({'scene_sha256':hashlib.sha256((A/'scene.blend').read_bytes()).hexdigest(),'vertices':len(v),'triangles':len(f),'original_triangle_geometry_exact':True,'material_names_and_srgb_verified':True,'material_count':len(pal),'all_palette_materials_used':True,'identity_transform':True,'single_material_edit_save_reopen_verified':True,'single_vertex_edit_save_reopen_verified':True,'reopened_scene_render_matches_front_webp_rgba':True,'other_materials_and_geometry_preserved_on_edit':True,'external_assets_or_embedded_scripts':0,'physical_print_tested':False},indent=2)+'\n')

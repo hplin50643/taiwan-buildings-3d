@@ -5,8 +5,8 @@
 
 | 新版模型預覽 | 新版模型預覽 | 新版模型預覽 |
 | :---: | :---: | :---: |
-| ![正面](appearance/previews/front.png) | ![左面](appearance/previews/left.png) | ![右面](appearance/previews/right.png) |
-| ![背面](appearance/previews/rear.png) | ![頂面](appearance/previews/top.png) |  |
+| [![正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面 | [![左面](appearance/display/left-640.webp)](appearance/previews/left.webp)<br>左面 | [![右面](appearance/display/right-640.webp)](appearance/previews/right.webp)<br>右面 |
+| [![背面](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面 | [![頂面](appearance/display/top-640.webp)](appearance/previews/top.webp)<br>頂面 |  |
 
 國立臺北藝術大學｜關渡校本部｜150 mm 自建外觀近似模型
 
@@ -69,3 +69,5 @@ Python 3.12，先依 requirements.txt 安裝依賴，再執行 build_model.py；
 
 [三材質3MF、可編輯Blend與五視角預覽](appearance/README.md)：僅窄窗背46面＋可見外皮196面，其餘3050面中性；非整樓全彩復原。
 
+
+縮圖可點開無失真 WebP。[五角度重繪與像素驗證](appearance/display/preview-proof.json)。原始 PNG 在遷移前版本可追溯。
