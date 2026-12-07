@@ -10,11 +10,11 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![左前斜視](previews/front.png) | ![右前斜視](previews/front-right.png) | ![正立面](previews/elevation.png) |
+| [![左前斜視](display/front-640.webp)](previews/front.webp)<br>左前斜視 | [![右前斜視](display/front-right-640.webp)](previews/front-right.webp)<br>右前斜視 | [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |
 | 左前斜視 | 右前斜視 | 正立面 |
-| ![後側](previews/rear.png) | ![左側](previews/left.png) | ![右側](previews/right.png) |
+| [![後側](display/rear-640.webp)](previews/rear.webp)<br>後側 | [![左側](display/left-640.webp)](previews/left.webp)<br>左側 | [![右側](display/right-640.webp)](previews/right.webp)<br>右側 |
 | 後側：玻璃仍中性 | 左側 | 右側 |
-| ![頂視](previews/top.png) | ![底視](previews/underside.png) | ![白綠交界近景](previews/rim-detail.png) |
+| [![頂視](display/top-640.webp)](previews/top.webp)<br>頂視 | [![底視](display/underside-640.webp)](previews/underside.webp)<br>底視 | [![白綠交界近景](display/rim-detail-640.webp)](previews/rim-detail.webp)<br>白綠交界近景 |
 | 頂視：完整主拱頂 | 底視：保持中性 | 屋頂水平唇邊近景 |
 
 ## 可編修交付與精確對應
@@ -67,6 +67,8 @@ python source/verify_package.py .
 不要用 `python -O` 停用斷言；流程會拒絕最佳化模式。重建包括 3MF、CSV、Blend、9 PNG、原生重開、真實材質／頂點編修副本測試、17 項負向測試、7 項實際 3MF 檔案反例及完整 Blend 路徑緩衝區檢查。參數和色盤有固定 SHA，變更面範圍或色盤會失敗關閉；本文件沒有授權擴張材料證據。
 
 3MF 使用標準 XML 以可精確還原 float32 的十進位座標輸出，lib3mf 2.5.0 strict reopen 為 0 警告。該版本 writer 設 15 位精度仍使此例 **6,336 頂點**漂移，最大 `3.814697265625e-6 mm`；精確檢查確實拒絕，因此交付未用該幾何 writer。真實 native `SetDisplayColor` 編修後只序列化被改的 `displaycolor`，所有頂點／面字串保持不變，再 strict reopen 確認。第三方任意重存須重驗，不以「很小」漂移豁免。
+
+重繪中間 PNG 只放暫存；公開大圖是無失真 WebP。執行 `python -B source/verify_webp.py --replay ../appearance-rebuild` 核對現行檔案與獨立重繪的 RGBA。舊 PNG 專用封裝和比較程式只適用於[發布前的封存](https://github.com/hplin50643/taiwan-buildings-3d/blob/18d9b029a71dd99f695b5bc8db25ed9d10b1a801/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-arena/appearance/README.md)；原 QA 報告仍照舊保留。
 
 ## 驗證與列印限制
 

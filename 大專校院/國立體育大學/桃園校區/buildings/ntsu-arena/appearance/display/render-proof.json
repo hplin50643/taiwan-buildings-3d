@@ -1,0 +1,196 @@
+{
+  "source_objects": {
+    "../model.stl": "d79ad8b995cfafb3c89d01d6a8f7401f3e068c8d7193ce3ac83e64ff0f132f2a",
+    "face-materials.csv": "2ce4a9d23a299fa6f41fdf405c7f01a9d47db7a94f8a6793ef0a83d14eb715e3",
+    "ntsu-arena-appearance.3mf": "bb6218583a05a8959a7535ab665aad34d5c206953348821fde21a8eecc5183b4",
+    "ntsu-arena-appearance.blend": "dc36e4a7623ffc109432254eb8761cc54d54c0e7b78dc6ac69569693d037b829",
+    "parameters.json": "daa61ad9b42fb96a487d04490df2e7ad48de793cd285aa568ce6a8d3fb4ed56b",
+    "palette.json": "4663a762d4d1a7fc9d6df97c8cf89a06f199d138ee316d4dcb7fc08de77603a4",
+    "source/rebuild.py": "ceede6770296a9b621ce65185f57f9179444317c16127a720544930f714c009d",
+    "source/render_model.py": "78f88031eed017e125c43f8e0e49bb9f7b593c0ae1a43e1e7a84356ca471f428",
+    "qa/render-manifest.json": "01774364cd215cd4a151a6cbebc67c023df804c8c7f13020893caf799d058de1"
+  },
+  "rebuild_match": "Blender 4.3.2 Cycles CPU 32 samples; exact nine source PNG bytes and matching WebP RGBA; no model change",
+  "views": {
+    "elevation": {
+      "full": {
+        "bytes": 337078,
+        "sha256": "6da62cec2c816584d3e335c79e3cda96e5dfe60f3c7f5f739d2b7c81c416a727"
+      },
+      "thumb": {
+        "bytes": 12304,
+        "sha256": "e91ded349847986da6063c678a944853b6882ad9d95b644e475c4261d5743d3a"
+      },
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "abf487a05b0a7a3b2a84634010d38c243e5616700172774ee06dab65c8479ab4",
+      "source_png": {
+        "bytes": 1230392,
+        "sha256": "3f18fb1acb3589ade31907e86376964a26dc54a34da81cf45b4f8305e3218da1",
+        "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/18d9b029a71dd99f695b5bc8db25ed9d10b1a801/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-arena/appearance/previews/elevation.png"
+      }
+    },
+    "front-right": {
+      "full": {
+        "bytes": 337142,
+        "sha256": "8d3a79a1088878ba39297cc280789a141f2c6fda3d8330b918cb16fdd671d414"
+      },
+      "thumb": {
+        "bytes": 11292,
+        "sha256": "8cae2a9e9d3273e8c1ae723996d8aaea2f48b6293704379a11d58d35d9f1d853"
+      },
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "b52e9f11fb7b8d30f5e0b480a11a955b9562ea5dc7796c516bc5cb91756e22f8",
+      "source_png": {
+        "bytes": 1244772,
+        "sha256": "1c28268d6ed975da4ce5a8e658f2eaa45ed61b61329af74283b2a2435740946e",
+        "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/18d9b029a71dd99f695b5bc8db25ed9d10b1a801/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-arena/appearance/previews/front-right.png"
+      }
+    },
+    "front": {
+      "full": {
+        "bytes": 388858,
+        "sha256": "964451246dd27525c1ac7f6e290ff4b325d12a76bc952b12011c2a2922cb3b98"
+      },
+      "thumb": {
+        "bytes": 12542,
+        "sha256": "63297c7a93970258327a0ee66d1a6dbcfc92e4f0c22adb577e4e84c32ebd43f8"
+      },
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "065b6904b27ca7319dc2740e8ca73ff9dfd1adeb2d25e20d7da6f1d06e372562",
+      "source_png": {
+        "bytes": 1282836,
+        "sha256": "9bdf853fdffe806c934885de569c69cb2dbbb2587a6d3f961404f83b60a83fae",
+        "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/18d9b029a71dd99f695b5bc8db25ed9d10b1a801/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-arena/appearance/previews/front.png"
+      }
+    },
+    "left": {
+      "full": {
+        "bytes": 334602,
+        "sha256": "5d8ce99118e525b27cab9d65c031db2e0de54eef762d0d4f6fbaa5fb12784ea6"
+      },
+      "thumb": {
+        "bytes": 10344,
+        "sha256": "819912f36347d93e6252303a7e03bfd35dbb5bcbe300fe95fb24299266439b21"
+      },
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "01f06edcff4bdbe0560c54fb8d46db0043c46e6e5dfef30db10b1c5cfba631cb",
+      "source_png": {
+        "bytes": 1225026,
+        "sha256": "5a8a1e34288da88a40c216d20cafe1f0a74c5ec838e713d2f97690b713816079",
+        "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/18d9b029a71dd99f695b5bc8db25ed9d10b1a801/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-arena/appearance/previews/left.png"
+      }
+    },
+    "rear": {
+      "full": {
+        "bytes": 333956,
+        "sha256": "2308e29d34f9a5e107494dea24f1cdf56e74b3d8436d07ce443e1cff899d9585"
+      },
+      "thumb": {
+        "bytes": 9306,
+        "sha256": "406d3ccb605c7d3cefa63300c5bf6c94bbefc3f7edec028ac818860630c845f7"
+      },
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "1abfa08e778a35a52bcc6b004587c4f75ce46e5e54811ed7d4fd5b0389e08eb4",
+      "source_png": {
+        "bytes": 1228388,
+        "sha256": "064cbfa4b38ecf316c00915255cf34abc2d5e704cfccb98ac05bbe659be15e4b",
+        "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/18d9b029a71dd99f695b5bc8db25ed9d10b1a801/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-arena/appearance/previews/rear.png"
+      }
+    },
+    "right": {
+      "full": {
+        "bytes": 334014,
+        "sha256": "0448303b3a3ea5fb4f5f732de731f85e20b86199e076e1c7fed07aa8e0574c2e"
+      },
+      "thumb": {
+        "bytes": 10552,
+        "sha256": "e40203d8fc834c6306dbc5dce2c288ed686534a06fdc841048589a452b5a401f"
+      },
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "5684a605258b702581dd668b382538b71987d4137de1a18ea6b33bc9ad453ccc",
+      "source_png": {
+        "bytes": 1222143,
+        "sha256": "4a1855fc95e1d5222a8088763d6f7a0144c258ded6891914578313591bd364fa",
+        "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/18d9b029a71dd99f695b5bc8db25ed9d10b1a801/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-arena/appearance/previews/right.png"
+      }
+    },
+    "rim-detail": {
+      "full": {
+        "bytes": 841638,
+        "sha256": "c4e0388b64d9da40e139cd3fbf229b22a40ec68bfcb21aea34d973d0417dfaa3"
+      },
+      "thumb": {
+        "bytes": 19092,
+        "sha256": "b1c6e8d0752b174ef5a8c6e0370756d0c22c363c41a206c17458562c1ccc9fb6"
+      },
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "5c976037ed924e743629a4e61aeb76d7886afd2914902c35d900e0cb00fb56dc",
+      "source_png": {
+        "bytes": 1609154,
+        "sha256": "aa667dc76d3c00653343f7dff07430fb163a979d24b71cbb6dad389e4508c10f",
+        "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/18d9b029a71dd99f695b5bc8db25ed9d10b1a801/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-arena/appearance/previews/rim-detail.png"
+      }
+    },
+    "top": {
+      "full": {
+        "bytes": 489686,
+        "sha256": "43083bf25440d81c504f73918e6050ca5b69a56e5ab1abc892b4373ee823de5c"
+      },
+      "thumb": {
+        "bytes": 6620,
+        "sha256": "05765e86c14d02d99b9e94ca5666f9c294a5b3ff47e8484b756cc5851877c427"
+      },
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "89dd6b5312552dbc698c54c894bed6fcb1fdcaeafdec0fd439fe90830af505ba",
+      "source_png": {
+        "bytes": 1361790,
+        "sha256": "4f89c0da83778b7e555a5c25ac9ff111d76cc59ab9f06f10c25526613876ee11",
+        "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/18d9b029a71dd99f695b5bc8db25ed9d10b1a801/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-arena/appearance/previews/top.png"
+      }
+    },
+    "underside": {
+      "full": {
+        "bytes": 317646,
+        "sha256": "03db06acf95da1186387dd2d5b3d02e6cd235738e15c6a723d3a2f319120dfe0"
+      },
+      "thumb": {
+        "bytes": 7526,
+        "sha256": "341eeac69c20484fa2e7b54e711c731ccfda336afc51f2d9731748658c0e2c72"
+      },
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "a962ef50aa3c5e2653d1a74afad2ae2a3101ebd56ac614c40e46147dc060a394",
+      "source_png": {
+        "bytes": 1222719,
+        "sha256": "6c52b71ffca17e253d9f7c668d2b883f572c70703d7cc390f235a3a410656d93",
+        "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/18d9b029a71dd99f695b5bc8db25ed9d10b1a801/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-arena/appearance/previews/underside.png"
+      }
+    }
+  }
+}
