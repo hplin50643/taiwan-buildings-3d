@@ -1,8 +1,13 @@
 # 中華醫事科技大學 H棟學生活動中心｜樓梯塔前框限域配色
 
-| 正面斜視 | 背面斜視 | 正立面 |
-|---|---|---|
-| ![](previews/front.png) | ![](previews/rear.png) | ![](previews/elevation.png) |
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![正面斜視](display/front-640.webp)](previews/front.webp)<br>正面斜視 | [![背面斜視（限域配色）](display/rear-640.webp)](previews/rear.webp)<br>背面斜視（限域配色） | [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |
+| [![左側](display/side-640.webp)](previews/side.webp)<br>左側 | [![右側](display/right-640.webp)](previews/right.webp)<br>右側 | [![背立面](display/back-elevation-640.webp)](previews/back-elevation.webp)<br>背立面 |
+| [![高位前視](display/cap-front-640.webp)](previews/cap-front.webp)<br>高位前視 | [![高位後視](display/cap-rear-640.webp)](previews/cap-rear.webp)<br>高位後視 | [![頂視](display/top-640.webp)](previews/top.webp)<br>頂視 |
+| [![底視](display/underside-640.webp)](previews/underside.webp)<br>底視 |  |  |
+
+可點縮圖開啟無失真大圖。十張大圖與現行模型重繪的 RGBA 像素及尺寸一致。[渲染核驗](display/render-replay.json) · [場景核驗](display/scene-replay.json) · [WebP 校驗及原圖歷史位置](display/preview-proof.json)。
 
 ## 本次兩塔帽垂直側返延色
 
@@ -14,9 +19,9 @@
 
 原模型工程、簡化與未實體試印限制保留；本次 strict3MF／幾何等價 PASS 不是實體製造、支撐或全域壁厚保證。原 root STL、OBJ、scene、幾何生成器與單色預覽不動；新彩色版本在 appearance。歷史 appearance/qa、source 原程式、rebuild-source.zip、SHA256SUMS、SOURCES 等全部保留 bytes，仍記錄原 128 色面版本，不作新版統計。原 palette 中舊 scope 亦保留以護原始材料欄位，現版範圍以本段及 qa-continuous-cap 為準。
 
-新檔為 mesh-data.npz、face-materials.json、hwai-activity-h-appearance.3mf、scene.blend 及十張 previews；新 QA 在 qa-continuous-cap，當前 hashes 在 CONTINUATION-SHA256SUMS。保留五原相機並增加右側、背立面、兩個較高視角及底視，十圖都完整框入建築，不是假造參考照或貼圖。Blender 一建築網格、可獨立材料與頂點編輯再存取，原材料名稱、RGBA／shader色與粗糙度保留。
+新檔為 mesh-data.npz、face-materials.json、hwai-activity-h-appearance.3mf、scene.blend 及十張無失真 WebP 大圖與對應縮圖；新 QA 在 qa-continuous-cap，當前 hashes 在 CONTINUATION-SHA256SUMS。保留五原相機並增加右側、背立面、兩個較高視角及底視，十圖都完整框入建築，不是假造參考照或貼圖。Blender 一建築網格、可獨立材料與頂點編輯再存取，原材料名稱、RGBA／shader色與粗糙度保留。
 
-重建 python appearance/source/build_continuous_cap.py，交換檢查 verify_continuous_exchange.py，Blender 執行 render_continuous_cap.py 及 verify_continuous_scene.py。新 rebuild-continuous-source.zip 可隔離精確重建 NPZ、逐面材料、3MF 與原色盤，且重跑嚴格交換檢查。只本地準備，不宣稱已上傳。
+重建 python appearance/source/build_continuous_cap.py，交換檢查 verify_continuous_exchange.py，Blender 執行 render_continuous_cap.py 及 verify_continuous_scene.py。新 rebuild-continuous-source.zip 可隔離精確重建 NPZ、逐面材料、3MF 與原色盤，且重跑嚴格交換檢查。
 
 本輪全部原物件屬性與完整材質定義皆保留，僅 12 個指定面的材質指派延伸；原 palette scope 保留歷史文字，現行範圍以本節為準。舊校驗表與 QA 保留歷史 bytes，根 PUBLIC-MODEL-SHA256SUMS 與 appearance/CONTINUATION-SHA256SUMS 為現行校驗。
 
@@ -31,28 +36,24 @@
 
 其餘3180面中性：玻璃槽後壁、槽側、外露橫檔、側頰、雙色水平大帶、主牆、右高端牆、入口招牌、窗群、樹遮部分、屋面、背面、左右側、底板。水平帶原面沒有白/藍綠分界，因此不整片染色。中性不是實景還原。保留原目估簡化幾何，不聲稱全棟精準彩色。
 
-## 五個真實網格視角
-相機名稱不是地理方位。由交付3MF同座標與逐面材質建立，非AI效果圖。
+## 現行重建與驗證
+依賴見 source/requirements.txt，Blender 4.3.2。請維持模型資料夾結構，從儲存庫複製此套件至暫存後重建；中間 PNG 不加入儲存庫。
 
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 左側<br>![](previews/side.png) | 頂視<br>![](previews/top.png) |  |
-
-## 重建
-原model.stl置於appearance上層；依賴見source/requirements.txt；Blender 4.3.2。
 ```
-python appearance/source/build_appearance.py
-python appearance/source/verify_material_boundaries.py
-python appearance/source/verify_exchange.py
-blender -b -t 2 --python-exit-code 1 -P appearance/source/render_appearance.py
-blender -b -t 2 --python-exit-code 1 -P appearance/source/verify_scene.py
+python appearance/source/build_continuous_cap.py
+python appearance/source/verify_continuous_exchange.py
+blender -b -t 2 --python-exit-code 1 -P appearance/source/render_continuous_cap.py
 ```
+
+重繪完成後，以發布版的 appearance/verify_display.py --replay <暫存的 appearance 目錄>（需 Pillow）比對十個視角的解碼 RGBA 與尺寸。在發布套件的完整暫存副本，可執行 `blender -b -t 2 --python-exit-code 1 -P appearance/source/verify_continuous_scene.py`，以重開場景的前視 RGBA 校驗無失真 WebP。
+
+[前版重建流程與說明](https://github.com/hplin50643/taiwan-buildings-3d/blob/e6108977eef28148d59e8c2b8e2a8934494167a5/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E8%8F%AF%E9%86%AB%E4%BA%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hwai-activity-h/appearance/README.md)
+
 原STL SHA256：6e1960bf13afe0f05ead516f8994e5fc83d220cd010d304b524a4a9231d020ee
 
-QA核對精確座標與面序、有向水密、連通、頂點鏈、正體積、無重複/退化面。lib3mf strict零警告，材質實編存回讀保持其餘顏色與指派；SDK暫存回存小數誤差另列，不作交付。Blend材質同樣實編存回讀。乾淨重建比較3MF、色表、face-map和五PNG bytes；Blend僅主張語義一致。
+QA核對精確座標與面序、有向水密、連通、頂點鏈、正體積、無重複/退化面。lib3mf strict零警告，材質實編存回讀保持其餘顏色與指派；SDK暫存回存小數誤差另列，不作交付。Blend材質同樣實編存回讀。前版乾淨重建保留原始位元組與紀錄；現行十張大圖另以 RGBA 像素及尺寸驗證。Blend僅主張語義一致。
 
 ## 原模型與列印限制
 原README、歷史來源及QA保留，本次不重跑製造檢查、不把歷史篩查當全面壁厚保證。3MF是單網格表面色，不是各色封閉體、切片專案、噴頭映射或G-code。FFF GUI、多材料路徑、支撐可移除性及實體列印未測，不保證可印或免支撐。無室內/結構/測繪用途；照片日期未知，非2026完整現況。
 
-[逐檔雜湊](SHA256SUMS) · [權利說明](LICENSE-NOTICE.md)
+[現行校驗](CONTINUATION-SHA256SUMS) · [前版雜湊表](https://github.com/hplin50643/taiwan-buildings-3d/blob/e6108977eef28148d59e8c2b8e2a8934494167a5/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E8%8F%AF%E9%86%AB%E4%BA%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hwai-activity-h/appearance/SHA256SUMS) · [權利說明](LICENSE-NOTICE.md)

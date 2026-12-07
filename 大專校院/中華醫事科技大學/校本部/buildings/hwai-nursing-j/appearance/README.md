@@ -1,8 +1,13 @@
 # 中華醫事科技大學 J棟護理大樓｜限域配色
 
-| 正面斜視 | 背面斜視 | 正立面 |
-|---|---|---|
-| ![](previews/front.png) | ![](previews/rear.png) | ![](previews/elevation.png) |
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![正面斜視](display/front-640.webp)](previews/front.webp)<br>正面斜視 | [![背面斜視（限域配色）](display/rear-640.webp)](previews/rear.webp)<br>背面斜視（限域配色） | [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |
+| [![左側](display/side-640.webp)](previews/side.webp)<br>左側 | [![右側](display/right-640.webp)](previews/right.webp)<br>右側 | [![背立面](display/back-elevation-640.webp)](previews/back-elevation.webp)<br>背立面 |
+| [![高位前視](display/roof-front-640.webp)](previews/roof-front.webp)<br>高位前視 | [![高位後視](display/roof-rear-640.webp)](previews/roof-rear.webp)<br>高位後視 | [![頂視](display/top-640.webp)](previews/top.webp)<br>頂視 |
+| [![底視](display/underside-640.webp)](previews/underside.webp)<br>底視 |  |  |
+
+可點縮圖開啟無失真大圖。十張大圖與現行模型重繪的 RGBA 像素及尺寸一致。[渲染核驗](display/render-replay.json) · [場景核驗](display/scene-replay.json) · [WebP 校驗及原圖歷史位置](display/preview-proof.json)。
 
 ## 本次 J 棟低翼原坡帽後坡延色
 
@@ -14,9 +19,9 @@
 
 原工程驗證、目估、簡化與未實體試印限制全部保留。本次 strict3MF／精確幾何等價 PASS 並非實體製造、支撐或全域壁厚保證。root STL、OBJ、scene、原幾何生成器及單色預覽不動；新彩色版在 appearance。歷史 QA、source 原程式、rebuild-source.zip、SHA256SUMS、SOURCES 等保持原 bytes，仍記錄舊版而非新版統計。原 palette scope 如記錄 40 色面也保留，現版範圍以本段及 qa-continuous-lowhiprear 為準。
 
-新版包含 mesh-data.npz、face-materials.json、hwai-nursing-j-appearance.3mf、scene.blend 與十張 previews。保留五原相機，另加右側、背立面、高位前／後視、底視，十張均完整框入所有原頂點。Blender 材料及單點改存重開、原存檔重渲染、strict3MF 材料改存往返均已測試；磚帶 .88／玻璃 .4／其他 .78 原粗糙度保留。新 QA 在 qa-continuous-lowhiprear，新增獨審只涵蓋它明定的範圍，不以域審替代最終圖片驗證。當前 hashes 在 CONTINUATION-SHA256SUMS。
+新版包含 mesh-data.npz、face-materials.json、hwai-nursing-j-appearance.3mf、scene.blend 與十張無失真 WebP 大圖與對應縮圖。保留五原相機，另加右側、背立面、高位前／後視、底視，十張均完整框入所有原頂點。Blender 材料及單點改存重開、原存檔重渲染、strict3MF 材料改存往返均已測試；磚帶 .88／玻璃 .4／其他 .78 原粗糙度保留。新 QA 在 qa-continuous-lowhiprear，新增獨審只涵蓋它明定的範圍，不以域審替代最終圖片驗證。當前 hashes 在 CONTINUATION-SHA256SUMS。
 
-重建 python appearance/source/build_continuous_lowhiprear.py；交換檢查 verify_continuous_exchange.py；Blender 執行 render_continuous_lowhiprear.py 及 verify_continuous_scene.py。新 rebuild-continuous-source.zip 可隔離精確重建 NPZ、逐面材料、3MF、原色盤並重跑嚴格交換檢查。這是本地交付準備，不宣稱已上傳。
+重建 python appearance/source/build_continuous_lowhiprear.py；交換檢查 verify_continuous_exchange.py；Blender 執行 render_continuous_lowhiprear.py 及 verify_continuous_scene.py。新 rebuild-continuous-source.zip 可隔離精確重建 NPZ、逐面材料、3MF、原色盤並重跑嚴格交換檢查。
 
 本輪全部原物件屬性與完整材質定義皆保留，僅 8 個指定面的材質指派延伸；原 palette scope 保留歷史文字，現行範圍以本節為準。舊校驗表與 QA 保留歷史 bytes，根 PUBLIC-MODEL-SHA256SUMS 與 appearance/CONTINUATION-SHA256SUMS 為現行校驗。
 
@@ -32,35 +37,29 @@
 - 其餘4478面維持中性：混材主牆、柱、山牆、橫窗組、背面、庭院、右後翼、不可見屋坡、底面及底板。中性不是實景顏色還原。
 - 全三頂點在原斜平面/後壁與指定界限內才選取，不切三角面、不用重心跨界染色；未擴大到主塔屋帽或其他豎槽。原幾何簡化與目估比例保留。
 
-## 五個真實網格視角
-相機名稱不是地理方位。影像由交付3MF相同座標與逐面材質建立，非AI效果圖。
-
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 左側<br>![](previews/side.png) | 頂視<br>![](previews/top.png) |  |
-
-## 重建與驗證
-原model.stl置於appearance上層。Python依賴見source/requirements.txt；Blender 4.3.2。
+## 現行重建與驗證
+依賴見 source/requirements.txt，Blender 4.3.2。請維持模型資料夾結構，從儲存庫複製此套件至暫存後重建；中間 PNG 不加入儲存庫。
 
 ```
-python appearance/source/build_appearance.py
-python appearance/source/verify_exchange.py
-blender -b -t 2 --python-exit-code 1 -P appearance/source/render_appearance.py
-blender -b -t 2 --python-exit-code 1 -P appearance/source/verify_scene.py
+python appearance/source/build_continuous_lowhiprear.py
+python appearance/source/verify_continuous_exchange.py
+blender -b -t 2 --python-exit-code 1 -P appearance/source/render_continuous_lowhiprear.py
 ```
+
+重繪完成後，以發布版的 appearance/verify_display.py --replay <暫存的 appearance 目錄>（需 Pillow）比對十個視角的解碼 RGBA 與尺寸。在發布套件的完整暫存副本，可執行 `blender -b -t 2 --python-exit-code 1 -P appearance/source/verify_continuous_scene.py`，以重開場景的前視 RGBA 校驗無失真 WebP。
+
+[前版重建流程與說明](https://github.com/hplin50643/taiwan-buildings-3d/blob/e6108977eef28148d59e8c2b8e2a8934494167a5/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E8%8F%AF%E9%86%AB%E4%BA%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hwai-nursing-j/appearance/README.md)
 
 原STL SHA256：6a529f825d294ee1066af11a9202e2f55214a43a5c91959407cbfc0f9c24b290
 
-交換QA核對精確座標與面序、有向水密、連通、頂點鏈、正體積、無重複/退化面。lib3mf strict零警告，實際材質編輯回存重讀保持其餘顏色與指派；SDK回存小數誤差另列，該暫存檔不交付。Blend同樣執行材質實編存回讀。乾淨重建比較3MF、色表、face-map及五PNG bytes；Blend僅主張語義一致，不主張binary一致。
+交換QA核對精確座標與面序、有向水密、連通、頂點鏈、正體積、無重複/退化面。lib3mf strict零警告，實際材質編輯回存重讀保持其餘顏色與指派；SDK回存小數誤差另列，該暫存檔不交付。Blend同樣執行材質實編存回讀。前版乾淨重建保留原始位元組與紀錄；現行十張大圖另以 RGBA 像素及尺寸驗證。Blend僅主張語義一致，不主張binary一致。
 
 ## 列印與原模型限制
 原歷史QA與原README保持不變，本次未重跑製造檢查。原0.2mm截面600層有效、0.8mm XY薄篩120層僅為歷史幾何篩查，並非全面壁厚保證。原簷口、陽臺、柱廊上方可能需支撐；綠玻璃薄槽與橫檔仍是原簡化幾何。
 
 3MF是單網格表面色，不是各色封閉體、切片專案、噴頭映射或G-code。FFF GUI、多材料路徑、支撐可移除性及實體列印未測，不保證可印或免支撐。無室內/結構/測繪用途；照片日期未知，非2026完整現況。
 
-[逐檔雜湊](SHA256SUMS) · [權利說明](LICENSE-NOTICE.md)
-
+[現行校驗](CONTINUATION-SHA256SUMS) · [前版雜湊表](https://github.com/hplin50643/taiwan-buildings-3d/blob/e6108977eef28148d59e8c2b8e2a8934494167a5/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E8%8F%AF%E9%86%AB%E4%BA%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hwai-nursing-j/appearance/SHA256SUMS) · [權利說明](LICENSE-NOTICE.md)
 
 ## 2026-11-13 有限外觀修正｜模型交付版
 

@@ -1,0 +1,328 @@
+{
+  "renderer": "Blender Cycles 4.3.2",
+  "archive_commit": "e6108977eef28148d59e8c2b8e2a8934494167a5",
+  "model_sha256": {
+    "hwai-nursing-j-appearance.3mf": "c05e7015e76e534ebc884ac46dc40db0eba9214e8bf8608dc8cf64d10d7d3699",
+    "scene.blend": "abc0f0372aad735c90519ac950977d5863424026d80840b40e554155936edb7d",
+    "face-materials.json": "c7c507187be658f4206faac7477530c70e28a3a929efd025610da8bd5ae155e4",
+    "mesh-data.npz": "60c5676f45cef757802da2d95a998c5a5a4846c8ba55b1241937694bf96e07ed",
+    "palette.json": "596d4f312f85b6b224b7bebb7b39cc22cb7fd9eb4043b6137fe3ce4babc27c8f",
+    "../model.stl": "6a529f825d294ee1066af11a9202e2f55214a43a5c91959407cbfc0f9c24b290",
+    "display/render-replay.json": "69faa197653f01a5d814fe2b512dad3ec16131d298b0177b43589711baab0070",
+    "display/scene-replay.json": "14707085c3ff041f3739706c7bc29b4256f71fbaf127307b9a37f5b847badcea",
+    "source/verify_continuous_scene.py": "466813457071add4a9417fcf404d93c53cee091ec0a29f2f7c7a2c65b3c341b4",
+    "source/render_continuous_lowhiprear.py": "a3e339e1366d816424e2741dcc5715d1ddb68083055d95e55b653b3c70edb934"
+  },
+  "views": {
+    "back-elevation": {
+      "source_path": "previews/back-elevation.png",
+      "source_bytes": 1616814,
+      "source_sha256": "54e534bb71a759534d344196ef5eacd28fb7602a4f6b0e83603c352c35c18690",
+      "source_rgba_sha256": "851b0dad7bf5f77407f54770ac2ca9880fdf29eefb2db4ca1c58588e921fa8bb",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/e6108977eef28148d59e8c2b8e2a8934494167a5/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E8%8F%AF%E9%86%AB%E4%BA%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hwai-nursing-j/appearance/previews/back-elevation.png",
+      "files": {
+        "previews/back-elevation.webp": {
+          "bytes": 484488,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "aa5c9e80d8287fc8863abd7f12d63efc979fdb14f6f64f0d9a2fc6fd453ed7ff",
+          "lossless": true
+        },
+        "display/back-elevation-640.webp": {
+          "bytes": 3990,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "0e249abda5b2ba0c0e046259fe6968822c2ff632c108ed33406c8318d717519e",
+          "lossless": false
+        }
+      }
+    },
+    "elevation": {
+      "source_path": "previews/elevation.png",
+      "source_bytes": 1856341,
+      "source_sha256": "cbbc28e3483a57102e8856032250c31c15f50c691d7fdf0736164fd726db7a4e",
+      "source_rgba_sha256": "90ba341403b18209261f7971a80887aa61d7645f9a13e7096dff819e07464c18",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/e6108977eef28148d59e8c2b8e2a8934494167a5/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E8%8F%AF%E9%86%AB%E4%BA%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hwai-nursing-j/appearance/previews/elevation.png",
+      "files": {
+        "previews/elevation.webp": {
+          "bytes": 727688,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "2b498c353aebd3577d8c3ba4415cfc890663bbe7fafad9d948760d01927db4cd",
+          "lossless": true
+        },
+        "display/elevation-640.webp": {
+          "bytes": 17326,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "dfc01a4b6751fabcf6aab3df243b929293a10695592cf93cf1d13f5f0d9eefd2",
+          "lossless": false
+        }
+      }
+    },
+    "front": {
+      "source_path": "previews/front.png",
+      "source_bytes": 1880947,
+      "source_sha256": "8dd078f3faa42d578bfb74d8a399eea0f67124095be257d6166e4e927828c7fe",
+      "source_rgba_sha256": "981a85b63c16b7a034cc65694e4c9566ed34fb64b4c01bfd6d0592c5ab4edbbe",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/e6108977eef28148d59e8c2b8e2a8934494167a5/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E8%8F%AF%E9%86%AB%E4%BA%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hwai-nursing-j/appearance/previews/front.png",
+      "files": {
+        "previews/front.webp": {
+          "bytes": 714600,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "f496f5341b0b88d81374b627a2e1e0bf24af0c47da055645822aac3d23fb8383",
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "bytes": 22170,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "60d60bc42eeb309f066fe9f7b9b079c5b49fc63578c3a5d49aac5ac85c6ca166",
+          "lossless": false
+        }
+      }
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_bytes": 1663567,
+      "source_sha256": "f9c03b1eab9f9e1fc92c4be72a3331b9e5db9cb5645c93d29bf456194f34185c",
+      "source_rgba_sha256": "003bcbb143e1c2204851247a9704cf7eccc01669bd1ad7e787d3d2a3f178537e",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/e6108977eef28148d59e8c2b8e2a8934494167a5/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E8%8F%AF%E9%86%AB%E4%BA%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hwai-nursing-j/appearance/previews/rear.png",
+      "files": {
+        "previews/rear.webp": {
+          "bytes": 525694,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "9a5edc3e9aa55aafd8a1b292a0d684b806ff2be34196f7725e87532cf895e4bc",
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "bytes": 7316,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "53e4555c09f8bde2f13ddb39102c4dc9ce9e5aab31e63b1d294cbed66416665c",
+          "lossless": false
+        }
+      }
+    },
+    "right": {
+      "source_path": "previews/right.png",
+      "source_bytes": 1578978,
+      "source_sha256": "daf65dcc193d2c5256285af5fe3419d9cdddde1ae6d740b7d784237507561775",
+      "source_rgba_sha256": "8c14030d285369ba02ac7bb9a3daf9847c988e6d74b25b327d6d2623c6b4ac93",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/e6108977eef28148d59e8c2b8e2a8934494167a5/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E8%8F%AF%E9%86%AB%E4%BA%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hwai-nursing-j/appearance/previews/right.png",
+      "files": {
+        "previews/right.webp": {
+          "bytes": 364002,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "37cfa8aec77d11966ff9594df94cee3026a999f5f1253e043d44b122d1b41a36",
+          "lossless": true
+        },
+        "display/right-640.webp": {
+          "bytes": 4270,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "734b5de871e3986b22809a1ccb68a3d493a05e023d77633dd6a253529a0d000a",
+          "lossless": false
+        }
+      }
+    },
+    "roof-front": {
+      "source_path": "previews/roof-front.png",
+      "source_bytes": 1832507,
+      "source_sha256": "83a01bb2a5b5f7a3774304b9e9a22549fab3dc19c0b23c3792db8d4ec7bda438",
+      "source_rgba_sha256": "e61251991628ee4d42cee8c55e2231f36e4bf666567ca94371ab24eec8219907",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/e6108977eef28148d59e8c2b8e2a8934494167a5/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E8%8F%AF%E9%86%AB%E4%BA%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hwai-nursing-j/appearance/previews/roof-front.png",
+      "files": {
+        "previews/roof-front.webp": {
+          "bytes": 656306,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "13252a254924d9b482c03eab48b7d63103c99a155ca0882fc9a369ee7b11af9c",
+          "lossless": true
+        },
+        "display/roof-front-640.webp": {
+          "bytes": 19752,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "d297c0b3993d07e035dc1682d06db798b36f1205029a28d791c4708e47e6e1e4",
+          "lossless": false
+        }
+      }
+    },
+    "roof-rear": {
+      "source_path": "previews/roof-rear.png",
+      "source_bytes": 1728779,
+      "source_sha256": "a4fe8b72020bf8b25c1e6f6b4c391c8d98dc15963f3d0f2685c186623fa6653b",
+      "source_rgba_sha256": "a96acb55f05c763db5b7b86ea801c8ae6b7663cb840dfa88e4d03d4261293fc0",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/e6108977eef28148d59e8c2b8e2a8934494167a5/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E8%8F%AF%E9%86%AB%E4%BA%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hwai-nursing-j/appearance/previews/roof-rear.png",
+      "files": {
+        "previews/roof-rear.webp": {
+          "bytes": 546980,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "9c640672c9957dfb26e07998cb931609fb5b7ed68b379ca8329c304f726d2cc8",
+          "lossless": true
+        },
+        "display/roof-rear-640.webp": {
+          "bytes": 10356,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "556533ae8b0e333600b75910c4c689ad7c4e2a32623f0dee808454f837eafdf9",
+          "lossless": false
+        }
+      }
+    },
+    "side": {
+      "source_path": "previews/side.png",
+      "source_bytes": 1770719,
+      "source_sha256": "0939e6d7a4ebaa29be58b0ab005b159a8a099b1bf9e399d19f81118374ce3e85",
+      "source_rgba_sha256": "b0564c639068ca2dfc1d48e6b09ca30d9c0cb9c411b41614b11351ea78d3a870",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/e6108977eef28148d59e8c2b8e2a8934494167a5/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E8%8F%AF%E9%86%AB%E4%BA%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hwai-nursing-j/appearance/previews/side.png",
+      "files": {
+        "previews/side.webp": {
+          "bytes": 521696,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "80ff86437a64f63857f2d0aa6eac4db0d4aca26373802479010dbab38ec8a655",
+          "lossless": true
+        },
+        "display/side-640.webp": {
+          "bytes": 8728,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "eb25204e9e7bc8d77faf05b2323a1cb11afcf7511d4de0e1f13af20e33c90061",
+          "lossless": false
+        }
+      }
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_bytes": 1755118,
+      "source_sha256": "7bce5bc1f9cef9ee4b057cd92a24adbe68e55843136285cb858c0acd6e330852",
+      "source_rgba_sha256": "4996c9c99c21da6f92ccc2a106f749beb7e2b958dbee2db93c3622e5459f0fb0",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/e6108977eef28148d59e8c2b8e2a8934494167a5/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E8%8F%AF%E9%86%AB%E4%BA%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hwai-nursing-j/appearance/previews/top.png",
+      "files": {
+        "previews/top.webp": {
+          "bytes": 596468,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "10bbceafe683625b0b7b626353af4592d7851ed52a10571ed935b033134393a6",
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "bytes": 8518,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "2a4c81ba75a2a3b673792bcc5371d181974f7bd0ea229810ca3aeda60933e491",
+          "lossless": false
+        }
+      }
+    },
+    "underside": {
+      "source_path": "previews/underside.png",
+      "source_bytes": 1742025,
+      "source_sha256": "62f7e8125f8f23d951a3750e9b1ef990b454c3008c1fdf2802e27ebd261e06d8",
+      "source_rgba_sha256": "65379235620937c7aa42e03585a9b5fdfbfe529f2d7e923d3a6b17433bf77127",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/e6108977eef28148d59e8c2b8e2a8934494167a5/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E8%8F%AF%E9%86%AB%E4%BA%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hwai-nursing-j/appearance/previews/underside.png",
+      "files": {
+        "previews/underside.webp": {
+          "bytes": 577666,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "86b6978fafa5723ffdf077b7f32a81c30dea54e688e0e624ad2890623a33462d",
+          "lossless": true
+        },
+        "display/underside-640.webp": {
+          "bytes": 15202,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "9ae0314165aaadb731927ad9b7ef693fa0571fee38d5d0441e7eb55598654d27",
+          "lossless": false
+        }
+      }
+    }
+  }
+}
