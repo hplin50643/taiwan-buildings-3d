@@ -11,4 +11,8 @@
 
 [彩色 3MF](../appearance/nhrilib-appearance.3mf) · [可編輯 Blender](../appearance/scene.blend) · [STL](../model.stl) · [OBJ](../model.obj) · [渲染來源](render-proof.json) · [展示校驗表](SHA256SUMS)
 
-[原模型範圍與重建](../README.md) · [原外觀配色與來源界線](../appearance/README.md)。原 PNG、場景、重建資料和技術校驗表均保留。
+[原模型範圍與重建](../README.md) · [原外觀配色與來源界線](../appearance/README.md)。場景與重建資料保留，原彩色 PNG 可在固定提交查閱，技術校驗已改用現行 WebP。
+
+## 校驗與重繪
+
+執行 `python3 verify_display.py`（需 Pillow），核對展示 WebP、模型與發布檔雜湊。需驗證重繪時，先在獨立目錄執行原 Blender 程式，再執行 `python3 verify_display.py --replay <重繪的 appearance 目錄>`；比較四張暫存 PNG 的原始雜湊及解碼 RGBA。不提交暫存 PNG。[固定版本的原圖與渲染證據](render-proof.json)。

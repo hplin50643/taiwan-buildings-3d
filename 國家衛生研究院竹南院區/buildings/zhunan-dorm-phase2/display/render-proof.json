@@ -65,6 +65,16 @@
         "byte_count": 15116,
         "path": "front-current-640.webp",
         "same_prior_inline_bytes": false
+      },
+      "historical_png": {
+        "path_after_scratch_render": "previews/front.png",
+        "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/94d5b0b5086834ab0537c5ccb9324878c3254970/%E5%9C%8B%E5%AE%B6%E8%A1%9B%E7%94%9F%E7%A0%94%E7%A9%B6%E9%99%A2%E7%AB%B9%E5%8D%97%E9%99%A2%E5%8D%80/buildings/zhunan-dorm-phase2/appearance/previews/front.png",
+        "bytes": 1679755,
+        "sha256": "58ce77cbc8418f14031007d359dd2e64c4f256e21d8cc8a162df7f467db8327d",
+        "size": [
+          1200,
+          1200
+        ]
       }
     },
     "rear": {
@@ -111,6 +121,16 @@
         "byte_count": 5278,
         "path": "rear-current-640.webp",
         "same_prior_inline_bytes": false
+      },
+      "historical_png": {
+        "path_after_scratch_render": "previews/rear.png",
+        "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/94d5b0b5086834ab0537c5ccb9324878c3254970/%E5%9C%8B%E5%AE%B6%E8%A1%9B%E7%94%9F%E7%A0%94%E7%A9%B6%E9%99%A2%E7%AB%B9%E5%8D%97%E9%99%A2%E5%8D%80/buildings/zhunan-dorm-phase2/appearance/previews/rear.png",
+        "bytes": 1562918,
+        "sha256": "207ba30a821665b7f7ffe89bc9bacfecbfce4ab5d1ec9609fca94dfa08ff7c3c",
+        "size": [
+          1200,
+          1200
+        ]
       }
     },
     "elevation": {
@@ -157,6 +177,16 @@
         "byte_count": 16104,
         "path": "elevation-current-640.webp",
         "same_prior_inline_bytes": false
+      },
+      "historical_png": {
+        "path_after_scratch_render": "previews/elevation.png",
+        "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/94d5b0b5086834ab0537c5ccb9324878c3254970/%E5%9C%8B%E5%AE%B6%E8%A1%9B%E7%94%9F%E7%A0%94%E7%A9%B6%E9%99%A2%E7%AB%B9%E5%8D%97%E9%99%A2%E5%8D%80/buildings/zhunan-dorm-phase2/appearance/previews/elevation.png",
+        "bytes": 1678141,
+        "sha256": "75591254df1bc2d939e015b11b443c3a4dfeef2d42ceb498a92b326bd1d5da4a",
+        "size": [
+          1200,
+          1200
+        ]
       }
     },
     "top": {
@@ -203,6 +233,16 @@
         "byte_count": 4226,
         "path": "top-current-640.webp",
         "same_prior_inline_bytes": false
+      },
+      "historical_png": {
+        "path_after_scratch_render": "previews/top.png",
+        "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/94d5b0b5086834ab0537c5ccb9324878c3254970/%E5%9C%8B%E5%AE%B6%E8%A1%9B%E7%94%9F%E7%A0%94%E7%A9%B6%E9%99%A2%E7%AB%B9%E5%8D%97%E9%99%A2%E5%8D%80/buildings/zhunan-dorm-phase2/appearance/previews/top.png",
+        "bytes": 1587775,
+        "sha256": "be0a481bd6c8a5e18ff574259a83504dd947fc1d48ba385e280d1ed3aaa1bba0",
+        "size": [
+          1200,
+          1200
+        ]
       }
     },
     "institution_catalog_thumbnail": {
@@ -215,22 +255,17 @@
       "path": "front-current-640.webp"
     }
   },
-  "display_scope": {
-    "no_deletions": true,
-    "frozen_original_package_readmes_keep_pngs": true,
-    "original_capture_paths": {
-      "front": "../appearance/previews/front.png",
-      "rear": "../appearance/previews/rear.png",
-      "elevation": "../appearance/previews/elevation.png",
-      "top": "../appearance/previews/top.png"
+  "publication": {
+    "model_paths": {
+      "native_blend_sha256": "../appearance/scene.blend",
+      "exchange_3mf_sha256": "../appearance/nhridorm2-appearance.3mf",
+      "retained_original_stl_sha256": "../model.stl",
+      "retained_original_obj_sha256": "../model.obj"
     },
-    "same_camera_pixel_exact": true,
-    "native_latest_model": [
-      "../appearance/scene.blend",
-      "../appearance/nhridorm2-appearance.3mf",
-      "../model.stl",
-      "../model.obj"
-    ],
-    "scope": "already published exterior only; no geometry or material changes"
+    "historical_render_proof": "https://github.com/hplin50643/taiwan-buildings-3d/blob/94d5b0b5086834ab0537c5ccb9324878c3254970/%E5%9C%8B%E5%AE%B6%E8%A1%9B%E7%94%9F%E7%A0%94%E7%A9%B6%E9%99%A2%E7%AB%B9%E5%8D%97%E9%99%A2%E5%8D%80/buildings/zhunan-dorm-phase2/display/render-proof.json",
+    "historical_render_manifest": "https://github.com/hplin50643/taiwan-buildings-3d/blob/94d5b0b5086834ab0537c5ccb9324878c3254970/%E5%9C%8B%E5%AE%B6%E8%A1%9B%E7%94%9F%E7%A0%94%E7%A9%B6%E9%99%A2%E7%AB%B9%E5%8D%97%E9%99%A2%E5%8D%80/buildings/zhunan-dorm-phase2/appearance/qa/render-manifest.json",
+    "historical_appearance_checksums": "https://github.com/hplin50643/taiwan-buildings-3d/blob/94d5b0b5086834ab0537c5ccb9324878c3254970/%E5%9C%8B%E5%AE%B6%E8%A1%9B%E7%94%9F%E7%A0%94%E7%A9%B6%E9%99%A2%E7%AB%B9%E5%8D%97%E9%99%A2%E5%8D%80/buildings/zhunan-dorm-phase2/appearance/SHA256SUMS",
+    "display_pngs_retired_from_main": 4,
+    "root_historical_monochrome_and_all_model_geometry_and_material_preserved": true
   }
 }

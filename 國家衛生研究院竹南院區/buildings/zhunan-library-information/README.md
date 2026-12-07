@@ -5,7 +5,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面與來源支持區域<br>![正面](appearance/previews/front.png) | 來源支持的後側窗格<br>![背面](appearance/previews/rear.png) |  |
+| [![正面](display/front-current-640.webp)](display/front-current.webp)<br>正面與來源支持區域 | [![背面](display/rear-current-640.webp)](display/rear-current.webp)<br>來源支持的後側窗格 |  |
 
 ## 5 材質外觀版（2026-10-21）
 

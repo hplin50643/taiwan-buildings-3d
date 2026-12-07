@@ -11,4 +11,8 @@
 
 [模型和原工程說明](../README.md) · [現行 Blender](../appearance/scene.blend) · [現行 3MF](../appearance/nhridorm2-appearance.3mf) · [STL](../model.stl) · [OBJ](../model.obj)
 
-既有公開外觀模型，不是實測復刻。幾何與材色均未變更；照片未能辨識的側、背與屋面依舊為中性色。未重建室內，未實際試印。原 README、PNG、模型及兩份工程校驗表均保留；本頁另附[展示校驗](DISPLAY-SHA256SUMS)及[渲染證明](render-proof.json)。
+既有公開外觀模型，不是實測復刻。幾何與材色均未變更；照片未能辨識的側、背與屋面依舊為中性色。未重建室內，未實際試印。工程模型與歷史重建紀錄保持不變；現行說明改用同一組 WebP，本頁另附[展示校驗](DISPLAY-SHA256SUMS)及[渲染證明](render-proof.json)。
+
+## 校驗與重繪
+
+執行 `python3 verify_display.py`（需 Pillow），核對展示 WebP、模型與發布檔雜湊。需驗證重繪時，先在獨立目錄執行原 Blender 程式，再執行 `python3 verify_display.py --replay <重繪的 appearance 目錄>`；比較四張暫存 PNG 的原始雜湊及解碼 RGBA。不提交暫存 PNG。[固定版本的原圖與渲染證據](render-proof.json)。
