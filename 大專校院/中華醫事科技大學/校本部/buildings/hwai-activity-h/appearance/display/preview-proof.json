@@ -1,0 +1,328 @@
+{
+  "renderer": "Blender Cycles 4.3.2",
+  "archive_commit": "e6108977eef28148d59e8c2b8e2a8934494167a5",
+  "model_sha256": {
+    "hwai-activity-h-appearance.3mf": "cfa30297ffb16e06c2cc845b6813452082ac01651486c67b4b1c3406c88cb4aa",
+    "scene.blend": "976ec4eba494bf5065c97895200a286991e72f32897d68a6fcf86f7ea979c69b",
+    "face-materials.json": "86e9157594a77d7328f27a07e918e53bd15128fb497e95ffb2b20340e840d53e",
+    "mesh-data.npz": "d71a6091507e479519d377f8f7a0de8aea619948f0f48d7da202bde7a59e7bf8",
+    "palette.json": "3e5674e2612ab939bf524d5afd8ac6d7e2c635d509619bb02ffd165c50213e4a",
+    "../model.stl": "6e1960bf13afe0f05ead516f8994e5fc83d220cd010d304b524a4a9231d020ee",
+    "display/render-replay.json": "2ae91f71e54be35e139b8c10b96470fcea428536e4146ca6a95b4b4923dd5b20",
+    "display/scene-replay.json": "4f86356725ef9c0c83f9ed57b1e3559b8d5211878056a819d79b4c092161c7a3",
+    "source/verify_continuous_scene.py": "cfe30698aad61cb448f3810b28964d68b1c26f6d6421672f30bcf3d07e3fd49d",
+    "source/render_continuous_cap.py": "d21a41578b87e0c2e41ee597bf8eb7cde7a14239e195b37cf3202b0c952fc112"
+  },
+  "views": {
+    "back-elevation": {
+      "source_path": "previews/back-elevation.png",
+      "source_bytes": 1529185,
+      "source_sha256": "6025ffc4d4ccd454f7c5d63574b9867ee21c23d01d9650b9af9d1ac9725426fa",
+      "source_rgba_sha256": "ec205b51095c9de1451696ed1a03ce7ff0e93f30bb4a2f3ea0621373d81995f6",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/e6108977eef28148d59e8c2b8e2a8934494167a5/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E8%8F%AF%E9%86%AB%E4%BA%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hwai-activity-h/appearance/previews/back-elevation.png",
+      "files": {
+        "previews/back-elevation.webp": {
+          "bytes": 258454,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "1bfb04b8731284b0144c8a45a26ca39a8bf6c86604f8659ad1533509132199fb",
+          "lossless": true
+        },
+        "display/back-elevation-640.webp": {
+          "bytes": 2972,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "eeede12bc5fd206a92fef693e06f82620c0de137725aee090edae40a883f03bc",
+          "lossless": false
+        }
+      }
+    },
+    "cap-front": {
+      "source_path": "previews/cap-front.png",
+      "source_bytes": 1679184,
+      "source_sha256": "060c2a34311cd95e7fbd6ad59720f06e10e9e2707612240f8803d04ef0f8c31c",
+      "source_rgba_sha256": "0a9b11df2a633d7b410856d84725514c63bdfa846c57053f6be83eac14430710",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/e6108977eef28148d59e8c2b8e2a8934494167a5/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E8%8F%AF%E9%86%AB%E4%BA%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hwai-activity-h/appearance/previews/cap-front.png",
+      "files": {
+        "previews/cap-front.webp": {
+          "bytes": 502014,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "3442bcfb451b01e68479316add239f5e261b7c010aa5da64e3f24b736cbea78b",
+          "lossless": true
+        },
+        "display/cap-front-640.webp": {
+          "bytes": 12810,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "90e3707da6051234340093d2eb1f42ff346133257ef85e1aae174655d00fcff3",
+          "lossless": false
+        }
+      }
+    },
+    "cap-rear": {
+      "source_path": "previews/cap-rear.png",
+      "source_bytes": 1559798,
+      "source_sha256": "ffbfdcb25b9eb277fc6b0485147e3c83351861efc73db5ab809ac3ec6a7f4c66",
+      "source_rgba_sha256": "4d4a407b2ec8bf653ddd4861504119b8349b8fa70de9bb88047c552f38005034",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/e6108977eef28148d59e8c2b8e2a8934494167a5/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E8%8F%AF%E9%86%AB%E4%BA%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hwai-activity-h/appearance/previews/cap-rear.png",
+      "files": {
+        "previews/cap-rear.webp": {
+          "bytes": 336412,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "47f248bba0507acb5aea1004bcce09990c027034eb44be124cca99ed067d8464",
+          "lossless": true
+        },
+        "display/cap-rear-640.webp": {
+          "bytes": 3878,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "883b0757cfb1a28aed10357820678f3f1d39ac55dd84bff9051796f7086b2e06",
+          "lossless": false
+        }
+      }
+    },
+    "elevation": {
+      "source_path": "previews/elevation.png",
+      "source_bytes": 1640623,
+      "source_sha256": "dd5ec23d439ed11d0dd03d8c61511e544e233363b32608a044f30d1518ebf5d7",
+      "source_rgba_sha256": "206b502683e125c5329beed2183067d5dc5b06ffbf09dfed0f72a80fd838ce60",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/e6108977eef28148d59e8c2b8e2a8934494167a5/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E8%8F%AF%E9%86%AB%E4%BA%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hwai-activity-h/appearance/previews/elevation.png",
+      "files": {
+        "previews/elevation.webp": {
+          "bytes": 405878,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "60d649e71f2a971426d552bc174d75ca606aca886bf079d34336eeaba77ea7a1",
+          "lossless": true
+        },
+        "display/elevation-640.webp": {
+          "bytes": 12504,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "8a42b08b8f1e9b92b63cb5d229417eff3ecfa60666bf6e26a3d2b49975acdf3a",
+          "lossless": false
+        }
+      }
+    },
+    "front": {
+      "source_path": "previews/front.png",
+      "source_bytes": 1673494,
+      "source_sha256": "2ea354f0ce5bd4fbb3d5f02bae9088cf5e756a36087a8419eefecdbff86d235a",
+      "source_rgba_sha256": "12b82d097171d3cdc1c8ab9d1254eb8c88cbe37ea2c81ec081cd65e20a70e87d",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/e6108977eef28148d59e8c2b8e2a8934494167a5/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E8%8F%AF%E9%86%AB%E4%BA%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hwai-activity-h/appearance/previews/front.png",
+      "files": {
+        "previews/front.webp": {
+          "bytes": 430716,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "34e0416d6f5410322ffbd506a1d574b2dfa1534af6dadbe9e4acec36fe8ac8ae",
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "bytes": 13426,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "76af76ceb23544541003d6a23da1b530219c2d8520a9d7afb0520245e6bb501c",
+          "lossless": false
+        }
+      }
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_bytes": 1574238,
+      "source_sha256": "4c7bd6e1b54d07c52a2a79f1c4c08954d5ce06f1f42b416d34fbf9484e483e63",
+      "source_rgba_sha256": "183d03532518c56ebabdc6ec9f17a13c3465e45bed6f00fcacaae9b8941cbf1b",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/e6108977eef28148d59e8c2b8e2a8934494167a5/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E8%8F%AF%E9%86%AB%E4%BA%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hwai-activity-h/appearance/previews/rear.png",
+      "files": {
+        "previews/rear.webp": {
+          "bytes": 313276,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "526fdd15b4f5620130512e718e4580aef23e1f33df57b19aff879a3da4f7d423",
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "bytes": 6152,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "171d278d1c2c8fdb5e2a5c2a97f9c6bf8d2e6ec5bf02f9ee3e317fc3ee7213e0",
+          "lossless": false
+        }
+      }
+    },
+    "right": {
+      "source_path": "previews/right.png",
+      "source_bytes": 1539130,
+      "source_sha256": "e8cce0c9ab8bb0c15b7cffa5b544d114737185c2be91714d402ed4fc5c747499",
+      "source_rgba_sha256": "6d0636dd96cc348ae2a86c39ca660d043fb93d46da6c024515044938c49d8250",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/e6108977eef28148d59e8c2b8e2a8934494167a5/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E8%8F%AF%E9%86%AB%E4%BA%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hwai-activity-h/appearance/previews/right.png",
+      "files": {
+        "previews/right.webp": {
+          "bytes": 267126,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "5b5b109b4fe83707d0920872fc0d34a0cf172b2c323d9ef226b4bd1d06b44bba",
+          "lossless": true
+        },
+        "display/right-640.webp": {
+          "bytes": 3934,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "c1098d1b81a320e0616f8f916bac6635b6d37bb81401f46e840a07c004889f6d",
+          "lossless": false
+        }
+      }
+    },
+    "side": {
+      "source_path": "previews/side.png",
+      "source_bytes": 1563609,
+      "source_sha256": "9a0f32fd8c10d4f11151922edd680cd4dbf806023ad23f904ccab06e3ecbf18a",
+      "source_rgba_sha256": "e293ba71260e97d718a0312bb41514a2689f916f0349b6718fb0f9fc4f60bdbd",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/e6108977eef28148d59e8c2b8e2a8934494167a5/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E8%8F%AF%E9%86%AB%E4%BA%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hwai-activity-h/appearance/previews/side.png",
+      "files": {
+        "previews/side.webp": {
+          "bytes": 293298,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "72f383a6ccc6c26743a64ab6e1c3c356dfa1eb07ee8c9267ef01b4076a975ec0",
+          "lossless": true
+        },
+        "display/side-640.webp": {
+          "bytes": 4128,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "de678767340eff0381bb10f4690346be42c9f45610aede5651faf2a6b609c7f5",
+          "lossless": false
+        }
+      }
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_bytes": 1574985,
+      "source_sha256": "650506193f3ef26a4b37b2fb6f55b6c17e16d9ff684e796e326433437265a309",
+      "source_rgba_sha256": "106a9222d0e2371b76970d7b69266708d4d43bba96d5611946674a65ad1f734e",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/e6108977eef28148d59e8c2b8e2a8934494167a5/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E8%8F%AF%E9%86%AB%E4%BA%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hwai-activity-h/appearance/previews/top.png",
+      "files": {
+        "previews/top.webp": {
+          "bytes": 387008,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "c3c7f6c3fb669dfb8a9e0a5973453b941b75383bf1bd8334d0ec9a914b3a8c18",
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "bytes": 4360,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "24132505cab86d043129447ce9bb1d29e3cf71451d06eea3153e0ddf45b5c6b4",
+          "lossless": false
+        }
+      }
+    },
+    "underside": {
+      "source_path": "previews/underside.png",
+      "source_bytes": 1615485,
+      "source_sha256": "85e5e58cf8015c545aee7e1433f2ceca85400fa5cf105ec12b493282586407a7",
+      "source_rgba_sha256": "a65db51878f140092966eae54a22e68e3e2a55fe0e069c04d853d9cfe09e6ac7",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/e6108977eef28148d59e8c2b8e2a8934494167a5/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E8%8F%AF%E9%86%AB%E4%BA%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hwai-activity-h/appearance/previews/underside.png",
+      "files": {
+        "previews/underside.webp": {
+          "bytes": 359250,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "35b65bd86f6a8176a57e3ceb68eeeefb7ef6f1469dbe1642cbe7a7c8dddc6416",
+          "lossless": true
+        },
+        "display/underside-640.webp": {
+          "bytes": 9906,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "c4213161249dcb2da6e4500f68aff1167ef6345f9f8fb365328704d7784a3cd3",
+          "lossless": false
+        }
+      }
+    }
+  }
+}

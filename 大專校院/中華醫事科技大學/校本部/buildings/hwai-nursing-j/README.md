@@ -2,10 +2,11 @@
 
 ## 模型預覽
 
-
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面限域配色<br>![低翼瓦帽及單綠玻璃豎帶](appearance/previews/front.png) | 低翼後坡限域推論，其餘後側中性<br>![低翼後坡以外後側保持中性](appearance/previews/rear.png) |  |
+| [![低翼瓦帽及單綠玻璃豎帶](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面限域配色 | [![低翼後坡以外後側保持中性](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>低翼後坡限域推論，其餘後側中性 |  |
+
+可點縮圖開啟無失真大圖，另見[十個現行視角](appearance/README.md)。
 
 ## 本次 J 棟低翼原坡帽後坡延色
 
@@ -17,9 +18,9 @@
 
 原工程驗證、目估、簡化與未實體試印限制全部保留。本次 strict3MF／精確幾何等價 PASS 並非實體製造、支撐或全域壁厚保證。root STL、OBJ、scene、原幾何生成器及單色預覽不動；新彩色版在 appearance。歷史 QA、source 原程式、rebuild-source.zip、SHA256SUMS、SOURCES 等保持原 bytes，仍記錄舊版而非新版統計。原 palette scope 如記錄 40 色面也保留，現版範圍以本段及 appearance/qa-continuous-lowhiprear 為準。
 
-新版包含 mesh-data.npz、face-materials.json、hwai-nursing-j-appearance.3mf、scene.blend 與十張 previews。保留五原相機，另加右側、背立面、高位前／後視、底視，十張均完整框入所有原頂點。Blender 材料及單點改存重開、原存檔重渲染、strict3MF 材料改存往返均已測試；磚帶 .88／玻璃 .4／其他 .78 原粗糙度保留。新 QA 在 appearance/qa-continuous-lowhiprear，新增獨審只涵蓋它明定的範圍，不以域審替代最終圖片驗證。當前 hashes 在 CONTINUATION-SHA256SUMS。
+新版包含 mesh-data.npz、face-materials.json、hwai-nursing-j-appearance.3mf、scene.blend 與十張無失真 WebP 大圖與對應縮圖。保留五原相機，另加右側、背立面、高位前／後視、底視，十張均完整框入所有原頂點。Blender 材料及單點改存重開、原存檔重渲染、strict3MF 材料改存往返均已測試；磚帶 .88／玻璃 .4／其他 .78 原粗糙度保留。新 QA 在 appearance/qa-continuous-lowhiprear，新增獨審只涵蓋它明定的範圍，不以域審替代最終圖片驗證。當前 hashes 在 CONTINUATION-SHA256SUMS。
 
-重建 python appearance/source/build_continuous_lowhiprear.py；交換檢查 verify_continuous_exchange.py；Blender 執行 render_continuous_lowhiprear.py 及 verify_continuous_scene.py。新 rebuild-continuous-source.zip 可隔離精確重建 NPZ、逐面材料、3MF、原色盤並重跑嚴格交換檢查。這是本地交付準備，不宣稱已上傳。
+重建 python appearance/source/build_continuous_lowhiprear.py；交換檢查 verify_continuous_exchange.py；Blender 執行 render_continuous_lowhiprear.py 及 verify_continuous_scene.py。新 rebuild-continuous-source.zip 可隔離精確重建 NPZ、逐面材料、3MF、原色盤並重跑嚴格交換檢查。
 
 本輪全部原物件屬性與完整材質定義皆保留，僅 8 個指定面的材質指派延伸；原 palette scope 保留歷史文字，現行範圍以本節為準。舊校驗表與 QA 保留歷史 bytes，根 PUBLIC-MODEL-SHA256SUMS 與 appearance/CONTINUATION-SHA256SUMS 為現行校驗。
 
@@ -27,14 +28,11 @@
 
 ## 左前低翼瓦帽與單豎窗限域配色（2026-10-22）
 
-[配色五視角、來源與限制](appearance/README.md) · [表面色3MF](appearance/hwai-nursing-j-appearance.3mf) · [可編輯Blender](appearance/scene.blend)
-
+[現行十視角、來源與限制](appearance/README.md) · [表面色3MF](appearance/hwai-nursing-j-appearance.3mf) · [可編輯Blender](appearance/scene.blend)
 
 僅左前低翼前/左瓦坡16個完整面與單綠玻璃豎槽後壁22面配色；混材牆、山牆、其他窗槽、庭院、後側與未確認坡面維持中性，不是整棟精準彩色。原STL bytes、4516三角面、幾何及歷史QA不變，不增套數。3MF為單網格表面色，非分色封閉體、切片或G-code；原薄處與支撐限制保留，未實體試印。照片日期未知，不代表完整2026現況；第三方照片不分發。
 
-
 公開外觀近似模型。別名／去重：科技教學大樓；體育一館為地下樓層用途，不另計棟。
-
 
 ## 觀察與近似
 十層主塔、分段高低翼、兩層入口柱廊、側面深凹水平帶、綠玻璃樓梯豎帶、折線／弧線混合山牆及低翼坡簷。
@@ -45,7 +43,6 @@
 
 ## V2：新增已識別深庭證據
 [可讀「科技教學大樓」的入口照](https://www.flickr.com/photos/techexpo/9355047531/)與[2004-11-17入口全景](https://www.flickr.com/photos/techexpo/9357821208/)確認為J棟舊名；[跨層橋廊照片](https://www.flickr.com/photos/techexpo/9355047873/)顯示開頂深庭。本版保留向西敞開的院落、六層橋廊及入口柱棚，修正V1未見該面時的實心包絡。庭院深度、橋距為近似；歷史照片不代表逐處2026現況。
-
 
 ## 尺寸與檔案
 - 含底板 150.0 × 107.0 × 120.0 mm，最長150mm；每棟獨立目估比例，無測繪尺寸。

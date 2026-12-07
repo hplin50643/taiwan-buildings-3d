@@ -2,10 +2,11 @@
 
 ## 模型預覽
 
-
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面限域配色<br>![兩樓梯塔前框藍綠限域配色](appearance/previews/front.png) | 塔帽限域延色，其餘後側中性<br>![塔帽以外後側保持中性](appearance/previews/rear.png) |  |
+| [![兩樓梯塔前框藍綠限域配色](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面限域配色 | [![塔帽以外後側保持中性](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>塔帽限域延色，其餘後側中性 |  |
+
+可點縮圖開啟無失真大圖，另見[十個現行視角](appearance/README.md)。
 
 ## 本次兩塔帽垂直側返延色
 
@@ -17,9 +18,9 @@
 
 原模型工程、簡化與未實體試印限制保留；本次 strict3MF／幾何等價 PASS 不是實體製造、支撐或全域壁厚保證。原 root STL、OBJ、scene、幾何生成器與單色預覽不動；新彩色版本在 appearance。歷史 appearance/qa、source 原程式、rebuild-source.zip、SHA256SUMS、SOURCES 等全部保留 bytes，仍記錄原 128 色面版本，不作新版統計。原 palette 中舊 scope 亦保留以護原始材料欄位，現版範圍以本段及 appearance/qa-continuous-cap 為準。
 
-新檔為 mesh-data.npz、face-materials.json、hwai-activity-h-appearance.3mf、scene.blend 及十張 previews；新 QA 在 appearance/qa-continuous-cap，當前 hashes 在 CONTINUATION-SHA256SUMS。保留五原相機並增加右側、背立面、兩個較高視角及底視，十圖都完整框入建築，不是假造參考照或貼圖。Blender 一建築網格、可獨立材料與頂點編輯再存取，原材料名稱、RGBA／shader色與粗糙度保留。
+新檔為 mesh-data.npz、face-materials.json、hwai-activity-h-appearance.3mf、scene.blend 及十張無失真 WebP 大圖與對應縮圖；新 QA 在 appearance/qa-continuous-cap，當前 hashes 在 CONTINUATION-SHA256SUMS。保留五原相機並增加右側、背立面、兩個較高視角及底視，十圖都完整框入建築，不是假造參考照或貼圖。Blender 一建築網格、可獨立材料與頂點編輯再存取，原材料名稱、RGBA／shader色與粗糙度保留。
 
-重建 python appearance/source/build_continuous_cap.py，交換檢查 verify_continuous_exchange.py，Blender 執行 render_continuous_cap.py 及 verify_continuous_scene.py。新 rebuild-continuous-source.zip 可隔離精確重建 NPZ、逐面材料、3MF 與原色盤，且重跑嚴格交換檢查。只本地準備，不宣稱已上傳。
+重建 python appearance/source/build_continuous_cap.py，交換檢查 verify_continuous_exchange.py，Blender 執行 render_continuous_cap.py 及 verify_continuous_scene.py。新 rebuild-continuous-source.zip 可隔離精確重建 NPZ、逐面材料、3MF 與原色盤，且重跑嚴格交換檢查。
 
 本輪全部原物件屬性與完整材質定義皆保留，僅 12 個指定面的材質指派延伸；原 palette scope 保留歷史文字，現行範圍以本節為準。舊校驗表與 QA 保留歷史 bytes，根 PUBLIC-MODEL-SHA256SUMS 與 appearance/CONTINUATION-SHA256SUMS 為現行校驗。
 
@@ -27,14 +28,11 @@
 
 ## 兩樓梯塔前框限域配色（2026-10-22）
 
-[配色五視角、來源與限制](appearance/README.md) · [表面色3MF](appearance/hwai-activity-h-appearance.3mf) · [可編輯Blender](appearance/scene.blend)
-
+[現行十視角、來源與限制](appearance/README.md) · [表面色3MF](appearance/hwai-activity-h-appearance.3mf) · [可編輯Blender](appearance/scene.blend)
 
 僅兩塔實心前框124個完整面及小頂蓋前垂直面4面藍綠配色；玻璃、橫檔、側頰、雙色水平帶、主牆、屋面、後側與底板維持中性，不是整棟精準彩色。原STL bytes、3308三角面、幾何及歷史QA不變，不增套數。3MF為單網格表面色，非分色封閉體、切片或G-code；原薄處與支撐限制保留，未實體試印。照片日期未知，不代表完整2026現況；第三方照片不分發。
 
-
 公開外觀近似模型。別名／去重：第一宿舍（同棟用途）。
-
 
 ## 觀察與近似
 五層橫向長條、五排開窗、兩條凸出樓梯玻璃带、高低屋頂端牆、中央凹入口。
