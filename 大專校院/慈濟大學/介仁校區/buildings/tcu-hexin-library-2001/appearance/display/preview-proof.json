@@ -1,0 +1,172 @@
+{
+  "renderer": "Blender Cycles 4.3.2",
+  "archive_commit": "173b2e9b555667c3fe2bd293e1752f2319130482",
+  "model_sha256": {
+    "tcu-hexin-library-2001-appearance.3mf": "eaa145de5f0803571c9801f7a5663a7c657b33bd85ba5620d2bb111939154ada",
+    "scene.blend": "2ab1b064fee8065c6cf5f8ce9f24a9cfba60860041812423c0650000c59cf3d4",
+    "face-materials.json": "896175e3aa0b829f1b74f46ce4b84fa424d94ce9a7fcb9f6236763a1cc9a8813",
+    "palette.json": "b679e19203f0a17e132459754ab75e3a301079b7a346ba1bff5d2af4a6bfed26",
+    "../model.stl": "4180ce1d72981cd5165509d6faf61a663d221d6d91abf1288bad1c1cf93c5615",
+    "source/render_continuous_walls.py": "415b13ede05b5cd3e63ebd4e60231f8d61d8425e58ddf96c0b2b1e8aa15f5cd7",
+    "source/verify_continuous_scene.py": "aaabc83e5d4ea4ae2d70f5f2ff8f99a868d123d7f699dbaea1140a2d44126e8e",
+    "display/render-replay.json": "a4bad4243f7b36f6cc7d964fb31a2044f9ba54728ce0637c7573f70d100fad18",
+    "display/scene-replay.json": "30da9f1afcf2d0c2acfafa908f0460aaa8026b3816ca0974fccbda4ba7718db8"
+  },
+  "views": {
+    "left": {
+      "source_path": "previews/left.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "9a83c1657f4398d02798a9a933e3953a70383b582c20077f4da96f87e6e0dd8f",
+      "source_bytes": 1527866,
+      "source_rgba_sha256": "d16f017361de324fe710dd024a751d973942d4a477a702f2af0327caf5dc7ecd",
+      "files": {
+        "previews/left.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "b9adef548f756c625df38cb926303e2e8d1a15c08a3ecee8f4048e279f0025d4",
+          "bytes": 260124,
+          "lossless": true
+        },
+        "display/left-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "e10b3a1244614b7c33d496b8d10bdc39f31d034574769d4247107f2111065e4d",
+          "bytes": 7804,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/173b2e9b555667c3fe2bd293e1752f2319130482/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%85%88%E6%BF%9F%E5%A4%A7%E5%AD%B8/%E4%BB%8B%E4%BB%81%E6%A0%A1%E5%8D%80/buildings/tcu-hexin-library-2001/appearance/previews/left.png"
+    },
+    "front": {
+      "source_path": "previews/front.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "29aee84f914b060dd54f7b0046660cb1b871d6abd2087592a78352260f3e77a0",
+      "source_bytes": 1545896,
+      "source_rgba_sha256": "013d2065e59931a5c212e698f7d463d88628a73ff0e82bb1bf81b61f4f56e14b",
+      "files": {
+        "previews/front.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "32cef0e3dbc78a65f09ad09a1ce2c2ef58759717c9c4d4d3c756b3745d073f2a",
+          "bytes": 241764,
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "cf2063da13b793fcf9cfda5b17ce130feee4f1c4a7e681a14d4706b729d13e6a",
+          "bytes": 9368,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/173b2e9b555667c3fe2bd293e1752f2319130482/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%85%88%E6%BF%9F%E5%A4%A7%E5%AD%B8/%E4%BB%8B%E4%BB%81%E6%A0%A1%E5%8D%80/buildings/tcu-hexin-library-2001/appearance/previews/front.png"
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "2efdd78c75d4976c906a9172308c11e5c3010d71efbbbe50ae5056981b512c2a",
+      "source_bytes": 1596665,
+      "source_rgba_sha256": "790b653cac457385c01f18e5317c1e6d9d17a1817a79659f42210ab715d502b5",
+      "files": {
+        "previews/top.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "8c575042b98071093e89c5d57c395caaa834480cc1e1610b0bed52a885744f29",
+          "bytes": 392872,
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "ef0f2ecdf8c148483a0baa27d2e1203ee986bc349047dc464097669f70a3c535",
+          "bytes": 4078,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/173b2e9b555667c3fe2bd293e1752f2319130482/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%85%88%E6%BF%9F%E5%A4%A7%E5%AD%B8/%E4%BB%8B%E4%BB%81%E6%A0%A1%E5%8D%80/buildings/tcu-hexin-library-2001/appearance/previews/top.png"
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "6200cc6b66decfbc9f9c4d04a4c5bf7bf21f2f9735bf4d54c1b636af9fb706c7",
+      "source_bytes": 1550618,
+      "source_rgba_sha256": "1e657f881bdc799bae2c3b07d2c44abf343269ba5d54b89e20b65675a5df7259",
+      "files": {
+        "previews/rear.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "c096699b10444764f095f9080dc187538b3b7062dcb08740d9fdb1d3d1cf375d",
+          "bytes": 264306,
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "a54e4d87cc7a70c08f2450653ff88eaecff5194b022571573c325b777d22bea2",
+          "bytes": 8728,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/173b2e9b555667c3fe2bd293e1752f2319130482/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%85%88%E6%BF%9F%E5%A4%A7%E5%AD%B8/%E4%BB%8B%E4%BB%81%E6%A0%A1%E5%8D%80/buildings/tcu-hexin-library-2001/appearance/previews/rear.png"
+    },
+    "right": {
+      "source_path": "previews/right.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "d88327a5c9077f6946127ef3d0418fdbdf9dae00bec131690cb06abbf6fe6b2d",
+      "source_bytes": 1532295,
+      "source_rgba_sha256": "a635bfee18009d56796a0939809dd104dd0eee1051ccb8c8ec97c6097948ed64",
+      "files": {
+        "previews/right.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "70459a9655b17c8935f0f827a263ea5df4d1af13c082d5a324bb5a249712cb2c",
+          "bytes": 247814,
+          "lossless": true
+        },
+        "display/right-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "7d550e27d00c5e813bd9ed3cd07e0af3c247aa4c7d6d8ff2f326feb61115d9d8",
+          "bytes": 5994,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/173b2e9b555667c3fe2bd293e1752f2319130482/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%85%88%E6%BF%9F%E5%A4%A7%E5%AD%B8/%E4%BB%8B%E4%BB%81%E6%A0%A1%E5%8D%80/buildings/tcu-hexin-library-2001/appearance/previews/right.png"
+    }
+  }
+}

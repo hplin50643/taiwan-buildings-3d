@@ -2,11 +2,12 @@
 
 ## 模型預覽
 
-
-| 新版模型預覽 | 新版模型預覽 | 新版模型預覽 |
+| 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![北正面](appearance/previews/front.png) | ![左側](appearance/previews/left.png) | ![右側](appearance/previews/right.png) |
-| ![南背面](appearance/previews/rear.png) | ![俯視](appearance/previews/top.png) |  |
+| [![北正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>北正面 | [![左側](appearance/display/left-640.webp)](appearance/previews/left.webp)<br>左側 | [![右側](appearance/display/right-640.webp)](appearance/previews/right.webp)<br>右側 |
+| [![南背面](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>南背面 | [![俯視](appearance/display/top-640.webp)](appearance/previews/top.webp)<br>俯視 |  |
+
+可點縮圖開啟無失真大圖。[現行重繪與像素校驗](appearance/display/preview-proof.json)。
 
 ## 本次南側窄窗帶原背面玻璃代理補色
 
@@ -26,9 +27,7 @@
 
 本件是來源限定的外觀近似，包含主館、連接部與西南圖書館／行政翼，不代表整校完成。2001-06-03建物完工；2007-09為分館開館。慈濟大學2024合校後以同一校計數，不另列原慈濟科技大學。
 
-
 [STL](model.stl) · [Blend](scene.blend) · [原創Python](build_model.py) · 頂圖（歷史檔案留存，不作本頁預覽） · 東面（歷史檔案留存，不作本頁預覽） · 西面（歷史檔案留存，不作本頁預覽） · [來源](sources.json) · [尺度依據](dimensional-evidence.json) · [QA](qa-summary.json) · [原網格與重現](validation.json)
-
 
 ## 形體與限制
 

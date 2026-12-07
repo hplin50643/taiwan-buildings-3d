@@ -2,8 +2,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 北正面<br>![北正面](previews/front.png) | 左側<br>![左側](previews/left.png) | 右側<br>![右側](previews/right.png) |
-| 南背面<br>![南背面](previews/rear.png) | 俯視<br>![俯視](previews/top.png) |  |
+| [![北正面](display/front-640.webp)](previews/front.webp)<br>北正面 | [![左側](display/left-640.webp)](previews/left.webp)<br>左側 | [![右側](display/right-640.webp)](previews/right.webp)<br>右側 |
+| [![南背面](display/rear-640.webp)](previews/rear.webp)<br>南背面 | [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 |  |
+
+可點縮圖開啟無失真大圖。[現行重繪與像素校驗](display/preview-proof.json)。
 
 ## 本次南側窄窗帶原背面玻璃代理補色
 
@@ -25,9 +27,8 @@
 
 - [3MF](tcu-hexin-library-2001-appearance.3mf)：原8724三角／4348頂點，原面有向與原座標exact；4材質槽中原槽1未用。
 - [Blender](scene.blend)：附加實際原Blend材質datablock，精確保留原三槽與其linear RGBA／use_nodes；僅新增不透明玻璃代理。3MF規格displaycolor為8-bit sRGB，因此原linear色作最近8-bit轉換，並非實景新判色；未改原84底座與8412中性面指派。
-- [北正面](previews/front.png)・[左側](previews/left.png)・[右側](previews/right.png)・[南背面](previews/rear.png)・[俯視](previews/top.png)
+- [北正面](previews/front.webp)・[左側](previews/left.webp)・[右側](previews/right.webp)・[南背面](previews/rear.webp)・[俯視](previews/top.webp)
 - [可重建來源ZIP](rebuild-source.zip)：解壓後依序執行appearance/source/build_appearance.py、verify_exchange.py，再用Blender --background --python執行render_appearance.py、verify_scene.py。numpy、lib3mf2.5.0、Blender4.3.2；保留同層model.stl與original-scene.blend。
-
 
 ## 明確範圍與有限收益
 全三頂點有限平面／弦域及實叉積世界外法向驗證81域，local容差3e-5；逆原scale150/96、Y鏡射、z+2。禁止centroid代替、不切三角、不增幾何、不染黑牆。北x5..26是已見連續玻璃材質的保守內縮，非精確攝影測繪、facet對像素配準或真實材料縫。最後兩北facet、東短端、北最低不透明帶4.4..6.2、D/E翼、南中窄窗、框、屋頂、底座等均不新染。292面探索案與第四facet64面不適用。色／中性界線表達證據界限而不是建材接縫。北格網及南長窗辨識有所改善，不能誇大為全樓外觀還原。代理RGB未量測，不重建透明或反射。
@@ -40,3 +41,5 @@
 交付幾何exact；隔離SDK編輯另存副本會有float32微量化，QA列實測誤差，不宣稱該副本位元不變。Blend及3MF皆實改頂點與材質、保存／重開；5全物件圖及解壓源實建驗證另見qa。技術完成不等於第三方權利清除。
 
 來源與權利見[SOURCES.md](SOURCES.md)、[LICENSE-NOTICE.md](LICENSE-NOTICE.md)；不嵌來源照片或貼圖。
+
+請在暫存副本從模型根目錄以 Blender 4.3.2 執行 `appearance/source/render_continuous_walls.py`，再用發布版的 `python appearance/verify_display.py --replay <暫存 appearance 目錄>`（需 Pillow）核對無失真 WebP 的 RGBA。現行 `appearance/source/verify_continuous_scene.py` 也以 WebP 像素驗證，不提交重繪的中間 PNG。 [遷移前說明與驗證紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/173b2e9b555667c3fe2bd293e1752f2319130482/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%85%88%E6%BF%9F%E5%A4%A7%E5%AD%B8/%E4%BB%8B%E4%BB%81%E6%A0%A1%E5%8D%80/buildings/tcu-hexin-library-2001/appearance/README.md)。
