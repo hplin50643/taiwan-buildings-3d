@@ -10,12 +10,11 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![左前斜視](previews/front.png) | ![右前斜視](previews/front-right.png) | ![正立面](previews/elevation.png) |
-| 左前斜視 | 右前斜視 | 正立面 |
-| ![背面](previews/rear.png) | ![左側](previews/left.png) | ![右側](previews/right.png) |
-| 背面：未知中性 | 左外長面 | 右外長面：未知中性 |
-| ![頂視](previews/top.png) | ![底視](previews/underside.png) | ![前欄板近景](previews/parapet-detail.png) |
-| 頂視：僅正堂前坡有材料色 | 底視 | 前欄板與正堂近景 |
+| [![左前斜視](display/front-640.webp)](previews/front.webp)<br>左前斜視 | [![右前斜視](display/front-right-640.webp)](previews/front-right.webp)<br>右前斜視 | [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |
+| [![背面](display/rear-640.webp)](previews/rear.webp)<br>背面 | [![左側](display/left-640.webp)](previews/left.webp)<br>左側 | [![右側](display/right-640.webp)](previews/right.webp)<br>右側 |
+| [![頂視](display/top-640.webp)](previews/top.webp)<br>頂視 | [![底視](display/underside-640.webp)](previews/underside.webp)<br>底視 | [![前欄板近景](display/parapet-detail-640.webp)](previews/parapet-detail.webp)<br>前欄板近景 |
+
+點縮圖可開啟無失真原尺寸 WebP。[現行模型和圖片校驗](display/preview-proof.json)。
 
 ## 檔案與可編修性
 
@@ -59,7 +58,7 @@
 python -m pip install -r source/requirements.txt
 python source/rebuild.py --stl ../model.stl --out /path/to/new-empty-output --blender blender
 python source/compare_rebuild.py . /path/to/new-empty-output --report /path/to/rebuild-comparison.json
-python source/verify_package.py .
+python source/verify_package.py .  # 只對現行發布的 appearance 目錄執行；不對暫存重繪目錄執行
 ```
 
 `rebuild.py` 只讀原公開 STL、Python、parameters.json、palette.json；依序建立 3MF、逐面表、Blend、9 張 PNG，再重開原生檔、執行真實編修副本測試、失敗關閉與 Blend 完整路徑緩衝區檢查。所有面以精確 little-endian float32 的**保朝向三頂點循環簽章**一對一比對；允許面序改變／循環排列，不允許反繞序、近似最近面匹配、切面、補面、修補、細分或移動。限定數字參數與色盤以雜湊鎖定，任何放寬需重新評估，不會靜默接受。
@@ -74,3 +73,5 @@ python source/verify_package.py .
 - [渲染參數](qa/render-manifest.json)、[完整 Blend 路徑緩衝區檢查](qa/path-buffer-audit.json)、[模型外觀自檢](qa/visual-self-check.json)。
 
 此層只增加材料屬性，不新增任何可列印保證。原本約 1.2 mm 尖塔十字、1.15 mm 端飾、1.05 mm 窗梃等薄件仍脆弱；柱跨、梁下、屋檐、氣窗與端飾可能需支撐。原薄件檢查仍有 70 層整層 opening 損失超過 1%、568 個逐原 Polygon 項目超過 1%；不能以整體幾何通過掩蓋。底座朝下；未做切片工具路徑驗證或實體試印，不保證免支撐、可印或多色列印機相容。完整限制見[原模型 README](../README.md)及 [THIN-FEATURES.md](../THIN-FEATURES.md)。
+
+在獨立工作目錄完成原重建後，從現行已發布模型包執行 `python3 verify_display.py --replay <重建後的 appearance 目錄>`（需 Pillow），用 RGBA 核對重繪 PNG 與現行無失真 WebP；不需把重繪的中間檔提交。歷史預覽與原雜湊有固定版本可查，見上方圖片校驗。

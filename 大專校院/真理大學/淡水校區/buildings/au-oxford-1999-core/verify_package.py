@@ -3,7 +3,7 @@ Run after validate_model/check_thin_features/check_layer_components/check_voids/
 check_ornaments/render_sections/test_fail_closed. Prints JSON without modifying files.
 """
 from pathlib import Path
-import re,json,hashlib
+import re,json,hashlib,subprocess,sys
 from PIL import Image
 R=Path(__file__).resolve().parent
 sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest();checks={};stl=sha(R/'model.stl')
@@ -30,6 +30,7 @@ manifest=[]
 for line in (R/'SHA256SUMS').read_text().splitlines():
  h,f=line.split('  ',1);manifest.append({'file':f,'matches':(R/f).is_file() and sha(R/f)==h})
 checks['all_manifest_files_match']=bool(manifest) and all(x['matches'] for x in manifest)
-checks['manifest_lists_every_package_file']=set(x['file'] for x in manifest)=={str(p.relative_to(R)) for p in R.rglob('*') if p.is_file() and p.name!='SHA256SUMS'}
+checks['manifest_lists_every_original_geometry_package_file']=set(x['file'] for x in manifest)=={str(p.relative_to(R)) for p in R.rglob('*') if p.is_file() and p!=R/'SHA256SUMS' and 'appearance'!=p.relative_to(R).parts[0]}
+checks['companion_appearance_package_passes']=subprocess.run([sys.executable,str(R/'appearance/source/verify_package.py'),str(R/'appearance')],capture_output=True).returncode==0
 report={'passed':all(checks.values()),'checks':checks,'stl_sha256':stl,'relative_links_checked':len(refs),'manifest_files_checked':len(manifest),'notes':['Geometric pass is not appearance approval, actual slicer toolpath validation, or physical print proof.']}
 print(json.dumps(report,indent=2));assert report['passed']

@@ -2,10 +2,11 @@
 
 ## 模型預覽
 
-
-| 有限材料左前斜視 | 有限材料正立面 | 背面維持未知中性 |
+| 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![牛津學堂有限材料示意](appearance/previews/front.png) | ![牛津學堂材料示意正立面](appearance/previews/elevation.png) | ![牛津學堂背面未知中性](appearance/previews/rear.png) |
+| [![牛津學堂有限材料示意](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>牛津學堂有限材料示意 | [![牛津學堂材料示意正立面](appearance/display/elevation-640.webp)](appearance/previews/elevation.webp)<br>牛津學堂材料示意正立面 | [![牛津學堂背面未知中性](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>牛津學堂背面未知中性 |
+
+點縮圖可開啟無失真原尺寸 WebP。[現行模型和圖片校驗](appearance/display/preview-proof.json)。
 
 ## 1999調查圖所繪主體，不含後加建
 
@@ -17,14 +18,11 @@
 
 [材料色系示意、九視角與可編修檔](appearance/README.md)：原 **14,042 個保朝向三角面精確保留**，只對 **596 面**指定磚、瓦與前欄板青綠材料家族，**13,446 面維持未知中性**。不是整棟彩色完成、1999精準原色復原或2026現況；不新增建物或幾何。未知中性不代表實物灰色材料。
 
-
 下載[可編修 Blender](appearance/au-oxford-1999-core-appearance.blend)、[逐面材質3MF](appearance/au-oxford-1999-core-appearance.3mf)；[Python重建](appearance/source/rebuild.py)使用原公開STL、數字參數、色盤與程式，不需要照片。材料家族來自較晚官方照片，拍攝日期未定，色碼只是未校正展示代理；前山牆、長翼屋坡、右長牆、背面與內院仍不推色。原STL、Blend、7張預覽及薄件／支撐警告原樣保留，未實體試印。
 
 ## 原始幾何與既有無色預覽
 
-
 俯視（歷史檔案留存，不作本頁預覽） · 正立面（歷史檔案留存，不作本頁預覽） · 背立面（歷史檔案留存，不作本頁預覽） · 左側（歷史檔案留存，不作本頁預覽） · 右側（歷史檔案留存，不作本頁預覽）
-
 
 ## 範圍與年代
 
