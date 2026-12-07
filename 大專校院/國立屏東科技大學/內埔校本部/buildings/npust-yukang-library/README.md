@@ -2,17 +2,16 @@
 
 ## 模型預覽
 
-
-| 新版模型預覽 | 新版模型預覽 | 新版模型預覽 |
+| 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![正面](appearance/previews/front.png) | ![背面](appearance/previews/rear.png) | ![左](appearance/previews/left.png) |
-| ![右](appearance/previews/right.png) | ![頂](appearance/previews/top.png) |  |
+| [![正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面 | [![背面](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面 | [![左側](appearance/display/left-640.webp)](appearance/previews/left.webp)<br>左側 |
+| [![右側](appearance/display/right-640.webp)](appearance/previews/right.webp)<br>右側 | [![頂視](appearance/display/top-640.webp)](appearance/previews/top.webp)<br>頂視 |  |
+
+可點縮圖開啟無失真大圖。[現行重繪與像素校驗](appearance/display/preview-proof.json)。
 
 國立屏東科技大學內埔校本部。以公開平面、跨年代照片及完整頂視建立的**有界外觀近似**，不是精確測繪或1991年原貌復原。審核與限定例外紀錄見 [QA](QA.md)，是否正式發布以統一發布清單為準。
 
-
 頂視（歷史檔案留存，不作本頁預覽） · 北端（歷史檔案留存，不作本頁預覽） · 南端（歷史檔案留存，不作本頁預覽）
-
 
 ## 內容及比例
 - 保留兩側四層高體、中央三排窗低帶、中央低幅曲蓋、前後柱廊、北端不均分組X斜撐與寬梯台。

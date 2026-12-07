@@ -1,0 +1,172 @@
+{
+  "renderer": "Blender Cycles 4.3.2",
+  "archive_commit": "957a3bb44c1505add5c317458b115c7a99654ba7",
+  "model_sha256": {
+    "npust-yukang-library-appearance.3mf": "df9fb11fc2d72758a918a5bd3845066e578dc45c08d89379516165d0e03978db",
+    "scene.blend": "2d402ffc0a3fe710b7251fb6a83bd6c66991db71a99bb8219d70562f6ace95ca",
+    "face-materials.json": "667af40c2bfde044f22c008b717abc06aee8dfbee15bdd7b6bc236ea9d9ce8d2",
+    "palette.json": "2ba9ff8195d6760c3531fe5ab787272e17aeb6c52dfd1528f9b9efcea1b1d913",
+    "../model.stl": "2c062e7e131e13c64ae9aa322ffe92769c2580043e9ad3f6124e6e21f11bc3f9",
+    "source/render_appearance.py": "5fcaa5fce7679e2a720a0841e73e185d78f1396e5871a5d4ea12e9c7181f15a7",
+    "source/verify_scene.py": "8d3fe8ffe4d8ab05c6fcea7f4db25f37907ddff2dd3f92dcf5689dc94b640862",
+    "display/render-replay.json": "8ded7af187592e2b4e5f57180379ae0ce4e460c08f87daf5d6e47bdb41623594",
+    "display/scene-replay.json": "a9b11c42fa44a8e1a766e7afdd321ac06bca6b8ba6e71a7ab5e9156eafe41cc7"
+  },
+  "views": {
+    "left": {
+      "source_path": "previews/left.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "677305f16ea7d7088af5af5d5752731740474efb14db87d5c421051d69274b86",
+      "source_bytes": 1587343,
+      "source_rgba_sha256": "80c926952f48d9cc3e716077057e781a4946a54ea7253a94585ba9a26fd9c16e",
+      "files": {
+        "previews/left.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "24a415e7f82b1e449ab37dc85b7552f48c9f367a675eabb536dd966f1cec7ced",
+          "bytes": 267496,
+          "lossless": true
+        },
+        "display/left-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "03ea03699935cf34375c52d6263e1cf3172a77a4a95d44e01d7ac0f3cc656018",
+          "bytes": 11844,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/957a3bb44c1505add5c317458b115c7a99654ba7/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%B1%8F%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E5%85%A7%E5%9F%94%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npust-yukang-library/appearance/previews/left.png"
+    },
+    "front": {
+      "source_path": "previews/front.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "9c60348f768d6b66da2a162884ba4539f02a578eb3aa1c9207d635deac34d03b",
+      "source_bytes": 1595514,
+      "source_rgba_sha256": "94f290853f226b35e8e4c747f3b683455731d32faa8e67a383354ad1c7ff19e2",
+      "files": {
+        "previews/front.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "f62d13af414f51656b6cf5e4264335e1b8de125c6ec5c5921beb6d53e5688b8b",
+          "bytes": 288582,
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "7ac9a797744f0906be5aaffef2fb61fed7b83d9295ae8cfb2b563d1b4303e755",
+          "bytes": 11424,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/957a3bb44c1505add5c317458b115c7a99654ba7/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%B1%8F%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E5%85%A7%E5%9F%94%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npust-yukang-library/appearance/previews/front.png"
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "846e2c95c91c73449f220ea14eebeca2420c4398706130652b39588ab0630e07",
+      "source_bytes": 1561333,
+      "source_rgba_sha256": "73e78d92b215a0ff2fdd39f2a3fb303fb0a1b482999909fdc5d6e791b7371025",
+      "files": {
+        "previews/top.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "1da67fd9846d4664283d6021a04e956626d14d22bf0b218908f8fbcea1fd133a",
+          "bytes": 317068,
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "8ae57ef3cff43fe66d66a2b9943d944620431751f7713b807717d78ebf5b9b0c",
+          "bytes": 4422,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/957a3bb44c1505add5c317458b115c7a99654ba7/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%B1%8F%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E5%85%A7%E5%9F%94%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npust-yukang-library/appearance/previews/top.png"
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "8b2f32aa5273408cda572c070f2c20940ca13ae3b1b7ca342b8df83d7a1f70ca",
+      "source_bytes": 1600237,
+      "source_rgba_sha256": "a3493a0f13f0718f679ab8b8fb73ff54fe3acf91d99f37b6096fc982e9024be9",
+      "files": {
+        "previews/rear.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "3a2936c91630e17262ef7f1219939d667db17642e6209dd464bcd45c714aa5bb",
+          "bytes": 300096,
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "8a16b1f82f9a4cb38d3a660219f006c6d4488caf5a71fb8eba5e898d117dc10e",
+          "bytes": 12920,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/957a3bb44c1505add5c317458b115c7a99654ba7/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%B1%8F%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E5%85%A7%E5%9F%94%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npust-yukang-library/appearance/previews/rear.png"
+    },
+    "right": {
+      "source_path": "previews/right.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "bba39ad6ce67c6864b9164ad57a2755b9d93984f621630eee077372e1209277c",
+      "source_bytes": 1589512,
+      "source_rgba_sha256": "cc4207a151b7c2d9f292f5c29e3c5c286633f95511e2a60b877dddb25f7466ee",
+      "files": {
+        "previews/right.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "b773daa94b172c4771d33036700b6630c9f4a482433a3f820dd1bfdd7f802ae3",
+          "bytes": 262240,
+          "lossless": true
+        },
+        "display/right-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "f63a8b25803c413fee6641877929a4e562ef9660cc324f8dcda5a79b420798ba",
+          "bytes": 10048,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/957a3bb44c1505add5c317458b115c7a99654ba7/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%B1%8F%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E5%85%A7%E5%9F%94%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npust-yukang-library/appearance/previews/right.png"
+    }
+  }
+}
