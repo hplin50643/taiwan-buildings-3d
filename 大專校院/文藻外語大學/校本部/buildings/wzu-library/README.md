@@ -2,10 +2,11 @@
 
 ## 模型預覽
 
-
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![實際STL正面](appearance/previews/front.png) | ![實際STL背面](appearance/previews/rear.png) |  |
+| [![正面，可見正面配色與中性側牆](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面，可見正面配色與中性側牆 | [![背面，僅外簷邊緣依同構件推估米白](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面，僅外簷邊緣依同構件推估米白 |  |
+
+點縮圖可開無失真原尺寸 WebP。[現行圖片校驗](appearance/display/preview-proof.json)。
 
 ## 本次屋簷左右與後緣米白延伸（推估）
 
@@ -19,12 +20,11 @@
 
 ## 前版說明與保留限制
 
-校本部／公開外觀近似模型。每棟独立縮放，最長尺寸含底板150mm；並非各館同一比例。實際尺寸：150.00 × 91.00 × 115.10 mm。
-
+校本部／公開外觀近似模型。每棟獨立縮放，最長尺寸含底板150mm；並非各館同一比例。實際尺寸：150.00 × 91.00 × 115.10 mm。
 
 ## 最新配色與下載
 
-[八材質通用 3MF](appearance/wzu-appearance.3mf) · [彩色 Blender scene](appearance/scene.blend) · [四視圖、來源及配色界線](appearance/README.md)。正面實照支持紅磚橫帶、青綠玻璃與米白柱檐；未確認側後／屋面中性，原 STL 與歷史 QA 不變，未經 FFF／實體試印。
+[八材質通用 3MF](appearance/wzu-appearance.3mf) · [彩色 Blender scene](appearance/scene.blend) · [四視圖、來源及配色界線](appearance/README.md)。正面實照支持紅磚橫帶、青綠玻璃與米白柱檐；僅屋簷外側與後緣有限範圍推估為米白，其餘未確認側後／屋面中性，原 STL 與歷史 QA 不變，未經 FFF／實體試印。
 
 ## 外觀與範圍
 八層主體、上段四道連續帶窗、中央招牌框、下段兩層柱廊及退縮陽台、屋頂大出簷、側後服務塔與十字架。
@@ -56,5 +56,4 @@ STL SHA-256：46fd8857dab8dadca6bc429ef697d4dbfe4a797c0b541347d331480a664c0a3c
 ## 歷史單色記錄
 
 原 scene.blend、render_preview.py 與三張單色圖完整保留：正面（歷史檔案留存，不作本頁預覽）、背面（歷史檔案留存，不作本頁預覽）、立面（歷史檔案留存，不作本頁預覽）。它們是原模型重建及製造檢查的歷史證據，最新配色展示與交換檔位於 appearance/。原 8 層薄篩警示仍保留，沒有被本次外觀檢查取代。
-
 

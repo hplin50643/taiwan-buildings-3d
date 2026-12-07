@@ -2,8 +2,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![正面](previews/front.png)<br>正面，可見已配色區與中性側面 | ![背面](previews/rear.png)<br>背面，未經此次照片覆核的材料維持中性 | ![頂視](previews/top.png)<br>頂視，未確認屋頂維持中性 |
-| ![正立面](previews/elevation.png)<br>正立面，四道磚／玻璃帶及柱廊 |   |   |
+| [![正面，可見正面配色與中性側牆](display/front-640.webp)](previews/front.webp)<br>正面，可見正面配色與中性側牆 | [![背面，僅外簷邊緣依同構件推估米白](display/rear-640.webp)](previews/rear.webp)<br>背面，僅外簷邊緣依同構件推估米白 | [![頂視，屋面仍維持中性](display/top-640.webp)](previews/top.webp)<br>頂視，屋面仍維持中性 |
+| [![正立面，可見帶窗與柱廊](display/elevation-640.webp)](previews/elevation.webp)<br>正立面，可見帶窗與柱廊 |  |  |
+
+點縮圖可開無失真原尺寸 WebP。[現行圖片校驗](display/preview-proof.json)。
 
 ## 本次屋簷左右與後緣米白延伸（推估）
 
@@ -18,7 +20,6 @@
 ## 前版說明與保留限制
 
 依校方正面實照，將原來全棟暖石色補為紅磚橫帶、青綠窗帶、米白柱廊與檐口、灰窗框及較深的下層玻璃／招牌背板。**3,379 頂點、6,898 三角面沿用原 STL，座標及面序完全不變；八個可編輯材質身份，不限制四色。** 文藻仍為既有 17 包，不增加校數或包數。
-
 
 ## 下載與編輯
 
@@ -49,6 +50,12 @@
 
 ## 本次交換與場景檢查
 
-[3MF 驗證](qa/exchange-validation.json)、[scene 重開驗證](qa/scene-validation.json)、[四圖紀錄](qa/render-manifest.json)。XML／lib3mf 嚴格讀入逐面對比原 STL float32 座標及面序；零警告，單一材質改色往返保留其餘色及面指派。SDK 測試寫出最大量化差約 0.00000381470 mm、零退化面；測試改色檔不交付，交付 3MF 與原 STL 完全一致。
+[3MF 驗證](qa/exchange-validation.json)、[scene 重開驗證](qa/scene-validation.json)、[前版四圖歷史紀錄](qa/render-manifest.json)。XML／lib3mf 嚴格讀入逐面對比原 STL float32 座標及面序；零警告，單一材質改色往返保留其餘色及面指派。SDK 測試寫出最大量化差約 0.00000381470 mm、零退化面；測試改色檔不交付，交付 3MF 與原 STL 完全一致。
 
 標準 Python 執行 source/build_appearance.py，由原 STL 與 palette.json 重建 3MF／逐面清單。Blender 4.3.2 執行 source/render_appearance.py 生成四圖與 scene，再執行 source/verify_scene.py；source/verify_exchange.py 使用 numpy/lib3mf 執行獨立對照、單材質編輯及位元一致的交換檔重建。這些是新增的外觀交換 QA，不取代原製造檢查。
+
+## 驗證現行發布圖與原始渲染
+
+用 `python3 verify_display.py` 檢查模型及 WebP（需 Pillow）。將模型複製到獨立工作目錄後執行完整 Blender 重繪，再從發布目錄執行 `python3 verify_display.py --replay <重繪的 appearance 目錄>`。重繪只在暫存生成 PNG，核對原 PNG 雜湊及解碼 RGBA；不把中間檔放回發布目錄。
+
+[本版原 PNG 渲染紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/8185bfc41b95ea42ccdf0b6aede370b5494cd632/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-library/appearance/qa-continuous-walls/render-manifest.json)與[原目視紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/8185bfc41b95ea42ccdf0b6aede370b5494cd632/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-library/appearance/qa-continuous-walls/visual-review.json)為歷史快照，保留當時 PNG 雜湊。
