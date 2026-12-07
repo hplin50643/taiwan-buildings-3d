@@ -1,0 +1,140 @@
+{
+  "renderer": "Blender Cycles 4.3.2",
+  "archive_commit": "140e60dfdad4512c5278e8f86814b6d81f37bc6d",
+  "model_sha256": {
+    "ntutyida-appearance.3mf": "c8bd74dd9b98629c8ba7f56d96077f854f161a05bde5a8201affdac8fe6e558f",
+    "scene.blend": "8fee4841ef8204911c2d36c10ffb262a62f3b27c9d753cdfa0fed6841949ffcb",
+    "face-materials.json": "a9be93fa673b6eed648d2d953a36f04262395754e6dd4759797a07ea09f4b443",
+    "palette.json": "dfecfa6fae0f1a8f189fa502ef07b3489c88a26253ab045778cc3df9f028e8be",
+    "../model.stl": "1c1565c68a7ec17f8ba6421fff0154e74dc830c510592781f668c674cec88b7f",
+    "source/render_appearance.py": "22e13335ef0c5addbc2f2ca38e4ec75536a734d504d81cf601ab2b442c391861",
+    "source/verify_scene.py": "4e98eb3946631b95e61496636ee32de11bd5565c848a89b702d85b30bac0f66a",
+    "display/render-replay.json": "ca067a26284741adbb633425aef1d9fe2a548dd4313cfdcb28f2200d6108aa81"
+  },
+  "views": {
+    "elevation": {
+      "source_path": "previews/elevation.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "a8caf69cbad5e9af7333b109ce82b71a730387f2b85080156e27c6483011b5c0",
+      "source_bytes": 1546297,
+      "source_rgba_sha256": "8f3ac57e7e9c28cbd99ea19a8a78df19d5b1afe7be16666d8e40fd4a2a8974b3",
+      "files": {
+        "previews/elevation.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "1ee9fcb5b159fc2f2ca858d5936e6ee1afc77374cc3ae7148aaa0600830a9cd5",
+          "bytes": 250656,
+          "lossless": true
+        },
+        "display/elevation-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "597f4b8429bec95249f0f7243c2633f012431fa2bed439569cc4348003d27868",
+          "bytes": 6846,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/140e60dfdad4512c5278e8f86814b6d81f37bc6d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80%EF%BC%88%E8%A5%BF%E6%A0%A1%E5%8D%80%EF%BC%89/buildings/ntut-yida-south-section/appearance/previews/elevation.png"
+    },
+    "front": {
+      "source_path": "previews/front.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "5699b2159682f17b3a0c44ccef11464d53b47ecb8e8940be0a8432d9d2dc381d",
+      "source_bytes": 1593513,
+      "source_rgba_sha256": "24d536727af4ade3c813fc3e4db63f88d9031b0029e897e86d6b23d24541b25e",
+      "files": {
+        "previews/front.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "c761c7a80cb6da00635ad55fe01bc7e1d7647e91b9a7f5dbc41ca54d04c1f1ea",
+          "bytes": 302702,
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "ae78325bfe8d4a549bac5b56f58a5b70202c4a5bbcab0174616efb275f3d1887",
+          "bytes": 10080,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/140e60dfdad4512c5278e8f86814b6d81f37bc6d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80%EF%BC%88%E8%A5%BF%E6%A0%A1%E5%8D%80%EF%BC%89/buildings/ntut-yida-south-section/appearance/previews/front.png"
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "284429e1ee65e6d3b80f0f0677b4987b145fa483c5527c568fb282ad0f82c104",
+      "source_bytes": 1556167,
+      "source_rgba_sha256": "2ce137e118ac369d2dd8202199f534841a933938c6bacba8730de3d6f62de35a",
+      "files": {
+        "previews/top.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "f1a627538405d1d36fc892e6607c50577d7fffb8baee994d96e534a5c76535fe",
+          "bytes": 341688,
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "179b1c08538d182a783e68e346ed320a297abcfb57f3e5c96cf4a4b9da7b5da9",
+          "bytes": 4156,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/140e60dfdad4512c5278e8f86814b6d81f37bc6d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80%EF%BC%88%E8%A5%BF%E6%A0%A1%E5%8D%80%EF%BC%89/buildings/ntut-yida-south-section/appearance/previews/top.png"
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "eb7d51e29459e4663b400ca5e37275695e6b284981d054bf49f3443cfce95be1",
+      "source_bytes": 1590229,
+      "source_rgba_sha256": "d6dffa0998033798e62525d8121e8ca029ea4656b98d09a4b229680065755d1b",
+      "files": {
+        "previews/rear.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "4eddb20b09cf60483d32c7bdf29e56b3c8e91548ec89d2dd3e71ebd09fb838eb",
+          "bytes": 296470,
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "b794f6827d417ab75ebcdda0ba225383a8be958d3121b577da038947f7220bf8",
+          "bytes": 10582,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/140e60dfdad4512c5278e8f86814b6d81f37bc6d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80%EF%BC%88%E8%A5%BF%E6%A0%A1%E5%8D%80%EF%BC%89/buildings/ntut-yida-south-section/appearance/previews/rear.png"
+    }
+  }
+}
