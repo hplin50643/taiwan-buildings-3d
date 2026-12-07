@@ -1,0 +1,173 @@
+{
+  "renderer": "Blender Cycles 4.3.2",
+  "archive_commit": "aea83c29e3d18c17ee702162b911f8ae1c581842",
+  "model_sha256": {
+    "nsysu-yatsen-hall-appearance.3mf": "b03c90f18e3722269ae79d83feb2e7f44d8bea75d9b24b0c85aa9e1e599b94bc",
+    "../model.stl": "015319547a3536b2e7eb48e5617e2a0e0eda280e3e647d974d3fde62c0129d97",
+    "scene.blend": "866c3ed66cfcf44bb7de20c5561e1f331c722dbbd881ae561206109bdc696793",
+    "face-materials.json": "48508773ffcc116227cb42caa92a3c2208076c77a6d4b93a2a734930b19a0769",
+    "palette.json": "cceeb9e5ab280afd852810d368db248f7b2051d879b968a0908d41e908857e5b",
+    "source/render_appearance.py": "d232cb596932eef00be1fab1ce3fe0c66d7d21addc342100d63acb6a894413f9",
+    "source/verify_scene.py": "37e744da60c72769828e73197e47a67b6c48e5858ecb10b592d6416f8a9f8525",
+    "source/verify_exchange.py": "a58e8eaafaf98d0e547d4dc3c6754070cbb24aa622c63a198ac73ca9cc85a93f",
+    "source/verify_material_boundaries.py": "0a6904d9ede9747f62693a5dc9b1773565cdba5522613f9380463301cd81ce71",
+    "display/render-replay.json": "088747c52d376b9a0d5cd12b6188d36afe14acfca9a87e20ee4069843286ebcc"
+  },
+  "views": {
+    "elevation": {
+      "source_path": "previews/elevation.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "40076ab8bd9bf10bcb60e8fc5a224cb601c79379979db509abbb6fcd65665822",
+      "source_bytes": 1656807,
+      "source_rgba_sha256": "1fba011852a3895b5ba8c247a3e2f5694f0eeeba6b0b750cf4db981c6e0ad52a",
+      "files": {
+        "previews/elevation.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "4dd719e58451fb40bd78379a27a9a02eda4d0289f568d12693f3af424914c3f3",
+          "bytes": 441058,
+          "lossless": true
+        },
+        "display/elevation-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "3cd0122a4c19e5365c3ecd628d9c726fddd23f2d583496691a8c94274afdb61d",
+          "bytes": 7836,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/aea83c29e3d18c17ee702162b911f8ae1c581842/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%B8/%E8%A5%BF%E5%AD%90%E7%81%A3%E6%A0%A1%E5%8D%80/buildings/nsysu-yatsen-hall/appearance/previews/elevation.png"
+    },
+    "front": {
+      "source_path": "previews/front.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "753cd6ddf5ec232cddd17f27b3246599a8325dcbebae09476181a90913a89d01",
+      "source_bytes": 1721958,
+      "source_rgba_sha256": "f7d3dce76a798126d0d0372e6e360a580af0e6e5a43bad9819f359e5bf5a0a92",
+      "files": {
+        "previews/front.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "9ef79bea21b419f8743a8161f26403367bbbe56ee96e30dfcfcfe33ed9cc4df2",
+          "bytes": 543196,
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "16395e7dd3a6705db907a0af50112a4b401191af4659ca35a879cb500f46e031",
+          "bytes": 14422,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/aea83c29e3d18c17ee702162b911f8ae1c581842/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%B8/%E8%A5%BF%E5%AD%90%E7%81%A3%E6%A0%A1%E5%8D%80/buildings/nsysu-yatsen-hall/appearance/previews/front.png"
+    },
+    "side": {
+      "source_path": "previews/side.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "b08579ab26975c69318cb898f50ace278038f146e6cb2ea374a688de419b47f3",
+      "source_bytes": 1629803,
+      "source_rgba_sha256": "ff1dc8eb31a73bf7d7bc2741772443fb666807716668d7f698155ff350e2470f",
+      "files": {
+        "previews/side.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "c523643636f5a1821d6d897f9c4df7115d6bd942942ae09deff24e9d4b6c41fb",
+          "bytes": 440960,
+          "lossless": true
+        },
+        "display/side-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "0b021fac034c021f2928f31ee2509782322423dfc49c8ae2f132b504c643943f",
+          "bytes": 5828,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/aea83c29e3d18c17ee702162b911f8ae1c581842/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%B8/%E8%A5%BF%E5%AD%90%E7%81%A3%E6%A0%A1%E5%8D%80/buildings/nsysu-yatsen-hall/appearance/previews/side.png"
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "bd2a576fa206c3781078a02057d44c85571ba447e1d85ac17205ac10143a350d",
+      "source_bytes": 1688901,
+      "source_rgba_sha256": "34821e510efbb230920a14f9282c0fbb265a34989bae64448d5dec8166238682",
+      "files": {
+        "previews/top.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "79fbfdae3021723f5267039a2609fdbb90991249d580dc33a74be4fdc211ce26",
+          "bytes": 609394,
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "7e248df39530622ec325a5fcaca4be0dcb2b90221e58df5fe1b7694441ae7136",
+          "bytes": 5324,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/aea83c29e3d18c17ee702162b911f8ae1c581842/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%B8/%E8%A5%BF%E5%AD%90%E7%81%A3%E6%A0%A1%E5%8D%80/buildings/nsysu-yatsen-hall/appearance/previews/top.png"
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "64233cfc21b38018d27f1a8ebbbf4981efd8a37b4ca4c0cae3776636794d4a0a",
+      "source_bytes": 1646866,
+      "source_rgba_sha256": "f7a4fd19316297006d1f5cbdfcc29c900f93c6bde388e2c2f5d78cdc3f30bd15",
+      "files": {
+        "previews/rear.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "9651877fb89dbeab7fe6a6699e66cfef9a7aa52e62d7b6c8824e81c22d0c8fca",
+          "bytes": 457766,
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "b88ecd9cdfebe2de442739418749fa5a5903f2f82cc6ec28276ffb993c66a3ce",
+          "bytes": 8394,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/aea83c29e3d18c17ee702162b911f8ae1c581842/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%B8/%E8%A5%BF%E5%AD%90%E7%81%A3%E6%A0%A1%E5%8D%80/buildings/nsysu-yatsen-hall/appearance/previews/rear.png"
+    }
+  }
+}
