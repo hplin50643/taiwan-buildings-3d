@@ -5,7 +5,7 @@
 
 | 局部配色左前斜視 | 局部配色正立面 | 背面仍保留中性 |
 | :---: | :---: | :---: |
-| ![信心樓局部材質左前斜視](appearance/previews/front.png) | ![信心樓局部材質正立面](appearance/previews/elevation.png) | ![信心樓背面中性](appearance/previews/rear.png) |
+| [![信心樓局部材質左前斜視](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>信心樓局部材質左前斜視 | [![信心樓局部材質正立面](appearance/display/elevation-640.webp)](appearance/previews/elevation.webp)<br>信心樓局部材質正立面 | [![信心樓背面中性](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>信心樓背面中性 |
 
 國立臺南護理專科學校，臺南校區。這是依官方公開照片、校園底圖自行建立的完整主體辨識性模型，並非測繪、施工 BIM，亦不代表 2026 年實測現況。尺寸均為影像比例估計。
 
