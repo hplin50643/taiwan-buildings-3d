@@ -1,0 +1,140 @@
+{
+  "renderer": "Blender Cycles 4.3.2",
+  "archive_commit": "acc21893a6982dea74c680deab9904ff1dffa3b8",
+  "model_sha256": {
+    "nptu-appearance.3mf": "619596279b3b21c07de74bde8cc60758e5f860796a36c8baee2a2804ef6dc5b6",
+    "scene.blend": "aa9152737cefc07998969b32d2b182568776f829087ff7be67447a5275eb6e2c",
+    "face-materials.json": "f3c4ab06320f7f802644295886850cd8eea1dd95c023ded50cf1212992f9ad69",
+    "palette.json": "993b523973940bfdaa4290dbaad3145605b6603ef738b7b0904c27cb304259c8",
+    "../model.stl": "69696f3dc9233460a8d0410508628204b63c0e8b548848c4c161b7cd153a5cd3",
+    "display/render-replay.json": "cd39e011329198e517c89338e3fecc1ed079d0cbcd6b17530d700483694e6ba2",
+    "display/scene-replay.json": "c98eb524a6fb195423c10f688d3f6c0b20c2b4693ea37fb316d2572200f4ff71",
+    "source/render_appearance.py": "c270262849100b2f7242ac11ff825f93276913ca65a55d2dcdb3cc7a8f44e304"
+  },
+  "views": {
+    "elevation": {
+      "source_path": "previews/elevation.png",
+      "source_bytes": 1610153,
+      "source_sha256": "8284a39c020c77ee3ea3cabefb0dd21bb162d9b27d00f07b2b2093b5c6a5dce7",
+      "source_rgba_sha256": "1dd3db86e90d42ee728d2c4fa1933a8c07a05affdb3353525170f94f06ff9952",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/acc21893a6982dea74c680deab9904ff1dffa3b8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%B1%8F%E6%9D%B1%E5%A4%A7%E5%AD%B8/%E5%B1%8F%E5%B8%AB%E6%A0%A1%E5%8D%80/buildings/nptu-music-hall-rotunda-segment/appearance/previews/elevation.png",
+      "files": {
+        "previews/elevation.webp": {
+          "bytes": 358484,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "410da0902e4182ff3b6b39652667ff4fe7453aafb235ad9e4683abf92e0fc660",
+          "lossless": true
+        },
+        "display/elevation-640.webp": {
+          "bytes": 6902,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "2f618b8190fad7fa1d725b50eb6519171b726941de9656a2410abc5c07e12afb",
+          "lossless": false
+        }
+      }
+    },
+    "front": {
+      "source_path": "previews/front.png",
+      "source_bytes": 1617495,
+      "source_sha256": "fe8fdaeec52bb01b6ab2855395df8221915dfad0c4c007bb27eb241fd2834cba",
+      "source_rgba_sha256": "6dd60237f20e9c9a2dd2f2ac365400defd988f235b9e76c4bbd428380b51dd51",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/acc21893a6982dea74c680deab9904ff1dffa3b8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%B1%8F%E6%9D%B1%E5%A4%A7%E5%AD%B8/%E5%B1%8F%E5%B8%AB%E6%A0%A1%E5%8D%80/buildings/nptu-music-hall-rotunda-segment/appearance/previews/front.png",
+      "files": {
+        "previews/front.webp": {
+          "bytes": 389260,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "5f797bd32bd717c331bdf445f3e2e6073e2177895772fee80505d88064770302",
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "bytes": 8878,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "798755c3e97b40580016be3b1b3ca8c8fa7ad8c231f5e872998401abc5c9da08",
+          "lossless": false
+        }
+      }
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_bytes": 1571639,
+      "source_sha256": "99930be93a4e860d697b4dda302e87b8b83f7fa6a494f5aaf4f6842b2990c1b6",
+      "source_rgba_sha256": "483ed628ba20c5d4cd1deca14559de13ea22be8b96ab815754ab13380d722c34",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/acc21893a6982dea74c680deab9904ff1dffa3b8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%B1%8F%E6%9D%B1%E5%A4%A7%E5%AD%B8/%E5%B1%8F%E5%B8%AB%E6%A0%A1%E5%8D%80/buildings/nptu-music-hall-rotunda-segment/appearance/previews/rear.png",
+      "files": {
+        "previews/rear.webp": {
+          "bytes": 337728,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "c4cbacb37b24d18b8923e770a94b1f638174c91cd39e0a13cebbe6461ad9aea7",
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "bytes": 6158,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "85be2b68b7e5b23a4ac4760e8c1707ae6218cf032c15bce913829ae1a276e5b6",
+          "lossless": false
+        }
+      }
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_bytes": 1644418,
+      "source_sha256": "63d8413fe207ad4cc34170cb3c42f8b826c5f46c7c591ddc875b4ced33d31fc6",
+      "source_rgba_sha256": "bf2fe06990357065f8c575fd27e119f1c8ed17d20b897904c6bdb35615f72cd9",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/acc21893a6982dea74c680deab9904ff1dffa3b8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%B1%8F%E6%9D%B1%E5%A4%A7%E5%AD%B8/%E5%B1%8F%E5%B8%AB%E6%A0%A1%E5%8D%80/buildings/nptu-music-hall-rotunda-segment/appearance/previews/top.png",
+      "files": {
+        "previews/top.webp": {
+          "bytes": 537208,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "bb68059b64f574759c39ff2eff2bb4c9cb60983b672fd9618f4d4ae7f8d29f19",
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "bytes": 4372,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "a7b1052488eb3190398ae94f40fbbfcd54a353ac2e9bb159a855cb8f256844c9",
+          "lossless": false
+        }
+      }
+    }
+  }
+}

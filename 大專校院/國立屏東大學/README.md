@@ -12,8 +12,8 @@
 
 | 建築模型 | 建築模型 | 建築模型 |
 | :---: | :---: | :---: |
-| [<img src="屏商校區/buildings/nptu-library-tower-segment/appearance/previews/front.png" alt="圖資大樓主塔段" width="220">](屏商校區/buildings/nptu-library-tower-segment/README.md)<br>**[圖資大樓主塔段](屏商校區/buildings/nptu-library-tower-segment/README.md)**<br>屏商校區 | [<img src="屏商校區/buildings/nptu-student-center-entrance-segment/appearance/previews/front.png" alt="學生活動中心入口段" width="220">](屏商校區/buildings/nptu-student-center-entrance-segment/README.md)<br>**[學生活動中心入口段](屏商校區/buildings/nptu-student-center-entrance-segment/README.md)**<br>屏商校區 | [<img src="屏師校區/buildings/nptu-music-hall-rotunda-segment/appearance/previews/front.png" alt="音樂館圓廳段" width="220">](屏師校區/buildings/nptu-music-hall-rotunda-segment/README.md)<br>**[音樂館圓廳段](屏師校區/buildings/nptu-music-hall-rotunda-segment/README.md)**<br>屏師校區 |
-| [<img src="民生校區/buildings/nptu-wuyu-courtyard-complex/appearance/previews/front.png" alt="五育樓主體與中庭" width="220">](民生校區/buildings/nptu-wuyu-courtyard-complex/README.md)<br>**[五育樓主體與中庭](民生校區/buildings/nptu-wuyu-courtyard-complex/README.md)**<br>民生校區 | [<img src="民生校區/buildings/nptu-learning-assistance-dog-classroom/appearance/previews/front.png" alt="學習輔助犬訓練教室主屋" width="220">](民生校區/buildings/nptu-learning-assistance-dog-classroom/README.md)<br>**[學習輔助犬訓練教室主屋](民生校區/buildings/nptu-learning-assistance-dog-classroom/README.md)**<br>民生校區 | [<img src="屏師校區/buildings/nptu-pingshih-broadcast-tower/display/front-640.webp" alt="國立屏東大學屏師校區｜寶塔（播音塔）：實際模型預覽" width="220">](屏師校區/buildings/nptu-pingshih-broadcast-tower/README.md)<br>**[國立屏東大學屏師校區｜寶塔（播音塔）](屏師校區/buildings/nptu-pingshih-broadcast-tower/README.md)** |
+| [<img src="屏商校區/buildings/nptu-library-tower-segment/appearance/previews/front.png" alt="圖資大樓主塔段" width="220">](屏商校區/buildings/nptu-library-tower-segment/README.md)<br>**[圖資大樓主塔段](屏商校區/buildings/nptu-library-tower-segment/README.md)**<br>屏商校區 | [<img src="屏商校區/buildings/nptu-student-center-entrance-segment/appearance/previews/front.png" alt="學生活動中心入口段" width="220">](屏商校區/buildings/nptu-student-center-entrance-segment/README.md)<br>**[學生活動中心入口段](屏商校區/buildings/nptu-student-center-entrance-segment/README.md)**<br>屏商校區 | [<img src="屏師校區/buildings/nptu-music-hall-rotunda-segment/appearance/display/front-640.webp" alt="音樂館圓廳段" width="220">](屏師校區/buildings/nptu-music-hall-rotunda-segment/README.md)<br>**[音樂館圓廳段](屏師校區/buildings/nptu-music-hall-rotunda-segment/README.md)**<br>屏師校區 |
+| [<img src="民生校區/buildings/nptu-wuyu-courtyard-complex/appearance/display/front-640.webp" alt="五育樓主體與中庭" width="220">](民生校區/buildings/nptu-wuyu-courtyard-complex/README.md)<br>**[五育樓主體與中庭](民生校區/buildings/nptu-wuyu-courtyard-complex/README.md)**<br>民生校區 | [<img src="民生校區/buildings/nptu-learning-assistance-dog-classroom/appearance/display/front-640.webp" alt="學習輔助犬訓練教室主屋" width="220">](民生校區/buildings/nptu-learning-assistance-dog-classroom/README.md)<br>**[學習輔助犬訓練教室主屋](民生校區/buildings/nptu-learning-assistance-dog-classroom/README.md)**<br>民生校區 | [<img src="屏師校區/buildings/nptu-pingshih-broadcast-tower/display/front-640.webp" alt="國立屏東大學屏師校區｜寶塔（播音塔）：實際模型預覽" width="220">](屏師校區/buildings/nptu-pingshih-broadcast-tower/README.md)<br>**[國立屏東大學屏師校區｜寶塔（播音塔）](屏師校區/buildings/nptu-pingshih-broadcast-tower/README.md)** |
 
 ## 校區入口
 
@@ -37,7 +37,7 @@
 
 官方圖庫照片多未標攝影日期，不能以頁面更新／抓取時間聲稱2026年的完整實測現況。
 
-[完整模型映射](model-index.json)｜[全校檔案SHA](SHA256SUMS.txt)
+[完整模型映射](model-index.json)｜[全校舊版校驗清單（非現行校驗）](https://github.com/hplin50643/taiwan-buildings-3d/blob/acc21893a6982dea74c680deab9904ff1dffa3b8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%B1%8F%E6%9D%B1%E5%A4%A7%E5%AD%B8/SHA256SUMS.txt)
 
 公開資料查核：2026-10-13。全校工作仍待逐項續接。
 
