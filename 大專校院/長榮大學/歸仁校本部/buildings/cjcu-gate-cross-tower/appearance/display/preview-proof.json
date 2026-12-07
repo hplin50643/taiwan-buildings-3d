@@ -1,0 +1,171 @@
+{
+  "renderer": "Blender Cycles 4.3.2 CPU 48",
+  "archive_commit": "d380bb992760e50cdf09a90a4465ee8eae8b60e7",
+  "model_sha256": {
+    "../model.stl": "8dcd04afd0af8d6a223b5814b03e20d1a77e7662e52ff0ad89d69dd108a0e8bf",
+    "scene.blend": "ab1176f8f86d5dc2a21a55096f7ef758ab85e34fe81b482ce964a9bdeb3c7d00",
+    "cjcu-gate-cross-tower-appearance.3mf": "fb9a32cf60e21de04dc3bd620dd4e8d79969b0e068b593b09d939d29f68feed1",
+    "face-materials.json": "ce29d9b03c6b953a1ff8e7d260f5e5c8a688b6c9c25e9b2f8b3a2f3e57bc0f87",
+    "palette.json": "9e79385e6e915216094dab236bf4e51a5de2df0f8a339cd5d7d4e3453c3204fc",
+    "source/render_continuous_walls.py": "533edf6c3f3f4b9ecb7c316f4d1148c61bc9193d7d02a0a73027b8f5cdba342f",
+    "source/verify_webp_scene.py": "0cbbee4b3e63cc1f248341ea7e1f942e4b04d536e116c5b7c7da41e9470533f1",
+    "display/verified-render.json": "ac7ad571f35de82c63ee465a972d59cb73fbdea09f313d3a54dd2223c40360cf"
+  },
+  "views": {
+    "elevation": {
+      "source_path": "previews/elevation.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "fce69c875e83f148d39e667c37550fabffc528726aa170bcca767b23fd8571a4",
+      "source_bytes": 1453589,
+      "source_rgba_sha256": "8ef161ca95e529f4edfc0798614b709609d937a5531b5cdcdc0ef2230047b52b",
+      "files": {
+        "previews/elevation.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "0e9fa095a98dc501cea3896e057340b72d7e9e434aa967808e3c9e042bab9de5",
+          "bytes": 145746,
+          "lossless": true
+        },
+        "display/elevation-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "1028adb87803f391e05141c11728f4825d6273f1f4807b5a82d7410808e79715",
+          "bytes": 2504,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d380bb992760e50cdf09a90a4465ee8eae8b60e7/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%95%B7%E6%A6%AE%E5%A4%A7%E5%AD%B8/%E6%AD%B8%E4%BB%81%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cjcu-gate-cross-tower/appearance/previews/elevation.png"
+    },
+    "front": {
+      "source_path": "previews/front.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "6f748d74dbd858e2544254bb1580e0c94099db51ffca83e016f71d299902f46e",
+      "source_bytes": 1562274,
+      "source_rgba_sha256": "1ce455de7b2f014e9760f08aadc7eff526b4b85f0ffda2fe0380abc69b3b952f",
+      "files": {
+        "previews/front.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "b9625616761f53238f7c040f069e5f3203e58f7a93d9ef89334e1a9c6e03120a",
+          "bytes": 231030,
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "b6c282e83089ffc738c2dbda074e9373f3edda146f77771712623b5db5ba722c",
+          "bytes": 4262,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d380bb992760e50cdf09a90a4465ee8eae8b60e7/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%95%B7%E6%A6%AE%E5%A4%A7%E5%AD%B8/%E6%AD%B8%E4%BB%81%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cjcu-gate-cross-tower/appearance/previews/front.png"
+    },
+    "side": {
+      "source_path": "previews/side.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "21dd3f018816ac459b2e954c1825ce2a82e3ee8b50720407a73db6bc157ce59c",
+      "source_bytes": 1432447,
+      "source_rgba_sha256": "199fe65f71836e5d0c4be5e29c792cebdcfdb0e6887b4428162900bc4352e7ad",
+      "files": {
+        "previews/side.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "ee778c7aaf3b3ce2e248cc47c234405a0dc50cdf8a6093dfb4fb5868561196e8",
+          "bytes": 124876,
+          "lossless": true
+        },
+        "display/side-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "4048d089754857d601e0ee907d01f112d120a25ea7fdca8a1f26f7fa4a7527b8",
+          "bytes": 1858,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d380bb992760e50cdf09a90a4465ee8eae8b60e7/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%95%B7%E6%A6%AE%E5%A4%A7%E5%AD%B8/%E6%AD%B8%E4%BB%81%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cjcu-gate-cross-tower/appearance/previews/side.png"
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "f4c1e420acf078751ca7632e640b013a1894f45ebf7ff52ae9973ece6063e8c7",
+      "source_bytes": 1687028,
+      "source_rgba_sha256": "cb12221e098be84b952f70003c0c09a7deec34bf107c2edaacc2ea0d55535a32",
+      "files": {
+        "previews/top.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "b64cb7d7aa6039638a3aa66f11d2a257b07673187ff2239ef03adb7546ad7f61",
+          "bytes": 498298,
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "ca56eb75869b891caf4ef0d118eb893d2101a041696bcedbbb98f0882dcae060",
+          "bytes": 3824,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d380bb992760e50cdf09a90a4465ee8eae8b60e7/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%95%B7%E6%A6%AE%E5%A4%A7%E5%AD%B8/%E6%AD%B8%E4%BB%81%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cjcu-gate-cross-tower/appearance/previews/top.png"
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "4bf909351539dd255f7285bd73c607c225afb68d2e98b0e1005589597ebe8485",
+      "source_bytes": 1564774,
+      "source_rgba_sha256": "c430e07ad9d99ad60dd00e37341ae04633806c933b8a93e86034a99c1db882bf",
+      "files": {
+        "previews/rear.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "ce8fa3ac3986a5b7d9fbd824cb1b7eae3d2300f46a408fe38ece02f1dd680e96",
+          "bytes": 232708,
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "9787b6b06c2cdc9ba338fc29a4b7df8ca5b80f4698b809761bc05e39e9a8e589",
+          "bytes": 4572,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d380bb992760e50cdf09a90a4465ee8eae8b60e7/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%95%B7%E6%A6%AE%E5%A4%A7%E5%AD%B8/%E6%AD%B8%E4%BB%81%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cjcu-gate-cross-tower/appearance/previews/rear.png"
+    }
+  }
+}
