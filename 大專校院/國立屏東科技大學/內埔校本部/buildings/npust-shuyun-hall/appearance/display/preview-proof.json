@@ -1,0 +1,172 @@
+{
+  "renderer": "Blender Cycles 4.3.2",
+  "archive_commit": "957a3bb44c1505add5c317458b115c7a99654ba7",
+  "model_sha256": {
+    "npust-shuyun-hall-appearance.3mf": "c7630fbfee24b63744a10410184ceae37dafbcbf5b5302be5d9540d4b6abd1b9",
+    "scene.blend": "8ab3b6fd77adc4a2ae3edff03710a416f0b4171c2612b9f03adf788c913ec91c",
+    "face-materials.json": "3c406ef4adf723b592234a4d1762a0c1c42dc310e74a73667a4180428e0be4b1",
+    "palette.json": "77f0611e568eda4c21895c99660a99a96076d4f51c5defa24df823686c758c6a",
+    "../model.stl": "3c3f6cff37241f02dbf1645f180804e369cd8201773c9b12dc5573ce5463b854",
+    "source/render_appearance.py": "3b891bff826a0da21283223bc7db79506f795cef113851c4a39fd340639982a3",
+    "source/verify_scene.py": "85bc9e69cdc88236df93ca3da04312892137ee95eb52e1cb223b1ec374ef5edc",
+    "display/render-replay.json": "548da2686f9880181a07932f668d42bc65916516f0d4a5a497a6eaaf94539be4",
+    "display/scene-replay.json": "0cd0966617baeaeaee2fb410072db79fa2f457d39f284f6ce46f54d667b469c2"
+  },
+  "views": {
+    "elevation": {
+      "source_path": "previews/elevation.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "a5f3b791808f7a3746bd633e93a5226940b1ef133d825b0445d45d50daa47b3e",
+      "source_bytes": 1516724,
+      "source_rgba_sha256": "23fe2864d9d5c2f645ce490d3a46014a71fcecf424777079c0c5d0e0addeb901",
+      "files": {
+        "previews/elevation.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "5f7dbe7f02ad682f2a81c8b8be7b4caea082fa91489a4aa998f2d7d1789e09d1",
+          "bytes": 211400,
+          "lossless": true
+        },
+        "display/elevation-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "db6dde5d3e23c4096d0537a025047129a0ae01d75654305fa47b4814f804af92",
+          "bytes": 6652,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/957a3bb44c1505add5c317458b115c7a99654ba7/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%B1%8F%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E5%85%A7%E5%9F%94%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npust-shuyun-hall/appearance/previews/elevation.png"
+    },
+    "front": {
+      "source_path": "previews/front.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "ee94b2a37c49ef87ef0aeb2931b96785f3012025465aa4255f5ed143cc40f1ee",
+      "source_bytes": 1635898,
+      "source_rgba_sha256": "09c6470a21354b03b6411f962972d2d0db74cb918b5f544531987aa40fe426f9",
+      "files": {
+        "previews/front.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "1ef14e7f80b312a839ed01f5b150aa8e51710836837c11a0d4787eff634b65bf",
+          "bytes": 397826,
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "b4f940d9e8df358a737e8b76ce4a8f4674cd745b781760b8b252fd22bdc23296",
+          "bytes": 11374,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/957a3bb44c1505add5c317458b115c7a99654ba7/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%B1%8F%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E5%85%A7%E5%9F%94%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npust-shuyun-hall/appearance/previews/front.png"
+    },
+    "side": {
+      "source_path": "previews/side.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "5fd8a7d648b26262721ba411177b00df81ea47f6ad3e143171424c368741f82e",
+      "source_bytes": 1481523,
+      "source_rgba_sha256": "5c4ccdc068b2aa1d60fb611d4d1043719192531b99ea606af44cd6efad9d2734",
+      "files": {
+        "previews/side.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "0bb33370ae6b2b2359321b058436035e547086c1e09152e8c4354804a0d359b4",
+          "bytes": 179978,
+          "lossless": true
+        },
+        "display/side-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "e596cf2ce151ff6beea18f8bc5ca036a2eb98d369f96d4563401cb32e91fce1c",
+          "bytes": 2478,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/957a3bb44c1505add5c317458b115c7a99654ba7/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%B1%8F%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E5%85%A7%E5%9F%94%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npust-shuyun-hall/appearance/previews/side.png"
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "50f371b915c119bc1e18504bad6e8668877091839fae4930333805fc680588b7",
+      "source_bytes": 1553796,
+      "source_rgba_sha256": "bcee15c8d80a6114b4bb6d8ba16eda25f66183c834526969883aeadd1cfffe81",
+      "files": {
+        "previews/top.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "0c60ad1544b1359f404b4a598efd5dec94cfbd32dc1cf68b2ccead8448fc3835",
+          "bytes": 384362,
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "46dbd7f12994e0c4d144d8182c11d3fc4d629b899aac8c6ad7cc07929cca3b14",
+          "bytes": 3318,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/957a3bb44c1505add5c317458b115c7a99654ba7/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%B1%8F%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E5%85%A7%E5%9F%94%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npust-shuyun-hall/appearance/previews/top.png"
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "ec8713a331142f0420179c5d95529243971848b361bd6005013f07b305e4783a",
+      "source_bytes": 1578901,
+      "source_rgba_sha256": "529d6e44ad93f0b6259c88734bd86c52e291b4825bf4eadd4e184107e9c206cd",
+      "files": {
+        "previews/rear.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "698921027b1a03fea44a21e2a6a931fc0558d5f522348f7f2d3a9e1338c51553",
+          "bytes": 327684,
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "a9f9d74d90d8b37f9de43a4efc65767fd5e0a10378433102f59066f1cb41cf22",
+          "bytes": 7370,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/957a3bb44c1505add5c317458b115c7a99654ba7/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%B1%8F%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E5%85%A7%E5%9F%94%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npust-shuyun-hall/appearance/previews/rear.png"
+    }
+  }
+}

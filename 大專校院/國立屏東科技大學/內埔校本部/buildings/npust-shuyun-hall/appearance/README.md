@@ -11,15 +11,16 @@
 ## 檔案與重建
 - [彩色3MF](npust-shuyun-hall-appearance.3mf)、[Blender](scene.blend)
 - [色票](palette.json)、[原面對照](face-materials.json)、[來源](SOURCES.md)、[許可](LICENSE-NOTICE.md)
-- 五圖：[正斜](previews/front.png)、[後斜](previews/rear.png)、[正立](previews/elevation.png)、[側面](previews/side.png)、[頂面](previews/top.png)
+- 五圖：[正斜](previews/front.webp)、[後斜](previews/rear.webp)、[正立](previews/elevation.webp)、[側面](previews/side.webp)、[頂面](previews/top.webp)
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正斜<br>![正斜](previews/front.png) | 後斜<br>![後斜](previews/rear.png) | 正立<br>![正立](previews/elevation.png) |
-| 側面<br>![側面](previews/side.png) | 頂面<br>![頂面](previews/top.png) |  |
+| [![正面斜視](display/front-640.webp)](previews/front.webp)<br>正面斜視 | [![後側斜視](display/rear-640.webp)](previews/rear.webp)<br>後側斜視 | [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |
+| [![側面](display/side-640.webp)](previews/side.webp)<br>側面 | [![頂視](display/top-640.webp)](previews/top.webp)<br>頂視 |  |
+
+可點縮圖開啟無失真大圖。[現行重繪與像素校驗](display/preview-proof.json)。
 
 原 model.stl 與 appearance 同父層。Python numpy 2.3.5、lib3mf 2.5.0 依序執行 source/build_appearance.py、source/verify_exchange.py、source/verify_material_boundaries.py；Blender 4.3.2 執行 source/render_appearance.py、source/verify_scene.py。strict 3MF真材質改存讀；Blend真材質/頂點改存讀及重開render；乾淨重建3MF、maps、五PNG bytes一致，Blend僅語義一致。
-
 
 ## 2026-11-13 有限外觀修正｜模型交付版
 # 述耘堂六下紅板托帶前面有限增補
@@ -32,3 +33,5 @@
 3120原面/面序/幾何與原3材保持，其餘3108indices（含既有94配色）不改。2014原元資料沿歷史已核記錄，本輪不冒稱重新核EXIF；1990/10為竣工條目非確證拍年，2024是上架。不是單年復原或2026現況。原製造QA與幾何推估限制保留，不認證免支撐/新試印。
 模型與原生視角圖沿用完成候選的原bytes；不改幾何、不增加分界、不稱全棟精確配色或實體試印通過。公開預覽只含模型，不含新增圖片文字。原來源年代、工程及列印限制仍適用。先前敘述與審核屬其原版本，本段僅更新上述局部範圍。
 本次只交付模型、必要重建輸入/腳本、預覽與此說明；完整研究與獨立審核紀錄另行保留，不在本批公開。PUBLIC-MODEL-SHA256SUMS只核本次所列公開產品，舊校驗與QA不代表本次新版。
+
+請在暫存副本用 Blender 4.3.2 執行 `source/render_appearance.py`，再以發布版的 `python verify_display.py --replay <暫存 appearance 目錄>`（需 Pillow）核對全尺寸 WebP 的 RGBA。現行 `source/verify_scene.py` 重開 Blender 後用前視 WebP 校驗；中間 PNG 不入庫。 [遷移前說明與驗證限制](https://github.com/hplin50643/taiwan-buildings-3d/blob/957a3bb44c1505add5c317458b115c7a99654ba7/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%B1%8F%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E5%85%A7%E5%9F%94%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npust-shuyun-hall/appearance/README.md)。
