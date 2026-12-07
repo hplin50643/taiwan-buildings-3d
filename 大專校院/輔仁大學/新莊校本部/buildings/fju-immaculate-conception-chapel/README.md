@@ -2,21 +2,19 @@
 
 ## 模型預覽
 
-
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![淨心堂白色門柱與柱帽前臉限域代理](appearance/previews/front.png) |  |  |
+| [![前斜：白柱和柱帽前臉](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>前斜：白柱和柱帽前臉 |  |  |
+
+可點縮圖開啟無失真大圖。[現行渲染與像素校驗](appearance/display/preview-proof.json)。
 
 ## 白色前門柱與柱帽限域配色（2026-10-22）
 
 [五視角、來源與限制](appearance/README.md) · [彩色3MF](appearance/fju-immaculate-conception-chapel-appearance.3mf) · [可編輯Blender](appearance/scene.blend)
 
-
 僅兩厚門柱與四柱帽前臉16個完整原面配色，共702.20000267mm²；其餘1662面中性。全頂點有限平面域，不切面、不擴塗柱側、帽頂側與棕暗帽底，窗格／玻璃、屋面、側背保持中性。FJAC自拍JPEG三EXIF日期皆2008-09-08 09:50:53、無XMP；Commons2009上傳非拍攝，不宣稱2026現貌。原幾何另含2013鳥瞰與2017入口配置，後方聖言樓不納入。未校準目視近似，非官方色號或材料鑑定。原1678面座標／面序／STL與歷史QA不變、不增套；未實體試印，照片不分發。
 
-
 新莊校本部；官方校圖編號 49。這是公開照片導向的整棟外觀近似研究模型，並非精密測繪或BIM。
-
 
 ## 外觀依據與範圍
 扇形收尖主體、斜置側翼、突出正面高窗與深直立肋柱、前階梯、粗化屋頂Alpha／十字架符號。後方高層聖言樓不納入。
