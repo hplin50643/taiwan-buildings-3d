@@ -4,8 +4,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>![正面](previews/front.png) | 背面保持中性<br>![背面](previews/rear.png) | ![正立面](previews/elevation.png) |
-| ![頂視](previews/top.png) |  |  |
+| [![正面與來源支持區域](display/front-640.webp)](previews/front.webp)<br>正面與來源支持區域 | [![未知背牆及屋頂保持中性](display/rear-640.webp)](previews/rear.webp)<br>未知背牆及屋頂保持中性 | [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |
+| [![頂視](display/top-640.webp)](previews/top.webp)<br>頂視 |  |  |
+
+可點縮圖開啟無失真大圖。[現行重繪與像素校驗](display/preview-proof.json)。
 
 [表面色 3MF](ncuescience-appearance.3mf) · [可編輯 Blender](scene.blend) · [材質色表](palette.json) · [逐面指派與依據](face-materials.json) · [原 STL](../model.stl)
 
@@ -34,14 +36,13 @@
 
 [交換／拓撲 QA](qa/exchange-validation.json)核對原座標與面序、全部面材質、單連通、有向水密邊、頂點 link 單環、正體積與零退化／重複面；lib3mf 嚴格讀取零警告，實際編輯單材質再存讀，其他材質及面指派不變。SDK 六位小數量化誤差另列。
 
-[Blender 存讀與編輯](qa/scene-validation.json) · [渲染記錄](qa/render-manifest.json) · [獨立重建](qa/rebuild-validation.json)
+[Blender 存讀與編輯](qa/scene-validation.json) · [原始 PNG 渲染紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/af3d40eac76b5c973864bb73ab478728501e4c88/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%BD%B0%E5%8C%96%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E9%80%B2%E5%BE%B7%E6%A0%A1%E5%8D%80/buildings/ncue-science1-front-segment/appearance/qa/render-manifest.json) · [獨立重建](qa/rebuild-validation.json)
 
 ## 製造限制照舊
 
 尺寸仍為 150 × 52 × 106 mm；原 STL、建模程式、場景及歷史 QA 保留。原層檢與薄特徵檢查本次未重跑，不能由材質 QA 代替。
 
 3MF 是同一網格的表面色，不是各材質各自封閉的分色實體、切片專案、噴頭映射或 G-code。切片 GUI、多材料路徑與實體列印未測；柱頭、屋簷、窗框及薄邊仍須評估材料、支撐及拆除風險，沒有保證可印或免支撐。
-
 
 ## 2026-11-14 有限外觀修正（重新建置交付版）
 
@@ -77,3 +78,5 @@ Official source1 entrance closeup primary; source0 whole facade identity/family,
 本節提及原ZIP/QA/校驗數目屬歷史記錄，不是現版ZIP清單。現版ZIP僅含原STL、必要舊建置與渲染程式、三支現版包裝／驗證程式、requirements-current.txt與本README及授權說明（如原有）。完整來源研究、照片、私人審核與廣泛校驗清單不公開。PUBLIC-MODEL-SHA256SUMS僅核當前交付產品；原QA不替代當前驗證。
 
 現版命令：`python -B appearance/source/build_current.py`、`python -B appearance/source/verify_current.py`、`blender -b -t 4 --python-exit-code 1 --python appearance/source/render_current.py`。依requirements-current.txt安裝必要依賴。直接執行舊builder會重建歷史配色。包裝程式僅執行固定本地舊程式，新增材質時只替換新材質粗糙度運算；寫模型、材質、場景、原視角PNG與當前本地QA。歷史報告先保存再還原；原不存在時只刪該次產生的舊名報告。不進行網路或憑證操作。
+
+請在暫存副本從模型根目錄以 Blender 4.3.2 執行 `appearance/source/render_current.py`，再用發布版的 `python appearance/verify_display.py --replay <暫存 appearance 目錄>`（需 Pillow）核對無失真 WebP 的 RGBA；重繪的中間 PNG 不入庫。 [轉換前說明與原 PNG 紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/af3d40eac76b5c973864bb73ab478728501e4c88/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%BD%B0%E5%8C%96%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E9%80%B2%E5%BE%B7%E6%A0%A1%E5%8D%80/buildings/ncue-science1-front-segment/appearance/README.md)。

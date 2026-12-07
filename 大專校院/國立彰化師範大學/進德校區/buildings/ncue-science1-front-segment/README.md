@@ -2,24 +2,21 @@
 
 ## 模型預覽
 
-
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面與來源支持區域<br>![正面](appearance/previews/front.png) | 未見外側背面中性<br>![背面](appearance/previews/rear.png) |  |
+| [![正面與來源支持區域](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面與來源支持區域 | [![未知背牆及屋頂保持中性](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>未知背牆及屋頂保持中性 |  |
+
+可點縮圖開啟無失真大圖。[現行重繪與像素校驗](appearance/display/preview-proof.json)。
 
 ## 3 材質外觀版（2026-10-21）
-
 
 [來源界線與四視角](appearance/README.md) · [表面色 3MF](appearance/ncuescience-appearance.3mf) · [可編輯場景](appearance/scene.blend)
 
 僅 59 個原面做暖黃雙挑棚可見面與棕橫帶前緣；混合窗簾、樹形灰白柱、陽台、白牆與未知面全中性，不宣稱完整立面配色還原。 原 STL 與歷史 QA 不變；這是外觀改善，不是新增幾何。原單色正面（歷史檔案留存，不作本頁預覽）／原單色背面（歷史檔案留存，不作本頁預覽）
 
-
 國立彰化師範大學・進德校區。依公開實拍自建的局部外觀近似模型，非全館測繪；每館獨立比例，無法以本件直接推算現地尺寸。
 
-
 [下載 STL](model.stl) · [可編輯 Blender 網格](scene.blend) · [參數重建](build_model.py) · 頂視圖（歷史檔案留存，不作本頁預覽） · [來源紀錄](sources.json)
-
 
 ## 保留的外觀
 
