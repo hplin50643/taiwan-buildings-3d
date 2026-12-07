@@ -1,0 +1,172 @@
+{
+  "renderer": "Blender Cycles 4.3.2",
+  "archive_commit": "b88bd0d59ecf92ef984ab4e93ccb94f04999e288",
+  "model_sha256": {
+    "hwai-dormitory-m-appearance.3mf": "c1c51d05426b66f18b2a82e12073e3c096f3e2ad268996e82c91f76b1c9e0ad4",
+    "scene.blend": "e816e9ce46e2c22719ef9ef5f60c21c3a9b069feba5365624cb525a3308c17d1",
+    "face-materials.json": "1269e72db9930b476ed6b3a714e842e611a20aa586bd5a29024907e15a385727",
+    "palette.json": "54943c356f43764b2b29d983686a56c7188fca2f64dba52ba18ee1f621717d3a",
+    "../model.stl": "50faf968b17ed490a3a7cd56b7ed0264b9c6c0cbfaa45131219ae63e38968dfd",
+    "display/render-replay.json": "b7b3586f751b2fd116df5f743fcb09fc65e03fe90a4e571e879c9867ce5bb9ba",
+    "display/scene-replay.json": "bacfd623e53756bb1bd99357c3a70b683082e072c40b90e35dc9f24c48f2cfcb",
+    "source/render_appearance.py": "fe868732f6439d0233302f1e1a3c358371fc8f7c4798855bde32923ac7f0c95c",
+    "source/verify_scene.py": "9d117590b3cfbb73e589488f9933fe022f0cecc2525ac526ef8b7465180468bb"
+  },
+  "views": {
+    "front": {
+      "source_path": "previews/front.png",
+      "source_bytes": 1794873,
+      "source_sha256": "8d8c9ef5f8c963cf7e68e73dc415f55fa4c189c7b46f6b681a85e11c166a7b34",
+      "source_rgba_sha256": "c1efc6937b010c137ab91cc1aa8a57c77702e2b629ee38be5c2c6b04e0e073d1",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/b88bd0d59ecf92ef984ab4e93ccb94f04999e288/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E8%8F%AF%E9%86%AB%E4%BA%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hwai-dormitory-m/appearance/previews/front.png",
+      "files": {
+        "previews/front.webp": {
+          "bytes": 542330,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "117bb042d911222b00b215ca28182aaad1de6ab4454b17af963b5d323ff30099",
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "bytes": 18706,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "cbe282c4f237d9dcf6a6606294ba1e8f974b1b820d5a6378f5f8f99f97caa473",
+          "lossless": false
+        }
+      }
+    },
+    "left": {
+      "source_path": "previews/left.png",
+      "source_bytes": 1784516,
+      "source_sha256": "5d63e7e04978a1128d90cc30d48469939b2430ef0c0887107780789240314908",
+      "source_rgba_sha256": "5b4aa88f2862f631271638d00850b89afdefa00fcb3fc97885644218c6100a9c",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/b88bd0d59ecf92ef984ab4e93ccb94f04999e288/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E8%8F%AF%E9%86%AB%E4%BA%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hwai-dormitory-m/appearance/previews/left.png",
+      "files": {
+        "previews/left.webp": {
+          "bytes": 510658,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "0773723e6a76d75c547e3c38bab02a3b44be8f713f3a5f4cd8b36dcb304c9625",
+          "lossless": true
+        },
+        "display/left-640.webp": {
+          "bytes": 18618,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "0cb59dd2571a5a8a2be7c27ada039415bff81d830f05c2aa9995b7704e508fd3",
+          "lossless": false
+        }
+      }
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_bytes": 1612561,
+      "source_sha256": "78a1b9fef948d4b7492859e2d3f55d89a4935677c4a97d572667196546f5b127",
+      "source_rgba_sha256": "854de357e1ed1b98a50c9f40c8abfdac5769b270bcb9bcdad96b3639975abd0a",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/b88bd0d59ecf92ef984ab4e93ccb94f04999e288/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E8%8F%AF%E9%86%AB%E4%BA%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hwai-dormitory-m/appearance/previews/rear.png",
+      "files": {
+        "previews/rear.webp": {
+          "bytes": 393834,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "8dabe917167f898db00fd3ac762e3ed6268a0c36a8ecbed1072348c580a404fc",
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "bytes": 5416,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "4c96ca79ed9bc367baab50ab3608cbd0f7e118443dcc81256ee80efe0c2be07c",
+          "lossless": false
+        }
+      }
+    },
+    "right": {
+      "source_path": "previews/right.png",
+      "source_bytes": 1711548,
+      "source_sha256": "35d5d177ea846618149d192ff0490a37de0b702c52c496d05cddbcdb1e6ecc11",
+      "source_rgba_sha256": "9c540b03fafb54bc32103ea0472df38cda01061be8a56b6e1ae639295585c0a5",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/b88bd0d59ecf92ef984ab4e93ccb94f04999e288/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E8%8F%AF%E9%86%AB%E4%BA%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hwai-dormitory-m/appearance/previews/right.png",
+      "files": {
+        "previews/right.webp": {
+          "bytes": 472950,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "99019e1efaede85f0b11f70c39bf8539114f5ddc14c9dd710ca02beca2107d21",
+          "lossless": true
+        },
+        "display/right-640.webp": {
+          "bytes": 11634,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "cffb30b46eed5bd522a8f477adf509972ad148dafc2c3a4a746e7463584704ad",
+          "lossless": false
+        }
+      }
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_bytes": 1683423,
+      "source_sha256": "5b96a506b92d3e8d6c8fc09e882df73e9583f24e1050e9ae36cfbe2d0ca25b3b",
+      "source_rgba_sha256": "9a217377365954b8a18f233380957afdcc114662ae038d4415aa2fb15324e7dc",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/b88bd0d59ecf92ef984ab4e93ccb94f04999e288/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E8%8F%AF%E9%86%AB%E4%BA%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hwai-dormitory-m/appearance/previews/top.png",
+      "files": {
+        "previews/top.webp": {
+          "bytes": 479092,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "f78e6d78eb3daeb29d43cb63abb18edb9f3d074708fb9bac65b1b4c4420ff5ed",
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "bytes": 5154,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "8321e68537c2bd2e8375bb34596262da9eb6ea6e7fef11194624d482580e9a7b",
+          "lossless": false
+        }
+      }
+    }
+  }
+}
