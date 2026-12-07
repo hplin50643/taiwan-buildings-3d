@@ -2,10 +2,11 @@
 
 ## 模型預覽
 
-
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 東面入口側<br>![東面入口側](appearance/previews/front.png) | 西面背側<br>![西面背側](appearance/previews/rear.png) |  |
+| [![東面入口側](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>東面入口側 | [![西面背側：未確認面中性](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>西面背側：未確認面中性 |  |
+
+可點縮圖開啟無失真大圖。[現行渲染與像素校驗](appearance/display/preview-proof.json)。
 
 ## 本次東門廊額枋與小簷兩側淺石色延伸（推估）
 
@@ -21,16 +22,13 @@
 
 原幾何歷史紀錄（非本次外觀交付狀態）：外觀已核准、作者硬QA全部通過；凍結候選，待獨立審核，未發布。這是尚志教育研究館，不是志生紀念館。
 
-
 東入口低視角（歷史檔案留存，不作本頁預覽） · 西面低視角（歷史檔案留存，不作本頁預覽） · 南側（歷史檔案留存，不作本頁預覽） · 北側（歷史檔案留存，不作本頁預覽） · 頂視（歷史檔案留存，不作本頁預覽） · 高視角（歷史檔案留存，不作本頁預覽）
-
 
 ## 最新東入口六材質外觀版（2026-10-20）
 
 [材質、四視角與來源界線](appearance/README.md) · [表面色 3MF](appearance/ttu-appearance.3mf) · [可編輯材質場景](appearance/scene.blend)
 
 只改善東入口淺石柱／山牆、灰牆／階梯與深色開口；圓頂、西側與院內未知處仍中性。原 STL、建模程式、原場景與歷史 QA 未改，不是新增幾何。原單色正面（歷史檔案留存，不作本頁預覽） · 原單色背面（歷史檔案留存，不作本頁預覽）
-
 
 ## 主體與版本
 

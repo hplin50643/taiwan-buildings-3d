@@ -1,0 +1,140 @@
+{
+  "renderer": "Blender Cycles 4.3.2 CPU 48",
+  "archive_commit": "0aed2c9acefe93a3324236fb0a591a5a26b24753",
+  "model_sha256": {
+    "../model.stl": "01393ae4416f73bd5306842c6d2dfde4b15b3fd301674fe2a2a53829900ba000",
+    "scene.blend": "db21260ed5c6a2ea431d60327044bcd1ed99df64d0768550fa3003e50528517e",
+    "ttu-appearance.3mf": "de219e0afda7c21ee5bd1a0a666bd4fdc2f2fb1981baa176398268dbed932433",
+    "face-materials.json": "9b0873602223b4753fb38f6c2ad060be21652213e1df657d4b7a2005681be625",
+    "palette.json": "a72141dfd13fa2537209d2fa9a2312bf36467b1110ff0f4df4aa7cbe49bb5f5a",
+    "source/render_continuous_walls.py": "c49b4edaea36f2fce832c7d9d26d35338cf65aae25fa6b3987dece23287804e3",
+    "source/verify_continuous_scene.py": "5eba2cd942c851abbbfcf02db9af0eb843767c40d48b1ec7144f3b1422b02d7d",
+    "display/verified-render.json": "9930d2bec24c43bbe5e4071a9aa95c43ed3604c54b7e28b7c86e6e6c232c3e1d"
+  },
+  "views": {
+    "elevation": {
+      "source_path": "previews/elevation.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "5790f90cf97b4500c67b0c4b8485931c92d7fdb5af47dcdd0d3c9f4b1b36645d",
+      "source_bytes": 1543166,
+      "source_rgba_sha256": "9d8bae10066b0f7d45f54e01e7b7ce71510131302d8012ff90374e99a8ee9e6a",
+      "files": {
+        "previews/elevation.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "5f49be2c6dd1c15ebdfa3cdbca4d9d6f5e97463c974ba4ee11d737dfbe5a72ac",
+          "bytes": 262938,
+          "lossless": true
+        },
+        "display/elevation-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "7b62d2ea5c5abddfb806a00cf7ae2fd80527e0bc49ecff8f9f94682b36ae7d34",
+          "bytes": 6872,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/0aed2c9acefe93a3324236fb0a591a5a26b24753/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%A4%A7%E5%90%8C%E5%A4%A7%E5%AD%B8/%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ttu-shangzhi-hall/appearance/previews/elevation.png"
+    },
+    "front": {
+      "source_path": "previews/front.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "409abd269caf145e42645075bb94ae64bf6864525df4ce921f7f42ec6e2f37f1",
+      "source_bytes": 1628589,
+      "source_rgba_sha256": "3d8aa1e8c9ebf2fe5eaa67fe0d96b3e28f3494542d9ab50c4705ad976fdf9188",
+      "files": {
+        "previews/front.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "1b6502f4880337340db3f4ae7c65add7ce2a33a7e79e2470d27c3ef8a5095e86",
+          "bytes": 349590,
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "9f0dbb69271c8e99980969aa004c4485381fe1facbe924787f6e515a7f969ca9",
+          "bytes": 12310,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/0aed2c9acefe93a3324236fb0a591a5a26b24753/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%A4%A7%E5%90%8C%E5%A4%A7%E5%AD%B8/%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ttu-shangzhi-hall/appearance/previews/front.png"
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "1a40bd289ee82ec401be7e2e46c84e44c5f5e685d7679c90f7e87b8709a11fee",
+      "source_bytes": 1822552,
+      "source_rgba_sha256": "0c10063a0035dc383210e837d3541afc96fedcb0aa34a306da798aa72e84c10b",
+      "files": {
+        "previews/top.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "91552b4ac11ca992c033676e0db85fa292621c8a56c66d069a7d75efd5a4adcb",
+          "bytes": 762508,
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "75774e52db0eccce405d02ed97f5a07277af16fc4e55ad8b82412b68e58b8908",
+          "bytes": 9246,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/0aed2c9acefe93a3324236fb0a591a5a26b24753/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%A4%A7%E5%90%8C%E5%A4%A7%E5%AD%B8/%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ttu-shangzhi-hall/appearance/previews/top.png"
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "e45f877892401b9c6a98e953d4409f8660c64777793e77aa64a7f847be4474dc",
+      "source_bytes": 1623550,
+      "source_rgba_sha256": "5c0cb516670959ca821258d07115d988e711e7711cd59642319387b2d21a6397",
+      "files": {
+        "previews/rear.webp": {
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "5b977827e18908f87c3393b44c617d2c1da961ae1d030fc9618052149bdc5ca7",
+          "bytes": 354254,
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "1b5b62955838ef5846b24db6b82f469a49c92a15d3d524d2f7626c97d5dbce2f",
+          "bytes": 12218,
+          "lossless": false
+        }
+      },
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/0aed2c9acefe93a3324236fb0a591a5a26b24753/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%A4%A7%E5%90%8C%E5%A4%A7%E5%AD%B8/%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ttu-shangzhi-hall/appearance/previews/rear.png"
+    }
+  }
+}

@@ -2,16 +2,12 @@
 
 依既有來源索引的建築師實照，補上原模型未使用的紅褐磚色，區分坡下低層／右端、白框、深玻璃與細框。**保留原 STL 位元、外包絡與空間結構；只為右端磚白色界作共面細分，交換網格由 2,872 頂點／5,760 面變為 2,881 頂點／5,778 面，面序不再相同。** 六個具名可編輯材質，不限四色。仍為原 K 棟 2013 落成版本的一個模型包。
 
-<table>
-  <tr>
-    <td align="center" valign="top"><img src="previews/front.png" alt="坡下" width="240"><br>坡下：實照支持的可見區</td>
-    <td align="center" valign="top"><img src="previews/rear.png" alt="坡上" width="240"><br>坡上：本次未確認面中性</td>
-  </tr>
-  <tr>
-    <td align="center" valign="top"><img src="previews/top.png" alt="頂視" width="240"><br>頂視：屋面中性</td>
-    <td align="center" valign="top"><img src="previews/elevation.png" alt="正立面" width="240"><br>坡下正立面</td>
-  </tr>
-</table>
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![坡下長玻璃面](display/front-640.webp)](previews/front.webp)<br>坡下長玻璃面 | [![坡上入口與教室翼：未確認面中性](display/rear-640.webp)](previews/rear.webp)<br>坡上入口與教室翼：未確認面中性 | [![坡下正立面](display/elevation-640.webp)](previews/elevation.webp)<br>坡下正立面 |
+| [![屋頂：未確認中性](display/top-640.webp)](previews/top.webp)<br>屋頂：未確認中性 |  |  |
+
+可點縮圖開啟無失真大圖。[現行渲染與像素校驗](display/preview-proof.json)。
 
 ## 下載與編輯
 
@@ -50,4 +46,6 @@
 
 source/build_appearance.py 使用 numpy、Shapely 2.2 的限制式三角化，從原 STL 和 palette.json 重建；source/verify_surface.py 使用 numpy、trimesh、manifold3d 檢查並核位元一致重建。source/verify_exchange.py 使用 numpy/lib3mf；Blender 4.3.2 執行 source/render_appearance.py 後，以 source/verify_scene.py 重開驗證。這些均不取代原製造例外的適用範圍。
 
-上一層原 scene.blend、七張舊圖、所有幾何源碼及 QA 檔完整保留。歷史 QA 指向原 STL／scene／原圖，本次新交換網格另有上述檢查；原版本可由固定基準 [df042114](https://github.com/root50643/taiwan-buildings-3d/tree/df04211493ae1118c0c8fd1d03253ef3ad093767/馬偕醫學大學/校本部/buildings/mmu-multifunctional-2013)重現。
+上一層原 scene.blend、七張舊圖、所有幾何源碼及 QA 檔完整保留。歷史 QA 指向原 STL／scene／原圖，本次新交換網格另有上述檢查；原版本可由固定基準 [df042114](https://github.com/hplin50643/taiwan-buildings-3d/tree/df04211493ae1118c0c8fd1d03253ef3ad093767/馬偕醫學大學/校本部/buildings/mmu-multifunctional-2013)重現。
+
+在暫存副本用 `appearance/source/render_appearance.py` 重繪，再以 `python appearance/verify_display.py --replay <暫存 appearance 路徑>` 驗證四個視角的無失真 WebP（需 Pillow）；重繪 PNG 不提交。原模型與歷史 QA 不變。

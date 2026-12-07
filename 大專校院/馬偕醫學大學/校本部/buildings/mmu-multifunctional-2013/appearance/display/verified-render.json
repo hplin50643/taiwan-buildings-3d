@@ -1,0 +1,81 @@
+{
+  "blender": "4.3.2",
+  "samples": 96,
+  "denoising": false,
+  "resolution": [
+    1400,
+    1000
+  ],
+  "source": "Original envelope, coplanar color subdivision triangles via appearance 3MF; no photos",
+  "visual_inspection_pending": true,
+  "files": [
+    {
+      "path": "previews/front.png",
+      "bytes": 1514875,
+      "sha256": "d82abea0d72ac776180827b886ed6393e231c2f920b8f5c34c9074432667614e",
+      "camera_location": [
+        -110,
+        290,
+        145
+      ],
+      "target": [
+        0,
+        0,
+        17
+      ],
+      "ortho_scale": 215,
+      "full_model": true
+    },
+    {
+      "path": "previews/rear.png",
+      "bytes": 1521489,
+      "sha256": "1254bce304f13406f33c40ef24ff3f55b6d0537b9da556131899495276bab56b",
+      "camera_location": [
+        150,
+        -280,
+        150
+      ],
+      "target": [
+        0,
+        0,
+        17
+      ],
+      "ortho_scale": 220,
+      "full_model": true
+    },
+    {
+      "path": "previews/top.png",
+      "bytes": 1550866,
+      "sha256": "b06fdd24fb005a5798af34067eb0a17083641f434816f117ea152f984b7abc4e",
+      "camera_location": [
+        0,
+        0,
+        350
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "ortho_scale": 190,
+      "full_model": true
+    },
+    {
+      "path": "previews/elevation.png",
+      "bytes": 1468590,
+      "sha256": "4ebe95f1cb13b2e5873757555ddf2c65ef68eae3db41fcc2f141c8f0c84079da",
+      "camera_location": [
+        0,
+        300,
+        19
+      ],
+      "target": [
+        0,
+        0,
+        19
+      ],
+      "ortho_scale": 175,
+      "full_model": true
+    }
+  ]
+}
