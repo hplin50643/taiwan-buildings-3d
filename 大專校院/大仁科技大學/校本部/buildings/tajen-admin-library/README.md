@@ -2,11 +2,12 @@
 
 ## 模型預覽
 
-
-| 新版模型預覽 | 新版模型預覽 | 新版模型預覽 |
+| 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![正面](appearance/previews/front.png) | ![左面](appearance/previews/left.png) | ![右面](appearance/previews/right.png) |
-| ![背面](appearance/previews/rear.png) | ![頂面](appearance/previews/top.png) |  |
+| [![正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面 | [![左面](appearance/display/left-640.webp)](appearance/previews/left.webp)<br>左面 | [![右面](appearance/display/right-640.webp)](appearance/previews/right.webp)<br>右面 |
+| [![背面](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面 | [![頂面](appearance/display/top-640.webp)](appearance/previews/top.webp)<br>頂面 |  |
+
+點縮圖可開啟無失真大圖。[現行模型與圖片校驗](appearance/display/preview-proof.json)。
 
 ## 本次獨立東低翼北牆有限延色
 
@@ -20,14 +21,13 @@
 
 原模型製造風險、簡化、短段與切片問題及歷史 QA 全保留；本次 strict 3MF／封閉流形／精確交換 PASS 不是實體試印、全域壁厚或支撐保證。root 的原 STL、OBJ、scene、生成器、預覽與校驗檔不動。新彩色版本位於 appearance；歷史 appearance/qa、舊 source 程式、rebuild-source.zip、SHA256SUMS、SOURCES 原樣保留，仍描述原 450 色面版本。palette 內歷史 scope 也不改，現版延色範圍以本段及 appearance/qa-continuous-lowwing 為準。
 
-新 mesh-data.npz、face-materials.json、tajen-admin-library-appearance.3mf、scene.blend 與十張 previews 經精確交換與 Blender 獨立材質／頂點改存重開、原 scene 重渲染核對。新 QA 在 appearance/qa-continuous-lowwing，當前 hashes 在 CONTINUATION-SHA256SUMS；兩份獨審原樣納入。以 python appearance/source/build_continuous_lowwing.py 重建，verify_continuous_exchange.py 驗證；Blender 執行 render_continuous_lowwing.py 與 verify_continuous_scene.py。新 rebuild-continuous-source.zip 隔離精確重建與 strict 交換驗證。此為本地準備，不能解讀為已上傳。
+新 mesh-data.npz、face-materials.json、tajen-admin-library-appearance.3mf、scene.blend 與十張 previews 經精確交換與 Blender 獨立材質／頂點改存重開、原 scene 重渲染核對。新 QA 在 appearance/qa-continuous-lowwing，當前 hashes 在 CONTINUATION-SHA256SUMS；兩份獨審原樣納入。以 python appearance/source/build_continuous_lowwing.py 重建，verify_continuous_exchange.py 驗證；Blender 執行 render_continuous_lowwing.py 與 verify_continuous_scene.py。新 rebuild-continuous-source.zip 隔離精確重建與 strict 交換驗證。
 
 本輪全部原物件屬性與完整材質定義皆保留，僅 2 個指定面的材質指派延伸；原 palette scope 保留歷史文字，現行範圍以本節為準。舊校驗表與 QA 保留歷史 bytes，根 PUBLIC-MODEL-SHA256SUMS 與 appearance/CONTINUATION-SHA256SUMS 為現行校驗。
 
 ## 前版說明與保留限制
 
 狀態：外觀有界近似已核；作者幾何與重現檢查完成。39個局部損失樣本與獨立加密2331短首段的具體限定證據已由主審接受；原作者7點/1054筆結果仍保留。
-
 
 ## 來源與形體
 原創 Python 參數實體；[來源清單](sources.json)。官方 A 棟包含行政與圖書館，公開用途證明 10F 存在；B2 地下不完整建模，沒有把十層均分。2001 三面照片配合 2016／2024 正射及 2024 西北街景。排除 C 活動中心、能源中心與臨時施工網。
@@ -54,11 +54,9 @@
 
 front-low（歷史檔案留存，不作本頁預覽） · rear-low（歷史檔案留存，不作本頁預覽） · top（歷史檔案留存，不作本頁預覽） · east（歷史檔案留存，不作本頁預覽） · west（歷史檔案留存，不作本頁預覽） · north-elevation（歷史檔案留存，不作本頁預覽） · south-elevation（歷史檔案留存，不作本頁預覽）
 
-
 ## 南北立面預覽修正
 
 原南／北立面相機未對準不對稱底座中心，裁到東低翼與外梯。此overlay僅將兩相機x移至19.354837mm，保持幾何及其他7張圖不變。兩立面全部2046原STL頂點含底座入框；新渲染腳本重建9PNG逐byte通過。原freeze保留供SHA鏈追溯。
-
 
 [獨立精確數字、非角損及背接／沿面限定](independent-review.md)。不代表全域壁厚或免支撐保證。
 

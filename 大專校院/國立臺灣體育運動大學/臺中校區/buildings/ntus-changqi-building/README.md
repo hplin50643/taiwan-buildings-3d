@@ -2,10 +2,11 @@
 
 ## 模型預覽
 
-
-| 配色正面斜視 | 配色後側斜視 | 配色街面 |
+| 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![長啓樓來源限定近似配色正面](appearance/previews/front.png) | ![長啓樓後側含女兒牆限域推論補色](appearance/previews/rear.png) | ![長啓樓來源限定近似配色街面](appearance/previews/street.png) |
+| [![長啓樓來源限定近似配色正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>長啓樓來源限定近似配色正面 | [![長啓樓後側含女兒牆限域推論補色](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>長啓樓後側含女兒牆限域推論補色 | [![長啓樓來源限定近似配色街面](appearance/display/street-640.webp)](appearance/previews/street.webp)<br>長啓樓來源限定近似配色街面 |
+
+點縮圖可開啟無失真大圖。[現行模型與圖片校驗](appearance/display/preview-proof.json)。
 
 ## 本次高翼女兒牆後外緣同材質延續
 
@@ -27,16 +28,13 @@
 
 [配色模型、九視角與完整材料說明](appearance/README.md)保留原 STL 的 5,698 個三角面與面序，不新增建物或幾何。只有可與完整原三角面登錄的 1,783 面加入來源支持的代表色；其餘 3,915 面保持中性未知，不表示現場灰色材料。斜向色塊邊界來自原三角面可登錄範圍，不是實際立面斜向分色；照片未校色，並非完整逐面實測復原。
 
-
 下載[可編輯彩色 Blender](appearance/ntus-changqi-appearance.blend)或[逐面材料 3MF](appearance/ntus-changqi-appearance.3mf)；[Python 重建入口](appearance/rebuild.py)、面材質對照與來源網址一併保留。配色只涵蓋 2017 原主體的有據區域，不加後期太陽能棚；原尺寸近似、細節與支撐限制不變。STL 本身仍無色彩。
 
 ## 原始 STL 幾何預覽
 
 以下保留原模型的八張實際幾何預覽與原辨識配色，供對照。
 
-
 上圖直接由交付的 [model.stl](model.stl) 匯入渲染。深色窗、灰色基座及綠色屋頂僅為 Blender／PNG 的辨識用預覽色，**STL 本身沒有材質或色彩，也不包含植物實體**。主要深凹、雨遮與退台均為實際幾何，不是貼圖。另有 街面（歷史檔案留存，不作本頁預覽）、南側（歷史檔案留存，不作本頁預覽）、北側（歷史檔案留存，不作本頁預覽）、端面（歷史檔案留存，不作本頁預覽）、東南斜視（歷史檔案留存，不作本頁預覽）、頂視（歷史檔案留存，不作本頁預覽）。
-
 
 ## 尺寸與時間切片
 
@@ -96,7 +94,6 @@ python run_all_checks.py
 ## 來源與權利範圍
 
 主要依據校方 78 頁工程獎簡報的完工四向照片、屋頂實拍、尺寸剖面、結構模矩，以及 2022 作業環境監測計畫中的 B1–6F 建築平面。完整索引見 [sources.json](sources.json)。第三方原照片、PDF、簡報與建築 CAD 均不隨包散布；本模型沒有擷取第三方 3D mesh。
-
 
 ## 2026-11-13 有限外觀修正｜模型交付版
 僅兩座既有高梯塔帽頂的4個原三角由未知N00改既有M10。色族是2017完工時期背景的有限近似，不是精確漆色或目前現況；不延其他屋頂、塔牆及未證面。

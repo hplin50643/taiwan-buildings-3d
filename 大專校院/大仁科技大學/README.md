@@ -4,7 +4,7 @@
 
 | 建築模型 | 建築模型 | 建築模型 |
 | :---: | :---: | :---: |
-| [![正面（歷史限域配色）](../../docs/display/catalog/1e4f314af4425b2498a483be-640.webp)](校本部/buildings/tajen-admin-library/README.md)<br>**[大仁科技大學｜校本部｜行政圖資大樓 A](校本部/buildings/tajen-admin-library/README.md)**<br>南東正面（actual STL）<br>· [限域外觀](校本部/buildings/tajen-admin-library/appearance/README.md) |  |  |
+| [![行政圖資大樓 A｜現行限域配色正面](../../docs/display/catalog/1e4f314af4425b2498a483be-640.webp)](校本部/buildings/tajen-admin-library/README.md)<br>**[行政圖資大樓 A｜現行限域配色正面](校本部/buildings/tajen-admin-library/README.md)** · [其他視角](校本部/buildings/tajen-admin-library/appearance/README.md) |  |  |
 
 ## 來源與形體
 原創 Python 參數實體；[來源清單](校本部/buildings/tajen-admin-library/sources.json)。官方 A 棟包含行政與圖書館，公開用途證明 10F 存在；B2 地下不完整建模，沒有把十層均分。2001 三面照片配合 2016／2024 正射及 2024 西北街景。排除 C 活動中心、能源中心與臨時施工網。
@@ -29,7 +29,7 @@
 
 ## 其餘實際STL視圖
 
-[front-low](校本部/buildings/tajen-admin-library/previews/front-low.png) · [rear-low](校本部/buildings/tajen-admin-library/previews/rear-low.png) · [top](校本部/buildings/tajen-admin-library/previews/top.png) · [east](校本部/buildings/tajen-admin-library/previews/east.png) · [west](校本部/buildings/tajen-admin-library/previews/west.png) · [north-elevation](校本部/buildings/tajen-admin-library/previews/north-elevation.png) · [south-elevation](校本部/buildings/tajen-admin-library/previews/south-elevation.png)
+原始幾何的工程視角與製造限制見[模型的原始幾何說明](校本部/buildings/tajen-admin-library/README.md)。
 
 ## 南北立面預覽修正
 

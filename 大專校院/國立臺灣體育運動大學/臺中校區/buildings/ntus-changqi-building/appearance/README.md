@@ -1,12 +1,12 @@
 # 長啓樓｜2017 原主體的有界配色
 
-| 正面斜視 | 後側斜視 | 六窗列街側 |
-| --- | --- | --- |
-| ![正面斜視](previews/front.png) | ![後側斜視](previews/rear.png) | ![六窗列街側](previews/street.png) |
-| 長低翼側 | 圖書館凹側 | 端部樓梯側 |
-| ![長低翼側](previews/south.png) | ![圖書館凹側](previews/north.png) | ![端部樓梯側](previews/end.png) |
-| 低翼斜視 | 高翼斜視 | 屋頂俯視 |
-| ![低翼斜視](previews/southeast.png) | ![高翼斜視](previews/northwest.png) | ![三片綠屋面與淺灰大屋面](previews/top.png) |
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![正面斜視](display/front-640.webp)](previews/front.webp)<br>正面斜視 | [![後側斜視](display/rear-640.webp)](previews/rear.webp)<br>後側斜視 | [![六窗列街側](display/street-640.webp)](previews/street.webp)<br>六窗列街側 |
+| [![長低翼側](display/south-640.webp)](previews/south.webp)<br>長低翼側 | [![圖書館凹側](display/north-640.webp)](previews/north.webp)<br>圖書館凹側 | [![端部樓梯側](display/end-640.webp)](previews/end.webp)<br>端部樓梯側 |
+| [![低翼斜視](display/southeast-640.webp)](previews/southeast.webp)<br>低翼斜視 | [![高翼斜視](display/northwest-640.webp)](previews/northwest.webp)<br>高翼斜視 | [![三片綠屋面與淺灰大屋面](display/top-640.webp)](previews/top.webp)<br>三片綠屋面與淺灰大屋面 |
+
+點縮圖可開啟無失真大圖。[現行模型與圖片校驗](display/preview-proof.json)。
 
 ## 檔案與編輯
 
@@ -51,7 +51,6 @@
 
 以下全部由本目錄的實際模型、面材質和相機渲染，沒有照片貼圖或後製補色。方位名稱沿用模型局部軸；不是精密羅盤測量。
 
-
 色碼是未校色照片下的低飽和**顯示近似值**，不是測色、原廠色票或材料採購規格。每個已配色三角面皆須三個頂點全部落在登錄平面及範圍內，另驗證朝向；不用面中心推整面，不細分跨界三角面。來源登錄面約占總表面積 24.63%（包含底座與底面在分母）；這個比率不等於可見立面的覆蓋率。
 
 ### 主要資料
@@ -79,8 +78,9 @@ python rebuild.py --input ../model.stl --out /tmp/changqi-appearance-rebuild
 
 重新建立時，lib3mf 會另產生物件／build UUID；比較工具只排除這些識別碼，所有幾何、面材質、轉換與名稱仍須一致。九視角另以解碼後 RGB 像素逐點比對。
 
-
 ## 2026-11-13 有限外觀修正｜模型交付版
 僅兩座既有高梯塔帽頂的4個原三角由未知N00改既有M10。色族是2017完工時期背景的有限近似，不是精確漆色或目前現況；不延其他屋頂、塔牆及未證面。
 模型與原生視角圖沿用完成候選的原bytes；不改幾何、不增加分界、不稱全棟精確配色或實體試印通過。原來源年代、工程及列印限制仍適用。先前敘述與審核屬其原版本，本段僅更新上述局部範圍。
 本次只交付模型、必要重建輸入/腳本、預覽與此說明；完整研究與獨立審核紀錄另行保留，不在本批公開。PUBLIC-MODEL-SHA256SUMS只核本次所列公開產品，舊校驗與QA不代表本次新版。
+
+在暫存副本用 Blender 4.3.2 執行 `render_continuous_walls.py`，再執行 `python3 verify_display.py --replay <暫存 appearance 路徑>`（需 Pillow）檢查所有重繪像素。歷史 QA、校驗及重建包不改；原新版展示 PNG 的固定提交連結與原始 SHA-256 見[圖片校驗](display/preview-proof.json)。

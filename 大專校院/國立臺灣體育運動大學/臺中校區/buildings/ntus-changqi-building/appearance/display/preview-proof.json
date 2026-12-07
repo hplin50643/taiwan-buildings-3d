@@ -1,0 +1,296 @@
+{
+  "renderer": "Blender 4.3.2 Cycles",
+  "archive_commit": "88e0385d52c0f57b4b621a27ba22be3059593c98",
+  "model_sha256": {
+    "ntus-changqi-appearance.3mf": "47c02b7cfcab06fcc0df1a94fe13307ccd4fd83e013c0b310c72703a788be951",
+    "ntus-changqi-appearance.blend": "34dcffb7b56fbeea2e5ca5a4ba0a1076ea2b83d4e6512e9d28efe78699286f43",
+    "palette.json": "9ee2c14c254da86ff7a2c5df2d02820ff8c8372967c1c924e8fa0435e4c86ad5",
+    "mesh-data.npz": "107dec156b56dacf3a658af4c767101df320eab082ea49af3b89b4cd2e41305b",
+    "../model.stl": "957c89bd2ae7e39ef4987e41e4f89803c6031e471c0986b1aa41696e892f9be4",
+    "render_continuous_walls.py": "7a34094db58dbf0f9dcbed0437461044cde8304db675b07fbad8674a4f2168a3",
+    "verify_continuous_scene.py": "7926ddfd778e24b93e3ddf7bf2c5cc88cc5e09369897485be6105de318ee8925",
+    "qa-continuous-walls/render-manifest.json": "4117aacc9e7e547b32a544dce52e2309baf31e90f996524cdcc5122dd3939777",
+    "face-materials.csv": "d98e15dd1cbfbc557228dc8fb1daf3ab776c8f0a9f1aedffe1bc276e33dd01bd"
+  },
+  "views": {
+    "end": {
+      "source_path": "previews/end.png",
+      "source_size": [
+        1200,
+        900
+      ],
+      "source_rgba_sha256": "9efc84e2f3ea3673ce9fe6d65c8dd6a09c4b5329a7229487923387e0135f4fab",
+      "source_bytes": 1380488,
+      "source_sha256": "30864685338398195bfa9146c1716fcca11d103c61f1df458981b56057c92d18",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/88e0385d52c0f57b4b621a27ba22be3059593c98/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E9%AB%94%E8%82%B2%E9%81%8B%E5%8B%95%E5%A4%A7%E5%AD%B8/%E8%87%BA%E4%B8%AD%E6%A0%A1%E5%8D%80/buildings/ntus-changqi-building/appearance/previews/end.png",
+      "files": {
+        "previews/end.webp": {
+          "bytes": 518452,
+          "sha256": "6fad5e2146f040f3da764cbcc7177e3e8b5dce839ad02eeca8c66d2934d321d0",
+          "size": [
+            1200,
+            900
+          ],
+          "lossless": true
+        },
+        "display/end-640.webp": {
+          "bytes": 7200,
+          "sha256": "95c85a0248fad730c4ec8d55dca6570c87532c0241cd8a8c6f3984234fd0ce1c",
+          "size": [
+            640,
+            480
+          ],
+          "lossless": false
+        }
+      }
+    },
+    "front": {
+      "source_path": "previews/front.png",
+      "source_size": [
+        1200,
+        900
+      ],
+      "source_rgba_sha256": "73293a6814d5f67924e5d923037d784917f1fa7438ca5c12995f928dc77ec211",
+      "source_bytes": 1393714,
+      "source_sha256": "48ba87ae7f5c8fb1c050a79d2ccc32c7253d2b7536ee5e68bced4e21ad3d0d3b",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/88e0385d52c0f57b4b621a27ba22be3059593c98/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E9%AB%94%E8%82%B2%E9%81%8B%E5%8B%95%E5%A4%A7%E5%AD%B8/%E8%87%BA%E4%B8%AD%E6%A0%A1%E5%8D%80/buildings/ntus-changqi-building/appearance/previews/front.png",
+      "files": {
+        "previews/front.webp": {
+          "bytes": 499308,
+          "sha256": "43274480311f967870f7cdfce9cf7158d513f146b14cb617205d5d4ed68e5e94",
+          "size": [
+            1200,
+            900
+          ],
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "bytes": 20728,
+          "sha256": "b71713785a47291a809cac8f3e048b4146c62ef437f4ee8df553c067052f87ca",
+          "size": [
+            640,
+            480
+          ],
+          "lossless": false
+        }
+      }
+    },
+    "north": {
+      "source_path": "previews/north.png",
+      "source_size": [
+        1200,
+        900
+      ],
+      "source_rgba_sha256": "4266768dca2750d0b83df6eacd1892573cc2cc32dcec0af5c583a6a3e6b3e639",
+      "source_bytes": 1401681,
+      "source_sha256": "4af374cab13e33b2672635e4c152e196840754323762c617b1a8f00bfebc4e62",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/88e0385d52c0f57b4b621a27ba22be3059593c98/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E9%AB%94%E8%82%B2%E9%81%8B%E5%8B%95%E5%A4%A7%E5%AD%B8/%E8%87%BA%E4%B8%AD%E6%A0%A1%E5%8D%80/buildings/ntus-changqi-building/appearance/previews/north.png",
+      "files": {
+        "previews/north.webp": {
+          "bytes": 564656,
+          "sha256": "21c91436c1d2d822d2508e8406013898a7f64c7dcdb4a8f0d4b26dabd516d008",
+          "size": [
+            1200,
+            900
+          ],
+          "lossless": true
+        },
+        "display/north-640.webp": {
+          "bytes": 14462,
+          "sha256": "320f7fa27dd3d7e684a32662aa579ec38951fbb3b46fcd63c98d66afd930fd67",
+          "size": [
+            640,
+            480
+          ],
+          "lossless": false
+        }
+      }
+    },
+    "northwest": {
+      "source_path": "previews/northwest.png",
+      "source_size": [
+        1200,
+        900
+      ],
+      "source_rgba_sha256": "c2030896cb163067caba33dbe8754a82c2b7865a73d95fc6348f50b34a7f9bd8",
+      "source_bytes": 1404118,
+      "source_sha256": "c7af98b917c0cdf2e3ce575c7bb23049b19c23c3a4c5adfccf1dbdf270bc63ce",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/88e0385d52c0f57b4b621a27ba22be3059593c98/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E9%AB%94%E8%82%B2%E9%81%8B%E5%8B%95%E5%A4%A7%E5%AD%B8/%E8%87%BA%E4%B8%AD%E6%A0%A1%E5%8D%80/buildings/ntus-changqi-building/appearance/previews/northwest.png",
+      "files": {
+        "previews/northwest.webp": {
+          "bytes": 489226,
+          "sha256": "2dec40802c63c41f5be119a8b1d9f70e61dd969ed8be3957e7945eb16ae205b3",
+          "size": [
+            1200,
+            900
+          ],
+          "lossless": true
+        },
+        "display/northwest-640.webp": {
+          "bytes": 18290,
+          "sha256": "6bb18097a75f5b00d77d89884e7e312134413af30ce9dc00dc78cf4a6edd240c",
+          "size": [
+            640,
+            480
+          ],
+          "lossless": false
+        }
+      }
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_size": [
+        1200,
+        900
+      ],
+      "source_rgba_sha256": "c322c23f32683a4ef2ce70f8e07bcdb6334c165802ae6e971a89c855337f7a30",
+      "source_bytes": 1418177,
+      "source_sha256": "84b3678592d5e3e029da9feceed68442cf5b43ffc7e7f64bc96f52d4c6c86748",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/88e0385d52c0f57b4b621a27ba22be3059593c98/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E9%AB%94%E8%82%B2%E9%81%8B%E5%8B%95%E5%A4%A7%E5%AD%B8/%E8%87%BA%E4%B8%AD%E6%A0%A1%E5%8D%80/buildings/ntus-changqi-building/appearance/previews/rear.png",
+      "files": {
+        "previews/rear.webp": {
+          "bytes": 526908,
+          "sha256": "8ef6655a082d13cf4211ee7c455403d4f3ab2a6687609895ef962d8027d04e22",
+          "size": [
+            1200,
+            900
+          ],
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "bytes": 17730,
+          "sha256": "59f0c0b23c9ce3aac4bdb8fbaeee0eca89bd7258b61d271e85ea8b29d81e39f4",
+          "size": [
+            640,
+            480
+          ],
+          "lossless": false
+        }
+      }
+    },
+    "south": {
+      "source_path": "previews/south.png",
+      "source_size": [
+        1200,
+        900
+      ],
+      "source_rgba_sha256": "9aa27562eeccd4e211303818e86264dafd1e7218d71ac5df8f5c8dbf3aff3ed4",
+      "source_bytes": 1363226,
+      "source_sha256": "1241b707b26bc6a19fb94777a87d032a70e35732b67df5d940d887f12a5118a2",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/88e0385d52c0f57b4b621a27ba22be3059593c98/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E9%AB%94%E8%82%B2%E9%81%8B%E5%8B%95%E5%A4%A7%E5%AD%B8/%E8%87%BA%E4%B8%AD%E6%A0%A1%E5%8D%80/buildings/ntus-changqi-building/appearance/previews/south.png",
+      "files": {
+        "previews/south.webp": {
+          "bytes": 524544,
+          "sha256": "84a0991490b16dacbada6b72b543275be165026912bf4952ad9576d5f7ca330b",
+          "size": [
+            1200,
+            900
+          ],
+          "lossless": true
+        },
+        "display/south-640.webp": {
+          "bytes": 15146,
+          "sha256": "1a1a277f309121837b07ccf8b2b8a030c6676ca8c4e3934c2ae748d1dfab02f7",
+          "size": [
+            640,
+            480
+          ],
+          "lossless": false
+        }
+      }
+    },
+    "southeast": {
+      "source_path": "previews/southeast.png",
+      "source_size": [
+        1200,
+        900
+      ],
+      "source_rgba_sha256": "4d8fdb32a78df0d570d3a9e4317769c18fd20b10fc46db0ec1edbc80c966364e",
+      "source_bytes": 1368129,
+      "source_sha256": "21f3105a28e75c7a380426f17fd1fb93890ff9ede09b3da06662aaa88999d3f9",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/88e0385d52c0f57b4b621a27ba22be3059593c98/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E9%AB%94%E8%82%B2%E9%81%8B%E5%8B%95%E5%A4%A7%E5%AD%B8/%E8%87%BA%E4%B8%AD%E6%A0%A1%E5%8D%80/buildings/ntus-changqi-building/appearance/previews/southeast.png",
+      "files": {
+        "previews/southeast.webp": {
+          "bytes": 458984,
+          "sha256": "cc6d8399838250eb4dd49b82610460c25907c84b4ab056689e4916a2a2582099",
+          "size": [
+            1200,
+            900
+          ],
+          "lossless": true
+        },
+        "display/southeast-640.webp": {
+          "bytes": 16980,
+          "sha256": "fedefc0a0bfb4ada7204634910260f6f67357826a52033db23f2534ed9088378",
+          "size": [
+            640,
+            480
+          ],
+          "lossless": false
+        }
+      }
+    },
+    "street": {
+      "source_path": "previews/street.png",
+      "source_size": [
+        1200,
+        900
+      ],
+      "source_rgba_sha256": "b10a74db671aa17a37b206659cd9a684b6ef842aa63a5d61596490ce74dfaffa",
+      "source_bytes": 1379437,
+      "source_sha256": "22749c99163d9f604ad5d5b6942c3924ab24b0dae3e4bc497ff1ecc71c712646",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/88e0385d52c0f57b4b621a27ba22be3059593c98/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E9%AB%94%E8%82%B2%E9%81%8B%E5%8B%95%E5%A4%A7%E5%AD%B8/%E8%87%BA%E4%B8%AD%E6%A0%A1%E5%8D%80/buildings/ntus-changqi-building/appearance/previews/street.png",
+      "files": {
+        "previews/street.webp": {
+          "bytes": 508144,
+          "sha256": "0339eb9e74ecaa69f4c6cabf7ce71f146714108e72e17f6728525888aad15c43",
+          "size": [
+            1200,
+            900
+          ],
+          "lossless": true
+        },
+        "display/street-640.webp": {
+          "bytes": 11676,
+          "sha256": "cab259fc276f3f6fa8aafdc28fb20c8fe4d3a8b6c7e283ccdaa7ab4d81e1c6de",
+          "size": [
+            640,
+            480
+          ],
+          "lossless": false
+        }
+      }
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_size": [
+        1200,
+        900
+      ],
+      "source_rgba_sha256": "1497e09823e8b8a8d1c54addcd23b71a4a97c0f53659e494be23f858729372af",
+      "source_bytes": 1416114,
+      "source_sha256": "a1d837214103f781e25d0ea79aaa8a3d6e28fba11c9eebe4a78d602814d8e10c",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/88e0385d52c0f57b4b621a27ba22be3059593c98/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E9%AB%94%E8%82%B2%E9%81%8B%E5%8B%95%E5%A4%A7%E5%AD%B8/%E8%87%BA%E4%B8%AD%E6%A0%A1%E5%8D%80/buildings/ntus-changqi-building/appearance/previews/top.png",
+      "files": {
+        "previews/top.webp": {
+          "bytes": 673602,
+          "sha256": "94b67b56252515f3131911fb42869745ffbc80f558295d8d07bee88b34304dd7",
+          "size": [
+            1200,
+            900
+          ],
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "bytes": 6868,
+          "sha256": "916a5dd3a3f0b10b6ad8fdd2f39b2e50dc088d71e3759f9661a648b163ca84c4",
+          "size": [
+            640,
+            480
+          ],
+          "lossless": false
+        }
+      }
+    }
+  }
+}
