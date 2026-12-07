@@ -1,0 +1,297 @@
+{
+  "renderer": "Blender 4.3.2 Cycles CPU",
+  "archive_commit": "22e9b02fcd96f71487548f0c3599b67643466a2a",
+  "model_sha256": {
+    "au-oxford-1999-core-appearance.3mf": "948289461e057dc9ce1de638d632141de2889dedbca0c6d04df434bf78a0ef3d",
+    "au-oxford-1999-core-appearance.blend": "2fd8c8836305d2fec210994681736b4dc6e417c33bffce5726912eae1385f3d9",
+    "face-materials.csv": "4c3834ea069f83a9c9891ebe1f82c19627a3ea70e5890b12f9fc55771191a33e",
+    "palette.json": "fa29e7d0c6ba5ac918d50839960cfc2d515522316e69e56e7592749e4e42feb3",
+    "parameters.json": "2ea947e8240e4b3fcc7c96b2bbc34a2abf639b256145aae2c077cd78bb703a5d",
+    "../model.stl": "b7966d5a426accfdf6a816a3261748512f564f245a40513f2e55e22754280406",
+    "source/render_model.py": "89abaec2747902287fb022c14df3050a2ddbcd500bd68b0d80dd5a20e834833d",
+    "source/verify_blend.py": "370292da3b759a1593b083ebb294ead0388930b78bee3775fd1a2b59089c791f",
+    "source/verify_path_buffers.py": "e71062e8aad57449af645f2783cd3ca382beac26e05c1797577fa14bfade52d0",
+    "qa/render-manifest.json": "5923563fbae1161b64906fd3317ef6704b89ef49c671eca5865e74f6936ff956"
+  },
+  "views": {
+    "front": {
+      "source_path": "previews/front.png",
+      "source_size": [
+        1200,
+        900
+      ],
+      "source_rgba_sha256": "8c9788e9df2d74a4e1925bb3debabc53b4ee556595334f4decff9f0e60db1901",
+      "source_bytes": 1295148,
+      "source_sha256": "5990b0b6ece2f2dc28bb7e34dc5eae0770fee55362dbd2dc958d6dd2862a973e",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/22e9b02fcd96f71487548f0c3599b67643466a2a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%9C%9F%E7%90%86%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E5%8D%80/buildings/au-oxford-1999-core/appearance/previews/front.png",
+      "files": {
+        "previews/front.webp": {
+          "bytes": 403640,
+          "sha256": "2b55aaccaf6fc1d70d078e6de1374fa4cb77d342f3a8bfe75f966f2c78a02a6a",
+          "size": [
+            1200,
+            900
+          ],
+          "lossless": true
+        },
+        "display/front-640.webp": {
+          "bytes": 14514,
+          "sha256": "4bbc4428eb1200db4c6a91f6a716034f700a558438e5d458a612064f5629ad9d",
+          "size": [
+            640,
+            480
+          ],
+          "lossless": false
+        }
+      }
+    },
+    "front-right": {
+      "source_path": "previews/front-right.png",
+      "source_size": [
+        1200,
+        900
+      ],
+      "source_rgba_sha256": "4bb2e53b9e081696926154c0a174f3fa2eaa29e859d62744072ecab663f089e7",
+      "source_bytes": 1291564,
+      "source_sha256": "115524cc6a87409622dff7e8b756facbd3a6231431c8adbca15d11ebac6a1db3",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/22e9b02fcd96f71487548f0c3599b67643466a2a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%9C%9F%E7%90%86%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E5%8D%80/buildings/au-oxford-1999-core/appearance/previews/front-right.png",
+      "files": {
+        "previews/front-right.webp": {
+          "bytes": 410384,
+          "sha256": "43e760d521dd7531601db5a515b2e978e5e9d66f37f15f32c432618d8b8a8b02",
+          "size": [
+            1200,
+            900
+          ],
+          "lossless": true
+        },
+        "display/front-right-640.webp": {
+          "bytes": 14088,
+          "sha256": "815f5e9dfeed3c634c10e5e7fa16bc257e96b81aa3acf1c908c6df95baeeea27",
+          "size": [
+            640,
+            480
+          ],
+          "lossless": false
+        }
+      }
+    },
+    "elevation": {
+      "source_path": "previews/elevation.png",
+      "source_size": [
+        1200,
+        900
+      ],
+      "source_rgba_sha256": "94e8489496f9008f6f78b27555640255e0a9218baccdb0cc53bd708d5688895d",
+      "source_bytes": 1247285,
+      "source_sha256": "09751f42b1b4a38e4edf04c64ae41308a93d585129ed444ec7c71c655c1bc96d",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/22e9b02fcd96f71487548f0c3599b67643466a2a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%9C%9F%E7%90%86%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E5%8D%80/buildings/au-oxford-1999-core/appearance/previews/elevation.png",
+      "files": {
+        "previews/elevation.webp": {
+          "bytes": 377390,
+          "sha256": "1cee1594549972fd318492e770a82e54fd30630202eacf42cc11a0794befb9c3",
+          "size": [
+            1200,
+            900
+          ],
+          "lossless": true
+        },
+        "display/elevation-640.webp": {
+          "bytes": 10782,
+          "sha256": "5f1c07e558ab0c17e90c99c44d42e01c8b2a3d64f08e197145500a4d0f95671e",
+          "size": [
+            640,
+            480
+          ],
+          "lossless": false
+        }
+      }
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_size": [
+        1200,
+        900
+      ],
+      "source_rgba_sha256": "26239a295a9280d2bdb248c1e70b8c595531ca7eedc1543006579b40d9f4abe3",
+      "source_bytes": 1252267,
+      "source_sha256": "23bd9dc1375d7cbb7cccc599a6c46b097193d5adfc816728c9f71f9e46946f29",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/22e9b02fcd96f71487548f0c3599b67643466a2a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%9C%9F%E7%90%86%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E5%8D%80/buildings/au-oxford-1999-core/appearance/previews/rear.png",
+      "files": {
+        "previews/rear.webp": {
+          "bytes": 406138,
+          "sha256": "ea9b5f8547ab6b351a8048d5656b51d9e08083aa24251129ae14fc01ef9482b6",
+          "size": [
+            1200,
+            900
+          ],
+          "lossless": true
+        },
+        "display/rear-640.webp": {
+          "bytes": 9502,
+          "sha256": "a51d713ecc1b65d430872f54d6755e5adff9a36131656e727ea2dbd88f93730a",
+          "size": [
+            640,
+            480
+          ],
+          "lossless": false
+        }
+      }
+    },
+    "left": {
+      "source_path": "previews/left.png",
+      "source_size": [
+        1200,
+        900
+      ],
+      "source_rgba_sha256": "2baca30e043548a4416c0cbf058f67cdfed83e5aa7c5300114f9a31213efe09c",
+      "source_bytes": 1205744,
+      "source_sha256": "34239cf073eda4370a2d71657ec99cfa16d72458ae0b5d96cf5d8cb547dd6b38",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/22e9b02fcd96f71487548f0c3599b67643466a2a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%9C%9F%E7%90%86%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E5%8D%80/buildings/au-oxford-1999-core/appearance/previews/left.png",
+      "files": {
+        "previews/left.webp": {
+          "bytes": 359396,
+          "sha256": "1952cec47f4102ff5f95d162a817951f25f1ad7849c96d7ea8cc20402c5cbfcd",
+          "size": [
+            1200,
+            900
+          ],
+          "lossless": true
+        },
+        "display/left-640.webp": {
+          "bytes": 6428,
+          "sha256": "d276bfd70f7ee41f33c698621cc187379f446d2746b728cfba2c0e8c818677a5",
+          "size": [
+            640,
+            480
+          ],
+          "lossless": false
+        }
+      }
+    },
+    "right": {
+      "source_path": "previews/right.png",
+      "source_size": [
+        1200,
+        900
+      ],
+      "source_rgba_sha256": "7ca04d5628b0d9de9c396cf2644a51f48042389f5e62bf355f889ea175ca5c3d",
+      "source_bytes": 1199162,
+      "source_sha256": "903516fea35c1e34efb609cc659bcfaa20cc0541c0b56bdccfaef218eab939b3",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/22e9b02fcd96f71487548f0c3599b67643466a2a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%9C%9F%E7%90%86%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E5%8D%80/buildings/au-oxford-1999-core/appearance/previews/right.png",
+      "files": {
+        "previews/right.webp": {
+          "bytes": 361284,
+          "sha256": "57d1a41f779b296f7004651fcfc44ffb24c8f3ade0b1d892affb005f87bd6d5c",
+          "size": [
+            1200,
+            900
+          ],
+          "lossless": true
+        },
+        "display/right-640.webp": {
+          "bytes": 5476,
+          "sha256": "07084cd0dccc0390680ed8d786900ac4e72f58cdf853c0b3222382aad2bc4344",
+          "size": [
+            640,
+            480
+          ],
+          "lossless": false
+        }
+      }
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_size": [
+        1200,
+        900
+      ],
+      "source_rgba_sha256": "4ed24c2571658a55c163b407e66a4c0c6010df423de94436d59ef98ac5a218b6",
+      "source_bytes": 1414608,
+      "source_sha256": "ce55310663113c82c9f5b5013070c74ad4cccf09c8e408330f167020f993a574",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/22e9b02fcd96f71487548f0c3599b67643466a2a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%9C%9F%E7%90%86%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E5%8D%80/buildings/au-oxford-1999-core/appearance/previews/top.png",
+      "files": {
+        "previews/top.webp": {
+          "bytes": 662308,
+          "sha256": "cf19a8f86ac3d0208baddb1fafad435bab24d02d9aa0c89e3b0743707e1b98ad",
+          "size": [
+            1200,
+            900
+          ],
+          "lossless": true
+        },
+        "display/top-640.webp": {
+          "bytes": 6916,
+          "sha256": "6c84631a5b18e19106d63b05e987681b719ede07e2d14b08f6030c39832f82d9",
+          "size": [
+            640,
+            480
+          ],
+          "lossless": false
+        }
+      }
+    },
+    "underside": {
+      "source_path": "previews/underside.png",
+      "source_size": [
+        1200,
+        900
+      ],
+      "source_rgba_sha256": "d52190806f3327d2349a0efd8479691fb742319f8a1d0743cdf9397d91803fe1",
+      "source_bytes": 1247003,
+      "source_sha256": "5bf2707cb70712bef7ee08279b28710fcf7618259060a2d202efef8ec08e5c1a",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/22e9b02fcd96f71487548f0c3599b67643466a2a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%9C%9F%E7%90%86%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E5%8D%80/buildings/au-oxford-1999-core/appearance/previews/underside.png",
+      "files": {
+        "previews/underside.webp": {
+          "bytes": 372022,
+          "sha256": "e981c02eb066c897d36a521304f90a6363124059ae7849723030c8ffb4324f6e",
+          "size": [
+            1200,
+            900
+          ],
+          "lossless": true
+        },
+        "display/underside-640.webp": {
+          "bytes": 9072,
+          "sha256": "2091a911218eb789f2ae40dd862837f4c7803790f1c7aca4df507d25a7a8a0ac",
+          "size": [
+            640,
+            480
+          ],
+          "lossless": false
+        }
+      }
+    },
+    "parapet-detail": {
+      "source_path": "previews/parapet-detail.png",
+      "source_size": [
+        1200,
+        900
+      ],
+      "source_rgba_sha256": "2f2ce622676340c240dbbbff0c7b7e4aa8683d0ea4d021c69ad00edf944a21fe",
+      "source_bytes": 1681538,
+      "source_sha256": "66fd23ccb1ebd4e7136908933cb010f0e1cb4857e848432893ab1b550436e145",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/22e9b02fcd96f71487548f0c3599b67643466a2a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%9C%9F%E7%90%86%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E5%8D%80/buildings/au-oxford-1999-core/appearance/previews/parapet-detail.png",
+      "files": {
+        "previews/parapet-detail.webp": {
+          "bytes": 981102,
+          "sha256": "e0e4b14d47028edaa4181a377debecb21e0b9082b9b88da1da49d8ebfb6f71d3",
+          "size": [
+            1200,
+            900
+          ],
+          "lossless": true
+        },
+        "display/parapet-detail-640.webp": {
+          "bytes": 22726,
+          "sha256": "89aee9e008276dd9e4d6ba6a76f506005ae0577d7ba81d48be39f6eaeaca895a",
+          "size": [
+            640,
+            480
+          ],
+          "lossless": false
+        }
+      }
+    }
+  }
+}
