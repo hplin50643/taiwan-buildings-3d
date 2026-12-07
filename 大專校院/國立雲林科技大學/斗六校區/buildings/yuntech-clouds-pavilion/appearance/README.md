@@ -2,18 +2,12 @@
 
 由既有觀雲閣 STL 的實際三角面製作，不改輪廓、不加構件、不增加模型包數。**原 STL 位元保留；2,013 頂點／4,118 三角面的座標及面序完全不變，沒有細分。** 原底座與柱廊仍為簡化幾何，不是實景完整重建。
 
-<table>
-  <tr>
-    <td align="center" valign="top"><img src="previews/front.png" alt="正面" width="240"><br>正面：粉陶塔身與石色基座</td>
-    <td align="center" valign="top"><img src="previews/rear.png" alt="背面" width="240"><br>背面：對稱近似外推</td>
-    <td align="center" valign="top"><img src="previews/elevation.png" alt="正立面" width="240"><br>正立面</td>
-  </tr>
-  <tr>
-    <td align="center" valign="top"><img src="previews/top.png" alt="頂視" width="240"><br>頂視：未見屋面保持中性</td>
-    <td></td>
-    <td></td>
-  </tr>
-</table>
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![正面：粉陶塔身與石色基座](display/front-640.webp)](previews/front.webp)<br>正面：粉陶塔身與石色基座 | [![背面：對稱近似外推](display/rear-640.webp)](previews/rear.webp)<br>背面：對稱近似外推 | [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |
+| [![頂視：未見屋面保持中性](display/top-640.webp)](previews/top.webp)<br>頂視：未見屋面保持中性 |  |  |
+
+現行 WebP 大圖與本版模型重新渲染的 RGBA 像素及尺寸一致；可點縮圖放大。[校驗資料](display/preview-proof.json)包含原 PNG 與固定歷史檔案。 [原版渲染紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/426fa4b436eec0dac11aeabd26774a33bc2b446b/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%9B%B2%E6%9E%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%96%97%E5%85%AD%E6%A0%A1%E5%8D%80/buildings/yuntech-clouds-pavilion/appearance/qa/render-manifest.json)記錄來源 PNG 的尺寸與檔案雜湊。若需重建畫面，先複製整套至暫存，在暫存的模型根目錄執行原渲染命令，再從現行發布的 appearance 目錄執行 `python verify_display.py --replay <暫存的appearance目錄>`（需 Pillow）。中間 PNG 不必加入儲存庫。
 
 ## 下載與編輯
 
@@ -36,6 +30,8 @@
 [本次來源覆核](qa/source-review.json) · [原完整來源](../sources.json) · [原模型與幾何限制](../README.md)
 
 ## 可重建與驗證
+
+重繪只在暫存副本執行；先備妥 `appearance/previews` 與 `appearance/qa` 資料夾，勿將輸出的 PNG 或場景覆寫至發布包。
 
 安裝 [依賴](source/requirements.txt)，由本資料夾上層提供原 model.stl，執行：
 

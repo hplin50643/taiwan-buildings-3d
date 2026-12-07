@@ -2,24 +2,22 @@
 
 ## 模型預覽
 
-
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![七材質外觀正面](appearance/previews/front.png)<br>七材質外觀正面 | ![背面](appearance/previews/rear.png)<br>背面 | ![頂視](appearance/previews/top.png)<br>頂視 |
+| [![正面：粉陶塔身與石色基座](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面：粉陶塔身與石色基座 | [![背面：對稱近似外推](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面：對稱近似外推 | [![頂視：未見屋面保持中性](appearance/display/top-640.webp)](appearance/previews/top.webp)<br>頂視：未見屋面保持中性 |
+
+現行 WebP 大圖與本版模型重新渲染的 RGBA 像素及尺寸一致；可點縮圖放大。[校驗資料](appearance/display/preview-proof.json)包含原 PNG 與固定歷史檔案。
 
 國立雲林科技大學／斗六校區。本件為公開來源推估的外觀縮模，不是測繪成果。涵蓋範圍：全塔外觀近似，含底層柱廊；不含天線、機電內部或周邊宿舍。
 
 ## 最新七材質外觀版（2026-10-20）
 
-
-[七材質外觀說明與來源界線](appearance/README.md) · [表面色 3MF](appearance/yuntech-appearance.3mf) · [可編輯材質場景](appearance/scene.blend) · [背面](appearance/previews/rear.png) · [頂視](appearance/previews/top.png)
-
+[七材質外觀說明與來源界線](appearance/README.md) · [表面色 3MF](appearance/yuntech-appearance.3mf) · [可編輯材質場景](appearance/scene.blend) · [背面](appearance/previews/rear.webp) · [頂視](appearance/previews/top.webp)
 
 只增加外觀材質；原 STL、幾何、原場景與歷史 QA 均保留。背面屬有限對稱配色外推，不是新測繪。3MF 非已完成切片或保證可印。
 
 ### 原單色預覽（保留歷史）
 原正背合圖（歷史檔案留存，不作本頁預覽） · 原頂視圖（歷史檔案留存，不作本頁預覽） · 原正面大圖（歷史檔案留存，不作本頁預覽） · 原背面大圖（歷史檔案留存，不作本頁預覽）
-
 
 ## 下載與重建
 - [可列印模型 model.stl](model.stl)：單位毫米，含底座最大邊不超過150毫米，本件尺寸約 76 × 76 × 150 毫米。
