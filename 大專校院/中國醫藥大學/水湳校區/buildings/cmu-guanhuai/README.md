@@ -2,22 +2,26 @@
 
 ## 模型預覽
 
-| 新材質正斜視 | 新材質來源角度 | 新材質立面 |
+|  |  |  |
 | :---: | :---: | :---: |
-| ![正斜視](appearance/front.png) | ![來源角度](appearance/source-angle.png) | ![立面](appearance/elevation.png) |
-| 新材質背向 | 新材質上視 | 外觀下載 |
-| ![背向](appearance/rear.png) | ![上視](appearance/top.png) | [材質3MF](appearance.3mf) · [Blender](appearance.blend) |
+| [<img src="../../../../../docs/display/catalog/72cfc3d3ff62c8d2b3579074-640.webp" alt="正斜視" width="240">](appearance/front.webp) | [<img src="appearance/display/source-angle-640.webp" alt="來源角度" width="240">](appearance/source-angle.webp) | [<img src="appearance/display/elevation-640.webp" alt="西向立面" width="240">](appearance/elevation.webp) |
+| 正斜視 | 來源角度 | 西向立面 |
+| [<img src="appearance/display/rear-640.webp" alt="背向" width="240">](appearance/rear.webp) | [<img src="appearance/display/left-640.webp" alt="南側" width="240">](appearance/left.webp) | [<img src="appearance/display/right-640.webp" alt="北側" width="240">](appearance/right.webp) |
+| 背向 | 南側 | 北側 |
+| [<img src="appearance/display/top-640.webp" alt="上視" width="240">](appearance/top.webp) |  |  |
+| 上視 |  |  |
 
+[彩色 3MF](appearance.3mf) · [可編輯彩色 Blender](appearance.blend) · [同一幾何 STL](model.stl)
 
 有界外觀近似，非測繪、施工圖或實體試印成果。已完成獨立數位核驗，主審接受本次限定短首段及實板側接證據；原結果與使用限制保留。
 
 
-### 外牆材料連續性補色 v3（九張原預覽保留）
+### 外牆材料連續性補色 v3
 
 前版西側已有灰白曲帶、深灰褐斜柱及深灰混合凹帶，**並非全單色**，但東半側被程式明確排除。本輪實看校方2021年報導的九張實照，含背向全景及轉角／屋頂側照，依同棟材料連續性，補原上層實帶／既有凹帶、低層曲體及東側兩低弧量體的完整原面。只將10,247個原中性面改為既有灰白／深灰家族，原彩面和RGBA／roughness不變。凹帶是混合不透明表觀代理，不是純玻璃；露台內部混合切面、無可靠分界的屋帽、水平面和人工底座仍中性。不新增窗、格線／PV或幾何，不把暖燈光塗成金色。2021-10-28是報導日期，逐張攝影日期不詳，不宣稱2026現況。
 
 
-七張新版外觀圖另含[南側](appearance/left.png)、[北側](appearance/right.png)，另可比對[同相機原版正面](appearance-review-v3/original-front.png)與[原版背面](appearance-review-v3/original-rear.png)。[材料來源及限制](APPEARANCE.md)、[本輪審核](appearance-review-v3/)。原幾何、九張預覽與歷史列印QA均保留；本輪不重跑原列印QA。這不是新棟建模、測繪復原或實體試印。
+上表七張都是最新版外觀，點圖可放大至無失真 WebP。[材料來源及限制](APPEARANCE.md)、[渲染與 WebP 校驗](appearance/RENDER-PROOF.json)、[外觀審核](appearance-review-v3/README.md)。原幾何、列印驗證及其九張輸出保留；本輪不重跑原列印驗證。這不是新棟建模、測繪復原或實體試印。
 
 ## 範圍與依據
 關懷大樓亦稱 A3 學生宿舍，2020 年完工進駐。地上13層，4–13F為宿舍；學生會舊頁記B3、校方2024防災計畫與建築師發表記B4，地下口徑差異保留，本模型不描出地下室。不是旁側卓越或創研大樓的合併模型。

@@ -1,76 +1,21 @@
 {
   "revision": "color-v3-full-facade-continuity",
   "head_basis": "123e103381f4d7eb98627857d9b720b8e497ecaa",
-  "repository_path": "中國醫藥大學/水湳校區/buildings/cmu-guanhuai",
+  "repository_path": "大專校院/中國醫藥大學/水湳校區/buildings/cmu-guanhuai",
   "scope": "10247 originally neutral complete support-plane faces: main solid and recessed bands, general lower curved volumes and existing eastern low lobes. All prior colored faces, material values and geometry retained. Official 2021 article photographs include rear overview; unshown surfaces use same-building material-family inference.",
   "geometry_verified": "appearance-review-v3/model-verification.json",
   "clean_rebuild": "appearance-review-v3/clean-rebuild-equality.json",
   "historical_reviews": "appearance-review contains retained earlier material QA. Current assignments and render hashes are bound by appearance-review-v3 and this freeze only. Original printability reports are retained, not rerun.",
   "files": [
     {
-      "path": "APPEARANCE.md",
-      "sha256": "01cc51fdd0d876a95c40344b202170f64561d6e2cf14db5bbbf5792a51e4bf71",
-      "bytes": 5378
-    },
-    {
-      "path": "README.md",
-      "sha256": "011ed5bfd9e0a33c28566b58a4c8d2d8ade359ee48025b8646f2a0d38a57d0ae",
-      "bytes": 6206
-    },
-    {
-      "path": "README.zh-TW.md",
-      "sha256": "011ed5bfd9e0a33c28566b58a4c8d2d8ade359ee48025b8646f2a0d38a57d0ae",
-      "bytes": 6206
-    },
-    {
       "path": "appearance/camera-render-records.json",
       "sha256": "752326dcde9ccdc9a1e0b8eec0da9e93ccab16ce8a6cb0a833ef71fc4a0f09f3",
       "bytes": 3116
     },
     {
-      "path": "appearance/elevation.png",
-      "sha256": "48747fcfd0cfae491d44140be407284fe57e425fbdf9b55c57241b289d5dfc1c",
-      "bytes": 900768
-    },
-    {
-      "path": "appearance/front.png",
-      "sha256": "0cf01a42b963ccd648df4ec2e0182bbe6b93fd8ec5e7d953365610776ee79a5a",
-      "bytes": 904121
-    },
-    {
-      "path": "appearance/left.png",
-      "sha256": "e4fd0afd621f3cf8fa1d79085291da37182620354afd59b2b25be655825c8ab5",
-      "bytes": 864794
-    },
-    {
-      "path": "appearance/rear.png",
-      "sha256": "0c0e7ae184e1239d2c56def318c660f4ac4e1b9b41c8ba202143fc4e227657b6",
-      "bytes": 865308
-    },
-    {
-      "path": "appearance/right.png",
-      "sha256": "0d8c4f2963446693d98696494336ca96413a493484f5ac0c82e0ed5c0eaa9cc3",
-      "bytes": 870652
-    },
-    {
-      "path": "appearance/source-angle.png",
-      "sha256": "f878e0dca3eb904127056acd4c7fb7afc7c7d98c8c0cee24a22e767c654081c4",
-      "bytes": 900093
-    },
-    {
-      "path": "appearance/top.png",
-      "sha256": "d8513945604922ff1b784f372dd7df690aff5498425d5bf289325fcfdbfcd5bd",
-      "bytes": 884242
-    },
-    {
       "path": "appearance-materials.json",
       "sha256": "d86a0ba4aaa006464e97461b5d182f6e263328181b71a8cd36c15e04127ef487",
       "bytes": 1976106
-    },
-    {
-      "path": "appearance-review-v3/README.md",
-      "sha256": "a74e0027dd725f9891635dfe95ebd4bbd3f242262d4363470db22774b523af1a",
-      "bytes": 1959
     },
     {
       "path": "appearance-review-v3/boundary-continuity-audit.json",
@@ -151,6 +96,93 @@
       "path": "sources.json",
       "sha256": "aabff85d0dc388e4c5085b18d01326de6571f8700ae0dad783ed2f5df9ecd65a",
       "bytes": 3300
+    },
+    {
+      "path": "appearance/front.webp",
+      "sha256": "cf8e3f959ffc23d17058f056ee44524c4f4d48bf2f80ecf41e359546e7a02a19",
+      "bytes": 331382
+    },
+    {
+      "path": "appearance/display/rear-640.webp",
+      "sha256": "290d95b6737b8ec87c225fa1711c7c102b0fe4ff6e1b735b280617a63c9d7ca7",
+      "bytes": 17096
+    },
+    {
+      "path": "appearance/rear.webp",
+      "sha256": "19dc005a98b4b6018dd269f8ce608a2197e4e91f2d78e3a2cf705212d71eae00",
+      "bytes": 313554
+    },
+    {
+      "path": "appearance/display/elevation-640.webp",
+      "sha256": "5f069336b5e5f0c5fad2882af80d3a144b257fb8b0a9ea88e6de02bc3465ae17",
+      "bytes": 14588
+    },
+    {
+      "path": "appearance/elevation.webp",
+      "sha256": "abf524d6cffcdf35e6cf1f3a54f28d8c7af3ce013bab16811339c5d4e20074d2",
+      "bytes": 350552
+    },
+    {
+      "path": "appearance/display/source-angle-640.webp",
+      "sha256": "48bd2074b2358575d8aca69ca3c360fe6e54ce16c1497b69c6edd6c4d4d0de8f",
+      "bytes": 21634
+    },
+    {
+      "path": "appearance/source-angle.webp",
+      "sha256": "9975a2f0d3d903967c7b4f9602794195acbb788e2b4fd6aa0ad911945d5af96a",
+      "bytes": 334140
+    },
+    {
+      "path": "appearance/display/left-640.webp",
+      "sha256": "04b3e7a28fa69756a5484ca9d8e4ea94995b7b4cf7b0bf3697ec965a1947e9d3",
+      "bytes": 14188
+    },
+    {
+      "path": "appearance/left.webp",
+      "sha256": "ebc41986ba2fe0b24f3ccb7cad5596b8bdf386408bfa8d21806a7721310ab9e0",
+      "bytes": 258762
+    },
+    {
+      "path": "appearance/display/right-640.webp",
+      "sha256": "575d61fee86fe8d28db9280b818e50f5bdc16c6d2ca934ef3ace17067fd0acf6",
+      "bytes": 13914
+    },
+    {
+      "path": "appearance/right.webp",
+      "sha256": "bee8cffb328529fdac7a5aa7bd4b818ff8d2dd5f6cd01e14dc6a7cd6896a6dd7",
+      "bytes": 258364
+    },
+    {
+      "path": "appearance/display/top-640.webp",
+      "sha256": "f5ab1169a9879095c79fcbb666304c7734f48608a1ad16b2d95b0d9c1e16f14e",
+      "bytes": 12068
+    },
+    {
+      "path": "appearance/top.webp",
+      "sha256": "bef8e9253054dcfa1e11f04e7d20d4a8d3280c38cbe875a9308ce71cf8b1f75b",
+      "bytes": 345840
+    },
+    {
+      "path": "README.md",
+      "sha256": "2120e165c577b88de7f855351d471a6c4c99068e0f9b994a7c6c2e3804caa314",
+      "bytes": 6692
+    },
+    {
+      "path": "APPEARANCE.md",
+      "sha256": "7ea2b32a63376ce5fb6db794f7d2e6d5876712de712d41f65d30f8f1ce79243c",
+      "bytes": 5687
+    },
+    {
+      "path": "appearance-review-v3/README.md",
+      "sha256": "a3d809b6ac1ce1f3751de70daac3b67956135b0118a8d3f3372eee8bb3766a6c",
+      "bytes": 2610
+    },
+    {
+      "path": "appearance/RENDER-PROOF.json",
+      "sha256": "ca241fed298bb55b7ef1196e9eb5d9c0d29b7be54c0d4d827ac70301a8573385",
+      "bytes": 10041
     }
-  ]
+  ],
+  "original_freeze_archive": "https://github.com/hplin50643/taiwan-buildings-3d/blob/02c4712e7e40ee5a7027d11f76d25a36343a55bc/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E5%9C%8B%E9%86%AB%E8%97%A5%E5%A4%A7%E5%AD%B8/%E6%B0%B4%E6%B9%B3%E6%A0%A1%E5%8D%80/buildings/cmu-guanhuai/appearance-freeze.json",
+  "display_proof": "appearance/RENDER-PROOF.json"
 }
