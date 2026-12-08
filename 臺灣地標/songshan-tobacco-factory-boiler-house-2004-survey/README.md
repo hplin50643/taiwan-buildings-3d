@@ -2,13 +2,13 @@
 
 ## 模型預覽
 
+| [![北西斜視](display/front-640.webp)](previews/front.webp) | [![南東斜視](display/rear-640.webp)](previews/rear.webp) | [![北立面](display/north_elevation-640.webp)](previews/north_elevation.webp) |
+| :---: | :---: | :---: |
 | 北西斜視（完整煙囪） | 南東斜視（完整煙囪） | 北立面 |
-|---|---|---|
-| ![北西斜視](previews/front.png) | ![南東斜視](previews/rear.png) | ![北立面](previews/north_elevation.png) |
+| [![南立面](display/south_elevation-640.webp)](previews/south_elevation.webp) | [![東立面](display/east_elevation-640.webp)](previews/east_elevation.webp) | [![西立面](display/west_elevation-640.webp)](previews/west_elevation.webp) |
 | 南立面 | 東立面 | 西立面 |
-| ![南立面](previews/south_elevation.png) | ![東立面](previews/east_elevation.png) | ![西立面](previews/west_elevation.png) |
+| [![俯視](display/top-640.webp)](previews/top.webp) | [![主體細節](display/body_detail-640.webp)](previews/body_detail.webp) | [幾何範圍](geometry-scope.json) |
 | 屋頂俯視 | 主體補充細節（此圖刻意不含煙囪頂） | 範圍示意 |
-| ![俯視](previews/top.png) | ![主體細節](previews/body_detail.png) | [幾何範圍](geometry-scope.json) |
 
 ## 時間與範圍
 
@@ -40,3 +40,5 @@ L形高層的東側第五窗位於退縮牆面。來源長向立面對連續屋�
 ## 獨立審核
 
 [獨立來源／八視圖審核](review/public-safe-review.json) 通過，但附上述重建限制；[構件重新融合與格式核對](review/model-v3-independent-check.json) 通過。乾淨重建結果見 [REBUILD-QA.json](REBUILD-QA.json)。
+
+縮圖可點開原尺寸無失真 WebP。[現行展示圖校驗](preview-webp.json) · [原始 PNG 與當時校驗紀錄（固定版本）](https://github.com/hplin50643/taiwan-buildings-3d/tree/3375fc6ccdac9092db2eb10e83993f4b9d728647/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/songshan-tobacco-factory-boiler-house-2004-survey)。現行展圖用無失真 WebP 校驗，歷史審查紀錄的 PNG 雜湊仍屬於當時版本。
