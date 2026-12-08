@@ -2,11 +2,11 @@
 
 ## 模型預覽
 
+| [![石造屋前方](display/front-640.webp)](previews/front.webp) | [![西南正面](display/front_elevation-640.webp)](previews/front_elevation.webp) | [![東北背面](display/rear-640.webp)](previews/rear.webp) |
+| :---: | :---: | :---: |
 | 西南正面斜視 | 西南低角正視 | 東北後側 |
-|---|---|---|
-| ![石造屋前方](previews/front.png) | ![西南正面](previews/front_elevation.png) | ![東北背面](previews/rear.png) |
+| [![西北端部](display/left_end-640.webp)](previews/left_end.webp) | [![屋頂配置](display/top-640.webp)](previews/top.webp) | [![突出玄關](display/entry_detail-640.webp)](previews/entry_detail.webp) |
 | 西北端面 | 屋頂俯視 | 玄關局部 |
-| ![西北端部](previews/left_end.png) | ![屋頂配置](previews/top.png) | ![突出玄關](previews/entry_detail.png) |
 
 本包依官方95年度（2006）《臺北市市定古蹟閻錫山故居修復及再利用計畫》調查圖及同期照片，研究**種能洞石造主體、前廊、中央突出玄關、後方廁所突出部與右端低服務附屋**。**不含後方山坡上另棟紅磚屋，也不是2022修復後或2026現況。** 所有預覽均是本模型實際渲染。[範圍圖](scope-plan.svg)
 
@@ -28,3 +28,5 @@ A11一樓平面、A12屋頂、A14–17四向立面、A18–19兩剖面控制量�
 ## 檔案與驗證
 
 `model.stl`／`model.3mf`為單一融合網格；`scene.blend`含唯一可見融合模型及隱藏可編輯構件，帶逐構件來源說明。`build_model.py`、`render_model.py`及[重建說明](REBUILD.md)不依賴原始照片／PDF。`QA.json`及`BLEND-QA.json`僅證明格式和數位一致性；獨立外觀審核另列`independent-review.json`。`manifest.json`和`SHA256SUMS`列正式包；原PDF／來源照片不放入公開包。
+
+縮圖可點開全尺寸無失真 WebP。[現行畫面校驗](preview-webp.json) · [原始 PNG 和原版校驗紀錄](https://github.com/hplin50643/taiwan-buildings-3d/tree/db36124c84e809bdf43bf2b8474dd30cc6325baf/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/yan-xishan-zhongneng-stone-house-survey-2006)。
