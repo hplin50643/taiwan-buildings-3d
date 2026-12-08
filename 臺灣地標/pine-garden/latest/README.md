@@ -28,4 +28,4 @@ blender -b -t 2 --python-exit-code 1 /tmp/pine-side/current.blend -P side-source
 python side-source/encode-webp.py /tmp/pine-side
 ```
 
-產出 current.3mf、current.blend 與七張對應的暫存 PNG。公開影像只使用 WebP，原 PNG、前一版材質和原重建資料保留在封存版及原套件。原目錄的說明、模型、校驗與重建流程屬前一版，不是這一版的展示入口。
+產出 current.3mf、current.blend 與七張對應的暫存 PNG。現行公開影像只使用 WebP。前一版的 PNG、原生模型、逐檔校驗與重建資料都保留在上方的固定封存版，現行資料夾不再保留副本。
