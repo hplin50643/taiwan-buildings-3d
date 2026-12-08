@@ -13,3 +13,7 @@
 18主柱/9榀/8跨、中心無柱、兩端開放、東柵西看台、淺雙坡均有生成語義與實際切片探針，不以來源READY替代製造QA。
 
 獨審修正紀錄：I柱web已改為跨接兩翼，z12實切18個連續I截面，並非三條分離直片。此修正後重新產生/驗證所有幾何與五圖，舊版hash不作此版放行依據。
+
+## 現行 WebP 與歷史 PNG
+
+[展示圖像素與雜湊](DISPLAY-WEBP.json)同時記錄原 PNG 檔案 SHA-256、RGBA 像素 SHA-256 和現行無失真 WebP。[原 QA、PNG 及校驗](https://github.com/hplin50643/taiwan-buildings-3d/tree/90409976df2c8c9b84a83720d077f06a627caf77/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%8D%97%E8%87%BA%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/stust-covered-sports-court)仍可在原提交核對；原報告未重寫。現行 `rebuild.py` 對新輸出核對模型位元及 WebP 解碼像素，不覆寫封存 QA。

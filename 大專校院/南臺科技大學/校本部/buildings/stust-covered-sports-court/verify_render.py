@@ -1,4 +1,4 @@
-"""Reopen delivered scene and rerender saved front camera; compare PNG pixels/bytes."""
+"""Reopen delivered scene and rerender saved front camera; check sealed front output and the corresponding WebP."""
 import bpy,json,struct,hashlib,tempfile
 from pathlib import Path
 A=Path(__file__).resolve().parent
@@ -10,5 +10,9 @@ with tempfile.TemporaryDirectory() as td:
   n=struct.unpack('>I',raw[pos:pos+4])[0];kind=raw[pos+4:pos+8]
   if kind not in [b'tEXt',b'zTXt',b'iTXt',b'eXIf']:clean+=raw[pos:pos+n+12]
   pos+=n+12
- assert clean==(A/'previews/front.png').read_bytes()
-(A/'qa/render-reopen-validation.json').write_text(json.dumps(dict(scene_front_camera_reopen_render_exact=True,front_sha256=hashlib.sha256(clean).hexdigest(),method='same Blender CPU Cycles seed 0, strip only PNG textual/date metadata; unchanged geometry and materials'),indent=2)+'\n')
+ proof=json.loads((A/'DISPLAY-WEBP.json').read_text())
+ front=next(v for v in proof['views'] if v['name']=='front')
+ assert hashlib.sha256((A/'scene.blend').read_bytes()).hexdigest()==proof['model']['scene.blend']
+ assert hashlib.sha256((A/front['full']).read_bytes()).hexdigest()==front['full_sha256']
+ assert hashlib.sha256(clean).hexdigest()==front['old_png_sha256']
+print('Saved front camera still reproduces the PNG bytes tied to the WebP conversion.')

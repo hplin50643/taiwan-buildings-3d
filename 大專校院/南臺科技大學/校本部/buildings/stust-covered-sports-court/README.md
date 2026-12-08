@@ -11,11 +11,13 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>![正面](previews/front.png) | 背面<br>![背面](previews/rear.png) | 正立面<br>![正立面](previews/elevation.png) |
-| 左斜視<br>![左斜視](previews/left_oblique.png) | 俯視<br>![俯視](previews/top.png) |  |
+| [![正面](../../../../../docs/display/catalog/bfa55f76e83d21fc9087173b-640.webp)](previews/front.webp)<br>正面 | [![背面](previews/display/rear-640.webp)](previews/rear.webp)<br>背面 | [![正立面](previews/display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |
+| [![左斜視](previews/display/left_oblique-640.webp)](previews/left_oblique.webp)<br>左斜視 | [![俯視](previews/display/top-640.webp)](previews/top.webp)<br>俯視 |   |
+
+點圖可開啟無失真全尺寸 WebP。
 
 ## 檔案
-`scene.blend`：可編輯頂點、9材質；`model.3mf`：每三角面材質指派；`model.stl`：同一幾何，格式本身不帶色。
+[scene.blend](scene.blend)：可編輯頂點、9材質；[model.3mf](model.3mf)：每三角面材質指派；[model.stl](model.stl)：同一幾何，格式本身不帶色。
 `build_model.py` / `render_model.py` / `rebuild.py` 可在乾淨目錄重建；`previews/`五張皆由最終mesh渲染，不是概念合成圖。
 
 ## 尺度與限制
@@ -34,6 +36,8 @@ blender -b -t 4 --python-exit-code 1 --python verify_scene.py
 blender -b -t 4 --python-exit-code 1 --python verify_render.py
 python rebuild.py --output /new/empty/path --blender blender
 ```
-需要requirements.txt依賴，Blender另裝。verify_exchange重建時可設BUILD_PYTHON為具備manifold3d/trimesh的Python。讀QA.md及各JSON，不只看命令退出碼。
+需要 requirements.txt、Pillow 與 Blender。重建請使用隔離目錄；暫存 PNG 不放入套件。verify_exchange重建時可設BUILD_PYTHON為具備manifold3d/trimesh的Python。讀QA.md及各JSON，不只看命令退出碼。
 
-本包為本地審核交付，發布與Library備份由統一發布者另處理；沒有把本地完成寫成上線。原始照片/PDF僅私研究，不包含於本包。模型與程式授權及第三方權利限制見LICENSE。
+現行展示圖已轉換為 WebP，原模型、配色與製造限制不變。原始照片/PDF僅私研究，不包含於本包。模型與程式授權及第三方權利限制見LICENSE。
+
+[現行 SHA-256](SHA256SUMS) · [WebP 與重繪像素](DISPLAY-WEBP.json) · [原始預覽與原 QA](https://github.com/hplin50643/taiwan-buildings-3d/tree/90409976df2c8c9b84a83720d077f06a627caf77/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%8D%97%E8%87%BA%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/stust-covered-sports-court)。重建請在暫存目錄執行，生成的五張 PNG 可用 `python verify_display_webp.py --rebuild-out 路徑` 比對現行 WebP 的 RGBA。
