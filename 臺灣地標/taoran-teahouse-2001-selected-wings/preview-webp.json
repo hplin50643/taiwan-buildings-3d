@@ -1,0 +1,221 @@
+{
+  "parent_commit": "3083e75008fffabcf99b666fcfbcd7cc973eda8f",
+  "renderer": "Blender 4.3.2 CPU Cycles; checked current mesh and six independent views",
+  "catalog": {
+    "path": "docs/display/catalog/b3660d59ab19be53c9aaab84-640.webp",
+    "sha256": "7222f8773592575fb3727085d2486331c057b43092eabac77d62f757a257c391",
+    "exact_front_thumbnail": true
+  },
+  "views": {
+    "front": {
+      "source": {
+        "path": "previews/front.png",
+        "commit": "3083e75008fffabcf99b666fcfbcd7cc973eda8f",
+        "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/3083e75008fffabcf99b666fcfbcd7cc973eda8f/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/taoran-teahouse-2001-selected-wings/previews/front.png",
+        "sha256": "f6ee0d8507557f80bd8c3977db503f285902bbc0fb4faf072caa50662a3e784a",
+        "bytes": 1203222,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "rgba_sha256": "da48ae627b66ea058962f28fadeb8f8e1d96750f3cc477241ea6bcffe3077df1",
+        "replay_png_bytes_identical": false
+      },
+      "full": {
+        "path": "previews/front.webp",
+        "sha256": "6b390e5dbc237fa0590b7567308cd7ea506151e8d3322f8b58a4d5f2829e6c9b",
+        "bytes": 300990,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "alpha_sha256": "ecbc9c6a8ce5483b759d5f8f640f5af587ae63113ab58abaf95ed4f288203311"
+      },
+      "thumbnail": {
+        "path": "display/front-640.webp",
+        "sha256": "7222f8773592575fb3727085d2486331c057b43092eabac77d62f757a257c391",
+        "bytes": 12744,
+        "dimensions": [
+          640,
+          480
+        ],
+        "alpha_sha256": "a682fa570213181c0f6fd50f7da5ef6f263c855222c8f7441f19227d925383a3"
+      }
+    },
+    "front_elevation": {
+      "source": {
+        "path": "previews/front_elevation.png",
+        "commit": "3083e75008fffabcf99b666fcfbcd7cc973eda8f",
+        "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/3083e75008fffabcf99b666fcfbcd7cc973eda8f/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/taoran-teahouse-2001-selected-wings/previews/front_elevation.png",
+        "sha256": "34fdb3ae94fe3df3cafbb4e4ff1592309d49c5ae092a8b5a1039e503dd049204",
+        "bytes": 1180401,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "rgba_sha256": "d074fe66cafa047779a8cc683324e9db5afdeb8af5e11e4d541755ae07b3eb8e",
+        "replay_png_bytes_identical": false
+      },
+      "full": {
+        "path": "previews/front_elevation.webp",
+        "sha256": "b23c7f3d055710e5005be4893ff1220da9231a16d025ea1c04e2393b9f0fe758",
+        "bytes": 289316,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "alpha_sha256": "ecbc9c6a8ce5483b759d5f8f640f5af587ae63113ab58abaf95ed4f288203311"
+      },
+      "thumbnail": {
+        "path": "display/front_elevation-640.webp",
+        "sha256": "1af2d549d0e7bcae8d66c292f1ce030cc188b45e840777a5d1e8ba7fd522f25a",
+        "bytes": 9776,
+        "dimensions": [
+          640,
+          480
+        ],
+        "alpha_sha256": "a682fa570213181c0f6fd50f7da5ef6f263c855222c8f7441f19227d925383a3"
+      }
+    },
+    "rear": {
+      "source": {
+        "path": "previews/rear.png",
+        "commit": "3083e75008fffabcf99b666fcfbcd7cc973eda8f",
+        "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/3083e75008fffabcf99b666fcfbcd7cc973eda8f/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/taoran-teahouse-2001-selected-wings/previews/rear.png",
+        "sha256": "1714f71667b6f02ff20204cc386b08550679752a78e88bbadc0423c7bed743de",
+        "bytes": 1179660,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "rgba_sha256": "89c35c5822703498978c413df6df7b1d25b8a59b6e5b6cc67c9a4b68d06bd450",
+        "replay_png_bytes_identical": false
+      },
+      "full": {
+        "path": "previews/rear.webp",
+        "sha256": "ed0cb1e243fffd5306c1003f6b736e0b040030329ae7fd65a3e0b77782db5214",
+        "bytes": 269802,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "alpha_sha256": "ecbc9c6a8ce5483b759d5f8f640f5af587ae63113ab58abaf95ed4f288203311"
+      },
+      "thumbnail": {
+        "path": "display/rear-640.webp",
+        "sha256": "ca60ee4c62efd6cbed31d275289a8a770104edea01b19f2640cc1b19aee6e503",
+        "bytes": 10436,
+        "dimensions": [
+          640,
+          480
+        ],
+        "alpha_sha256": "a682fa570213181c0f6fd50f7da5ef6f263c855222c8f7441f19227d925383a3"
+      }
+    },
+    "left_end": {
+      "source": {
+        "path": "previews/left_end.png",
+        "commit": "3083e75008fffabcf99b666fcfbcd7cc973eda8f",
+        "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/3083e75008fffabcf99b666fcfbcd7cc973eda8f/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/taoran-teahouse-2001-selected-wings/previews/left_end.png",
+        "sha256": "dbb26210d3776a2b3a194e962ab3274ae438bbfdd37c36745aadaea8baf24d46",
+        "bytes": 1164272,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "rgba_sha256": "f4a920d3a7816a4b7db1b000830b47ce69bc7bddd18efb6bc5c4674938d7d2fa",
+        "replay_png_bytes_identical": false
+      },
+      "full": {
+        "path": "previews/left_end.webp",
+        "sha256": "dd36c3a5f5fe4dabb5417354374d9f21d9902ac8e400b37eb2a0ee9df927c171",
+        "bytes": 243604,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "alpha_sha256": "ecbc9c6a8ce5483b759d5f8f640f5af587ae63113ab58abaf95ed4f288203311"
+      },
+      "thumbnail": {
+        "path": "display/left_end-640.webp",
+        "sha256": "b327570b50cb34c56923c65e3cd50192c207ced645ca16cc372cb8df09984d73",
+        "bytes": 7566,
+        "dimensions": [
+          640,
+          480
+        ],
+        "alpha_sha256": "a682fa570213181c0f6fd50f7da5ef6f263c855222c8f7441f19227d925383a3"
+      }
+    },
+    "top": {
+      "source": {
+        "path": "previews/top.png",
+        "commit": "3083e75008fffabcf99b666fcfbcd7cc973eda8f",
+        "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/3083e75008fffabcf99b666fcfbcd7cc973eda8f/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/taoran-teahouse-2001-selected-wings/previews/top.png",
+        "sha256": "dc4b0ef2b11433be7e32c178f308f1be6777ae9269c769fae43fa559c1eeec24",
+        "bytes": 1265331,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "rgba_sha256": "f6f50a9e4ca9fc37ade5df875dd755f9304f2bb6979cd24f57e646c97ecbf3cb",
+        "replay_png_bytes_identical": false
+      },
+      "full": {
+        "path": "previews/top.webp",
+        "sha256": "a248fbbfc913421b4137cb72bc3e7a9cc95b9319a6c0d841730bcde793825c65",
+        "bytes": 400698,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "alpha_sha256": "ecbc9c6a8ce5483b759d5f8f640f5af587ae63113ab58abaf95ed4f288203311"
+      },
+      "thumbnail": {
+        "path": "display/top-640.webp",
+        "sha256": "511df2dc905ca252067454fc22b96a2b5023600ef226bd4f7a65d7c8e267186a",
+        "bytes": 4642,
+        "dimensions": [
+          640,
+          480
+        ],
+        "alpha_sha256": "a682fa570213181c0f6fd50f7da5ef6f263c855222c8f7441f19227d925383a3"
+      }
+    },
+    "entry_detail": {
+      "source": {
+        "path": "previews/entry_detail.png",
+        "commit": "3083e75008fffabcf99b666fcfbcd7cc973eda8f",
+        "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/3083e75008fffabcf99b666fcfbcd7cc973eda8f/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/taoran-teahouse-2001-selected-wings/previews/entry_detail.png",
+        "sha256": "e29d771b96e791d7acc68f7dd786f729a4bb42e74e294265c9455a931763c1ef",
+        "bytes": 1492012,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "rgba_sha256": "5995f0c628c1dca2f5e18076731f6879abbaeedf7f27661d5f1a77f79cb1b6ab",
+        "replay_png_bytes_identical": false
+      },
+      "full": {
+        "path": "previews/entry_detail.webp",
+        "sha256": "863d4cbb7a0893bc8d32b245a3e3fc4284fd3296a0752fe5853c3921b756aa34",
+        "bytes": 682744,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "alpha_sha256": "ecbc9c6a8ce5483b759d5f8f640f5af587ae63113ab58abaf95ed4f288203311"
+      },
+      "thumbnail": {
+        "path": "display/entry_detail-640.webp",
+        "sha256": "4e5e2a2fef0f8ed20ccfca99697ca8b7ea768695ceaa2c9e337875db041c6764",
+        "bytes": 23520,
+        "dimensions": [
+          640,
+          480
+        ],
+        "alpha_sha256": "a682fa570213181c0f6fd50f7da5ef6f263c855222c8f7441f19227d925383a3"
+      }
+    }
+  }
+}

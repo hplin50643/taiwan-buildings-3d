@@ -4,11 +4,11 @@
 
 **本包只呈現2001調查期的陶然居雙翼、玄關、4.5疊房與當時已存在的玻璃加廊。西北廚房、機械室、準備室、男女廁及庭園不在模型範圍；不是修復後全棟現況，也不是北投文物館主館。** 灰色截面是人工研究封口，不能視為歷史外牆或證明附屋已拆。
 
+| [![限定範圍斜前](display/front-640.webp)](previews/front.webp) | [![限定範圍南側](display/front_elevation-640.webp)](previews/front_elevation.webp) | [![研究截界後側](display/rear-640.webp)](previews/rear.webp) |
+| :---: | :---: | :---: |
 | 斜前全景（限定範圍） | 南側全景（限定範圍） | 後側／灰截界（限定範圍） |
-|---|---|---|
-| ![限定範圍斜前](previews/front.png) | ![限定範圍南側](previews/front_elevation.png) | ![研究截界後側](previews/rear.png) |
+| [![限定範圍東側](display/left_end-640.webp)](previews/left_end.webp) | [![限定範圍頂視](display/top-640.webp)](previews/top.webp) | [![入口局部細節](display/entry_detail-640.webp)](previews/entry_detail.webp) |
 | 東側全景（限定範圍） | 頂視／雙翼錯位（限定範圍） | 入口細節（刻意局部） |
-| ![限定範圍東側](previews/left_end.png) | ![限定範圍頂視](previews/top.png) | ![入口局部細節](previews/entry_detail.png) |
 
 ## 2. 研究邊界
 
@@ -44,3 +44,5 @@
 ## 下載與導覽
 
 [STL](model.stl) · [3MF](model.3mf) · [Blender](scene.blend) · [重建](REBUILD.md) · [返回臺灣地標](../README.md)
+
+縮圖可點開全尺寸無失真 WebP。[現行畫面校驗](preview-webp.json) · [原始 PNG 和原版校驗紀錄](https://github.com/hplin50643/taiwan-buildings-3d/tree/3083e75008fffabcf99b666fcfbcd7cc973eda8f/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/taoran-teahouse-2001-selected-wings)。
