@@ -1,0 +1,221 @@
+{
+  "parent_commit": "c55f82ebe03a83d91a1f70139a09f910e26f7854",
+  "renderer": "Blender 4.3.2 CPU Cycles; checked current mesh and six independent views",
+  "catalog": {
+    "path": "docs/display/catalog/90aab94f6a1ebdf0c3790ed4-640.webp",
+    "sha256": "91370db51908837e3c35c58b6b17dacdbf128ea146da46a281869d0602625282",
+    "exact_front_thumbnail": true
+  },
+  "views": {
+    "front": {
+      "source": {
+        "path": "previews/front.png",
+        "commit": "c55f82ebe03a83d91a1f70139a09f910e26f7854",
+        "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/c55f82ebe03a83d91a1f70139a09f910e26f7854/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/tamsui-little-white-house-main-body-study/previews/front.png",
+        "sha256": "c4ce8442a46853f9e8495dd40e611feaf054a586a26ffc7e4ccb927610b442a4",
+        "bytes": 1272114,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "rgba_sha256": "7761838c540afb438205597e0c1af888798472f01289d406afc0b300274aa3d0",
+        "replay_png_bytes_identical": false
+      },
+      "full": {
+        "path": "previews/front.webp",
+        "sha256": "ca1bdd4596c39c84b48d4dcbd74c4eba31575a988a12ec398c21472c9a670de0",
+        "bytes": 389256,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "alpha_sha256": "ecbc9c6a8ce5483b759d5f8f640f5af587ae63113ab58abaf95ed4f288203311"
+      },
+      "thumbnail": {
+        "path": "display/front-640.webp",
+        "sha256": "91370db51908837e3c35c58b6b17dacdbf128ea146da46a281869d0602625282",
+        "bytes": 14544,
+        "dimensions": [
+          640,
+          480
+        ],
+        "alpha_sha256": "a682fa570213181c0f6fd50f7da5ef6f263c855222c8f7441f19227d925383a3"
+      }
+    },
+    "front_elevation": {
+      "source": {
+        "path": "previews/front_elevation.png",
+        "commit": "c55f82ebe03a83d91a1f70139a09f910e26f7854",
+        "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/c55f82ebe03a83d91a1f70139a09f910e26f7854/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/tamsui-little-white-house-main-body-study/previews/front_elevation.png",
+        "sha256": "20393409fca8c8cb67c4d2f02f6cb84229da550309c6466eead6f73ecd6fb60f",
+        "bytes": 1213545,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "rgba_sha256": "1dd6fe00f7c8c23fa0047ca913da75cefcbb72d5ffa431a966c236a951f5f499",
+        "replay_png_bytes_identical": false
+      },
+      "full": {
+        "path": "previews/front_elevation.webp",
+        "sha256": "9a9957822b2fc2c60502f338d3308f1b1d2f8639c3acbc0336bb9336c46b42f4",
+        "bytes": 305498,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "alpha_sha256": "ecbc9c6a8ce5483b759d5f8f640f5af587ae63113ab58abaf95ed4f288203311"
+      },
+      "thumbnail": {
+        "path": "display/front_elevation-640.webp",
+        "sha256": "844721fc29bb700b3fbd7af21ac23ba0cf9daef96994b64bf4d8d9285cfe78e2",
+        "bytes": 10112,
+        "dimensions": [
+          640,
+          480
+        ],
+        "alpha_sha256": "a682fa570213181c0f6fd50f7da5ef6f263c855222c8f7441f19227d925383a3"
+      }
+    },
+    "rear": {
+      "source": {
+        "path": "previews/rear.png",
+        "commit": "c55f82ebe03a83d91a1f70139a09f910e26f7854",
+        "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/c55f82ebe03a83d91a1f70139a09f910e26f7854/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/tamsui-little-white-house-main-body-study/previews/rear.png",
+        "sha256": "3e806b97cf94315c3d99656b51175f635acc31a1d002af0489f4e3eb0b783ed2",
+        "bytes": 1206690,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "rgba_sha256": "c1f8a54dff8d446e6af20ade06c14b0f93e8a18df39553c975bc933503b04df0",
+        "replay_png_bytes_identical": false
+      },
+      "full": {
+        "path": "previews/rear.webp",
+        "sha256": "4754e4bd43efce05b0204b2f5e58518b3eb75e7c89473b7a761f96d59e96cbcf",
+        "bytes": 313838,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "alpha_sha256": "ecbc9c6a8ce5483b759d5f8f640f5af587ae63113ab58abaf95ed4f288203311"
+      },
+      "thumbnail": {
+        "path": "display/rear-640.webp",
+        "sha256": "ec2ef4b867fbeb63372c60bc636f03d7926b6f4466f10b735b4f3b5d3cd34223",
+        "bytes": 9660,
+        "dimensions": [
+          640,
+          480
+        ],
+        "alpha_sha256": "a682fa570213181c0f6fd50f7da5ef6f263c855222c8f7441f19227d925383a3"
+      }
+    },
+    "left_end": {
+      "source": {
+        "path": "previews/left_end.png",
+        "commit": "c55f82ebe03a83d91a1f70139a09f910e26f7854",
+        "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/c55f82ebe03a83d91a1f70139a09f910e26f7854/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/tamsui-little-white-house-main-body-study/previews/left_end.png",
+        "sha256": "c22055d9abfe4c9f4ebf09be0744050ecbaa1544a51b57a263abe4d7aa337d75",
+        "bytes": 1198568,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "rgba_sha256": "7286840b88715d73d30775d8f9dead2f1e7a02dcd2feb3bb9e4a9260b219a249",
+        "replay_png_bytes_identical": false
+      },
+      "full": {
+        "path": "previews/left_end.webp",
+        "sha256": "a2904ca1e21253c75f5ec8b13925a25126a46cf99d4db4b32cbf6ea127b43f98",
+        "bytes": 258172,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "alpha_sha256": "ecbc9c6a8ce5483b759d5f8f640f5af587ae63113ab58abaf95ed4f288203311"
+      },
+      "thumbnail": {
+        "path": "display/left_end-640.webp",
+        "sha256": "22681715f440ff4c077fea20ed647c5ce87dbbb1f01ce9d8d8968240863064b0",
+        "bytes": 5742,
+        "dimensions": [
+          640,
+          480
+        ],
+        "alpha_sha256": "a682fa570213181c0f6fd50f7da5ef6f263c855222c8f7441f19227d925383a3"
+      }
+    },
+    "top": {
+      "source": {
+        "path": "previews/top.png",
+        "commit": "c55f82ebe03a83d91a1f70139a09f910e26f7854",
+        "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/c55f82ebe03a83d91a1f70139a09f910e26f7854/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/tamsui-little-white-house-main-body-study/previews/top.png",
+        "sha256": "f67eb0f3312236ee68d69062b08ccb41deed1282807e270e3aab76edd191f004",
+        "bytes": 1302989,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "rgba_sha256": "87cd23309906e38819b5173b2c0a55b503c9ce5bbe97bf869351fe091c899dc6",
+        "replay_png_bytes_identical": false
+      },
+      "full": {
+        "path": "previews/top.webp",
+        "sha256": "196471049e8baba3cf3f1a058c7aaa86754919c71f91ef643a71b7d7d374fd69",
+        "bytes": 462740,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "alpha_sha256": "ecbc9c6a8ce5483b759d5f8f640f5af587ae63113ab58abaf95ed4f288203311"
+      },
+      "thumbnail": {
+        "path": "display/top-640.webp",
+        "sha256": "e2e46eed39d17f10ad08a2a326a107588aa1c3bc50eeb813d0840aa42370cec4",
+        "bytes": 5404,
+        "dimensions": [
+          640,
+          480
+        ],
+        "alpha_sha256": "a682fa570213181c0f6fd50f7da5ef6f263c855222c8f7441f19227d925383a3"
+      }
+    },
+    "entry_detail": {
+      "source": {
+        "path": "previews/entry_detail.png",
+        "commit": "c55f82ebe03a83d91a1f70139a09f910e26f7854",
+        "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/c55f82ebe03a83d91a1f70139a09f910e26f7854/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/tamsui-little-white-house-main-body-study/previews/entry_detail.png",
+        "sha256": "e518dbd54dc3a1c04a9e840ce2b7b9fe088ade9af9239e69bca78233852dcc83",
+        "bytes": 1810131,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "rgba_sha256": "6cdc17d1d341fb54faf0a762b60c01c84668efa5ebfa688539913a05cb0d2741",
+        "replay_png_bytes_identical": false
+      },
+      "full": {
+        "path": "previews/entry_detail.webp",
+        "sha256": "44d687a117ace5b50a4e8c505462e9b18d30127ab0e927f73641419cbee9923e",
+        "bytes": 1053616,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "alpha_sha256": "ecbc9c6a8ce5483b759d5f8f640f5af587ae63113ab58abaf95ed4f288203311"
+      },
+      "thumbnail": {
+        "path": "display/entry_detail-640.webp",
+        "sha256": "d7ca0348ad7a05ee45e15a558cb0edc14f4c4af090f3c81c2edfe650ca97bb3d",
+        "bytes": 27714,
+        "dimensions": [
+          640,
+          480
+        ],
+        "alpha_sha256": "a682fa570213181c0f6fd50f7da5ef6f263c855222c8f7441f19227d925383a3"
+      }
+    }
+  }
+}
