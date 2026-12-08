@@ -2,11 +2,11 @@
 
 ## 模型預覽
 
+| [![紅磚屋正面](display/front-640.webp)](previews/front.webp) | [![西南正面](display/front_elevation-640.webp)](previews/front_elevation.webp) | [![後側與上層端門](display/rear-640.webp)](previews/rear.webp) |
+| :---: | :---: | :---: |
 | 西南正面斜視 | 西南低角正視 | 東北後側／東南端 |
-|---|---|---|
-| ![紅磚屋正面](previews/front.png) | ![西南正面](previews/front_elevation.png) | ![後側與上層端門](previews/rear.png) |
+| [![西北端部](display/left_end-640.webp)](previews/left_end.webp) | [![屋頂女兒牆與衛哨](display/top-640.webp)](previews/top.webp) | [![入口局部](display/entry_detail-640.webp)](previews/entry_detail.webp) |
 | 西北端面 | 屋頂俯視 | 入口與上層端門局部 |
-| ![西北端部](previews/left_end.png) | ![屋頂女兒牆與衛哨](previews/top.png) | ![入口局部](previews/entry_detail.png) |
 
 本包依官方95年度（2006）《臺北市市定古蹟閻錫山故居修復及再利用計畫》調查圖與同期照片，研究**紅磚屋兩層主體、平屋頂女兒牆及屋頂小型警備室／衛哨**。**不包含另棟種能洞石造屋、旁接低廚房、山坡或室內；不是2022修復後或2026現況。** 六張圖皆由同一融合網格實際渲染。[範圍圖](scope-plan.svg)
 
@@ -33,3 +33,5 @@ A20／21一、二樓平面、A22屋頂、A25–28四面及A29–32剖面提供�
 ## 檔案與驗證
 
 `model.stl`、`model.3mf`為單一融合網格；`scene.blend`含唯一可見融合模型及隱藏可編輯構件，保留逐構件來源說明。可用[重建說明](REBUILD.md)從腳本重建；不依賴原始PDF或照片。數位完整性見`QA.json`／`BLEND-QA.json`，來源外觀及獨立重建見review檔。正式包以`manifest.json`與`SHA256SUMS`界定；**來源原圖／PDF不公開**。
+
+縮圖可點開全尺寸無失真 WebP。[現行畫面校驗](preview-webp.json) · [原始 PNG 和原版校驗紀錄](https://github.com/hplin50643/taiwan-buildings-3d/tree/db36124c84e809bdf43bf2b8474dd30cc6325baf/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/yan-xishan-redbrick-house-survey-2006)。
