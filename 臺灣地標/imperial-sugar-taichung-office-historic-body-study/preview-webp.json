@@ -1,0 +1,221 @@
+{
+  "parent_commit": "bfa8fe0d69dbd3f4007145ad8b2314a799a2868e",
+  "renderer": "Blender 4.3.2 CPU Cycles; checked current mesh and six independent views",
+  "catalog": {
+    "path": "docs/display/catalog/fd88a522cf5479fa2237e093-640.webp",
+    "sha256": "25999b5b3647befde622ef8a14ba6161be0462deec4047f23b6a05929759a555",
+    "exact_front_thumbnail": true
+  },
+  "views": {
+    "front": {
+      "source": {
+        "path": "previews/front.png",
+        "commit": "bfa8fe0d69dbd3f4007145ad8b2314a799a2868e",
+        "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/bfa8fe0d69dbd3f4007145ad8b2314a799a2868e/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/imperial-sugar-taichung-office-historic-body-study/previews/front.png",
+        "sha256": "1a887e809a8cf08d98caeffd775992a6829c427ef675fc1f5acaafb341034331",
+        "bytes": 1203347,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "rgba_sha256": "4405fddd2f6ef8d4bab2cef9f2291c7430ef66ac94230a3274fe75edbeeb3e0d",
+        "replay_png_bytes_identical": false
+      },
+      "full": {
+        "path": "previews/front.webp",
+        "sha256": "4935f602a04d882640dc64425e2a37d7cb1717bdc0392823ef8c3101dd50a374",
+        "bytes": 281650,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "alpha_sha256": "ecbc9c6a8ce5483b759d5f8f640f5af587ae63113ab58abaf95ed4f288203311"
+      },
+      "thumbnail": {
+        "path": "display/front-640.webp",
+        "sha256": "25999b5b3647befde622ef8a14ba6161be0462deec4047f23b6a05929759a555",
+        "bytes": 12288,
+        "dimensions": [
+          640,
+          480
+        ],
+        "alpha_sha256": "a682fa570213181c0f6fd50f7da5ef6f263c855222c8f7441f19227d925383a3"
+      }
+    },
+    "front_elevation": {
+      "source": {
+        "path": "previews/front_elevation.png",
+        "commit": "bfa8fe0d69dbd3f4007145ad8b2314a799a2868e",
+        "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/bfa8fe0d69dbd3f4007145ad8b2314a799a2868e/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/imperial-sugar-taichung-office-historic-body-study/previews/front_elevation.png",
+        "sha256": "51be11ab26ff4f95d18d5848e56088f438c145ff50fff7e08cd3ac67a8d6aa5d",
+        "bytes": 1121553,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "rgba_sha256": "7e7a0c95c06db76d044e117992601c30ae265c6ecdd5af532e1b47123fe5d4b7",
+        "replay_png_bytes_identical": false
+      },
+      "full": {
+        "path": "previews/front_elevation.webp",
+        "sha256": "c7bdbba43da61a1b1a914ae339a5f73d588910cf928f9293e7af276080d59e1b",
+        "bytes": 224922,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "alpha_sha256": "ecbc9c6a8ce5483b759d5f8f640f5af587ae63113ab58abaf95ed4f288203311"
+      },
+      "thumbnail": {
+        "path": "display/front_elevation-640.webp",
+        "sha256": "2d1add4246dabdd72f640ab533409cfcd9bee2cee3e20e3b01c4c6b75e307f89",
+        "bytes": 8496,
+        "dimensions": [
+          640,
+          480
+        ],
+        "alpha_sha256": "a682fa570213181c0f6fd50f7da5ef6f263c855222c8f7441f19227d925383a3"
+      }
+    },
+    "rear": {
+      "source": {
+        "path": "previews/rear.png",
+        "commit": "bfa8fe0d69dbd3f4007145ad8b2314a799a2868e",
+        "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/bfa8fe0d69dbd3f4007145ad8b2314a799a2868e/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/imperial-sugar-taichung-office-historic-body-study/previews/rear.png",
+        "sha256": "24f03639b9a5f0d09fe4653ddd5941c10c7a05902ff614ea6d7321895a05e513",
+        "bytes": 1168984,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "rgba_sha256": "7f336d189b618f6c381fe041e91374e5f4510ea22ff051ff257c833fc05bc691",
+        "replay_png_bytes_identical": false
+      },
+      "full": {
+        "path": "previews/rear.webp",
+        "sha256": "6116a0d7962bb667b70c7ddcc95c2dae2e8dd8ce7007d1ab75778946732c3a99",
+        "bytes": 249954,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "alpha_sha256": "ecbc9c6a8ce5483b759d5f8f640f5af587ae63113ab58abaf95ed4f288203311"
+      },
+      "thumbnail": {
+        "path": "display/rear-640.webp",
+        "sha256": "70bd21f9d2651e48eaf2893d7c02406c3b44ca3dda1117ce2d7c0b9058f0b66f",
+        "bytes": 9272,
+        "dimensions": [
+          640,
+          480
+        ],
+        "alpha_sha256": "a682fa570213181c0f6fd50f7da5ef6f263c855222c8f7441f19227d925383a3"
+      }
+    },
+    "left_end": {
+      "source": {
+        "path": "previews/left_end.png",
+        "commit": "bfa8fe0d69dbd3f4007145ad8b2314a799a2868e",
+        "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/bfa8fe0d69dbd3f4007145ad8b2314a799a2868e/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/imperial-sugar-taichung-office-historic-body-study/previews/left_end.png",
+        "sha256": "b2dbd68756594fa4972973e39d6d1bfb9b89b8159c6f08b203a49f41e25a101c",
+        "bytes": 1059382,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "rgba_sha256": "79e57d93c92a6ac99ea28ed6f90a9e0db6b34e2382978a7a156c2b96acaef8ca",
+        "replay_png_bytes_identical": false
+      },
+      "full": {
+        "path": "previews/left_end.webp",
+        "sha256": "f80fe274f37a7a4592328d2370eee89c99c2124213565aaa5d8161592c8605ab",
+        "bytes": 111082,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "alpha_sha256": "ecbc9c6a8ce5483b759d5f8f640f5af587ae63113ab58abaf95ed4f288203311"
+      },
+      "thumbnail": {
+        "path": "display/left_end-640.webp",
+        "sha256": "0e5b70d7e438068be29ae99ea39755c24484ec434cad6a21caab4252d8f62224",
+        "bytes": 3812,
+        "dimensions": [
+          640,
+          480
+        ],
+        "alpha_sha256": "a682fa570213181c0f6fd50f7da5ef6f263c855222c8f7441f19227d925383a3"
+      }
+    },
+    "top": {
+      "source": {
+        "path": "previews/top.png",
+        "commit": "bfa8fe0d69dbd3f4007145ad8b2314a799a2868e",
+        "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/bfa8fe0d69dbd3f4007145ad8b2314a799a2868e/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/imperial-sugar-taichung-office-historic-body-study/previews/top.png",
+        "sha256": "da36aa3fad0aa39d56071b0839a5ffdcbe5b69148e3a2f936208f57e892a4cab",
+        "bytes": 1234083,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "rgba_sha256": "04994886d010b0c5280f60078c20148f41bb109efc5d8c85b0dfd3907cd2a369",
+        "replay_png_bytes_identical": false
+      },
+      "full": {
+        "path": "previews/top.webp",
+        "sha256": "c55e53a424902fe3defd9c4e0b44471caa66526d95d15c90920493c6fbb136f9",
+        "bytes": 362552,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "alpha_sha256": "ecbc9c6a8ce5483b759d5f8f640f5af587ae63113ab58abaf95ed4f288203311"
+      },
+      "thumbnail": {
+        "path": "display/top-640.webp",
+        "sha256": "01e9203abea2c7d9d485b5c32ad28f9c9e87d2fb6a95e05948b2e7a32606a25c",
+        "bytes": 3928,
+        "dimensions": [
+          640,
+          480
+        ],
+        "alpha_sha256": "a682fa570213181c0f6fd50f7da5ef6f263c855222c8f7441f19227d925383a3"
+      }
+    },
+    "entry_detail": {
+      "source": {
+        "path": "previews/entry_detail.png",
+        "commit": "bfa8fe0d69dbd3f4007145ad8b2314a799a2868e",
+        "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/bfa8fe0d69dbd3f4007145ad8b2314a799a2868e/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/imperial-sugar-taichung-office-historic-body-study/previews/entry_detail.png",
+        "sha256": "687903f124f21ae499712ccfdabe43c63a7e2c4d81e795a507cbe90a76c62941",
+        "bytes": 1583764,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "rgba_sha256": "1026caa0dd577209889a11f06ece99598223184348eea9bf1d4dd0502d847080",
+        "replay_png_bytes_identical": false
+      },
+      "full": {
+        "path": "previews/entry_detail.webp",
+        "sha256": "969a129d18e90ee68f6f2bb521e0b312b361e0e16f5cbdeef2c2ef4162d1ace6",
+        "bytes": 837726,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "alpha_sha256": "ecbc9c6a8ce5483b759d5f8f640f5af587ae63113ab58abaf95ed4f288203311"
+      },
+      "thumbnail": {
+        "path": "display/entry_detail-640.webp",
+        "sha256": "928b39097142cb11b00458fe56c7d1ff9fb88f356030e76ead1ad4bde1f541a9",
+        "bytes": 21280,
+        "dimensions": [
+          640,
+          480
+        ],
+        "alpha_sha256": "a682fa570213181c0f6fd50f7da5ef6f263c855222c8f7441f19227d925383a3"
+      }
+    }
+  }
+}

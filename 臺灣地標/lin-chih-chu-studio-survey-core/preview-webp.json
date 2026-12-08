@@ -1,0 +1,221 @@
+{
+  "parent_commit": "bfa8fe0d69dbd3f4007145ad8b2314a799a2868e",
+  "renderer": "Blender 4.3.2 CPU Cycles; checked current mesh and six independent views",
+  "catalog": {
+    "path": "docs/display/catalog/593b7b89cbc37852345994cb-640.webp",
+    "sha256": "084ba0b2520d10923803dc04e33f13ba2ce7bd0d17ccf50dca25177ddcde3d55",
+    "exact_front_thumbnail": true
+  },
+  "views": {
+    "front": {
+      "source": {
+        "path": "previews/front.png",
+        "commit": "bfa8fe0d69dbd3f4007145ad8b2314a799a2868e",
+        "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/bfa8fe0d69dbd3f4007145ad8b2314a799a2868e/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/lin-chih-chu-studio-survey-core/previews/front.png",
+        "sha256": "0a711c741f1600f1eb8583ab06c0f41e4703e492e5e5ba8c6a3a85c6f8289ced",
+        "bytes": 1262315,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "rgba_sha256": "f045e8160d7114fc41ab77d1fce77f28690739a8e5cf891169b45ab867abdba8",
+        "replay_png_bytes_identical": false
+      },
+      "full": {
+        "path": "previews/front.webp",
+        "sha256": "e46bfa0642373ad5d9ab55f069842bd75c5c67e0f9f7a92b923fe85ccc5af2d6",
+        "bytes": 378508,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "alpha_sha256": "ecbc9c6a8ce5483b759d5f8f640f5af587ae63113ab58abaf95ed4f288203311"
+      },
+      "thumbnail": {
+        "path": "display/front-640.webp",
+        "sha256": "084ba0b2520d10923803dc04e33f13ba2ce7bd0d17ccf50dca25177ddcde3d55",
+        "bytes": 17956,
+        "dimensions": [
+          640,
+          480
+        ],
+        "alpha_sha256": "a682fa570213181c0f6fd50f7da5ef6f263c855222c8f7441f19227d925383a3"
+      }
+    },
+    "front_elevation": {
+      "source": {
+        "path": "previews/front_elevation.png",
+        "commit": "bfa8fe0d69dbd3f4007145ad8b2314a799a2868e",
+        "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/bfa8fe0d69dbd3f4007145ad8b2314a799a2868e/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/lin-chih-chu-studio-survey-core/previews/front_elevation.png",
+        "sha256": "97d022bede02f05f346d195582b1b3999704bf7fdde174cb82f90d8ce360f7d0",
+        "bytes": 1202546,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "rgba_sha256": "1d709bd74403901dce590569437b89eca5c56b8d9a71b58c2297fc718a815941",
+        "replay_png_bytes_identical": false
+      },
+      "full": {
+        "path": "previews/front_elevation.webp",
+        "sha256": "665e8ae29ebb48402e74cc81ae3e96344ff0e2527c733ad116645a99170a7fb2",
+        "bytes": 331190,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "alpha_sha256": "ecbc9c6a8ce5483b759d5f8f640f5af587ae63113ab58abaf95ed4f288203311"
+      },
+      "thumbnail": {
+        "path": "display/front_elevation-640.webp",
+        "sha256": "9aaafa760cf4da1057e02682bf542528165e7d29cd164cbe35aae729a5a5775e",
+        "bytes": 8206,
+        "dimensions": [
+          640,
+          480
+        ],
+        "alpha_sha256": "a682fa570213181c0f6fd50f7da5ef6f263c855222c8f7441f19227d925383a3"
+      }
+    },
+    "rear": {
+      "source": {
+        "path": "previews/rear.png",
+        "commit": "bfa8fe0d69dbd3f4007145ad8b2314a799a2868e",
+        "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/bfa8fe0d69dbd3f4007145ad8b2314a799a2868e/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/lin-chih-chu-studio-survey-core/previews/rear.png",
+        "sha256": "53392d441dff44c66e69d8a1e398b380251da4fd2822cbfe64b732301049fc6a",
+        "bytes": 1189236,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "rgba_sha256": "3db0913acbd11e39fa5264780cb4a5a6f2eed01aaa8e9209ac3707da5e5e3ade",
+        "replay_png_bytes_identical": false
+      },
+      "full": {
+        "path": "previews/rear.webp",
+        "sha256": "dcbf61ed4e0e0cc3b8c260d4245bbb5f6c5211eed57a7bb41a45509f58b5ec8e",
+        "bytes": 318338,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "alpha_sha256": "ecbc9c6a8ce5483b759d5f8f640f5af587ae63113ab58abaf95ed4f288203311"
+      },
+      "thumbnail": {
+        "path": "display/rear-640.webp",
+        "sha256": "09782e46df6f4f4fbd33612b9203140e0a311a59e7ac1c922d4988f60170f7c1",
+        "bytes": 12768,
+        "dimensions": [
+          640,
+          480
+        ],
+        "alpha_sha256": "a682fa570213181c0f6fd50f7da5ef6f263c855222c8f7441f19227d925383a3"
+      }
+    },
+    "left_end": {
+      "source": {
+        "path": "previews/left_end.png",
+        "commit": "bfa8fe0d69dbd3f4007145ad8b2314a799a2868e",
+        "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/bfa8fe0d69dbd3f4007145ad8b2314a799a2868e/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/lin-chih-chu-studio-survey-core/previews/left_end.png",
+        "sha256": "f191d124e1a9ef869c9fd00ef044554bf46c81a4f75ae461481849367eee54b4",
+        "bytes": 1158859,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "rgba_sha256": "15c93a7dff3132969cddd292ed7ac8544e9624402ffe0eca6edec279cd1fe7ba",
+        "replay_png_bytes_identical": false
+      },
+      "full": {
+        "path": "previews/left_end.webp",
+        "sha256": "c4bb29e55b9fa7255d0b8c1b40684abe0ce25f51592bc88922af29d879e3c065",
+        "bytes": 217922,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "alpha_sha256": "ecbc9c6a8ce5483b759d5f8f640f5af587ae63113ab58abaf95ed4f288203311"
+      },
+      "thumbnail": {
+        "path": "display/left_end-640.webp",
+        "sha256": "5a5e911734572b7e8b8b0c6d1c780e248b6aba6f6cc5156e7795a6271450d5f0",
+        "bytes": 7514,
+        "dimensions": [
+          640,
+          480
+        ],
+        "alpha_sha256": "a682fa570213181c0f6fd50f7da5ef6f263c855222c8f7441f19227d925383a3"
+      }
+    },
+    "top": {
+      "source": {
+        "path": "previews/top.png",
+        "commit": "bfa8fe0d69dbd3f4007145ad8b2314a799a2868e",
+        "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/bfa8fe0d69dbd3f4007145ad8b2314a799a2868e/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/lin-chih-chu-studio-survey-core/previews/top.png",
+        "sha256": "2e7af9cbe02403af99610bd78e59e5a31051530636b7701b06e443cbe499ab3a",
+        "bytes": 1199990,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "rgba_sha256": "1fa2a8f6ae27d6ee8f78a7d0576d91b7121b0cf97e51ba22657fc7964b42a268",
+        "replay_png_bytes_identical": false
+      },
+      "full": {
+        "path": "previews/top.webp",
+        "sha256": "20d6e388d277eedb2caa3865c4dd00238b9c5b2464e5df6b4afa99814ae16f5a",
+        "bytes": 340750,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "alpha_sha256": "ecbc9c6a8ce5483b759d5f8f640f5af587ae63113ab58abaf95ed4f288203311"
+      },
+      "thumbnail": {
+        "path": "display/top-640.webp",
+        "sha256": "b7ef8c1a117cdb7ed4e00e49d3beb733b0e3b8b22d999e4d116e7af9922fa049",
+        "bytes": 4578,
+        "dimensions": [
+          640,
+          480
+        ],
+        "alpha_sha256": "a682fa570213181c0f6fd50f7da5ef6f263c855222c8f7441f19227d925383a3"
+      }
+    },
+    "entry_detail": {
+      "source": {
+        "path": "previews/entry_detail.png",
+        "commit": "bfa8fe0d69dbd3f4007145ad8b2314a799a2868e",
+        "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/bfa8fe0d69dbd3f4007145ad8b2314a799a2868e/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/lin-chih-chu-studio-survey-core/previews/entry_detail.png",
+        "sha256": "c3905b12132ab40eae40c0e2d7b4831cc8ac26606aebf049d249cf013d67fb34",
+        "bytes": 1666232,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "rgba_sha256": "4e620d8b258d1dc7cdb5699f5260a9c1711f63b86c32a8b0439ac24963fa55cf",
+        "replay_png_bytes_identical": false
+      },
+      "full": {
+        "path": "previews/entry_detail.webp",
+        "sha256": "2b8834b5a00d94451f65a9c14c90ebd87630d173708aa65e50d7dee9c3eabdb2",
+        "bytes": 923132,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "alpha_sha256": "ecbc9c6a8ce5483b759d5f8f640f5af587ae63113ab58abaf95ed4f288203311"
+      },
+      "thumbnail": {
+        "path": "display/entry_detail-640.webp",
+        "sha256": "d87e6d491edb59ff15b43559adb4d44e654a5d9a097fda10484a2ca8ab233d7c",
+        "bytes": 33062,
+        "dimensions": [
+          640,
+          480
+        ],
+        "alpha_sha256": "a682fa570213181c0f6fd50f7da5ef6f263c855222c8f7441f19227d925383a3"
+      }
+    }
+  }
+}

@@ -2,11 +2,11 @@
 
 ## 模型預覽
 
+| [![雙併核心與東南畫室限定研究](display/front-640.webp)](previews/front.webp) | [![調查期主體南側，非全館現況](display/front_elevation-640.webp)](previews/front_elevation.webp) | [![人工封閉研究截界，不代表原建築後立面](display/rear-640.webp)](previews/rear.webp) |
+| :---: | :---: | :---: |
 | 調查主體截取 | 南側主體截取 | 北研究截界（非既有後牆） |
-|---|---|---|
-| ![雙併核心與東南畫室限定研究](previews/front.png) | ![調查期主體南側，非全館現況](previews/front_elevation.png) | ![人工封閉研究截界，不代表原建築後立面](previews/rear.png) |
+| [![西端部分依調查圖推定](display/left_end-640.webp)](previews/left_end.webp) | [![主體截取屋頂，不含未核附屋](display/top-640.webp)](previews/top.webp) | [![西側入口研究細節](display/entry_detail-640.webp)](previews/entry_detail.webp) |
 | 西端與服務翼截取 | 主體屋頂研究 | 西玄關與窗局部 |
-| ![西端部分依調查圖推定](previews/left_end.png) | ![主體截取屋頂，不含未核附屋](previews/top.png) | ![西側入口研究細節](previews/entry_detail.png) |
 
 ## 2. 範圍與時相
 
@@ -31,3 +31,5 @@
 ## 下載與導覽
 
 [STL](model.stl) · [3MF](model.3mf) · [Blender](scene.blend) · [重建](REBUILD.md) · [返回臺灣地標](../README.md)
+
+縮圖可點開全尺寸無失真 WebP。[現行畫面校驗](preview-webp.json) · [原始 PNG 和原版校驗紀錄](https://github.com/hplin50643/taiwan-buildings-3d/tree/bfa8fe0d69dbd3f4007145ad8b2314a799a2868e/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/lin-chih-chu-studio-survey-core)。
