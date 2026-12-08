@@ -17,3 +17,15 @@ opening-positions.json 是作者量圖控制；script 可在無網路、無原�
 Cycles 40 samples、seed 0、固定4執行緒、1800×950；七整體與兩刻意裁切細節。normalize_previews.py 只去 PNG 時間／主機metadata，不改像素。相同環境以五幾何檔與九PNG逐byte比對；BLEND重開採語意及網格檢查，不要求二進位相同。不同版本／CPU可能改變網格序或像素。未物理試印。
 
 獨立幾何檢查：於根目錄執行 `python review/check_model.py .`。此程式不取代逐張視覺與來源審查。
+
+
+### 校驗目前的展示圖
+
+```bash
+preview_dir="$(mktemp -d)"
+cp mesh-data.npz editable-parts.json construction-parts.json "$preview_dir/"
+blender -b -t 4 --python-exit-code 19 -P render_model.py -- --out "$preview_dir"
+python verify_display.py --replay "$preview_dir"
+```
+
+現行交付的 SHA-256 與圖片格式可另用 `sha256sum -c SHA256SUMS` 或 `python verify_display.py` 校驗（Python 需 Pillow）。獨立渲染只在暫存資料夾產生 PNG，以解碼後 RGBA 與已發布無失真 WebP 比較，不改現行圖片。舊版 PNG 與校驗連結見 README。
