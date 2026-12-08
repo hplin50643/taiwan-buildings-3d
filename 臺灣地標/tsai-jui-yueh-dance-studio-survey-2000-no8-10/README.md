@@ -2,11 +2,11 @@
 
 ## 模型預覽
 
+| [![8／10號推定前方](display/front-640.webp)](previews/front.webp) | [![調查北向立面](display/front_elevation-640.webp)](previews/front_elevation.webp) | [![調查南向後側](display/rear-640.webp)](previews/rear.webp) |
+| :---: | :---: | :---: |
 | 8／10號前方 | 來源北向街面 | 來源南向後側 |
-|---|---|---|
-| ![8／10號推定前方](previews/front.png) | ![調查北向立面](previews/front_elevation.png) | ![調查南向後側](previews/rear.png) |
+| [![8號側面研究](display/left_end-640.webp)](previews/left_end.webp) | [![報告推定屋頂研究](display/top-640.webp)](previews/top.webp) | [![10號入口局部](display/entry_detail-640.webp)](previews/entry_detail.webp) |
 | 8號側面 | 推定屋頂 | 10號退入入口局部 |
-| ![8號側面研究](previews/left_end.png) | ![報告推定屋頂研究](previews/top.png) | ![10號入口局部](previews/entry_detail.png) |
 
 本包依官方調查報告的2000年4月30日附圖，研究**8／10號古蹟本體（1–5軸）**之外觀形制；相連12號、園景、圍牆、室內與家具不建。**完整屋頂含原報告以殘瓦及相鄰12號推知的形制，並非火災後完整實存證明；本包不是1999災後廢墟模型，也不是2007修後或2026現況。** 右端灰色封口是人為研究截界，不是現場東立面。[範圍圖](scope-plan.svg)
 
@@ -36,3 +36,5 @@ model.stl／model.3mf為融合網格；scene.blend含唯一可見融合模型與
 ## 下載與導覽
 
 [STL](model.stl) · [3MF](model.3mf) · [Blender](scene.blend) · [重建](REBUILD.md) · [返回臺灣地標](../README.md)
+
+縮圖可點開全尺寸無失真 WebP。[現行畫面校驗](preview-webp.json) · [原始 PNG 和原版校驗紀錄](https://github.com/hplin50643/taiwan-buildings-3d/tree/3083e75008fffabcf99b666fcfbcd7cc973eda8f/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/tsai-jui-yueh-dance-studio-survey-2000-no8-10)。
