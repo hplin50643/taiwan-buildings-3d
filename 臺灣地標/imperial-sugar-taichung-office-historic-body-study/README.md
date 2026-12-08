@@ -2,11 +2,11 @@
 
 ## 模型預覽
 
+| [![歷史主體正面](display/front-640.webp)](previews/front.webp) | [![歷史主體正立面](display/front_elevation-640.webp)](previews/front_elevation.webp) | [![歷史主體背面；不含新增南棚](display/rear-640.webp)](previews/rear.webp) |
+| :---: | :---: | :---: |
 | 正面主體 | 正立面 | 背面主體 |
-|---|---|---|
-| ![歷史主體正面](previews/front.png) | ![歷史主體正立面](previews/front_elevation.png) | ![歷史主體背面；不含新增南棚](previews/rear.png) |
+| [![歷史主體西端](display/left_end-640.webp)](previews/left_end.webp) | [![歷史主體屋頂](display/top-640.webp)](previews/top.webp) | [![主入口局部](display/entry_detail-640.webp)](previews/entry_detail.webp) |
 | 西端主體 | 屋頂與範圍 | 入口局部 |
-| ![歷史主體西端](previews/left_end.png) | ![歷史主體屋頂](previews/top.png) | ![主入口局部](previews/entry_detail.png) |
 
 ## 2. 範圍與證據
 
@@ -32,3 +32,5 @@
 ## 下載與導覽
 
 [STL](model.stl) · [3MF](model.3mf) · [Blender](scene.blend) · [重建](REBUILD.md) · [返回臺灣地標](../README.md)
+
+縮圖可點開全尺寸無失真 WebP。[現行畫面校驗](preview-webp.json) · [原始 PNG 和原版校驗紀錄](https://github.com/hplin50643/taiwan-buildings-3d/tree/bfa8fe0d69dbd3f4007145ad8b2314a799a2868e/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/imperial-sugar-taichung-office-historic-body-study)。
