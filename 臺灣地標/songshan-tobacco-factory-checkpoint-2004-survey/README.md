@@ -2,13 +2,13 @@
 
 ## 模型預覽
 
+| [![南東斜視](display/front-640.webp)](previews/front.webp) | [![北西斜視](display/rear-640.webp)](previews/rear.webp) | [![北立面](display/north_elevation-640.webp)](previews/north_elevation.webp) |
+| :---: | :---: | :---: |
 | 南東斜視 | 北西斜視 | 北立面 |
-|---|---|---|
-| ![南東斜視](previews/front.png) | ![北西斜視](previews/rear.png) | ![北立面](previews/north_elevation.png) |
+| [![南立面](display/south_elevation-640.webp)](previews/south_elevation.webp) | [![東立面](display/east_elevation-640.webp)](previews/east_elevation.webp) | [![西立面](display/west_elevation-640.webp)](previews/west_elevation.webp) |
 | 南立面 | 東立面 | 西立面 |
-| ![南立面](previews/south_elevation.png) | ![東立面](previews/east_elevation.png) | ![西立面](previews/west_elevation.png) |
+| [![四坡屋頂](display/top-640.webp)](previews/top.webp) | [![細節](display/body_detail-640.webp)](previews/body_detail.webp) | [重建範圍](geometry-scope.json) |
 | 屋頂俯視 | 門窗細節 | 範圍 |
-| ![四坡屋頂](previews/top.png) | ![細節](previews/body_detail.png) | [重建範圍](geometry-scope.json) |
 
 ## 時期與範圍
 
@@ -39,3 +39,5 @@ PDF341是育嬰室門窗表，未套用；PDF116平面病害圖標題誤列倉�
 [來源預審](review/source-preflight.json) · [構件／格式獨立驗證](review/model-independent-check.json)。範圍仍受圖尺約數及病害簡化限制。
 
 [最終八圖與來源獨立審核](review/public-safe-review.json)通過；[乾淨重建比對](REBUILD-QA.json)記錄五個幾何／構件檔及八張PNG逐位元相同，場景重開通過。
+
+縮圖可點開原尺寸無失真 WebP。[現行展示圖校驗](preview-webp.json) · [原始 PNG 與當時校驗紀錄（固定版本）](https://github.com/hplin50643/taiwan-buildings-3d/tree/3375fc6ccdac9092db2eb10e83993f4b9d728647/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/songshan-tobacco-factory-checkpoint-2004-survey)。現行展圖用無失真 WebP 校驗，歷史審查紀錄的 PNG 雜湊仍屬於當時版本。
