@@ -18,3 +18,15 @@ blender -b scene.blend -t 4 --python verify_scene.py
 Cycles 40 samples、seed 0、固定4執行緒，1800×950、七張完整視圖加兩張刻意裁切細節。PNG用 `normalize_previews.py` 移除主機路徑／時間metadata。對相同環境的乾淨重建比較五項幾何資料與九張PNG逐byte；BLEND做語意、網格、來源、外部影像檢查，不要求二進位檔逐byte一致。
 
 不同Blender／Manifold版本、CPU或平台可能改變像素／布林三角形順序；請以本包 `REBUILD-QA.json` 記錄的環境為準。未做物理試印。
+
+
+### 校驗目前的展示圖
+
+```bash
+preview_dir="$(mktemp -d)"
+cp mesh-data.npz editable-parts.json construction-parts.json "$preview_dir/"
+blender -b -t 4 --python-exit-code 19 -P render_model.py -- --out "$preview_dir"
+python verify_display.py --replay "$preview_dir"
+```
+
+現行交付的 SHA-256 與圖片格式可另用 `sha256sum -c SHA256SUMS` 或 `python verify_display.py` 校驗（Python 需 Pillow）。獨立渲染只在暫存資料夾產生 PNG，以解碼後 RGBA 與已發布無失真 WebP 比較，不改現行圖片。舊版 PNG 與校驗連結見 README。
