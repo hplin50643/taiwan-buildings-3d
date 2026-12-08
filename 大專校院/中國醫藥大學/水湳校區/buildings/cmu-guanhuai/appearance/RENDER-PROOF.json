@@ -1,0 +1,224 @@
+{
+  "revision": "color-v3-full-facade-continuity",
+  "original_commit": "02c4712e7e40ee5a7027d11f76d25a36343a55bc",
+  "original_render_manifest": "https://github.com/hplin50643/taiwan-buildings-3d/blob/02c4712e7e40ee5a7027d11f76d25a36343a55bc/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E5%9C%8B%E9%86%AB%E8%97%A5%E5%A4%A7%E5%AD%B8/%E6%B0%B4%E6%B9%B3%E6%A0%A1%E5%8D%80/buildings/cmu-guanhuai/appearance-review-v3/render-manifest-v3.json",
+  "current_model_sha256": {
+    "appearance.blend": "df475875debe15a1db0f9d325a57cdbd3ab56819925e097fd44d1d9024713912",
+    "appearance.3mf": "b3ef265d721186550b40eae698a9a7bbd27a6a01ba95f8e37283869489e20d77",
+    "appearance-materials.json": "d86a0ba4aaa006464e97461b5d182f6e263328181b71a8cd36c15e04127ef487",
+    "build_appearance.py": "0ed29d0a02de0ed2e1c4c713a0b21d9ee5d2be542582e38eaca49cdf30a7c84c"
+  },
+  "pixel_definition": "SHA-256 of unpremultiplied RGBA8 row-major bytes; exact full-size equality, not resized thumbnail equality.",
+  "views": [
+    {
+      "source": {
+        "path": "appearance/front.png",
+        "bytes": 904121,
+        "sha256": "0cf01a42b963ccd648df4ec2e0182bbe6b93fd8ec5e7d953365610776ee79a5a",
+        "git_blob_sha1": "9177dbe41e9bba0adace99aa0d6b7f00def10e6b",
+        "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/02c4712e7e40ee5a7027d11f76d25a36343a55bc/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E5%9C%8B%E9%86%AB%E8%97%A5%E5%A4%A7%E5%AD%B8/%E6%B0%B4%E6%B9%B3%E6%A0%A1%E5%8D%80/buildings/cmu-guanhuai/appearance/front.png"
+      },
+      "original_rgba_sha256": "7cbdde8c5a125916db17b9064e32dd284156ae7bee71f32c3a55db24f1099ef5",
+      "full_size": [
+        900,
+        800
+      ],
+      "full_webp": {
+        "path": "appearance/front.webp",
+        "bytes": 331382,
+        "sha256": "cf8e3f959ffc23d17058f056ee44524c4f4d48bf2f80ecf41e359546e7a02a19",
+        "git_blob_sha1": "bea3d845e78db27146d715fd6954af6098320a2c"
+      },
+      "thumbnail_size": [
+        640,
+        569
+      ],
+      "thumbnail_webp": {
+        "path": "../../../../../docs/display/catalog/72cfc3d3ff62c8d2b3579074-640.webp",
+        "bytes": 22424,
+        "sha256": "a6122167181ce364c53ac2a4e5fb789ea6520025a4a63a7dc4b34ed1f739924e",
+        "git_blob_sha1": "3752d92b3d7712e114843ff547af1f99cb913f9e"
+      }
+    },
+    {
+      "source": {
+        "path": "appearance/rear.png",
+        "bytes": 865308,
+        "sha256": "0c0e7ae184e1239d2c56def318c660f4ac4e1b9b41c8ba202143fc4e227657b6",
+        "git_blob_sha1": "b65e86037eed1c602c57f381f4b02b646a84f8f4",
+        "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/02c4712e7e40ee5a7027d11f76d25a36343a55bc/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E5%9C%8B%E9%86%AB%E8%97%A5%E5%A4%A7%E5%AD%B8/%E6%B0%B4%E6%B9%B3%E6%A0%A1%E5%8D%80/buildings/cmu-guanhuai/appearance/rear.png"
+      },
+      "original_rgba_sha256": "9dfdd2c6f3aa7119c8437e8cf42b4c113d12481deeef415cbf20b0555d1181b3",
+      "full_size": [
+        900,
+        800
+      ],
+      "full_webp": {
+        "path": "appearance/rear.webp",
+        "bytes": 313554,
+        "sha256": "19dc005a98b4b6018dd269f8ce608a2197e4e91f2d78e3a2cf705212d71eae00",
+        "git_blob_sha1": "a77b1191f553fb0bad8f833f3720f41bcefe1301"
+      },
+      "thumbnail_size": [
+        640,
+        569
+      ],
+      "thumbnail_webp": {
+        "path": "appearance/display/rear-640.webp",
+        "bytes": 17096,
+        "sha256": "290d95b6737b8ec87c225fa1711c7c102b0fe4ff6e1b735b280617a63c9d7ca7",
+        "git_blob_sha1": "fe934cb635ed44d78ac8f90122ee16119160071a"
+      }
+    },
+    {
+      "source": {
+        "path": "appearance/elevation.png",
+        "bytes": 900768,
+        "sha256": "48747fcfd0cfae491d44140be407284fe57e425fbdf9b55c57241b289d5dfc1c",
+        "git_blob_sha1": "cdcbb8fbd751d8e204570b200b87a8d79412786d",
+        "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/02c4712e7e40ee5a7027d11f76d25a36343a55bc/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E5%9C%8B%E9%86%AB%E8%97%A5%E5%A4%A7%E5%AD%B8/%E6%B0%B4%E6%B9%B3%E6%A0%A1%E5%8D%80/buildings/cmu-guanhuai/appearance/elevation.png"
+      },
+      "original_rgba_sha256": "61c8f9f78cbcb48016ee3b369242ea12fac29156de4158815079b6b943799352",
+      "full_size": [
+        900,
+        800
+      ],
+      "full_webp": {
+        "path": "appearance/elevation.webp",
+        "bytes": 350552,
+        "sha256": "abf524d6cffcdf35e6cf1f3a54f28d8c7af3ce013bab16811339c5d4e20074d2",
+        "git_blob_sha1": "2a3b588de3229fe3f17b2dec3ff3adb2fe88ed7e"
+      },
+      "thumbnail_size": [
+        640,
+        569
+      ],
+      "thumbnail_webp": {
+        "path": "appearance/display/elevation-640.webp",
+        "bytes": 14588,
+        "sha256": "5f069336b5e5f0c5fad2882af80d3a144b257fb8b0a9ea88e6de02bc3465ae17",
+        "git_blob_sha1": "8b3a5bba40259b07f971ab87b19babcc30e4eacd"
+      }
+    },
+    {
+      "source": {
+        "path": "appearance/source-angle.png",
+        "bytes": 900093,
+        "sha256": "f878e0dca3eb904127056acd4c7fb7afc7c7d98c8c0cee24a22e767c654081c4",
+        "git_blob_sha1": "16fa6494f24338e2797983c08f2138c4f1c69025",
+        "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/02c4712e7e40ee5a7027d11f76d25a36343a55bc/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E5%9C%8B%E9%86%AB%E8%97%A5%E5%A4%A7%E5%AD%B8/%E6%B0%B4%E6%B9%B3%E6%A0%A1%E5%8D%80/buildings/cmu-guanhuai/appearance/source-angle.png"
+      },
+      "original_rgba_sha256": "e52b0fb2f4f9b95dbea38863baef6dd9c26dc2108a89a6ba9572bb56e9107623",
+      "full_size": [
+        900,
+        800
+      ],
+      "full_webp": {
+        "path": "appearance/source-angle.webp",
+        "bytes": 334140,
+        "sha256": "9975a2f0d3d903967c7b4f9602794195acbb788e2b4fd6aa0ad911945d5af96a",
+        "git_blob_sha1": "a3e393ea52b4b4f290f1291296a266982447e225"
+      },
+      "thumbnail_size": [
+        640,
+        569
+      ],
+      "thumbnail_webp": {
+        "path": "appearance/display/source-angle-640.webp",
+        "bytes": 21634,
+        "sha256": "48bd2074b2358575d8aca69ca3c360fe6e54ce16c1497b69c6edd6c4d4d0de8f",
+        "git_blob_sha1": "626a0a3bf5b27cd62ef6b8ea7237dd57cb9decfe"
+      }
+    },
+    {
+      "source": {
+        "path": "appearance/left.png",
+        "bytes": 864794,
+        "sha256": "e4fd0afd621f3cf8fa1d79085291da37182620354afd59b2b25be655825c8ab5",
+        "git_blob_sha1": "08f96a56948178b9706ab07c709617f686bfa710",
+        "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/02c4712e7e40ee5a7027d11f76d25a36343a55bc/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E5%9C%8B%E9%86%AB%E8%97%A5%E5%A4%A7%E5%AD%B8/%E6%B0%B4%E6%B9%B3%E6%A0%A1%E5%8D%80/buildings/cmu-guanhuai/appearance/left.png"
+      },
+      "original_rgba_sha256": "288711964a936d00e830a11eb4fc7cb6600340bd8b3c04abf6586c6e330a36ef",
+      "full_size": [
+        900,
+        800
+      ],
+      "full_webp": {
+        "path": "appearance/left.webp",
+        "bytes": 258762,
+        "sha256": "ebc41986ba2fe0b24f3ccb7cad5596b8bdf386408bfa8d21806a7721310ab9e0",
+        "git_blob_sha1": "f870a45c2a19a149fd1c25aa9ceb4210ef7e59b1"
+      },
+      "thumbnail_size": [
+        640,
+        569
+      ],
+      "thumbnail_webp": {
+        "path": "appearance/display/left-640.webp",
+        "bytes": 14188,
+        "sha256": "04b3e7a28fa69756a5484ca9d8e4ea94995b7b4cf7b0bf3697ec965a1947e9d3",
+        "git_blob_sha1": "0064e052c9181108ba338cdd46b9c1f18581b29b"
+      }
+    },
+    {
+      "source": {
+        "path": "appearance/right.png",
+        "bytes": 870652,
+        "sha256": "0d8c4f2963446693d98696494336ca96413a493484f5ac0c82e0ed5c0eaa9cc3",
+        "git_blob_sha1": "9eaef6afaa7ba2fafaea1551043f8456265ba90d",
+        "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/02c4712e7e40ee5a7027d11f76d25a36343a55bc/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E5%9C%8B%E9%86%AB%E8%97%A5%E5%A4%A7%E5%AD%B8/%E6%B0%B4%E6%B9%B3%E6%A0%A1%E5%8D%80/buildings/cmu-guanhuai/appearance/right.png"
+      },
+      "original_rgba_sha256": "3ebad54de727a1e9930ac7766b491b9dad7c8278973835a5365c9e31f19413ef",
+      "full_size": [
+        900,
+        800
+      ],
+      "full_webp": {
+        "path": "appearance/right.webp",
+        "bytes": 258364,
+        "sha256": "bee8cffb328529fdac7a5aa7bd4b818ff8d2dd5f6cd01e14dc6a7cd6896a6dd7",
+        "git_blob_sha1": "955f5e0478f5489de3195c82ed0bd4990ceca3d0"
+      },
+      "thumbnail_size": [
+        640,
+        569
+      ],
+      "thumbnail_webp": {
+        "path": "appearance/display/right-640.webp",
+        "bytes": 13914,
+        "sha256": "575d61fee86fe8d28db9280b818e50f5bdc16c6d2ca934ef3ace17067fd0acf6",
+        "git_blob_sha1": "40732091c107efdba662c20668d59aa15d2aeb05"
+      }
+    },
+    {
+      "source": {
+        "path": "appearance/top.png",
+        "bytes": 884242,
+        "sha256": "d8513945604922ff1b784f372dd7df690aff5498425d5bf289325fcfdbfcd5bd",
+        "git_blob_sha1": "bc7739aa559d686249a0cde4d2363fe72d7fe345",
+        "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/02c4712e7e40ee5a7027d11f76d25a36343a55bc/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E5%9C%8B%E9%86%AB%E8%97%A5%E5%A4%A7%E5%AD%B8/%E6%B0%B4%E6%B9%B3%E6%A0%A1%E5%8D%80/buildings/cmu-guanhuai/appearance/top.png"
+      },
+      "original_rgba_sha256": "04a9f146e813e4b90843d28687ae697c06ec11f0a79783cc62a1b564a6efed9e",
+      "full_size": [
+        900,
+        800
+      ],
+      "full_webp": {
+        "path": "appearance/top.webp",
+        "bytes": 345840,
+        "sha256": "bef8e9253054dcfa1e11f04e7d20d4a8d3280c38cbe875a9308ce71cf8b1f75b",
+        "git_blob_sha1": "f3b01580cc3761a57ccf7c6f302071a7fe9a1b3a"
+      },
+      "thumbnail_size": [
+        640,
+        569
+      ],
+      "thumbnail_webp": {
+        "path": "appearance/display/top-640.webp",
+        "bytes": 12068,
+        "sha256": "f5ab1169a9879095c79fcbb666304c7734f48608a1ad16b2d95b0d9c1e16f14e",
+        "git_blob_sha1": "0ea3a42d3318e18dbaf7279432116de81c09f1fe"
+      }
+    }
+  ]
+}

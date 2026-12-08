@@ -40,4 +40,4 @@ STL、scene.blend、原build_model.py、九張previews、校級／首頁代表�
 
 Blender 4.3.2：`blender -b -t 1 --python-exit-code 1 -P build_appearance.py`，同層需原scene.blend和model.stl。`-- --skip-render`只略過圖像輸出。七張900×800真網格渲染使用Cycles CPU、96 samples、seed 0、單執行緒、無降噪及無stamp；另兩張恢復全部原材料索引的同相機比較，不以舊32 samples圖冒充同設定比較。
 
-[appearance-review-v3](appearance-review-v3/)保存逐點逐面BLEND／3MF、原材料值、完整面界、乾淨重建、相機與人工看圖記錄。舊appearance-review及原appearance-freeze版本屬歷史，不能認證本輪；本輪以新版freeze與審核為準。原模型級SHA256SUMS.txt保留未改檔紀錄並加入本輪檔案，校級checksum留待將來獲准發布前統合。本機完成不表示已發布、遠端核對完成或CI通過。
+[外觀審核](appearance-review-v3/README.md)保有逐點逐面 BLEND／3MF、原材料值、面界、乾淨重建、相機與人工看圖記錄。現行展示採 [WebP 校驗資料](appearance/RENDER-PROOF.json)，核對無失真圖與原渲染的 RGBA 像素；現行套件檔案以 [SHA256SUMS.txt](SHA256SUMS.txt) 為準。[原版補色驗證清冊](https://github.com/hplin50643/taiwan-buildings-3d/blob/02c4712e7e40ee5a7027d11f76d25a36343a55bc/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E5%9C%8B%E9%86%AB%E8%97%A5%E5%A4%A7%E5%AD%B8/%E6%B0%B4%E6%B9%B3%E6%A0%A1%E5%8D%80/buildings/cmu-guanhuai/appearance-freeze.json)保留當時的 PNG 位元組雜湊與舊檔路徑。舊外觀與列印 QA 仍是歷史證據，不構成本輪試印、重跑或 CI 結果。
