@@ -1,0 +1,142 @@
+{
+  "source_commit": "1fe1bd227d7fa1d0fb7d4791af494860a90a14b0",
+  "source_renderer": "render_model.py",
+  "source_render_manifest": "qa/render-manifest.json",
+  "model": {
+    "mesh-data.npz": "9ca210ddae701db0eb53db8779fac6b1521e6458fc31e14f5d12f71473c3e6f4",
+    "render_model.py": "d9ec1b5b266863dab3c6aff015ec291189d1bcc38ef70675c3f1e82746e8d350",
+    "qa/render-manifest.json": "3f45ce7bb1194de29de6e14ed30f083d03a12b0a48c9ff528b0f05d1453e5038",
+    "taipei-north-gate-whole-2017-2022.3mf": "bc5c681649bac0ddcf5c3c10077a59756b2492e1c2ff5cf9f1bddf0228eb2993",
+    "taipei-north-gate-whole-2017-2022.stl": "bd486fbddd761c387e8e6a815709c16f6721ff6690adb6520487c25d1f999596",
+    "taipei-north-gate-whole-2017-2022.blend": "f3b137e46221c24db5aaabeb927f92ac0b9a7fc9fac743d7aac78a32a97e215c"
+  },
+  "views": [
+    {
+      "source": "previews/front.png",
+      "base_png_sha256": "999b3d877c694e4dffd341d9ba0e45dffc0e8f5880c0f752122bd50ab07f529c",
+      "dimensions": [
+        1100,
+        920
+      ],
+      "rgba_sha256": "f79e57e25f3f7404b22eab104b9311c83eac0bd60b9e62d1b990e8a2c9721bc9",
+      "full": "previews/front.webp",
+      "full_sha256": "fc86b13e30b12f5698f36e9f4e2da16be5483fb23cdbe241da561c7c19f539a7",
+      "thumb": "../../docs/display/catalog/718e5ac43175ad74e0a7ec18-640.webp",
+      "thumb_sha256": "c204620eb92d8826d7f3ebe0a3307fdb337f1ee6045b2532d849ad036d75dc04",
+      "label": "正面斜視"
+    },
+    {
+      "source": "previews/oblique.png",
+      "base_png_sha256": "4ec991a87f51cdefb3e043d4117ea2fae82139616d519a4651dd3cba66b41bfd",
+      "dimensions": [
+        1100,
+        920
+      ],
+      "rgba_sha256": "8df61ab80f0fa37fa5c56bcf98675e403117ba92f5e529e7ac792c5c4f758441",
+      "full": "previews/oblique.webp",
+      "full_sha256": "3ed2a3faa506f5d20a26b0fdcd446eb3daa4442d749c10943d1287de2d7d8040",
+      "thumb": "previews/display/oblique-640.webp",
+      "thumb_sha256": "d75600c7031b09cb8c8579efc2bef1de74cc1c0b1d32547bac7c0196f240c116",
+      "label": "背面斜視"
+    },
+    {
+      "source": "previews/roof-oblique.png",
+      "base_png_sha256": "f41c8656cb47c919e2154c7dfebcc86aa16f46b922e0af8ad25eeb82bac23fb0",
+      "dimensions": [
+        1100,
+        920
+      ],
+      "rgba_sha256": "a4391dea4c8baea639e0a9122ff4eaa58c31ae03f30d2565c4d31715ba3dd076",
+      "full": "previews/roof-oblique.webp",
+      "full_sha256": "9e1f8330637559d75503b5789cfe7c3a2ec7d015943a7bfb20a37e8f40785d5f",
+      "thumb": "previews/display/roof-oblique-640.webp",
+      "thumb_sha256": "a4e8f1851e81498501d141f65f5718da767cf93e409454354dd1dcf8c7cef1e7",
+      "label": "屋頂斜視"
+    },
+    {
+      "source": "previews/front-elevation.png",
+      "base_png_sha256": "481c2578afe2e99b522752ec6ca2dd6071b835a50c10425ee18fe1512025ec47",
+      "dimensions": [
+        1100,
+        920
+      ],
+      "rgba_sha256": "53e5cd7397fcdc08b20c1cea62bee4937c450c49821d5f6624c0bb655ab478dd",
+      "full": "previews/front-elevation.webp",
+      "full_sha256": "8d0b399ddbbd4e967108d4267b0056f35677b4694a0987f2bc5030ab1c0f5a8c",
+      "thumb": "previews/display/front-elevation-640.webp",
+      "thumb_sha256": "dd5a3c67953233f41c74b521ed1850d7c782a2bf5e5cd019e6ea89d5863f0689",
+      "label": "匾額面"
+    },
+    {
+      "source": "previews/rear-elevation.png",
+      "base_png_sha256": "a8d717290258bef3d7550212daecf655ed2e2e2148e5c45f8f07a1994445216a",
+      "dimensions": [
+        1100,
+        920
+      ],
+      "rgba_sha256": "09fcf2547aaf4f39798d181ec96005952eccbceaf60ed4f6110a501d0c8818b3",
+      "full": "previews/rear-elevation.webp",
+      "full_sha256": "46c6c6bd6bd98b02d858b850e2f39620d09edffaf9f8551440cdc9ce7ce4835f",
+      "thumb": "previews/display/rear-elevation-640.webp",
+      "thumb_sha256": "6f42449f3b3090ff7de465c03ac848c8aae9069957ae40f98b32f3439d60789e",
+      "label": "無匾額面"
+    },
+    {
+      "source": "previews/top.png",
+      "base_png_sha256": "43407fdd642f85397a9f4495b3e2ae3e5ed0d51c1908bd7fc2f7eb138267b823",
+      "dimensions": [
+        1100,
+        920
+      ],
+      "rgba_sha256": "93d8bc66fdd842e18632d69e23824462bdda7a5aa18d5e4fbb4d36d653cf8cb0",
+      "full": "previews/top.webp",
+      "full_sha256": "da1005d239f15c5afe8be45ab5b0e878632de2166ccdd344ee79fb768e624002",
+      "thumb": "previews/display/top-640.webp",
+      "thumb_sha256": "54cd882ecbb08671ae3bf9b15111eff2f539325bbc84668df03779d991b5de40",
+      "label": "屋頂平面"
+    },
+    {
+      "source": "previews/same-end-elevation.png",
+      "base_png_sha256": "a72a38b38f16d50898ad4ccc6e4581d80cc4b9313f196026194f4d3421ba0e18",
+      "dimensions": [
+        1100,
+        920
+      ],
+      "rgba_sha256": "5a155b5138c3818340979ecc0c1d14db3b679ba9e2a51ddbdc4127ad9f65d82f",
+      "full": "previews/same-end-elevation.webp",
+      "full_sha256": "8a4dc80d02579790e9f2e6971f8b09fe07389bfb3786a00d1e00ab5e6fd9fd27",
+      "thumb": "previews/display/same-end-elevation-640.webp",
+      "thumb_sha256": "16624feaf4602013c7220593c051ed3d53454a5eec0305025dcaa8be7824d012",
+      "label": "F02／F04 同一短向面"
+    },
+    {
+      "source": "previews/other-end-elevation.png",
+      "base_png_sha256": "7e87526b280fa098ee428761393ba5b754ffedf8ce23e846f1b859228e3c6a93",
+      "dimensions": [
+        1100,
+        920
+      ],
+      "rgba_sha256": "11a1e6ba645141f9aaff43771fb5bf7ce5c699836cd472f9d569d9f08d18743d",
+      "full": "previews/other-end-elevation.webp",
+      "full_sha256": "825bd3fbd158b62715acd8961739616e08a5576b43372491633c8431c1c55b36",
+      "thumb": "previews/display/other-end-elevation-640.webp",
+      "thumb_sha256": "0bafe882bcecaa06abe5f3409508dd33913de12f6e7332d7aab59d5075b7a6cd",
+      "label": "P01／G04 另一短向面"
+    },
+    {
+      "source": "previews/ground-plan.png",
+      "base_png_sha256": "73a1f78cdbd758708d670c76e1c869d09169545945fe9a0c9bcc19fad55263c2",
+      "dimensions": [
+        1100,
+        920
+      ],
+      "rgba_sha256": "2998ba9c96e9b9e5a7d22ef80938d6c1d6f0ee5f66b6c7616b4477cd1db66c61",
+      "full": "previews/ground-plan.webp",
+      "full_sha256": "173c53412dd0af067443684ca1c2611ee5e6c59120b6eafedcd83872ea394dde",
+      "thumb": "previews/display/ground-plan-640.webp",
+      "thumb_sha256": "1c14eb0478bb99dbc423406e312cfce5096063018014bf5ee800aeaa73723138",
+      "label": "門洞水平剖面（Z＝30 mm）"
+    }
+  ],
+  "scope": "Eight whole-model views and one Boolean cut at Z=30 mm, from original released geometry and material data; no third-party photographic pixels."
+}
