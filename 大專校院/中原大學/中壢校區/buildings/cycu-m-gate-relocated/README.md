@@ -4,7 +4,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![正面斜視](previews/front.png) | ![深度與橫向小拱](previews/side.png) |  |
+| [![正面斜視](previews/display/front-640.webp)](previews/front.webp)<br>正面斜視 | [![深度與橫向小拱](previews/display/side-640.webp)](previews/side.webp)<br>深度與橫向小拱 | [![背面斜視（同構延伸為推估）](previews/display/rear-640.webp)](previews/rear.webp)<br>背面斜視（同構延伸為推估） |
+| [![正立面](previews/display/elevation-640.webp)](previews/elevation.webp)<br>正立面 | [![俯視](previews/display/top-640.webp)](previews/top.webp)<br>俯視 |   |
+
+點圖可開啟無失真全尺寸 WebP。
 
 中原大學・中壢校區・懷恩樓旁的獨立三拱舊校門。依 **2018 年官方文章所刊照片**建立完整門體的照片比例模型；不是實測復原，也不是經確認的 2026 現況。1967 興建、2011-10-14 遷移；**不含舊址紅色門扇**，不與 2012「信望愛」新入口立柱混合。
 
@@ -33,3 +36,5 @@
 重建：Python 3.12 安裝 requirements.txt 後，執行 `python build_model.py`、`python qa_model.py --out .`、`python check_features.py`、`python verify_exchange.py`；再用 Blender `blender -b --python render_model.py` 與 `blender -b --python verify_scene.py`。在模型目錄執行；lib3mf 需對應原生庫。五張預覽為 front / rear / elevation / top / side。
 
 此獨立門體與既有 `cycu-huai-en-hall-2021` 不重複；後者只有懷恩樓本體與附屬小門廊。原始照片未隨包重散布。
+
+[現行 SHA-256](SHA256SUMS) · [WebP 與重繪像素](DISPLAY-WEBP.json) · [原始預覽與原 QA](https://github.com/hplin50643/taiwan-buildings-3d/tree/97c8713cfc40974750285c982db1b9b89ff1757c/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E5%8E%9F%E5%A4%A7%E5%AD%B8/%E4%B8%AD%E5%A3%A2%E6%A0%A1%E5%8D%80/buildings/cycu-m-gate-relocated)。重建請在暫存目錄執行，生成的五張 PNG 可用 `python verify_display_webp.py --rebuild-out 路徑` 比對現行 WebP 的 RGBA。
