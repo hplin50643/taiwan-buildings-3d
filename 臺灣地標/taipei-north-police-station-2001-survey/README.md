@@ -2,13 +2,13 @@
 
 ## 模型預覽
 
+| [![正前整體](display/front-640.webp)](previews/front.webp) | [![後方整體](display/rear-640.webp)](previews/rear.webp) | [![正立面](display/front_elevation-640.webp)](previews/front_elevation.webp) |
+| :---: | :---: | :---: |
 | 正前整體斜視 | 後方整體斜視 | 正立面 |
-|---|---|---|
-| ![正前整體](previews/front.png) | ![後方整體](previews/rear.png) | ![正立面](previews/front_elevation.png) |
+| [![背立面](display/rear_elevation-640.webp)](previews/rear_elevation.webp) | [![左側](display/left_elevation-640.webp)](previews/left_elevation.webp) | [![右側](display/right_elevation-640.webp)](previews/right_elevation.webp) |
 | 背立面 | 左側立面 | 右側立面 |
-| ![背立面](previews/rear_elevation.png) | ![左側](previews/left_elevation.png) | ![右側](previews/right_elevation.png) |
+| [![屋頂](display/top-640.webp)](previews/top.webp) | [![入口局部](display/corner_detail-640.webp)](previews/corner_detail.webp) | [![後翼局部](display/rear_detail-640.webp)](previews/rear_detail.webp) |
 | 全屋頂俯視 | 圓角入口局部（刻意裁切） | 後翼局部（刻意裁切） |
-| ![屋頂](previews/top.png) | ![入口局部](previews/corner_detail.png) | ![後翼局部](previews/rear_detail.png) |
 
 ## 時期、範圍與重要排除
 
@@ -43,3 +43,5 @@
 [STL](model.stl) · [彩色3MF](model.3mf) · [Blender場景](scene.blend) · [可重建腳本](build_model.py) · [重建說明](REBUILD.md) · [來源與勘誤](SOURCES.md)
 
 驗證狀態以[網格QA](QA.json)、[場景QA](BLEND-QA.json)、[獨立審查](review/)及[乾淨重建](REBUILD-QA.json)為準。封閉連通僅是數位模型條件，不是史實全復原或可印認證。公開包不含原PDF、原照片、裁圖、私人資料或外部貼圖。
+
+縮圖可點開全尺寸無失真 WebP。[現行展示圖校驗](preview-webp.json) · [原始 PNG、當時的審查及完整校驗紀錄（固定版本）](https://github.com/hplin50643/taiwan-buildings-3d/tree/9fc24d7dcddc3a63257dc9cde35aff28a6be8d49/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/taipei-north-police-station-2001-survey)。現行圖片以無失真 WebP 校驗；舊審查中的 PNG 雜湊仍指向當時版本，不對應現行 WebP 檔案。

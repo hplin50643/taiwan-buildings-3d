@@ -16,3 +16,15 @@ blender -b scene.blend -t 4 --python verify_scene.py
 Blender的隱藏`EDITABLE authored parts`群組包含融合前原構件；需自行顯示該群組再編輯，會有預期重疊，並不等於單一列印網格。唯一可見的融合物件才與STL／3MF等值。源證與當前模型限制見README；尚未實體試印。
 
 3個隱藏編輯構件標`construction_operation=subtract`，為非史實底座／廊地板檢查孔的刀模；不可將它們當一般union構件加回。程式重建已明確先融合正構件再扣除刀模。
+
+
+### 校驗目前的展示圖
+
+```bash
+preview_dir="$(mktemp -d)"
+cp mesh-data.npz editable-parts.json construction-parts.json "$preview_dir/"
+blender -b -t 4 --python-exit-code 19 -P render_model.py -- --out "$preview_dir"
+python verify_display.py --replay "$preview_dir"
+```
+
+現行交付的 SHA-256 與圖片格式可另用 `sha256sum -c SHA256SUMS` 或 `python verify_display.py` 校驗（Python 需 Pillow）。獨立渲染只在暫存資料夾產生 PNG，以解碼後 RGBA 與已發布無失真 WebP 比較，不改現行圖片。舊版 PNG 與校驗連結見 README。

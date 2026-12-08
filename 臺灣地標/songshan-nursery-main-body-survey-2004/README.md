@@ -2,13 +2,13 @@
 
 ## 模型預覽
 
+| [![北側斜視](display/front-640.webp)](previews/front.webp) | [![南側斜視](display/rear-640.webp)](previews/rear.webp) | [![北向](display/north_elevation-640.webp)](previews/north_elevation.webp) |
+| :---: | :---: | :---: |
 | 北向／西側小棚斜視 | 南向／東側斜視 | 北向立面（原圖5-66） |
-|---|---|---|
-| ![北側斜視](previews/front.png) | ![南側斜視](previews/rear.png) | ![北向](previews/north_elevation.png) |
+| [![南向](display/south_elevation-640.webp)](previews/south_elevation.webp) | [![原圖5-68側](display/figure5_68_side-640.webp)](previews/figure5_68_side.webp) | [![原圖5-69側](display/figure5_69_side-640.webp)](previews/figure5_69_side.webp) |
 | 南向立面（原圖5-67） | 原圖5-68對應側（基地東側） | 原圖5-69對應側（基地西側） |
-| ![南向](previews/south_elevation.png) | ![原圖5-68側](previews/figure5_68_side.png) | ![原圖5-69側](previews/figure5_69_side.png) |
+| [![屋頂拓撲](display/top-640.webp)](previews/top.webp) | | |
 | 屋頂拓撲附加俯視 | | |
-| ![屋頂拓撲](previews/top.png) | | |
 
 本包依臺北市文化局委託淡江大學建築系《市定古蹟松山菸廠調查研究計畫》（封面**2004年1月**）研究**育嬰室主體、北向長廊、南側改造單坡屋頂與基地西側小棚**。PDF121明載本棟於**1954年增建**；日治原育嬰室在另一位置，**不可把本模型稱為1937原棟**。不是1954完好原狀、2011以後修復景觀或今日咖啡館，也不包含全松菸園區。原始PDF／照片僅私人研究，不在公開包中。
 
@@ -37,3 +37,5 @@ PDF252基地圖的北箭頭與育嬰室平面對位顯示：**長廊在北，小
 ## 檔案與驗證
 
 `model.stl`、`model.3mf`和七張預覽同出一個融合網格。`scene.blend`另保留隱藏的可編輯原構件，每件帶來源說明；`build_model.py`可獨立重建，不依賴私有PDF或圖片。數位完整性見`QA.json`、`BLEND-QA.json`；[重建方法](REBUILD.md)。**已通過獨立限定範圍審核：七圖來源比對、實際場景逐件幾何／材質／運算、三個非史實底孔連通及隔離乾淨重建均通過。此模型包未試印。** 詳見 [獨立審核](independent-review.json) 與 [實際檢查證據](review/final-independent-review.json)。
+
+縮圖可點開全尺寸無失真 WebP。[現行展示圖校驗](preview-webp.json) · [原始 PNG、當時的審查及完整校驗紀錄（固定版本）](https://github.com/hplin50643/taiwan-buildings-3d/tree/9fc24d7dcddc3a63257dc9cde35aff28a6be8d49/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/songshan-nursery-main-body-survey-2004)。現行圖片以無失真 WebP 校驗；舊審查中的 PNG 雜湊仍指向當時版本，不對應現行 WebP 檔案。

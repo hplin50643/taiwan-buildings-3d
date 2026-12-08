@@ -17,13 +17,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 5316,
-      "sha256": "43a78e0b50992a31f0aef343daa2368722700c39558aafc8c78c0fb3879a9415"
+      "bytes": 6007,
+      "sha256": "8dc66617a7ab5b7f827ddf65ec06605490949e4732acb8461d50154038ed33c9"
     },
     {
       "path": "REBUILD.md",
-      "bytes": 1248,
-      "sha256": "ebbea0fb97092bd320fbdc1ef2e28322b50dc76db2f51061afc6c15a1a06817f"
+      "bytes": 1826,
+      "sha256": "525e19cde9a997d50e182d7ed9ba14c05b070f4a01a335bc93f7025b70975413"
     },
     {
       "path": "SOURCES.md",
@@ -44,6 +44,41 @@
       "path": "construction-parts.json",
       "bytes": 444441,
       "sha256": "d1841de0b4847dae862dc9f254a17e25fa32dcd6dec54ac207b8b94abe91091d"
+    },
+    {
+      "path": "display/figure5_68_side-640.webp",
+      "bytes": 5962,
+      "sha256": "cf0c184eccbfbb39913f0d0a72c073c1b3b9fb2f8193c95cc192c9fa558b782b"
+    },
+    {
+      "path": "display/figure5_69_side-640.webp",
+      "bytes": 6478,
+      "sha256": "2ab3ccd88fb9b4a7987346cb73fb633b574c38e0b0b6c57b811cbbe4ab7696fe"
+    },
+    {
+      "path": "display/front-640.webp",
+      "bytes": 18548,
+      "sha256": "f8aaa57cb7f06d162ac6f060193cd0ac870527895b32e715dde2766c2144696c"
+    },
+    {
+      "path": "display/north_elevation-640.webp",
+      "bytes": 7688,
+      "sha256": "20863b8c9e6e871904396d4c5d0df6ef3f79af9ccaf508e8211abd817308c3d6"
+    },
+    {
+      "path": "display/rear-640.webp",
+      "bytes": 16602,
+      "sha256": "28ca500f8fa5eaf37a4f53ae7895edbde43ef90c79243f12189dae8f1ce4e21b"
+    },
+    {
+      "path": "display/south_elevation-640.webp",
+      "bytes": 5956,
+      "sha256": "f0535da6b84110e1a324d8c3a97d74b13f00bb42ccb644f0bff16672cdc49dc9"
+    },
+    {
+      "path": "display/top-640.webp",
+      "bytes": 6176,
+      "sha256": "18c2f27e0b36f5a67f5f4ef5bf419a3a2bd669d9a19b85c5d3359113d686863d"
     },
     {
       "path": "editable-parts.json",
@@ -91,39 +126,44 @@
       "sha256": "862d1e466394d610939dc1e458594e962b13fd583f91793888faf5755cd4f6fe"
     },
     {
-      "path": "previews/figure5_68_side.png",
-      "bytes": 1199065,
-      "sha256": "cea2cba2fb3f4871902768c22b60d07adf0d9506f41a1c958045a626dd1c9bb6"
+      "path": "preview-webp.json",
+      "bytes": 9914,
+      "sha256": "bbf82a9c6d2a7cf6a7b5a0e589cd9d62b885135edfff3cb5a137d695f85be1ae"
     },
     {
-      "path": "previews/figure5_69_side.png",
-      "bytes": 1217856,
-      "sha256": "1bb68446dd6300ae79ab5b93692109d495913baf2b50eaaf2e2b27915ee4a8f4"
+      "path": "previews/figure5_68_side.webp",
+      "bytes": 318450,
+      "sha256": "d6513ab6dd0fbc71f38ffd47d9790564a844935ffef1b3e962cf6dc1246a8b60"
     },
     {
-      "path": "previews/front.png",
-      "bytes": 1380226,
-      "sha256": "072088f62dd0a6d6a06aca6a2420e1202ca20ea9d3c9b3d422e27aa38ed19e39"
+      "path": "previews/figure5_69_side.webp",
+      "bytes": 347848,
+      "sha256": "771703d76555cac51e5549ae25392b535f557c809c45a6529ee6aad375a3cc98"
     },
     {
-      "path": "previews/north_elevation.png",
-      "bytes": 1178952,
-      "sha256": "db9faacd956bfd40c13029d27882a5d0b3d0e120a19d901082eaeedfb4164be2"
+      "path": "previews/front.webp",
+      "bytes": 505274,
+      "sha256": "cc2f5ec12894857fe6f4f2591437e34e20363d8fe575afc2f76ef5a46eb6f99a"
     },
     {
-      "path": "previews/rear.png",
-      "bytes": 1364014,
-      "sha256": "7bbee951c79a7718fef75a4b9d3863de9dcb2575ff75222f9d90ccbecca889da"
+      "path": "previews/north_elevation.webp",
+      "bytes": 318228,
+      "sha256": "1486ff135df0feb355a850b8ba1fc14041817a28848ab13fc9de4c616280069b"
     },
     {
-      "path": "previews/south_elevation.png",
-      "bytes": 1184235,
-      "sha256": "7ab29a21c733b576afd1b7ffec25b522d287a8de93770c18af67dbc4f579558d"
+      "path": "previews/rear.webp",
+      "bytes": 486740,
+      "sha256": "88c2f895e5c75f122ff7afdea0962112941fef57ebfe91fc97a0848383eaa5bc"
     },
     {
-      "path": "previews/top.png",
-      "bytes": 1544684,
-      "sha256": "3caf1c5719a4970ea62b374961bed680166d383fe477f1c290a32b1c4d983e6c"
+      "path": "previews/south_elevation.webp",
+      "bytes": 309392,
+      "sha256": "04343141dbd6db2645507660bd7cf3281d6ae30116988ad5fcf30ef82ff10f68"
+    },
+    {
+      "path": "previews/top.webp",
+      "bytes": 670332,
+      "sha256": "86663f3e918e14dfca0c062c943d22ac61159c83a1d109d819e8f4f8d0a19ff9"
     },
     {
       "path": "render-manifest.json",
@@ -241,9 +281,19 @@
       "sha256": "32b8a5280e4f7644d5a4b9fc8fa2169fd474ce11d29b22cdbbfeaa4faee873a3"
     },
     {
+      "path": "verify_display.py",
+      "bytes": 2530,
+      "sha256": "76b8478b0d8301ec35bcc360132e2b6062aa9b9f90cd953244364d59e8f8f02b"
+    },
+    {
       "path": "verify_scene.py",
       "bytes": 1807,
       "sha256": "eb83a5d83614c4b3a4942b135a7e41fae2bc67acc4f8a4d516be42de1d23fdfd"
+    },
+    {
+      "path": "SHA256SUMS",
+      "bytes": 5184,
+      "sha256": "7ae9c29912c786a2de0ef8c0695bde0dbab80e2780cf8acce493c13b3e2249cb"
     }
   ],
   "name": "松山菸廠育嬰室主體",
