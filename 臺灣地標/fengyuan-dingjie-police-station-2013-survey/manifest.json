@@ -25,8 +25,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 4145,
-      "sha256": "499c914b2a917739b16807927210541a1ebb2cafc0960430c2b651e46f2744e9"
+      "bytes": 4910,
+      "sha256": "6c8472b9d1985bd847365219bf29f091f0ac40521536a6b4260e8cca20edeb22"
     },
     {
       "path": "REBUILD-QA.json",
@@ -35,8 +35,8 @@
     },
     {
       "path": "REBUILD.md",
-      "bytes": 1357,
-      "sha256": "cca7618f05d2b4836186a52c9806f383ca9a21ce51ddf3b72404665d4c84a1f2"
+      "bytes": 1935,
+      "sha256": "d3355330fe2f4f8dc8bc77c11a10a876c85ad35e18cae17d8db62fd254b5e305"
     },
     {
       "path": "SOURCES.md",
@@ -57,6 +57,51 @@
       "path": "construction-parts.json",
       "bytes": 724136,
       "sha256": "b6b006455bcb122bbd91b81e3c6bf015f34ef524264b15737b611d29c81873b7"
+    },
+    {
+      "path": "display/annex_detail-640.webp",
+      "bytes": 17206,
+      "sha256": "a6dbd03fdc04b7b1eb50c6f3123c79f1ec4c6f32fb36e5f214e180ac875237ae"
+    },
+    {
+      "path": "display/east_elevation-640.webp",
+      "bytes": 5912,
+      "sha256": "62e17fcbe9dad11a81ede94d22cd12102a81663cec2af5e9aa4980228aac6ac3"
+    },
+    {
+      "path": "display/entrance_detail-640.webp",
+      "bytes": 20544,
+      "sha256": "3abb19d6e78504c8ebc6712b3e62371c053733ea55d432a58b17b1405f14041a"
+    },
+    {
+      "path": "display/front-640.webp",
+      "bytes": 12328,
+      "sha256": "113957b4c204d1d5de4a1b44e185fd970020e7c195e5df617dc0fdfb96a9a043"
+    },
+    {
+      "path": "display/north_elevation-640.webp",
+      "bytes": 9402,
+      "sha256": "2c5b1efa0a87cc9d19c7d08d189e8283dfe1abd35c8c753f2a7e3d9788c1f934"
+    },
+    {
+      "path": "display/rear-640.webp",
+      "bytes": 9718,
+      "sha256": "e27487a38e5ac22908d0f9fd97b3ab14f10a50bd9cf93c1769dd172c8272f51e"
+    },
+    {
+      "path": "display/south_elevation-640.webp",
+      "bytes": 6104,
+      "sha256": "dcb777919f67d0bb0d34ab8eafe4a7ac3fc6304bd90b8c33134a2947c3133aee"
+    },
+    {
+      "path": "display/top-640.webp",
+      "bytes": 3418,
+      "sha256": "022bdaff390977911e2970b8e8f4388b66205fa1df31796743bc3594b47d321e"
+    },
+    {
+      "path": "display/west_elevation-640.webp",
+      "bytes": 9800,
+      "sha256": "dd8e1bed92e1fecf2bd05706674930d6486342d5a4b7fa4c542c6729d93acdf9"
     },
     {
       "path": "editable-parts.json",
@@ -104,49 +149,54 @@
       "sha256": "07cf25d0821a77702d83cb5cb68d5881a9de96cd340031659956486c498cd15e"
     },
     {
-      "path": "previews/annex_detail.png",
-      "bytes": 2724045,
-      "sha256": "44446069a20d808b6764a57c0b1699cb6b3362caae71c91e2d248f029566b6e5"
+      "path": "preview-webp.json",
+      "bytes": 12700,
+      "sha256": "24fbc6893c80b444e4ffb1a7571b65968fd3e5386e89e35a9634a3ae0a88c103"
     },
     {
-      "path": "previews/east_elevation.png",
-      "bytes": 1834887,
-      "sha256": "f5119f3eb1550e799219e5c8a3ae2f8ccea66fb190164d1774f269c3322615d9"
+      "path": "previews/annex_detail.webp",
+      "bytes": 1499954,
+      "sha256": "0ffabfa8bc1a2569f7d1fd6514d27a3ed84c5467f7b345b57cac7c4a1be5aee7"
     },
     {
-      "path": "previews/entrance_detail.png",
-      "bytes": 2768215,
-      "sha256": "80d3537c5f2fc6ba1bc7c81e2b447f2e0aa93fbd3c5b3bfbb34fcd557c84ffa1"
+      "path": "previews/east_elevation.webp",
+      "bytes": 672612,
+      "sha256": "49cfd3956950a9ba1d1f4690a750998f9ad1724bf4c318c4ba5e22cdf29096c8"
     },
     {
-      "path": "previews/front.png",
-      "bytes": 1755720,
-      "sha256": "d298646a092b589e98b7eeda60e0878cff6a5511436e3d7bddee0b02cfd4dae7"
+      "path": "previews/entrance_detail.webp",
+      "bytes": 1539242,
+      "sha256": "09c9852f81ae1f471e3f7a0ff51971d83e96f6a70246efb6e7b96c3f75dfb375"
     },
     {
-      "path": "previews/north_elevation.png",
-      "bytes": 1866443,
-      "sha256": "472b33c734ecfc0fe5e7be394ca9fb827d6c9408a12e2886f1501f9a55409ece"
+      "path": "previews/front.webp",
+      "bytes": 564904,
+      "sha256": "5b653898ff6fb1290b6027253aeaba81c33f35b01a721a4a564933c3376708cf"
     },
     {
-      "path": "previews/rear.png",
-      "bytes": 1783200,
-      "sha256": "f514e1a3ff0dafa19e1b1510d5d313d0dba5679197b29351ffe2c02edf5199d9"
+      "path": "previews/north_elevation.webp",
+      "bytes": 665708,
+      "sha256": "878c8a7fb4fb40af3bcfb0dbb1cb63109566c129a7072d49fa4dc957c1006354"
     },
     {
-      "path": "previews/south_elevation.png",
-      "bytes": 1774399,
-      "sha256": "f29bf750c240e00eb95be400167ed6a2a27d9749a78a80d5a00e7cbd3fd4a0a5"
+      "path": "previews/rear.webp",
+      "bytes": 599110,
+      "sha256": "938e231f99fce1681ee9cdd0740ee16b1e3a77a59c69765f28631a6efa09eefa"
     },
     {
-      "path": "previews/top.png",
-      "bytes": 1879369,
-      "sha256": "94d9454b9126212a0f4cd620f2fb4e8e73d3b69590de6e972554a7c62fee6345"
+      "path": "previews/south_elevation.webp",
+      "bytes": 595194,
+      "sha256": "ec1a1671267a50407e67030a2a13c43161d35314f1dd0d32976882d877b076e3"
     },
     {
-      "path": "previews/west_elevation.png",
-      "bytes": 1836406,
-      "sha256": "f7cc86edadbb1e64e1f014b9a20f183979d7971f5e00d53025eb68e1573761ca"
+      "path": "previews/top.webp",
+      "bytes": 676736,
+      "sha256": "9221574dca6ed096a1a1c71807b73ade0dfe298ecf7663e246960399ead4f692"
+    },
+    {
+      "path": "previews/west_elevation.webp",
+      "bytes": 667926,
+      "sha256": "848ab416db52aca1fc89cf58848fe3f4b466fba8b085fbfe26b7f2fb45976bef"
     },
     {
       "path": "render-manifest.json",
@@ -209,9 +259,19 @@
       "sha256": "32b8a5280e4f7644d5a4b9fc8fa2169fd474ce11d29b22cdbbfeaa4faee873a3"
     },
     {
+      "path": "verify_display.py",
+      "bytes": 2530,
+      "sha256": "a5d0a92cfeeb6115459f55e9ed88f26290c926ca41e912f3bdb0c8883295c066"
+    },
+    {
       "path": "verify_scene.py",
       "bytes": 2019,
       "sha256": "2910da3b82dfa20085f8ac0b3554d5b89c53bbbd509c646dcb0faebd6e3d49ef"
+    },
+    {
+      "path": "SHA256SUMS",
+      "bytes": 4564,
+      "sha256": "6c68a681f86509bf12c78acae31b7bd0baf12230beb2a92c9bf083f627697b54"
     }
   ]
 }

@@ -2,13 +2,13 @@
 
 ## 模型預覽
 
+| [![前方](display/front-640.webp)](previews/front.webp) | [![後方](display/rear-640.webp)](previews/rear.webp) | [![俯視](display/top-640.webp)](previews/top.webp) |
+| :---: | :---: | :---: |
 | 前方透視 | 後方透視 | 俯視 |
-|---|---|---|
-| ![前方](previews/front.png) | ![後方](previews/rear.png) | ![俯視](previews/top.png) |
+| [![正面](display/front_elevation-640.webp)](previews/front_elevation.webp) | [![背面](display/rear_elevation-640.webp)](previews/rear_elevation.webp) | [![左側](display/left_elevation-640.webp)](previews/left_elevation.webp) |
 | 正面立面 | 背面立面 | 左側立面 |
-| ![正面](previews/front_elevation.png) | ![背面](previews/rear_elevation.png) | ![左側](previews/left_elevation.png) |
+| [![右側](display/right_elevation-640.webp)](previews/right_elevation.webp) | [![鐘塔](display/tower_detail-640.webp)](previews/tower_detail.webp) | [![後部](display/rear_detail-640.webp)](previews/rear_detail.webp) |
 | 右側立面 | 鐘塔細節 | 後部細節 |
-| ![右側](previews/right_elevation.png) | ![鐘塔](previews/tower_detail.png) | ![後部](previews/rear_detail.png) |
 
 ## 建築與時期
 
@@ -32,3 +32,5 @@
 不含附錄八歷史方案、附錄九 C1 再利用提案、獨立宿舍、噴水池、地景、完整室內、家具、細小裂損及精密文字雕刻。未做物理試印；細桿、十字架、窗框及門廊需自行依製程檢查、縮放和安排支撐。幾何封閉不等於保證任何設備可直接列印，也不是結構安全鑑定。
 
 公開包僅作者模型、圖表化控制與模型渲染，**不附官方 PDF、照片或圖面裁圖**。[來源與頁碼](SOURCES.md)；[幾何範圍](geometry-scope.json)。
+
+縮圖可點開全尺寸無失真 WebP。[現行展示圖校驗](preview-webp.json) · [原始 PNG、當時的審查及完整校驗紀錄（固定版本）](https://github.com/hplin50643/taiwan-buildings-3d/tree/9fc24d7dcddc3a63257dc9cde35aff28a6be8d49/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/lishan-jesus-church-2016-survey)。現行圖片以無失真 WebP 校驗；舊審查中的 PNG 雜湊仍指向當時版本，不對應現行 WebP 檔案。

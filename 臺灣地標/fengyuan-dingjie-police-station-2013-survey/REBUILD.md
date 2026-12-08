@@ -16,3 +16,15 @@ opening-positions.json 為作者量圖控制，不是原始圖。腳本包含調
 Cycles 40 samples、seed 0、固定4執行緒，1800×950；七張整體加兩張刻意裁切細節。PNG用normalize_previews.py移除主機及時間metadata而不改像素。相同環境乾淨重建比對五項幾何檔與九張PNG逐byte；BLEND以重開後語意、網格、來源欄位檢查，不要求二進位完全相同。不同CPU或套件版本可能改變像素或三角形順序。未物理試印。
 
 獨立38項幾何控制可從本包根目錄執行 `python review/check_model.py .`。結果寫入review/model-independent-check.json，視覺審查仍須另讀九張圖，不可用程式結果代替。
+
+
+### 校驗目前的展示圖
+
+```bash
+preview_dir="$(mktemp -d)"
+cp mesh-data.npz editable-parts.json construction-parts.json "$preview_dir/"
+blender -b -t 4 --python-exit-code 19 -P render_model.py -- --out "$preview_dir"
+python verify_display.py --replay "$preview_dir"
+```
+
+現行交付的 SHA-256 與圖片格式可另用 `sha256sum -c SHA256SUMS` 或 `python verify_display.py` 校驗（Python 需 Pillow）。獨立渲染只在暫存資料夾產生 PNG，以解碼後 RGBA 與已發布無失真 WebP 比較，不改現行圖片。舊版 PNG 與校驗連結見 README。

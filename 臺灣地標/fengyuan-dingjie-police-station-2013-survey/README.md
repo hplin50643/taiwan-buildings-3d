@@ -2,13 +2,13 @@
 
 ## 模型預覽
 
+| [![西北整體](display/front-640.webp)](previews/front.webp) | [![東南整體](display/rear-640.webp)](previews/rear.webp) | [![西向](display/west_elevation-640.webp)](previews/west_elevation.webp) |
+| :---: | :---: | :---: |
 | 西北街角整體 | 東南附建整體 | 西向立面 |
-|---|---|---|
-| ![西北整體](previews/front.png) | ![東南整體](previews/rear.png) | ![西向](previews/west_elevation.png) |
+| [![東向](display/east_elevation-640.webp)](previews/east_elevation.webp) | [![北向](display/north_elevation-640.webp)](previews/north_elevation.webp) | [![南向](display/south_elevation-640.webp)](previews/south_elevation.webp) |
 | 東向立面 | 北向立面 | 南向立面 |
-| ![東向](previews/east_elevation.png) | ![北向](previews/north_elevation.png) | ![南向](previews/south_elevation.png) |
+| [![俯視](display/top-640.webp)](previews/top.webp) | [![入口細節](display/entrance_detail-640.webp)](previews/entrance_detail.webp) | [![附建細節](display/annex_detail-640.webp)](previews/annex_detail.webp) |
 | 全屋頂俯視 | 斜入口局部（刻意裁切） | 東附建／梯間局部（刻意裁切） |
-| ![俯視](previews/top.png) | ![入口細節](previews/entrance_detail.png) | ![附建細節](previews/annex_detail.png) |
 
 ## 時期與範圍
 
@@ -43,3 +43,5 @@
 [STL](model.stl) · [彩色3MF](model.3mf) · [Blender](scene.blend) · [可重建腳本](build_model.py) · [重建說明](REBUILD.md) · [來源](SOURCES.md)
 
 [網格QA](QA.json) · [場景QA](BLEND-QA.json) · [獨立審查](review/) · [乾淨重建](REBUILD-QA.json)。數位封閉／連通／格式等值不等於史實全復原、物理試印或結構安全認證。
+
+縮圖可點開全尺寸無失真 WebP。[現行展示圖校驗](preview-webp.json) · [原始 PNG、當時的審查及完整校驗紀錄（固定版本）](https://github.com/hplin50643/taiwan-buildings-3d/tree/9fc24d7dcddc3a63257dc9cde35aff28a6be8d49/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/fengyuan-dingjie-police-station-2013-survey)。現行圖片以無失真 WebP 校驗；舊審查中的 PNG 雜湊仍指向當時版本，不對應現行 WebP 檔案。
