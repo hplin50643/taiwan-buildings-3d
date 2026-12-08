@@ -1,10 +1,13 @@
 # 南華大學綠能候車亭｜來源約束研究模型
 
-|  |
-| :---: |
-| ![彩色主視角](previews/front.png) |
-| 彩色主視角 |
+## 模型預覽
 
+| 模型視角 | 模型視角 | 模型視角 |
+| --- | --- | --- |
+| [![彩色主視角](previews/display/front-640.webp)](previews/front.webp)<br>彩色主視角 | [![正立面](previews/display/front_elevation-640.webp)](previews/front_elevation.webp)<br>正立面 | [![背面斜視](previews/display/rear-640.webp)](previews/rear.webp)<br>背面斜視 |
+| [![左端斜視](previews/display/left_end-640.webp)](previews/left_end.webp)<br>左端斜視 | [![屋面俯視](previews/display/top-640.webp)](previews/top.webp)<br>屋面俯視 | [![入口與框架細部](previews/display/entry_detail-640.webp)](previews/entry_detail.webp)<br>入口與框架細部 |
+
+六張圖均由同一版彩色模型渲染；點選可看無失真的原尺寸 WebP。
 
 **大林校本部候車亭完整主要框架的照片比例近似。玻璃省略、保留通透開框，不是實牆替代，也不是施工圖復原。**
 
@@ -25,6 +28,7 @@
 - `scene.blend`：實際統一網格與可編輯分件；無原照、人物或圖片貼圖。
 - `build_model.py` / `render_model.py`：重建及六視角渲染程序。
 - `QA.json` / `REBUILD-QA.json` / `BLEND-QA.json` / `FRAMING-QA.json` / `RENDER-BINDING-QA.json`：幾何、格式、可重建性及渲染一致性驗證。
+- [展示圖校驗](DISPLAY-WEBP.json)：核對現行 WebP 與原渲染尺寸、RGBA 像素及相機來源；`verify_render_bindings.py` 可比對暫存重繪。舊 PNG 與既有 QA 保留於[轉檔前的固定版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/fb073a1a1f785c467a47e06827febc911034ed47/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%8D%97%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E5%A4%A7%E6%9E%97%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nhu-green-energy-bus-shelter)。
 - `SOURCE-EVIDENCE.json` / `SOURCES.md`：來源與簡化界線。
 
 ## 官方來源
