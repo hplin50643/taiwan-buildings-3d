@@ -42,9 +42,14 @@
   },
   "public_files": [
     {
+      "path": "DISPLAY-WEBP.json",
+      "bytes": 6496,
+      "sha256": "909d3a4b056e7a8980481eb7fd0a4f1c7b9f2b42cb66de2a0b1b067aca0435ad"
+    },
+    {
       "path": "README.md",
-      "bytes": 6084,
-      "sha256": "1e54c44170aa427a707f8bbfc34ba8dcc38086d06b328633cd475ef58dabd458"
+      "bytes": 7060,
+      "sha256": "3d16f9b33becd6b9f071bd0c7848398265b5b320c25729ce7a472e6c783bc64b"
     },
     {
       "path": "RIGHTS-AND-RESPONSIBILITY.md",
@@ -102,49 +107,89 @@
       "sha256": "7beb0bad525aa265e73b310659419be8b0ca373b3b4d9da15d40b74abb8a22ee"
     },
     {
-      "path": "previews/front-elevation.png",
-      "bytes": 1357295,
-      "sha256": "481c2578afe2e99b522752ec6ca2dd6071b835a50c10425ee18fe1512025ec47"
+      "path": "previews/display/front-elevation-640.webp",
+      "bytes": 14304,
+      "sha256": "dd5a3c67953233f41c74b521ed1850d7c782a2bf5e5cd019e6ea89d5863f0689"
     },
     {
-      "path": "previews/front.png",
-      "bytes": 1468735,
-      "sha256": "999b3d877c694e4dffd341d9ba0e45dffc0e8f5880c0f752122bd50ab07f529c"
+      "path": "previews/display/ground-plan-640.webp",
+      "bytes": 2374,
+      "sha256": "1c14eb0478bb99dbc423406e312cfce5096063018014bf5ee800aeaa73723138"
     },
     {
-      "path": "previews/ground-plan.png",
-      "bytes": 1100847,
-      "sha256": "73a1f78cdbd758708d670c76e1c869d09169545945fe9a0c9bcc19fad55263c2"
+      "path": "previews/display/oblique-640.webp",
+      "bytes": 22910,
+      "sha256": "d75600c7031b09cb8c8579efc2bef1de74cc1c0b1d32547bac7c0196f240c116"
     },
     {
-      "path": "previews/oblique.png",
-      "bytes": 1435622,
-      "sha256": "4ec991a87f51cdefb3e043d4117ea2fae82139616d519a4651dd3cba66b41bfd"
+      "path": "previews/display/other-end-elevation-640.webp",
+      "bytes": 10054,
+      "sha256": "0bafe882bcecaa06abe5f3409508dd33913de12f6e7332d7aab59d5075b7a6cd"
     },
     {
-      "path": "previews/other-end-elevation.png",
-      "bytes": 1242339,
-      "sha256": "7e87526b280fa098ee428761393ba5b754ffedf8ce23e846f1b859228e3c6a93"
+      "path": "previews/display/rear-elevation-640.webp",
+      "bytes": 16786,
+      "sha256": "6f42449f3b3090ff7de465c03ac848c8aae9069957ae40f98b32f3439d60789e"
     },
     {
-      "path": "previews/rear-elevation.png",
-      "bytes": 1376785,
-      "sha256": "a8d717290258bef3d7550212daecf655ed2e2e2148e5c45f8f07a1994445216a"
+      "path": "previews/display/roof-oblique-640.webp",
+      "bytes": 19148,
+      "sha256": "a4e8f1851e81498501d141f65f5718da767cf93e409454354dd1dcf8c7cef1e7"
     },
     {
-      "path": "previews/roof-oblique.png",
-      "bytes": 1348920,
-      "sha256": "f41c8656cb47c919e2154c7dfebcc86aa16f46b922e0af8ad25eeb82bac23fb0"
+      "path": "previews/display/same-end-elevation-640.webp",
+      "bytes": 10312,
+      "sha256": "16624feaf4602013c7220593c051ed3d53454a5eec0305025dcaa8be7824d012"
     },
     {
-      "path": "previews/same-end-elevation.png",
-      "bytes": 1232519,
-      "sha256": "a72a38b38f16d50898ad4ccc6e4581d80cc4b9313f196026194f4d3421ba0e18"
+      "path": "previews/display/top-640.webp",
+      "bytes": 9808,
+      "sha256": "54cd882ecbb08671ae3bf9b15111eff2f539325bbc84668df03779d991b5de40"
     },
     {
-      "path": "previews/top.png",
-      "bytes": 1395263,
-      "sha256": "43407fdd642f85397a9f4495b3e2ae3e5ed0d51c1908bd7fc2f7eb138267b823"
+      "path": "previews/front-elevation.webp",
+      "bytes": 603720,
+      "sha256": "8d0b399ddbbd4e967108d4267b0056f35677b4694a0987f2bc5030ab1c0f5a8c"
+    },
+    {
+      "path": "previews/front.webp",
+      "bytes": 617096,
+      "sha256": "fc86b13e30b12f5698f36e9f4e2da16be5483fb23cdbe241da561c7c19f539a7"
+    },
+    {
+      "path": "previews/ground-plan.webp",
+      "bytes": 291046,
+      "sha256": "173c53412dd0af067443684ca1c2611ee5e6c59120b6eafedcd83872ea394dde"
+    },
+    {
+      "path": "previews/oblique.webp",
+      "bytes": 582844,
+      "sha256": "3ed2a3faa506f5d20a26b0fdcd446eb3daa4442d749c10943d1287de2d7d8040"
+    },
+    {
+      "path": "previews/other-end-elevation.webp",
+      "bytes": 425886,
+      "sha256": "825bd3fbd158b62715acd8961739616e08a5576b43372491633c8431c1c55b36"
+    },
+    {
+      "path": "previews/rear-elevation.webp",
+      "bytes": 617826,
+      "sha256": "46c6c6bd6bd98b02d858b850e2f39620d09edffaf9f8551440cdc9ce7ce4835f"
+    },
+    {
+      "path": "previews/roof-oblique.webp",
+      "bytes": 431708,
+      "sha256": "9e1f8330637559d75503b5789cfe7c3a2ec7d015943a7bfb20a37e8f40785d5f"
+    },
+    {
+      "path": "previews/same-end-elevation.webp",
+      "bytes": 418502,
+      "sha256": "8a4dc80d02579790e9f2e6971f8b09fe07389bfb3786a00d1e00ab5e6fd9fd27"
+    },
+    {
+      "path": "previews/top.webp",
+      "bytes": 624932,
+      "sha256": "da1005d239f15c5afe8be45ab5b0e878632de2166ccdd344ee79fb768e624002"
     },
     {
       "path": "qa-probes.json",
@@ -312,6 +357,11 @@
       "sha256": "6d5cdd3a0b8e8546002af8791fe513e3b4b525198396eeb62f93f52964c0c555"
     },
     {
+      "path": "verify_display_webp.py",
+      "bytes": 1968,
+      "sha256": "4cccd92e3c2f93b66c7a669b0b620eb7b33a7cf9660eb57adb9149c756224ee4"
+    },
+    {
       "path": "verify_path_buffers.py",
       "bytes": 10780,
       "sha256": "a5d828837821db9a1a286a8612eada79df5f83a558a32da6e5e40b3d1646841e"
@@ -323,8 +373,8 @@
     },
     {
       "path": "verify_reproducibility.py",
-      "bytes": 3309,
-      "sha256": "ba1e4679bac0d95b2c8b1756aacd25049c25a31f0a209ee7f5d56cc2b493f06f"
+      "bytes": 2844,
+      "sha256": "7ed2cf36854b597ad19772cf022d2deca11de40143b26d3d4413cfa74b6645a3"
     }
   ],
   "source_pixels_or_private_workflow_included": false,
@@ -360,5 +410,13 @@
     "original_model_qa_freeze_utc": "2026-10-26T05:01:32Z",
     "new_heavy_rebuild_performed": false,
     "validation_basis": "All build inputs, geometry, native/export artifacts, nine previews and existing QA reports retain their exact original hashes. The prior complete rebuild remains applicable; this is not a newly executed model rebuild."
+  },
+  "display_migration": {
+    "source_commit": "1fe1bd227d7fa1d0fb7d4791af494860a90a14b0",
+    "source_manifest_sha256": "b881432a0ad52874db06e2ca35ecb86612957e456f377ae4675becea7245072b",
+    "source_ledger_sha256": "b6ea9c8fdd022787683d19f90339a745d9ccd8be2671543a10022c123ebaf10c",
+    "proof": "DISPLAY-WEBP.json",
+    "native_geometry_and_materials_changed": false,
+    "historical_png_checks_remain_bound_to_source_commit": true
   }
 }

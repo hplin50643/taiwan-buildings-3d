@@ -2,18 +2,13 @@
 
 ## 模型預覽
 
-| Front oblique / 正面斜視 | Reverse oblique / 背面斜視 | Roof joins / 屋頂斜視 |
+| 視角 | 視角 | 視角 |
 |---|---|---|
-| ![Front](previews/front.png) | ![Reverse](previews/oblique.png) | ![Roof](previews/roof-oblique.png) |
-| Plaque face / 匾額面 | Reverse face / 無匾額面 | Roof plan / 屋頂平面 |
-| ![Front elevation](previews/front-elevation.png) | ![Reverse elevation](previews/rear-elevation.png) | ![Top](previews/top.png) |
-| F02/F04 same end / 同一短向面 | P01/G04 other end / 另一短向面 | Actual passage section / 門洞水平剖面 |
-| ![Same end](previews/same-end-elevation.png) | ![Other end](previews/other-end-elevation.png) | ![Ground section](previews/ground-plan.png) |
+| [![正面斜視](../../docs/display/catalog/718e5ac43175ad74e0a7ec18-640.webp)](previews/front.webp)<br>正面斜視 | [![背面斜視](previews/display/oblique-640.webp)](previews/oblique.webp)<br>背面斜視 | [![屋頂斜視](previews/display/roof-oblique-640.webp)](previews/roof-oblique.webp)<br>屋頂斜視 |
+| [![匾額面](previews/display/front-elevation-640.webp)](previews/front-elevation.webp)<br>匾額面 | [![無匾額面](previews/display/rear-elevation-640.webp)](previews/rear-elevation.webp)<br>無匾額面 | [![屋頂平面](previews/display/top-640.webp)](previews/top.webp)<br>屋頂平面 |
+| [![F02／F04 同一短向面](previews/display/same-end-elevation-640.webp)](previews/same-end-elevation.webp)<br>F02／F04 同一短向面 | [![P01／G04 另一短向面](previews/display/other-end-elevation-640.webp)](previews/other-end-elevation.webp)<br>P01／G04 另一短向面 | [![門洞水平剖面（Z＝30 mm）](previews/display/ground-plan-640.webp)](previews/ground-plan.webp)<br>門洞水平剖面（Z＝30 mm） |
 
 **One complete Taipei North Gate, not a roof fragment or a city-wall reconstruction.** This is a source-bounded historical exterior associated with the published 2017–2022 source family, **not a measured capture-year reconstruction or 2026 as-built**. Photo dates are uncertain: the PTS article was published in 2017 but modified in 2025; image insertion dates and the portal photo date are unknown.
-
-## Nine actual mesh views / 九張實際模型預覽
-
 
 All views are rendered from the actual delivered geometry. The last image is an explicitly labelled exact Boolean cut at model Z=30 mm, revealing the real passage; it is not a substitute building or a surveyed plan. Other views show the complete model. No source-photo pixels appear here.
 
@@ -48,9 +43,11 @@ python -m venv .venv
 .venv/bin/python verify_reproducibility.py --out . --blender blender --export-python /path/to/lib3mf/python
 ```
 
-The complete path executes actual geometry, strict colored export, topology/orientation, full triangle-intersection scan and negative controls, passage/window rays, roof coverage/profiles, nine renders, saved-scene render, native component edit/save/reopen, full recursive SDNA buffer privacy audit and PNG metadata audit. `--skip-slow-checks` is a development convenience only, not equivalent to the complete QA run. The clean public-only rebuild compares geometry arrays/STL and all nine PNG bytes/pixels; `.blend` and ZIP timestamps are not claimed byte-deterministic.
+The complete path executes actual geometry, strict colored export, topology/orientation, full triangle-intersection scan and negative controls, passage/window rays, roof coverage/profiles, nine renders, saved-scene render, native component edit/save/reopen, full recursive SDNA buffer privacy audit and PNG metadata audit. `--skip-slow-checks` is a development convenience only, not equivalent to the complete QA run. The clean public-only rebuild compares geometry arrays and STL bytes, and verifies all nine temporary Blender renders against the stored WebP RGBA and original render PNG SHA-256; `.blend` and ZIP timestamps are not claimed byte-deterministic.
 
 No broad welding or tolerance loosening hides failures: a possible zero-area float32 sliver is removed only by collapsing its shortest edge within 0.004 mm, followed by the unchanged strict topology and full intersection checks. Model-specific QA reports record the actual result.
+
+The nine full-resolution WebPs preserve the decoded RGBA pixels of the prior PNGs; click a thumbnail for the full image. The last view is a geometric diagnostic, not a measured architectural plan. The prior PNGs, metadata QA and exact earlier README remain available in the [pinned original release](https://github.com/hplin50643/taiwan-buildings-3d/tree/1fe1bd227d7fa1d0fb7d4791af494860a90a14b0/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/taipei-north-gate-whole-2017-2022); the [current display proof](DISPLAY-WEBP.json) records sizes and SHA-256.
 
 ## Manufacturing and rights limits
 
