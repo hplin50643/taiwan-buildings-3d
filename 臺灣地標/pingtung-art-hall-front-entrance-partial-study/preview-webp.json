@@ -1,0 +1,221 @@
+{
+  "parent_commit": "c55f82ebe03a83d91a1f70139a09f910e26f7854",
+  "renderer": "Blender 4.3.2 CPU Cycles; checked current mesh and six independent views",
+  "catalog": {
+    "path": "docs/display/catalog/c80953a7a1baae1cd98ea31f-640.webp",
+    "sha256": "2e0c65b1096cb8192605e1bc660a23f09f840e836154a60758250d9369ea49b4",
+    "exact_front_thumbnail": true
+  },
+  "views": {
+    "front": {
+      "source": {
+        "path": "previews/front.png",
+        "commit": "c55f82ebe03a83d91a1f70139a09f910e26f7854",
+        "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/c55f82ebe03a83d91a1f70139a09f910e26f7854/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/pingtung-art-hall-front-entrance-partial-study/previews/front.png",
+        "sha256": "c5b687380b28fa39c2f49c4811bb04d0b5b8672806f6640630d8fcc1105b5c4d",
+        "bytes": 1319221,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "rgba_sha256": "ddf3d415ba69399a4fe057dbf190954223f04c7df2e469f2978cf0ae86855878",
+        "replay_png_bytes_identical": false
+      },
+      "full": {
+        "path": "previews/front.webp",
+        "sha256": "af60d80e251c60340407fc2b39f289c5b0114334f0997836bb95c97e303a9c3e",
+        "bytes": 552488,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "alpha_sha256": "ecbc9c6a8ce5483b759d5f8f640f5af587ae63113ab58abaf95ed4f288203311"
+      },
+      "thumbnail": {
+        "path": "display/front-640.webp",
+        "sha256": "2e0c65b1096cb8192605e1bc660a23f09f840e836154a60758250d9369ea49b4",
+        "bytes": 23272,
+        "dimensions": [
+          640,
+          480
+        ],
+        "alpha_sha256": "a682fa570213181c0f6fd50f7da5ef6f263c855222c8f7441f19227d925383a3"
+      }
+    },
+    "front_elevation": {
+      "source": {
+        "path": "previews/front_elevation.png",
+        "commit": "c55f82ebe03a83d91a1f70139a09f910e26f7854",
+        "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/c55f82ebe03a83d91a1f70139a09f910e26f7854/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/pingtung-art-hall-front-entrance-partial-study/previews/front_elevation.png",
+        "sha256": "77df2c6e07714ea6ddcd2b687eb7905cb2dd89f81ed5c522702d06397dc41b26",
+        "bytes": 1395223,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "rgba_sha256": "ea3322e434165dbdaf43ea02a6f12357e4977b6a37c58040ff41282ead858e65",
+        "replay_png_bytes_identical": false
+      },
+      "full": {
+        "path": "previews/front_elevation.webp",
+        "sha256": "fe3d565ec29dadff107a28a98171eda25ed8dba8943ca931a0d53fc045c882a9",
+        "bytes": 520764,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "alpha_sha256": "ecbc9c6a8ce5483b759d5f8f640f5af587ae63113ab58abaf95ed4f288203311"
+      },
+      "thumbnail": {
+        "path": "display/front_elevation-640.webp",
+        "sha256": "bdbb19c80519134adc2caf1658f059c0c0ffe2dd728e751f9b1f056468c4710b",
+        "bytes": 17936,
+        "dimensions": [
+          640,
+          480
+        ],
+        "alpha_sha256": "a682fa570213181c0f6fd50f7da5ef6f263c855222c8f7441f19227d925383a3"
+      }
+    },
+    "rear": {
+      "source": {
+        "path": "previews/rear.png",
+        "commit": "c55f82ebe03a83d91a1f70139a09f910e26f7854",
+        "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/c55f82ebe03a83d91a1f70139a09f910e26f7854/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/pingtung-art-hall-front-entrance-partial-study/previews/rear.png",
+        "sha256": "030ab1a602fa8750e8a813392b92ba25a235a9a0642dd6470a67d98e0d0f0938",
+        "bytes": 1056967,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "rgba_sha256": "955bbc7d97a8791418f2ed74d315c3092a75868fdbe0d9cd18cbd4551fdb82f8",
+        "replay_png_bytes_identical": false
+      },
+      "full": {
+        "path": "previews/rear.webp",
+        "sha256": "19e883e90a3af1ae389b07179d19e963adab4f1c4a58fae9d67cb929251953c5",
+        "bytes": 216496,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "alpha_sha256": "ecbc9c6a8ce5483b759d5f8f640f5af587ae63113ab58abaf95ed4f288203311"
+      },
+      "thumbnail": {
+        "path": "display/rear-640.webp",
+        "sha256": "03eb34670c27e87b1aa3a1490547f39f1615085562bba162057dcf25f151b36c",
+        "bytes": 6162,
+        "dimensions": [
+          640,
+          480
+        ],
+        "alpha_sha256": "a682fa570213181c0f6fd50f7da5ef6f263c855222c8f7441f19227d925383a3"
+      }
+    },
+    "left_end": {
+      "source": {
+        "path": "previews/left_end.png",
+        "commit": "c55f82ebe03a83d91a1f70139a09f910e26f7854",
+        "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/c55f82ebe03a83d91a1f70139a09f910e26f7854/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/pingtung-art-hall-front-entrance-partial-study/previews/left_end.png",
+        "sha256": "7fb756fe46563235adcfafb1d05e44bdd46a29f15ffdc0d2e330f1c96f9a233b",
+        "bytes": 1129714,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "rgba_sha256": "b67650ea4d69e2fe5c4b68f8f587bc322d37dedc5648154daae71c17706e120e",
+        "replay_png_bytes_identical": false
+      },
+      "full": {
+        "path": "previews/left_end.webp",
+        "sha256": "c3b2af50115ecfaf8557391dc469d5d9d1a8386bdb9788e5a8e055d80c9b39a0",
+        "bytes": 288796,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "alpha_sha256": "ecbc9c6a8ce5483b759d5f8f640f5af587ae63113ab58abaf95ed4f288203311"
+      },
+      "thumbnail": {
+        "path": "display/left_end-640.webp",
+        "sha256": "66ac00792385f2fac8582d6ee085bb03bdd119c44f52e898ce314aa3ea86c0e1",
+        "bytes": 6388,
+        "dimensions": [
+          640,
+          480
+        ],
+        "alpha_sha256": "a682fa570213181c0f6fd50f7da5ef6f263c855222c8f7441f19227d925383a3"
+      }
+    },
+    "top": {
+      "source": {
+        "path": "previews/top.png",
+        "commit": "c55f82ebe03a83d91a1f70139a09f910e26f7854",
+        "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/c55f82ebe03a83d91a1f70139a09f910e26f7854/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/pingtung-art-hall-front-entrance-partial-study/previews/top.png",
+        "sha256": "aad4ddc6ba993fb364c3a70c9525fd95612bde3462a17173236be88f2d9642e6",
+        "bytes": 738516,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "rgba_sha256": "c80173c06ae379cb255403a484fdb77282bd42915032cedfaad5d789f82a5472",
+        "replay_png_bytes_identical": false
+      },
+      "full": {
+        "path": "previews/top.webp",
+        "sha256": "73d2eccf0a896e868dd393578ac650f166a9d6fc30c858fa1fe9686e269aa77c",
+        "bytes": 160048,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "alpha_sha256": "ecbc9c6a8ce5483b759d5f8f640f5af587ae63113ab58abaf95ed4f288203311"
+      },
+      "thumbnail": {
+        "path": "display/top-640.webp",
+        "sha256": "d8a0b44273b934aeb1f9099071859f876eca93474f77ce353e8be3f030b659dd",
+        "bytes": 3284,
+        "dimensions": [
+          640,
+          480
+        ],
+        "alpha_sha256": "a682fa570213181c0f6fd50f7da5ef6f263c855222c8f7441f19227d925383a3"
+      }
+    },
+    "entry_detail": {
+      "source": {
+        "path": "previews/entry_detail.png",
+        "commit": "c55f82ebe03a83d91a1f70139a09f910e26f7854",
+        "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/c55f82ebe03a83d91a1f70139a09f910e26f7854/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/pingtung-art-hall-front-entrance-partial-study/previews/entry_detail.png",
+        "sha256": "71e9780245c4eb79f88873142bc866d126544fb28e9a8195b72c28e56d27992b",
+        "bytes": 1980680,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "rgba_sha256": "f8e9b1386107e471444f84484a888fda4af41f51aa4141aa944749215367f513",
+        "replay_png_bytes_identical": false
+      },
+      "full": {
+        "path": "previews/entry_detail.webp",
+        "sha256": "e703c7b52261e4f0db25589368338359c7a2a2de731be083a3b965bef0fbe6b3",
+        "bytes": 1207454,
+        "dimensions": [
+          1200,
+          900
+        ],
+        "alpha_sha256": "ecbc9c6a8ce5483b759d5f8f640f5af587ae63113ab58abaf95ed4f288203311"
+      },
+      "thumbnail": {
+        "path": "display/entry_detail-640.webp",
+        "sha256": "e95ee00193e3352eef2d8f7e7a3ece641e743d1640da377600d6d40b7ce31cf6",
+        "bytes": 49208,
+        "dimensions": [
+          640,
+          480
+        ],
+        "alpha_sha256": "a682fa570213181c0f6fd50f7da5ef6f263c855222c8f7441f19227d925383a3"
+      }
+    }
+  }
+}

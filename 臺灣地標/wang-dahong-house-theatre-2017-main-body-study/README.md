@@ -4,11 +4,11 @@
 
 本包呈現北美館園區 **2017異地復建住宅主體的簡化外觀**，不是1953已拆原宅的精確復原，也不含旁邊書軒或完整庭園。北側四扇窗的位置依原平面及官方復建文章推定，**沒有北側完整復建實照驗證**。
 
+| [![復建主體外觀研究：南東側](display/front-640.webp)](previews/front.webp) | [![復建主體外觀研究：南14扇](display/front_elevation-640.webp)](previews/front_elevation.webp) | [![復建主體外觀研究：北側四扇為圖文推定](display/rear-640.webp)](previews/rear.webp) |
+| :---: | :---: | :---: |
 | 南側與東月窗 | 南側正面 | 北側與西入口 |
-|---|---|---|
-| ![復建主體外觀研究：南東側](previews/front.png) | ![復建主體外觀研究：南14扇](previews/front_elevation.png) | ![復建主體外觀研究：北側四扇為圖文推定](previews/rear.png) |
+| [![復建主體外觀研究：西側](display/left_end-640.webp)](previews/left_end.webp) | [![復建主體外觀研究：頂部](display/top-640.webp)](previews/top.webp) | [![復建主體外觀研究：月窗細部局部取景](display/entry_detail-640.webp)](previews/entry_detail.webp) |
 | 西側入口 | 屋頂與外包 | 東月窗細節 |
-| ![復建主體外觀研究：西側](previews/left_end.png) | ![復建主體外觀研究：頂部](previews/top.png) | ![復建主體外觀研究：月窗細部局部取景](previews/entry_detail.png) |
 
 ## 範圍與證據
 
@@ -33,3 +33,7 @@
 ## 下載與導覽
 
 [STL](model.stl) · [3MF](model.3mf) · [Blender](scene.blend) · [重建](REBUILD.md) · [返回臺灣地標](../README.md)
+
+縮圖可點開全尺寸無失真 WebP。[現行畫面校驗](preview-webp.json) · [原始 PNG 和原版校驗紀錄](https://github.com/hplin50643/taiwan-buildings-3d/tree/c55f82ebe03a83d91a1f70139a09f910e26f7854/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/wang-dahong-house-theatre-2017-main-body-study)。
+
+[外觀證據更正紀錄](metadata-correction-QA.json)保留當時的 PNG 檔名；要核對那些原檔，請使用上方固定版本的歷史連結。

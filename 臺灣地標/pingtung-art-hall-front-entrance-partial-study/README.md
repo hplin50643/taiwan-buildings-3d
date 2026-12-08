@@ -4,11 +4,11 @@
 
 **以下全部圖像僅呈現前入口局部，不是整棟屏東藝術館。**
 
+| [![前入口局部正側](display/front-640.webp)](previews/front.webp) | [![前入口局部正立面](display/front_elevation-640.webp)](previews/front_elevation.webp) | [![前入口局部人工截界，非既有後立面](display/rear-640.webp)](previews/rear.webp) |
+| :---: | :---: | :---: |
 | 前入口局部正側 | 前入口局部正立面 | 前入口局部人工截界 |
-|---|---|---|
-| ![前入口局部正側](previews/front.png) | ![前入口局部正立面](previews/front_elevation.png) | ![前入口局部人工截界，非既有後立面](previews/rear.png) |
+| [![前入口局部側端](display/left_end-640.webp)](previews/left_end.webp) | [![前入口局部屋面](display/top-640.webp)](previews/top.webp) | [![前入口局部門與彩框細節](display/entry_detail-640.webp)](previews/entry_detail.webp) |
 | 前入口局部側端 | 前入口局部屋面 | 前入口局部門與彩框細節 |
-| ![前入口局部側端](previews/left_end.png) | ![前入口局部屋面](previews/top.png) | ![前入口局部門與彩框細節](previews/entry_detail.png) |
 
 ## 前入口局部範圍
 
@@ -35,3 +35,5 @@
 ## 下載與導覽
 
 [STL](model.stl) · [3MF](model.3mf) · [Blender](scene.blend) · [重建](REBUILD.md) · [返回臺灣地標](../README.md)
+
+縮圖可點開全尺寸無失真 WebP。[現行畫面校驗](preview-webp.json) · [原始 PNG 和原版校驗紀錄](https://github.com/hplin50643/taiwan-buildings-3d/tree/c55f82ebe03a83d91a1f70139a09f910e26f7854/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/pingtung-art-hall-front-entrance-partial-study)。
