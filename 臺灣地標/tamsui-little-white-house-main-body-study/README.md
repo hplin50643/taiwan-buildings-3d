@@ -2,11 +2,11 @@
 
 ## 模型預覽
 
+| [![主體正側](display/front-640.webp)](previews/front.webp) | [![正立面](display/front_elevation-640.webp)](previews/front_elevation.webp) | [![後側與附屋截界](display/rear-640.webp)](previews/rear.webp) |
+| :---: | :---: | :---: |
 | 主體正側 | 正立面 | 後側與附屋截界 |
-|---|---|---|
-| ![主體正側](previews/front.png) | ![正立面](previews/front_elevation.png) | ![後側與附屋截界](previews/rear.png) |
+| [![側廊](display/left_end-640.webp)](previews/left_end.webp) | [![屋頂俯視](display/top-640.webp)](previews/top.webp) | [![正面入口細節](display/entry_detail-640.webp)](previews/entry_detail.webp) |
 | 側廊 | 屋頂俯視 | 正面入口細節 |
-| ![側廊](previews/left_end.png) | ![屋頂俯視](previews/top.png) | ![正面入口細節](previews/entry_detail.png) |
 
 ## 範圍與依據
 
@@ -35,3 +35,5 @@
 ## 下載與導覽
 
 [STL](model.stl) · [3MF](model.3mf) · [Blender](scene.blend) · [重建](REBUILD.md) · [返回臺灣地標](../README.md)
+
+縮圖可點開全尺寸無失真 WebP。[現行畫面校驗](preview-webp.json) · [原始 PNG 和原版校驗紀錄](https://github.com/hplin50643/taiwan-buildings-3d/tree/c55f82ebe03a83d91a1f70139a09f910e26f7854/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/tamsui-little-white-house-main-body-study)。

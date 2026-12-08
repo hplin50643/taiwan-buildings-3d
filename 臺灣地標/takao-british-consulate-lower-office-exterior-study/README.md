@@ -2,11 +2,11 @@
 
 ## 模型預覽
 
+| [![斜前方](display/front-640.webp)](previews/front.webp) | [![正面](display/front_elevation-640.webp)](previews/front_elevation.webp) | [![斜後方](display/rear-640.webp)](previews/rear.webp) |
+| :---: | :---: | :---: |
 | 斜前方 | 正面 | 斜後方 |
-|---|---|---|
-| ![斜前方](previews/front.png) | ![正面](previews/front_elevation.png) | ![斜後方](previews/rear.png) |
+| [![長側面](display/left_end-640.webp)](previews/left_end.webp) | [![俯視](display/top-640.webp)](previews/top.webp) | [![入口細節](display/entry_detail-640.webp)](previews/entry_detail.webp) |
 | 長側面 | 俯視 | 入口細節 |
-| ![長側面](previews/left_end.png) | ![俯視](previews/top.png) | ![入口細節](previews/entry_detail.png) |
 
 以上均為實際模型網格渲染，非建築照片。入口圖刻意局部取景。
 
@@ -35,3 +35,5 @@
 ## 下載與導覽
 
 [STL](model.stl) · [3MF](model.3mf) · [Blender](scene.blend) · [重建](REBUILD.md) · [返回臺灣地標](../README.md)
+
+縮圖可點開全尺寸無失真 WebP。[現行畫面校驗](preview-webp.json) · [原始 PNG 和原版校驗紀錄](https://github.com/hplin50643/taiwan-buildings-3d/tree/c55f82ebe03a83d91a1f70139a09f910e26f7854/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/takao-british-consulate-lower-office-exterior-study)。
