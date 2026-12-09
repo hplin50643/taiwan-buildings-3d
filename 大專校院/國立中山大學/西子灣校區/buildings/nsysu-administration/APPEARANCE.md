@@ -38,7 +38,7 @@
 
 七張900×800新版真網格PNG：front、rear、elevation、source-angle、left、right、top。Cycles CPU／96samples／seed0／單執行緒／無降噪，無文字物件、stamp或PNG文字metadata。方位名是模型視角，不是測繪方向。另兩張原版同相機對照沿用新版燈光、材質值與構圖，只還原原面材料指標。
 
-BLEND逐點、逐面、transform、尺寸與原版核對；3MF逐點逐面及材料指標與BLEND核對，原palette、unit和build項目不變。乾淨目錄重建3MF與材料JSON比bytes，BLEND比網格、面材料、transform、RGBA與roughness語義。原appearance-review作歷史保留；新版appearance-review-v2、appearance-freeze.json與SHA256SUMS綁定現版。校級checksum本輪未改，待授權發布時整合。尚未發布或遠端讀回，不將本機核對說成GitHub交付。
+BLEND逐點、逐面、transform、尺寸與原版核對；3MF逐點逐面及材料指標與BLEND核對，原palette、unit和build項目不變。乾淨目錄重建3MF與材料JSON比bytes，BLEND比網格、面材料、transform、RGBA與roughness語義。原appearance-review作歷史保留；新版appearance-review-v2、appearance-freeze.json與SHA256SUMS綁定現版。原 PNG／README 的綁定資料是當時的紀錄，可在[固定版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/3c502ce190460422517517c2242c3aec21b2692e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%B8/%E8%A5%BF%E5%AD%90%E7%81%A3%E6%A0%A1%E5%8D%80/buildings/nsysu-administration)核對；現行 WebP 的重建方式見[展示圖校驗](CHECKSUM-SCOPE.md)。
 
 ## 原列印與精度限制保留
 
