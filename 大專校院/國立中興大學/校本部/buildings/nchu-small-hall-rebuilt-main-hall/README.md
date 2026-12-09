@@ -1,9 +1,11 @@
 # 國立中興大學小禮堂：重建後主廳外觀研究
 
-|  |
-| :---: |
-| ![主廳外觀模型](previews/front.png) |
-| 主廳外觀模型 |
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![主廳斜視](../../../../../docs/display/catalog/41dbc2b6b47cca748ef68546-640.webp)](previews/front.webp)<br>主廳斜視 | [![主廳正立面](previews/front_elevation-640.webp)](previews/front_elevation.webp)<br>主廳正立面 | [![入口拱廊](previews/entry_detail-640.webp)](previews/entry_detail.webp)<br>入口拱廊 |
+| [![左側](previews/left_end-640.webp)](previews/left_end.webp)<br>左側 | [![背面](previews/rear-640.webp)](previews/rear.webp)<br>背面 | [![屋頂俯視](previews/top-640.webp)](previews/top.webp)<br>屋頂俯視 |
+
+點圖可看無失真大圖。
 
 
 依據興大影音網 **2015 年 11 月 30 日空拍**與《興大校友》第 16 期第 59 頁「小禮堂現貌」照片製作。這是 **921 震災後重建版本的主廳外觀簡化模型**，不是 1943 年原建築，也不代表已驗證 2026 年現況。
