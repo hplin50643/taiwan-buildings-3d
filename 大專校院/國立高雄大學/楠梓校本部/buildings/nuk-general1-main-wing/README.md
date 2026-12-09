@@ -2,10 +2,12 @@
 
 ## 模型預覽
 
-| 實際模型 | 實際模型 | 實際模型 |
+| 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![總覽](previews/front.png) | ![街側](previews/street_elevation.png) | ![端塔](previews/tower_end.png) |
-| ![內側](previews/courtyard.png) | ![模型頂視](previews/top.png) | ![玻璃塔近觀](previews/tower_detail.png) |
+| [![總覽](../../../../../docs/display/catalog/91d0ad8dacd9c47a94c65459-640.webp)](previews/front.webp)<br>總覽 | [![街側](previews/street_elevation-640.webp)](previews/street_elevation.webp)<br>街側 | [![端塔](previews/tower_end-640.webp)](previews/tower_end.webp)<br>端塔 |
+| [![內側](previews/courtyard-640.webp)](previews/courtyard.webp)<br>內側 | [![模型頂視](previews/top-640.webp)](previews/top.webp)<br>模型頂視 | [![玻璃塔近觀](previews/tower_detail-640.webp)](previews/tower_detail.webp)<br>玻璃塔近觀 |
+
+點圖可看無失真大圖。
 
 依官方歷史照片與宿舍改善平面製作的外觀近似。僅主長翼及高玻璃端塔，不含另一端相連大廳、地下餐廳完整外露、下沉廣場、道路或背景樓。不是全棟現況測繪。
 
