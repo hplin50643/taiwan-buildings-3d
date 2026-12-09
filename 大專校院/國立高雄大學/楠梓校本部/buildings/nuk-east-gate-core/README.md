@@ -2,10 +2,12 @@
 
 ## 模型預覽
 
-| 實際模型預覽 | 實際模型預覽 | 實際模型預覽 |
+| 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![外側總覽](previews/front.png) | ![道路側立面](previews/outside_elevation.png) | ![校園側總覽](previews/campus_side.png) |
-| ![側向](previews/side.png) | ![模型頂視非來源航照](previews/top.png) | ![燈細節](previews/lamp_detail.png) |
+| [![外側總覽](../../../../../docs/display/catalog/4592e538478baf09208c27ec-640.webp)](previews/front.webp)<br>外側總覽 | [![道路側立面](previews/outside_elevation-640.webp)](previews/outside_elevation.webp)<br>道路側立面 | [![校園側總覽](previews/campus_side-640.webp)](previews/campus_side.webp)<br>校園側總覽 |
+| [![側向](previews/side-640.webp)](previews/side.webp)<br>側向 | [![模型頂視非來源航照](previews/top-640.webp)](previews/top.webp)<br>模型頂視非來源航照 | [![燈細節](previews/lamp_detail-640.webp)](previews/lamp_detail.webp)<br>燈細節 |
+
+點圖可看無失真大圖。
 
 依舊版校園規劃小組四張照片製作的入口構造外觀近似，不是獨立館舍，也不是照片背景的住宅或遠方校舍。只涵蓋五件交錯低屏牆、兩側轉折矮牆、局部鋪面及兩盞燈。照片未標攝影日，不能當2026現況。
 
