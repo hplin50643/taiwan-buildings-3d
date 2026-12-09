@@ -1,23 +1,20 @@
 # 國立臺北教育大學｜藝術館
 
-## 模型預覽
-
-
 臺北校區。自行使用Python實體布林建立的外觀／量體近似模型；沒有下載第三方3D模型，非施工圖、測繪或館內重建。
 
-### 原入口構件延色與既有窗背補色
+## 模型預覽
 
-新增2,520個原中性面：完整曲框／樓帶及入口底板、高帽側頂回折、既有窄窗與小窗真背。**兩側主翼磚／混凝土混材仍缺原面分界，1,360面保留中性；不是全館復色。** 原幾何、原彩面及色票不變。
-
-| 正斜視 | 來源角度 | 正立面 |
+| 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![新版正斜視](appearance/front.png) | ![新版來源角度](appearance/source-angle.png) | ![新版正立面](appearance/elevation.png) |
-| 左側 | 右側 | 背向 |
-| ![新版左側](appearance/left.png) | ![新版右側](appearance/right.png) | ![新版背向](appearance/rear.png) |
-| 上視 | 原配色正斜對照 | 原配色背向對照 |
-| ![新版上視](appearance/top.png) | ![同相機原配色正斜](appearance-review-v2/original-front.png) | ![同相機原配色背向](appearance-review-v2/original-rear.png) |
+| [![正斜視](../../../../../docs/display/catalog/189a05ccd09af945f0bb2530-640.webp)](appearance/front.webp)<br>正斜視 | [![來源角度](appearance/source-angle-640.webp)](appearance/source-angle.webp)<br>來源角度 | [![立面](appearance/elevation-640.webp)](appearance/elevation.webp)<br>立面 |
+| [![背向](appearance/rear-640.webp)](appearance/rear.webp)<br>背向 | [![上視](appearance/top-640.webp)](appearance/top.webp)<br>上視 | [![左側](appearance/left-640.webp)](appearance/left.webp)<br>左側 |
+| [![右側](appearance/right-640.webp)](appearance/right.webp)<br>右側 |  |  |
 
-[彩色3MF](appearance.3mf) · [Blender](appearance.blend) · [材色範圍與限制](APPEARANCE.md) · [逐面與材值驗證](appearance-review-v2/model-verification.json)。原六張預覽仍保留，沒有更換原STL或scene。
+點圖可看全尺寸無失真 WebP。七張均以現行彩色模型重繪核對；舊版對照與工程預覽保留供查核，不列入展示。
+
+[彩色 3MF](appearance.3mf) · [彩色 Blender](appearance.blend) · [材色範圍與限制](APPEARANCE.md) · [逐面與材值驗證](appearance-review-v2/model-verification.json) · [現行展示校驗](CHECKSUM-SCOPE.md) · [SHA-256](SHA256SUMS)
+
+前一版為入口曲框、樓帶、端帽側頂及既有窗背等 2,520 面補色；現行版另沿同材質延伸曲窗框帶端部 48 面。兩側主翼缺乏足以區分磚與混凝土的原面分界，現行模型仍有 1,312 個中性面，並非全館復色。原幾何、既有彩面與色票不變。
 
 ## 證據與範圍
 
@@ -32,12 +29,7 @@
 - [build_model.py](build_model.py) 與 [requirements.txt](requirements.txt)：自行建模參數來源；python build_model.py
 - [render_preview.py](render_preview.py)：讀取原STL渲染；blender -b -t 2 -P render_preview.py
 
-
-
-
-
 [原STL射線證據](portal-ray-proof.json) · [射線檢查腳本](check_portal_geometry.py)。原STL三角形射線證實中央入口真空隙深32.5毫米、前柱間淨寬14.2毫米、底板下至階梯淨高20.6毫米；均為模型近似尺寸。底板與柱間不是僅刻表面凹紋。
-
 
 ## 列印與QA限制
 
@@ -49,15 +41,14 @@
 
 本輪外觀與幾何保持結果以 [v2審核](appearance-review-v2/color-continuity-review.json) 為準；未進行新的實體試印。
 
-
 ## 2026-11-13 有限修正補充
-以下補充更新本次局部材色範圍；上文原v2數量與QA保留歷史作用域。既有預覽表格、圖像路徑和下載連結保持。
+以下補充更新本次局部材色範圍；上文原v2數量與QA保留歷史作用域。該次未變更幾何或下載檔；目前展示路徑以本頁 WebP 表格為準。
 
-# 國立臺北教育大學藝術館：曲窗框帶端回折續色
+### 曲窗框帶端回折續色
 
 保留原2540頂點、5092三角面、112×150×77.5mm與全部transform、幾何、原STL/scene及預覽。不是實測、BIM或現況認證。原基線無OBJ；隔離流程產OBJ不當成原件一致驗證，也不加入公開包。
 
-## 範圍
+#### 範圍
 四列原曲窗的上下水平框帶／窗凹口聯集，共8個完整連通共面域2016面。1968個既有淡灰2保持，僅48個未知0延續同2。原v2限制y<=-40，未納入原窗cut延至-39.5的短端部；全三角polygon核屬原80邊框帶環(半徑25..28.2,y<=-40)與窗cut環(25.2..28,y<=-39.5)聯集，外逸為零（1e-5mm浮點容差）。不以中心點或隨意碎三角畫新界。原窗cut後延在端部可觸connector／主翼聯集；本次僅水平frame/reveal家族推估，並非磚牆背色認證或真實接縫測繪。
 
 [官方防災計畫PDF](https://general.ntue.edu.tw/var/file/44/1044/img/606570806.pdf)第58頁（印2-52）兩張入口正／斜照已實看，淡色曲框帶與兩側磚／灰混材翼明顯區分。小端回折是同原框帶／窗凹口家族延伸推估，不聲稱逐點照片量色；原模型框密度、樓層比例、厚度與接合均是近似，不是本次精測。照片日未知，文件2023年不是拍攝日或2026現況。此輪未將Commons舊源登錄冒充新實看。
@@ -66,5 +57,5 @@
 
 七張900×800原生視圖、Cycles CPU96samples、seed0、單執行緒無denoise及原鏡頭/照明保持。公開REVEAL審核只綁公開產物；完整來源及私人比較證據內部保留。
 
-## 工程及歷史
+#### 工程及歷史
 原幾何／薄構件／開口檢查保持原歷史範圍，本次不是重新工程認證。曲面懸挑、入口頂板、細框／柱廊可能需要支撐與承擔拆除損傷風險。未實體試印或Cura/Prusa工具路徑驗證，不保證任意縮放、多色映射或免支撐列印。原版本完整保留Git歷史。
