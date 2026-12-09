@@ -28,7 +28,7 @@
 
 新版 7 視角為 front、rear、elevation、source-angle、left、right、top，均為 900 × 800、Cycles CPU、96 samples、單執行緒、無降噪。另有原版正面／背面在相同相機、照明及 palette 下重繪比較，只還原原始逐面材質索引。原四張預覽未替換。
 
-本輪 QA 見 [幾何／材料核對](appearance-review-v2/model-verification.json)、[材值](appearance-review-v2/material-value-verification.json)、[分類檢查](appearance-review-v2/boundary-continuity-audit.json)、[相機](appearance-review-v2/camera-consistency.json)、[乾淨重建](appearance-review-v2/clean-rebuild-equality.json)及[視圖審核](appearance-review-v2/color-continuity-review.json)。原 appearance-review 為歷史紀錄，當前材面／圖檔雜湊由 appearance-review-v2 與新 freeze 對應。
+本輪 QA 見 [幾何／材料核對](appearance-review-v2/model-verification.json)、[材值](appearance-review-v2/material-value-verification.json)、[分類檢查](appearance-review-v2/boundary-continuity-audit.json)、[相機](appearance-review-v2/camera-consistency.json)、[乾淨重建](appearance-review-v2/clean-rebuild-equality.json)及[視圖審核](appearance-review-v2/color-continuity-review.json)。原 appearance-review、appearance-review-v2 與 freeze 保留原審查和原 PNG 雜湊，見[固定版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/639d024552da27911f59d71f1d7cdc1d23178a36/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%8B%A4%E7%9B%8A%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E5%A4%AA%E5%B9%B3%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ncut-luming-grandstand)；現行展示及重繪校驗方式見[展示圖校驗](CHECKSUM-SCOPE.md)。
 
 ## 重建及原薄尖警示
 
