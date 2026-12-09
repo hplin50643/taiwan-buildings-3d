@@ -1,7 +1,17 @@
 # 國立臺北教育大學｜泳健館
 
-## 模型預覽
+## 最新彩色模型預覽
 
+|  |  |  |
+| :---: | :---: | :---: |
+| [![正面斜視](appearance/display/front-640.webp)](appearance/front.webp) | [![背面斜視](appearance/display/rear-640.webp)](appearance/rear.webp) | [![正立面](appearance/display/elevation-640.webp)](appearance/elevation.webp) |
+| 正面斜視 | 背面斜視 | 正立面 |
+| [![右前斜視](appearance/display/source-angle-640.webp)](appearance/source-angle.webp) | [![左側](appearance/display/left-640.webp)](appearance/left.webp) | [![右側](appearance/display/right-640.webp)](appearance/right.webp) |
+| 右前斜視 | 左側 | 右側 |
+| [![俯視](appearance/display/top-640.webp)](appearance/top.webp) |  |  |
+| 俯視 |  |  |
+
+點圖可開啟無失真的全尺寸 WebP。
 
 臺北校區，自行以Python實體布林建立的外觀近似模型。沒有下載第三方3D模型；不是測繪、施工圖或館內重建。
 
@@ -9,13 +19,7 @@
 
 保留原十道磚柱、右端外牆、真窗背及灰入口框／花臺彩色面，再為64個完整原始三角面補色：右端四窗的磚色返面、入口灰框後端與頂板頂／底／後面、花臺右端。同構件未見部分明列延續推估。**五道混材遮陽、缺少真實窗／綠牆分界的大側背面、一般正牆與主屋頂仍中性，不是整館復原。**
 
-| 正斜視 | 右前斜視 | 正立面 |
-| :---: | :---: | :---: |
-| ![補色正斜視](appearance/front.png) | ![補色右前](appearance/source-angle.png) | ![補色正立面](appearance/elevation.png) |
-| 背向 | 上視 | 外觀檔案 |
-| ![背向](appearance/rear.png) | ![上視](appearance/top.png) | [3MF](appearance.3mf) · [Blender](appearance.blend) |
-
-[左側](appearance/left.png) · [右側](appearance/right.png) · [原版同相機正斜視](appearance-review-v2/original-front.png) · [原版同相機背向](appearance-review-v2/original-rear.png)。七張新版與兩張原版對照皆為900×800無字真網格渲染。
+[原版同相機正斜視](appearance-review-v2/original-front.png) · [原版同相機背向](appearance-review-v2/original-rear.png)（歷史 QA）。
 
 [來源與限制](APPEARANCE.md)。原七張模型圖仍保留檔案；原幾何與列印警告不變。
 
@@ -33,6 +37,8 @@
 官方文件日期2023年10月25日，實拍攝影日未載。資料更新日不視為拍攝日；這些來源不能保證2026全部現況。完整來源頁碼與URL見 [sources.json](sources.json)。原照片與PDF只留私人核對，不隨公開包散布。
 
 ## 交付檔
+
+- [彩色 3MF](appearance.3mf) · [可編輯彩色 Blender](appearance.blend) · [補色及重繪腳本](build_appearance.py)
 
 - [model.stl](model.stl)：毫米，含底座最長150毫米，每件獨立比例
 - [scene.blend](scene.blend)：由交付STL匯入的可編修網格
@@ -55,7 +61,7 @@
 
 驗證命令：python validate_model.py；python check_contour_validity.py；python check_thin_features.py。三者須exit0且所有檢查為真才可凍結；獨立審核通過前不可發布。
 
-原appearance-review保留為前版歷史。本版以appearance-review-v2、appearance-freeze.json與模型SHA256SUMS綁定；校級checksum未改，待授權發布時整合。
+原appearance-review保留為前版歷史。前次側背補色依原快照；現行模型與 WebP 的校驗見 [校驗說明](CHECKSUM-SCOPE.md)。
 
 [逐點逐面驗證](appearance-review-v2/model-verification.json) · [完整面界審核](appearance-review-v2/boundary-continuity-audit.json) · [來源判讀](appearance-review-v2/source-register.json) · [乾淨重建](appearance-review-v2/clean-rebuild-equality.json)。
 
