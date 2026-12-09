@@ -4,8 +4,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面模型<br>![文薈樓 正面模型](previews/front.png) | 背面模型（含近似細節）<br>![文薈樓 背面模型（含近似細節）](previews/rear.png) | 俯視模型<br>![文薈樓 俯視模型](previews/top.png) |
-| 中庭立面模型<br>![文薈樓 中庭立面模型](previews/courtyard_elevation.png) | 端部模型<br>![文薈樓 端部模型](previews/left_end.png) | 入口細節模型<br>![文薈樓 入口細節模型](previews/entry_detail.png) |
+| [![文薈樓 正面模型](../../../../../docs/display/catalog/255bf16551e004ffc23514f6-640.webp)](previews/front.webp)<br>文薈樓 正面模型 | [![文薈樓 背面模型（含近似細節）](previews/rear-640.webp)](previews/rear.webp)<br>文薈樓 背面模型（含近似細節） | [![文薈樓 俯視模型](previews/top-640.webp)](previews/top.webp)<br>文薈樓 俯視模型 |
+| [![文薈樓 中庭立面模型](previews/courtyard_elevation-640.webp)](previews/courtyard_elevation.webp)<br>文薈樓 中庭立面模型 | [![文薈樓 端部模型](previews/left_end-640.webp)](previews/left_end.webp)<br>文薈樓 端部模型 | [![文薈樓 入口細節模型](previews/entry_detail-640.webp)](previews/entry_detail.webp)<br>文薈樓 入口細節模型 |
+
+點圖可看無失真大圖。
 
 依校方歷史照片與2025作業環境監測平面圖製作的**有來源限制之外觀近似模型**，不是測繪成果、2026現況、精確建築模型或已試印產品。
 
