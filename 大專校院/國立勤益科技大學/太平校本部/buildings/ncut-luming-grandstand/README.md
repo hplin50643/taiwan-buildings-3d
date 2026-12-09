@@ -2,14 +2,15 @@
 
 ## 模型預覽
 
-| 新彩色運動場側 | 新彩色來源角度 | 新彩色立面 |
+| 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![運動場側](appearance/front.png) | ![來源角度](appearance/source-angle.png) | ![立面](appearance/elevation.png) |
-| 新彩色背側 | 新彩色左短端 | 新彩色右短端 |
-| ![背側](appearance/rear.png) | ![左短端](appearance/left.png) | ![右短端](appearance/right.png) |
-| 新彩色上視 | 原版同相機比較 | 彩色下載 |
-| ![上視](appearance/top.png) | [原正面](appearance-review-v2/original-front.png) · [原背面](appearance-review-v2/original-rear.png) | [彩色3MF](appearance.3mf) · [Blender](appearance.blend) |
+| [![運動場側](appearance/front-640.webp)](appearance/front.webp)<br>運動場側 | [![來源角度](appearance/source-angle-640.webp)](appearance/source-angle.webp)<br>來源角度 | [![正立面](appearance/elevation-640.webp)](appearance/elevation.webp)<br>正立面 |
+| [![背側](appearance/rear-640.webp)](appearance/rear.webp)<br>背側 | [![左短端](appearance/left-640.webp)](appearance/left.webp)<br>左短端 | [![右短端](appearance/right-640.webp)](appearance/right.webp)<br>右短端 |
+| [![頂視](appearance/top-640.webp)](appearance/top.webp)<br>頂視 |  |  |
 
+點圖可看無失真大圖。七張皆由目前彩色模型渲染，與 STL 使用相同幾何。
+
+[彩色 3MF](appearance.3mf) · [彩色 Blender](appearance.blend)
 
 太平校本部原坪林營區（新校區）的**附屬看臺模型**。範圍包括長條運動看臺、下方露出地面的建築量體、前後立面及局部端部，合為一件；跑道、球場、樹木與其他棚架未納入。
 
@@ -17,16 +18,11 @@
 
 ### 原短端及立面同材補色
 
-原短端主牆、結構、既有窗背／返面與階梯等補足同棟材料連續性；新增官方照片支持粉赭短端與構架，遮擋及對稱面仍屬推估。只改原中性面，原幾何、原已彩面及所有 RGBA／roughness 不變。新版七視角另加兩張原版同相機比較。
+原短端主牆、結構、既有窗背／返面與階梯等補足同棟材料連續性；新增官方照片支持粉赭短端與構架，遮擋及對稱面仍屬推估。只改原中性面，原幾何、原已彩面及所有 RGBA／roughness 不變。原版同相機對照：[正面](appearance-review-v2/original-front.png) · [背面](appearance-review-v2/original-rear.png)。
 
 大屋面粉／白差異仍未釐清，新增官方空拍另見原模型沒有的光電板陣，因此屋面繼續中性，不增幾何、不宣稱當前完整狀態。新照片後側偏粉與舊版米黃判讀有差異，依保留原彩限制不改米黃，也不擴塗內面。真通道不填玻璃，人工底座仍中性。
 
 [材料來源及限制](APPEARANCE.md) · [本輪審核](appearance-review-v2/color-continuity-review.json)。原 STL／scene、四圖、屋肋補檢和 3.627% 薄尖警示均保留；本輪未重跑列印 QA，沒有實體試印。
-
-## 實際 STL 預覽
-
-
-正背兩面已完成來源外觀核對。上述皆由交付的 model.stl 渲染，渲染顏色只供辨識，沒有使用另一份高細節展示網格。
 
 ## 建築依據與保留特徵
 
@@ -93,7 +89,7 @@ python check_thin_features.py
 - 薄特徵輔助篩檢：從同樣的 z=0.071 mm 起，每 1.0 mm 取樣；以半徑 0.4 mm 的形態 opening 觀察低於 0.8 mm 參考寬度的尖角／窄區。
 - 薄特徵程式使用 canonical fail-closed v3，SHA-256 為 `059f7378c74a1400dcf010365ebf35df3027fd853f1c960462a233dc68ce8915`。無效輪廓直接失敗，不用 `buffer(0)`、`make_valid` 等修補後繼續。正常用於量測的收縮／膨脹 opening 不屬於輪廓修復。
 
-這些是數位幾何檢查，不是全面最小壁厚、窮盡式自交檢查，也不是 Cura／PrusaSlicer 的實際工具路徑測試。尚未實體試印；不能保證任何機器／材料均可印，也不宣稱不用支撐。正式版本仍應以批次的最終驗證與凍結紀錄為準。
+這些是數位幾何檢查，不是全面最小壁厚、窮盡式自交檢查，也不是 Cura／PrusaSlicer 的實際工具路徑測試。尚未實體試印；不能保證任何機器／材料均可印，也不宣稱不用支撐。現行展示圖與模型可用 [SHA256SUMS.txt](SHA256SUMS.txt) 校驗，另見[重繪校驗](CHECKSUM-SCOPE.md)。
 
 ## 來源使用與版本界限
 
