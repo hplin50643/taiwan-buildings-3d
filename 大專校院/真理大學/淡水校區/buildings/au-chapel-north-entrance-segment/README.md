@@ -1,10 +1,13 @@
 # 真理大學大禮拜堂：北側雙塔入口截段
 
-|  |
-| :---: |
-| ![彩色模型正面斜視圖](previews/front.png) |
-| 彩色模型正面斜視圖 |
+## 模型預覽
 
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![彩色模型正面斜視圖](../../../../../docs/display/catalog/a76686d849750c78106a366b-640.webp)](previews/front.webp)<br>彩色模型正面斜視圖 | [![正立面](previews/front_elevation-640.webp)](previews/front_elevation.webp)<br>正立面 | [![入口門廊](previews/entry_detail-640.webp)](previews/entry_detail.webp)<br>入口門廊 |
+| [![左側截段](previews/left_end-640.webp)](previews/left_end.webp)<br>左側截段 | [![模型人工後截面](previews/rear-640.webp)](previews/rear.webp)<br>模型人工後截面 | [![模型頂視](previews/top-640.webp)](previews/top.webp)<br>模型頂視 |
+
+點圖可看無失真大圖。
 
 這是根據真理大學官方外觀照片製作的 **北側雙塔與入口門廊淺截段研究模型**，不是整座教堂。七扇上層尖拱窗、雙塔、圓窗、灰石與橙紅磚色帶及多面坡頂為主要辨識元素。
 
@@ -20,15 +23,15 @@
 
 ## 檔案
 
-- `model.3mf`：含六種面材質顏色，單一連通實體。
-- `model.stl`：單色幾何，與3MF共用相同三角面。
-- `scene.blend`：實際網格、材質、相機與隱藏的可編輯原始構件。
+- [model.3mf](model.3mf)：含六種面材質顏色，單一連通實體。
+- [model.stl](model.stl)：單色幾何，與3MF共用相同三角面。
+- [scene.blend](scene.blend)：實際網格、材質、相機與隱藏的可編輯原始構件。
 - `build_model.py`、`render_model.py`、`validate_model.py`：重建、渲染和格式檢查。
 - `mesh-data.npz`、`construction-parts.json`、`editable-parts.json`：幾何與構件依據。
 - `QA.json`、`build-summary.json`、`render-manifest.json`：機器可讀檢查和視角資訊。
 
 ## 重建
 
-在獨立Python環境安裝requirements.txt後執行 build_model.py、validate_model.py。再以Blender背景模式執行render_model.py並指定輸出資料夾。詳見REBUILD.md。
+在獨立Python環境安裝requirements.txt後執行 build_model.py、validate_model.py。再以Blender背景模式執行render_model.py並指定輸出資料夾。詳見[重建說明](REBUILD.md)。
 
 官方照片僅作私人參考，未附於此公開模型包。來源與觀察依據見[SOURCES.md](SOURCES.md)。
