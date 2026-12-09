@@ -2,28 +2,31 @@
 
 ## 模型預覽
 
-| 新彩色正斜視 | 新彩色來源角度 | 新彩色立面 |
+| 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![正斜視](appearance/front.png) | ![來源角度](appearance/source-angle.png) | ![立面](appearance/elevation.png) |
-| 新彩色背向 | 新彩色上視 | 彩色下載 |
-| ![背向](appearance/rear.png) | ![上視](appearance/top.png) | [彩色3MF](appearance.3mf) · [Blender](appearance.blend) |
+| [![正斜視](../../../../../docs/display/catalog/c6553a1a1c3da367b68fdfe1-640.webp)](appearance/front.webp)<br>正斜視 | [![來源角度](appearance/source-angle-640.webp)](appearance/source-angle.webp)<br>來源角度 | [![立面](appearance/elevation-640.webp)](appearance/elevation.webp)<br>立面 |
+| [![背向（人工截面）](appearance/rear-640.webp)](appearance/rear.webp)<br>背向（人工截面） | [![上視](appearance/top-640.webp)](appearance/top.webp)<br>上視 | [![左側](appearance/left-640.webp)](appearance/left.webp)<br>左側 |
+| [![右側](appearance/right-640.webp)](appearance/right.webp)<br>右側 |  |  |
 
+點圖可看無失真大圖。七張皆由目前彩色模型重繪核對；背向與側向可見人工截面，並非真實背立面。
+
+[彩色 3MF](appearance.3mf) · [彩色 Blender](appearance.blend)
 
 國立彰化師範大學・進德校區。依公開實拍自建的局部外觀近似模型，非全館測繪；每館獨立比例，無法以本件直接推算現地尺寸。
 
 
-[下載 STL](model.stl) · [可編輯 Blender 網格](scene.blend) · [參數重建](build_model.py) · [頂視圖](appearance/top.png) · [來源紀錄](sources.json)
+[下載 STL](model.stl) · [可編輯 Blender 網格](scene.blend) · [參數重建](build_model.py) · [頂視圖](appearance/top.webp) · [來源紀錄](sources.json)
 
 
-### v2：原構件返面延伸（原預覽保留）
+### v2：原構件返面延伸
 
 70 個原中性面補上同構件原材質：28 面凸窗帽板／轉角底返面土米色、6 面斜罩切口側返面墨綠、36 面階梯兩端灰色。隱蔽面是連續性推估，不是照片逐面確認。原 2,244 個有色面、全部材料值與幾何不變。
 
 大牆白／米黃寬橫帶缺原完整分界，不用細凸線冒充，690 面仍保持中性；人工後切面不是實際背牆。柱廊保持開放，原罩仍是不透明粗化框／屋皮代理，不另造透明玻璃或網格。
 
-[左側](appearance/left.png) · [右側](appearance/right.png) · [來源及限制](APPEARANCE.md) · [九圖審核](appearance-review-v2/color-continuity-review.json) · [數位 QA 重跑](appearance-review-v2/original-qa-rerun-summary.json)
+[來源及限制](APPEARANCE.md) · [九圖審核](appearance-review-v2/color-continuity-review.json) · [數位 QA 重跑](appearance-review-v2/original-qa-rerun-summary.json)
 
-原 STL／scene、四張 previews、歷史 QA 保留。本輪重新下載並親看 M+ 完工照片，日期未知，不稱 2026 現況；其餘舊來源未重讀。原數位 QA 已重跑通過，未做切片器工具路徑或實體試印。本輪只在本機準備，尚未發布，最新 HEAD 未重查。
+原 STL／scene、四張 previews、歷史 QA 保留。本輪重新下載並親看 M+ 完工照片，日期未知，不稱 2026 現況；其餘舊來源未重讀。原數位 QA 已重跑通過，未做切片器工具路徑或實體試印。現行展示與舊版 QA 的查核方式見[展示圖重繪校驗](CHECKSUM-SCOPE.md)。
 
 
 ## 保留的外觀
@@ -57,7 +60,7 @@ python validate_model.py
 python validate_sections.py
 ```
 
-`scene.blend` 是由交付 STL 匯入的可編修網格；參數來源是獨立的 `build_model.py`。所有預覽來自同一 STL，未另造美化網格。
+`scene.blend` 是由交付 STL 匯入的可編修網格；參數來源是獨立的 `build_model.py`。四張原中性工程預覽及現行彩色預覽沿用同一幾何，未另造美化網格。
 
 - [原始網格、重建、Blend 同形檢查](validation.json)：所有 checks 為 true。
 - [逐層輪廓和薄件輔助檢查](section-validation.json)：465 個有效切片，z=0.071+0.2n mm；每層 degree-2 閉合，單個及組合 polygon 全有效，不 repair、不捨棄。

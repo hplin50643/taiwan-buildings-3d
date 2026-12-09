@@ -38,6 +38,6 @@
 
 新 appearance.blend 無文字物件、文字區塊、外部照片、linked libraries 或絕對渲染路徑。原 appearance-review 保留 v1 歷史，本輪有效檢查位於 appearance-review-v2。
 
-## 發布狀態
+## 現行展示與歷史紀錄
 
-僅本機準備，未建立 GitHub blob／commit／PR／ref、未發布及未遠端讀回。使用固定基底 123e103381f4d7eb98627857d9b720b8e497ecaa；最新 HEAD 重查在先前拒絕後未重試或繞道。校級 SHA256SUMS 未改，之後若獲允許發布須重核最新基底並合併校級校驗檔。本輪不聲稱已完成發布。
+現行展示採七角度 WebP，不改原生模型。重建程式仍可在暫存目錄產生七張 PNG；校驗方法見[展示圖重繪校驗](CHECKSUM-SCOPE.md)。原補色 v2 的凍結清單與當時的文字記錄見[固定版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/98694cfb3ee4029ef91ddb6f84515b876adf7f49/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%BD%B0%E5%8C%96%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E9%80%B2%E5%BE%B7%E6%A0%A1%E5%8D%80/buildings/ncue-library-entry-corner-segment)。
