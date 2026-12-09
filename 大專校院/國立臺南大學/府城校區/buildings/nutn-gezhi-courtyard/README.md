@@ -2,11 +2,12 @@
 
 ## 模型預覽
 
-| 中庭總覽 | 正立面 | 背側示意 |
-|---|---|---|
-| ![](previews/front.png) | ![](previews/courtyard_elevation.png) | ![](previews/rear.png) |
-| 左端 | 頂視 | 入口細節 |
-| ![](previews/left_end.png) | ![](previews/top.png) | ![](previews/entry_detail.png) |
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![中庭總覽](../../../../../docs/display/catalog/d15d5b9da540800ad92082fb-640.webp)](previews/front.webp)<br>中庭總覽 | [![正立面](previews/courtyard_elevation-640.webp)](previews/courtyard_elevation.webp)<br>正立面 | [![背側示意](previews/rear-640.webp)](previews/rear.webp)<br>背側示意 |
+| [![左端](previews/left_end-640.webp)](previews/left_end.webp)<br>左端 | [![頂視](previews/top-640.webp)](previews/top.webp)<br>頂視 | [![入口細節](previews/entry_detail-640.webp)](previews/entry_detail.webp)<br>入口細節 |
+
+點圖可看無失真大圖。
 
 官方平面與歷史官方照片支持的外觀近似模型，**不是2026現況調查，也不是精密測繪**。五層非對稱U形、圖左開放走廊、圖右較短翼與前端低翼、入口挑空粗圓柱及右側懸挑陽台已建。
 
