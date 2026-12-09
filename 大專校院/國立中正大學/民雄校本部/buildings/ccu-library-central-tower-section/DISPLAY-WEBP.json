@@ -1,0 +1,166 @@
+{
+  "source_commit": "adc7499df2ce636fbec8abaafcaeca4b44f6a696",
+  "model": {
+    "build_appearance.py": "5efe25b1d93ee4c5051e39a2c9594a08a93fc05a56eb8e64d52163b088297c54",
+    "requirements.txt": "df04896d2eca85c35c3cbc39502f30edcad2a6f436e63e4ffe6702748bf5658b",
+    "model.stl": "c282698df7345b495600b526fa3d8a148e9f7635c6ab11d552e01dbeb15c5205",
+    "check_contour_validity.py": "ed7ee45e2145ce1f678553f63739b2cc1c180824a0e545d9a5ff8926c1ec2633",
+    "thin-feature-check.json": "4d005445341222fb3f01714e664c2b0010e3031c0b433415538b0b0c78e9170d",
+    "qa-summary.json": "06fe8df8056a097226103d8cd564a1766d33da3d635f9bfebedbf47f8604a0a6",
+    "render_preview.py": "1b3906398e68fc4af6fd7fc884d7cffd28bc3f72938d89581b9b8016cb3a731e",
+    "sources.json": "6d4514a28d2e729e73e15be0c7165c63100b0e87aa2a9622ddd28718b32c4733",
+    "check_layers.py": "73cfedd2adae5f4e52cafdd11c62454286f22b099c20616d43256a46314863c3",
+    "validate_model.py": "38d38e2f58f0030e765c7130bb9469028b9bb1b6462315bfe2b6b2a9cacd3e95",
+    "validation.json": "d40ec7eff5ec459c125e399fb32f19989c458338cdc9cb7b17321662fb38022a",
+    "layer-check.json": "cbe16399db36ebe1d33015a11be244a42184d626796c334a667a34ae1ff4d20c",
+    "appearance-freeze.json": "685a81fe397cfee4b41a000962bd36d0fa512392032739fb11336d5d6c99f304",
+    "appearance.3mf": "22a514f54292d61b46c6418be49c92617f48a32b218e4b8402b324b436b4669f",
+    "appearance-materials.json": "c7532dea49a423328a05e7530f55bdf5b7f74a4a7ce1b42bd13e4bfab6115a8b",
+    "appearance.blend": "9cc13aa4e55dbb9cfa338854b2045c2e22e2070100ccc9d16cdaf30203eb7760",
+    "scene.blend": "5f4e1adc722b2026326e265741c29ec1cb2e3376a37bc9178da24ef05ac89076",
+    "check_thin_features.py": "bae0c3d291b589c0ab055f8135d2d93735666d070af939fc4a421215ccee3c0d",
+    "APPEARANCE.md": "20802dfb0ee94fd0d9e3a97dd7dd803803e0507112988878039f4adfd8e77f9f",
+    "build_model.py": "6bda0c5246d6597f995d06dc63bdf3b98ccd182dd0fabebc9ecb7ffd61489055",
+    "contour-validity-check.json": "04505d98641ae4a470e3ccd5ae615641a0820b6a56301bdc90e2d8a8378d38fc",
+    "appearance-review-v2/clean-rebuild-equality.json": "c5a8f7775d09758bdf5fb212001d5f6e1dfc70a6a5354ca9bfa79a531a929584",
+    "appearance-review-v2/before-front.png": "3e608d1234e965aa120456b9e77e2e71b0a00ae729c5697489b63b5f41c1dc6e",
+    "appearance-review-v2/model-verification.json": "a320c951d50379ebb541f8631bae5a931d3ba82027fe697c5b0ab38411de48b6",
+    "appearance-review-v2/before-rear.png": "f231b02da352f09638bbb76d28b0285ec0a28458869419840facadc0cdce78dc",
+    "appearance-review-v2/APPEARANCE-v1.md": "42c0f27f369cae3b4591f25fee8e777acbde34e2a3b5ffd8aeb6853ffd72c71c",
+    "previews/elevation.png": "4be814e006ed816af3246ec8231f60a38fd294348ce5e4c8d5b6814c221cfd9a",
+    "previews/front.png": "03b8ae81bc62848edf15c94ce51967b8b1639c9ce9e609a9c5f9fdd4e6744031",
+    "previews/top.png": "b11b5b77cf7adf452097c1433225368bdf54e0914619a43ab58a8c98769ee1bf",
+    "previews/rear.png": "486f4ea6cb2845328faf862d34da4a9fc59b3d92dc04b799574308507f9f5dc0",
+    "appearance-review/preservation-and-readme.json": "15ee09a6d3fd5b2ce760583f16cb730544ab28b910150414ea69b7958aa09010",
+    "appearance-review/clean-material-region-check.json": "2dbc1b45a3c48a95a1bdc3381128e105c7b23172b47c7e486133277f0716c2df",
+    "appearance-review/clean-rebuild-equality.json": "1f6780330126d893e5e5e961879982f14914d3a83e56d65b84d9cc6c1d15bb8c",
+    "appearance-review/geometry-visual-review.json": "76c1676a0d972e450978fd8f1011aae737dfcadc106864ae13f6c15ded62905a",
+    "appearance-review/clean-geometry-review.json": "07edfcd10442337f3dbe24d7f3e53b06cc123f6c40f31570c86eadfaf9ce04dd",
+    "appearance-review/png-privacy.json": "bedd42a89d964e1309157e215ac947e3d3328b05d1b525b4b1c351970521825e",
+    "appearance-review/color-visual-review.json": "050b33f823d7847aeb355b4c7b6079e26c2bb892d6ecd8a0d7de5c221607e114",
+    "appearance-review/final-review-binding.json": "ea35df1d8e1aa89f435e6d852146577248a7bfbb7b9ea84978e89823ecf45a26",
+    "appearance-review/material-region-check.json": "2dbc1b45a3c48a95a1bdc3381128e105c7b23172b47c7e486133277f0716c2df",
+    "appearance-review/output-geometry-review.json": "b4d3b58cc1fb5f4f8787d1cf4c6b328795a4173c88fa9d1c88008d54aac8a39e"
+  },
+  "views": [
+    {
+      "label": "彩色模型正面斜視圖",
+      "view": "front",
+      "source": "appearance/front.png",
+      "source_sha256": "80bab37f523295d60f708684e1a11cbc4dbd73727a510fbe525b4547e5b73dee",
+      "rgba_sha256": "f75bcb1aae0222cdf3b0bfe7e0b9e7d16a32f764c26d890d7537002588afc601",
+      "size": [
+        900,
+        800
+      ],
+      "full": "appearance/front.webp",
+      "full_sha256": "770ce7a6414864c5af26b4da38c373395c9ccab2cbaeee7c7a7c687227d6804c",
+      "thumb": "appearance/front-640.webp",
+      "thumb_sha256": "0aa72a81a54a04da61c45da61c964bc1e0185baf0a1c3fe49d4f8ff6b8585a31",
+      "source_bytes": 911863,
+      "thumb_bytes": 21002
+    },
+    {
+      "label": "彩色模型來源角度",
+      "view": "source-angle",
+      "source": "appearance/source-angle.png",
+      "source_sha256": "8edde7d397e2047ef6c37034951d6817ecdc7b0aca48082195a884b79d0922de",
+      "rgba_sha256": "28592d272a53cdd8cb0e701316b6fd968f0afd1dfc043c69e4532e97f175a08f",
+      "size": [
+        900,
+        800
+      ],
+      "full": "appearance/source-angle.webp",
+      "full_sha256": "a1f9cafb8b9c40bda1d2889dc3b815c6ebd77f86a49b016dfb6754c76b78cefd",
+      "thumb": "appearance/source-angle-640.webp",
+      "thumb_sha256": "75feeccd3201f1999b6ad296b510d5dd8c808fba3e49e24715233d2fa91b1d81",
+      "source_bytes": 870961,
+      "thumb_bytes": 16484
+    },
+    {
+      "label": "彩色模型正立面",
+      "view": "elevation",
+      "source": "appearance/elevation.png",
+      "source_sha256": "bee24a29771b101f7e86cff6f343449aa44c275b99d88231dfd88cb2b265be16",
+      "rgba_sha256": "d3b9e1e3a4b0402c2bd7c56bd3e8e4f1ee096cb3f9dedbd3ae6b108dffba41f2",
+      "size": [
+        900,
+        800
+      ],
+      "full": "appearance/elevation.webp",
+      "full_sha256": "28a17549dc1cd29166aecacafe004b112b91751e6fd356fb38b14848422e9013",
+      "thumb": "appearance/elevation-640.webp",
+      "thumb_sha256": "cc3888be0e7c55d921e9aec76d7bbd95574db97c3e15e920b45c1b2ce19e785f",
+      "source_bytes": 867052,
+      "thumb_bytes": 10366
+    },
+    {
+      "label": "彩色模型背面",
+      "view": "rear",
+      "source": "appearance/rear.png",
+      "source_sha256": "d4370b294008e1876c06b631d31f1bfac1a033dc669115786e85911625d89e3c",
+      "rgba_sha256": "e6ff48b2ae109aa36e98b9ac817d2adfa81738c7e3ad929f4e20827c78b820ab",
+      "size": [
+        900,
+        800
+      ],
+      "full": "appearance/rear.webp",
+      "full_sha256": "e8576d3f9de0730e4f06dc6a9c6242506fd60138960f754f11525c7129bf002c",
+      "thumb": "appearance/rear-640.webp",
+      "thumb_sha256": "dfd06bac8886443810beea316e7d5a87bb9db0f5e5bece19b1c7d5820e791a1f",
+      "source_bytes": 879587,
+      "thumb_bytes": 16242
+    },
+    {
+      "label": "彩色模型左側",
+      "view": "left",
+      "source": "appearance/left.png",
+      "source_sha256": "92d66e8de5ffd22f7649e653378ebb8f99c01ed1c0635e4e140d936cffb584a1",
+      "rgba_sha256": "1ff5cdd4f1b2fd53a150996c695c2a33f90c2f735d4b9644fe86fe202b4ebc5f",
+      "size": [
+        900,
+        800
+      ],
+      "full": "appearance/left.webp",
+      "full_sha256": "a69b837c2c65cd3d3c149e5eea50259f1ee390fa98999876a1131b343d3aeefb",
+      "thumb": "appearance/left-640.webp",
+      "thumb_sha256": "e799c80b810e0f15f39fd4c78ec52157f5b99aff8aaf1738b193c5ca96c32a39",
+      "source_bytes": 917996,
+      "thumb_bytes": 18180
+    },
+    {
+      "label": "彩色模型右側",
+      "view": "right",
+      "source": "appearance/right.png",
+      "source_sha256": "ed20f68dc32f1ceef333c24cd94a2729772d1b80ac004a26a9afd8d637427d3e",
+      "rgba_sha256": "f71d0e464595a8fdc9a45c156df4319d502de91a92543e9c0c69aed210ae1f73",
+      "size": [
+        900,
+        800
+      ],
+      "full": "appearance/right.webp",
+      "full_sha256": "6eb4f449acefc301ca974db82cb302476103fdbc9a2c9103f3187f743ed69ecf",
+      "thumb": "appearance/right-640.webp",
+      "thumb_sha256": "ef27ed0745b9da1adf91516f42f6c13669b8922e9950fbae788f2f1706fed1a7",
+      "source_bytes": 910824,
+      "thumb_bytes": 16256
+    },
+    {
+      "label": "彩色模型頂視",
+      "view": "top",
+      "source": "appearance/top.png",
+      "source_sha256": "6727f9fdd1963d62b45d562d0008fd4a69e099849f7e486811f02cb987dfe810",
+      "rgba_sha256": "019c4b1925614a649d44c8547fda18c3dcd4cf0723b2766cac5c7a52f369d418",
+      "size": [
+        900,
+        800
+      ],
+      "full": "appearance/top.webp",
+      "full_sha256": "937e3fdb7ba939be954402005240e8638d49fecf04dd429b494d7787fc693810",
+      "thumb": "appearance/top-640.webp",
+      "thumb_sha256": "aca9eb75831db59a3569472a180a8b725599182a64f49b9a760723a65aa09796",
+      "source_bytes": 951198,
+      "thumb_bytes": 8206
+    }
+  ]
+}

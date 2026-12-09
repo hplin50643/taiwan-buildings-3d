@@ -2,23 +2,20 @@
 
 ## 模型預覽
 
-| 新彩色正斜視 | 新彩色來源角度 | 新彩色立面 |
+| 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![正斜視](appearance/front.png) | ![來源角度](appearance/source-angle.png) | ![立面](appearance/elevation.png) |
-| 新彩色背向 | 新彩色上視 | 彩色下載 |
-| ![背向](appearance/rear.png) | ![上視](appearance/top.png) | [彩色3MF](appearance.3mf) · [彩色Blender](appearance.blend) |
+| [![彩色模型正面斜視圖](appearance/front-640.webp)](appearance/front.webp)<br>彩色模型正面斜視圖 | [![彩色模型來源角度](appearance/source-angle-640.webp)](appearance/source-angle.webp)<br>彩色模型來源角度 | [![彩色模型正立面](appearance/elevation-640.webp)](appearance/elevation.webp)<br>彩色模型正立面 |
+| [![彩色模型背面](appearance/rear-640.webp)](appearance/rear.webp)<br>彩色模型背面 | [![彩色模型左側](appearance/left-640.webp)](appearance/left.webp)<br>彩色模型左側 | [![彩色模型右側](appearance/right-640.webp)](appearance/right.webp)<br>彩色模型右側 |
+| [![彩色模型頂視](appearance/top-640.webp)](appearance/top.webp)<br>彩色模型頂視 |  |  |
 
+點圖可看無失真大圖。七張圖均由目前的同一彩色模型渲染。
 
 國立中正大學・民雄校本部｜公開實拍外觀近似模型｜單位：毫米（mm）。
 
 
-### 側面配色延伸 v2（原四圖保留）
+### 側面配色延伸 v2
 
 僅原中央塔樓與門廊局部，並非整個圖書資訊大樓完成。將原磚褐色延伸到既有側牆、肩部與轉折牆，原側窗凹底補相同灰綠窗背代理。官方後斜照片支持整體磚牆材料家族；**隱藏面及側窗精確色值仍是合理近似**。平／斜屋頂及底座維持中性，不增加窗陣或任何幾何，不稱修繕後現況。
-
-| 左側 | 右側 | 舊版對照 |
-| :---: | :---: | :---: |
-| ![左側](appearance/left.png)<br>左側 | ![右側](appearance/right.png)<br>右側 | [修補前正面](appearance-review-v2/before-front.png) · [修補前背面](appearance-review-v2/before-rear.png)<br>圖片內無文字 |
 
 原幾何、尺寸、STL、scene及四張鎖定預覽不變；詳[補色來源與限制](APPEARANCE.md)。
 
@@ -38,11 +35,12 @@
 
 ## 下載與重建
 
+- [彩色 3MF](appearance.3mf) · [彩色 Blender](appearance.blend)：目前彩色模型；下方 STL 為相同幾何的無色列印版。
 - [model.stl](model.stl)：含底座 150.00 × 136.00 × 101.00 mm，最大尺寸 150 mm，各建物獨立比例，不是校園統一比例尺。
 - [scene.blend](scene.blend)：匯入實際交付 STL 的可編修三角網格；場景單位毫米。
 - [build_model.py](build_model.py)：獨立參數與布林幾何建構來源，無外部網格或照片依賴。
 - [requirements.txt](requirements.txt)：Python 3.12 套件版本；另需 Blender 4.3.2+。
-- [SHA256SUMS](SHA256SUMS)：逐檔雜湊。
+- [SHA256SUMS](SHA256SUMS)：現行檔案校驗；[校驗與原圖紀錄](CHECKSUM-SCOPE.md)。
 
 重建：先安裝 requirements.txt，執行 python build_model.py，再執行 blender -b -t 2 -P render_preview.py。渲染器讀取 model.stl，預覽不是另一份外觀替身。
 
