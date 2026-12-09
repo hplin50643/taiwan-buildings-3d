@@ -1,10 +1,13 @@
 # 真理大學牧師樓：雙層拱廊主立面截段
 
-|  |
-| :---: |
-| ![彩色模型正面斜視圖](previews/front.png) |
-| 彩色模型正面斜視圖 |
+## 模型預覽
 
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![彩色模型正面斜視圖](../../../../../docs/display/catalog/d6a2dedad41a2b7cbac86632-640.webp)](previews/front.webp)<br>彩色模型正面斜視圖 | [![拱廊正立面](previews/front_elevation-640.webp)](previews/front_elevation.webp)<br>拱廊正立面 | [![拱廊細節](previews/entry_detail-640.webp)](previews/entry_detail.webp)<br>拱廊細節 |
+| [![左側截段](previews/left_end-640.webp)](previews/left_end.webp)<br>左側截段 | [![模型人工後截面](previews/rear-640.webp)](previews/rear.webp)<br>模型人工後截面 | [![模型頂視](previews/top-640.webp)](previews/top.webp)<br>模型頂視 |
+
+點圖可看無失真大圖。
 
 根據學校官方外觀照片製作的**長向主立面淺截段**，保留上層四大拱與兩窄拱的排列、下層扁拱、紅磚水平飾帶與米色瓶形欄杆。不是完整牧師樓。
 
@@ -22,6 +25,6 @@
 
 ## 檔案與驗證
 
-model.3mf保存六種材質面色；model.stl為相同單色三角面；scene.blend含實際網格與隱藏的可編輯構件。build_model.py、render_model.py和validate_model.py提供重建與驗證。QA只驗證數位幾何與檔案一致性，不是測繪或實際列印認證。
+[model.3mf](model.3mf)保存六種材質面色；[model.stl](model.stl)為相同單色三角面；[scene.blend](scene.blend)含實際網格與隱藏的可編輯構件。build_model.py、render_model.py和validate_model.py提供重建與驗證。QA只驗證數位幾何與檔案一致性，不是測繪或實際列印認證。
 
 詳見[SOURCES.md](SOURCES.md)、[REBUILD.md](REBUILD.md)及QA報告。官方照片未獲重發布授權，僅保留為私人參考，不包含在成果包中。
