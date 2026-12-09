@@ -4,6 +4,6 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>![內院正面](buildings/ypu-guanghan-guanghuan-complex/appearance/front.png) |  |  |
+| [![內院正面](buildings/ypu-guanghan-guanghuan-complex/appearance/front-640.webp)](buildings/ypu-guanghan-guanghuan-complex/README.md)<br>正面 |  |  |
 
 [模型、來源與列印限制](buildings/ypu-guanghan-guanghuan-complex/README.md)

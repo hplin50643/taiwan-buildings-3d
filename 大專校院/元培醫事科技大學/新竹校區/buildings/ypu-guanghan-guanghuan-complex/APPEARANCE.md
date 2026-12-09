@@ -31,3 +31,6 @@ Blender 4.3.2：`blender -b -t 1 --python-exit-code 1 -P build_appearance.py`。
 本次實取並實看校方原內院全景：https://eng.ypu.edu.tw/var/file/56/1056/img/2093/511170839.jpg 。v2 當時 HTTP503 的記錄仍屬原歷史，本次已成功取得不回改舊紀錄。拍攝日期未知，非2026現況或精準測色。
 僅原 compact 入口階梯五踏面及五立面共十個完整連通共面域、22面，由明示未知0指定新增近似灰色材5（#969B98，roughness0.88）；原五材值、其餘5006面指標、2488頂點/5028面及所有transform不變。來源可辨玻璃入口短灰階；模型門位、五級數量/尺度與後兩級原布林截短仍粗代理，不稱測繪或等同廣場大階。照片光影不作材質成分認定；階梯側壁、人工前院/基座/坡地、屋頂、既有v2推估均不動，不切新界。
 七張原生900×800視圖和原相機/照明保持；原scene/STL/previews/首頁代表圖與歷史工程QA不動。原配準/尺度/厚度及有限例外仍有效，未實體試印，補色不是全面列印認證。SOURCE-QA為送審快照，最終判定見獨審與交付記錄。
+
+## 現行展示圖驗證
+公開預覽使用 640 像素 WebP 縮圖和原尺寸無失真 WebP。原渲染流程不變；重建可在暫存目錄執行原 Blender 指令，再以含 Pillow 12.3.0 的 Python 環境執行 `python verify_appearance_webp.py --renders <暫存目錄>/appearance` 檢查圖像尺寸與解碼 RGBA。請勿將暫存 PNG 視為現行交付。原入口階梯審核紀錄仍保留，凍結版本請見 [CHECKSUM-SCOPE.md](CHECKSUM-SCOPE.md)。

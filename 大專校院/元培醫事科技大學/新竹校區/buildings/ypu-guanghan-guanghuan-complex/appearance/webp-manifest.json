@@ -1,0 +1,132 @@
+{
+  "source_commit": "dd1b37f07304d1eb4e2450a8603622cbf72f5024",
+  "source_scope": "ENTRY-STAIR-FREEZE-MANIFEST.json, latest compact entrance stair color revision",
+  "views": [
+    {
+      "view": "front",
+      "label": "內院正面",
+      "original": "appearance/front.png",
+      "original_sha256": "889faec6b5d3552f3bb46eedc15ceaf230cd539ae1f5053500d031721174e453",
+      "rgba_sha256": "cf1e24c08bd80de60afc9ba3e5491bbed03f48da184199ac4350b4a61866a9f5",
+      "size": [
+        900,
+        800
+      ],
+      "webp": "appearance/front.webp",
+      "webp_sha256": "e7792c15ee125eaef290505c6b5c0ad44797009cfb4649c709471b060f6b922f",
+      "thumbnail": "appearance/front-640.webp",
+      "thumbnail_sha256": "f75dc5f060e427acab73208ed2e0092fd424b70ae497716955ba8f1598904ceb",
+      "original_bytes": 837811,
+      "webp_bytes": 236782,
+      "thumbnail_bytes": 12020
+    },
+    {
+      "view": "source-angle",
+      "label": "斜視",
+      "original": "appearance/source-angle.png",
+      "original_sha256": "d8b5fb9d743a0573de73f125b3e6f260732217632ee5d15b3f3e9fa93a663b06",
+      "rgba_sha256": "5b1b83ea66a59c909d365a933bbe9c26f1454d47ee9f0efc6a6ec56d0a7d9345",
+      "size": [
+        900,
+        800
+      ],
+      "webp": "appearance/source-angle.webp",
+      "webp_sha256": "8652747720051bc7b9d6e5e025891f60fc6e99afab51bf5f078e99a0d178c851",
+      "thumbnail": "appearance/source-angle-640.webp",
+      "thumbnail_sha256": "6dd965ab396ab31ec5579aa23a4121e3860fd2346c5f0ddda4ee834b17ea06db",
+      "original_bytes": 821777,
+      "webp_bytes": 188830,
+      "thumbnail_bytes": 10594
+    },
+    {
+      "view": "elevation",
+      "label": "立面",
+      "original": "appearance/elevation.png",
+      "original_sha256": "3f6c1ae8dd049ab4c31916dde3290824a2066d27dccfd85cccf49486cafe30ea",
+      "rgba_sha256": "715f1069e6db82110befb0b1793caa19120d60d9a97d1d668727a2d698ded70a",
+      "size": [
+        900,
+        800
+      ],
+      "webp": "appearance/elevation.webp",
+      "webp_sha256": "b67eb615e48369240c109e3f4c7e2b505f23289d6598dcf23a3379bbf211bbc5",
+      "thumbnail": "appearance/elevation-640.webp",
+      "thumbnail_sha256": "2bc096c3abbb0c72cdaaa4a0fdb8e0e0e49d6cceb141abd6e9151382f0493412",
+      "original_bytes": 783367,
+      "webp_bytes": 141362,
+      "thumbnail_bytes": 8034
+    },
+    {
+      "view": "rear",
+      "label": "背向",
+      "original": "appearance/rear.png",
+      "original_sha256": "b5a3bac36b869dc7e02960b6e5b5a4d8ba573eb445e84a2025851dcaef2c517a",
+      "rgba_sha256": "ff35007d1aa7b09999af81c88fef5c048d5cfcc553f68eaf73d0817cefeda356",
+      "size": [
+        900,
+        800
+      ],
+      "webp": "appearance/rear.webp",
+      "webp_sha256": "4fa8d63de15e99472804226de3872365122cdb54b132b8e786c9e781d6c1395b",
+      "thumbnail": "appearance/rear-640.webp",
+      "thumbnail_sha256": "8f4db6c5491b91b7a3d02448da8cfccf179922f0a32057d7a5229b182956675d",
+      "original_bytes": 793832,
+      "webp_bytes": 151924,
+      "thumbnail_bytes": 9878
+    },
+    {
+      "view": "left",
+      "label": "左側",
+      "original": "appearance/left.png",
+      "original_sha256": "2213e1c10d19b44fc374cac8beabdc2975346d48646e6607a4c6357167e52cb0",
+      "rgba_sha256": "12fe4f524db046964cee5a40759ac4ebf43d387d1886c35cc5b06d1c9a4ad512",
+      "size": [
+        900,
+        800
+      ],
+      "webp": "appearance/left.webp",
+      "webp_sha256": "fa1af7cde3021e4a5efa9a16b5292adb3af64daafdaffd37fd3a03248b9fce7f",
+      "thumbnail": "appearance/left-640.webp",
+      "thumbnail_sha256": "ff5fc5eb6d27c454432a9e46cbde010f9e7221d27ad44edf263b252ddd3eb2d1",
+      "original_bytes": 901427,
+      "webp_bytes": 338976,
+      "thumbnail_bytes": 14982
+    },
+    {
+      "view": "right",
+      "label": "右側",
+      "original": "appearance/right.png",
+      "original_sha256": "5bf651184281bbc113f2b5f63975641b25f4c48507a514250dc3cf27508354e6",
+      "rgba_sha256": "47f6cfb9cf1918955a436bc756ec17c69face21049dd003a6e62f05743dc9000",
+      "size": [
+        900,
+        800
+      ],
+      "webp": "appearance/right.webp",
+      "webp_sha256": "cc935ff6628dfff946e36dd7bb7552c2b1b13acc50ab8d90746b41464c55c9d2",
+      "thumbnail": "appearance/right-640.webp",
+      "thumbnail_sha256": "c85aa6c8cddf235dcd20c54dab18bb883cc0f8aef2fc1b8abbf4b0d98e7835e3",
+      "original_bytes": 901899,
+      "webp_bytes": 339922,
+      "thumbnail_bytes": 12686
+    },
+    {
+      "view": "top",
+      "label": "上視",
+      "original": "appearance/top.png",
+      "original_sha256": "f0d502995abdc5aff358d160dcf4bf9f8b054e02c34be4f8e4b4b53a0c3c5b96",
+      "rgba_sha256": "f3a6d269dd5ebae70f5c21998ef1a063aff699095143d01e4b89988497781954",
+      "size": [
+        900,
+        800
+      ],
+      "webp": "appearance/top.webp",
+      "webp_sha256": "5b9b08b69cddec4ebb049c5911f015b8cb9ab20cf4a4c85d81f8889be53f7750",
+      "thumbnail": "appearance/top-640.webp",
+      "thumbnail_sha256": "4ee160f97fbbd67d5b40329eb5800d0e2a37b8e17076c643d74663f2afb9d3ef",
+      "original_bytes": 866629,
+      "webp_bytes": 297894,
+      "thumbnail_bytes": 7294
+    }
+  ]
+}

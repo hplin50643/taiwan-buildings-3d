@@ -2,11 +2,13 @@
 
 ## 模型預覽
 
-| 新彩色內院 | 新彩色斜視 | 新彩色立面 |
+| 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![內院](appearance/front.png) | ![斜視](appearance/source-angle.png) | ![立面](appearance/elevation.png) |
-| 新彩色背向 | 新彩色上視 | 彩色下載 |
-| ![背向](appearance/rear.png) | ![上視](appearance/top.png) | [彩色3MF](appearance.3mf) · [彩色Blender](appearance.blend) |
+| [![內院正面](appearance/front-640.webp)](appearance/front.webp)<br>內院正面 | [![斜視](appearance/source-angle-640.webp)](appearance/source-angle.webp)<br>斜視 | [![立面](appearance/elevation-640.webp)](appearance/elevation.webp)<br>立面 |
+| [![背向](appearance/rear-640.webp)](appearance/rear.webp)<br>背向 | [![左側](appearance/left-640.webp)](appearance/left.webp)<br>左側 | [![右側](appearance/right-640.webp)](appearance/right.webp)<br>右側 |
+| [![上視](appearance/top-640.webp)](appearance/top.webp)<br>上視 |  |  |
+
+點圖可看無失真大圖。下載：[彩色 3MF](appearance.3mf) · [彩色 Blender](appearance.blend)。
 
 
 ### 完整外牆同族延伸補色 v2（原幾何不變）
@@ -14,7 +16,7 @@
 本輪親看校方60週年「時光走廊」標示「2007光寰與光瀚樓」照片，依原構件與內院已彩材料，將完整L／H外牆、入口側牆、垂直屋簷、樓梯核及橢圓端體背側延伸原米灰，L外弧既有凹窗背延伸原灰綠。這是同棟材料連續性推估，不是四面實照核對；原彩面及材料值完整保留。寬屋頂、人工基座／前院／坡地與未分界混合凹窗側面仍中性，不新增光電、窗或幾何。2022報告及舊內院JPEG本輪HTTP503，舊版讀圖紀錄不當本輪重讀證據。校史頁2007是項目標年，未明載攝影日；原2008年院訊目錄另記民國96年11月8日落成，不將來源頁日期與拍攝日期混為一談。
 
 
-原五圖及代表圖、原幾何／尺寸／STL／scene／配準矩陣不變。七張新版彩圖另含[左側](appearance/left.png)及[右側](appearance/right.png)，[同相機原版正面](appearance-review-v2/original-front.png)／[背面](appearance-review-v2/original-rear.png)與[本輪審核](appearance-review-v2/)可對照。詳[來源與重建限制](APPEARANCE.md)。
+上述七張展示圖均來自最新入口階梯補色版；原工程 QA 圖、幾何／尺寸／STL／scene／配準矩陣不變。[同相機原版正面](appearance-review-v2/original-front.png)／[背面](appearance-review-v2/original-rear.png)與[本輪審核](appearance-review-v2/)可對照。詳[來源與重建限制](APPEARANCE.md)。
 
 依官方平面、跨年正射、校方正面與斜空照片自建的有界外觀近似。不是精準測繪或特定年份完整復原。
 
