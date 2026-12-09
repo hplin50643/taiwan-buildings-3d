@@ -2,26 +2,26 @@
 
 ## 模型預覽
 
-| 新彩色正斜視 | 新彩色來源角度 | 新彩色立面 |
+| 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![正斜視](appearance/front.png) | ![來源角度](appearance/source-angle.png) | ![立面](appearance/elevation.png) |
-| 新彩色背向 | 新彩色上視 | 彩色下載 |
-| ![背向](appearance/rear.png) | ![上視](appearance/top.png) | [彩色3MF](appearance.3mf) · [Blender](appearance.blend) |
+| [![正斜視](appearance/front-640.webp)](appearance/front.webp)<br>正斜視 | [![來源角度](appearance/source-angle-640.webp)](appearance/source-angle.webp)<br>來源角度 | [![立面](appearance/elevation-640.webp)](appearance/elevation.webp)<br>立面 |
+| [![背向](appearance/rear-640.webp)](appearance/rear.webp)<br>背向 | [![左側](appearance/left-640.webp)](appearance/left.webp)<br>左側 | [![右側](appearance/right-640.webp)](appearance/right.webp)<br>右側 |
+| [![上視](appearance/top-640.webp)](appearance/top.webp)<br>上視 |  |  |
 
+點圖可看無失真大圖。七張皆由目前彩色模型渲染，與 STL 使用相同幾何。
+
+[彩色 3MF](appearance.3mf) · [彩色 Blender](appearance.blend)
 
 校本部公開外觀近似模型，局部建築段。含底座尺寸 150.00 × 72.00 × 91.00 mm，最長150mm。各件獨立縮放，不能直接組成等比例校園。
 
 
-[正投影](appearance/elevation.png) / [頂面與退縮區](appearance/top.png)
-
-
-### 左端既有外牆補色 v2（原四圖保留）
+### 左端既有外牆補色 v2
 
 左端真實外牆與既有3長／4短窗槽，依原前翼／右端的米灰牆和暗灰綠窗色延伸，共102個原中性三角面。左端精確色值屬合理近似，沒有新增窗陣或幾何。原已著色面不變。
 
 **背面為人為截斷／剖切面，不是真實背立面，維持中性。** 屋頂、設備量體及標示牆亦保留原狀，不為求全彩虛構外觀。不宣稱全館完成或2026現況。
 
-[左側](appearance/left.png) · [右側](appearance/right.png) · [修補前正面](appearance-review-v2/before-front.png) · [修補前背面](appearance-review-v2/before-rear.png)
+[修補前正面](appearance-review-v2/before-front.png) · [修補前背面](appearance-review-v2/before-rear.png)
 
 [材料來源與限制](APPEARANCE.md) · [逐面保留檢查](appearance-review-v2/model-verification.json) · [乾淨重建](appearance-review-v2/clean-rebuild-equality.json)。原STL、scene及四張鎖定預覽不變，沒有實體試印。舊appearance-review為歷史v1審核。
 
@@ -51,6 +51,8 @@
 ## 重建與驗證
 Python 3.12依 [requirements.txt](requirements.txt) 安裝依賴，執行 build_model.py。以Blender背景模式執行 render_preview.py，產生實際STL預覽和scene.blend。依序執行 validate_model.py、check_layers.py、check_valid_sections.py、thin_canonical_v2.py；各程式退出碼都應為0，validation.json全部checks需為true。任何失敗都停止發布。
 
+[現行檔案校驗碼](SHA256SUMS) · [展示圖重繪校驗](CHECKSUM-SCOPE.md)
+
 STL SHA-256：d3bcec9ffe099589582209d4807e1c9dc27fb314b2cad652fca3158ca05e3885
 
 [校區圖鑑](../../README.md) / [學校入口](../../../README.md)
@@ -62,4 +64,4 @@ STL SHA-256：d3bcec9ffe099589582209d4807e1c9dc27fb314b2cad652fca3158ca05e3885
 
 本段更新上述原版本的局部材色範圍；原APPEARANCE與歷史審核的數量、範圍依其原版本解讀。幾何、原STL／scene、鎖定預覽與七張原生視圖的相機和照明不改。不是全館復色、測繪、校準材質或2026現況認證；照片日期不確定，不由文件日期推定拍攝日。原工程、薄件與支撐限制仍有效，未實體試印或完成切片工具路徑驗證。
 
-本次公開交付只包含模型、材質、必要重建腳本、預覽與必要說明／校驗；來源原照片、比較圖和完整研究審核紀錄不隨包發布。當前產物範圍見[校驗說明](CHECKSUM-SCOPE.md)。
+本次公開交付只包含模型、材質、必要重建腳本、預覽與必要說明／校驗；來源原照片、私人比較及完整研究審核資料不隨包發布。當前產物範圍見[校驗說明](CHECKSUM-SCOPE.md)。
