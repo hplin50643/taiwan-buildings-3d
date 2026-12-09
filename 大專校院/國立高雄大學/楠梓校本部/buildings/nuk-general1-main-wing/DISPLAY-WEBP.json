@@ -1,0 +1,126 @@
+{
+  "source_commit": "a10e6f05c789c07508878873e6eb4c718e7fb27a",
+  "model": {
+    "model.stl": "64b4a850f2cadec3f9827af7e02d0b3dcefd8d66cbe09183caf81371c6f35073",
+    "parameters-evidence.json": "3d1ab1ff0f441602664c759b1fc71ae6ebd3293273b6dce0b2d99f89ee54acb3",
+    "BLEND-QA.json": "b997a47f846deff59f1a54999f2d7a6b018c2ba0f4b99ad4db68d190cd5c5f7a",
+    "visual-review.json": "e9325b7a95169a9a49178bfaa7c9b820dfc32626101751611f6034478c7a2723",
+    "verify_scene.py": "f7d59d96368dda5490b76ace2b8e619fd6880dbfe6196d4da4c44d0727461300",
+    "QA.json": "a8c8922ce07efe21657b4e9a67faf6c78396ecd885cf08f60be8d215e29bb9c2",
+    "validate_model.py": "de335549efbbea677bb6842c3f95cd485445891fc0de4c6f73fd919dad781a45",
+    "mesh-data.npz": "dc83cfa46989d321b25b92972924918c00e071d9f844fd46f2bde8770aa97d3e",
+    "construction-parts.json": "60485971db0a3804e5155b092ce1897f4150a2c57ed9c7cf359d8a4f91c21c70",
+    "model.3mf": "f7ae0aa15a7e39048f3de29b79eb241a6be0bfd5fb7403951b65552223041f9e",
+    "build-summary.json": "106ffc8d696fa55deb193bd5564b4ee59fb61bfbbdcd61023f1d47175709a635",
+    "SOURCES.md": "c616228df926788daad639024b1d47e62130365a54f1b4782ca0e0dd551e9d59",
+    "scene.blend": "6071aa9f0530e984fc37ee1bcfaea4c04c4eaf5b5369b9e2f361c621b4e388da",
+    "render_model.py": "9f9932f23993a22552ba15481b2d2f67db55e6002e817ae26128639718be8ffb",
+    "render-manifest.json": "b26429c7c4a92b29a51c5598cd2e33be651c9056fae5d2b164abfbbc0032b3ea",
+    "editable-parts.json": "181c4b39380bd308ed8e83785dfceae42214753a7a0f6527618fc5ec881f1661",
+    "build_model.py": "d1f14e61cd54f3693a0566ee8bd49a4954ab00cb1a53662c269861a1fe2fa434"
+  },
+  "views": [
+    {
+      "label": "總覽",
+      "view": "front",
+      "source": "previews/front.png",
+      "source_sha256": "9ed82fef0d26ae4d0a94664ba59e16db353fc179fcee28b85d70570074bf6cad",
+      "rgba_sha256": "c8dcb8e8c5d88b565b7759465e3fc3a934b57e698db625f1ec6f946fda4a7bc1",
+      "size": [
+        1200,
+        800
+      ],
+      "full": "previews/front.webp",
+      "full_sha256": "aae37032f74baec2e94ee38faf381618900e5cee1c3235535c4d29e9f293fe54",
+      "thumb": "../../../../../docs/display/catalog/91d0ad8dacd9c47a94c65459-640.webp",
+      "thumb_sha256": "28bd00d4c0b452e2a0c842f9624c9c64fdb7c9bd9cab6194b915e382f653f25d",
+      "source_bytes": 1138478,
+      "thumb_bytes": 18120
+    },
+    {
+      "label": "街側",
+      "view": "street_elevation",
+      "source": "previews/street_elevation.png",
+      "source_sha256": "5af22f5b2874ab831e2f71697b5ea31df424042569ce04c0e36fad3108cae43d",
+      "rgba_sha256": "6d371cd9e2118017ad6f4dfffabd5236cc668d8e0d09ba56a5a52db382e3a2c9",
+      "size": [
+        1200,
+        800
+      ],
+      "full": "previews/street_elevation.webp",
+      "full_sha256": "c39f5465f8310fbfdd0d0e485526b161ee37150238c4377efb9dd0d3bc467e09",
+      "thumb": "previews/street_elevation-640.webp",
+      "thumb_sha256": "875aa754b8952c8a1bb5344a7d67369d638371d7df06273a39093723855ed1a3",
+      "source_bytes": 1038454,
+      "thumb_bytes": 11336
+    },
+    {
+      "label": "端塔",
+      "view": "tower_end",
+      "source": "previews/tower_end.png",
+      "source_sha256": "d213a78d2a57b0228ec7ebab3c1e160440f1ca972f7c410c2b66b2c5210840a0",
+      "rgba_sha256": "16de8148d6e823746a79fa02e52440c4b8526af7ad2b0181a7e6289f29450a11",
+      "size": [
+        1200,
+        800
+      ],
+      "full": "previews/tower_end.webp",
+      "full_sha256": "da4808f621ac9323a0e777bc79c9e6a98e33eafcb69ba7defe54a905fb228c92",
+      "thumb": "previews/tower_end-640.webp",
+      "thumb_sha256": "5727e9b06fc843635ad61396aae02146a48f45dcc86389a9e0a2a3e9281da841",
+      "source_bytes": 1089955,
+      "thumb_bytes": 5470
+    },
+    {
+      "label": "內側",
+      "view": "courtyard",
+      "source": "previews/courtyard.png",
+      "source_sha256": "6a247b6d75836f2e1ab82381296eff80bb3e884c006e43257ff070756663c1e0",
+      "rgba_sha256": "0049768b7dc784c1ed69a4d014dff2f2409ccff10aae1aedfbee45096d999f92",
+      "size": [
+        1200,
+        800
+      ],
+      "full": "previews/courtyard.webp",
+      "full_sha256": "f4382ad44a7d8e33cb46c85ad89741fda3c279bc4d52280181efbb53d9e272b7",
+      "thumb": "previews/courtyard-640.webp",
+      "thumb_sha256": "c7335e8ff51d149fb3cb6d7908655e5485b11436c6c210eb952ec70b2e679379",
+      "source_bytes": 1145636,
+      "thumb_bytes": 18150
+    },
+    {
+      "label": "模型頂視",
+      "view": "top",
+      "source": "previews/top.png",
+      "source_sha256": "6ca88b8b88e059fc3568d5c192aa81e2805bcb7d766342f1212931f4e522f63d",
+      "rgba_sha256": "1df701165f8409001b0cb6f6abe3911f0e0be53ec87bc9f5da7d304525edc28f",
+      "size": [
+        1200,
+        800
+      ],
+      "full": "previews/top.webp",
+      "full_sha256": "4c3e50c34cc2ec8e2bb4d922358acbecd74419a110c2cb057cbc51d2a794e39e",
+      "thumb": "previews/top-640.webp",
+      "thumb_sha256": "addf51a447dc34166beb01671e39564347621a176b8fcfad85d8a4a237c9657b",
+      "source_bytes": 1005982,
+      "thumb_bytes": 7092
+    },
+    {
+      "label": "玻璃塔近觀",
+      "view": "tower_detail",
+      "source": "previews/tower_detail.png",
+      "source_sha256": "e10b02b9ded65ad98bcca3a521cfad23b4d084082090f26a2ee920a0b8347415",
+      "rgba_sha256": "e8b3cac293c4c64f433c503cc53627ca9d604827513644cefa1b346ccb0f54c6",
+      "size": [
+        1200,
+        800
+      ],
+      "full": "previews/tower_detail.webp",
+      "full_sha256": "d7012527af15f1c8d0b6f8335774e8297ba6720cec29af66e2c7a9185f64411c",
+      "thumb": "previews/tower_detail-640.webp",
+      "thumb_sha256": "e1bea183bca347b619e37799a335f864e2b7c606fe4de79643b4387ef9edd22d",
+      "source_bytes": 1404867,
+      "thumb_bytes": 26124
+    }
+  ]
+}
