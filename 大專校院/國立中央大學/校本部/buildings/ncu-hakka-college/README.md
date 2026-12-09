@@ -2,19 +2,21 @@
 
 ## 模型預覽
 
-| 新彩色斜前 | 新彩色近來源角度 | 新彩色正面 |
+| 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![彩色斜前](appearance/front.png) | ![彩色近來源角度](appearance/source-angle.png) | ![彩色正面](appearance/elevation.png) |
-| 新彩色背面（未知中性） | 新彩色上視 | 彩色下載 |
-| ![彩色背面](appearance/rear.png) | ![彩色上視](appearance/top.png) | [彩色3MF](appearance.3mf) · [彩色Blender](appearance.blend) |
+| [![彩色斜前](appearance/front-640.webp)](appearance/front.webp)<br>彩色斜前 | [![近來源角度](appearance/source-angle-640.webp)](appearance/source-angle.webp)<br>近來源角度 | [![正面](appearance/elevation-640.webp)](appearance/elevation.webp)<br>正面 |
+| [![背面（未知中性）](appearance/rear-640.webp)](appearance/rear.webp)<br>背面（未知中性） | [![上視](appearance/top-640.webp)](appearance/top.webp)<br>上視 |  |
 
+點圖可看無失真大圖。五張皆由目前彩色模型重繪核對；上廊地板及未知背面維持中性。
+
+[彩色 3MF](appearance.3mf) · [彩色 Blender](appearance.blend)
 
 ### 照片近似彩色預覽
 
 依校方HSB與承包商客家學院實照：低飽和紅褐磚面、米白既有山牆／框簷、灰藍原窗背與灰褐既有坡屋頂。未知背面／大平屋頂中性；同工程光電大樓照片的白格陣及藍玻璃不套本棟。
 
 
-原三圖、STL／OBJ／scene.blend、幾何尺寸與首頁／校級選圖不變。照片日期不明，不把工程2011日期或其他Commons2012日期當本照片拍攝日；詳[配色來源與重建限制](APPEARANCE.md)。
+原三張中性校驗預覽、STL／OBJ／scene.blend、幾何尺寸與首頁代表圖不變；學校與校區圖鑑改用同角度的最新版 WebP。照片日期不明，不把工程2011日期或其他Commons2012日期當本照片拍攝日；詳[配色來源與重建限制](APPEARANCE.md)。
 
 此為公開外觀資料研究模型，非測繪、施工或正式切片檔。每棟獨立縮尺，含底座最長150 mm，不能直接當作同一比例校園拼圖。本檔尺寸約 150 × 132 × 113 mm。
 
@@ -52,7 +54,7 @@
 
 底座平放。小屋簷口、塔頂坡屋頂、院落連廊及平台可能需要局部支撐。建議先以0.4 mm噴嘴、0.2 mm層高在實際切片軟體檢查外壁、橋接、支撐可移除性與底板附著，再決定列印設定。小窗框、曲面尖端與薄簷口可能不完整重現；不得將幾何通過寫成「免支撐、保證可印」。
 
-SHA256SUMS含可發布檔案雜湊。尚未實體試印。此為全校持續研究中的一件，不代表全校完成。
+[SHA256SUMS](SHA256SUMS) 含現行檔案雜湊；另見[展示圖重繪校驗](CHECKSUM-SCOPE.md)。尚未實體試印。此為全校持續研究中的一件，不代表全校完成。
 
 ## 原建築設計者
 吳瑞榮建築師事務所，依承造商工程實績。
@@ -74,4 +76,4 @@ SHA256SUMS含可發布檔案雜湊。尚未實體試印。此為全校持續研�
 ## 2026-11-13 上廊地板撤除誤用屋頂色
 本次實取並實看校方庭院照：https://love.adm.ncu.edu.tw/NCU_counsel/NCU-barrier-free/images/HSB/1.jpg ，可區別低翼上廊與前方坡屋小屋；不能由此證實上廊地板實際色。承包商舊專案頁本次404，未聲稱重新實看。拍攝日期未知，非2026現況。
 原低翼gallery cut的z29水平地板是一個20面完整連通共面域，原16面明示未知0、4面被前小屋centroid屋頂選色盒誤套灰褐屋面4。本次只撤該4面為原未知0，使完整域一致；不把未見地板塗白、不撤真坡屋面，不新增色材、不改幾何。原6材值、其餘2418面、1183頂點/2422面及transform保持。原cut可能也切到相交gable組件，完整域只是原布林露出水平面，不聲稱等於實建完整廊道地板。原低翼深度、小屋間隔、屋面交會仍目測粗化，不修幾何或推定地板材質。
-保持原5張900×800、32samples、單執行緒原生相機/照明及scene/STL/OBJ/previews/首頁代表圖。歷史列印QA與有限例外保留，未實體試印；補色撤誤不是完整製造認證。SOURCE-QA是送審快照，最終判定在本次獨審與交付記錄。
+維持原五張 900×800、32 samples、單執行緒原生相機與照明，現行預覽以無失真 WebP 保留像素。原 scene、STL、OBJ、校驗預覽及首頁代表圖不變。歷史列印QA與有限例外保留，未實體試印；補色撤誤不是完整製造認證。SOURCE-QA是送審快照，最終判定在本次獨審與交付記錄。
