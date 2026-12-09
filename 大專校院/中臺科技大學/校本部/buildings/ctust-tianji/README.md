@@ -2,24 +2,23 @@
 
 ## 模型預覽
 
-| 新彩色正斜視 | 新彩色來源角度 | 新彩色立面 |
+| 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![正斜視](appearance/front.png) | ![來源角度](appearance/source-angle.png) | ![立面](appearance/elevation.png) |
-| 新彩色背向 | 新彩色上視 | 彩色下載 |
-| ![背向](appearance/rear.png) | ![上視](appearance/top.png) | [彩色3MF](appearance.3mf) · [彩色Blender](appearance.blend) |
+| [![彩色模型正面斜視圖](../../../../../docs/display/catalog/7eb4c9ca4b98929f27e70548-640.webp)](appearance/front.webp)<br>彩色模型正面斜視圖 | [![彩色模型來源角度](appearance/source-angle-640.webp)](appearance/source-angle.webp)<br>彩色模型來源角度 | [![彩色模型正立面](appearance/elevation-640.webp)](appearance/elevation.webp)<br>彩色模型正立面 |
+| [![彩色模型背面](appearance/rear-640.webp)](appearance/rear.webp)<br>彩色模型背面 | [![彩色模型左側](appearance/left-640.webp)](appearance/left.webp)<br>彩色模型左側 | [![彩色模型右側](appearance/right-640.webp)](appearance/right.webp)<br>彩色模型右側 |
+| [![彩色模型頂視](appearance/top-640.webp)](appearance/top.webp)<br>彩色模型頂視 |  |  |
 
+點圖可看無失真大圖。七張圖均由目前彩色模型渲染。
 
 2004 年完工建築的原創、有界外觀模型。本件只涵蓋天機教學大樓，並非全校完成。原名亦見「綜合教學大樓」；不含鄰棟耕書樓、勤學樓或保健大樓。
 
 
-### 同構件外牆與廊板延續補色（九張原預覽保留）
+### 同構件外牆與廊板延續補色
 
 原場景有建物、底座、屋頂三種**中性展示對比**，不是字面單一材質；本次另增照片支持的粉橘磚、灰白梁板／柱與有限灰綠窗表觀。院向走廊暗槽不是整面玻璃，原厚護牆代理也不是精細金屬欄杆復刻。本版再補1,235個原中性面：西端雙翼牆67面、主樓廊道梁板與回折720面、雙翼廊板與回折176面、頂棚支柱80面及兩個原屋頂圓孔內緣192面，均沿用既有灰白材質。同構件延續為明示推估；不同材質的端部細格柵、廣屋頂、混合窗洞邊及未定布林接面仍中性。不新增幾何、細欄杆或宣稱當代現況；全部原已彩面及原材質色值不變。
 
 
-新增[左側](appearance/left.png)、[右側](appearance/right.png)與[同相機原版對照](appearance-review-v2/comparison.png)。對照上排斜前、下排斜後，每排左原版、右新版，圖內無文字。
-
-[補色來源與限制](APPEARANCE.md)。原模型與九張鎖圖保留；兩份README同文。本次僅驗外觀材質及原幾何等價，不重新執行原列印QA。文字勘誤：依原[dense-sampling-binding](dense-sampling-binding.json)，原23050三角面×每面7點＝161350法向樣本；修正原誤寫「161350個原三角面」，原QA檔及數值不變。
+[補色來源與限制](APPEARANCE.md)。原模型與九張鎖圖保留。本次僅驗外觀材質及原幾何等價，不重新執行原列印QA。文字勘誤：依原[dense-sampling-binding](dense-sampling-binding.json)，原23050三角面×每面7點＝161350法向樣本；修正原誤寫「161350個原三角面」，原QA檔及數值不變。
 
 ## 形體及資料界線
 - 東側十層高樓、南北六層兩翼、西側雙層柱廊、逐層階梯退台、下沉庭院實底與四小採光井、東背真穿通大拱，採同一連體外觀模型。
@@ -31,8 +30,9 @@
 - 地形僅局部有界底座，地下B2禮堂未展示室內；不含完整外部景觀、鄰棟長連廊、機電細件。第三方原圖留私人核對，不在此公開包重散布。
 
 ## 檔案與重建
+- [彩色 3MF](appearance.3mf) · [彩色 Blender](appearance.blend)：目前彩色模型；下方 STL 為相同幾何的無色列印版。
 - [STL](model.stl)、[可編輯Blend](scene.blend)、[原創參數](build_model.py)、[參數摘要](parameters.json)、[來源](sources.json)
-- [頂視](appearance/top.png)、[全部渲染SHA](render-manifest.json)、[硬QA](validation.json)、[逐Polygon](detailed-component-check.json)、[原面厚度/根](surface-ray-check.json)、[密採樣綁定](dense-sampling-binding.json)
+- [彩色頂視大圖](appearance/top.webp)、[原中性預覽校驗](render-manifest.json)、[硬QA](validation.json)、[逐Polygon](detailed-component-check.json)、[原面厚度/根](surface-ray-check.json)、[密採樣綁定](dense-sampling-binding.json)
 - Python環境依requirements.txt；執行build_model.py後，以Blender執行render_preview.py。scene.blend匯入同一STL三角網格；所有預覽直接渲染交付STL，無代理形體。
 
 
@@ -53,7 +53,7 @@
 
 數位檢查中發現的10F外簷薄唇、塔窗間薄帶、翼頂圓孔覆帽與四採光井薄唇已由參數源修正；舊候選不隨本包提供。採光井內側邊有約0.4m有界讓位以保留厚根，保留四開口及實底。此處不代表完成實體列印。
 
-[整包硬檢查綁定](qa-summary.json) · [逐檔SHA](SHA256SUMS.txt)。以 `python run_all_checks.py` 完整重驗；`--bind-existing` 僅綁定當前SHA且較新的已完成報告，不能跳過失敗或使用舊SHA。
+[整包硬檢查綁定](qa-summary.json) · [現行檔案校驗](SHA256SUMS.txt) · [原圖與重繪校驗說明](CHECKSUM-SCOPE.md)。以 `python run_all_checks.py` 完整重驗；`--bind-existing` 僅綁定當前SHA且較新的已完成報告，不能跳過失敗或使用舊SHA。
 
 ## 獨立核驗補充（2026-10-15）
 [獨立摘要](independent-audit-summary.json)與[未round原WKT警告](independent-unrounded-warnings.json)與[作者round6口徑的獨立WKT重算](independent-rounded-warnings.json)保留原開運算，沒有用理想矩形替換結果。作者原報告與原檢查狀態不改。316為跨層截面樣本，不是316支實體構件。
