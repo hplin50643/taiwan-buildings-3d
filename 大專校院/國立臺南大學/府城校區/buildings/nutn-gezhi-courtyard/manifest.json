@@ -9,19 +9,24 @@
       "sha256": "1676f5a38c3b32c8ec4d037b9ecccd73ed97530da548ade0a7c68f45e4e222a1"
     },
     {
+      "path": "DISPLAY-WEBP.json",
+      "size": 5672,
+      "sha256": "ef2cacf3061b3df9f55eb5c6da1474876fd59217e9c853ff55fec2c21048dde1"
+    },
+    {
       "path": "QA.json",
       "size": 566,
       "sha256": "42c2bd6416c79cdc99e83b03dd256b30a4898e203092c0215a668ba8a1655f0d"
     },
     {
       "path": "QA.md",
-      "size": 688,
-      "sha256": "38a579baadf55e2d4dff3f7645e1f724ac5d390c6626a0b972e7bfc219b9a2fd"
+      "size": 1400,
+      "sha256": "fe5e1eb9f8f56311ba66aef5acd87eb9a2103a11a2139622b99e9b9b9edd3538"
     },
     {
       "path": "README.md",
-      "size": 2073,
-      "sha256": "003c77806a02cd3eee5df74ac21e7a12ee5b67e3b068d964e9335d3ab39722f0"
+      "size": 2458,
+      "sha256": "05c339961a2d9f15eb51c04d1d1ca39a52d178d15ce863c2b404d8776b80bbfe"
     },
     {
       "path": "SOURCES.md",
@@ -69,34 +74,59 @@
       "sha256": "212a6f4ea4daa48cb7ae8127d7a8da0a3102c0a86dfc2217a8d8ba1db5774fc3"
     },
     {
-      "path": "previews/courtyard_elevation.png",
-      "size": 1299664,
-      "sha256": "e6062214bc6a9dc884ecb2a635d50e1f726111bf65b5d034e5fcc073440f3ac8"
+      "path": "previews/courtyard_elevation-640.webp",
+      "size": 12686,
+      "sha256": "af597318021c05632ebf720e787eeb751ba265e26d78f09d6693da831eba217e"
     },
     {
-      "path": "previews/entry_detail.png",
-      "size": 1989477,
-      "sha256": "7e34b915581b7ccc35857cfb12cbce1e2635a646c31fab6137f9e6d31bc15e29"
+      "path": "previews/courtyard_elevation.webp",
+      "size": 396990,
+      "sha256": "b2d947707e22375b2ce46eb62562827f8fe34f8bc4168cbe0888f83ccdc57ac6"
     },
     {
-      "path": "previews/front.png",
-      "size": 1412241,
-      "sha256": "eac2f0ebf4d60e8d00a185fb674263ad9e375392e050173a266b23fad213c542"
+      "path": "previews/entry_detail-640.webp",
+      "size": 51130,
+      "sha256": "31cad415fc2a01951333fcf70f34bc94b6fd2b70a77f188eaa06681fcd0b561e"
     },
     {
-      "path": "previews/left_end.png",
-      "size": 1211476,
-      "sha256": "37f1568b336aad465ca06254b8a03f17a6dfd2cf9949c185bf5d6644a1da9e0a"
+      "path": "previews/entry_detail.webp",
+      "size": 1180500,
+      "sha256": "dae26e7a3989128f5e039db514c7d6c0f0c2a0a6dbd41602022864ad2140f13b"
     },
     {
-      "path": "previews/rear.png",
-      "size": 1300205,
-      "sha256": "0511c3b231ca3c8100573a1d2091a5735e288e20e005d82692b3a68de89c0326"
+      "path": "previews/front.webp",
+      "size": 569584,
+      "sha256": "57ffbdf44f6ae5bca5ffb7d320a9dccd5b3cc41ce38e0bd75b6755595eedb906"
     },
     {
-      "path": "previews/top.png",
-      "size": 1374029,
-      "sha256": "ac978dfacc635f815c976b0b2f14d229826fc8724af0eece980e9d37497909e0"
+      "path": "previews/left_end-640.webp",
+      "size": 6500,
+      "sha256": "ae43c00a80fd2bc2cb69f123662079379617249f19efa12042425021f50bf38b"
+    },
+    {
+      "path": "previews/left_end.webp",
+      "size": 324234,
+      "sha256": "48abc647f321663c686c2e73b5b9ebc13360412d2d4e73884a34313b2b8461e5"
+    },
+    {
+      "path": "previews/rear-640.webp",
+      "size": 12822,
+      "sha256": "4d9bbf42b713172ab2f0063a53dc70ce6f6768cc1862d21eb9a2a8c65ac08e58"
+    },
+    {
+      "path": "previews/rear.webp",
+      "size": 423652,
+      "sha256": "9bf68ef6864b622889324df722136942c7997beb6944817752e454dc006fd515"
+    },
+    {
+      "path": "previews/top-640.webp",
+      "size": 8086,
+      "sha256": "a383184ccb41507d04176e65d42d8747e144c703565108b410f8795b33c33d77"
+    },
+    {
+      "path": "previews/top.webp",
+      "size": 535240,
+      "sha256": "161cbcc099fe55245170f155cdc9e820642116651d07450b87831a9936d5ac98"
     },
     {
       "path": "render-manifest.json",
@@ -119,6 +149,11 @@
       "sha256": "de335549efbbea677bb6842c3f95cd485445891fc0de4c6f73fd919dad781a45"
     },
     {
+      "path": "verify_display_webp.py",
+      "size": 1494,
+      "sha256": "f5f17f0a6155c0d64e1a0ffb3a9594cde39de6c5c135fc623224c125ce658ca1"
+    },
+    {
       "path": "verify_scene.py",
       "size": 888,
       "sha256": "f7d59d96368dda5490b76ace2b8e619fd6880dbfe6196d4da4c44d0727461300"
@@ -130,8 +165,8 @@
     },
     {
       "path": "SHA256SUMS",
-      "size": 2073,
-      "sha256": "7bc898ebe325a1bb25b651381b1af1cfd28913dcfe44f9c4a1011858ba4a10a3"
+      "size": 2723,
+      "sha256": "342c6f0718609461ec5bf195497e860f3c9d24072023689366254bcb30316df0"
     }
   ]
 }
