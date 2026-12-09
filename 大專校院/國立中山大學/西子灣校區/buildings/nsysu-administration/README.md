@@ -2,21 +2,24 @@
 
 ## 模型預覽
 
-| 新彩色正斜視 | 新彩色來源角度 | 新彩色立面 |
+| 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![正斜視](appearance/front.png) | ![來源角度](appearance/source-angle.png) | ![立面](appearance/elevation.png) |
-| 新彩色背向 | 新彩色上視 | 彩色下載 |
-| ![背向](appearance/rear.png) | ![上視](appearance/top.png) | [彩色3MF](appearance.3mf) · [彩色Blender](appearance.blend) |
+| [![彩色正面斜視](appearance/front-640.webp)](appearance/front.webp)<br>彩色正面斜視 | [![彩色來源角度](appearance/source-angle-640.webp)](appearance/source-angle.webp)<br>彩色來源角度 | [![彩色正立面](appearance/elevation-640.webp)](appearance/elevation.webp)<br>彩色正立面 |
+| [![彩色背面](appearance/rear-640.webp)](appearance/rear.webp)<br>彩色背面 | [![彩色左側](appearance/left-640.webp)](appearance/left.webp)<br>彩色左側 | [![彩色右側](appearance/right-640.webp)](appearance/right.webp)<br>彩色右側 |
+| [![彩色頂視](appearance/top-640.webp)](appearance/top.webp)<br>彩色頂視 |  |  |
 
+點圖可看無失真大圖。七張皆為目前的彩色模型。
 
-### 側背原面材料續色（原圖保留）
+[彩色 3MF](appearance.3mf) · [彩色 Blender](appearance.blend)
+
+### 側背原面材料續色
 
 保留全部原彩面，補色920個原中性三角面：上盒沿用既有正面磚色主材代理延伸完整側背，既有側背窗背／凹面與簷板側邊補同族材料。上盒細白框帶未有原面界，仍按原正面近似省略。下部背面顯著淺柱與磚牆混材無面界、人工連棟截面及未知屋頂保中性；不新增窗或飾物。
 
 
-原全部預覽及代表選圖、geometry／尺寸／STL／scene不變；詳[來源與限制](APPEARANCE.md)。
+幾何、尺寸、STL 與原可編輯場景不變；詳[來源與限制](APPEARANCE.md)。
 
-[新版左側](appearance/left.png) · [新版右側](appearance/right.png) · [原版同相機正斜視](appearance-review-v2/original-front.png) · [原版同相機背向](appearance-review-v2/original-rear.png)。
+[原版同相機正斜視](appearance-review-v2/original-front.png) · [原版同相機背向](appearance-review-v2/original-rear.png)。
 
 [返回西子灣校區](../../README.md) · [返回全校圖鑑](../../../README.md)
 
@@ -38,7 +41,7 @@
 - 屋頂中央井口由3F以上貫通，背面下層依官方平面保留退縮；各層高度、高層出挑深度及樓梯頭高度以目視比例估算，未還原內部房間。
 - 主樓與東西相鄰低層群棟連接處截斷；柱身為列印加粗。
 
-[正立面](appearance/elevation.png) · [俯視／屋頂](appearance/top.png)。官方舊相簿未提供拍攝年代；本版新增Commons照片標示2024-06-18，與查閱日分開記錄。不同來源不能視為同一時間現況。
+[正立面](appearance/elevation.webp) · [俯視／屋頂](appearance/top.webp)。官方舊相簿未提供拍攝年代；本版新增Commons照片標示2024-06-18，與查閱日分開記錄。不同來源不能視為同一時間現況。
 
 
 ## 列印與數位檢查
@@ -49,7 +52,7 @@
 數位幾何檢查不等於全面最小壁厚量測、Cura/Prusa實際工具路徑或實體試印；未做實體試印，不保證免支撐或任何機器均可印。
 
 ## 重建與驗證
-Python 3.12安裝requirements.txt，執行python build_model.py。Blender 4.3.2+執行blender -b -t 2 -P render_preview.py，會匯入實際STL並儲存可編輯網格場景與四視圖。python validate_model.py、python check_valid_sections.py、python thin_canonical_v2.py各自必須成功，validate_model.py會獨立暫存重建並驗證SHA和Blend。SHA256SUMS提供逐檔完整性。
+Python 3.12安裝requirements.txt，執行python build_model.py。Blender 4.3.2+執行blender -b -t 2 -P render_preview.py，會匯入實際STL並儲存可編輯網格場景與四視圖。python validate_model.py、python check_valid_sections.py、python thin_canonical_v2.py各自必須成功，validate_model.py會獨立暫存重建並驗證SHA和Blend。[現行 SHA256SUMS](SHA256SUMS) 提供逐檔校驗；[展示圖與重繪校驗](CHECKSUM-SCOPE.md) 說明如何驗證無失真 WebP。
 
 ## 公開證據
 - [官方校園景觀實拍相簿](https://www.nsysu.edu.tw/p/405-1000-15781,c1505.php?Lang=zh-tw)
@@ -60,11 +63,11 @@ Python 3.12安裝requirements.txt，執行python build_model.py。Blender 4.3.2+
 - [行政大樓5（官方實拍）](https://www.nsysu.edu.tw/static/file/0/1000/pictures/561/m/mczh-tw1920x1200_large98848_806833833549.jpg)
 - [教學行政區--行政大樓 PDF](https://rpa121.nsysu.edu.tw/static/file/296/1296/attach/76/pta_174542_9100967_04268.pdf)
 
-只自建幾何，未擷取第三方mesh。原照片和PDF不隨本包散布，預覽只含實際STL渲染。
+只自建幾何，未擷取第三方mesh。原照片和PDF不隨本包散布，展示為目前彩色模型渲染。
 
 
 ## 本版材料驗證
 
 [逐點逐面／材料驗證](appearance-review-v2/model-verification.json) · [完整原面與中性原因](appearance-review-v2/boundary-continuity-audit.json) · [來源判讀](appearance-review-v2/source-register.json) · [九張真渲染審閱](appearance-review-v2/color-continuity-review.json) · [乾淨重建](appearance-review-v2/clean-rebuild-equality.json)。
 
-原appearance-review保留為前版歷史，不作本版材料與圖片綁定；現版由appearance-review-v2及appearance-freeze.json綁定。原幾何QA與未試印限制未變，校級校驗碼待授權發布時合併。
+原幾何 QA 與未試印限制不變。appearance-review 與 appearance-review-v2 保留原審查紀錄；舊 PNG 雜湊及當時綁定檔可在[固定版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/3c502ce190460422517517c2242c3aec21b2692e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%B8/%E8%A5%BF%E5%AD%90%E7%81%A3%E6%A0%A1%E5%8D%80/buildings/nsysu-administration)核對。
