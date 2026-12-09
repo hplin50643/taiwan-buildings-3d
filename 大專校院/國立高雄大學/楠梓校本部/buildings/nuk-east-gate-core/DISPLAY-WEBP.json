@@ -1,0 +1,125 @@
+{
+  "source_commit": "0170732cde1c1a2728002985b3afd986d396ec79",
+  "model": {
+    "model.stl": "467f78acd46e4b20c6c7a664be40689183492591523ca34a003efac99babf42c",
+    "parameters-evidence.json": "66d007bd2657c27a4da2720a8c53cd43155a3526e77f59b1b7d39b931e21defc",
+    "BLEND-QA.json": "a408027f3735e281323e5f7b745175cd3d4502d8348e0daa30cc64030f5a1c9d",
+    "visual-review.json": "f0ce9260ffa9f4678467e39d700dccdaa04e1ce8a935850d2bb1c497f5d196d8",
+    "verify_scene.py": "f7d59d96368dda5490b76ace2b8e619fd6880dbfe6196d4da4c44d0727461300",
+    "QA.json": "242680d235c77829518663bca08ebac5b948449824db6b51fc6edeb318ee2849",
+    "validate_model.py": "de335549efbbea677bb6842c3f95cd485445891fc0de4c6f73fd919dad781a45",
+    "mesh-data.npz": "615100ca8d53dec2593a2d9fd669cebd5990b688f2245f0cdc05d6dcba52d54a",
+    "construction-parts.json": "d6284ba066bb0cbce9a36e449ef312bd9ca2ba7e93e0b9c8c21c0c2e46b1aeaa",
+    "model.3mf": "048a4665d48121f9642ca7bc509bfe042e0e587b309f18e4c108282262d5b310",
+    "build-summary.json": "0bb2b6b2fd8077eff79a27dbd3a7574ede18ef3d4a94b2c3f011c0d34e4c75f4",
+    "scene.blend": "53a8392fe4d244942c61b57b90ace2c28c535c93fcc11793ca22ec418886ae48",
+    "render_model.py": "70af4747cd76664789a0e4654b0f8238914d94651bf329c9f824b154466d8b9b",
+    "render-manifest.json": "a72eec647324ec85fa93dc15145d947ea0c2b356682d3ef85923ff0e30fbe879",
+    "editable-parts.json": "4f5c575fe724bb33fadc390efb1e39083f5b23482926a14c7769b6f9b136b34f",
+    "build_model.py": "81f5d0cdfae48ab6d5abd39d76f914dffaa475953474de8ad66445fe809c1bab"
+  },
+  "views": [
+    {
+      "label": "外側總覽",
+      "view": "front",
+      "source": "previews/front.png",
+      "source_sha256": "05d8179011a2acd80445c74a595d9e59e003664e999ab26b10ddc37f9b253c76",
+      "rgba_sha256": "03bc9fe88b5f361af28ceae84a017a76498c8b1efb4912a65993ca941fb7dd59",
+      "size": [
+        1200,
+        900
+      ],
+      "full": "previews/front.webp",
+      "full_sha256": "c3e507aee79249ee365120bd344164832b4810860bce6d7afb6cff8d7d7201d6",
+      "thumb": "../../../../../docs/display/catalog/4592e538478baf09208c27ec-640.webp",
+      "thumb_sha256": "6945ce9aa39f1dd48653f5996a1f7f5b06ebd5af5f665b57dc15776027efa6bf",
+      "source_bytes": 1213094,
+      "thumb_bytes": 14510
+    },
+    {
+      "label": "道路側立面",
+      "view": "outside_elevation",
+      "source": "previews/outside_elevation.png",
+      "source_sha256": "8507524ba39969a85a0a24a6362b2b0b669785934f9328cbf922f3094e3de027",
+      "rgba_sha256": "2c5943751c926b8eca47f6de5dad344aee0fb9d45cb4d87e34ae226289fd441f",
+      "size": [
+        1200,
+        900
+      ],
+      "full": "previews/outside_elevation.webp",
+      "full_sha256": "8d34b29e958549ca7155f63de079a258f750511f974ec41041a3c6848394ae5b",
+      "thumb": "previews/outside_elevation-640.webp",
+      "thumb_sha256": "a9f84e2a7c64583a470f1c5c05ec0f222590367e48c9f7c734686f352824f2d2",
+      "source_bytes": 1076134,
+      "thumb_bytes": 3724
+    },
+    {
+      "label": "校園側總覽",
+      "view": "campus_side",
+      "source": "previews/campus_side.png",
+      "source_sha256": "ad7d8201018afb0aab304c8ca433592e095d9eb17c3b08150a33be437eba1f67",
+      "rgba_sha256": "188c50849bc55a5163256b429f5965b91b8ef014d21218f5c172d02dccd7570d",
+      "size": [
+        1200,
+        900
+      ],
+      "full": "previews/campus_side.webp",
+      "full_sha256": "a080600264a2aa872e035c6755f37362ce9493a0b9de9e64b3fec0645fd6293c",
+      "thumb": "previews/campus_side-640.webp",
+      "thumb_sha256": "a9711ce02d8514a060a98e0e874be3b80ea5ea1685a54f2f55da144c3a4656b7",
+      "source_bytes": 1239777,
+      "thumb_bytes": 15030
+    },
+    {
+      "label": "側向",
+      "view": "side",
+      "source": "previews/side.png",
+      "source_sha256": "ae0db7b71ef1a23276fd6eb9d64113b324c8040c188db3c8d3a2451c7fece8bd",
+      "rgba_sha256": "d5a1d2dfe9e001aca012b9dcb9a1cd2a0ecb3c78c6c3b56915f3f645d50126e7",
+      "size": [
+        1200,
+        900
+      ],
+      "full": "previews/side.webp",
+      "full_sha256": "a657bd9c8bbba0e999d4d8e1b3dc0e38771edadb24f6845abdf2708de55a4d05",
+      "thumb": "previews/side-640.webp",
+      "thumb_sha256": "7a3d34bf4448b951d2772803dedcc26483f654adafa07b935e4f9b55a2afe9df",
+      "source_bytes": 1057417,
+      "thumb_bytes": 2698
+    },
+    {
+      "label": "模型頂視非來源航照",
+      "view": "top",
+      "source": "previews/top.png",
+      "source_sha256": "e5e6ad071ac75fa71a0cfab808ed88df1915f756bfcf1aff71cd7489c6697279",
+      "rgba_sha256": "e5eda290c54c7fa18fa2eb760e1a35e2c60813c44060254db7ef58b3e55b4eb6",
+      "size": [
+        1200,
+        900
+      ],
+      "full": "previews/top.webp",
+      "full_sha256": "dbdd7f8c6e00f947a63b59a8dd8a6a8de63fe3635e2d5d15dcb942a6fc06ff72",
+      "thumb": "previews/top-640.webp",
+      "thumb_sha256": "7c5ab40312d023accb4fbdfe3551ab133f663035017a63a702ca1d4e28af47f7",
+      "source_bytes": 1464902,
+      "thumb_bytes": 11926
+    },
+    {
+      "label": "燈細節",
+      "view": "lamp_detail",
+      "source": "previews/lamp_detail.png",
+      "source_sha256": "85c4519d4cfc4a9fc5b7580d2457f2042cfc769add9a81fbba1c88b410ced6e6",
+      "rgba_sha256": "fa89a9fff10985968f26aa27347afb435c5f4c8f7bdf735849ea19c615b635b5",
+      "size": [
+        1200,
+        900
+      ],
+      "full": "previews/lamp_detail.webp",
+      "full_sha256": "1bb72446e44368b597300cf2bbe2b921d0a2ce9a081039fbe7d1bb7dbadb805f",
+      "thumb": "previews/lamp_detail-640.webp",
+      "thumb_sha256": "63376417cd1ea83be124fad3028ebc1a667e8d6ff8218dd8fcd0380758f50677",
+      "source_bytes": 1372418,
+      "thumb_bytes": 19156
+    }
+  ]
+}
