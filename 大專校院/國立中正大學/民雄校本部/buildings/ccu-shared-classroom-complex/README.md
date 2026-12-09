@@ -2,31 +2,25 @@
 
 ## 模型預覽
 
-| 新彩色正斜視 | 新彩色來源角度 | 新彩色立面 |
+| 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![正斜視](appearance/front.png) | ![來源角度](appearance/source-angle.png) | ![立面](appearance/elevation.png) |
-| 新彩色背向 | 新彩色上視 | 彩色下載 |
-| ![背向](appearance/rear.png) | ![上視](appearance/top.png) | [彩色3MF](appearance.3mf) · [彩色Blender](appearance.blend) |
+| [![彩色模型正面斜視圖](appearance/front-640.webp)](appearance/front.webp)<br>彩色模型正面斜視圖 | [![彩色模型來源角度](appearance/source-angle-640.webp)](appearance/source-angle.webp)<br>彩色模型來源角度 | [![彩色模型正立面](appearance/elevation-640.webp)](appearance/elevation.webp)<br>彩色模型正立面 |
+| [![彩色模型背面](appearance/rear-640.webp)](appearance/rear.webp)<br>彩色模型背面 | [![彩色模型左側](appearance/left-640.webp)](appearance/left.webp)<br>彩色模型左側 | [![彩色模型右側](appearance/right-640.webp)](appearance/right.webp)<br>彩色模型右側 |
+| [![彩色模型頂視](appearance/top-640.webp)](appearance/top.webp)<br>彩色模型頂視 |  |  |
 
+點圖可看無失真大圖。
+
+彩色模型：[3MF](appearance.3mf) · [Blender](appearance.blend)。
 
 民雄校本部。完整地上量體的自建近似模型，並非測繪複製品。依官方既有實照與114年度防災平面重建双翼進深、前後橫翼、側向連接體、中央開放空間、低入口柱廊及高低屋面。後立面沒有清楚資料，僅保留量體與屋頂，不虛構窗陣。
 
 原 sources 記錄之公告曾列2026年8月11日至12月31日部分教室施工時程；本輪未重新核對公告或工程狀態，不推定目前仍在施工或已完工。本件不代表整修後竣工現況，也不代表全校建築已完成。
 
-### 側背面配色延伸 v2（原四圖保留）
+### 側背面配色延伸 v2
 
 在既有正面粉磚、灰白框帶與灰綠窗背基礎上，為側牆、後牆、院落牆與同類斜屋頂延伸一致的色系。**側背面屬合理近似，並非逐面實照確認**；不新增原本不存在的後窗。平頂、入口頂蓋及底座保留中性。所有原已著色面不變，幾何與尺寸不變；詳細依據與限制見[配色說明](APPEARANCE.md)。
 
-| 側面 | 側面 | 修補前後 |
-| :---: | :---: | :---: |
-| ![左側](appearance/left.png)<br>左側 | ![右側](appearance/right.png)<br>右側 | [原正面](appearance-review-v2/before-front.png) · [原背面](appearance-review-v2/before-rear.png)<br>與本頁新版比較 |
-
-原幾何、尺寸、STL、scene及四張鎖定預覽保留；詳[補色來源與限制](APPEARANCE.md)。
-
-## 預覽
-
-
-所有預覽由交付的同一份STL匯入後渲染；非來源照片、效果圖或另做的展示幾何。
+上方七張圖由目前彩色版場景的實際網格渲染；其幾何與交付 STL 一致，並非來源照片或另做的展示幾何。
 
 ## 檔案與尺寸
 
@@ -59,4 +53,4 @@
 
 本段更新上述原版本的局部材色範圍；原APPEARANCE與歷史審核的數量、範圍依其原版本解讀。幾何、原STL／scene、鎖定預覽與七張原生視圖的相機和照明不改。不是全館復色、測繪、校準材質或2026現況認證；照片日期不確定，不由文件日期推定拍攝日。原工程、薄件與支撐限制仍有效，未實體試印或完成切片工具路徑驗證。
 
-本次公開交付只包含模型、材質、必要重建腳本、預覽與必要說明／校驗；來源原照片、比較圖和完整研究審核紀錄不隨包發布。當前產物範圍見[校驗說明](CHECKSUM-SCOPE.md)。
+此處展示目前彩色模型，不混入舊版比較圖；未新增第三方來源照片或私人審核材料。當前產物範圍見[校驗說明](CHECKSUM-SCOPE.md)。
