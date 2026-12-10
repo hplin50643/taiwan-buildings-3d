@@ -2,12 +2,18 @@
 
 **孔壁、孔背與其餘材域未完成分色。** partial_color_incomplete=true、fully_colored_exterior=false。僅兩片原格屏正面實料局部暖灰，非全棟完成；位於知本校區，非臺東市區。
 
+|  |  |  |
+| :---: | :---: | :---: |
+| [![總覽](../../../../../docs/display/catalog/17ca5098d0dfe333063b5265-640.webp)](display/preview.webp) | [![背側](display/rear-640.webp)](display/rear.webp) | [![正面](display/front-640.webp)](display/front.webp) |
 | 總覽 | 背側 | 正面 |
-|---|---|---|
-|![總覽](preview.png)|![背側](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂面](top.png)|![上排兩格屏](entry-detail.png)|![正立面](facade-detail.png)|
-|![原屋頂](roof-detail.png)|||
+| [![背面](display/back-640.webp)](display/back.webp) | [![西側](display/west-640.webp)](display/west.webp) | [![東側](display/east-640.webp)](display/east.webp) |
+| 背面 | 西側 | 東側 |
+| [![頂面](display/top-640.webp)](display/top.webp) | [![上排兩格屏](display/entry-detail-640.webp)](display/entry-detail.webp) | [![正立面](display/facade-detail-640.webp)](display/facade-detail.webp) |
+| 頂面 | 上排兩格屏 | 正立面 |
+| [![原屋頂](display/roof-detail-640.webp)](display/roof-detail.webp) |  |  |
+| 原屋頂 |  |  |
+
+點圖查看 1200 × 900 無損 WebP。最後三張為局部近照。
 
 ## 材色範圍
 同 zhiben-administration 原項目，same-item、count_delta=0。5808原三角面、STL與build_model.py字節不變，不切面、不增文字／格孔。原公開包無OBJ，不因其他建模流程而假稱保留。
@@ -25,12 +31,19 @@
 
 ## 重建與 QA
 原build_model.py → colorize_model.py → export_appearance.py → validate_color.py；Blender render_color.py／verify_color_scene.py。完整隔離原build＋color重建、原bytes／全三角multiset、閉合正體積、3MF逐面材、scene重開、十圖1200×900及圖文hash。原依賴版本隔離使用，不改原碼；程序不替代人工來源核對。
-原README／previews／validation／renderer保留歷程，不冒充新QA；沒有刪檔。
+現行展示圖由同一套模型重繪並核對解碼像素。既有單色預覽、驗證及原程式保留，不當成現行彩色展示。
 
 ## English scope
 Partial only:256 front material triangles of two complete upper perforated screens lightwarmgray;5552 unverified faces neutral. Original5808triangles unchanged;no originalOBJ. Screen openingcounts/thickening andcourtyard approximategeometry retained. No recesswall/back recoloring,no newletters. Zhiben campus,not downtownTaitung. Captureunknown;EXIFmodification notcapture. Not fullcurrent survey,not testprinted or validatedfilament slicing.
 
 
-## 版本 2 名稱勘誤
+## 版本 2 名稱勘誤（既有紀錄）
 
 3MF 與 Blender 物件顯示名稱統一更正為「Zhiben Administration partial color」，並同步匯出、渲染與驗證程式的名稱。場景重新開啟與保存後，除物件名稱及非渲染執行期記錄外，網格、材質、變換、相機、燈光與字幕語義完全相同；場景檔案雜湊因此更新。原 STL、材色陣列與十張預覽位元不變，未重新渲染。原有局部補色及未試印限制不變。
+
+
+## 現行與歷史校驗
+
+[現行 SHA-256](DISPLAY-SHA256SUMS) · [版本與校驗說明](CHECKSUM-SCOPE.md) · [影像來源與像素校驗](display/preview-proof.json)
+
+本次只改展示，不改幾何、配色或可下載的模型檔。
