@@ -3,10 +3,14 @@
 ## 模型預覽
 
 
-| 新版模型預覽 | 新版模型預覽 | 新版模型預覽 |
+|  |  |  |
 | :---: | :---: | :---: |
-| [![正面](display/front.webp)](display/front.webp) | [![左側](display/left.webp)](display/left.webp) | [![右側](display/right.webp)](display/right.webp) |
-| [![水池側](display/rear.webp)](display/rear.webp) | [![頂視](display/top.webp)](display/top.webp) |  |
+| [![正面](display/front-640.webp)](display/front.webp) | [![左側](display/left-640.webp)](display/left.webp) | [![右側](display/right-640.webp)](display/right.webp) |
+| 正面 | 左側 | 右側 |
+| [![水池側](display/rear-640.webp)](display/rear.webp) | [![頂視](display/top-640.webp)](display/top.webp) |  |
+| 水池側 | 頂視 |  |
+
+點圖查看 1200 × 1200 無損 WebP；畫廊先載入 640 × 640 縮圖。五張圖沿用原相機，由現版 Blender 場景重繪核對。
 
 板橋校區。這是根據公開外觀照片自行製作的3D列印縮模，不是官方測量或施工模型；實際尺寸不詳，模型採獨立展示比例。含底座最長邊150 mm；檔案單位為毫米。
 
@@ -33,7 +37,7 @@
 ## 重建與歷史
 - [現版材料重建與校驗](pool-side-fascia-20261120/README.md)；需取得不可變歷史基準，無需私人照片。
 - [歷史單色幾何 QA](https://github.com/hplin50643/taiwan-buildings-3d/blob/5018bb0b9c8fd679e1155e09afd8814e9dc88166/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E8%97%9D%E8%A1%93%E5%A4%A7%E5%AD%B8/%E6%9D%BF%E6%A9%8B%E6%A0%A1%E5%8D%80/buildings/ntua-you-chang-museum/SHA256SUMS.txt)與[舊外觀校驗](https://github.com/hplin50643/taiwan-buildings-3d/blob/5018bb0b9c8fd679e1155e09afd8814e9dc88166/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E8%97%9D%E8%A1%93%E5%A4%A7%E5%AD%B8/%E6%9D%BF%E6%A9%8B%E6%A0%A1%E5%8D%80/buildings/ntua-you-chang-museum/appearance/SHA256SUMS.txt)仍可核對，均不當作現版。
-- 公開畫廊及點開的大圖均為無失真 WebP，使用原相機。水池側是看到本次簷帶補色的角度。
+- [五張圖的縮圖與大圖校驗](display/thumbnail-proof.json)；點開的大圖仍為無損 WebP。水池側是看到本次簷帶補色的角度。
 
 ## 來源
 - https://museum.ntua.edu.tw/B01.asp
