@@ -1,0 +1,226 @@
+{
+  "archive_commit": "714d9911997e99b05acdff477e13ad7ed80c0373",
+  "renderer": "Blender 4.3.2 native current continuous-column-source/render_continuous.py and color-mesh.npz",
+  "models": {
+    "continuous-column-source/render_continuous.py": "90b41de31766aef7254a48649ef0681758698e94189e154f17b0b5771d47c2e4",
+    "continuous-column-source/strip_previews.py": "d629214eac59a8d823e2255ee8c0048fd6f4a17da193b352ea1b08ac89e814db",
+    "render_color.py": "9a6a6fd4d982bb7d52d6ae3b1a3a1590d0b84f841d4d3ef98c4fe0079ac6600a",
+    "color-mesh.npz": "e8ab54570ae0940a9cbc29bbe72b75d2654afccd52701489d9df3d7b7cf30069",
+    "palette.json": "f17e0f5a78a9d3a1a95eaa386eb5bb8a65402086352fe7ee9619a24ed56aaaf2",
+    "appearance.3mf": "9861b064d0c8629ee4eb26d6e766910d866199bde2463fcadb6e6c02baa39ce7",
+    "scene.blend": "3fee09b5f6a83ece7e33e8d74c4eab1229aa9062e552b84a3cbefefcb197ff1d",
+    "model.stl": "426e2c3e64698c69cba3ae8221e358dc77645d6d1377e134edb196035bdc7282"
+  },
+  "views": {
+    "preview": {
+      "size": [
+        1200,
+        900
+      ],
+      "source_path": "preview.png",
+      "source_sha256": "44ae1efd9a52fd1a3d1111d95cff600cdb96eadf841d00650895d4767b72db39",
+      "historical_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/714d9911997e99b05acdff477e13ad7ed80c0373/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-creative/preview.png",
+      "rgba_sha256": "8ae494526a54e37da309bda516590b0498b2c033c4c190dcff01028c1f44964d",
+      "webp": "appearance/preview.webp",
+      "webp_sha256": "793bf4f60351f33d348e81a32cd5fa7805478099a3c8294d924b604c16e91a81",
+      "thumbnail": "appearance/display/preview-640.webp",
+      "thumbnail_sha256": "d545f9973068a1aa170fb4397b9963e73e99d67332026a2b18d35c8e895eaa50",
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "source_bytes": 795363,
+      "full_bytes": 247732,
+      "thumbnail_bytes": 6436
+    },
+    "rear": {
+      "size": [
+        1200,
+        900
+      ],
+      "source_path": "rear.png",
+      "source_sha256": "76eddba38c786da5552ce852178e6833aa849777bc0aed4fc160d83d53734604",
+      "historical_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/714d9911997e99b05acdff477e13ad7ed80c0373/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-creative/rear.png",
+      "rgba_sha256": "dda84d99f1722c08dc664ff05b9384bff51aa877b7ee98444efcebce9dcb4ce5",
+      "webp": "appearance/rear.webp",
+      "webp_sha256": "2a05e93c5cddedae2c2205f1a1a259314c073c5c637af5939d86f04a03ac557b",
+      "thumbnail": "appearance/display/rear-640.webp",
+      "thumbnail_sha256": "50959497c68ec2a3fefec414b6a0f1755b0ea4abf285e208cbd1580679d9c5b1",
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "source_bytes": 779183,
+      "full_bytes": 215314,
+      "thumbnail_bytes": 5304
+    },
+    "front": {
+      "size": [
+        1200,
+        900
+      ],
+      "source_path": "front.png",
+      "source_sha256": "6e2b0568b31c48633fb6ecd46284bb41078c8b275726cddd2e5e2a57e2382829",
+      "historical_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/714d9911997e99b05acdff477e13ad7ed80c0373/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-creative/front.png",
+      "rgba_sha256": "94ac84071a09da5df11e86c88e490c0df2738e5cbc8386f75975ec61aa10e90b",
+      "webp": "appearance/front.webp",
+      "webp_sha256": "52fb266270df02db174866fbd5e4c66a13cbaf722cf745801476e0695fc6b329",
+      "thumbnail": "appearance/display/front-640.webp",
+      "thumbnail_sha256": "1731bfb9fa46a03fdd8fa4de5bf9f35557cea2c98651f421340796b166acab1d",
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "source_bytes": 913173,
+      "full_bytes": 356106,
+      "thumbnail_bytes": 7378
+    },
+    "back": {
+      "size": [
+        1200,
+        900
+      ],
+      "source_path": "back.png",
+      "source_sha256": "014027beeedd05bdd663d8be091f63b8306802e4f77ce2558d665bed24c4bed7",
+      "historical_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/714d9911997e99b05acdff477e13ad7ed80c0373/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-creative/back.png",
+      "rgba_sha256": "1d91869659f96baf79cf343e4b5a922c84dab11af330946bc78689fb1b2d7a69",
+      "webp": "appearance/back.webp",
+      "webp_sha256": "acf073fff9e5c9ca25714e7d12968dbe56f1d5168bdbf790a6b54eafdfc5f118",
+      "thumbnail": "appearance/display/back-640.webp",
+      "thumbnail_sha256": "25b587242ee38839f1f51d23b716f188b926acfcf128f89c564be42606b67199",
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "source_bytes": 855744,
+      "full_bytes": 257980,
+      "thumbnail_bytes": 2792
+    },
+    "west": {
+      "size": [
+        1200,
+        900
+      ],
+      "source_path": "west.png",
+      "source_sha256": "deb3d39c7f1c184ac09fa58d003c56ee3241a524b82df8e4f655b0cfae7bb7c3",
+      "historical_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/714d9911997e99b05acdff477e13ad7ed80c0373/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-creative/west.png",
+      "rgba_sha256": "f4748640fc3c1cc66e6b69af57094680a508395becf9e17e560f135cafc8e1e5",
+      "webp": "appearance/west.webp",
+      "webp_sha256": "e3956f52e99ecd0458f8fbc08e34529d4d396c6fd56b3854f721c6085108d51c",
+      "thumbnail": "appearance/display/west-640.webp",
+      "thumbnail_sha256": "0ff7205b1afc5350150391dea47df2ef593cc9f8c0a09121f07f778e7cb170a8",
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "source_bytes": 763254,
+      "full_bytes": 198794,
+      "thumbnail_bytes": 2548
+    },
+    "east": {
+      "size": [
+        1200,
+        900
+      ],
+      "source_path": "east.png",
+      "source_sha256": "b93df4f01416884881380e872d536244dc7e95e0101a755e08b7cfb7c1d3078d",
+      "historical_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/714d9911997e99b05acdff477e13ad7ed80c0373/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-creative/east.png",
+      "rgba_sha256": "862e47e478a43c8eacb479bc7bd314df13ffb8d18951fb63a1f0bce22729afb9",
+      "webp": "appearance/east.webp",
+      "webp_sha256": "6536cd9bef0f3f506c32ed7645130b765ef54c72b5ec069566c81c0787daccaf",
+      "thumbnail": "appearance/display/east-640.webp",
+      "thumbnail_sha256": "b16415cdf9a04d8d394af5358755d8e1ddf4448ff38ebb5d4ed2180bcc6019f0",
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "source_bytes": 773022,
+      "full_bytes": 212970,
+      "thumbnail_bytes": 3706
+    },
+    "top": {
+      "size": [
+        1200,
+        900
+      ],
+      "source_path": "top.png",
+      "source_sha256": "e2fd9725055409a544a66a23230e62b3324cebf3cf3e320412ea2b6669cfc4d5",
+      "historical_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/714d9911997e99b05acdff477e13ad7ed80c0373/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-creative/top.png",
+      "rgba_sha256": "271a20c072fac9e7e7ef5a437ec626461e66c5bbaa5820445c42e4d99c29fa3f",
+      "webp": "appearance/top.webp",
+      "webp_sha256": "b2ba9d731f2a480b82ecabffe908d88f7b5cda85221f25efeb23bab506c7e39c",
+      "thumbnail": "appearance/display/top-640.webp",
+      "thumbnail_sha256": "7bb1812453e072e2de0dafbcfa63e5c5c261031fc3c73c77220f6e20ac52f92c",
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "source_bytes": 1089049,
+      "full_bytes": 408734,
+      "thumbnail_bytes": 3366
+    },
+    "entry-detail": {
+      "size": [
+        1200,
+        900
+      ],
+      "source_path": "entry-detail.png",
+      "source_sha256": "391f347a507cca79700a7d1af63a142fe3d5ca8e8f9d19724b5f1a1f4c5f0f3b",
+      "historical_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/714d9911997e99b05acdff477e13ad7ed80c0373/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-creative/entry-detail.png",
+      "rgba_sha256": "e47a81cef59876bc7b1dd9020d25f43b2d3ced59fc8f930ecb6d6b39da5fb431",
+      "webp": "appearance/entry-detail.webp",
+      "webp_sha256": "f9bebe8e6d6fda86c2188bf5a77db1a99380b32b7d0a65c51c4ea8416ed0b8fc",
+      "thumbnail": "appearance/display/entry-detail-640.webp",
+      "thumbnail_sha256": "6955bdf4398132b8e5fe1fb4d8e26d91cb7a3c4b750e28626aed71d825248b39",
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "source_bytes": 1417659,
+      "full_bytes": 807692,
+      "thumbnail_bytes": 20428
+    },
+    "facade-detail": {
+      "size": [
+        1200,
+        900
+      ],
+      "source_path": "facade-detail.png",
+      "source_sha256": "03d9ccf7c9b084e0e071840a8f1ff6bd224790f7a38132cca250dedb3e1f2a40",
+      "historical_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/714d9911997e99b05acdff477e13ad7ed80c0373/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-creative/facade-detail.png",
+      "rgba_sha256": "10820b25213b4428da107defb98c8221600e46e15812a5c82137e7debab2cd83",
+      "webp": "appearance/facade-detail.webp",
+      "webp_sha256": "5478673647ed5c77470bba533d588fe1445394c1d9085e033c49b4181768f1fe",
+      "thumbnail": "appearance/display/facade-detail-640.webp",
+      "thumbnail_sha256": "70c4046afe6012cc95b3f0854124707900acd551a9cf3c09ab7282696e64490f",
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "source_bytes": 1539750,
+      "full_bytes": 903804,
+      "thumbnail_bytes": 18782
+    },
+    "roof-detail": {
+      "size": [
+        1200,
+        900
+      ],
+      "source_path": "roof-detail.png",
+      "source_sha256": "a570fdfe139ff4e5120c8b329227cdbc2d6d7ee32c93c2a6b005a4ddb9619028",
+      "historical_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/714d9911997e99b05acdff477e13ad7ed80c0373/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-creative/roof-detail.png",
+      "rgba_sha256": "32bb98a8f6514291d9e7fa1b254a13b6c1644e6912660b0e68ab4e89dea35f6b",
+      "webp": "appearance/roof-detail.webp",
+      "webp_sha256": "ef52d7eb8ac23de20df9defcef6aa6c7b26eba4e4df41546c775dc70cf77b593",
+      "thumbnail": "appearance/display/roof-detail-640.webp",
+      "thumbnail_sha256": "b5f94a634a8ba6f09fab79afb035ede34649271034a620013e1428c762f4f59d",
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "source_bytes": 1244562,
+      "full_bytes": 608994,
+      "thumbnail_bytes": 13678
+    }
+  }
+}
