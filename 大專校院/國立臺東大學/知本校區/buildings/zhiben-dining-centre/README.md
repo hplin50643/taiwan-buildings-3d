@@ -2,12 +2,18 @@
 
 **局部補色未完成：僅主弧屋與頂帽上皮160原三角淺灰；牆窗與屋端底面未完成／非全色。** partial_color_incomplete=true、fully_colored_exterior=false。同項 zhiben-dining-centre，count_delta=0。保留原單一獨立餐飲中心外觀近似，不是宿舍低翼、體育館或2026現況測繪。
 
+|  |  |  |
+| :---: | :---: | :---: |
+| [![前斜視](../../../../../docs/display/catalog/b151fb2154dc7131b77991dc-640.webp)](display/preview.webp) | [![後斜視](display/rear-640.webp)](display/rear.webp) | [![正面](display/front-640.webp)](display/front.webp) |
 | 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![屋端與入口](entry-detail.png) | ![上帽與主皮](facade-detail.png) |
-| ![兩上皮](roof-detail.png) | | |
+| [![背面](display/back-640.webp)](display/back.webp) | [![西側](display/west-640.webp)](display/west.webp) | [![東側](display/east-640.webp)](display/east.webp) |
+| 背面 | 西側 | 東側 |
+| [![頂視](display/top-640.webp)](display/top.webp) | [![屋端與入口](display/entry-detail-640.webp)](display/entry-detail.webp) | [![上帽與主皮](display/facade-detail-640.webp)](display/facade-detail.webp) |
+| 頂視 | 屋端與入口 | 上帽與主皮 |
+| [![兩上皮](display/roof-detail-640.webp)](display/roof-detail.webp) |  |  |
+| 兩上皮 |  |  |
+
+點圖查看 1200 × 900 無損 WebP。最後三張為局部近照。
 
 ## 材色範圍
 
@@ -21,8 +27,17 @@
 
 ## 檔案與 QA
 
+[原 STL](model.stl) · [局部材色 3MF](appearance.3mf) · [Blender](scene.blend)
+
 原STL與build_model.py字節、1656完整三角不變。Immutable原包無OBJ，原builder亦只輸出STL，不新增原OBJ聲稱。原README保留ORIGINAL-MONOCHROME-README.md，舊previews/QA為單色歷程不替代本次QA。appearance.3mf兩展示材、scene.blend真面材、color-mesh.npz保持原幾何。依原requirements隔離build+color，驗3MF三角/材色、封閉正體積、重開Blender與10張1200×900。隔離重建保留不刪；未實際列印，非已驗多色切片。
 
 ## English limitations
 
 Partial only: 120 original upper main-roof triangles and 40 raised-cap upper triangles in nominal pale gray; 1496 other triangles neutral. Finite sampled yz chord plane, tangent and full extrusion bounds apply to every vertex; each entire coplanar domain is retained, not a centroid or normal-based paint cut. All 1656 original triangles and original STL/build bytes remain unchanged. No immutable OBJ exists. Roof ends, thickness, underside, clerestory walls/windows, sign block, lower walls, piers, ground and stairs are unverified neutral. The school exterior and aerial photographs support broad upper-skin color only. Capture dates unknown; no 2026 current-state claim. One independent dining centre beside the dormitory, not the dormitory wing or athletics facility. Original coarse geometry is not re-certified by color review. No source photos or textures are public. Count_delta=0; not test printed or validated for multicolor slicing.
+
+
+## 現行與歷史校驗
+
+[現行 SHA-256](DISPLAY-SHA256SUMS) · [版本與校驗說明](CHECKSUM-SCOPE.md) · [影像來源與像素校驗](display/preview-proof.json)
+
+本次只改展示，不改幾何、配色或可下載的模型檔。
