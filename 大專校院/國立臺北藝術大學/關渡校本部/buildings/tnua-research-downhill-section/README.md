@@ -6,10 +6,14 @@
 
 > **局部段，並非全棟。** 研究大樓下坡端塔狀量體與左側前三組短翼；未建完整長翼、其餘連體區、文資書苑完整外廓或關渡美術館。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+|  |  |  |
 | :---: | :---: | :---: |
-| [![交付STL正面](previews/front.webp)](previews/front.webp)<br>交付 STL 正面 | [![交付STL背面](previews/rear.webp)](previews/rear.webp)<br>交付 STL 背面 | [![正立面](previews/elevation.webp)](previews/elevation.webp)<br>正立面 |
-| [![頂面](previews/top.webp)](previews/top.webp)<br>頂面 |  |  |
+| [![交付 STL 正面](../../../../../docs/display/catalog/08a6d4519e69ada393440e8e-640.webp)](previews/front.webp) | [![交付 STL 背面](previews/display/rear-640.webp)](previews/rear.webp) | [![正立面](previews/display/elevation-640.webp)](previews/elevation.webp) |
+| 交付 STL 正面 | 交付 STL 背面 | 正立面 |
+| [![頂面](previews/display/top-640.webp)](previews/top.webp) |  |  |
+| 頂面 |  |  |
+
+點圖可查看 1000 × 800 的無損 WebP。四張縮圖均由本版交付 STL 的重繪結果製作。[縮圖與原圖對照校驗](previews/display/preview-proof.json)。
 
 ## 下載與尺寸
 
