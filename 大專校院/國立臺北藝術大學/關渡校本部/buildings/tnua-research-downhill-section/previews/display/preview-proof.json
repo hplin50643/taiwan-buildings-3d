@@ -1,0 +1,82 @@
+{
+  "source_revision": "e43b6fdde72a3d24e6f55e561892208d6e7f29b2",
+  "blender": "4.3.2",
+  "reproduction": [
+    "export_front_webp.py",
+    "export_display_webp.py"
+  ],
+  "views": {
+    "front": {
+      "label": "交付 STL 正面",
+      "source": "previews/front.webp",
+      "thumbnail": "../../../../../docs/display/catalog/08a6d4519e69ada393440e8e-640.webp",
+      "rgba_sha256": "a0d10a5628ed403f8dba53940f43bec7e9b461097f5e58e101383fb7946fe5c5",
+      "size": [
+        1000,
+        800
+      ],
+      "thumbnail_size": [
+        640,
+        512
+      ],
+      "source_sha256": "429c2871cabf6dbdd465a36eef14a03ca33a331445823c870c277cabf4c3e410",
+      "thumbnail_sha256": "6d8c5d7a86a871cfb16e4d60369fc6500ce2b2574c6b21cb6dde3ffceb9ad0ba",
+      "source_bytes": 223844,
+      "thumbnail_bytes": 15032
+    },
+    "rear": {
+      "label": "交付 STL 背面",
+      "source": "previews/rear.webp",
+      "thumbnail": "previews/display/rear-640.webp",
+      "rgba_sha256": "afc9d7bec02c4674d9964af4647d9fed5bda32309a0120d9b17d88d62c0425c7",
+      "size": [
+        1000,
+        800
+      ],
+      "thumbnail_size": [
+        640,
+        512
+      ],
+      "source_sha256": "968d09eab574e2718a81913e952f7a0b8c98218f47e3100b4f87ab1c80c92e70",
+      "thumbnail_sha256": "4c1147c23b195f15420164ba0323cce56e1a9bbf0db84cec47803626be6b068c",
+      "source_bytes": 161024,
+      "thumbnail_bytes": 8130
+    },
+    "elevation": {
+      "label": "正立面",
+      "source": "previews/elevation.webp",
+      "thumbnail": "previews/display/elevation-640.webp",
+      "rgba_sha256": "b3e29ab52f08cea8ce07c589d5d5c1237bed0096baba65b24b69a0b9122bd00b",
+      "size": [
+        1000,
+        800
+      ],
+      "thumbnail_size": [
+        640,
+        512
+      ],
+      "source_sha256": "c10e68b788ea451380d9d20d7347ab7d75c9d08aeac02191a0ff63cb1fcbb846",
+      "thumbnail_sha256": "1ea6fa1196dc6b19b21fe133f64219589e0f24504944890b96717e04a139adc0",
+      "source_bytes": 172880,
+      "thumbnail_bytes": 5536
+    },
+    "top": {
+      "label": "頂面",
+      "source": "previews/top.webp",
+      "thumbnail": "previews/display/top-640.webp",
+      "rgba_sha256": "d86b4ca3f8f30b84d64508e09ef83147c777fde17a1c4940f01f1c721c97be9c",
+      "size": [
+        1000,
+        800
+      ],
+      "thumbnail_size": [
+        640,
+        512
+      ],
+      "source_sha256": "d594a56cefd03abe31d8da3214b60031a24a82a7b4855bfed3e8b11e693d01a7",
+      "thumbnail_sha256": "ce706d2bed3662a88138af9345659bb8028a65fb7e37abf8822f50c21c9a5ce2",
+      "source_bytes": 152616,
+      "thumbnail_bytes": 2880
+    }
+  }
+}
