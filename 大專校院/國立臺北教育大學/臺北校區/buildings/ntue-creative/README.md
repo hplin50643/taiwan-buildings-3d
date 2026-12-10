@@ -2,14 +2,22 @@
 
 ## 模型預覽
 
+|  |  |  |
+| :---: | :---: | :---: |
+| [![總覽](appearance/display/preview-640.webp)](appearance/preview.webp) | [![背側](appearance/display/rear-640.webp)](appearance/rear.webp) | [![正面](appearance/display/front-640.webp)](appearance/front.webp) |
 | 總覽 | 背側 | 正面 |
-|---|---|---|
-|![總覽](preview.png)|![背側](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂面](top.png)|![下廊柱側背含推論](entry-detail.png)|![上百葉前端](facade-detail.png)|
-|![原屋頂與側面](roof-detail.png)|||
+| [![背面](appearance/display/back-640.webp)](appearance/back.webp) | [![西側](appearance/display/west-640.webp)](appearance/west.webp) | [![東側](appearance/display/east-640.webp)](appearance/east.webp) |
+| 背面 | 西側 | 東側 |
+| [![頂面](appearance/display/top-640.webp)](appearance/top.webp) | [![下廊柱側背含推論](appearance/display/entry-detail-640.webp)](appearance/entry-detail.webp) | [![上百葉前端](appearance/display/facade-detail-640.webp)](appearance/facade-detail.webp) |
+| 頂面 | 下廊柱側背含推論 | 上百葉前端 |
+| [![原屋頂與側面](appearance/display/roof-detail-640.webp)](appearance/roof-detail.webp) |  |  |
+| 原屋頂與側面 |  |  |
+
+點圖可查看無失真的全尺寸 WebP。[現行圖檔與校驗說明](CHECKSUM-SCOPE.md)。
 
 ## 本次四根下廊柱完整側背奶白延色
+
+[彩色 3MF](appearance.3mf) · [可編輯彩色 Blender](scene.blend) · [STL](model.stl) · [現行檔案校驗](CONTINUATION-SHA256SUMS)。
 
 只將四根下廊柱的72個原三角從中性1延用原奶白材料2（#CECEC5）。原36深灰上葉片與8奶白柱前面全保留；現36深灰、80奶白、1526中性面，非全館外觀完成。1642原三角、原點表、面序、STL字節與座標均不變，沿用原150mm示意尺度非測量。一個原創意館，同項count_delta=0。
 
@@ -19,7 +27,7 @@
 
 原上葉片36深灰仍不擴染；混材磚基座、玻璃、屋頂、梁、欄桿及整體牆面1526中性面不變。保留原規則化柱/橫桿近似，沒有拓撲或幾何修飾。正確物件名NTUE Creative partial color，既有VERSION-2-OBJECT-NAME-ERRATUM.json原樣保留。所有原QA/source/checksum按原字節保護，以下舊色數/舊說明是本次前歷史快照。
 
-原94採樣層、最大0.8mm開運算損失0.004152519254309331、零超1%層等工程記錄不重算也不升級為薄壁、耗材、切片、支撐或實印保證。新qa-continuous-column含兩份獨審、strict3MF零警告與材料往返、Blender奶白材質及頂點編輯存檔重開、scene重渲染精確、ZIP孤立重建、歷史保護及10新圖親看。重建python continuous-column-source/build_continuous.py，verify_exchange.py；Blender render_continuous.py、strip_previews.py、Blender verify_scene.py。原色盤front文字是保留歷史標籤，本次見新域。此為本地包，不代表已上傳。
+原94採樣層、最大0.8mm開運算損失0.004152519254309331、零超1%層等工程記錄不重算也不升級為薄壁、耗材、切片、支撐或實印保證。新qa-continuous-column含兩份獨審、strict3MF零警告與材料往返、Blender奶白材質及頂點編輯存檔重開、scene重渲染精確、ZIP孤立重建、歷史保護及10新圖親看。重建python continuous-column-source/build_continuous.py，verify_exchange.py；Blender render_continuous.py、strip_previews.py、Blender verify_scene.py。原色盤front文字是保留歷史標籤，本次見新域。現行預覽與驗證方式見上方校驗說明。
 
 ---
 ## 原版歷史文件（原色數36深灰及8奶白）
@@ -28,7 +36,7 @@
 
 ## 前版說明與保留限制（完整歷史文字）
 
-# 北教創意樓｜百葉及下廊柱前面局部分色
+### 北教創意樓｜百葉及下廊柱前面局部分色
 
 **混材主牆、玻璃與未知域未完成分色。** `partial_color_incomplete=true`、`fully_colored_exterior=false`，非全棟完成補彩。
 
