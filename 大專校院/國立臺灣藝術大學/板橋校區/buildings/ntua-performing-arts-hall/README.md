@@ -4,12 +4,18 @@
 
 **一座含高舞台塔與低觀眾廳的既有劇場量體，不拆三場館，不含相鄰教學大樓；原照片估測毫米近似非測繪。**
 
+|  |  |  |
+| :---: | :---: | :---: |
+| [![前斜視](../../../../../docs/display/catalog/ca0f04d054148c433b3483aa-640.webp)](display/preview.webp) | [![後斜視](display/rear-640.webp)](display/rear.webp) | [![正面](display/front-640.webp)](display/front.webp) |
 | 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![前槽位置](entry-detail.png) | ![三完整彎槽](facade-detail.png) |
-| ![前槽與中性側域](roof-detail.png) | | |
+| [![背面](display/back-640.webp)](display/back.webp) | [![西側](display/west-640.webp)](display/west.webp) | [![東側](display/east-640.webp)](display/east.webp) |
+| 背面 | 西側 | 東側 |
+| [![頂視](display/top-640.webp)](display/top.webp) | [![前槽位置](display/entry-detail-640.webp)](display/entry-detail.webp) | [![三條完整彎槽](display/facade-detail-640.webp)](display/facade-detail.webp) |
+| 頂視 | 前槽位置 | 三條完整彎槽 |
+| [![前槽與其餘中性區域](display/roof-detail-640.webp)](display/roof-detail.webp) |  |  |
+| 前槽與其餘中性區域 |  |  |
+
+點圖查看 1200 × 900 無損 WebP；縮圖與新檔來自同一版局部補色模型。三張局部截圖不是完整立面。
 
 ## 材色範圍
 
@@ -24,6 +30,10 @@
 ## 檔案與 QA
 
 原STL/build與13376三角座標拓撲/字節保留；immutable17件無OBJ，原程式可生成OBJ但隔離產物僅私存，不冒稱原repo有OBJ。原README另存ORIGINAL-MONOCHROME-README.md，單色圖/QA歷史保留。appearance.3mf兩展示材與scene.blend真面材同原幾何；export/validate/render/verify及真3MF/scene精確身份 NTUA Performing Arts Hall partial color。精確依賴隔離build+color、閉合正體積/3MF座標面材/Blender重開/10張1200×900檢核；保留重建不刪，未試印或驗多料切片，STL本身無色。
+
+下載：[局部補色 3MF](appearance.3mf) · [原幾何 STL](model.stl) · [Blender 場景](scene.blend)
+
+校驗：[當前 SHA-256](SHA256SUMS) · [版本說明](CHECKSUM-SCOPE.md) · [影像來源與像素校驗](display/preview-proof.json)
 
 ## English limitations
 

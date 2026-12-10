@@ -1,15 +1,8 @@
-# 校驗版本說明：當前交付補充
+# 校驗版本說明：現行 WebP 與歷史交付
 
-本檔為 append-only 發布補充；原模型、幾何、材色、原凍結資料及兩校驗表均未修改。
+- [現行 SHA-256](SHA256SUMS) 校驗目前交付檔案；[影像來源與像素校驗](display/preview-proof.json) 記錄各格式的雜湊及原始 PNG／無損 WebP 相同的解碼 RGBA。
+- 執行 python verify_display.py 可校驗現行影像；加 --rebuild 會在暫存目錄產生 PNG，只比對尺寸與像素。STL、3MF、Blender 場景、幾何與材質未更動。
+- [改版前固定快照](https://github.com/hplin50643/taiwan-buildings-3d/tree/f4ea9671fd6f323f39889a8bb6701ec0d08c2bdf/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E8%97%9D%E8%A1%93%E5%A4%A7%E5%AD%B8/%E6%9D%BF%E6%A9%8B%E6%A0%A1%E5%8D%80/buildings/ntua-performing-arts-hall) 留存原十張展示 PNG、重複繁中 README 及其位元組。[原發布補充清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/f4ea9671fd6f323f39889a8bb6701ec0d08c2bdf/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E8%97%9D%E8%A1%93%E5%A4%A7%E5%AD%B8/%E6%9D%BF%E6%A9%8B%E6%A0%A1%E5%8D%80/buildings/ntua-performing-arts-hall/PUBLICATION-SUPPLEMENT-MANIFEST.json)、FREEZE-MANIFEST.json 與原 QA 都是歷史記錄，不用來校驗此版展示。[早期獨立彩色 QA 對應快照](https://github.com/hplin50643/taiwan-buildings-3d/tree/3e7fedbfb01ced7061c7ceaf134a669ce99ca9a7/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E8%97%9D%E8%A1%93%E5%A4%A7%E5%AD%B8/%E6%9D%BF%E6%A9%8B%E6%A0%A1%E5%8D%80/buildings/ntua-performing-arts-hall) 留存另 12 筆舊版本成品；原單色 QA PNG 與 SHA256SUMS.txt 保持原樣。
+- 材色仍限正面三條彎槽，其他為中性；未試印。
 
-- `SHA256SUMS.txt` 屬原版歷史表。下列精確舊項對當前色版 NOT_RECERTIFIED，不能視為新檔校驗通過；其餘項仍照表核對。
-- 無副檔名 `SHA256SUMS` 核對所列當前檔案，不含自身與 FREEZE，也未回填本次兩份追加補充。
-- `PUBLICATION-SUPPLEMENT-MANIFEST.json` 綁定全部原凍結公開 payload 與本說明的大小、SHA256、Git blob SHA；不自循環包含自身，其位元組由發布 commit 與外層交付 manifest 綁定。
-- 本補充不提高來源材色、幾何、數位 QA 或實體列印可信度；原限制仍見 README。
-
-## 精確歷史項
-
-- `README.md`：舊 SHA256 `0dc17b799092ced593b180594046b71e6cafdd887314293acfbe43e35dbbd5a5`；當前 SHA256 `008758cebdee05f54f36df84f34312175eba7950d170fba3a626be5e06672c02`。原項 NOT_RECERTIFIED，當前值由新表與交付 manifest 核對。
-- `scene.blend`：舊 SHA256 `dd9431b43c3e3f6198f8672437aea4510a66875c789bad221eb71795a018662c`；當前 SHA256 `0874cbd160f799fbbf26a944fc3c4b4fc512cae7c0c91a6975d409072ab42df7`。原項 NOT_RECERTIFIED，當前值由新表與交付 manifest 核對。
-
-[返回模型說明](README.md) · [當前校驗表](SHA256SUMS) · [發布補充清單](PUBLICATION-SUPPLEMENT-MANIFEST.json)
+[返回模型說明](README.md)
