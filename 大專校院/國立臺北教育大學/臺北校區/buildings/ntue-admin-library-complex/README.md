@@ -2,12 +2,18 @@
 
 **磚牆、入口及窗背未完成分色。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。行政與圖書兩命名館保留原同一連通院落群、同一slug，不拆套。
 
+|  |  |  |
+| :---: | :---: | :---: |
+| [![總覽](appearance/display/preview-640.webp)](appearance/preview.webp) | [![背側](appearance/display/rear-640.webp)](appearance/rear.webp) | [![正面](appearance/display/front-640.webp)](appearance/front.webp) |
 | 總覽 | 背側 | 正面 |
-|---|---|---|
-|![總覽](preview.png)|![背側](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂面](top.png)|![行政屋外沿](entry-detail.png)|![圖書屋外沿](facade-detail.png)|
-|![原院落與屋邊](roof-detail.png)|||
+| [![背面](appearance/display/back-640.webp)](appearance/back.webp) | [![西側](appearance/display/west-640.webp)](appearance/west.webp) | [![東側](appearance/display/east-640.webp)](appearance/east.webp) |
+| 背面 | 西側 | 東側 |
+| [![頂面](appearance/display/top-640.webp)](appearance/top.webp) | [![行政屋外沿](appearance/display/entry-detail-640.webp)](appearance/entry-detail.webp) | [![圖書屋外沿](appearance/display/facade-detail-640.webp)](appearance/facade-detail.webp) |
+| 頂面 | 行政屋外沿 | 圖書屋外沿 |
+| [![原院落與屋邊](appearance/display/roof-detail-640.webp)](appearance/roof-detail.webp) |  |  |
+| 原院落與屋邊 |  |  |
+
+點圖可查看無失真的全尺寸 WebP。[現行圖檔與校驗說明](CHECKSUM-SCOPE.md)。
 
 ## 材色範圍
 同 `ntue-admin-library-complex` 原項目，same-item、count_delta=0。**6092原三角面、STL與build_model.py字節不變**，不切面或造金字；原公開包無OBJ，不因原code會輸出而假稱保留。
@@ -21,13 +27,13 @@
 原照／PDF私存，不公開或貼圖；未確認CC／再散布授權，不保證商用。HEX是名義灰族，不是校準色票。來源GO是有界放行，先期review-only文字非免除builder QA。
 
 ## 格式與列印
-[原STL](model.stl) · [逐面材色3MF](appearance.3mf) · [Blender](scene.blend)
+[原STL](model.stl) · [逐面材色3MF](appearance.3mf) · [Blender](scene.blend) · [現行檔案校驗](SHA256SUMS)
 原142×150mm展示底座，照片近似非精測比例。STL無色；3MF／Blender真逐面材。兩材標籤不是驗證兩色／四色耗材切片；**未實際列印**，無切片路徑。
 
 ## 重建與 QA
 原 `build_model.py` → `colorize_model.py` → `export_appearance.py` → `validate_color.py`；Blender `render_color.py`／`verify_color_scene.py`。
-完整隔離原build＋color重建、原bytes／三角multiset、閉合正體積、3MF面材、scene重開、十圖1200×900與圖文hash核對；程序不代替人工來源審核。
-原README／previews／render／validation保留歷程，不冒充本次QA；沒有刪檔。
+完整隔離原build＋color重建、原bytes／三角multiset、閉合正體積、3MF面材、scene重開、十圖1200×900及圖文hash核對；現行展示改採全解析 WebP 像素與檔案校驗；程序不代替人工來源審核。
+原單色 previews、工程及驗證資料仍保留；改版前的展示 PNG 和舊 README 見歷史固定連結，不冒充現行 QA。
 
 ## English scope
 Partial color only:4 existing outward vertical roofedge fasciafaces (2+2) nominalgray. All6088 otherfacesneutral. Two namedadministration/librarybuildings remain ONE originalconnectedgroup andslug. Original6092 triangles unchanged;no originalOBJ. Photo captureunknown;2023formdate notcapturedate. Exteriorphotosonly,no interior/securityreconstruction. Not testprinted or validatedfilament slicing.
