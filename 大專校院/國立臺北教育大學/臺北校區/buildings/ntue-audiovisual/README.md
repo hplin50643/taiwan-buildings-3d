@@ -2,16 +2,22 @@
 
 > **現行版本：角柱 +X 外側補 5 面，合計 15 暖磚／1,201 中性，共 1,216 面，原幾何不變。** 下方「材色範圍」及英文段落保留較早 10 面基準紀錄；請以 [角柱右側有限補色](#2026-11-18-角柱右側有限補色)及[發布版校驗](RELEASE-CHECKSUMS.md)為現況。
 
-**局部補色未完成：僅右端原完整牆8面＋獨立前柱2面暖磚紅；主牆入口與窗背未完成。不是全棟完成補色。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。同項 `ntue-audiovisual`／`count_delta=0`，臺北校區。原單館範圍不變，並非校園全體。20261103處理日期非拍攝日期。
+**現行局部補色：右端完整牆 8 面、獨立前柱正面 2 面、右側短面 5 面為暖磚紅；其餘 1,201 面中性。主牆、入口與窗背未完成，並非全棟補色。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。同項 `ntue-audiovisual`／`count_delta=0`，臺北校區。原單館範圍不變，並非校園全體。20261103處理日期非拍攝日期。
 
+|  |  |  |
+| :---: | :---: | :---: |
+| [![前斜視](appearance/display/preview-640.webp)](appearance/preview.webp) | [![後斜視](appearance/display/rear-640.webp)](appearance/rear.webp) | [![正面](appearance/display/front-640.webp)](appearance/front.webp) |
 | 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![獨立磚柱與原開口](entry-detail.png) | ![右端完整磚域](facade-detail.png) |
-| ![中性屋緣與原牆](roof-detail.png) | | |
+| [![背面](appearance/display/back-640.webp)](appearance/back.webp) | [![西側](appearance/display/west-640.webp)](appearance/west.webp) | [![東側](appearance/display/east-640.webp)](appearance/east.webp) |
+| 背面 | 西側 | 東側 |
+| [![頂視](appearance/display/top-640.webp)](appearance/top.webp) | [![獨立磚柱與原開口](appearance/display/entry-detail-640.webp)](appearance/entry-detail.webp) | [![右端完整磚域](appearance/display/facade-detail-640.webp)](appearance/facade-detail.webp) |
+| 頂視 | 獨立磚柱與原開口 | 右端完整磚域 |
+| [![中性屋緣與原牆](appearance/display/roof-detail-640.webp)](appearance/roof-detail.webp) |  |  |
+| 中性屋緣與原牆 |  |  |
 
-## 材色範圍
+點圖可查看無失真的全尺寸 WebP。[現行圖檔與校驗說明](CHECKSUM-SCOPE.md)。
+
+## 早期 10 面版的材色範圍
 
 右端原x68整外壁，y−41.5..−6.5、z2.8..84.8內全部原殘留面共8；右角獨立柱前y−44.6、x63.4..66.6、z3..33共2。逐三角全頂點有限plane/bounds判定，不按原ID盲套、不按面心切色。原開口扣除與Boolean邊界片全部保留，共10暖磚紅／1206中性；全共面連通域一致。
 
@@ -25,11 +31,13 @@
 
 ## 檔案與 QA
 
+[彩色 3MF](appearance.3mf) · [可編輯彩色 Blender](scene.blend) · [STL](model.stl) · [現行檔案校驗](SHA256SUMS)。
+
 `appearance.3mf`兩展示材，`scene.blend`真原面材，`color-mesh.npz`原三角。原STL/build保字節。**Immutable原包無OBJ；原程式會匯出OBJ，但隔離生成檔只private，不冒稱原件有OBJ。** 原README.md逐字保留`ORIGINAL-MONOCHROME-README.md`（原無README.zh-TW.md）；舊previews/QA留原單色歷程非新色QA。
 
 依原requirements在隔離副本執行原build及colorize/export/validate；Blender render/verify。精確shapely2.1.2可由獨立target載入，不改共享環境。原build+color隔離重建目錄保留不刪；3MF/STL三角一致、封閉正體積、scene重開、10張1200×900見QA。**未實際列印**；兩材展示不是已驗四色切片工程，厚化細格與入口懸挑仍需支撐/薄件另核。
 
-## English limitations
+## English limitations (earlier 10-face baseline)
 
 Very limited partial: only complete original right-end wall x68 within y[-41.5,-6.5],z[2.8,84.8],8triangles, plus independent pier front y-44.6 within x[63.4,66.6],z[3,33],2triangles. All vertices tested within finite original domains, no centroid split or arbitrary tessellation material boundaries.10muted-brick/1206neutral. Main facade, pale entrance structure, returns, mixed glazing/mullions/blinds, roofs, other wall surfaces and steps remain neutral. Original1216triangles/STL/build bytes unchanged, same single-building approximation/count_delta0. No immutable OBJ; original builder exports a private isolated OBJ only. Official PDF physical30/31 exterior photos viewed;2023form date is not photographic date. No2026current or geometry-accuracy endorsement; private references not textures/no inferred commercial rights. No actual print or validated multicolor slicing.
 
@@ -55,8 +63,8 @@ blender -b -t 2 -P render_pier_views.py -- rebuilt
 python finalize_return_previews.py rebuilt
 ```
 
-重建只需要Blender4.3.2內建numpy，PNG metadata清除另需Python3＋Pillow，不改像素；渲染讀原場景保留原光照。原 build_model.py 為歷史幾何來源，修訂重現不需重新布林建模。基準ZIP不含私人照片/PDF。這是本機修訂包，發布狀態另核。
+重建只需要Blender4.3.2內建numpy，PNG metadata清除另需Python3＋Pillow，不改像素；渲染讀原場景保留原光照。原 build_model.py 為歷史幾何來源，修訂重現不需重新布林建模。基準ZIP不含私人照片/PDF。上述指令用於重現歷史發布基準；現行 WebP 查核請見 [發布版校驗](RELEASE-CHECKSUMS.md)。
 
 ### 現行發布校驗
 
-`SHA256SUMS`、`FREEZE-MANIFEST.json` 和 `RETURN-MANIFEST.json` 已按本次公開檔重列；前文提到的舊校驗檔原文仍在原件基準 ZIP。現行材質統計與檔案層級見[發布版校驗](RELEASE-CHECKSUMS.md)。本次只同步發布文件及校驗，原 QA 凍結後的模型與十張預覽位元不變。
+現行 `SHA256SUMS` 查核目前的模型與 WebP。舊校驗檔、凍結清冊及原展示 PNG 以固定版本保留。現行材質統計及重繪方式見[發布版校驗](RELEASE-CHECKSUMS.md)。十張全尺寸 WebP 與目前彩色版重繪的 RGBA 像素相同；模型檔未改。
