@@ -4,12 +4,18 @@
 
 **原幾何不變：150 × 86 × 48 mm、3142 三角面，原 STL 與建模程式位元組保留；count_delta = 0。** 本次只為既有近似模型補材質，不是重新測繪或增加建築套數。官方舊風情照片未標拍攝日，來源頁更新日不等照片日期；不主張 2026 即時現況或原始漆色復原。
 
-| 整體 | 內院反向 | 正向 |
-|---|---|---|
-| ![整體](preview.png) | ![內院](rear.png) | ![正向](front.png) |
-| ![後部](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![屋頂](top.png) | ![入口](entry-detail.png) | ![廊帶](corridor-detail.png) |
-| ![屋面](roof-detail.png) |  |  |
+|  |  |  |
+| :---: | :---: | :---: |
+| [![整體](appearance/display/preview-640.webp)](appearance/preview.webp) | [![內院](appearance/display/rear-640.webp)](appearance/rear.webp) | [![正向](appearance/display/front-640.webp)](appearance/front.webp) |
+| 整體 | 內院 | 正向 |
+| [![後部](appearance/display/back-640.webp)](appearance/back.webp) | [![西側](appearance/display/west-640.webp)](appearance/west.webp) | [![東側](appearance/display/east-640.webp)](appearance/east.webp) |
+| 後部 | 西側 | 東側 |
+| [![屋頂](appearance/display/top-640.webp)](appearance/top.webp) | [![入口](appearance/display/entry-detail-640.webp)](appearance/entry-detail.webp) | [![廊帶](appearance/display/corridor-detail-640.webp)](appearance/corridor-detail.webp) |
+| 屋頂 | 入口 | 廊帶 |
+| [![屋面](appearance/display/roof-detail-640.webp)](appearance/roof-detail.webp) |  |  |
+| 屋面 |  |  |
+
+點圖可查看無失真的全尺寸 WebP。[現行圖檔與校驗說明](CHECKSUM-SCOPE.md)。
 
 ## 材質範圍與限制
 
@@ -27,7 +33,9 @@
 
 ## 可重現與 QA
 
-依原 requirements 安裝後：`python build_model.py`、`python colorize_model.py`、`python export_appearance.py`；`blender -b -P render_color.py` 產生十張新圖與場景；`python validate_color.py`、`blender -b -P verify_color_scene.py` 查原 STL、逐三角座標、3MF 材質、隔離重建及場景重開。隔離資料保留，不自動刪除。
+[現行 SHA-256](SHA256SUMS) · [校驗範圍與歷史版本](CHECKSUM-SCOPE.md)。執行 `python verify_display.py`，加 `--rebuild` 可在暫存重繪，不覆寫正式模型。
+
+依原 requirements 安裝後：`python build_model.py`、`python colorize_model.py`、`python export_appearance.py`；`blender -b -P render_color.py` 在隔離副本產生十張暫存圖與場景；現行展示以無失真 WebP 及 RGBA 校驗；`python validate_color.py`、`blender -b -P verify_color_scene.py` 查原 STL、逐三角座標、3MF 材質、隔離重建及場景重開。隔離資料保留，不自動刪除。
 
 本次證據為 COLOR-ASSIGNMENT-QA、COLOR-FORMAT-GEOMETRY-QA、SCENE-QA、FRAMING-QA、SOURCE-VISUAL-QA 及 DELIVERY-QA。舊 `previews/`、`validation.json`、薄壁／截面結果皆留存作原單色歷程，不能當本次材色或四色實印證明；舊 render_preview.py 會產生單色，請勿誤覆彩色場景。
 
