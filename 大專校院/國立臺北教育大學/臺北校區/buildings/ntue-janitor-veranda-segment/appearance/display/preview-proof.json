@@ -1,0 +1,224 @@
+{
+  "archive_commit": "7be56c8462221d0192cd1b55faf74df5113c03ea",
+  "renderer": "Blender 4.3.2 Cycles 48-sample native render_color.py",
+  "models": {
+    "render_color.py": "77ebea885a0536be78ce1212a710c4fef154966f2970a65d85a415380c71bd58",
+    "color-mesh.npz": "3d2055d479f25aa0c4b09a11061a47a645e2edb4019e49765c92b7725c92d130",
+    "palette.json": "93a6eec7d12080f3b61b4f6c42769f9e8372d8f08b7e5218f43737ce25054ea4",
+    "appearance.3mf": "d807fdbaeaf7d98a59afe48b340a97f51266e50feb4328d9d05cddc6b8021dd7",
+    "scene.blend": "e2d698c96d14ecf8e17b6bc7e2cfd00ac41e3906bc73f603c9ffa5551c0f0eee",
+    "model.stl": "5911c359bf430b39188165357ecb05ff66d2a2b016b552a73edbbc1ba6ad0410"
+  },
+  "views": {
+    "preview": {
+      "size": [
+        1200,
+        900
+      ],
+      "source_path": "preview.png",
+      "source_sha256": "7510cf8af0cf90001f026280e1f6c157692e646e40f6b6bb8e2d921ed9efabe4",
+      "historical_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/7be56c8462221d0192cd1b55faf74df5113c03ea/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-janitor-veranda-segment/preview.png",
+      "rgba_sha256": "6266b51463180da37bd9a041cfc82a6a02931edafc2c68941ea9fb3d6f98a302",
+      "webp": "appearance/preview.webp",
+      "webp_sha256": "0a878a652d35bfb36e44fca7df7d161fb64e66a6c4705c1c6c1bd6350e699183",
+      "thumbnail": "appearance/display/preview-640.webp",
+      "thumbnail_sha256": "32620e7897cfcd00af25c97b8fe53bff66c0913933e0b14a9e8d370234647363",
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "source_bytes": 913951,
+      "full_bytes": 356728,
+      "thumbnail_bytes": 8812
+    },
+    "rear": {
+      "size": [
+        1200,
+        900
+      ],
+      "source_path": "rear.png",
+      "source_sha256": "f37ec2aebb4bab8cdde1b2161f9ea72d9a5ed756c55e9601acafd13f33d45789",
+      "historical_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/7be56c8462221d0192cd1b55faf74df5113c03ea/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-janitor-veranda-segment/rear.png",
+      "rgba_sha256": "75977723392e77edb927a7c862844697cd8686fe3e28f10dd43396ba29c20606",
+      "webp": "appearance/rear.webp",
+      "webp_sha256": "ef9f021f90fcae6260968092d17c3aba0f65c5746378f06384988381b3fc7f3a",
+      "thumbnail": "appearance/display/rear-640.webp",
+      "thumbnail_sha256": "a4a296c3408cfd91bbd62c6f6f4c59b13287a4b9d5f89c7515201b95413b1171",
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "source_bytes": 814519,
+      "full_bytes": 246450,
+      "thumbnail_bytes": 5736
+    },
+    "front": {
+      "size": [
+        1200,
+        900
+      ],
+      "source_path": "front.png",
+      "source_sha256": "a19817d1b384a40fa51400a8a92d80b775d6b2b680e8dddcf63ca3dbef9ebbad",
+      "historical_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/7be56c8462221d0192cd1b55faf74df5113c03ea/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-janitor-veranda-segment/front.png",
+      "rgba_sha256": "29d5b09f3005390494b921b39d6a5578bcdda056cef30daa6caf7223657a260e",
+      "webp": "appearance/front.webp",
+      "webp_sha256": "5ecbfc4328606a16cbcd30e780fa1df40b4eaebc83f471c5729a909671d84609",
+      "thumbnail": "appearance/display/front-640.webp",
+      "thumbnail_sha256": "e04ddc402139bed0d5d482592426bbe45b6f123922baa8f88885ba3a82743977",
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "source_bytes": 951631,
+      "full_bytes": 385968,
+      "thumbnail_bytes": 6754
+    },
+    "back": {
+      "size": [
+        1200,
+        900
+      ],
+      "source_path": "back.png",
+      "source_sha256": "873bb714dc458151eec575d4b6abddafd0d6ff01c5ca159455b23f9ef077ffe8",
+      "historical_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/7be56c8462221d0192cd1b55faf74df5113c03ea/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-janitor-veranda-segment/back.png",
+      "rgba_sha256": "d811eb235b616855504d978e8d447171f06eddaef0f8841ceb3cab8382a07c26",
+      "webp": "appearance/back.webp",
+      "webp_sha256": "845d1d1eedb3c97e9324c80b9ca3f0dd0cbf0c98131fad6a6f69494abfd91b02",
+      "thumbnail": "appearance/display/back-640.webp",
+      "thumbnail_sha256": "26918d894756f6752898213923efd0cd39578fb995d7e6fe09b7b599a14e45f8",
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "source_bytes": 905300,
+      "full_bytes": 314894,
+      "thumbnail_bytes": 2990
+    },
+    "west": {
+      "size": [
+        1200,
+        900
+      ],
+      "source_path": "west.png",
+      "source_sha256": "139891ead7a29a401671f81667d7bdadbf4b58f4139bfecae5290fb2720fc223",
+      "historical_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/7be56c8462221d0192cd1b55faf74df5113c03ea/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-janitor-veranda-segment/west.png",
+      "rgba_sha256": "50cee48600b16d9a55b5fc33ed914a86bff4b0b15f10dd75f394e0d97e22fa49",
+      "webp": "appearance/west.webp",
+      "webp_sha256": "9a149e41f1a6eb6c530b9b4b6145c2722f498d3a3ac6af6a1d9044ecd9111b24",
+      "thumbnail": "appearance/display/west-640.webp",
+      "thumbnail_sha256": "3a4040d78dfa2d595c9996578ea0f689071d05fa3943ed3f150e2c3eef491fca",
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "source_bytes": 745684,
+      "full_bytes": 203160,
+      "thumbnail_bytes": 4002
+    },
+    "east": {
+      "size": [
+        1200,
+        900
+      ],
+      "source_path": "east.png",
+      "source_sha256": "70236aa0f3099b5fe906d4e90e45106ced0c0b0d2a2d4ab1bd2ae8c00971ab56",
+      "historical_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/7be56c8462221d0192cd1b55faf74df5113c03ea/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-janitor-veranda-segment/east.png",
+      "rgba_sha256": "14e41c9a702ceee512af61010983eaafc9076cd682c6c93349269212ccf7d752",
+      "webp": "appearance/east.webp",
+      "webp_sha256": "2903ed03fd6cedef9d4fa0388029ec41a7b9a3250cdee7166ef13801dba74afe",
+      "thumbnail": "appearance/display/east-640.webp",
+      "thumbnail_sha256": "bf10c55c131c9ba4667dccad17c79bd3e9c3c140f01bb924b1a12d9bc686fc4c",
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "source_bytes": 735822,
+      "full_bytes": 193504,
+      "thumbnail_bytes": 3770
+    },
+    "top": {
+      "size": [
+        1200,
+        900
+      ],
+      "source_path": "top.png",
+      "source_sha256": "716f8eb64b404dfbc6f52fa8a206ffe4dd0778ddec73bd8c021cb7b71164860d",
+      "historical_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/7be56c8462221d0192cd1b55faf74df5113c03ea/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-janitor-veranda-segment/top.png",
+      "rgba_sha256": "a1c30e7d6501b193bcdede0daa5af67f2498ed6183a47c7e32a37529c2583e83",
+      "webp": "appearance/top.webp",
+      "webp_sha256": "4900d86617d1b872a59bf3bb4853f3346772f9500f493dd36dd010e8c913cbaa",
+      "thumbnail": "appearance/display/top-640.webp",
+      "thumbnail_sha256": "9f09dc63af7ab8df69fac8ece320338582076528eed1ee9e0a32d79e77ac8cf7",
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "source_bytes": 1090486,
+      "full_bytes": 431044,
+      "thumbnail_bytes": 3408
+    },
+    "entry-detail": {
+      "size": [
+        1200,
+        900
+      ],
+      "source_path": "entry-detail.png",
+      "source_sha256": "c3b22039224bf9f02641415828bf6ae74b6f6c8723f9541bc9023d2cacff5dcd",
+      "historical_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/7be56c8462221d0192cd1b55faf74df5113c03ea/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-janitor-veranda-segment/entry-detail.png",
+      "rgba_sha256": "59500fe9192bc5aebffadff28ec39880677348a8c3f1bc1c2aac62d633c1209c",
+      "webp": "appearance/entry-detail.webp",
+      "webp_sha256": "c67d4b2d8b55b40d92e965463184b75c0cefa78a6e48a8faf506daf6d2e82a95",
+      "thumbnail": "appearance/display/entry-detail-640.webp",
+      "thumbnail_sha256": "394c690ffdd2312c5c62dae37b263c2168c7972099b39e15c720f3b82e855a53",
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "source_bytes": 1487820,
+      "full_bytes": 827588,
+      "thumbnail_bytes": 20092
+    },
+    "facade-detail": {
+      "size": [
+        1200,
+        900
+      ],
+      "source_path": "facade-detail.png",
+      "source_sha256": "1ab449657c89acc6c064246f6008b4025ac33bbf575f8053d905873987f9385f",
+      "historical_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/7be56c8462221d0192cd1b55faf74df5113c03ea/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-janitor-veranda-segment/facade-detail.png",
+      "rgba_sha256": "b97dc54991fc917bf9c31d01bf8061ec0590813cc2e6423b84093d945bbc4707",
+      "webp": "appearance/facade-detail.webp",
+      "webp_sha256": "0827960956ea4ed1039ae8608b28b5577650f48941deecc0678965e89d4bb538",
+      "thumbnail": "appearance/display/facade-detail-640.webp",
+      "thumbnail_sha256": "a2537d1540b994500ba5b17b0e67c37f4da65f5a8ab2dc7a898d8f3a519dbe82",
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "source_bytes": 1655948,
+      "full_bytes": 899932,
+      "thumbnail_bytes": 21394
+    },
+    "roof-detail": {
+      "size": [
+        1200,
+        900
+      ],
+      "source_path": "roof-detail.png",
+      "source_sha256": "7473b7740c27b745a0fda63c4e8530ba47a88cbff424434c9d80de973428a605",
+      "historical_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/7be56c8462221d0192cd1b55faf74df5113c03ea/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-janitor-veranda-segment/roof-detail.png",
+      "rgba_sha256": "c08c344b8aafaae7f067a864e1079a3b71fc8af9ac0328e618b17833e4442aab",
+      "webp": "appearance/roof-detail.webp",
+      "webp_sha256": "4c3993504403257fef6e10fb5210f3ae40f0b9bcdd279d496a5f84ad6eeebde0",
+      "thumbnail": "appearance/display/roof-detail-640.webp",
+      "thumbnail_sha256": "45e2e7b062b5d7c721377c3519c2d5ed0f5560f22c2b19783ae33e9be02c28a0",
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "source_bytes": 1256169,
+      "full_bytes": 590724,
+      "thumbnail_bytes": 10144
+    }
+  }
+}

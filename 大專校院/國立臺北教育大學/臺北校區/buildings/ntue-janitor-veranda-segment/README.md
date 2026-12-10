@@ -6,7 +6,22 @@
 
 上短直身[590,592]、Y斜撐新側面、灰腳及其頂底、柱背/另一側和其他柱側全不取。前梁2012暗紅與2024剝落白不同，不合併成統一材料；紅磚跨灰基座大牆、屋瓦苔蘚、玻璃背板、基地/未見後截仍中性。2012和2024不是單一年代，不稱2026現況或修復完工。
 
-52原件逐Git blob核；原薄件/工程限制與單色aliases保留，不認證多料切片或實體列印。照片私人保存不貼圖不公開。SOURCE pending固定階段快照，最終獨審另檔。下方原68面/所有側面未知屬舊範圍，本輪只上述2面例外。
+52原件逐Git blob核；原薄件/工程限制與單色aliases保留，不認證多料切片或實體列印。照片私人保存不貼圖不公開。SOURCE pending固定階段快照，最終獨審另檔。下方原版的 68 面與全側面未知描述屬歷史範圍，本輪只上述2面例外。
+
+## 最新模型展示
+
+|  |  |  |
+| :---: | :---: | :---: |
+| [![前斜視](appearance/display/preview-640.webp)](appearance/preview.webp) | [![後斜視](appearance/display/rear-640.webp)](appearance/rear.webp) | [![正面](appearance/display/front-640.webp)](appearance/front.webp) |
+| 前斜視 | 後斜視 | 正面 |
+| [![背面](appearance/display/back-640.webp)](appearance/back.webp) | [![西側](appearance/display/west-640.webp)](appearance/west.webp) | [![東側](appearance/display/east-640.webp)](appearance/east.webp) |
+| 背面 | 西側 | 東側 |
+| [![頂視](appearance/display/top-640.webp)](appearance/top.webp) | [![廊柱與灰腳界](appearance/display/entry-detail-640.webp)](appearance/entry-detail.webp) | [![原 Y 撐正面](appearance/display/facade-detail-640.webp)](appearance/facade-detail.webp) |
+| 頂視 | 廊柱與灰腳界 | 原 Y 撐正面 |
+| [![中性屋瓦](appearance/display/roof-detail-640.webp)](appearance/roof-detail.webp) |  |  |
+| 中性屋瓦 |  |  |
+
+點圖可查看無失真的全尺寸 WebP。[現行圖檔與校驗說明](CHECKSUM-SCOPE.md)。
 
 ## 原版說明與限制
 
@@ -14,12 +29,6 @@
 
 **局部補色未完成：只有四柱及Y斜撐真正前面68原三角灰白；屋瓦磚牆與未知域未完成／非全色。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。同項 `ntue-janitor-veranda-segment`／`count_delta=0`，臺北校區。只可見山牆及選定三跨四柱廊段，不是全宿舍或完整柱數。2012／2024異期來源非單日完整現況、非2026修復後。
 
-| 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![廊柱與灰腳界](entry-detail.png) | ![原Y撐正面](facade-detail.png) |
-| ![中性屋瓦](roof-detail.png) | | |
 
 ## 材色範圍
 
@@ -35,9 +44,11 @@ z10.5是原粗灰腳遮住細柱的物理頂界，內側z42是原前梁遮住柱
 
 ## 檔案與 QA
 
+[彩色 3MF](appearance.3mf) · [可編輯 Blender](scene.blend) · [STL](model.stl) · [現行檔案校驗](SHA256SUMS)。
+
 原STL/build及912三角不改，appearance.3mf兩展示材、scene.blend真面材、color-mesh.npz同原三角。Immutable原包無OBJ；原build生成OBJ只private隔離重建保留，不冒原件存在。原README.md留ORIGINAL-MONOCHROME-README.md；原無README.zh-TW.md。舊previews/QA是單色歷程，非本次色QA。
 
-按精確原requirements隔離build+color，3MF/完整三角/封閉正體積/scene重開、10張1200×900綁定核。shapely2.1.2私有target不改共享；重建保留不刪。未實際列印，兩展示材不是已驗四色切片；原細件與支撐仍另核。
+按精確原requirements隔離build+color，3MF/完整三角/封閉正體積/scene重開、10 張 1200×900 預覽已重繪，比對 RGBA 後以無失真 WebP 保存；歷史 PNG 雜湊留在固定提交。shapely2.1.2私有target不改共享；重建保留不刪。未實際列印，兩展示材不是已驗四色切片；原細件與支撐仍另核。
 
 ## English limitations
 
