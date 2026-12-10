@@ -1,15 +1,9 @@
-# 校驗版本說明：當前交付補充
+# 校驗版本說明：現行 WebP 與歷史交付
 
-本檔為 append-only 發布補充；原模型、幾何、材色、原凍結資料及兩校驗表均未修改。
+- [現行 SHA-256](CONTINUATION-SHA256SUMS) 校驗本次公開交付；[影像來源與像素校驗](display/preview-proof.json) 記錄各格式的雜湊及原始 PNG／無損 WebP 相同的解碼 RGBA。
+- 執行 python verify_display.py 可校驗現行影像；加 --rebuild 會用現行同柱延色模型，在暫存目錄重繪同一組圖，只比對尺寸與像素。STL、3MF、Blender 場景、幾何與材質未更動。
+- [更換 WebP 前的固定快照](https://github.com/hplin50643/taiwan-buildings-3d/tree/f69ca66a05359eacbc364b5da35153577f9a384d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E8%97%9D%E8%A1%93%E5%A4%A7%E5%AD%B8/%E6%9D%BF%E6%A9%8B%E6%A0%A1%E5%8D%80/buildings/ntua-library-entrance-section) 留存本版原十張 PNG、當時的 [完整校驗表](https://github.com/hplin50643/taiwan-buildings-3d/blob/f69ca66a05359eacbc364b5da35153577f9a384d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E8%97%9D%E8%A1%93%E5%A4%A7%E5%AD%B8/%E6%9D%BF%E6%A9%8B%E6%A0%A1%E5%8D%80/buildings/ntua-library-entrance-section/CONTINUATION-SHA256SUMS) 及 [舊的繁中說明](https://github.com/hplin50643/taiwan-buildings-3d/blob/f69ca66a05359eacbc364b5da35153577f9a384d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E8%97%9D%E8%A1%93%E5%A4%A7%E5%AD%B8/%E6%9D%BF%E6%A9%8B%E6%A0%A1%E5%8D%80/buildings/ntua-library-entrance-section/README.zh-TW.md)。舊說明是哪一版，以對應的固定提交為準，不把當時的相對圖片連結當作早期彩色圖。
+- [兩柱僅前半面銀灰之舊交付](https://github.com/hplin50643/taiwan-buildings-3d/tree/60fc87ef6e22f9593646ae6c1986b8ed8fcb14ea/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E8%97%9D%E8%A1%93%E5%A4%A7%E5%AD%B8/%E6%9D%BF%E6%A9%8B%E6%A0%A1%E5%8D%80/buildings/ntua-library-entrance-section) 與 [早期獨立彩色 QA 的原始快照](https://github.com/hplin50643/taiwan-buildings-3d/tree/3e7fedbfb01ced7061c7ceaf134a669ce99ca9a7/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E8%97%9D%E8%A1%93%E5%A4%A7%E5%AD%B8/%E6%9D%BF%E6%A9%8B%E6%A0%A1%E5%8D%80/buildings/ntua-library-entrance-section) 可查舊檔原件；舊 SHA256SUMS、SHA256SUMS.txt、早期發布清單及各期 QA 保持原樣，只用於其對應版本。原單色 QA PNG 保留。
+- 目前只維持兩根入口柱已記錄的局部銀灰，並未把全館背面或球體補色，未試印。
 
-- `SHA256SUMS.txt` 屬原版歷史表。下列精確舊項對當前色版 NOT_RECERTIFIED，不能視為新檔校驗通過；其餘項仍照表核對。
-- 無副檔名 `SHA256SUMS` 核對所列當前檔案，不含自身與 FREEZE，也未回填本次兩份追加補充。
-- `PUBLICATION-SUPPLEMENT-MANIFEST.json` 綁定全部原凍結公開 payload 與本說明的大小、SHA256、Git blob SHA；不自循環包含自身，其位元組由發布 commit 與外層交付 manifest 綁定。
-- 本補充不提高來源材色、幾何、數位 QA 或實體列印可信度；原限制仍見 README。
-
-## 精確歷史項
-
-- `README.md`：舊 SHA256 `99ed8bd649029e37d31faf93b82815228ff84f6af5886a5ef63481461e18378b`；當前 SHA256 `3daf720c14220840be9681be2291567957e70f2108ce495ab9ffbaca621ca72b`。原項 NOT_RECERTIFIED，當前值由新表與交付 manifest 核對。
-- `scene.blend`：舊 SHA256 `41e55b02112023e334cfd65d73df30399bc8b56a9b1042476c3d492c9ecf758f`；當前 SHA256 `2a0a1cb6aa4e263f739ef9e824ea13212b6479b416b5aa60407508b38f81ddb3`。原項 NOT_RECERTIFIED，當前值由新表與交付 manifest 核對。
-
-[返回模型說明](README.md) · [當前校驗表](SHA256SUMS) · [發布補充清單](PUBLICATION-SUPPLEMENT-MANIFEST.json)
+[返回模型說明](README.md)
