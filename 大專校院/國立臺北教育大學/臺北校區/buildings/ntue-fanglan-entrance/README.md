@@ -2,12 +2,18 @@
 
 **混補漆牆、窗框及未知域未完成分色。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。原入口加五個可見窗 bay 的片段，不是芳蘭全棟；只14面局部補色。
 
-| 總覽 | 背側 | 正面 |
-|---|---|---|
-|![總覽](preview.png)|![背側](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂面](top.png)|![七百葉前緣](entry-detail.png)|![原五窗bay](facade-detail.png)|
-|![原屋頂與截面](roof-detail.png)|||
+|  |  |  |
+| :---: | :---: | :---: |
+| [![前斜視](appearance/display/preview-640.webp)](appearance/preview.webp) | [![後斜視](appearance/display/rear-640.webp)](appearance/rear.webp) | [![正面](appearance/display/front-640.webp)](appearance/front.webp) |
+| 前斜視 | 後斜視 | 正面 |
+| [![背面](appearance/display/back-640.webp)](appearance/back.webp) | [![西側](appearance/display/west-640.webp)](appearance/west.webp) | [![東側](appearance/display/east-640.webp)](appearance/east.webp) |
+| 背面 | 西側 | 東側 |
+| [![頂視](appearance/display/top-640.webp)](appearance/top.webp) | [![七百葉前緣](appearance/display/entry-detail-640.webp)](appearance/entry-detail.webp) | [![原五窗 bay](appearance/display/facade-detail-640.webp)](appearance/facade-detail.webp) |
+| 頂視 | 七百葉前緣 | 原五窗 bay |
+| [![原屋頂與截面](appearance/display/roof-detail-640.webp)](appearance/roof-detail.webp) |  |  |
+| 原屋頂與截面 |  |  |
+
+點圖可查看無失真的全尺寸 WebP。[現行圖檔與校驗說明](CHECKSUM-SCOPE.md)。
 
 ## 材色範圍
 同 `ntue-fanglan-entrance` 原項目，same-item、count_delta=0。**7676原三角面、STL與build_model.py字節不變**。不切面、不新增金字或遮蔽餘棟。原公開包沒有OBJ，不因code可輸出而假稱保留。
@@ -22,13 +28,13 @@
 原照／PDF私人保存，不公開、不貼圖；未確認CC或再散布授權，不保證商用。HEX僅名義淺暖灰族，不是校準色票。正式GO覆蓋先期review-only文字，但不免除builder QA。
 
 ## 格式與列印
-[原STL](model.stl) · [逐面材色3MF](appearance.3mf) · [Blender](scene.blend)
+[原STL](model.stl) · [逐面材色3MF](appearance.3mf) · [Blender](scene.blend) · [現行檔案校驗](SHA256SUMS)
 原150×69mm展示底座，照片近似非實測比例。STL無色；3MF／Blender有真逐面材。兩材標籤不是驗證兩色／四色耗材切片，**未實際列印**，無切片路徑。
 
 ## 重建與 QA
 原 `build_model.py` → `colorize_model.py` → `export_appearance.py` → `validate_color.py`；Blender `render_color.py`／`verify_color_scene.py`。
-完整隔離原build＋color重建、原bytes／全三角multiset、閉合正體積、3MF面材、scene重開、十圖1200×900及圖文hash核對。程序不代替人工來源核對。
-原README／previews／validation／render保留歷程，不冒充新QA；沒有刪檔。
+完整隔離原build＋color重建、原bytes／全三角multiset、閉合正體積、3MF面材、scene重開、十圖1200×900及圖文hash核對；現行展示改採全解析 WebP 像素與檔案校驗。程序不代替人工來源核對。
+原單色 previews、工程及驗證資料仍保留；改版前的展示 PNG 和舊 README 見歷史固定連結，不冒充現行 QA。
 
 ## English scope
 Partial entrance fragment and five visible window bays,not the entire Fanglan building.14 original seven louver leading faces lightwarmgray;7662 otherfacesneutral. Original7676 triangles unchanged;no originalOBJ. Dark interlayer shadows are not darkpaint on leadingfaces. Captureunknown;report/formyear notcamera date. Not testprinted or validatedfilament slicing;original approximategeometry not newlycertified.
