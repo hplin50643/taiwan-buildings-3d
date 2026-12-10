@@ -1,0 +1,224 @@
+{
+  "archive_commit": "38dadb164b14b7f07ace61be1b984e874949ba9b",
+  "renderer": "Blender 4.3.2 Cycles 48-sample native render_color.py",
+  "models": {
+    "render_color.py": "2a43fb798665a635eba32d3ca2a6e70f34486ea3a4761b421223bac96d9919c1",
+    "color-mesh.npz": "38d69b0317f6cc3d75c64713de94e81202c12b4ae6e1278a5dfb8c2f06b9fe76",
+    "palette.json": "d7b531947a6727afdaa990d5e0cdd723ec0388a58e78cecdcc99d37116167759",
+    "appearance.3mf": "72a0d1866ecaaf279c20486b5c2c7bc05873cdf7bcdb99f15c312b61672a280d",
+    "scene.blend": "0443a9358e3cb930f7ae97d1dedc63c66d142534f2b73e0bc052b4e06ecdcb71",
+    "model.stl": "6636efb429ac4f222e1837bbe6b01f5407d5e868f9c94571ca60082d4a39295f"
+  },
+  "views": {
+    "preview": {
+      "size": [
+        1200,
+        900
+      ],
+      "source_path": "preview.png",
+      "source_sha256": "e431fe8c1e9ae2cbf6f0f931d1a205de326d277e738211b0f1ac1c0d6df2a3a2",
+      "historical_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/38dadb164b14b7f07ace61be1b984e874949ba9b/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-fanglan-entrance/preview.png",
+      "rgba_sha256": "e7cb22f377075ea02b04a9be5d5dd236f9d9ed89c3eb279435d4ca24f09fa52c",
+      "webp": "appearance/preview.webp",
+      "webp_sha256": "38e25883b82a1fcfd092a060dcb3268510fc4580ab54a2d084660920afe914b9",
+      "thumbnail": "appearance/display/preview-640.webp",
+      "thumbnail_sha256": "ab6a2cd580b8477316c04339b0b0bd974adbd94fe1285172af8639f3b2df0b7f",
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "source_bytes": 743041,
+      "full_bytes": 205362,
+      "thumbnail_bytes": 6634
+    },
+    "rear": {
+      "size": [
+        1200,
+        900
+      ],
+      "source_path": "rear.png",
+      "source_sha256": "ceaf38ef8ce40c9a95f90f4fd9e330955b8896918d19f36555d54b0deaf31177",
+      "historical_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/38dadb164b14b7f07ace61be1b984e874949ba9b/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-fanglan-entrance/rear.png",
+      "rgba_sha256": "676ee65844b0e7638229061c06595dc222064c3eea0e1c31d5964de9b9fdedba",
+      "webp": "appearance/rear.webp",
+      "webp_sha256": "27819af0f4a4981965fd63b56f6b7ffd7756da32dc2ebaa5e7568276a3b36d67",
+      "thumbnail": "appearance/display/rear-640.webp",
+      "thumbnail_sha256": "c815a7f46bceb8a0edf0e58f643efbac7e4d82e601c8664bf6d8d92c4f4f3683",
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "source_bytes": 717459,
+      "full_bytes": 164968,
+      "thumbnail_bytes": 3698
+    },
+    "front": {
+      "size": [
+        1200,
+        900
+      ],
+      "source_path": "front.png",
+      "source_sha256": "6e487b82e9893a64fa1a4c4c0f29bf5629de7569d4ecaa00e71d8c24bda90585",
+      "historical_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/38dadb164b14b7f07ace61be1b984e874949ba9b/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-fanglan-entrance/front.png",
+      "rgba_sha256": "38f10534e7dc12cb60f42ba4584d507d96f5e2b836f299c75b3d686aa93456e5",
+      "webp": "appearance/front.webp",
+      "webp_sha256": "16eaf10f39d05945b5213ddf919076fc822aa9e25059fde5045ac73809d66ce8",
+      "thumbnail": "appearance/display/front-640.webp",
+      "thumbnail_sha256": "4f6e2bb7a1f8b37df373081aff33cb6d8e4cb3f63dfb1b76aa9b5cdb54b33d26",
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "source_bytes": 842917,
+      "full_bytes": 275824,
+      "thumbnail_bytes": 6012
+    },
+    "back": {
+      "size": [
+        1200,
+        900
+      ],
+      "source_path": "back.png",
+      "source_sha256": "e446a85652e28f968b77a4f6b664095fe7634e8c9d1225edbd4351945ee7dde1",
+      "historical_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/38dadb164b14b7f07ace61be1b984e874949ba9b/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-fanglan-entrance/back.png",
+      "rgba_sha256": "ba99c05dea40fceaf27b3ad52c9070bb8ac1aaa43060a2d132df4550ac8271da",
+      "webp": "appearance/back.webp",
+      "webp_sha256": "8e8bf4182912771cd5a2a141d55eb717f1a980842daa8910d753a7fab05311b3",
+      "thumbnail": "appearance/display/back-640.webp",
+      "thumbnail_sha256": "247f03e69d688b1a34a3ef649e7ba03bc56805f21661219283de34c8a57ee3c2",
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "source_bytes": 801975,
+      "full_bytes": 216326,
+      "thumbnail_bytes": 2284
+    },
+    "west": {
+      "size": [
+        1200,
+        900
+      ],
+      "source_path": "west.png",
+      "source_sha256": "caafc4a044ee91fcaa023d6b43829584c9e41f2ebb0380a5cd2b38cd4b655e55",
+      "historical_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/38dadb164b14b7f07ace61be1b984e874949ba9b/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-fanglan-entrance/west.png",
+      "rgba_sha256": "eb8939b9a9ebb09d37ee8431222922b51dcb06d12d424a9305cb3404239d2db5",
+      "webp": "appearance/west.webp",
+      "webp_sha256": "5ce2241d538bb1fe048f5e62226ac1efbbc2e7e1990ca09a6c3a7edd42b9d9d8",
+      "thumbnail": "appearance/display/west-640.webp",
+      "thumbnail_sha256": "0330af16629ec7af31f025e175523e755ecf2bd56bd80a32a8990fe6579bfdd9",
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "source_bytes": 645823,
+      "full_bytes": 103700,
+      "thumbnail_bytes": 2240
+    },
+    "east": {
+      "size": [
+        1200,
+        900
+      ],
+      "source_path": "east.png",
+      "source_sha256": "b8820cd80a233d3f6e998a7f17b812013df86774cdd8f6942b12b4ccd38f5874",
+      "historical_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/38dadb164b14b7f07ace61be1b984e874949ba9b/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-fanglan-entrance/east.png",
+      "rgba_sha256": "c3099a4306dd9d7ebe431b02259590c2a763d74a072fb0637bd64e827914ee5b",
+      "webp": "appearance/east.webp",
+      "webp_sha256": "292bfd29faa45eebeca1f55d70961caeccfdd921dff1020f40479210f7215139",
+      "thumbnail": "appearance/display/east-640.webp",
+      "thumbnail_sha256": "f5346af5b9a389d794decd26e1b80799ed8b32a7b1423c5fc7bc9ce32450d437",
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "source_bytes": 644383,
+      "full_bytes": 112564,
+      "thumbnail_bytes": 1970
+    },
+    "top": {
+      "size": [
+        1200,
+        900
+      ],
+      "source_path": "top.png",
+      "source_sha256": "1cde5fceba8a3779aa7929a7935e9dec4a329b40e8da5743dbcb0c89aa52cf0e",
+      "historical_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/38dadb164b14b7f07ace61be1b984e874949ba9b/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-fanglan-entrance/top.png",
+      "rgba_sha256": "d03e47f84ed3dabfc6c68a0555214ae7e0b3069ba7edaf5aacbf220313398f0d",
+      "webp": "appearance/top.webp",
+      "webp_sha256": "c0a527eb4423404ea7ed631c35cae5b06937ea48b1e82e19c17763e87cefaddb",
+      "thumbnail": "appearance/display/top-640.webp",
+      "thumbnail_sha256": "97d90f1f5df5689c1bb227136460e54b66b2f384b184f6d21744c43f4b26e0e2",
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "source_bytes": 937707,
+      "full_bytes": 324714,
+      "thumbnail_bytes": 3208
+    },
+    "entry-detail": {
+      "size": [
+        1200,
+        900
+      ],
+      "source_path": "entry-detail.png",
+      "source_sha256": "c71dfe22cc741af41cf57d54aff4cb8ea164a80ecc1e7fd9c25e7ddd751da2a2",
+      "historical_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/38dadb164b14b7f07ace61be1b984e874949ba9b/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-fanglan-entrance/entry-detail.png",
+      "rgba_sha256": "f8acad980bb3c4b44836c1d766bec8ced122c72a0996ea8b5a8b23e7e9444aad",
+      "webp": "appearance/entry-detail.webp",
+      "webp_sha256": "487d9625c3796d955480f6b1cd80c474540c4b0f964c54cf941131ba5caad2bf",
+      "thumbnail": "appearance/display/entry-detail-640.webp",
+      "thumbnail_sha256": "75ca872e4b4acd57aadd8c0b3a37504eda94aadff64fd204582c75c00fcdb64c",
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "source_bytes": 1322894,
+      "full_bytes": 625284,
+      "thumbnail_bytes": 12934
+    },
+    "facade-detail": {
+      "size": [
+        1200,
+        900
+      ],
+      "source_path": "facade-detail.png",
+      "source_sha256": "c3734aa53b1ffb10c5c809d10edfe32377a03f43efa7e50d4fe6c4451d528416",
+      "historical_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/38dadb164b14b7f07ace61be1b984e874949ba9b/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-fanglan-entrance/facade-detail.png",
+      "rgba_sha256": "6d081cde55f6b48b9cd177220c4da61ffc7de8f63cec33ccd4e0c26b3d1519a9",
+      "webp": "appearance/facade-detail.webp",
+      "webp_sha256": "86d2586eb03577bc2146bd65e90219a1a1dcacf1a2cd9a8769f09a196ae9c779",
+      "thumbnail": "appearance/display/facade-detail-640.webp",
+      "thumbnail_sha256": "b346ffc565de0694052d928dcd2c26955ff444665e43cfa5965cf581c3ad7887",
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "source_bytes": 1291544,
+      "full_bytes": 650666,
+      "thumbnail_bytes": 16850
+    },
+    "roof-detail": {
+      "size": [
+        1200,
+        900
+      ],
+      "source_path": "roof-detail.png",
+      "source_sha256": "10d11adcb5e6c0207d0560afb003cf51cae5a3c64e1cf23ba8a4cc0f8768521d",
+      "historical_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/38dadb164b14b7f07ace61be1b984e874949ba9b/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-fanglan-entrance/roof-detail.png",
+      "rgba_sha256": "25c01c6acd400e0cf76fc314f9a60b5f63a711b800b2f851eedf02108a4e9cd3",
+      "webp": "appearance/roof-detail.webp",
+      "webp_sha256": "e354cff286b67df06089ec6e5a5edb7e5f5ee5be4b90ac56aa3f303bbd92e1eb",
+      "thumbnail": "appearance/display/roof-detail-640.webp",
+      "thumbnail_sha256": "c0b1df1607fe5fc1f67107dc2ec11efe4e4ad346afebcaa49715b600e348d1d3",
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "source_bytes": 1185678,
+      "full_bytes": 517648,
+      "thumbnail_bytes": 12906
+    }
+  }
+}
