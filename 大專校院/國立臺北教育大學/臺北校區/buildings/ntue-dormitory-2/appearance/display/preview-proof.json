@@ -1,0 +1,224 @@
+{
+  "archive_commit": "f19a3b8105b916c3c9a49302079ce525dea04336",
+  "renderer": "Blender 4.3.2 Cycles 48-sample native render_color.py",
+  "models": {
+    "render_color.py": "ecafb2ff47287f027585bd6ae574732dabd72ec94062446d315d447e2150f8a5",
+    "color-mesh.npz": "dd2c6e8814da4c385af3f5e61601b208114cbf6d4a2f19de3f10400e66f9d4aa",
+    "palette.json": "758dcb4d936fb25c766b045a06b8ccc8c196cd4825a25ebfe42ab885355d5880",
+    "appearance.3mf": "72910a76106f6e0d97d367d22d6b5bf0a245005b87e652bdc8da77027f0c659c",
+    "scene.blend": "e413355608399dd4e401b92e2116988059999ef9b504acde30667ead9f662bf2",
+    "model.stl": "0ddc3c661ebd8286ac853073eecb0f69b1925c63b818702aaffd92a45ecb8ac0"
+  },
+  "views": {
+    "preview": {
+      "size": [
+        1200,
+        900
+      ],
+      "source_path": "preview.png",
+      "source_sha256": "4d600901a23bfcd4d3e873d939e6944b820355825e269bf4def3ab4065620207",
+      "historical_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/f19a3b8105b916c3c9a49302079ce525dea04336/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-dormitory-2/preview.png",
+      "rgba_sha256": "c61ed0793b800aa2ffb06c3dcf364323f41998dbebe425349bd69207641e5057",
+      "webp": "appearance/preview.webp",
+      "webp_sha256": "4eedfd39afe52b769482efba9312334c320ee1360cb295478d9c3267bfc1baf8",
+      "thumbnail": "appearance/display/preview-640.webp",
+      "thumbnail_sha256": "20edb44f396ea9b622ed0325d03cda076ba866a42d459921d61f19c3dae2cb91",
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "source_bytes": 747313,
+      "full_bytes": 207494,
+      "thumbnail_bytes": 8768
+    },
+    "rear": {
+      "size": [
+        1200,
+        900
+      ],
+      "source_path": "rear.png",
+      "source_sha256": "714617f87e38d35225045500a990d19ca853c155c9538870d6f9b369c8f780b3",
+      "historical_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/f19a3b8105b916c3c9a49302079ce525dea04336/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-dormitory-2/rear.png",
+      "rgba_sha256": "30a4f9f6901c045a210bf7777a7071f135286b9068b8f516a3ccfe99ecee392a",
+      "webp": "appearance/rear.webp",
+      "webp_sha256": "af58a95441ce5c164bb519432c97834ef1965383d4ac8cd0a75bf6d98b19bcef",
+      "thumbnail": "appearance/display/rear-640.webp",
+      "thumbnail_sha256": "8d76a5b55c111229b295cd9e0941e5c47050152aa37a3570ed91b34edde3d675",
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "source_bytes": 758115,
+      "full_bytes": 210876,
+      "thumbnail_bytes": 8444
+    },
+    "front": {
+      "size": [
+        1200,
+        900
+      ],
+      "source_path": "front.png",
+      "source_sha256": "362528a5c0b9472e403c5afa214b9a55fbef9bae467ac55efb7da4387d4a6fec",
+      "historical_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/f19a3b8105b916c3c9a49302079ce525dea04336/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-dormitory-2/front.png",
+      "rgba_sha256": "370abd0255042272e5961b9cc5f12736a6dbbc2c3fcdc7e8dcfdd7a53595ccdf",
+      "webp": "appearance/front.webp",
+      "webp_sha256": "c5be8559b52419edca2c3c0d0e8dbfdc91ff22b1538a3cb7666ff1bc79bac58c",
+      "thumbnail": "appearance/display/front-640.webp",
+      "thumbnail_sha256": "1fc69e7e49e253fa64e685d853a5a52a1064485f73c0d76351ecfa27b2c30e82",
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "source_bytes": 817493,
+      "full_bytes": 274742,
+      "thumbnail_bytes": 8580
+    },
+    "back": {
+      "size": [
+        1200,
+        900
+      ],
+      "source_path": "back.png",
+      "source_sha256": "66dc4887421a428d527059308da86c33c90e147f78375902c45336e28196d939",
+      "historical_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/f19a3b8105b916c3c9a49302079ce525dea04336/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-dormitory-2/back.png",
+      "rgba_sha256": "4ce452a29f2c303a7e1a5d417b0613dcde48020dc89f936f4167ce234c534b4b",
+      "webp": "appearance/back.webp",
+      "webp_sha256": "133d1f35815c87b8b97b763bef5493df2d4432143642392821c5f07aad348b28",
+      "thumbnail": "appearance/display/back-640.webp",
+      "thumbnail_sha256": "cbb139ca87bd41653d4fbfd42f911b8737a21e74d3f1af4648a66d152379e3de",
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "source_bytes": 825434,
+      "full_bytes": 274452,
+      "thumbnail_bytes": 8838
+    },
+    "west": {
+      "size": [
+        1200,
+        900
+      ],
+      "source_path": "west.png",
+      "source_sha256": "5c42bd217bbbcd2374634eaf9e4be484a0c142608dad1750fb67f6df5e3c8fff",
+      "historical_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/f19a3b8105b916c3c9a49302079ce525dea04336/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-dormitory-2/west.png",
+      "rgba_sha256": "d78e232233373dedd2d57db79bf66c7c8d7ba87810173f15528dde4b69aa93d2",
+      "webp": "appearance/west.webp",
+      "webp_sha256": "3eda17dfa1557d2617aa2e5e43363ec38910f4b7633c1d1196b5cbef4c6c1bb8",
+      "thumbnail": "appearance/display/west-640.webp",
+      "thumbnail_sha256": "986815d661eaf5ef58e345d439e7c6c3694bf5280d4894068353ed5342d2a7da",
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "source_bytes": 668412,
+      "full_bytes": 128900,
+      "thumbnail_bytes": 2704
+    },
+    "east": {
+      "size": [
+        1200,
+        900
+      ],
+      "source_path": "east.png",
+      "source_sha256": "91260445c1f09b10ba3721f6d552ad37b9e2be17547fe9321be288d02d2a116d",
+      "historical_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/f19a3b8105b916c3c9a49302079ce525dea04336/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-dormitory-2/east.png",
+      "rgba_sha256": "5578aea22a28b67af432fc8bb52799aab216b8132676738b160ed297292b9697",
+      "webp": "appearance/east.webp",
+      "webp_sha256": "44758e3e8bc9596ab4e4ad37f5ae03812649fc400c4cefde664f2a6486a9e4ab",
+      "thumbnail": "appearance/display/east-640.webp",
+      "thumbnail_sha256": "1ff9bbcf5534c781de3da2b055ad758e29c68d38bb23810afc43133b6bee1a4e",
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "source_bytes": 663444,
+      "full_bytes": 126244,
+      "thumbnail_bytes": 2528
+    },
+    "top": {
+      "size": [
+        1200,
+        900
+      ],
+      "source_path": "top.png",
+      "source_sha256": "015debaa4d72c0a1aba0e308239a645d95f72aebb7b514408fc5e25b585dd459",
+      "historical_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/f19a3b8105b916c3c9a49302079ce525dea04336/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-dormitory-2/top.png",
+      "rgba_sha256": "974bf0e8343e3cd82dc16db4a70492769aeb9847b35f4f169baf173c84cf04e4",
+      "webp": "appearance/top.webp",
+      "webp_sha256": "3277ec4d39f854ace9c76e0452833bc125b494197842e3a3aaf43807398dbfd6",
+      "thumbnail": "appearance/display/top-640.webp",
+      "thumbnail_sha256": "4e3aa62a5869e3b7300b10ab771c71dac9afd7ebaf309251c3bd0cd869a92d29",
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "source_bytes": 1006913,
+      "full_bytes": 381316,
+      "thumbnail_bytes": 10652
+    },
+    "entry-detail": {
+      "size": [
+        1200,
+        900
+      ],
+      "source_path": "entry-detail.png",
+      "source_sha256": "2b9075b7a7d89ab5ee4ccb0fc2f4bd372d6a8bc3b487d55fd1dd1e6aa4480efd",
+      "historical_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/f19a3b8105b916c3c9a49302079ce525dea04336/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-dormitory-2/entry-detail.png",
+      "rgba_sha256": "2c71b72b3904199882ed0c8c7377cdde82e1b7b480d31863c6ea9f2c1036b9c0",
+      "webp": "appearance/entry-detail.webp",
+      "webp_sha256": "7a0c0cc68ad01dfdf236426fc453f1daf072a5ff7f6f4c20fe3820b16ac7bb00",
+      "thumbnail": "appearance/display/entry-detail-640.webp",
+      "thumbnail_sha256": "9c601a24c0f3dc1b53e2553a97704ded08e055c7ae042cbe791fdf8623528668",
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "source_bytes": 1602028,
+      "full_bytes": 959532,
+      "thumbnail_bytes": 28808
+    },
+    "facade-detail": {
+      "size": [
+        1200,
+        900
+      ],
+      "source_path": "facade-detail.png",
+      "source_sha256": "26bc53b1d9c043e49b57fd51cf542b2c12f8a7da2bc9d7ef63062eea17c81168",
+      "historical_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/f19a3b8105b916c3c9a49302079ce525dea04336/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-dormitory-2/facade-detail.png",
+      "rgba_sha256": "d7455d3b9e306bb45122fc8f2afee4415c8574939e494f82c46f74529ce91f1c",
+      "webp": "appearance/facade-detail.webp",
+      "webp_sha256": "6676b58155416d6106d317c647c3365faa1e2eeda7cff9573fec9df61f6c44c1",
+      "thumbnail": "appearance/display/facade-detail-640.webp",
+      "thumbnail_sha256": "f5c5f74305bec6cb81758d6e3dc9cd03e956dad7b804f79fe343a09699df93c9",
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "source_bytes": 1218351,
+      "full_bytes": 634612,
+      "thumbnail_bytes": 20066
+    },
+    "roof-detail": {
+      "size": [
+        1200,
+        900
+      ],
+      "source_path": "roof-detail.png",
+      "source_sha256": "2774bc202dd8d75e64be5664bdc9d5bb4ceff5b4f0ad739b2281757a2f0597ea",
+      "historical_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/f19a3b8105b916c3c9a49302079ce525dea04336/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-dormitory-2/roof-detail.png",
+      "rgba_sha256": "e830e1b1bb1931d0605d80fabb0d1aa794ec959c953a23d9c5a4d0eaa5da241a",
+      "webp": "appearance/roof-detail.webp",
+      "webp_sha256": "5831edf458224bb6b69f76807f71cf1d229b1db6144ee5f445508306baf5c26c",
+      "thumbnail": "appearance/display/roof-detail-640.webp",
+      "thumbnail_sha256": "6b8b650320993ba9efd6f36664c56868c55f9f840d9703eb4bede720efcbabfa",
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "source_bytes": 1223796,
+      "full_bytes": 590986,
+      "thumbnail_bytes": 21354
+    }
+  }
+}
