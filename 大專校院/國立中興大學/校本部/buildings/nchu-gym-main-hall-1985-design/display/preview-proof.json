@@ -1,0 +1,195 @@
+{
+  "revision": "8ee1cc8a8ead0c2981b577e1179dd2228eb6740e",
+  "cover": "docs/display/catalog/634cbc1a5bfca8d4ff91d48c-640.webp",
+  "byte_exact_cover_matches": [
+    "preview"
+  ],
+  "views": {
+    "preview": {
+      "source": "preview.png",
+      "source_sha256": "168bbc23175673e20af204245157c3def32653f246e36321fe3b7198aafd33b8",
+      "model_rgba_sha256": "11ff448585cdde6c6e87f38b8940d27a6fd3e3e479a6b71f1fa363e28661ff44",
+      "pixels": [
+        1200,
+        900
+      ],
+      "thumb": "preview-640.webp",
+      "thumb_sha256": "5868b75c7386ba7474f084e70f44c7aa2e8309de09ca144cd36ae0347b50983f",
+      "thumb_bytes": 23764,
+      "lossless": "preview.webp",
+      "lossless_sha256": "6beb9b1a3d03e79d706d13ef1e9d086ae764e7bf0698e15b1a33adf5a46f38b0",
+      "lossless_bytes": 524826,
+      "label": "前側透視",
+      "thumb_repo_path": "docs/display/catalog/634cbc1a5bfca8d4ff91d48c-640.webp"
+    },
+    "rear": {
+      "source": "rear.png",
+      "source_sha256": "56452b601db4d7ca86addba0eb0fa598b552e00508878f98ee59feb98b19ee8b",
+      "model_rgba_sha256": "0c854801eadeb8b97f01ec97f8b59f76f6fb53e419108cd88a0653f6420c0b32",
+      "pixels": [
+        1200,
+        900
+      ],
+      "thumb": "rear-640.webp",
+      "thumb_sha256": "c0a9b0d2778bc4b5c304a8f5ddb5ea5c2c3c8a1e13563e7f0a037a9b248f8592",
+      "thumb_bytes": 23972,
+      "lossless": "rear.webp",
+      "lossless_sha256": "32b85374332c69727cb0a343492c44d09caa9ae677e4fc490a4fa97897e427c8",
+      "lossless_bytes": 512074,
+      "label": "後側透視"
+    },
+    "north": {
+      "source": "north.png",
+      "source_sha256": "0e1a21002fa88f903db8e9bc7ed05cac683669e573ece1cc9335780bf2b52f19",
+      "model_rgba_sha256": "7a9f1458ad38749a7ea9bb0d34bccfc18d9cd9220fe8feb8948a232e73efd09b",
+      "pixels": [
+        1200,
+        900
+      ],
+      "thumb": "north-640.webp",
+      "thumb_sha256": "f565aa813b8486d877133038b697edfae0f5f7d9170528688471a05919157140",
+      "thumb_bytes": 11496,
+      "lossless": "north.webp",
+      "lossless_sha256": "5f8928222a19cb7ed06c82e4a29d7a62a3db2984a9f84cce25f26795de0a2847",
+      "lossless_bytes": 380360,
+      "label": "F 側立面"
+    },
+    "south": {
+      "source": "south.png",
+      "source_sha256": "37ec27bea946be74bb446321cf398fa9a60f53e61bfcd37802172585498c5a81",
+      "model_rgba_sha256": "96a0cf73dc1745ac957c91ed97f087d93732870898d403a531d713caf654d60c",
+      "pixels": [
+        1200,
+        900
+      ],
+      "thumb": "south-640.webp",
+      "thumb_sha256": "35f02d05d1d27c9489cd294f65ccaddc2048e365d992aa296276f26d2198e5aa",
+      "thumb_bytes": 13166,
+      "lossless": "south.webp",
+      "lossless_sha256": "af1aa20400e261d300adabef44344694566a4f2095fdb220351cab67f137f654",
+      "lossless_bytes": 390106,
+      "label": "A 側立面"
+    },
+    "west": {
+      "source": "west.png",
+      "source_sha256": "ca177379a16a3e957c6db5146d8943fc5b678961e0799cfa461f08218017f16b",
+      "model_rgba_sha256": "a6b61612ec0795f94ef86e279ebd9513edea3c8758830fda258d1af74fcb7d8a",
+      "pixels": [
+        1200,
+        900
+      ],
+      "thumb": "west-640.webp",
+      "thumb_sha256": "d21a96af5d41e742bfcfe453a9116b95df2ff436add3ed1cdc1d0635fb73f1bc",
+      "thumb_bytes": 20788,
+      "lossless": "west.webp",
+      "lossless_sha256": "7ce2e05e2c8c2617a672b231676e2ba484d4c35da637d259d076b8ce42f0ffd4",
+      "lossless_bytes": 581974,
+      "label": "前正立面（1 軸）"
+    },
+    "east": {
+      "source": "east.png",
+      "source_sha256": "dc84ca461d6cdeddfe22620c2c9cfc6d1ca88de54a29fe530063b4afdcafeda1",
+      "model_rgba_sha256": "723043bb718beb4885dcb8789ba9695524363e0ed18a67e3b9ffb9a3b151bb58",
+      "pixels": [
+        1200,
+        900
+      ],
+      "thumb": "east-640.webp",
+      "thumb_sha256": "e4415f2c01879d574ada45dd7934853fdab12740a0b3b8ea96e50e22f8f6c550",
+      "thumb_bytes": 20372,
+      "lossless": "east.webp",
+      "lossless_sha256": "c575c7a4d269fa6622c093dd420a084b3ba48bc8a7efafd68260dca638ffb3cc",
+      "lossless_bytes": 573980,
+      "label": "後立面（11 軸）"
+    },
+    "top": {
+      "source": "top.png",
+      "source_sha256": "fd4eaa738f5b1d95f7c2f571a151c88ed83e48cca3fca557b0f7e384c0ad94ac",
+      "model_rgba_sha256": "a1a5c232c55218ef91229538c00088d327eb65a3d007b64d49b38b099536bc42",
+      "pixels": [
+        1200,
+        900
+      ],
+      "thumb": "top-640.webp",
+      "thumb_sha256": "2bf30359b872386c17b2de081393b1ddfd2b0fd5939f9203402ec6218a3f9e63",
+      "thumb_bytes": 33250,
+      "lossless": "top.webp",
+      "lossless_sha256": "b22179a67e778c41615efcdfb3265e06b4550b829c7cc6c1bda99b12c30ef6a2",
+      "lossless_bytes": 884546,
+      "label": "屋頂"
+    },
+    "entrance-detail": {
+      "source": "entrance-detail.png",
+      "source_sha256": "5cad1d7850ae24944917d2b272039ec71d7f6006f14edb743b48460369d0b75a",
+      "model_rgba_sha256": "87c1ca034f1d96c62648dbf64bf7358b4747328be83820081c50d6c12a8c7b5a",
+      "pixels": [
+        1200,
+        900
+      ],
+      "thumb": "entrance-detail-640.webp",
+      "thumb_sha256": "62c52898c02eb1a38995e298b2968104e2ca7b8ec802ed903cf91c37a0400635",
+      "thumb_bytes": 49944,
+      "lossless": "entrance-detail.webp",
+      "lossless_sha256": "b0fe845571542cf19a740fe8106e7b038c38c2196b27b8484247a88402b5f94a",
+      "lossless_bytes": 1072236,
+      "label": "主入口"
+    },
+    "rooflight-detail": {
+      "source": "rooflight-detail.png",
+      "source_sha256": "c1d6b1cf149cd8b1f6c35b55f42013e1766eeb9157597e595d7c1cb3f02d2bbf",
+      "model_rgba_sha256": "09fd6563a8c01ffbd0bb562de55aa12a38347c716f67d356ac4a092e3b6e4401",
+      "pixels": [
+        1200,
+        900
+      ],
+      "thumb": "rooflight-detail-640.webp",
+      "thumb_sha256": "14464521e6c486de3220a8df72658450c2d0430ec8e6bbb41888abd63d8dfe5f",
+      "thumb_bytes": 28970,
+      "lossless": "rooflight-detail.webp",
+      "lossless_sha256": "91d133e6058856b0e99e316612b035a9fa65906f49804c4910e10eb0885326ef",
+      "lossless_bytes": 917986,
+      "label": "採光罩"
+    },
+    "corner-detail": {
+      "source": "corner-detail.png",
+      "source_sha256": "85525f43352f84883f891bc54e44f8ab19375bf9f34df0ebbd23e5317aef40bb",
+      "model_rgba_sha256": "30cde6ce7c8b7b6a2884d0b27b797bc96f1055df876a915bc48af366bdf44137",
+      "pixels": [
+        1200,
+        900
+      ],
+      "thumb": "corner-detail-640.webp",
+      "thumb_sha256": "ae995d33b153dd2652fd0fc393d1718b51488ea4555227488336052028632286",
+      "thumb_bytes": 39390,
+      "lossless": "corner-detail.webp",
+      "lossless_sha256": "252d7f17629172a0d4ff2bb1f93b93e3db3489bdf691b6a3ceff3311836b8ab0",
+      "lossless_bytes": 1086264,
+      "label": "角部與屋簷"
+    }
+  },
+  "color_count": 10,
+  "mismatch": [],
+  "inline_old": 13086407,
+  "inline_new": 265112,
+  "full": 6924352,
+  "archive_sha256": {
+    "corner-detail.png": "85525f43352f84883f891bc54e44f8ab19375bf9f34df0ebbd23e5317aef40bb",
+    "east.png": "dc84ca461d6cdeddfe22620c2c9cfc6d1ca88de54a29fe530063b4afdcafeda1",
+    "entrance-detail.png": "5cad1d7850ae24944917d2b272039ec71d7f6006f14edb743b48460369d0b75a",
+    "north.png": "0e1a21002fa88f903db8e9bc7ed05cac683669e573ece1cc9335780bf2b52f19",
+    "preview.png": "168bbc23175673e20af204245157c3def32653f246e36321fe3b7198aafd33b8",
+    "rear.png": "56452b601db4d7ca86addba0eb0fa598b552e00508878f98ee59feb98b19ee8b",
+    "rooflight-detail.png": "c1d6b1cf149cd8b1f6c35b55f42013e1766eeb9157597e595d7c1cb3f02d2bbf",
+    "south.png": "37ec27bea946be74bb446321cf398fa9a60f53e61bfcd37802172585498c5a81",
+    "top.png": "fd4eaa738f5b1d95f7c2f571a151c88ed83e48cca3fca557b0f7e384c0ad94ac",
+    "west.png": "ca177379a16a3e957c6db5146d8943fc5b678961e0799cfa461f08218017f16b"
+  },
+  "model_sha256": {
+    "model.3mf": "d9f4d45f79f728d728b77e7cbe9c68132f2e256c081007814446f9b481e05b86",
+    "model.stl": "665f9876caad9d09b625a73e345aaf62ba6aa69ed299e858b4fad764f30f64c1",
+    "scene.blend": "85bcdd5bd0a07a2ba44d37a7b045043a29368fc7471f934eb63944c6792b585d",
+    "mesh.npz": "c6adb3027a3017bedbe4ae721c6251c916497e469106d40eeabbdd97c38af0b3",
+    "palette.json": "3aa4ebdef9cd915ac771c07701f5f3db2c42bc6148826378f8b55f9aa7392665",
+    "render_model.py": "73b4545f40dd1c3248cd4c6e9cac978b39d7b79c0d4527f6a9a906b98b0f559e"
+  }
+}
