@@ -49,7 +49,7 @@
 | 中正紀念堂 | [模型與說明](中正紀念堂_150mm/README.md) · [STL](中正紀念堂_150mm/model.stl) | [前視](中正紀念堂_150mm/previews/front.webp) | [後視](中正紀念堂_150mm/previews/rear.webp) |
 | 國立故宮博物院北部院區 | [模型與說明](palace-museum-north-model/README.md) · [STL](palace-museum-north-model/model.stl) | [前視](palace-museum-north-model/preview.png) | [後視](palace-museum-north-model/rear.png) |
 | 總統府 | [模型與說明](presidential-office/README.md) · [STL](presidential-office/model.stl) | [新版前斜視](presidential-office/front-current.webp) | [新版後斜視](presidential-office/rear-current.webp) |
-| 艋舺龍山寺 | [模型與說明](longshan-temple/README.md) · [STL](longshan-temple/model.stl) | [前視](longshan-temple/preview.png) | [後視](longshan-temple/rear.png) |
+| 艋舺龍山寺 | [模型與說明](longshan-temple/README.md) · [STL](longshan-temple/model.stl) | [前視](longshan-temple/display/preview.webp) | [後視](longshan-temple/display/rear.webp) |
 | 淡水紅毛城 | [模型與說明](fort-san-domingo/README.md) · [STL](fort-san-domingo/model.stl) | [新版前斜視](fort-san-domingo/front-current.webp) | [新版後斜視](fort-san-domingo/rear-current.webp) |
 | 新竹火車站 | [模型與說明](hsinchu-station/README.md) · [STL](hsinchu-station/model.stl) | [前視](hsinchu-station/previews/front.webp) | [後視](hsinchu-station/previews/rear.webp) |
 | 蘭陽博物館 | [模型與說明](lanyang-museum/README.md) · [STL](lanyang-museum/model.stl) | [前視](lanyang-museum/previews/front.webp) | [後視](lanyang-museum/previews/rear.webp) |

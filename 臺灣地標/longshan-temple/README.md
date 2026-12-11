@@ -1,11 +1,17 @@
 # 艋舺龍山寺｜既有屋面側背補色
 
-| 彩色預覽 | 彩色預覽 | 彩色預覽 |
-|---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![前面](front.png) |
-| ![背面](back.png) | ![左側](west.png) | ![右側](east.png) |
-| ![頂視](top.png) | ![三川殿前面](entry-detail.png) | ![鐘鼓塔](facade-detail.png) |
-| ![中殿屋坡](roof-detail.png) | | |
+十張圖沿用現有屋面補色模型的原視角。點縮圖可看 1200 × 900 無損 WebP。
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![前斜視](../../docs/display/catalog/a3b084706d4bd4270ab5a8e5-640.webp)](display/preview.webp) | [![後斜視](display/rear-640.webp)](display/rear.webp) | [![前面](display/front-640.webp)](display/front.webp) |
+| 前斜視 | 後斜視 | 前面 |
+| [![背面](display/back-640.webp)](display/back.webp) | [![左側](display/west-640.webp)](display/west.webp) | [![右側](display/east-640.webp)](display/east.webp) |
+| 背面 | 左側 | 右側 |
+| [![頂視](display/top-640.webp)](display/top.webp) | [![三川殿前面](display/entry-detail-640.webp)](display/entry-detail.webp) | [![鐘鼓塔](display/facade-detail-640.webp)](display/facade-detail.webp) |
+| 頂視 | 三川殿前面 | 鐘鼓塔 |
+| [![中殿屋坡](display/roof-detail-640.webp)](display/roof-detail.webp) |  |  |
+| 中殿屋坡 |  |  |
 
 ## 補色範圍與可信度
 
@@ -24,7 +30,7 @@
 
 十張圖為同一 3D 模型實際多視角渲染，無字幕、無印記；沿用原去字版相機、鏡頭、構圖及照明。Cycles CPU、單執行緒、96 samples、不降噪。entry-detail、facade-detail、roof-detail 為有意裁切細部，其他七張通過完整模型邊界檢查。
 
-[彩色 3MF](appearance.3mf) · [彩色 Blender](scene.blend) · [原 STL](model.stl)
+[彩色 3MF](appearance.3mf) · [彩色 Blender](scene.blend) · [原 STL](model.stl) · [現行 SHA-256](SHA256SUMS) · [校驗範圍](CHECKSUM-SCOPE.md)
 
 STL 不帶色；3MF 使用五種基本材質標籤，不代表已完成四色耗材配色或切片。**未試印、未進行切片列印驗證**，不保證免支撐。
 
