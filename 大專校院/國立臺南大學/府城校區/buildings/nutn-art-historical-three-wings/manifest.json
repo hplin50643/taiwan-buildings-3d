@@ -9,6 +9,11 @@
       "sha256": "9aa610e98f3a2dd6855b8c04395c1e62d3d5d55bf99fbe5d82db8b25eb89e7e0"
     },
     {
+      "path": "CHECKSUM-SCOPE.md",
+      "size": 1385,
+      "sha256": "cc1add61e74fa6018d92988852a7a0583194d60aa7030c221432533a1a8056bc"
+    },
+    {
       "path": "QA.json",
       "size": 565,
       "sha256": "cb61efd1ed892d97ec6c2dbb511be28ee447fa9824316a93cf24df9e4943a91e"
@@ -20,8 +25,13 @@
     },
     {
       "path": "README.md",
-      "size": 4146,
-      "sha256": "b995b67b69e4aa087eae0cfe67d7170763c290ea8db3ae178bb3a7b20bbed403"
+      "size": 3000,
+      "sha256": "8d6a81b63b9e707b7c1105a8c0a7ac2a1facdb5fec83c6cd021be9a4bf18cade"
+    },
+    {
+      "path": "SHA256SUMS",
+      "size": 2896,
+      "sha256": "7320b6216e655e08e54f0301a5af2d89dec0c533480f1b448c3d0e8eb79b5893"
     },
     {
       "path": "SOURCES.md",
@@ -44,9 +54,44 @@
       "sha256": "b9c76861e990db93390a374cf1105a9b10b45e1b7a72eac5b39c776a4eff3ba5"
     },
     {
+      "path": "display/central-stair-640.webp",
+      "size": 26664,
+      "sha256": "77b71c310cbec6e858a01d5920f99770c4d089ead301b2530875d93ee2644c0f"
+    },
+    {
+      "path": "display/courtyard_elevation-640.webp",
+      "size": 7022,
+      "sha256": "324b0e1d8505ae215fd9f5e86513f244ad20116ba7e68fe178bffc8e43f52e91"
+    },
+    {
+      "path": "display/left_end-640.webp",
+      "size": 4552,
+      "sha256": "79dbb45e1db89c51f4261938dcd2360ef0f514adb8a461cd5240a551a8927827"
+    },
+    {
+      "path": "display/preview-proof.json",
+      "size": 5716,
+      "sha256": "aca48197fd9069eac5669e60a713353073e991952c7f9b879f0497bd805e86f8"
+    },
+    {
+      "path": "display/rear-640.webp",
+      "size": 6086,
+      "sha256": "a9bc6beb484c022ab2a26e4b80eaa4f971cce4bd3dc9211a98674a4bd06cae48"
+    },
+    {
+      "path": "display/top-640.webp",
+      "size": 4308,
+      "sha256": "abffac570be5d1f50d872de03aab9f6eb2b263778397a8e20cf441b7bab3a4f4"
+    },
+    {
       "path": "editable-parts.json",
       "size": 54570,
       "sha256": "ec60f99e928f159dd1a3e21f67be8a78b89118b82812083cb3d920147be4b48e"
+    },
+    {
+      "path": "export_display_webp.py",
+      "size": 3888,
+      "sha256": "4346a19d7d77b84f600bdc8d03b62b44f24f41cec9394860cb8edaf639f9b5c7"
     },
     {
       "path": "mesh-data.npz",
@@ -69,14 +114,14 @@
       "sha256": "7196e5428675af4062badfe91b29654013ab9ae7fb6004fdc83a9a32a8f59c3e"
     },
     {
-      "path": "previews/courtyard_elevation.png",
-      "size": 1136563,
-      "sha256": "f2f5605a4bb3e17f5f9a8a03c56e0587e9f09663aa87ec862850af608e871e14"
+      "path": "previews/courtyard_elevation.webp",
+      "size": 236970,
+      "sha256": "9dfd9a330856feb4533f3089bc972a70df5148a492e119a6d08fdb90563efd67"
     },
     {
-      "path": "previews/front.png",
-      "size": 1215044,
-      "sha256": "48413dc9a92378a806298ef88a6ca01c74a8e15c0ea68e67811e70eb8c93ffce"
+      "path": "previews/front.webp",
+      "size": 357676,
+      "sha256": "9633692069eb1a9016710b68e00e4941b444c45e8c84af2541f9532570edee33"
     },
     {
       "path": "previews/left_end.webp",
@@ -94,9 +139,9 @@
       "sha256": "06a7221ac58ba137ca1eda8b699c07ee9be072671211a467ba248aecc4af884b"
     },
     {
-      "path": "previews/top.png",
-      "size": 1221024,
-      "sha256": "1a62ddaf032ed8387aa71a5658c715bc7e47270dafa4a3e702dc4a01999bed69"
+      "path": "previews/top.webp",
+      "size": 438278,
+      "sha256": "ec950fa3509d3d51cfda8806b19122c04cf5e55e543b1cf7aefed5cafa16714d"
     },
     {
       "path": "render-manifest.json",
@@ -119,6 +164,11 @@
       "sha256": "de335549efbbea677bb6842c3f95cd485445891fc0de4c6f73fd919dad781a45"
     },
     {
+      "path": "verify_display.py",
+      "size": 1236,
+      "sha256": "a80e075a0f03311fdcfd4a49a576387d1ad412516e2c2b771849267e153441cb"
+    },
+    {
       "path": "verify_scene.py",
       "size": 888,
       "sha256": "f7d59d96368dda5490b76ace2b8e619fd6880dbfe6196d4da4c44d0727461300"
@@ -127,16 +177,6 @@
       "path": "visual-review.json",
       "size": 644,
       "sha256": "b1780ae0787d3096e44b1c33f3a07f8e0fb3ef8496bcbea4cccd50a41971a039"
-    },
-    {
-      "path": "SHA256SUMS",
-      "size": 2165,
-      "sha256": "4f1d6e24dc24254c8fbb8a88937767316c564bae2fbc47d7122fb4875f1b3a0f"
-    },
-    {
-      "path": "export_display_webp.py",
-      "size": 3888,
-      "sha256": "4346a19d7d77b84f600bdc8d03b62b44f24f41cec9394860cb8edaf639f9b5c7"
     }
   ]
 }
