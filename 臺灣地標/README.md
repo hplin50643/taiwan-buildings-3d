@@ -54,7 +54,7 @@
 | 新竹火車站 | [模型與說明](hsinchu-station/README.md) · [STL](hsinchu-station/model.stl) | [前視](hsinchu-station/previews/front.webp) | [後視](hsinchu-station/previews/rear.webp) |
 | 蘭陽博物館 | [模型與說明](lanyang-museum/README.md) · [STL](lanyang-museum/model.stl) | [前視](lanyang-museum/previews/front.webp) | [後視](lanyang-museum/previews/rear.webp) |
 | 路思義教堂 | [模型與說明](luce-chapel/README.md) · [STL](luce-chapel/model.stl) | [前視](luce-chapel/previews/front.webp) | [後視](luce-chapel/previews/rear.webp) |
-| 臺中國家歌劇院 | [模型與說明](taichung-theater/README.md) · [STL](taichung-theater/model.stl) | [前視](taichung-theater/preview.png) | [後視](taichung-theater/rear.png) |
+| 臺中國家歌劇院 | [模型與說明](taichung-theater/README.md) · [STL](taichung-theater/model.stl) | [前視](taichung-theater/display/preview.webp) | [後視](taichung-theater/display/rear.webp) |
 | 中台禪寺 | [模型與說明](chung-tai-monastery/README.md) · [STL](chung-tai-monastery/model.stl) | [新版正面斜視](chung-tai-monastery/front-current.webp) | [新版背面斜視](chung-tai-monastery/rear-current.webp) |
 | 國立故宮博物院南部院區 | [模型與說明](palace-south/README.md) · [STL](palace-south/model.stl) | [前視](palace-south/preview.png) | [後視](palace-south/rear.png) |
 | 赤崁樓 | [模型與說明](chihkan-tower/README.md) · [STL](chihkan-tower/model.stl) | [正面斜視](chihkan-tower/front-oblique.webp) | [背面斜視](chihkan-tower/rear-oblique.webp) |
