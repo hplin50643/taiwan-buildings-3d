@@ -2,12 +2,20 @@
 
 **背坡、白檐、山牆與混材窗柱未完成分色。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。只三迎湖坡39原面，非全色重建。
 
-| 總覽 | 背側 | 正面 |
-|---|---|---|
-|![總覽](preview.png)|![背側](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂面](top.png)|![左坡與柱](entry-detail.png)|![右凸窗周坡](facade-detail.png)|
-|![三有限坡](roof-detail.png)|||
+## 現行模型預覽
+
+由同一南湖餐廳局部補色模型重繪核對。點圖可開啟 1200 × 900 無損 WebP。
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![正面斜視](../../../../../docs/display/catalog/9611b111d790b9846ee53913-640.webp)](display/preview.webp) | [![背面斜視](display/rear-640.webp)](display/rear.webp) | [![正立面](display/front-640.webp)](display/front.webp) |
+| 正面斜視 | 背面斜視 | 正立面 |
+| [![背立面](display/back-640.webp)](display/back.webp) | [![西側](display/west-640.webp)](display/west.webp) | [![東側](display/east-640.webp)](display/east.webp) |
+| 背立面 | 西側 | 東側 |
+| [![頂視](display/top-640.webp)](display/top.webp) | [![左坡與柱](display/entry-detail-640.webp)](display/entry-detail.webp) | [![右凸窗周坡](display/facade-detail-640.webp)](display/facade-detail.webp) |
+| 頂視 | 左坡與柱 | 右凸窗周坡 |
+| [![三處迎湖屋坡](display/roof-detail-640.webp)](display/roof-detail.webp) |  |  |
+| 三處迎湖屋坡 |  |  |
 
 ## 材色範圍
 同 `tnnua-south-lake-restaurant` 原項目，same-item、count_delta=0。**1776原三角面、STL與build_model.py字節不變**，不切面／新增瓦片；原公開包無OBJ，不假稱保留。
@@ -24,13 +32,13 @@
 來源GO是有界放行，不是發布核准，也不免除建模QA；繼承notformal字句僅先期review。
 
 ## 格式與列印
-[原STL](model.stl) · [逐面材色3MF](appearance.3mf) · [Blender](scene.blend)
+[原STL](model.stl) · [逐面材色3MF](appearance.3mf) · [Blender](scene.blend) · [現行 SHA-256](SHA256SUMS) · [校驗範圍](CHECKSUM-SCOPE.md)
 150×100mm原展示底座，照片近似非精測比例。STL無色；3MF／Blender真逐面材。兩材標籤不是驗證兩色／四色耗材切片；**未實際列印**，無切片路徑。
 
 ## 重建與 QA
 原 `build_model.py` → `colorize_model.py` → `export_appearance.py` → `validate_color.py`；Blender `render_color.py`／`verify_color_scene.py`。
 原字節／三角multiset、閉合正體積、3MF面材、完整隔離原build＋color重建、scene重開、十圖1200×900與圖文hash核對；程序不取代人工來源核。
-原README、單色previews／render／validation保留歷程，不冒充新QA；沒有刪檔。
+較早單色圖與本次轉換前的重複說明只在[校驗範圍](CHECKSUM-SCOPE.md)所列固定歷史版本查閱，不當作現版展示。
 
 ## English scope
 Partial color:39 original faces on three lake-facing pitches (7/20/12) nominalterracotta. All1737 remaining triangles neutral, including rear pitches, gables, whiteeaves, dormer cap, mixed columns/windowbacks. Exact finite-plane allvertex membership includes Boolean-trimmed roof triangles without normal shortcuts. Original1776 triangles unchanged; no original OBJ in immutable package. Capture dates unknown. Not testprinted or verifiedfilament slicing.
