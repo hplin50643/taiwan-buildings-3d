@@ -2,9 +2,7 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| ![實際STL正面](previews/front.png) | ![實際STL背面](previews/rear.png) |  |
+這是歷史單色版文件，不是現行模型。原預覽與當時文件請見[已封存的固定版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/d7085bb8f457da68ad8e6ebd34bf0fb0f6d0f273/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-gongjian)。
 
 校本部／公開外觀近似模型。每棟独立縮放，最長尺寸含底板150mm；並非各館同一比例。實際尺寸：150.00 × 110.00 × 101.00 mm。
 

@@ -2,12 +2,20 @@
 
 **局部補色未完成：局部浮雕、前右欄杆及入口屋坡補色；主立面混材、窗框版本及屋檐細分未完成。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。原項目 `wzu-gongjian`／`count_delta=0`，不新增套數。
 
+## 模型預覽
+
+十張皆由同一版局部補色模型重繪核對。點圖可開啟 1200 × 900 無損 WebP。
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![前斜視](../../../../../docs/display/catalog/4132071013bcfb9a75c0dbc3-640.webp)](display/preview.webp) | [![後斜視](display/rear-640.webp)](display/rear.webp) | [![正面](display/front-640.webp)](display/front.webp) |
 | 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![入口細景](entry-detail.png) | ![浮雕細景](facade-detail.png) |
-| ![屋欄細景](roof-detail.png) | | |
+| [![背面](display/back-640.webp)](display/back.webp) | [![西側](display/west-640.webp)](display/west.webp) | [![東側](display/east-640.webp)](display/east.webp) |
+| 背面 | 西側 | 東側 |
+| [![頂視](display/top-640.webp)](display/top.webp) | [![入口細景](display/entry-detail-640.webp)](display/entry-detail.webp) | [![浮雕細景](display/facade-detail-640.webp)](display/facade-detail.webp) |
+| 頂視 | 入口細景 | 浮雕細景 |
+| [![屋欄細景](display/roof-detail-640.webp)](display/roof-detail.webp) |  |  |
+| 屋欄細景 |  |  |
 
 ## 材色範圍
 
@@ -25,9 +33,11 @@
 
 ## 檔案與重建
 
+[STL](model.stl) · [局部材色 3MF](appearance.3mf) · [Blender](scene.blend) · [現行 SHA-256](SHA256SUMS) · [預覽校驗](CHECKSUM-SCOPE.md)
+
 `appearance.3mf`含3個展示材標，`scene.blend`為實際面材／相機，`color-mesh.npz`存原三角與material index。原`model.stl`本身無色且字節不改。原公開包沒有OBJ；原程式隔離生成OBJ只私人保留，不稱原OBJ已保存。
 
-依`requirements.txt`，先`python colorize_model.py`、`python export_appearance.py`、`python validate_color.py`；Blender執行`render_color.py`、`verify_color_scene.py`。完整原build＋color隔離重建目錄保留不自動刪。原場景與全原件另私存；`ORIGINAL-MONOCHROME-README.md`、舊`previews/`及原驗證只是單色歷程，不是本次色材QA。
+依`requirements.txt`，先`python colorize_model.py`、`python export_appearance.py`、`python validate_color.py`；Blender執行`render_color.py`、`verify_color_scene.py`。完整原build＋color隔離重建目錄保留不自動刪。原場景與全原件另私存；較早單色圖與原驗證只對應歷史版本，不當作現行展示或色材 QA。重繪請在副本執行；PNG 只作暫存。
 
 ## QA與列印限制
 
