@@ -11,16 +11,25 @@
 
 整屋頂、底腹、反側、厚邊、拉桿、磚灰混牆、反光混框玻璃、後方及基地保持中性。中性不等於實景灰，也不是實際材料邊界。僅五菱窗球類館，不含泳池翼、健身水療或連接入口廳。原屋頂不含後來太陽能板，照片日期未知、網址年月非拍攝日，不宣稱2026現況。
 
-## 十視角
-|前斜|後斜|正面|
-|---|---|---|
-|![前斜](preview.png)|![後斜](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂](top.png)|![入口](entry-detail.png)|![詳](facade-detail.png)|
-|![屋詳](roof-detail.png)|||
+## 模型預覽
+
+點縮圖可看 1200 × 900 無損 WebP。
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![前斜](display/preview-640.webp)](display/preview.webp) | [![後斜](display/rear-640.webp)](display/rear.webp) | [![正面](display/front-640.webp)](display/front.webp) |
+| 前斜視 | 後斜視 | 正立面 |
+| [![背面](display/back-640.webp)](display/back.webp) | [![西側](display/west-640.webp)](display/west.webp) | [![東側](display/east-640.webp)](display/east.webp) |
+| 背立面 | 西側 | 東側 |
+| [![頂](display/top-640.webp)](display/top.webp) | [![入口](display/entry-detail-640.webp)](display/entry-detail.webp) | [![詳](display/facade-detail-640.webp)](display/facade-detail.webp) |
+| 俯視 | 入口（局部） | 立面（局部） |
+| [![屋詳](display/roof-detail-640.webp)](display/roof-detail.webp) |  |  |
+| 屋頂（局部） |  |  |
 
 ## QA與歷史
-本次GUSSET-SIDE-SOURCE-QA、COLOR-ASSIGNMENT、COLOR-FORMAT-GEOMETRY、SCENE及GUSSET-SIDE-SCENE-QA適用候選。原文件與QA原字節保存於qa/gusset-side-previous；原FREEZE及舊獨審僅對舊版有效，不作本次放行。原兩種深度預覽是歷史展示慣例，不宣稱原模型原本無材質或將本次另計建物。原STL/build不變，STL本身無色；未實體試印或驗多料切片。原照片私人研究不公開或貼圖，不推定商用授權。獨立最終審核及凍結另行完成，未發布。
+本次GUSSET-SIDE-SOURCE-QA、COLOR-ASSIGNMENT、COLOR-FORMAT-GEOMETRY、SCENE及GUSSET-SIDE-SCENE-QA是轉檔前相同模型的歷史查核，並不取代現行 WebP 校驗。原文件與QA原字節保存於qa/gusset-side-previous；原FREEZE及舊獨審僅對舊版有效，不作本次放行。原兩種深度預覽是歷史展示慣例，不宣稱原模型原本無材質或將本次另計建物。原STL/build不變，STL本身無色；未實體試印或驗多料切片。原照片私人研究不公開或貼圖，不推定商用授權。原有限補色的獨立最終審核與凍結保留；本次只換展示圖格式，未重做外觀或列印驗證。
+
+[STL](model.stl) · [彩色 3MF](appearance.3mf) · [Blender](scene.blend) · [現行 SHA-256](CONTINUATION-SHA256SUMS) · [WebP 校驗與歷史](WEBP-CHECKSUM-SCOPE.md) · [返回埔里校區](../../README.md)
 
 ## English limitations
 Retain62 fascia faces; add42 original +X planar gusset proxy faces, seven per plate across six complete domains. Total104 colored,4622 neutral,4726 triangles unchanged. Visible pale plate sides supported by architect07, re-examined at native pixels. Detailed steelwork remains simplified; not a joint/depth survey. Reverse sides, thickness, rods, whole underside, mixed walls and glazing unchanged. Nominal existing lightgray not calibrated. Only ball-hall volume; roof lacks later solar panels, not current2026 condition. References private; no print/material assurance.
