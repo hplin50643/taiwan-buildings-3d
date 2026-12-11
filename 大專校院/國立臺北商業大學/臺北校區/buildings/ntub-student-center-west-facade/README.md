@@ -2,12 +2,20 @@
 
 **金字牌、柱窗與彩繪階等材域未完成分色。** partial_color_incomplete=true、fully_colored_exterior=false。只兩完整雨遮前緣4面名義紅褐，非全館補色。
 
-| 總覽 | 背側 | 正面 |
-|---|---|---|
-|![總覽](preview.png)|![背側](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂面](top.png)|![兩雨遮](entry-detail.png)|![左前緣](facade-detail.png)|
-|![右前緣與上皮](roof-detail.png)|||
+## 模型預覽
+
+十張圖均由同一局部著色模型產生。點縮圖可開啟 1200 × 900 無損 WebP；細部圖為局部取景。
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![總覽](display/preview-640.webp)](display/preview.webp) | [![背側斜視](display/rear-640.webp)](display/rear.webp) | [![正面](display/front-640.webp)](display/front.webp) |
+| 總覽 | 背側斜視 | 正面 |
+| [![背面切面](display/back-640.webp)](display/back.webp) | [![西側](display/west-640.webp)](display/west.webp) | [![東側](display/east-640.webp)](display/east.webp) |
+| 背面切面 | 西側 | 東側 |
+| [![頂面](display/top-640.webp)](display/top.webp) | [![兩雨遮](display/entry-detail-640.webp)](display/entry-detail.webp) | [![左前緣](display/facade-detail-640.webp)](display/facade-detail.webp) |
+| 頂面 | 兩雨遮 | 左前緣 |
+| [![右前緣與上皮](display/roof-detail-640.webp)](display/roof-detail.webp) |  |  |
+| 右前緣與上皮 |  |  |
 
 ## 材色範圍
 同 ntub-student-center-west-facade 原項目，same-item、count_delta=0。國立臺北商業大學臺北校區，西向主立面片段非整館。原3558三角及STL/build_model.py字節完全保留，20原件無OBJ，不造原件。
@@ -23,7 +31,7 @@
 保留原150mm底座示意尺寸，不是測量比例。實際物件名 NTUB Student Center West Facade partial color，獨立核對真slug與館名。STL無色，3MF與Blender逐面分材；兩材標籤非兩色或四色耗材切片驗證，未實際列印。
 
 ## 重建與 QA
-原build_model.py → colorize_model.py → export_appearance.py → validate_color.py；Blender render_color.py／verify_color_scene.py。完整隔離Shapely2.1.2精確原build＋color重建、原bytes與全三角multiset、共面均一、閉合正體積、3MF逐面材、scene重開、十圖1200×900及圖文hash。原README/previews/validation保留歷史，不冒充新QA，不刪檔。
+原build_model.py → colorize_model.py → export_appearance.py → validate_color.py；Blender render_color.py／verify_color_scene.py。完整隔離Shapely2.1.2精確原build＋color重建、原bytes與全三角multiset、共面均一、閉合正體積、3MF逐面材、scene重開、十圖1200×900及圖文hash。原單色 README、歷史 previews/ 與驗證檔保留。新版圖檔與封存版本見[校驗範圍](WEBP-CHECKSUM-SCOPE.md)，現行公開檔案用 [SHA256SUMS](SHA256SUMS) 核對。
 
 ## English scope
 Partial color only:4 original triangles on two complete canopy fascia front rectangles, muted red brown;3554 neutral. Original3558 triangles and20 files preserved, no immutable OBJ. West elevation section only, not the entire building. Gold-lettered sign,49 fins, window backings, piers, colorful painted stairs, mixed walls, canopy returns/top/underside and rear cut remain neutral. EXIF2023-09-02 has no verified timezone/clock, not2026 appearance. Nominal family only, count0, unchanged geometry, no tested filament slicing.
