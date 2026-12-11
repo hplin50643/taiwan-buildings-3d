@@ -2,12 +2,18 @@
 
 ## 模型預覽
 
+點縮圖可開啟原尺寸無損 WebP；細節照刻意取局部。
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![前斜視](display/preview-640.webp)](display/preview-lossless.webp) | [![後斜視](display/rear-640.webp)](display/rear-lossless.webp) | [![正面](display/front-640.webp)](display/front-lossless.webp) |
 | 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![短翼外框（含內向面推論）](entry-detail.png) | ![長翼外框（含內向面推論）](facade-detail.png) |
-| ![短翼端白板](roof-detail.png) | | |
+| [![背面](display/back-640.webp)](display/back-lossless.webp) | [![西側](display/west-640.webp)](display/west-lossless.webp) | [![東側](display/east-640.webp)](display/east-lossless.webp) |
+| 背面 | 西側 | 東側 |
+| [![頂視](display/top-640.webp)](display/top-lossless.webp) | [![短翼外框（含內向面推論）](display/entry-detail-640.webp)](display/entry-detail-lossless.webp) | [![長翼外框（含內向面推論）](display/facade-detail-640.webp)](display/facade-detail-lossless.webp) |
+| 頂視 | 短翼外框（含內向面推論） | 長翼外框（含內向面推論） |
+| [![短翼端白板](display/roof-detail-640.webp)](display/roof-detail-lossless.webp) |  |  |
+| 短翼端白板 |  |  |
 
 ## 本次兩外高橫梁內向面同材質延續
 
@@ -19,11 +25,13 @@
 
 原模型及製造限制、原工程 QA 與來源皆保留，不因補色取得新的實體試印、切片、支撐、全方向最小壁厚或測繪保證。原三類歷史示意不是本輪配色基準，本輪只承接 54 已核對白面版本。原隐藏的展示說明／背板保留且不進列印網格。新 3MF 使用原 float32 座標的精確十進位表示及合法物件材料預設，修正格式欄位而不改原幾何或面材質。
 
+[彩色 3MF](appearance.3mf) · [STL](model.stl) · [Blender 場景](scene.blend) · [現行 SHA-256](CONTINUATION-SHA256SUMS) · [展示圖校驗](WEBP-CHECKSUM-SCOPE.md)
+
 新版 QA 在 `qa-continuous-beam/`；根舊 `appearance-materials.json`、`COLOR-*`、`SCENE-QA.json`、舊 SHA／MANIFEST、原 source 代表原版本，全部保留 bytes，不作新版驗證。現版請讀 `qa-continuous-beam/selection.json` 及 `CONTINUATION-SHA256SUMS`。新重建 `python continuous-beam-source/build_continuous.py`，嚴格交換驗證 `verify_exchange.py`；Blender 使用 `render_continuous.py`，再執行 `strip_previews.py` 及 Blender `verify_scene.py`。`rebuild-continuous-source.zip` 可孤立精確重建網格、3MF 與材料，不含照片。
 
 場景僅同步更新 source_mesh_sha256 以對應本次含材質指派的 color-mesh.npz，並更新 scope，明示保留原 54 白面、兩外高橫梁 44 內向面同乳白推論及其餘 27,192 面中性。原簡化幾何與未知建築後側中性限制保留；不恢復先前退回的 1,240 面廣泛框架候選，不宣稱逐面照片證實、2026 現況或實體試印保證；其餘原屬性、全部材質定義與幾何不變。palette.json 原 bytes 完全保留，既有槽名不代表新增內向面有獨立逐面照片證據。
 
-本頁為現行說明；根 README.zh-TW.md、CHECKSUM-SCOPE.md、PUBLICATION-SUPPLEMENT-MANIFEST.json、SHA256SUMS 與 SHA256SUMS.txt 均保留歷史 bytes，其中「當前」僅指其原發布版本。本輪完整現行校驗以 CONTINUATION-SHA256SUMS 為準。
+本頁為現行說明；[根舊中文 README](https://github.com/hplin50643/taiwan-buildings-3d/blob/34e39fa2c875b4d0a75c056808b1fd3f8299c9e2/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%8B%A4%E7%9B%8A%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E5%A4%AA%E5%B9%B3%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ncut-yanghao-dormitory/README.zh-TW.md) 固定於遷移前版本；CHECKSUM-SCOPE.md、PUBLICATION-SUPPLEMENT-MANIFEST.json、SHA256SUMS 與 SHA256SUMS.txt 均保留歷史 bytes，其中「當前」僅指其原發布版本。本輪完整現行校驗以 CONTINUATION-SHA256SUMS 為準。
 
 ## 前版說明與保留限制（完整歷史文字）
 
