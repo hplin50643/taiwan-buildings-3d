@@ -5,4 +5,4 @@
 ## 三件不同建物預覽
 | 設計館（L） | 圖資大樓（I） | 餐旅大樓（H） |
 |---|---|---|
-| [![設計館（L）](../../校本部/buildings/just-design-l/previews/front.png)](../../校本部/buildings/just-design-l/README.zh-TW.md)<br>[設計館（L）／資料夾](../../校本部/buildings/just-design-l) | [![圖資大樓（I）](../../校本部/buildings/just-library-i/previews/front.png)](../../校本部/buildings/just-library-i/README.zh-TW.md)<br>[圖資大樓（I）／資料夾](../../校本部/buildings/just-library-i) | [![餐旅大樓（H）](../../校本部/buildings/just-hospitality-h/previews/front.png)](../../校本部/buildings/just-hospitality-h/README.zh-TW.md)<br>[餐旅大樓（H）／資料夾](../../校本部/buildings/just-hospitality-h) |
+| [![設計館（L）](../../校本部/buildings/just-design-l/previews/front.png)](../../校本部/buildings/just-design-l/README.md)<br>[設計館（L）／資料夾](../../校本部/buildings/just-design-l) | [![圖資大樓（I）](../../校本部/buildings/just-library-i/previews/front.png)](../../校本部/buildings/just-library-i/README.md)<br>[圖資大樓（I）／資料夾](../../校本部/buildings/just-library-i) | [![餐旅大樓（H）](../../校本部/buildings/just-hospitality-h/previews/front.png)](../../校本部/buildings/just-hospitality-h/README.md)<br>[餐旅大樓（H）／資料夾](../../校本部/buildings/just-hospitality-h) |
