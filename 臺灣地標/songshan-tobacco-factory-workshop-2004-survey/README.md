@@ -2,13 +2,16 @@
 
 ## 模型預覽
 
+點縮圖可看 1800 × 950 無損 WebP。
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![北西整體](../../docs/display/catalog/5b6456182af82ca7f1f83c34-640.webp)](display/front.webp) | [![南東整體](display/rear-640.webp)](display/rear.webp) | [![北端](display/north_elevation-640.webp)](display/north_elevation.webp) |
 | 北西整體斜視 | 南東整體斜視 | 北端立面 |
-|---|---|---|
-| ![北西整體](previews/front.png) | ![南東整體](previews/rear.png) | ![北端](previews/north_elevation.png) |
+| [![南端](display/south_elevation-640.webp)](display/south_elevation.webp) | [![東側](display/east_elevation-640.webp)](display/east_elevation.webp) | [![西廊](display/west_elevation-640.webp)](display/west_elevation.webp) |
 | 南端立面 | 東側全立面 | 西側全立面／開放柱廊 |
-| ![南端](previews/south_elevation.png) | ![東側](previews/east_elevation.png) | ![西廊](previews/west_elevation.png) |
+| [![全屋頂](display/top-640.webp)](display/top.webp) | [![北段細節](display/north_detail-640.webp)](display/north_detail.webp) | [![南段細節](display/south_detail-640.webp)](display/south_detail.webp) |
 | 全屋頂俯視 | 北段局部（刻意裁切） | 南段局部（刻意裁切） |
-| ![全屋頂](previews/top.png) | ![北段細節](previews/north_detail.png) | ![南段細節](previews/south_detail.png) |
 
 ## 模型時期與史料矛盾
 
@@ -35,8 +38,8 @@
 
 ## 檔案與驗證
 
-[STL](model.stl) · [彩色3MF](model.3mf) · [Blender場景](scene.blend) · [可重建腳本](build_model.py) · [重建說明](REBUILD.md) · [來源](SOURCES.md)
+[STL](model.stl) · [彩色3MF](model.3mf) · [Blender場景](scene.blend) · [可重建腳本](build_model.py) · [重建說明](REBUILD.md) · [來源](SOURCES.md) · [現行 SHA-256](SHA256SUMS) · [校驗範圍](CHECKSUM-SCOPE.md)
 
 [網格QA](QA.json)與[場景QA](BLEND-QA.json)僅證明數位格式／幾何一致，不證明史實完整、可印或安全。內部機械、桁架、地下基礎及精密病害未重建；玻璃不透明、主體實心、配色非黑白照片校色。原PDF、照片與裁圖**未放入公開包或當貼圖**。
 
-[獨立幾何審核](review/model-independent-check.json) · [獨立九視圖審核](review/visual-review.json) · [清潔重建比對](REBUILD-QA.json)
+[獨立幾何審核](review/model-independent-check.json) · [獨立九視圖審核](review/visual-review.json) · [歷史清潔重建比對（PNG）](REBUILD-QA.json) · [現行 WebP 像素驗證](display/preview-proof.json)

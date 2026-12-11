@@ -14,3 +14,9 @@ blender -b scene.blend -t 4 --python verify_scene.py
 不下載或依賴原圖／PDF／憑證。最後融合網格同時輸出STL、3MF、NPZ；場景只有一個可見成品網格，所有隱藏編輯構件逐件附證據。顯示編輯構件時有預期重疊，不應拿未融合構件直接當已驗證成品。
 
 固定渲染種子、ZIP時間；PNG helper僅剝除文字／時間／EXIFmetadata，不改影像像素。Blender原生檔可有存檔環境差異，重建對照幾何及影像。簡化容差約0.00167mm，未以刪除不連通零件湊合驗證。
+
+## 現行展示影像校驗
+
+上列 Blender 命令在隔離目錄重建場景與九張 PNG；現行儲存庫不提交這些中間 PNG。安裝 Pillow 後，於現行模型資料夾執行 `python verify_display.py <隔離重建資料夾>`，逐張比對解碼 RGBA 與全尺寸無損 WebP。只核對已下載的現行包時，可省略重建路徑。
+
+歷史 `REBUILD-QA.json` 的 PNG 檔案及像素比較針對轉檔前固定版本；見[校驗範圍](CHECKSUM-SCOPE.md)。歷史幾何檢查與正規化規則未改。
