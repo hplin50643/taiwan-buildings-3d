@@ -2,12 +2,18 @@
 
 **中央混基座鰭牆、窗背、屋側等未完成分色。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。僅左獨立斜牆48原面，非全色重建。
 
-| 總覽 | 背側 | 正面 |
-|---|---|---|
-|![總覽](preview.png)|![背側](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂面](top.png)|![左牆與中央](entry-detail.png)|![左有限斜面](facade-detail.png)|
-|![中性屋部](roof-detail.png)|||
+十張圖都由現有局部材色模型重繪核對。點縮圖可查看 1200 × 900 無損 WebP。
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![前斜視](../../../../../docs/display/catalog/d85a610f8869ca1bd645a0a8-640.webp)](display/preview.webp) | [![後斜視](display/rear-640.webp)](display/rear.webp) | [![正面](display/front-640.webp)](display/front.webp) |
+| 前斜視 | 後斜視 | 正面 |
+| [![背面](display/back-640.webp)](display/back.webp) | [![西側](display/west-640.webp)](display/west.webp) | [![東側](display/east-640.webp)](display/east.webp) |
+| 背面 | 西側 | 東側 |
+| [![頂視](display/top-640.webp)](display/top.webp) | [![左牆與中央](display/entry-detail-640.webp)](display/entry-detail.webp) | [![左有限斜面](display/facade-detail-640.webp)](display/facade-detail.webp) |
+| 頂視 | 左牆與中央 | 左有限斜面 |
+| [![中性屋部](display/roof-detail-640.webp)](display/roof-detail.webp) |  |  |
+| 中性屋部 |  |  |
 
 ## 材色範圍
 同 `tnnua-antiquities-conservation` 原項目，same-item、count_delta=0。**1138原三角面、STL與build_model.py字節不變**，不切面／新增幾何；原公開包無OBJ，不假稱保留。
@@ -28,7 +34,7 @@
 ## 重建與 QA
 原 `build_model.py` → `colorize_model.py` → `export_appearance.py` → `validate_color.py`；Blender `render_color.py`／`verify_color_scene.py`。
 原字節／三角multiset、閉合正體積、3MF逐面材、完整隔離原build＋color重建、scene重開、十圖1200×900與圖文hash核對；程序不取代來源人工審核。
-原README、單色previews／render／validation保留歷程，不冒充新QA，無刪檔。
+彩色及單色原 PNG 與舊版文件留存於固定歷史版本；當前預覽與下載由上方入口提供。見[現行校驗與歷史版本](CHECKSUM-SCOPE.md)。
 
 ## English scope
 Partial color only:48 original outward faces of the independent leftminus4degree wall palegraywhite. All1090 remaining triangles neutral, especially centralfin mixed withdarkbase, windows, roof/rear and wallthickness. Original1138 triangles unchanged; no original OBJ in immutable package. Two builtphotos captureunknown;3Dperspective excluded fromcolor evidence. Not testprinted or a validated filamentjob.
