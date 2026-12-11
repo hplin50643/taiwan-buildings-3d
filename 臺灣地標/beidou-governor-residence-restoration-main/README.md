@@ -2,11 +2,14 @@
 
 ## 模型預覽
 
+點縮圖可看 1200 × 900 無損 WebP。
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![北斗郡守官舍主體，不含庭園附屋](../../docs/display/catalog/a15cc5d99ff9a5884cc9c7f8-640.webp)](display/front.webp) | [![依修復圖及官方修後照片近似](display/front_elevation-640.webp)](display/front_elevation.webp) | [![後廊與衛浴翼依修復圖，非現況全照核實](display/rear-640.webp)](display/rear.webp) |
 | 修復主體研究 | 主體正面 | 主體背面（圖面推定） |
-|---|---|---|
-| ![北斗郡守官舍主體，不含庭園附屋](previews/front.png) | ![依修復圖及官方修後照片近似](previews/front_elevation.png) | ![後廊與衛浴翼依修復圖，非現況全照核實](previews/rear.png) |
+| [![東側門窗與廚房突出部依修復圖](display/left_end-640.webp)](display/left_end.webp) | [![入母屋和低廊屋頂近似研究](display/top-640.webp)](display/top.webp) | [![後退門廊、凸窗及架空木廊](display/entry_detail-640.webp)](display/entry_detail.webp) |
 | 主體東側 | 主體屋頂研究 | 主入口與廊道局部 |
-| ![東側門窗與廚房突出部依修復圖](previews/left_end.png) | ![入母屋和低廊屋頂近似研究](previews/top.png) | ![後退門廊、凸窗及架空木廊](previews/entry_detail.png) |
 
 ## 2. 範圍與時期
 
@@ -28,4 +31,4 @@
 
 ## 下載與導覽
 
-[STL](model.stl) · [3MF](model.3mf) · [Blender](scene.blend) · [重建](REBUILD.md) · [返回臺灣地標](../README.md)
+[STL](model.stl) · [3MF](model.3mf) · [Blender](scene.blend) · [重建](REBUILD.md) · [返回臺灣地標](../README.md) · [現行 SHA-256](SHA256SUMS) · [校驗範圍](CHECKSUM-SCOPE.md)
