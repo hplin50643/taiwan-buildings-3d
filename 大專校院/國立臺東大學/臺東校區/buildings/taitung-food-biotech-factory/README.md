@@ -2,12 +2,22 @@
 
 **局部補色未完成：只天窗高台帽正面86與左側2原三角淺灰；文字帶角格柵與其餘未完成／非全色。** partial_color_incomplete=true、fully_colored_exterior=false。同項 taitung-food-biotech-factory／count_delta=0，臺東校區，不是知本校區。原中正堂轉作食品生技實習工廠同一棟，不新增第二套。
 
+[彩色 3MF](appearance.3mf) · [可編輯 Blender](scene.blend) · [原 STL](model.stl) · [現行 SHA-256](DISPLAY-SHA256SUMS) · [版本與校驗說明](CHECKSUM-SCOPE.md)
+
+## 最新模型預覽
+
+| 預覽 | 預覽 | 預覽 |
+| :---: | :---: | :---: |
+| [![前斜視](../../../../../docs/display/catalog/81075f3dadc06ae50ed672cc-640.webp)](display/preview.webp) | [![後斜視](display/rear-640.webp)](display/rear.webp) | [![正面](display/front-640.webp)](display/front.webp) |
 | 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![高台帽前左](entry-detail.png) | ![齒飾Boolean前域](facade-detail.png) |
-| ![中性頂皮與淺灰立邊](roof-detail.png) | | |
+| [![背面](display/back-640.webp)](display/back.webp) | [![西側](display/west-640.webp)](display/west.webp) | [![東側](display/east-640.webp)](display/east.webp) |
+| 背面 | 西側 | 東側 |
+| [![頂視](display/top-640.webp)](display/top.webp) | [![高台帽前左](display/entry-detail-640.webp)](display/entry-detail.webp) | [![齒飾正面](display/facade-detail-640.webp)](display/facade-detail.webp) |
+| 頂視 | 高台帽前左 | 齒飾正面 |
+| [![屋面細節](display/roof-detail-640.webp)](display/roof-detail.webp) |  |  |
+| 屋面細節 |  |  |
+
+點圖看 1200 × 900 無損 WebP。最後三張是局部特寫。學校及臺東校區使用同一版前斜視縮圖。本次只更新展示，沒有修改模型。
 
 ## 材色範圍
 
