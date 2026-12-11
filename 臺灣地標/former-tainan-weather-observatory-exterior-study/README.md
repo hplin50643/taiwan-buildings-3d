@@ -2,11 +2,14 @@
 
 ## 模型預覽
 
+點縮圖可看 1200 × 900 無損 WebP。
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![斜前方](../../docs/display/catalog/e1eb66107727bc8a3e8cf9c6-640.webp)](display/front.webp) | [![正面](display/front_elevation-640.webp)](display/front_elevation.webp) | [![斜後方](display/rear-640.webp)](display/rear.webp) |
 | 斜前方 | 正面 | 斜後方 |
-|---|---|---|
-| ![斜前方](previews/front.png) | ![正面](previews/front_elevation.png) | ![斜後方](previews/rear.png) |
+| [![側面](display/left_end-640.webp)](display/left_end.webp) | [![俯視](display/top-640.webp)](display/top.webp) | [![入口細節](display/entry_detail-640.webp)](display/entry_detail.webp) |
 | 側面 | 俯視 | 入口細節 |
-| ![側面](previews/left_end.png) | ![俯視](previews/top.png) | ![入口細節](previews/entry_detail.png) |
 
 以上為本包實際網格渲染，非建築實照。入口細節為局部取景，其餘為完整模型。
 
@@ -37,4 +40,4 @@
 
 ## 下載與導覽
 
-[STL](model.stl) · [3MF](model.3mf) · [Blender](scene.blend) · [重建](REBUILD.md) · [返回臺灣地標](../README.md)
+[STL](model.stl) · [3MF](model.3mf) · [Blender](scene.blend) · [重建](REBUILD.md) · [返回臺灣地標](../README.md) · [現行 SHA-256](SHA256SUMS) · [校驗範圍](CHECKSUM-SCOPE.md)
