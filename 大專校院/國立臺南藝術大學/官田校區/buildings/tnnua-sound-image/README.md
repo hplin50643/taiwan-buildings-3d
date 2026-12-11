@@ -1,13 +1,21 @@
-# 南藝音像｜塔外真網格前面局部深灰
+# 國立臺南藝術大學｜音像大樓
 
 **網背、玻璃磚柱、混材塔壁與屋面未完成分色。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。只422真網格前面，非全色重建。
 
-| 總覽 | 背側 | 正面 |
-|---|---|---|
-|![總覽](preview.png)|![背側](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂面](top.png)|![塔](entry-detail.png)|![網格前](facade-detail.png)|
-|![中性屋部](roof-detail.png)|||
+## 現行模型預覽
+
+由同一音像大樓局部補色模型重繪核對。點圖可開啟 1200 × 900 無損 WebP。
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![正面斜視](../../../../../docs/display/catalog/5e8581f41dc78a9283a4910c-640.webp)](display/preview.webp) | [![背面斜視](display/rear-640.webp)](display/rear.webp) | [![正立面](display/front-640.webp)](display/front.webp) |
+| 正面斜視 | 背面斜視 | 正立面 |
+| [![背立面](display/back-640.webp)](display/back.webp) | [![西側](display/west-640.webp)](display/west.webp) | [![東側](display/east-640.webp)](display/east.webp) |
+| 背立面 | 西側 | 東側 |
+| [![頂視](display/top-640.webp)](display/top.webp) | [![塔體近景](display/entry-detail-640.webp)](display/entry-detail.webp) | [![外網格正面近景](display/facade-detail-640.webp)](display/facade-detail.webp) |
+| 頂視 | 塔體近景 | 外網格正面近景 |
+| [![中性屋面近景](display/roof-detail-640.webp)](display/roof-detail.webp) |  |  |
+| 中性屋面近景 |  |  |
 
 ## 材色範圍
 同 `tnnua-sound-image` 原項目，same-item、count_delta=0。**2664原三角面、STL與build_model.py字節不變**，不切面／新增幾何。原公開包無OBJ，不假稱保留。
@@ -22,13 +30,13 @@
 最終GO是有界來源放行，不是發布核准，也不免除建模QA；繼承的notformal文句僅先期review。
 
 ## 格式與列印
-[原STL](model.stl) · [逐面材色3MF](appearance.3mf) · [Blender](scene.blend)
+[原STL](model.stl) · [逐面材色3MF](appearance.3mf) · [Blender](scene.blend) · [校驗範圍](CHECKSUM-SCOPE.md)
 150×136mm原展示底座，照片近似非精測比例。STL無色；3MF與Blender真面材。兩材標籤非驗證兩色／四色耗材切片；**未實際列印**，無切片路徑。
 
 ## 重建與 QA
 原 `build_model.py` → `colorize_model.py` → `export_appearance.py` → `validate_color.py`；Blender `render_color.py`／`verify_color_scene.py`。
 原字節／三角multiset、閉合正體積、3MF逐面材、完整隔離原build＋color重建、scene重開、十圖1200×900與圖文hash核對；程序不取代人工來源核。
-原README、單色previews／render／validation保留歷程，不冒充新QA，無刪檔。
+較早單色圖與本次轉換前的重複說明只在固定版本查閱，不當作現版展示。
 
 ## English scope
 Partial color only:422 existing outward fronts of the tower's independent metal grid darkgray. All2242 other triangles neutral, including gridback/edges, glass-block column proxies, mixed tower walls and roof. Original2664 triangles unchanged; no original OBJ in immutable package. Capture dates unknown;2022modification and2026page inspection are not capture evidence. No geometry corrections, full-color claim, test print or verified filament slicing.
