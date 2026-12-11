@@ -1,12 +1,39 @@
 from pathlib import Path
-import hashlib,json,struct
-p=Path(__file__).resolve().parent
-sha=lambda x:hashlib.sha256(x.read_bytes()).hexdigest()
-records=[]
-for view in json.loads((p/'render-manifest.json').read_text())['views']:
- n=view['name'];q=p/'previews'/f'{n}.png';b=json.loads((p/'previews'/f'{n}.render.json').read_text())
- w,h=struct.unpack('>II',q.read_bytes()[16:24])
- checks={'png_hash':sha(q)==b['png_sha256'],'mesh_hash':sha(p/'mesh-data.npz')==b['mesh_sha256'],'script_hash':sha(p/'render_model.py')==b['renderer_script_sha256'],'dimensions':[w,h]==b['resolution'],'camera':view['camera']==b['camera'],'target':view['target']==b['target'],'scale':view['ortho_scale']==b['ortho_scale']}
- records.append({'view':n,'checks':checks,'passed':all(checks.values()),'png_sha256':sha(q),'rendered_at_utc':b['rendered_at_utc']})
-r={'checks':records,'passed':all(x['passed']for x in records)}
-(p/'RENDER-BINDING-QA.json').write_text(json.dumps(r,indent=2));print(r['passed']);assert r['passed']
+import argparse, hashlib, json
+from PIL import Image
+P=Path(__file__).resolve().parent
+M=json.loads((P/'display/preview-proof.json').read_text())
+V=json.loads((P/'render-manifest.json').read_text())['views']
+q=argparse.ArgumentParser()
+q.add_argument('--check-rendered',action='store_true')
+a=q.parse_args()
+sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+def pix(p):
+ with Image.open(p) as i:
+  return list(i.size),hashlib.sha256(i.convert('RGBA').tobytes()).hexdigest()
+for k,v in M['models'].items():
+ if a.check_rendered and k=='scene.blend':continue
+ assert sha(P/k)==v,k
+assert set(M['views'])=={v['name'] for v in V}
+for row in V:
+ n=row['name']; x=M['views'][n]; flavor='previews/'+n
+ bind=json.loads((P/(flavor+'.render.json')).read_text())
+ assert all(bind[k]==row[k] for k in ('camera','target','ortho_scale'))
+ assert bind['mesh_sha256']==M['models']['mesh-data.npz']
+ assert bind['renderer_script_sha256']==M['models']['render_model.py']
+ assert bind['resolution']==x['size']
+ if a.check_rendered:
+  source=P/(flavor+'.png')
+  assert sha(source)==bind['png_sha256']
+  assert pix(source)==(x['size'],x['rgba_sha256'])
+ else:
+  assert bind['png_sha256']==x['source_sha256']
+ full=P/x['webp']; thumb=P/x['thumbnail']
+ assert sha(full)==x['webp_sha256']
+ assert pix(full)==(x['size'],x['rgba_sha256'])
+ if thumb.exists():
+  assert sha(thumb)==x['thumbnail_sha256'] and pix(thumb)[0]==x['thumbnail_size']
+ else:
+  assert x['thumbnail'].startswith('../')
+print(len(V),'WebP previews and render bindings verified')
+

@@ -6,20 +6,21 @@
 
 ## 模型預覽
 
-以下為本套件模型的實際渲染，非建築現場照片；建模範圍與限制仍以本文說明為準。
+六張都是同一套鐘樓模型的實際渲染，點圖可開啟 1200 × 900 無損 WebP。學校與校區共用同版正面立體縮圖。
 
-|  |  |
-| :---: | :---: |
-| ![模型正面立體預覽](previews/front.png) | ![模型正立面預覽](previews/front_elevation.png) |
-| 模型正面立體預覽 | 模型正立面預覽 |
-
+| 預覽 | 預覽 | 預覽 |
+| :---: | :---: | :---: |
+| [![正面立體](../../../../../docs/display/catalog/837524ab3dcca9d7c9857940-640.webp)](display/front.webp) | [![正立面](display/front_elevation-640.webp)](display/front_elevation.webp) | [![背斜視](display/rear-640.webp)](display/rear.webp) |
+| 正面立體 | 正立面 | 背斜視 |
+| [![左端](display/left_end-640.webp)](display/left_end.webp) | [![頂視](display/top-640.webp)](display/top.webp) | [![入口近景](display/entry_detail-640.webp)](display/entry_detail.webp) |
+| 左端 | 頂視 | 入口近景 |
 
 ## 檔案
-- `model.stl`：單一連通幾何。
-- `model.3mf`：毫米單位、四類近似色彩。
-- `scene.blend`：實際輸出網格與隱藏可編輯施工分件。
+- [STL](model.stl)：單一連通幾何。
+- [3MF](model.3mf)：毫米單位、四類近似色彩。
+- [Blender](scene.blend)：實際輸出網格與隱藏可編輯施工分件。
 - `build_model.py` / `render_model.py`：可重建幾何與六張實際渲染。
-- `previews/`：正面、正立面、另外兩個主要方向、頂視與近景。
+- [重建步驟](REBUILD.md) · [現行 SHA-256](SHA256SUMS) · [預覽校驗](CHECKSUM-SCOPE.md)
 - `QA.json` / `REBUILD-QA.json` 等：幾何、格式、重建與畫面檢驗。
 
 ## 必讀限制
