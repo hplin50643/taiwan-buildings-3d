@@ -1,0 +1,179 @@
+{
+  "revision": "34e39fa2c875b4d0a75c056808b1fd3f8299c9e2",
+  "cover": "docs/display/catalog/5b6456182af82ca7f1f83c34-640.webp",
+  "byte_exact_cover_matches": [
+    "front"
+  ],
+  "views": {
+    "front": {
+      "source": "previews/front.png",
+      "source_sha256": "9c2e02b2635ec5489105bb2e15e7dd9607b77024d5937a61410d920ae88f0372",
+      "model_rgba_sha256": "71cc3a8b3e27a2d34bc1f6cfd2eca97a08958f5cc501ebcbbbf927e4b07e3e3a",
+      "pixels": [
+        1800,
+        950
+      ],
+      "thumb": "front-640.webp",
+      "thumb_sha256": "f84a0b5814c6d82bf7f89c85b81405e4f1cd54da9b45c28cfccead53f3ac5bd7",
+      "thumb_bytes": 10640,
+      "lossless": "front.webp",
+      "lossless_sha256": "99dc9a60860d76247a97ea3c50da8c999ee86be6d6e7e1e6fa89c837d2a4b15d",
+      "lossless_bytes": 460174,
+      "thumb_repo_path": "docs/display/catalog/5b6456182af82ca7f1f83c34-640.webp"
+    },
+    "rear": {
+      "source": "previews/rear.png",
+      "source_sha256": "74c08ef6d044a8ee73795e95c5d8f6d09d5d05f7f65fb0a053d59c1cc1ad9eef",
+      "model_rgba_sha256": "4ead90ee44f479393c456b5e39c31cc7663702dd7a7f3441b51410ff2ab0ff11",
+      "pixels": [
+        1800,
+        950
+      ],
+      "thumb": "rear-640.webp",
+      "thumb_sha256": "1066f11e6bedcfe46181bd1b5274ea644308bb6348397cbaf50ea523b15b896d",
+      "thumb_bytes": 9026,
+      "lossless": "rear.webp",
+      "lossless_sha256": "b491b7e8e1ee14d8dacf65657d509fa7555c5aa7ae44f3aae28043a9ec6f44f2",
+      "lossless_bytes": 338376
+    },
+    "north_elevation": {
+      "source": "previews/north_elevation.png",
+      "source_sha256": "32f54eaa3d5a1c57df9af5dd02e0054d7f03f2a7fb8179a6b6c701b0bcb45e90",
+      "model_rgba_sha256": "de8048d38b82382f3916baa73dddebee1bebf03a7abdf764f37885b62f5f91be",
+      "pixels": [
+        1800,
+        950
+      ],
+      "thumb": "north_elevation-640.webp",
+      "thumb_sha256": "f6fd120671d4afa90ceb082efef143e15eda71b1dda7e0c02467a54e74226b56",
+      "thumb_bytes": 5612,
+      "lossless": "north_elevation.webp",
+      "lossless_sha256": "f08bc029494c65201f8bf8e28f570da10d1965d1bb447fd98578f440cf13271c",
+      "lossless_bytes": 487864
+    },
+    "south_elevation": {
+      "source": "previews/south_elevation.png",
+      "source_sha256": "64f575d28fdfbdc805fbfe66af7b966346fe1ff542ec9828e57208c598cb2cc5",
+      "model_rgba_sha256": "51f74b045e1f969e7bb12e3cca1ed0ae9042779025611365ca7538f69c299560",
+      "pixels": [
+        1800,
+        950
+      ],
+      "thumb": "south_elevation-640.webp",
+      "thumb_sha256": "816ef197241ed732f5526a48b6330a34892415c5066093a031e0bcbd5bb3cc49",
+      "thumb_bytes": 6436,
+      "lossless": "south_elevation.webp",
+      "lossless_sha256": "69195852c27898d6f2fb1509c4020a2f56b483319eb90742787570fd36087807",
+      "lossless_bytes": 467370
+    },
+    "east_elevation": {
+      "source": "previews/east_elevation.png",
+      "source_sha256": "ba4cdc71686ec404c704b2f1cb92a3ced0d8806a9fdd4db176472e44a2049966",
+      "model_rgba_sha256": "d64958b60bd7fb14cbb393b1dd3595ef8663afefd7b18965df4906f27c3ee4a3",
+      "pixels": [
+        1800,
+        950
+      ],
+      "thumb": "east_elevation-640.webp",
+      "thumb_sha256": "70aa2ef473852d4510c3eb4f342f99490fdee029ee48f88fa05e71d14e632916",
+      "thumb_bytes": 6392,
+      "lossless": "east_elevation.webp",
+      "lossless_sha256": "48febd789f11f6cc2e83b269b4251b69464a9ad6ffc0fb769acf1405c4474837",
+      "lossless_bytes": 359528
+    },
+    "west_elevation": {
+      "source": "previews/west_elevation.png",
+      "source_sha256": "e05213dbcd59f7dbe5feda0dcd43eae98c1beabb491879cd220d4956f64cfc65",
+      "model_rgba_sha256": "3c743d87b8e632e41f5dd29d18f7f3e4f1e4e6245aef659785e27de24289d984",
+      "pixels": [
+        1800,
+        950
+      ],
+      "thumb": "west_elevation-640.webp",
+      "thumb_sha256": "55914e9eda8d2f073bb2daefd431758ca1b5bccaad24ed7b71f954913917a8c3",
+      "thumb_bytes": 5864,
+      "lossless": "west_elevation.webp",
+      "lossless_sha256": "20ea52c7d4738968bcdc19cc058463c705d71904f66dc9d02a921e097c378daf",
+      "lossless_bytes": 365068
+    },
+    "top": {
+      "source": "previews/top.png",
+      "source_sha256": "6d2a31d42d75dd69ba62f69bccfa2706bc26b6c12ede447326232483f4e800d3",
+      "model_rgba_sha256": "28dd456bf4d1580fdb64f31f6f0bcc2ac1dc15051cb73a96edd8ea8066b36cb6",
+      "pixels": [
+        1800,
+        950
+      ],
+      "thumb": "top-640.webp",
+      "thumb_sha256": "c6eb6b4cc0537d6e508f92067ed7a17b37ab1195d0208a63a62b1a0e7d6ed7ff",
+      "thumb_bytes": 3484,
+      "lossless": "top.webp",
+      "lossless_sha256": "0eb4b1eb3462edb81d76eeff448117a8de5862c6c0037f96795bb407ffe1edbe",
+      "lossless_bytes": 571904
+    },
+    "north_detail": {
+      "source": "previews/north_detail.png",
+      "source_sha256": "6106143a5a033862fdd3498e66f3a1efb877ce185f8ab4e8b59cb04e2c61d23a",
+      "model_rgba_sha256": "0d4456465fbae881bcd0ad0b7469a304f72fe8dd628e5b0f7e715bd1943d7b50",
+      "pixels": [
+        1800,
+        950
+      ],
+      "thumb": "north_detail-640.webp",
+      "thumb_sha256": "a0fffc65d53e3b4f2a13544cbbafd76acd964a46bef1dfdfcad938d7c51b06ad",
+      "thumb_bytes": 14904,
+      "lossless": "north_detail.webp",
+      "lossless_sha256": "beb4ecfd5be676d5ed1f1192db031cd558b321f5e62befa9aa7b8e153614f56a",
+      "lossless_bytes": 816320
+    },
+    "south_detail": {
+      "source": "previews/south_detail.png",
+      "source_sha256": "8062e5de9fc4881d95544b79c63bf8cbad9ee986d9313a2074c1d191494faf01",
+      "model_rgba_sha256": "608821d9c065d18d2c0bd5aa7155647ce29bec1087738d53884d42a0099d2570",
+      "pixels": [
+        1800,
+        950
+      ],
+      "thumb": "south_detail-640.webp",
+      "thumb_sha256": "dc0783f9aa9d8f3768adeaf8563fe4f3c9198c2a6614104f49f99afa09d489b9",
+      "thumb_bytes": 21044,
+      "lossless": "south_detail.webp",
+      "lossless_sha256": "7ce01550635b0b4e40283557bb8c2174ef13aeff2faf97cded34bced50ddb00b",
+      "lossless_bytes": 763944
+    }
+  },
+  "mismatch": [],
+  "view_count": 9,
+  "original_archive_sha256": {
+    "previews/east_elevation.png": "ba4cdc71686ec404c704b2f1cb92a3ced0d8806a9fdd4db176472e44a2049966",
+    "previews/front.png": "9c2e02b2635ec5489105bb2e15e7dd9607b77024d5937a61410d920ae88f0372",
+    "previews/north_detail.png": "6106143a5a033862fdd3498e66f3a1efb877ce185f8ab4e8b59cb04e2c61d23a",
+    "previews/north_elevation.png": "32f54eaa3d5a1c57df9af5dd02e0054d7f03f2a7fb8179a6b6c701b0bcb45e90",
+    "previews/rear.png": "74c08ef6d044a8ee73795e95c5d8f6d09d5d05f7f65fb0a053d59c1cc1ad9eef",
+    "previews/south_detail.png": "8062e5de9fc4881d95544b79c63bf8cbad9ee986d9313a2074c1d191494faf01",
+    "previews/south_elevation.png": "64f575d28fdfbdc805fbfe66af7b966346fe1ff542ec9828e57208c598cb2cc5",
+    "previews/top.png": "6d2a31d42d75dd69ba62f69bccfa2706bc26b6c12ede447326232483f4e800d3",
+    "previews/west_elevation.png": "e05213dbcd59f7dbe5feda0dcd43eae98c1beabb491879cd220d4956f64cfc65"
+  },
+  "model_sha256": {
+    "model.3mf": "0e157fe6b6133242d3498b643c3925e2b69d96c7143e030a29a5bd6f93a6f646",
+    "model.stl": "03284a59ed5ae0dcd68d9cbbf12b2ca984e96a98a91ee463a1e804b3199a66d6",
+    "scene.blend": "10c12dc975aeef8a1cd6ea66c77a309a18b7a3c68b80d89b44bd1c1d38946c3d",
+    "mesh-data.npz": "40b246169c918104ca4ec1ceff1840fe04c438007a33989bfc41db8108666b36",
+    "editable-parts.json": "cd9c6664f350bc815299b98db2b96ff57052b206286f584f4afadfed0c0dd30f",
+    "construction-parts.json": "a92cdc4395ac67ad25bd189b77c1139824a791ab25d231da2cf02d3a2e4ead67",
+    "render_model.py": "8951bbbba5729299cee76e0d52b8404acc365a867ea1aea34014d74375944f5a"
+  },
+  "input_qa": {
+    "BLEND-QA.json": "d0a5e95b1174c7e2206d48d6eb506c2cdfd84555603a0c6a93951bfe1b9518b1",
+    "QA.json": "50fe98e89ebf861be937d8c37d04fbc13952247d7eeab15ff16957e91bc77edc",
+    "render-manifest.json": "01eb099990cf4b9e98d8de534adbe9ff2104ec52b4e12082cccbf64ded342f22",
+    "REBUILD-QA.json": "574e85fa4082f21ed87db4a92c7e0a126468819c476af2201b75b937b34aca2a",
+    "review/visual-review.json": "269f6c8d5cbebf9c8597cb85b0450579deeb07a94ea85e27b89190f9a6e6817d",
+    "normalize_previews.py": "1e71ea3af7fa3969355bca80493f8d2fc8a11990dd7bfea8323c636a823aec2c"
+  },
+  "scope": "Source-limited simplified historical exterior study; exact decoded full-size display pixels. No geometry/material edits, current-condition survey or physical-print claim.",
+  "inline_old": 14311381,
+  "inline_new": 83402,
+  "full": 4630548
+}
