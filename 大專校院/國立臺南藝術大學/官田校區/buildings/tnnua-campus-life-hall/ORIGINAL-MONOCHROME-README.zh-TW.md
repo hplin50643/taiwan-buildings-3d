@@ -1,10 +1,12 @@
 # 國立臺南藝術大學｜生活機能館
 
+> 此頁保留轉換前的單色模型說明，不代表現行局部補色模型。請見[現行模型頁](README.md)。
+
 ## 模型預覽
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>![正面](previews/front.png) | 背面（未見部分按詳頁明示簡化）<br>![背面](previews/rear.png) |  |
+| 正面<br>[正面（歷史 PNG）](https://github.com/hplin50643/taiwan-buildings-3d/blob/3922fd278882ab0c83a0426df57e2eba631a848b/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8D%97%E8%97%9D%E8%A1%93%E5%A4%A7%E5%AD%B8/%E5%AE%98%E7%94%B0%E6%A0%A1%E5%8D%80/buildings/tnnua-campus-life-hall/previews/front.png) | 背面（未見部分按詳頁明示簡化）<br>[背面（歷史 PNG）](https://github.com/hplin50643/taiwan-buildings-3d/blob/3922fd278882ab0c83a0426df57e2eba631a848b/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8D%97%E8%97%9D%E8%A1%93%E5%A4%A7%E5%AD%B8/%E5%AE%98%E7%94%B0%E6%A0%A1%E5%8D%80/buildings/tnnua-campus-life-hall/previews/rear.png) |  |
 
 公開外觀影像推估的獨立縮尺建築模型，含底座最長150 mm。不是測繪、竣工圖或同比例全校模型；無可信實際尺寸，故不標示1:N。
 
@@ -15,7 +17,7 @@
 - model.stl：毫米單件列印網格
 - scene.blend：可編輯的實際STL網格、攝影機與材質
 - build_model.py：可攜獨立Python建模程式，旁邊requirements.txt列出已用依賴
-- previews/front.png、rear.png、elevation.png：實際STL渲染
+- 固定版本的歷史單色渲染：[正面](https://github.com/hplin50643/taiwan-buildings-3d/blob/3922fd278882ab0c83a0426df57e2eba631a848b/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8D%97%E8%97%9D%E8%A1%93%E5%A4%A7%E5%AD%B8/%E5%AE%98%E7%94%B0%E6%A0%A1%E5%8D%80/buildings/tnnua-campus-life-hall/previews/front.png) · [背面](https://github.com/hplin50643/taiwan-buildings-3d/blob/3922fd278882ab0c83a0426df57e2eba631a848b/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8D%97%E8%97%9D%E8%A1%93%E5%A4%A7%E5%AD%B8/%E5%AE%98%E7%94%B0%E6%A0%A1%E5%8D%80/buildings/tnnua-campus-life-hall/previews/rear.png) · [立面](https://github.com/hplin50643/taiwan-buildings-3d/blob/3922fd278882ab0c83a0426df57e2eba631a848b/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8D%97%E8%97%9D%E8%A1%93%E5%A4%A7%E5%AD%B8/%E5%AE%98%E7%94%B0%E6%A0%A1%E5%8D%80/buildings/tnnua-campus-life-hall/previews/elevation.png)
 - sources.json：公開來源與查閱日期
 - validation.json：原檔法線、水密、邊及頂點流形、單表面、體積、尺寸、獨立重建hash及Blender一致性
 - layer-check.json：每0.2 mm截面封閉與0.8 mm XY薄特徵幾何篩查
