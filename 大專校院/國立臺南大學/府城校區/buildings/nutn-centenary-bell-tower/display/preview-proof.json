@@ -1,0 +1,142 @@
+{
+  "revision": "89d87b9ad7cb04a38a887ed0ce030bf0255f9783",
+  "blender": "4.3.2",
+  "models": {
+    "model.stl": "db5595375d8b1a008cb3cb29a35c57ac2adb72061ca9233ce259662e70f1d316",
+    "scene.blend": "f57af995c243256bd33d1c1ffbbe850dc8dfdee59868968b515e9deeca4b0309",
+    "model.3mf": "5b438d33512dea5d6bb1427a1a7275ef9da287130c851b35ca5d60a9d100905f",
+    "mesh-data.npz": "25d596cb8ec740ea8d02caf98bce29648662aceecb8b325a5a57b2e1ac46d856",
+    "construction-parts.json": "c6dfe0f5ae546474a9ec91c4fd442d8e0ce9fd22e3d42a28121306ed0c0ff93f",
+    "editable-parts.json": "6320653a3fa7bfc683bd39c97202f6e9304c5345e75fe40e52262b829212ed4f",
+    "render_model.py": "a6cb6bc2b62cd5cae84f66661028ca36cdc253aa38b28ee8dd1e829cb4a3a73e",
+    "render-manifest.json": "0e724876a2b2ea3da9e97e9aad5da38e9bfd5f7a408cb7833e32fbc1985a21d0"
+  },
+  "views": {
+    "front": {
+      "source_path": "previews/front.png",
+      "source_sha256": "567ee5ea86cd5f3faa2158a90e81f3ec91451e1382ca108584d00d2189373222",
+      "source_bytes": 1160057,
+      "rgba_sha256": "97e99947d0ba49fb5a842489b059fde67dc538d3cd440269986640544f65d634",
+      "size": [
+        1200,
+        900
+      ],
+      "webp": "display/front.webp",
+      "webp_sha256": "5e901bed6bb0313f4d40fbd65666e4d41c47235a3de6a13892157abeaf538702",
+      "webp_bytes": 265854,
+      "thumbnail": "../../../../../docs/display/catalog/837524ab3dcca9d7c9857940-640.webp",
+      "thumbnail_sha256": "fb3cf2444b42603992cd3b0d4542b8df34a839cfc662b64b3826d54e1880f0ff",
+      "thumbnail_bytes": 6464,
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "label": "正面立體"
+    },
+    "front_elevation": {
+      "source_path": "previews/front_elevation.png",
+      "source_sha256": "ae75063e22b7077c87e904f689b8caf5965694ca95aacf64960ef3e358331417",
+      "source_bytes": 1192641,
+      "rgba_sha256": "9b09965ed848041ca4564cdf01d1cefc61dac35955a0e04211941a704d851002",
+      "size": [
+        1200,
+        900
+      ],
+      "webp": "display/front_elevation.webp",
+      "webp_sha256": "4a13bf58eb49bf0a075461f53358b2382c8335fdc3eddb4dd011326e12b2618a",
+      "webp_bytes": 284644,
+      "thumbnail": "display/front_elevation-640.webp",
+      "thumbnail_sha256": "8250e1482bd0670e50f58c014fef0e935f0b5fd58c14870cd9201c2303c22bb4",
+      "thumbnail_bytes": 5568,
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "label": "正立面"
+    },
+    "rear": {
+      "source_path": "previews/rear.png",
+      "source_sha256": "6dfa4297a9a3db51f47b2a90a6edf8b185897c43c00aed4d138fa4280754037b",
+      "source_bytes": 1197487,
+      "rgba_sha256": "8242ff9b56f5bc56583863aa5d7594b33e2db171f8d063f03d87f0c0fc8607ae",
+      "size": [
+        1200,
+        900
+      ],
+      "webp": "display/rear.webp",
+      "webp_sha256": "10695ad52d56ce0b91102ca7fa0bb73b114324b95b615bbd15d062048722a378",
+      "webp_bytes": 294372,
+      "thumbnail": "display/rear-640.webp",
+      "thumbnail_sha256": "755fce218b64e67bd39f929fc4bce60911cbab58174467306d72622d4deeeb32",
+      "thumbnail_bytes": 6630,
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "label": "背斜視"
+    },
+    "left_end": {
+      "source_path": "previews/left_end.png",
+      "source_sha256": "377da93686b77af1e4038dddaa791f0d9022228e7d7a53f7473049e3dd1a8a00",
+      "source_bytes": 1188971,
+      "rgba_sha256": "c3c25ce986a0384282520c31f9e66574a99d7a2ba6b2a1f62865ca1fd47e68cd",
+      "size": [
+        1200,
+        900
+      ],
+      "webp": "display/left_end.webp",
+      "webp_sha256": "b97367c17852c013bbda697431f61ae91e8dfc7aab5b368b602f355c5d5dca75",
+      "webp_bytes": 286412,
+      "thumbnail": "display/left_end-640.webp",
+      "thumbnail_sha256": "ff8e6b4f115e4e4f15dc17f21f242df6837a0c793077b5342d105eab23666dc5",
+      "thumbnail_bytes": 6716,
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "label": "左端"
+    },
+    "top": {
+      "source_path": "previews/top.png",
+      "source_sha256": "dd7fa05f08365a03a401f9617c3acdb83e9a9c37af31cd3dd69435060a791f7f",
+      "source_bytes": 1245985,
+      "rgba_sha256": "edf78727510b9fef61d60bb572f527350f3e4c5259e363244f77851f72125778",
+      "size": [
+        1200,
+        900
+      ],
+      "webp": "display/top.webp",
+      "webp_sha256": "27bb81cd11473861dae684c6b288914f170152fd643b4be523bb8bd608da3cfe",
+      "webp_bytes": 444554,
+      "thumbnail": "display/top-640.webp",
+      "thumbnail_sha256": "e286f474c9baef177fe88924b3c4e3d4d88d5be360321684cd4fd53e6401a28d",
+      "thumbnail_bytes": 12824,
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "label": "頂視"
+    },
+    "entry_detail": {
+      "source_path": "previews/entry_detail.png",
+      "source_sha256": "5d6ef68c18750268f3e80da3aaabcb09443be3127d1c2e96fe5da23788066e43",
+      "source_bytes": 1281892,
+      "rgba_sha256": "e1b6822bfdaa29294ad53af21a5a2dd6320d3b556187ff07b8b5cc30d7267119",
+      "size": [
+        1200,
+        900
+      ],
+      "webp": "display/entry_detail.webp",
+      "webp_sha256": "3c198045ec967c76266a2e679514e046291521f66e7724edd331acc8a79a57d5",
+      "webp_bytes": 364948,
+      "thumbnail": "display/entry_detail-640.webp",
+      "thumbnail_sha256": "bd3e8d14138405f18449c05afc78548fa6f4553d11be43cbe37ef7e0a18f0718",
+      "thumbnail_bytes": 8266,
+      "thumbnail_size": [
+        640,
+        480
+      ],
+      "label": "入口近景"
+    }
+  }
+}
