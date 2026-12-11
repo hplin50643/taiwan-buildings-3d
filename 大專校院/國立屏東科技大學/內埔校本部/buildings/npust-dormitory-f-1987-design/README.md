@@ -2,12 +2,18 @@
 
 ## 模型圖片（實際三維渲染）
 
-| 正面與全景 | 背面與側面 | 屋頂與細部 |
-|---|---|---|
-| ![歷史外殼預覽](preview.png) | ![背面全景](rear.png) | ![屋頂](top.png) |
-| ![正向立面](south.png) | ![背向立面](north.png) | ![左側](west.png) |
-| ![右側](east.png) | ![可見入口](entrance-detail.png) | ![相向錯階屋頂](stepped-roof-detail.png) |
-| ![浴廁翼立面](bathing-facade-detail.png) |  |  |
+下列十張無字展示圖由現行模型重繪並核對；點擊縮圖可開啟全尺寸無失真 WebP。
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![歷史外殼預覽](display/preview-640.webp)](display/preview.webp) | [![背面全景](display/rear-640.webp)](display/rear.webp) | [![屋頂](display/top-640.webp)](display/top.webp) |
+| 歷史外殼預覽 | 背面全景 | 屋頂 |
+| [![正向立面](display/south-640.webp)](display/south.webp) | [![背向立面](display/north-640.webp)](display/north.webp) | [![左側](display/west-640.webp)](display/west.webp) |
+| 正向立面 | 背向立面 | 左側 |
+| [![右側](display/east-640.webp)](display/east.webp) | [![可見入口](display/entrance-detail-640.webp)](display/entrance-detail.webp) | [![相向錯階屋頂](display/stepped-roof-detail-640.webp)](display/stepped-roof-detail.webp) |
+| 右側 | 可見入口 | 相向錯階屋頂 |
+| [![浴廁翼立面](display/bathing-facade-detail-640.webp)](display/bathing-facade-detail.webp) |  |  |
+| 浴廁翼立面 |  |  |
 
 ## 範圍與來源
 
@@ -39,7 +45,7 @@ A1-3與A2-22圖欄「76.4」對應1987年4月；A1-3另有76.6第三次修訂，
 
 ## 檔案與重現
 
-`model.stl`、含色彩的 `model.3mf`、`scene.blend`、原始數據`mesh.npz`、十張PNG及完整程式均附。格式單位為 **mm**，比例 **1:200**。以`requirements.txt`建立Python環境後：
+[STL](model.stl)、含色彩的 [3MF](model.3mf)、[Blender 場景](scene.blend)、原始數據 `mesh.npz`、十張無失真 WebP 與完整程式均附。格式單位為 **mm**，比例 **1:200**。以`requirements.txt`建立Python環境後：
 
 ```bash
 python build_model.py
@@ -49,7 +55,7 @@ blender -b -t 4 --python render_model.py
 blender -b --python verify_scene.py
 ```
 
-使用NumPy、trimesh、manifold3d；渲染以Blender 4.3.2／Cycles 64樣本製作。中文字型若系統提供Noto Sans CJK則使用，否則顯示英文範圍說明。渲染標示是場景文字，不進STL／3MF建築網格。完整重建與各格式／場景檢查結果見相應QA檔。
+使用NumPy、trimesh、manifold3d；渲染以Blender 4.3.2／Cycles 64樣本製作。場景保留原有歷史說明物件，但現行渲染隱藏場景文字、背板及印記；三者均不屬於 STL／3MF 建築網格。重繪程式會在執行資料夾寫入 PNG 中間檔，建議在副本中執行。另裝 Pillow 後，執行 `python verify_display.py` 可校驗 WebP；現行檔案與歷史 PNG 的校驗範圍見 [WEBP-CHECKSUM-SCOPE.md](WEBP-CHECKSUM-SCOPE.md)。完整重建與各格式／場景檢查結果見相應QA檔。
 
 ## 列印與權利限制
 
