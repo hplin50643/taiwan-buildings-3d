@@ -4,14 +4,22 @@
 
 **依逐張修訂圖協調的歷史設計重建，非現況測繪、非完整竣工實錄；未實際列印。** 一個連通主館含裙房、講堂、錯位住院翼與屋塔，不將不同院名拆成多棟。僅外觀，不呈現病人、醫療設備、內部配置或安全設施。
 
-| 視圖 | 視圖 | 視圖 |
-| --- | --- | --- |
-| ![總覽](preview.png) | ![後側總覽](rear.png) | ![南向](front.png) |
-| ![北向](back.png) | ![西向](west.png) | ![東向](east.png) |
-| ![俯視](top.png) | ![裙房細節](podium-detail.png) | ![40座採光罩](rooflights-detail.png) |
-| ![屋塔細節](tower-detail.png) |  |  |
+十張圖使用既有歷史設計模型。點縮圖可看 1200 × 900 無損 WebP；細部圖刻意局部取景。現行展示無畫面標注，材質顏色為建模示意，非現況照片。
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![總覽](../../../../../docs/display/catalog/fa2b0851cececab673391599-640.webp)](display/preview.webp) | [![後側總覽](display/rear-640.webp)](display/rear.webp) | [![南向](display/front-640.webp)](display/front.webp) |
+| 總覽 | 後側總覽 | 南向 |
+| [![北向](display/back-640.webp)](display/back.webp) | [![西向](display/west-640.webp)](display/west.webp) | [![東向](display/east-640.webp)](display/east.webp) |
+| 北向 | 西向 | 東向 |
+| [![俯視](display/top-640.webp)](display/top.webp) | [![裙房細節](display/podium-detail-640.webp)](display/podium-detail.webp) | [![40座採光罩](display/rooflights-detail-640.webp)](display/rooflights-detail.webp) |
+| 俯視 | 裙房細節 | 40座採光罩 |
+| [![屋塔細節](display/tower-detail-640.webp)](display/tower-detail.webp) |  |  |
+| 屋塔細節 |  |  |
 
 ## 2. 檔案與重建
+
+[現行 SHA-256](SHA256SUMS) · [校驗範圍](CHECKSUM-SCOPE.md)
 
 - [STL](model.stl)／[含材質 3MF](model.3mf)／[Blender 場景](scene.blend)。單位 mm、比例 **1:400**。
 - `build_model.py`、`geometry_helpers.py`、`geometry_controls.json` 是可重現數值幾何；`opening-controls.json` 與 `opening-revisions.json` 記錄圖量開口及轉角裁切，不附原圖。
