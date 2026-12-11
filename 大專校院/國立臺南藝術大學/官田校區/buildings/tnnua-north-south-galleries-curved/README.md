@@ -2,12 +2,18 @@
 
 **屋頂、外側及混材主牆未完成分色。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。南北兩翼保留同一模型群／同一slug，不分成兩套。
 
+十張圖沿用現有局部補色模型的視角。點縮圖可看 1200 × 900 無損 WebP。
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![總覽](../../../../../docs/display/catalog/a9d24906b0e13e3b6761da0d-640.webp)](display/preview.webp) | [![背側](display/rear-640.webp)](display/rear.webp) | [![正面](display/front-640.webp)](display/front.webp) |
 | 總覽 | 背側 | 正面 |
-|---|---|---|
-|![總覽](preview.png)|![背側](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂面](top.png)|![左內庭上緣](entry-detail.png)|![右內庭上緣](facade-detail.png)|
-|![雙翼曲線](roof-detail.png)|||
+| [![背面](display/back-640.webp)](display/back.webp) | [![西側](display/west-640.webp)](display/west.webp) | [![東側](display/east-640.webp)](display/east.webp) |
+| 背面 | 西側 | 東側 |
+| [![頂面](display/top-640.webp)](display/top.webp) | [![左內庭上緣](display/entry-detail-640.webp)](display/entry-detail.webp) | [![右內庭上緣](display/facade-detail-640.webp)](display/facade-detail.webp) |
+| 頂面 | 左內庭上緣 | 右內庭上緣 |
+| [![雙翼曲線](display/roof-detail-640.webp)](display/roof-detail.webp) |  |  |
+| 雙翼曲線 |  |  |
 
 ## 材色範圍
 同 `tnnua-north-south-galleries-curved` 原項目，same-item、count_delta=0。**3680 原三角面、STL與build_model.py字節不變**，不切面；原公開包無OBJ，不假稱保留。
@@ -21,13 +27,13 @@
 原照私存，不公開／貼圖；未確認CC／再散布授權，不保證商用。HEX為名義白色族非校準色票；無人物或字樣建模。
 
 ## 格式與列印
-[原STL](model.stl) · [逐面材色3MF](appearance.3mf) · [Blender](scene.blend)
+[原STL](model.stl) · [逐面材色3MF](appearance.3mf) · [Blender](scene.blend) · [現行 SHA-256](SHA256SUMS)
 150×140mm原展示底座，照片近似非精測比例。STL無色；3MF／Blender真逐面材。兩材標籤不是驗證兩色／四色耗材切片；**未實際列印**，無切片路徑。
 
 ## 重建與 QA
 原 `build_model.py` → `colorize_model.py` → `export_appearance.py` → `validate_color.py`；Blender `render_color.py`／`verify_color_scene.py`。
 原字節／三角multiset、閉合正體積、3MF面材、完整隔離原build＋color重建、scene重開、十圖1200×900與圖文hash核對，程序不取代來源人工核。
-原README、單色previews／render／validation留存歷程，不冒充新QA；沒有刪檔。
+原始 PNG 與舊版文件保留於固定歷史版本，不混入當前展示。見[現行校驗與歷史版本](CHECKSUM-SCOPE.md)。
 
 ## English scope
 Partial color only:136 existing inner-court upper coping vertical faces,68 per arm, nominaloffwhite. Both gallery arms remain ONE model/slug. All3544 other faces neutral. Original3680 triangles andgeometry unchanged;no originalOBJ. Finite128gon chord/allvertex selection, notnormal or centroid cut. Unknown photo capture dates, no current survey. Not testprinted or validatedfilament slicing.
