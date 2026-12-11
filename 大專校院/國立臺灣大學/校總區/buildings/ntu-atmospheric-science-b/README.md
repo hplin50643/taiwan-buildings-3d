@@ -2,12 +2,20 @@
 
 **僅既有淺框與門廊陰影；磚牆、深窗與實板分色未完成。** 原大面跨不同材料界線，保留中性而不切三角面補色。這不是全館精確滿色，2010 官照色族不代表 2026 現況。
 
-| 總覽 | 背側 | 正面 |
-|---|---|---|
-| ![總覽](preview.png) | ![背側](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![左側](west.png) | ![右側](east.png) |
-| ![頂面](top.png) | ![門廊](entry-detail.png) | ![窗框](facade-detail.png) |
-| ![屋面](roof-detail.png) |  |  |
+## 模型預覽
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![總覽](display/preview-640.webp)](display/preview.webp) | [![背側斜視](display/rear-640.webp)](display/rear.webp) | [![正面](display/front-640.webp)](display/front.webp) |
+| 總覽 | 背側斜視 | 正面 |
+| [![背面](display/back-640.webp)](display/back.webp) | [![左側](display/west-640.webp)](display/west.webp) | [![右側](display/east-640.webp)](display/east.webp) |
+| 背面 | 左側 | 右側 |
+| [![頂面](display/top-640.webp)](display/top.webp) | [![門廊細部](display/entry-detail-640.webp)](display/entry-detail.webp) | [![窗框細部](display/facade-detail-640.webp)](display/facade-detail.webp) |
+| 頂面 | 門廊細部 | 窗框細部 |
+| [![屋面細部](display/roof-detail-640.webp)](display/roof-detail.webp) |  |  |
+| 屋面細部 |  |  |
+
+點縮圖可開啟原尺寸無損 WebP。
 
 ## 材色範圍
 - 同一 `ntu-atmospheric-science-b` 項目更新，count_delta=0；4270 個原三角形及座標不變。原 STL、OBJ、build_model.py 原位元組保留，不新增館舍、牆、窗或切面。
@@ -25,7 +33,7 @@
 3MF basic materials 與 Blender 實際面材質可視化；STL 本身不含色。三種材質標籤不是已驗證三色/四色耗材切片專案。毫米單位，原模型含底座150 mm長，非實測比例。未實際列印，未產生切片工具路徑；門廊懸垂、細框及支撐仍需使用者檢查。
 
 ## 重建與 QA
-以原 requirements 安裝依賴後依序執行 `build_model.py`、`colorize_model.py`、`export_appearance.py`、`validate_color.py`；Blender 執行 `render_color.py`，再執行 `verify_color_scene.py`。
-`COLOR-FORMAT-GEOMETRY-QA.json` 記錄原 STL byte hash、逐三角座標、閉合正體積、3MF 幾何/材質索引與完整隔離重建。`SCENE-QA.json` 重開場景檢查真正指派材質，`DELIVERY-QA.json` 綁定十圖及 mesh hash；程式 QA 不取代人工來源/外觀核對。
+如需數位重建，先將套件複製到隔離的工作資料夾，避免覆寫交付檔。以原 requirements 安裝依賴後依序執行 `build_model.py`、`colorize_model.py`、`export_appearance.py`、`validate_color.py`；Blender 執行 `render_color.py`，再執行 `verify_color_scene.py`。
+`COLOR-FORMAT-GEOMETRY-QA.json` 記錄原 STL byte hash、逐三角座標、閉合正體積、3MF 幾何/材質索引與完整隔離重建。`SCENE-QA.json` 重開場景檢查真正指派材質，`DELIVERY-QA.json` 綁定十圖及 mesh hash；程式 QA 不取代人工來源/外觀核對。現行圖檔與歷史證據分開，見[展示圖與校驗範圍](WEBP-CHECKSUM-SCOPE.md)和[現行 SHA-256](SHA256SUMS)。
 
-舊 `previews/`、`render_preview.py` 及舊 validation 等原檔保留供歷程，它們是單色舊版，不能取代上方新十圖與新材色 QA。不刪任何原件。
+舊 `previews/`、`render_preview.py` 及舊 validation 等原檔保留供歷程，它們是單色舊版，不能取代上方新十圖與新材色 QA。現行展示 PNG 已移至固定提交留存；模型原件未更動。
