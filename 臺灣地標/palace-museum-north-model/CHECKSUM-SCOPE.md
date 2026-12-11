@@ -1,11 +1,19 @@
-# 本版核對範圍
+# 現行與歷史校驗
 
-SHA256SUMS 僅列本次本機審核包內的檔案，不包含 SHA256SUMS 本身。這些檔案構成目前的幾何、材色、3MF／Blender、十張預覽、重建腳本、說明及本版 QA。
+- [現行 SHA-256](SHA256SUMS) 核對本次展示、模型及現行 QA 文件；根目錄共用封面由 `verify_display.py` 額外核對。
+- 安裝 Pillow 後執行 `python verify_display.py`，比對完整 WebP 的解碼像素、縮圖、模型及圖檔證據雜湊。此版只更新圖檔與連結；原 2,781 頂點、5,558 面及 993 個由中性色改色的原面不變，不是精測或實際試印。
+- [轉檔證據](display/preview-proof.json) 綁定原圖與新圖的雜湊。原 DELIVERY-QA 是當時本機審查紀錄，不是發布回執；其 PNG 校驗對應下列固定歷史檔。原 SHA256SUMS.txt、FREEZE-MANIFEST.json、PUBLICATION-SUPPLEMENT-MANIFEST.json 與更早獨立報告也保持原樣，不重認證為本版測試。
+- 來源原圖、來源 HTML、私人比對工作檔、日誌與 Blender 備份不在模型包。原圖非貼圖、不隨模型分享。共用材料用語與原說明範圍不變。
 
-這是現有模型的局部修補，不是整個 GitHub 儲存庫鏡像。本機包未下載的遠端歷史預覽、舊色版來源紀錄、舊驗證程式和舊 manifest 不是本版重新驗證的輸出。若未來整合至儲存庫，這些歷史檔可保留，但不能把它們的舊 PASS、舊照片邊界或舊雜湊當成本版證據。
+## 轉檔前 PNG（固定版本）
 
-遠端原有 SHA256SUMS.txt、FREEZE-MANIFEST.json、PUBLICATION-SUPPLEMENT-MANIFEST.json、舊 COLOR-SOURCE-REGISTER.json 及舊獨審紀錄均屬歷史。新入口由 README、FACADE-SOURCE-REGISTER.json、FACADE-COLOR-CHANGESET.json、COLOR-FORMAT-GEOMETRY-QA.json、SCENE-QA.json、NO-TEXT-QA.json、FACADE-VISUAL-QA.json 與 DELIVERY-QA.json 說明。
-
-本機精確待整合 manifest 另存，逐檔列遠端 old blob 與未發布去字基底，兩者不可混用。本版未執行任何 GitHub 寫入，也沒有遠端發布讀回或 CI 通過的宣稱。
-
-來源原圖、來源 HTML、私人比對工作檔、日誌與 Blender 備份不在模型包或 SHA256SUMS 中。原圖不是貼圖，也不隨模型分享。
+- [back.png](https://github.com/hplin50643/taiwan-buildings-3d/blob/28fef0cf023cdce03d8553bf56ca629797ab62c9/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/palace-museum-north-model/back.png)
+- [east.png](https://github.com/hplin50643/taiwan-buildings-3d/blob/28fef0cf023cdce03d8553bf56ca629797ab62c9/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/palace-museum-north-model/east.png)
+- [entry-detail.png](https://github.com/hplin50643/taiwan-buildings-3d/blob/28fef0cf023cdce03d8553bf56ca629797ab62c9/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/palace-museum-north-model/entry-detail.png)
+- [facade-detail.png](https://github.com/hplin50643/taiwan-buildings-3d/blob/28fef0cf023cdce03d8553bf56ca629797ab62c9/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/palace-museum-north-model/facade-detail.png)
+- [front.png](https://github.com/hplin50643/taiwan-buildings-3d/blob/28fef0cf023cdce03d8553bf56ca629797ab62c9/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/palace-museum-north-model/front.png)
+- [preview.png](https://github.com/hplin50643/taiwan-buildings-3d/blob/28fef0cf023cdce03d8553bf56ca629797ab62c9/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/palace-museum-north-model/preview.png)
+- [rear.png](https://github.com/hplin50643/taiwan-buildings-3d/blob/28fef0cf023cdce03d8553bf56ca629797ab62c9/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/palace-museum-north-model/rear.png)
+- [roof-detail.png](https://github.com/hplin50643/taiwan-buildings-3d/blob/28fef0cf023cdce03d8553bf56ca629797ab62c9/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/palace-museum-north-model/roof-detail.png)
+- [top.png](https://github.com/hplin50643/taiwan-buildings-3d/blob/28fef0cf023cdce03d8553bf56ca629797ab62c9/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/palace-museum-north-model/top.png)
+- [west.png](https://github.com/hplin50643/taiwan-buildings-3d/blob/28fef0cf023cdce03d8553bf56ca629797ab62c9/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/palace-museum-north-model/west.png)

@@ -1,17 +1,23 @@
 # 故宮博物院北部院區正館｜側背材色延伸修補
 
-| 彩色預覽 | 彩色預覽 | 彩色預覽 |
-|---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![左側](west.png) | ![右側](east.png) |
-| ![頂視](top.png) | ![入口細部](entry-detail.png) | ![立面細部](facade-detail.png) |
-| ![屋頂細部](roof-detail.png) | | |
+十張圖沿用現有北院正館補色模型的原視角。點縮圖可看 1200 × 900 無損 WebP。
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![前斜視](../../docs/display/catalog/101e2be36c3fd93642611018-640.webp)](display/preview.webp) | [![後斜視](display/rear-640.webp)](display/rear.webp) | [![正面](display/front-640.webp)](display/front.webp) |
+| 前斜視 | 後斜視 | 正面 |
+| [![背面](display/back-640.webp)](display/back.webp) | [![左側](display/west-640.webp)](display/west.webp) | [![右側](display/east-640.webp)](display/east.webp) |
+| 背面 | 左側 | 右側 |
+| [![頂視](display/top-640.webp)](display/top.webp) | [![入口細部](display/entry-detail-640.webp)](display/entry-detail.webp) | [![立面細部](display/facade-detail-640.webp)](display/facade-detail.webp) |
+| 頂視 | 入口細部 | 立面細部 |
+| [![屋頂細部](display/roof-detail-640.webp)](display/roof-detail.webp) |  |  |
+| 屋頂細部 |  |  |
 
 ## 本版範圍
 
-這是同一件北院正館模型的材色修補，不是新建築、南院或精確測繪。建築數及模型套件數不增加。**目前為本機審核包，未發布 GitHub。**
+這是同一件北院正館模型的材色修補，不是新建築、南院或精確測繪。建築數及模型套件數不增加。本頁只更新展示格式，不改模型或材質。
 
-本版接續已完成但尚未發布的去字版，保留無文字預覽。原始 2,781 頂點、5,558 三角面、150 × 91 × 45.799999 mm 外形、物件變換與原 STL 均不變。原已著色的 3,294 面、七個材料槽位、RGBA 與粗糙度均保留；只改原中性材料的 993 個完整三角面。
+本版接續原有去字版，保留無文字預覽。原始 2,781 頂點、5,558 三角面、150 × 91 × 45.799999 mm 外形、物件變換與原 STL 均不變。原已著色的 3,294 面、七個材料槽位、RGBA 與粗糙度均保留；只改原中性材料的 993 個完整三角面。
 
 - 631 面：原有同構斜屋坡延伸既有玉綠色。
 - 252 面：原有獨立屋脊框與角端延伸既有黃褐色。不新增屋脊、脊獸或裝飾。
@@ -23,7 +29,7 @@
 
 ## 檔案與重建
 
-[彩色 3MF](appearance.3mf) · [彩色 Blender](scene.blend) · [保留原 STL](model.stl)
+[彩色 3MF](appearance.3mf) · [彩色 Blender](scene.blend) · [保留原 STL](model.stl) · [現行 SHA-256](SHA256SUMS) · [校驗範圍](CHECKSUM-SCOPE.md)
 
 1. build_model.py 重建原 STL；原檔未改。
 2. colorize_model.py 由原 STL 重建既有前色，再依完整面邊界作本版有限延伸。
@@ -45,6 +51,6 @@
 - SCENE-QA.json、NO-TEXT-QA.json：實際 Blender 材料、變換與無字檢查。
 - FRAMING-QA.json、RENDER-CONFIG.json：相機、構圖與渲染設定。
 - FACADE-VISUAL-QA.json：十角度人工檢視及同相機原新比較。
-- DELIVERY-QA.json、SHA256SUMS：本版檔案及交付狀態。
+- DELIVERY-QA.json：原補彩本機審核紀錄，非 GitHub 發布回執；現行檔案另見 SHA256SUMS。
 
-遠端舊版的 COLOR-SOURCE-REGISTER.json、歷史報告或歷史圖像如仍保留，僅記錄先前版本，不代表本版逐面驗證。新整合時必須同時保留去字變更，不能以遠端有字 renderer 或舊 scene 覆蓋本版。精確待整合清單與遠端 old blob、去字基底雜湊另列於本機 manifest；不應直接盲目覆蓋已變動的遠端 HEAD。
+舊版 COLOR-SOURCE-REGISTER.json、歷史報告與早期預覽僅記錄先前版本，不代表本版逐面驗證。現行展示綁定無字場景與原模型，未以舊版 renderer 或場景覆蓋。
