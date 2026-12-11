@@ -2,12 +2,18 @@
 
 ## 模型圖覽
 
-| 全貌／立面 | 全貌／立面 | 全貌／細部 |
-|---|---|---|
-| ![鳥瞰](preview.png) | ![反向鳥瞰](rear.png) | ![屋頂俯視](top.png) |
-| ![長向正面](north.png) | ![長向背面](south.png) | ![左端](west.png) |
-| ![右端](east.png) | ![屋頂斷面細部](roof-section-detail.png) | ![停車架細部](rack-detail.png) |
-| ![梁與板底細部](underside-detail.png) | 細部圖為刻意局部取景 | 中性色示意，非現況照片 |
+十張圖使用既有歷史設計模型。點縮圖可看 1200 × 900 無損 WebP；細部刻意局部取景。中性色為示意，非現況照片。
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![鳥瞰](../../../../../docs/display/catalog/nchu-bicycle-shelter-1985-design-640.webp)](display/preview.webp) | [![反向鳥瞰](display/rear-640.webp)](display/rear.webp) | [![屋頂俯視](display/top-640.webp)](display/top.webp) |
+| 鳥瞰 | 反向鳥瞰 | 屋頂俯視 |
+| [![長向正面](display/north-640.webp)](display/north.webp) | [![長向背面](display/south-640.webp)](display/south.webp) | [![左端](display/west-640.webp)](display/west.webp) |
+| 長向正面 | 長向背面 | 左端 |
+| [![右端](display/east-640.webp)](display/east.webp) | [![屋頂斷面細部](display/roof-section-detail-640.webp)](display/roof-section-detail.webp) | [![停車架細部](display/rack-detail-640.webp)](display/rack-detail.webp) |
+| 右端 | 屋頂斷面細部 | 停車架細部 |
+| [![梁與板底細部](display/underside-detail-640.webp)](display/underside-detail.webp) |  |  |
+| 梁與板底細部 |  |  |
 
 ## 建築身分與版本
 
@@ -28,6 +34,8 @@
 - A41 的 43.8 cm 是杆中心距；底杆中心約在鋪面上 1.25 cm。模型取鋪面＋5 cm、底杆中心＋0.0627 m、頂杆中心＋0.5007 m。三條底部縱杆、頂部縱杆、斜杆及中豎杆均保留；雙杆輪槽與細部焊接分格簡化。
 
 ## 模型檔案與製作限制
+
+[下載 STL](model.stl) · [下載 3MF](model.3mf) · [Blender 場景](scene.blend) · [現行 SHA-256](SHA256SUMS) · [校驗範圍](CHECKSUM-SCOPE.md)
 
 - `model.stl`：毫米、單一連通封閉網格，開放棚下與車架孔隙並未填實。
 - `model.3mf`：與 STL 同幾何、毫米、逐面基本材料；`scene.blend` 為實際渲染場景。
