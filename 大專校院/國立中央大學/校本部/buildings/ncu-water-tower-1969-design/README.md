@@ -2,12 +2,22 @@
 
 **局部補色未完成：只1969原設計標註「刷白水泥三道」的槽底板外露下表面142原三角呈名義白，其餘面尚未分色。不是竣工實色、現地採色或2026現況；色審不追認全幾何/列印QA。** partial_color_incomplete=true、fully_colored_exterior=false。同項 ncu-water-tower-1969-design/count_delta=0。身份 NCU Water Tower 1969 Design partial color。
 
-| 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![槽底低角](entry-detail.png) | ![左下交界](facade-detail.png) |
-| ![反側槽底](roof-detail.png) | | |
+## 現行模型預覽
+
+同一個 1969 年歷史設計色模型重繪核對。點圖可開啟 1200 × 900 無損 WebP。
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![正面斜視](display/preview-640.webp)](display/preview.webp) | [![背面斜視](display/rear-640.webp)](display/rear.webp) | [![正立面](display/front-640.webp)](display/front.webp) |
+| 正面斜視 | 背面斜視 | 正立面 |
+| [![背立面](display/back-640.webp)](display/back.webp) | [![西側](display/west-640.webp)](display/west.webp) | [![東側](display/east-640.webp)](display/east.webp) |
+| 背立面 | 西側 | 東側 |
+| [![頂視](display/top-640.webp)](display/top.webp) | [![槽底低角](display/entry-detail-640.webp)](display/entry-detail.webp) | [![槽底左下交界](display/facade-detail-640.webp)](display/facade-detail.webp) |
+| 頂視 | 槽底低角 | 槽底左下交界 |
+| [![反側槽底](display/roof-detail-640.webp)](display/roof-detail.webp) |  |  |
+| 反側槽底 |  |  |
+
+[原 STL](model.stl) · [設計色 3MF](appearance.3mf) · [Blender](scene.blend) · [校驗範圍](CHECKSUM-SCOPE.md) · [原始版本與舊驗證](original-version/README.md)
 
 ## 材色範圍
 
@@ -17,7 +27,7 @@ T1槽底板引線明示水泥粉刷／刷白水泥三道；本件只採其歷史
 
 ## 原件作用域與歷史限制
 
-完整36原檔含原3MF、3材palette、scene、mesh、8張圖及全部QA，逐byte保於original-version/；另私存original-remote。原QA只驗原子包內檔案，不誤綁新10圖/scene/palette。本根目錄為新色版，原model.stl/build_model.py字節保留，原inventory無OBJ，不捏造。舊中性混凝土/底座/蓋3展示分類不是已測實色；PREVIEW-TRANSITION.md記source-gap同項更新。
+公開原版子包 original-version/ 含當前已公開的 35 個原檔（含原 3MF、3 材 palette、scene、mesh、8 張圖與原 QA），本次全部逐位元組保留；原舊 SHA256SUMS 另留 Git 歷史／私人完整備份，不宣稱隨公開子包附送。原QA只驗原子包內檔案，不誤綁新10圖/scene/palette。本根目錄為新色版，原model.stl/build_model.py字節保留，原inventory無OBJ，不捏造。舊中性混凝土/底座/蓋3展示分類不是已測實色；PREVIEW-TRANSITION.md記source-gap同項更新。
 
 來源校核58.6.20=1969-06-20設計圖日期，非建成/拍攝/今日狀態。精確現址與保存未核。T1槽淨內徑3.66m優先、T2同基準3.60m差保留，不平均。原16徑向肋22.5°及全標高環幾何不變。槽內填實為不可見列印代理，封人孔蓋25mm設計厚度、爬梯矩形簡化、回彎管列印直徑0.8mm增粗均保。展示底座不代表地形/地下基礎，未知管線不造。
 
@@ -25,6 +35,6 @@ T1槽底板引線明示水泥粉刷／刷白水泥三道；本件只採其歷史
 
 NCU Water Tower 1969 Design partial color. Only the complete exposed tank-bottom underside142originaltriangles receive nominal whitecement from the1969design instruction,not measured/asbuilt/currentcolor. Wholez112.5plane equals one connected142triangle domain within original128gon radius19.4mm; support footprints stay Boolean-cut.12012neutral,3224coplanar domains uniform,12154triangles unchanged,count0.
 
-All36originalfiles including originalmodel.3mf,three-materialscene/palette,originaleightviews andQA remain byte-identical under original-version/. Those oldQA records apply only to that self-contained originalpackage,not newimages. OriginalSTL/build unchanged,no originalOBJ. Exactrebuild/identity does not independently reapprove originalprintability.
+All 35 previously public baseline files, including the original model.3mf, three-material scene/palette, eight views and QA, remain byte-identical under original-version/. The historical checksum table is not part of that public subpackage. Those oldQA records apply only to that self-contained originalpackage,not newimages. OriginalSTL/build unchanged,no originalOBJ. Exactrebuild/identity does not independently reapprove originalprintability.
 
 T1clear3.66m versus T2 3.60m discrepancy retained.1969design date not construction/capture,current site unverified. Solidinteriorproxy,25mmcover,rectangularladder,.8mmprintpipe and authored base remain disclosed. No actual print,globalstrength/currentclaim. Private sourceimages excluded. Verticalskin/supports/rings/roof/pipe/core remain neutral. Closeups deliberately low-angle to show underside; preview neednot make hiddenfaces appear colored.
