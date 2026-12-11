@@ -4,14 +4,18 @@
 
 ## 模型預覽（10 張實際渲染）
 
-所有視圖均帶歷史重建與未試印警語；底座僅為展示支座，不是測繪地形。
+十張展示圖已隱藏場景警語；歷史重建與未試印的限制仍適用。點縮圖可開啟 1200 × 900 的無損 WebP。底座僅為展示支座，不是測繪地形。
 
 | 視圖 | 視圖 | 視圖 |
 |---|---|---|
-| ![北側總覽／入口補完](preview.png) | ![南側總覽](rear.png) | ![南立面](south.png) |
-| ![北立面](north.png) | ![西立面](west.png) | ![東立面](east.png) |
-| ![屋頂](top.png) | ![中央入口階梯補完](central-entry-completed.png) | ![錯脊接合](stepped-roof-detail.png) |
-| ![挑簷與假梁](eave-beam-detail.png) | — | — |
+| [![北側總覽／入口補完](display/preview-640.webp)](display/preview.webp) | [![南側總覽](display/rear-640.webp)](display/rear.webp) | [![南立面](display/south-640.webp)](display/south.webp) |
+| 北側總覽／入口補完 | 南側總覽 | 南立面 |
+| [![北立面](display/north-640.webp)](display/north.webp) | [![西立面](display/west-640.webp)](display/west.webp) | [![東立面](display/east-640.webp)](display/east.webp) |
+| 北立面 | 西立面 | 東立面 |
+| [![屋頂](display/top-640.webp)](display/top.webp) | [![中央入口階梯補完](display/central-entry-completed-640.webp)](display/central-entry-completed.webp) | [![錯脊接合](display/stepped-roof-detail-640.webp)](display/stepped-roof-detail.webp) |
+| 屋頂 | 中央入口階梯補完 | 錯脊接合 |
+| [![挑簷與假梁](display/eave-beam-detail-640.webp)](display/eave-beam-detail.webp) | — | — |
+| 挑簷與假梁 | — | — |
 
 ## 範圍與版本
 
@@ -42,7 +46,7 @@
 
 ## 檔案與重建
 
-`model.stl`（毫米）、`model.3mf`（毫米／分面色）、`scene.blend`、`mesh.npz`、可重現程式與檢查紀錄。Blender場景中的文字是警語，不進入列印網格。
+[model.stl](model.stl)（毫米）、[model.3mf](model.3mf)（毫米／分面色）、[scene.blend](scene.blend)、`mesh.npz`、可重現程式與檢查紀錄。Blender場景中的文字是警語，不進入列印網格。
 
 ```bash
 python -m pip install -r requirements.txt
@@ -52,6 +56,8 @@ python validate_model.py
 blender -b --python render_model.py
 blender -b --python verify_scene.py
 ```
+
+目前套件請使用 [SHA256SUMS](SHA256SUMS) 校驗，以及 [WebP 校驗範圍](WEBP-CHECKSUM-SCOPE.md) 的像素與歷史對照。請在獨立複本執行重建；原渲染器僅在該複本寫出 PNG 暫存。
 
 ## 來源與權利
 
