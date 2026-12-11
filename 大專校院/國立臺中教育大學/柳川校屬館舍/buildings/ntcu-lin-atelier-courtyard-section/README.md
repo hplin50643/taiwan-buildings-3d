@@ -1,19 +1,27 @@
-# 林之助畫室庭院側段｜兩窗外框正面局部深棕
+# 林之助畫室庭院側段｜窗框局部深棕
 
-**局部補色未完成：只兩窗外框正面48原面深棕；內格柵、門窗背板、木牆、磚基與截口近簷尚未分色。** partial_color_incomplete=true、fully_colored_exterior=false。同項 ntcu-lin-atelier-courtyard-section／count_delta=0，國立臺中教育大學柳川校屬館舍。英文身份 NTCU Lin Atelier Courtyard Section partial color。
+**局部補色未完成：現行 74 面深棕（兩窗外框正面 48 面、靠門窗框外頰 26 面）；內格柵、門窗背板、木牆、磚基與截口近簷尚未分色。** partial_color_incomplete=true、fully_colored_exterior=false。同項 ntcu-lin-atelier-courtyard-section／count_delta=0，國立臺中教育大學柳川校屬館舍。英文身份 NTCU Lin Atelier Courtyard Section partial color。
 
 **僅庭院側立面片段，不是整棟畫室或美術館。淺背截斷是模型約定，不是實際建築深度；不含2025入口改造。**
 
+## 模型預覽
+
+點縮圖可看原尺寸無損 WebP。最後三張為局部細節。
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+|:---:|:---:|:---:|
+| [![前斜視](../../../../../docs/display/catalog/df22464034833c5a4a04fcc0-640.webp)](display/preview-lossless.webp) | [![後斜視](display/rear-640.webp)](display/rear-lossless.webp) | [![正面](display/front-640.webp)](display/front-lossless.webp) |
 | 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![兩窗位置](entry-detail.png) | ![左窗外框](facade-detail.png) |
-| ![右窗外框](roof-detail.png) | | |
+| [![背面](display/back-640.webp)](display/back-lossless.webp) | [![西側](display/west-640.webp)](display/west-lossless.webp) | [![東側](display/east-640.webp)](display/east-lossless.webp) |
+| 背面 | 西側 | 東側 |
+| [![頂視](display/top-640.webp)](display/top-lossless.webp) | [![兩窗位置](display/entry-detail-640.webp)](display/entry-detail-lossless.webp) | [![左窗外框](display/facade-detail-640.webp)](display/facade-detail-lossless.webp) |
+| 頂視 | 兩窗位置 | 左窗外框 |
+| [![右窗外框](display/roof-detail-640.webp)](display/roof-detail-lossless.webp) |  |  |
+| 右窗外框 |  |  |
 
-## 材色範圍
+## 原窗框正面 48 面的材色基準
 
-全原y−9.3無限plane三頂點0.0001mm枚舉，48面分為兩個完整共享邊連通24面窗框環，Boolean交界碎面延至z45也保留。兩域x−15.6..21.6／33.4..64.6、z17.7..45只是結果界限，不是人工裁色。48名義深棕、5202中性，原5250三角不變。全原共面連通域一致，沒有normal閾值漏細面、centroid或亮度切三角。
+全原y−9.3無限plane三頂點0.0001mm枚舉，48面分為兩個完整共享邊連通24面窗框環，Boolean交界碎面延至z45也保留。兩域x−15.6..21.6／33.4..64.6、z17.7..45只是結果界限，不是人工裁色。該基準曾為 48 面名義深棕、5,202 面中性；現行加上靠門窗框外頰，原 5,250 三角不變。全原共面連通域一致，沒有normal閾值漏細面、centroid或亮度切三角。
 
 官方庭院VR外照支持兩個完整突出棕色外框正面，與內部細格柵/玻璃簾/板壁/窗棚獨立。色族不等於校準木種或金屬表面。內格柵可能深色金屬但不在這次外框域；玻璃背/簾保持中性。整片木板壁有原模未表現白燈管、灰管和消防牌，不整牆棕。門框/門板的五金字牌及風化不外推；門窗雨庇薄邊、磚基灰通氣槽/混凝土底、框側背皆中性。原屋頂只是淺截口條，不是真完整斜瓦頂，不塗全黑。中性不是實景灰；資料範圍不是實材接縫。
 
@@ -27,7 +35,7 @@
 
 ## English limitations
 
-NTCU Lin Atelier Courtyard Section partial color. Courtyard elevation section only,notwholeatelier/museum;shallowblankrear isanarbitrarycutoff notactualdepth. Entire originaly=-9.3 plane48faces forms two complete24face outerframecomponents,includingBooleanjunctions throughz45. Nominaldarkbrown48/neutral5202;original5250triangles/STL/build/OBJ unchanged,count_delta0. Innergrilles/glass/curtains,doors/hardware,weatherboardswithlamps/pipes/signs,brickplinthwithgrayvents,hoodedges,frame sides/back,cutoffroofstripneutral. Post2015restorationVRcontext,captureunknown,not2025entrance/2026survey. Originalgeometricapproximation notrevalidated,no publicphotos/textures,not testprinted.
+NTCU Lin Atelier Courtyard Section partial color. Courtyard elevation section only,notwholeatelier/museum;shallowblankrear isanarbitrarycutoff notactualdepth. Entire originaly=-9.3 plane48faces forms two complete24face outerframecomponents,includingBooleanjunctions throughz45. The current limited palette is nominal dark brown on 74 faces (48 front-frame faces and 26 on the outer cheek nearest the door), with 5,176 neutral faces. Original 5,250 triangles, STL, build script and OBJ are unchanged; model count is unchanged. Innergrilles/glass/curtains,doors/hardware,weatherboardswithlamps/pipes/signs,brickplinthwithgrayvents,hoodedges,frame sides/back,cutoffroofstripneutral. Post2015restorationVRcontext,captureunknown,not2025entrance/2026survey. Originalgeometricapproximation notrevalidated,no publicphotos/textures,not testprinted.
 
 
 ## 2026-11-18 靠門側窗框外頰有限補色
@@ -53,9 +61,13 @@ blender -b -t 3 -P render_cheek_views.py -- rebuilt
 python finalize_cheek_previews.py rebuilt
 ```
 
-Blender4.3.2、numpy、lib3mf2.5.0；PNG清理另需Pillow。鎖定原公開件重現局部材質修訂，不重建原幾何。原10視角以同定義、1200×900、Cycles48samples重渲；scene存檔相機不變，圖無文字覆蓋。私人同相機前後已親看；該視點26個面心射線中14可見，另12個後緣溝縫小面被旁側原直條面530遮擋。同一完整框域照留，不單獨剔除或切色，不冒稱所有面或像素無遮擋。原幾何製造QA未重跑，未切片或實印，不保證可印／多材工具路徑。發布狀態另行確認。
+Blender4.3.2、numpy、lib3mf2.5.0；PNG清理另需Pillow。鎖定原公開件重現局部材質修訂，不重建原幾何。原10視角以同定義、1200×900、Cycles48samples重渲；scene存檔相機不變，圖無文字覆蓋。私人同相機前後已親看；該視點26個面心射線中14可見，另12個後緣溝縫小面被旁側原直條面530遮擋。同一完整框域照留，不單獨剔除或切色，不冒稱所有面或像素無遮擋。原幾何製造QA未重跑，未切片或實印，不保證可印／多材工具路徑。展示圖格式及歷史重建驗證方式見 [校驗範圍](CHECKSUM-SCOPE.md)。
 
 
 ### 現行發布校驗
 
-本次現行統計為 **74 棕／5,176 中性**，仍為局部補色。舊 QA 與前文的 48 面僅指歷史基準；現行材質統計見 `appearance-materials.json`。本發布的 `SHA256SUMS`／`FREEZE-MANIFEST.json` 已按現行檔案重列，不是舊版校驗檔；前文所提的舊 checksum 是原始基準 ZIP 內所保存的版本。校驗方法、清單層級與既存附圖區別見 [發布版校驗](RELEASE-CHECKSUMS.md)。
+本次現行統計為 **74 棕／5,176 中性**，仍為局部補色。舊 QA 與前文的 48 面僅指歷史基準；現行材質統計見 `appearance-materials.json`。展示格式調整後，現行 [SHA256SUMS](SHA256SUMS)／`FREEZE-MANIFEST.json` 已按現行檔案重列，不是舊版校驗檔；前文所提的舊 checksum 是原始基準 ZIP 內所保存的版本。校驗方法、清單層級與既存附圖區別見 [發布版校驗](RELEASE-CHECKSUMS.md)。
+
+## 下載與導覽
+
+[原幾何 STL](model.stl) · [局部材色 3MF](appearance.3mf) · [原 Blender 場景](scene.blend) · [校驗範圍](CHECKSUM-SCOPE.md) · [返回柳川校屬館舍](../../README.md)
