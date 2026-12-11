@@ -14,3 +14,5 @@ blender -b scene.blend --python verify_scene.py
 Run from the unpacked output directory. Blender is a separate system installation, not installed by pip; `numpy` needs to be available in Blender's Python. Source geometry rebuild regenerates `mesh-data.npz`, STL, 3MF, construction-parts.json, editable-parts.json and build-summary.json. Render rebuild creates scene.blend, render-manifest.json and six preview PNGs. Scene references only local relative output path, no third-party assets. Editable authored components overlap by design and are hidden; print/export the unified visible mesh, not all hidden components.
 
 QA pass is not printability or fidelity certification. Any rebuild invalidates existing SHA256SUMS/manifest and independent visual-review hashes; rerun geometry/scene checks, inspect actual images again, then regenerate hashes/package. Renderer/hardware/library versions can change binary results; no bit-identical render promise.
+
+已發布的現行檔案可直接用 `sha256sum -c SHA256SUMS` 及 `python verify_display.py` 驗證。上面的重建流程請在副本執行；Blender 生成的 PNG 是重繪暫存，不列入現行發布。測試改比較解碼後的 RGBA 像素及相機設定。既有 PNG 位元雜湊只對應歷史版本。詳見[校驗範圍](CHECKSUM-SCOPE.md)。

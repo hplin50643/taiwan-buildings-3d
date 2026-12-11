@@ -2,10 +2,14 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+六張都是同一套誠正大樓模型的實際渲染，點圖可開啟 1200 × 900 無損 WebP。學校與校區共用同版正面立體縮圖。
+
+| 預覽 | 預覽 | 預覽 |
 | :---: | :---: | :---: |
-| 正面模型<br>![誠正大樓 正面模型](previews/front.png) | 背面模型（含近似細節）<br>![誠正大樓 背面模型（含近似細節）](previews/rear.png) | 俯視模型<br>![誠正大樓 俯視模型](previews/top.png) |
-| 正面立面模型<br>![誠正大樓 正面立面模型](previews/front_elevation.png) | 端部模型<br>![誠正大樓 端部模型](previews/left_end.png) | 入口細節模型<br>![誠正大樓 入口細節模型](previews/entry_detail.png) |
+| [![正面立體](../../../../../docs/display/catalog/a96e006cde4e6f0d7b5cad12-640.webp)](display/front.webp) | [![正立面](display/front_elevation-640.webp)](display/front_elevation.webp) | [![背斜視](display/rear-640.webp)](display/rear.webp) |
+| 正面立體 | 正立面 | 背斜視 |
+| [![左端](display/left_end-640.webp)](display/left_end.webp) | [![頂視](display/top-640.webp)](display/top.webp) | [![入口近景](display/entry_detail-640.webp)](display/entry_detail.webp) |
+| 左端 | 頂視 | 入口近景 |
 
 依校方歷史外觀照片及官方2025作業環境監測平面圖建立的**有限範圍外觀近似模型**；不是實測、竣工CAD、2026現況或試印認證。
 
@@ -23,6 +27,6 @@
 - STL/3MF為實體展示外殼，室內不開放；小窗框最細約0.234mm，不能依拓樸通過推定適合列印。未切片、未驗證最小壁厚、支撐或實體試印。
 
 ## 重建與檔案
-STL、3MF、mesh-data.npz共用同一表面。scene.blend可見網格匹配，附隱藏可編輯元件。六張預覽皆由實際模型渲染，沒有貼官方照片。參考圖/PDF不包含於公開包。
+[STL](model.stl)、[3MF](model.3mf)、[網格資料](mesh-data.npz)共用同一表面。[Blender](scene.blend) 可見網格匹配，附隱藏可編輯元件。六張預覽皆由實際模型渲染，沒有貼官方照片。參考圖/PDF不包含於公開包。
 
-完整依賴和命令見 REBUILD.md。幾何/格式QA與外觀證據審查是不同範圍；本機封包不代表已上傳GitHub。
+[重建步驟](REBUILD.md) · [現行 SHA-256](SHA256SUMS) · [預覽校驗](CHECKSUM-SCOPE.md)。幾何／格式 QA 與外觀考證是不同範圍。
