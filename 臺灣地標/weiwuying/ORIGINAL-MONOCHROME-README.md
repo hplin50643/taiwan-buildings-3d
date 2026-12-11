@@ -1,11 +1,13 @@
 # 衛武營國家藝術文化中心｜可列印外觀微縮模型
 
+> 此為原單色階段說明，並非現行有界補色。請見[現行模型](README.md)。
+
 ## 模型預覽
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>![正面](previews/front.png) | 背面<br>![背面](previews/rear.png) | 正立面<br>![正立面](previews/elevation.png) |
-| 低角度斜視<br>![低角度斜視](previews/low-oblique.png) |  |  |
+| 正面<br>[正面（歷史 PNG）](https://github.com/hplin50643/taiwan-buildings-3d/blob/851ff56e1cc95da66a142b680089097044e10925/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/weiwuying/previews/front.png) | 背面<br>[背面（歷史 PNG）](https://github.com/hplin50643/taiwan-buildings-3d/blob/851ff56e1cc95da66a142b680089097044e10925/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/weiwuying/previews/rear.png) | 正立面<br>[正立面（歷史 PNG）](https://github.com/hplin50643/taiwan-buildings-3d/blob/851ff56e1cc95da66a142b680089097044e10925/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/weiwuying/previews/elevation.png) |
+| 低角度斜視<br>[低角度斜視（歷史 PNG）](https://github.com/hplin50643/taiwan-buildings-3d/blob/851ff56e1cc95da66a142b680089097044e10925/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/weiwuying/previews/low-oblique.png) |  |  |
 
 ## 模型內容
 - 成品尺寸：150 × 118 × 26.04 mm，含底座。
