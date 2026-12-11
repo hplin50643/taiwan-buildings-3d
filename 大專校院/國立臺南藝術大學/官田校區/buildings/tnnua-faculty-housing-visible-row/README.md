@@ -2,12 +2,18 @@
 
 **非五門牌或全宿舍，背坡及混牆窗背未完成分色。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。五個原近似模組是一條可見局部屋帶，不認證五棟或門牌，不另增模型套數。
 
+十張圖沿用現有局部補色模型的視角。點縮圖可看 1200 × 900 無損 WebP。
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![總覽](../../../../../docs/display/catalog/f3f48445955a23f44d2f73d7-640.webp)](display/preview.webp) | [![背側](display/rear-640.webp)](display/rear.webp) | [![正面](display/front-640.webp)](display/front.webp) |
 | 總覽 | 背側 | 正面 |
-|---|---|---|
-|![總覽](preview.png)|![背側](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂面](top.png)|![左近似模組](entry-detail.png)|![右前坡](facade-detail.png)|
-|![五有限前坡](roof-detail.png)|||
+| [![背面](display/back-640.webp)](display/back.webp) | [![西側](display/west-640.webp)](display/west.webp) | [![東側](display/east-640.webp)](display/east.webp) |
+| 背面 | 西側 | 東側 |
+| [![頂面](display/top-640.webp)](display/top.webp) | [![左近似模組](display/entry-detail-640.webp)](display/entry-detail.webp) | [![右前坡](display/facade-detail-640.webp)](display/facade-detail.webp) |
+| 頂面 | 左近似模組 | 右前坡 |
+| [![五有限前坡](display/roof-detail-640.webp)](display/roof-detail.webp) |  |  |
+| 五有限前坡 |  |  |
 
 ## 材色範圍
 同 `tnnua-faculty-housing-visible-row` 原項目，same-item、count_delta=0。**1650原三角面、STL與build_model.py字節不變**，不切面／新增瓦片；原公開包無OBJ，不假稱保留。
@@ -23,13 +29,13 @@
 GO僅有界來源放行，不是發布核准，也不免除模型QA；繼承notformal字句是先期review。
 
 ## 格式與列印
-[原STL](model.stl) · [逐面材色3MF](appearance.3mf) · [Blender](scene.blend)
+[原STL](model.stl) · [逐面材色3MF](appearance.3mf) · [Blender](scene.blend) · [現行 SHA-256](SHA256SUMS)
 150×78mm原展示底座，照片近似非精測比例。STL無色；3MF／Blender真逐面材。兩材標籤不是驗證兩色／四色耗材切片；**未實際列印**，無切片路徑。
 
 ## 重建與 QA
 原 `build_model.py` → `colorize_model.py` → `export_appearance.py` → `validate_color.py`；Blender `render_color.py`／`verify_color_scene.py`。
 原字節／三角multiset、閉合正體積、3MF面材、完整隔離原build＋color重建、scene重開、十圖1200×900與圖文hash核對，程序不取代來源人工核。
-原README、單色previews／render／validation留存歷程，不冒充新QA；沒有刪檔。
+原始 PNG 與舊版文件保留於固定歷史版本，不混入當前展示。見[現行校驗與歷史版本](CHECKSUM-SCOPE.md)。
 
 ## English scope
 Partial color only:20 existing frontpitch triangles (4/2/10/2/2) nominalred. Five approximate modules represent one visible single-side row segment, NOT five certified houses, addresses or entirehousingcomplex. All1630 other triangles neutral. Original1650 triangles unchanged;no originalOBJ. Capture dates unknown. No oppositebank/interiors/occupants. Not testprinted or validatedfilament slicing.
