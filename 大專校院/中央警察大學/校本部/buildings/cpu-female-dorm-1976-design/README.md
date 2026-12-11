@@ -1,18 +1,23 @@
 # 中央警官學校女生宿舍｜1976年7月原設計
 
-## 模型圖集
+## 模型預覽
 
+十張圖使用既有歷史設計模型。點縮圖可看 1200 × 900 無損 WebP；細部圖刻意局部取景；檔名方向依模型座標，方位以表中名稱為準。中性色為示意，非歷史或現況校準色。
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![北側透視](../../../../../docs/display/catalog/4428045613ee96de270dedd9-640.webp)](display/preview.webp) | [![南側透視](display/rear-640.webp)](display/rear.webp) | [![南](display/south-640.webp)](display/south.webp) |
 | 北側透視 | 南側透視 | 南立面 |
-|---|---|---|
-| ![北側透視](preview.png) | ![南側透視](rear.png) | ![南](south.png) |
+| [![北](display/north-640.webp)](display/north.webp) | [![西](display/west-640.webp)](display/west.webp) | [![東](display/east-640.webp)](display/east.webp) |
 | 北立面 | 西立面 | 東立面 |
-| ![北](north.png) | ![西](west.png) | ![東](east.png) |
+| [![俯視](display/top-640.webp)](display/top.webp) | [![南側窗](display/south-window-detail-640.webp)](display/south-window-detail.webp) | [![北外廊](display/north-corridor-detail-640.webp)](display/north-corridor-detail.webp) |
 | 屋頂俯視 | 南側凸窗／窗台 | 北外廊 |
-| ![俯視](top.png) | ![南側窗](south-window-detail.png) | ![北外廊](north-corridor-detail.png) |
-| 端部樓梯 | | |
-| ![樓梯](stair-detail.png) | | |
+| [![樓梯](display/stair-detail-640.webp)](display/stair-detail.webp) |  |  |
+| 端部樓梯 |  |  |
 
 ## 範圍與檔案
+
+[下載 STL](model.stl) · [下載 3MF](model.3mf) · [Blender 場景](scene.blend) · [現行 SHA-256](SHA256SUMS) · [校驗範圍](CHECKSUM-SCOPE.md)
 
 依陳其寛／陳其寬建築師事務所（C. K. CHEN & ASSOCIATES）CCCK253圖組重建。題欄核對日期「65.7」支持**1976年7月設計**，不是以工程號6504猜年，也不代表竣工日期。學校現名為中央警察大學；**不宣稱此原設計等同現存宿舍、不混入1981年後續增建圖**。
 
