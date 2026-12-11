@@ -3,12 +3,18 @@
 > **目前色版（2026-11-18 模型）**：本次只改 2 個原三角面的材質；現版共 1,988 面。面數以模型實際指派為準（材質索引／面數：0: 2013 visible cream brick family = 44、1: Existing restrained brown-gray window members = 216、2: Actual opening backing shadow = 253、3: Visible narrow reddish brown coping = 30、4: Documented canopy and exposed stair concrete = 80、5: UNVERIFIED mixed plinth wall rear roof neutral = 1,365）。舊統計及舊 QA 為前版歷史，不能作為現版驗證。現版檔案核對請用 [PUBLIC-MODEL-SHA256SUMS](PUBLIC-MODEL-SHA256SUMS)。
 
 
-| 正前 | 後方 | 正面 |
-|---|---|---|
-|![正前斜視](preview.png)|![後方斜視](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂視](top.png)|![入口細部](entry-detail.png)|![立面細部](facade-detail.png)|
-|![屋面細部](roof-detail.png)|||
+十張圖對應上列既有局部材色模型。點縮圖可開啟 1200 × 900 無損 WebP；細部圖刻意局部取景。圖中無標注，材質顏色是建模示意，不是現況照片。
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![正前斜視](display/preview-640.webp)](display/preview.webp) | [![後方斜視](display/rear-640.webp)](display/rear.webp) | [![正面](display/front-640.webp)](display/front.webp) |
+| 正前斜視 | 後方斜視 | 正面 |
+| [![背面](display/back-640.webp)](display/back.webp) | [![西側](display/west-640.webp)](display/west.webp) | [![東側](display/east-640.webp)](display/east.webp) |
+| 背面 | 西側 | 東側 |
+| [![頂視](display/top-640.webp)](display/top.webp) | [![入口細部](display/entry-detail-640.webp)](display/entry-detail.webp) | [![立面細部](display/facade-detail-640.webp)](display/facade-detail.webp) |
+| 頂視 | 入口細部 | 立面細部 |
+| [![屋面細部](display/roof-detail-640.webp)](display/roof-detail.webp) |  |  |
+| 屋面細部 |  |  |
 
 ## 材色範圍
 
@@ -22,10 +28,12 @@
 
 ## 使用與重建
 
+[彩色 3MF](appearance.3mf) · [單色 STL](model.stl) · [Blender 場景](scene.blend) · [校驗範圍](CHECKSUM-SCOPE.md)
+
 - `scene.blend` 為實際多材質場景；`appearance.3mf` 使用基本材質標籤；`color-mesh.npz`、`palette.json` 及 `appearance-materials.json` 為相同原三角面分色資料。
 - `model.stl` 本身不含顏色；原 OBJ 與原建模程式未改。`ORIGINAL-MONOCHROME-README.md`、原 `previews/` 及原單色檔案保留作歷程，不是新色版 QA。
-- 執行 `python colorize_model.py`、`python export_appearance.py`、`python validate_color.py` 可重建材色／格式。原幾何仍由 `build_model.py` 重建。
-- Blender：`blender -b -t 6 --python-exit-code 1 --python render_color.py`；再以 `verify_color_scene.py` 重新開啟檢查。
+- 現行材色以 SHA 鎖定的 `rebuild_canopy_end.py` 和現有基準重建，詳見下節。原 `colorize_model.py`／`export_appearance.py` 是材色歷史流程，不可單獨用於重建現版；原幾何仍由 `build_model.py` 重建。
+- 以 Blender 4.3.2 在獨立資料夾開啟現行模型，執行 `blender -b --python-exit-code 1 --python render_canopy_end.py` 重渲染。PNG 僅是暫存輸出；用 `python verify_display.py <重繪資料夾>` 核對像素，並以 `verify_color_scene.py` 重新開啟檢查。
 - 六種材質標籤**不是已配置或測試的四色列印工作**；本模型**未實際列印**，原幾何簡化與細件可列印性限制仍適用。
 
 ## 來源與權利
@@ -37,4 +45,4 @@
 
 ## 2026-11-18 有限右雨棚端更新
 
-僅原面 1372/1373 由中性 5 改既有混凝土 4，其餘 1986 面與幾何不動。原說明以上逐 byte 保留。仍是局部材色示意、未試印，非全館完成。來源本次圖與歷史 SHA 不同，依本次實照有限同構件推論，詳 [CANOPY-END-CONTINUITY.md](CANOPY-END-CONTINUITY.md)。新重建入口為 SHA 鎖定 `rebuild_canopy_end.py`；原流程單獨執行會回到舊分色。
+僅原面 1372/1373 由中性 5 改既有混凝土 4，其餘 1986 面與幾何不動。原 2026-11-18 發布說明另存於固定歷史版本；本次展示格式更新未更動上述模型。仍是局部材色示意、未試印，非全館完成。來源本次圖與歷史 SHA 不同，依本次實照有限同構件推論，詳 [CANOPY-END-CONTINUITY.md](CANOPY-END-CONTINUITY.md)。新重建入口為 SHA 鎖定 `rebuild_canopy_end.py`；原流程單獨執行會回到舊分色。
