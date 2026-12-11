@@ -1,16 +1,19 @@
 # 交通大學光復校區北大門與守衛室｜未定年原設計
 
-## 模型圖集
+## 模型預覽
 
+點縮圖可看原尺寸無損 WebP。最後三張是裁切細節，非全景圖。
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+|:---:|:---:|:---:|
+| [![透視](display/preview-640.webp)](display/preview-lossless.webp) | [![背面](display/rear-640.webp)](display/rear-lossless.webp) | [![南向](display/south-640.webp)](display/south-lossless.webp) |
 | 透視 | 背面 | 南向 |
-|---|---|---|
-| ![透視](preview.png) | ![背面](rear.png) | ![南向](south.png) |
+| [![北向](display/north-640.webp)](display/north-lossless.webp) | [![西向](display/west-640.webp)](display/west-lossless.webp) | [![東向](display/east-640.webp)](display/east-lossless.webp) |
 | 北向 | 西向 | 東向 |
-| ![北向](north.png) | ![西向](west.png) | ![東向](east.png) |
+| [![俯視](display/top-640.webp)](display/top-lossless.webp) | [![守衛室細節](display/guard-detail-640.webp)](display/guard-detail-lossless.webp) | [![曲牆字樣](display/name-wall-detail-640.webp)](display/name-wall-detail-lossless.webp) |
 | 俯視 | 守衛室細節 | 曲牆字樣 |
-| ![俯視](top.png) | ![守衛室](guard-detail.png) | ![曲牆](name-wall-detail.png) |
-| 塔柱細節 | | |
-| ![塔柱](tower-detail.png) | | |
+| [![塔柱細節](display/tower-detail-640.webp)](display/tower-detail-lossless.webp) |  |  |
+| 塔柱細節 |  |  |
 
 ## 範圍與交付
 
@@ -53,3 +56,9 @@ blender -b --python verify_scene.py
 ```
 
 `letter_meshes.npz` 是可重用的中間字形網格；可選 `blender -b --python build_letters.py` 以系統Noto字型重產。曲線取點與材質由JSON及程式保留，無需私人原圖即可重建此解讀版本。
+
+原始位元組校驗、照片與獨立審核的版本範圍見 [校驗範圍](CHECKSUM-SCOPE.md)。在隔離目錄重繪後，也可用 Pillow 執行 `python verify_display.py <隔離目錄>` 比對像素。
+
+## 下載與導覽
+
+[STL](model.stl) · [彩色 3MF](model.3mf) · [Blender](scene.blend) · [現行 SHA256SUMS](SHA256SUMS) · [校驗範圍](CHECKSUM-SCOPE.md) · [返回光復校區](../../README.md)
