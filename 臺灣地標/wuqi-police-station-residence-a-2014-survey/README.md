@@ -2,13 +2,16 @@
 
 ## 模型預覽
 
+點縮圖可看 1800 × 950 無損 WebP。
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![正面斜視](../../docs/display/catalog/ab085a338d3d0ed658035641-640.webp)](display/front.webp) | [![背面斜視](display/rear-640.webp)](display/rear.webp) | [![俯視](display/top-640.webp)](display/top.webp) |
 | 正面斜視 | 背面斜視 | 俯視 |
-|---|---|---|
-| ![正面斜視](previews/front.png) | ![背面斜視](previews/rear.png) | ![俯視](previews/top.png) |
+| [![正立面](display/front_elevation-640.webp)](display/front_elevation.webp) | [![背立面](display/rear_elevation-640.webp)](display/rear_elevation.webp) | [![左側](display/left_elevation-640.webp)](display/left_elevation.webp) |
 | 正立面 | 背立面 | 左側（局部座標 −x） |
-| ![正立面](previews/front_elevation.png) | ![背立面](previews/rear_elevation.png) | ![左側](previews/left_elevation.png) |
+| [![右側](display/right_elevation-640.webp)](display/right_elevation.webp) | [![前入口局部](display/front_detail-640.webp)](display/front_detail.webp) | [![宿舍背面局部](display/rear_detail-640.webp)](display/rear_detail.webp) |
 | 右側（局部座標 +x） | 前入口局部 | 宿舍背面局部 |
-| ![右側](previews/right_elevation.png) | ![前入口局部](previews/front_detail.png) | ![宿舍背面局部](previews/rear_detail.png) |
 
 最後兩張為刻意裁切的細節圖；其餘七張為完整模型。方位是模型座標，不是測量地理方位。
 
@@ -34,4 +37,8 @@
 
 ## 5. 驗證與製造注意
 
-`QA.json` 是網格與格式檢查；`review/` 為獨立來源、幾何與九視圖審查；`REBUILD-QA.json` 是乾淨重建比對。製造風險見 `manufacturing-review.json`。網格封閉或連通不表示已試印：細框、檐口及高矩框可能需支撐、改方向、調整比例，請自行切片評估。本包無試印、無結構安全承諾。
+`QA.json` 是網格與格式檢查；`review/` 為獨立來源、幾何與九視圖審查；`REBUILD-QA.json` 是轉檔前的歷史乾淨重建比對；現行放大圖的驗證方式見 [校驗範圍](CHECKSUM-SCOPE.md)。製造風險見 `manufacturing-review.json`。網格封閉或連通不表示已試印：細框、檐口及高矩框可能需支撐、改方向、調整比例，請自行切片評估。本包無試印、無結構安全承諾。
+
+## 下載與導覽
+
+[STL](model.stl) · [3MF](model.3mf) · [Blender](scene.blend) · [重建](REBUILD.md) · [返回臺灣地標](../README.md) · [現行 SHA-256](SHA256SUMS) · [校驗範圍](CHECKSUM-SCOPE.md)
