@@ -2,8 +2,10 @@
 
 |  |
 | :---: |
-| ![彩色主視角](previews/front.png) |
+| [![彩色主視角](display/front-640.webp)](previews/front.png) |
 | 彩色主視角 |
+
+展示圖使用 WebP 縮圖；點選可開啟原尺寸 PNG。原六視角 PNG 保留供既有重建校驗。可查看[展示圖核對紀錄](display/preview-proof.json)及[現行 SHA-256 清單](SHA256SUMS)。
 
 
 **範圍：大林校本部完整主門樓本體的照片比例近似模型，不是校門周邊全場景或施工復原。**
@@ -19,9 +21,9 @@
 - 通過封閉幾何檢查不等同可直接列印：細格柵與水平跨距仍需切片、支撐與試印評估。
 
 ## 檔案
-- `model.stl`：單一連通、封閉網格（STL不含色彩）。
-- `model.3mf`：同幾何與七種材質標記，毫米。
-- `scene.blend`：實際統一網格與隱藏可編輯分件；不含原照片、人物或圖片貼圖。
+- [model.stl](model.stl)：單一連通、封閉網格（STL不含色彩）。
+- [model.3mf](model.3mf)：同幾何與七種材質標記，毫米。
+- [scene.blend](scene.blend)：實際統一網格與隱藏可編輯分件；不含原照片、人物或圖片貼圖。
 - `build_model.py`、`render_model.py`：可重建程序與六視角渲染。
 - `QA.json`、`REBUILD-QA.json`、`BLEND-QA.json`、`FRAMING-QA.json`、`RENDER-BINDING-QA.json`：各階段驗證。
 - `SOURCE-EVIDENCE.json`：官方網址、參考影像雜湊、逐一tile來源與限制。
