@@ -61,7 +61,7 @@
 | 安平古堡 | [模型與說明](anping-old-fort/README.md) · [STL](anping-old-fort/model.stl) · [3MF](anping-old-fort/model.3mf) · [Blend](anping-old-fort/scene.blend) | [前視](anping-old-fort/previews/front-current.webp) | [後視](anping-old-fort/previews/rear-current.webp) |
 | 奇美博物館 | [模型與說明](chimei-museum/README.md) · [STL](chimei-museum/model.stl) | [新版正面斜視](chimei-museum/front-current.webp) | [新版背面斜視](chimei-museum/rear-current.webp) |
 | 高雄85大樓 | [模型與說明](85-sky-tower/README.md) · [STL](85-sky-tower/model.stl) | [前視](85-sky-tower/previews/front.webp) | [後視](85-sky-tower/previews/rear.webp) |
-| 衛武營國家藝術文化中心 | [模型與說明](weiwuying/README.md) · [STL](weiwuying/model.stl) | [前視](weiwuying/preview.png) | [後視](weiwuying/rear.png) |
+| 衛武營國家藝術文化中心 | [模型與說明](weiwuying/README.md) · [STL](weiwuying/model.stl) | [前視](weiwuying/display/preview.webp) | [後視](weiwuying/display/rear.webp) |
 | 龍虎塔 | [模型與說明](dragon-tiger-pagodas/README.md) · [二進位 STL](dragon-tiger-pagodas/compact/model-binary.stl) | [最新正面預覽](dragon-tiger-pagodas/front.webp) | [最新側背預覽](dragon-tiger-pagodas/side-rear-roofs.webp) |
 | 鵝鑾鼻燈塔 | [模型與說明](eluanbi-lighthouse/README.md) · [STL](eluanbi-lighthouse/model.stl) | [新版正面斜視](eluanbi-lighthouse/front-current.webp) | [新版背面斜視](eluanbi-lighthouse/rear-current.webp) |
 | 松園別館 | [現行補色與說明](pine-garden/latest/README.md) · [原 STL](pine-garden/model.stl) · [3MF](pine-garden/latest/model.3mf) · [Blend](pine-garden/latest/scene.blend) | [正面補色](pine-garden/latest/previews/front.webp) | [背面未驗證中性材質](pine-garden/latest/previews/rear.webp) |
