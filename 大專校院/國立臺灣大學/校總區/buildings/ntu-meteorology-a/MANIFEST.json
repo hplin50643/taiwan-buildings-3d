@@ -1,10 +1,15 @@
 {
-  "scope": "2026-11-18 verified model, release packaging only; prior QA not rerun. Historical remote checksums untouched and not a current hash list.",
+  "scope": "Verified November 18 model unchanged; current WebP previews are lossless verified from fresh rendering, thumbnails for display only. Historical proof and source claims unchanged; no clinical/as-built/complete-color/print assertion.",
   "files": [
     {
       "file": "CANOPY-END-CONTINUITY.md",
       "bytes": 3498,
       "sha256": "1a05c8c2343b9259153528470867e671983b3871e28afc244fb7bee80a99845e"
+    },
+    {
+      "file": "CHECKSUM-SCOPE.md",
+      "bytes": 4751,
+      "sha256": "c682d74cd98f04c32f4ef82aab31224215d8f76c43d16970754c654c4c1feb4a"
     },
     {
       "file": "FRAMING-QA.json",
@@ -18,13 +23,8 @@
     },
     {
       "file": "README.md",
-      "bytes": 4250,
-      "sha256": "c9e234f34bac3b2b6efd426dffb45e3c6e1ba1194d18f1eca750f8c2e1b53eeb"
-    },
-    {
-      "file": "README.zh-TW.md",
-      "bytes": 4250,
-      "sha256": "c9e234f34bac3b2b6efd426dffb45e3c6e1ba1194d18f1eca750f8c2e1b53eeb"
+      "bytes": 5428,
+      "sha256": "8b9ba797830dac7d6f741e2b5ee6e5b8757cf82bdd23862cafbd7b8e0beb46c4"
     },
     {
       "file": "appearance-materials.json",
@@ -35,11 +35,6 @@
       "file": "appearance.3mf",
       "bytes": 20127,
       "sha256": "37e299b88691cdea3ee980739fb4113e6b35675945ae39620781856ea598b492"
-    },
-    {
-      "file": "back.png",
-      "bytes": 913602,
-      "sha256": "dd4b85814f2143819c53ef73ac026014ae816bdec840abdffd1563f2d58ee875"
     },
     {
       "file": "baseline-inputs.json",
@@ -62,24 +57,109 @@
       "sha256": "979aad8a9b7183f355ac10959f6b614ab64d9f294b453b56a9b2e0f8c224b1a8"
     },
     {
-      "file": "east.png",
-      "bytes": 830478,
-      "sha256": "0b0edf5bd133b434a3dcbf2e593d86c00a331b320ceee6492cba96a8108afd33"
+      "file": "display/back-640.webp",
+      "bytes": 3088,
+      "sha256": "89f1a1b435d424d3787b763742d53504bfcc6c148bed5c2d3e0962dd271db7b0"
     },
     {
-      "file": "entry-detail.png",
-      "bytes": 1389559,
-      "sha256": "d68daec942dad3dbe070ceda44420dd4a5b6a86bc4b3871b20549330a31d551e"
+      "file": "display/back.webp",
+      "bytes": 358142,
+      "sha256": "bf999c0f057be0814d66b76857aa7a74cff13ce0cd777a776c727a71ff1ad393"
     },
     {
-      "file": "facade-detail.png",
-      "bytes": 1621493,
-      "sha256": "26e039497ca5188fcec0bfd9cc5bcf3472a72f466e285228de65a0c3b6e9112c"
+      "file": "display/east-640.webp",
+      "bytes": 4416,
+      "sha256": "0bdf9ffd73389bbaa5cb5934b66d16bb67f267e96e9d0ecaf159798e3810dc09"
     },
     {
-      "file": "front.png",
-      "bytes": 961020,
-      "sha256": "fd1195d9177a7b4ce1b4ba17801b0e87909aead3d1002ac348cb2718aaa7f067"
+      "file": "display/east.webp",
+      "bytes": 299802,
+      "sha256": "b9833db04cb62dd57fe28abe70b2631b4ffcc521ba3ee16d43b4ee67bab317f0"
+    },
+    {
+      "file": "display/entry-detail-640.webp",
+      "bytes": 14822,
+      "sha256": "e097ada9f9150f84c1de478eefeb3f89d8a189c51aa31689120d86a4bc22b741"
+    },
+    {
+      "file": "display/entry-detail.webp",
+      "bytes": 702590,
+      "sha256": "60a9972dba656f22431b0e009ab18c5033973d6cfa3e1638dce54cffe05b9543"
+    },
+    {
+      "file": "display/facade-detail-640.webp",
+      "bytes": 15220,
+      "sha256": "30bd6da8f048f8d14f51fd6fd4bc1b19fa92f5786b47e8c4d03365342ed1d78e"
+    },
+    {
+      "file": "display/facade-detail.webp",
+      "bytes": 854610,
+      "sha256": "72f00fe733868d18fd17c62d4950c50460856596a0538f200ce68b9d87f77f1b"
+    },
+    {
+      "file": "display/front-640.webp",
+      "bytes": 7184,
+      "sha256": "d5a58dbed5b7372c0fc50ee904f7be074d5e656fb039dd515d295f8c4bb9125a"
+    },
+    {
+      "file": "display/front.webp",
+      "bytes": 410100,
+      "sha256": "1fa56449d38273983b8140c4dfeadc50d230d57789acc9734da1ed3ed8c7e029"
+    },
+    {
+      "file": "display/preview-640.webp",
+      "bytes": 10620,
+      "sha256": "71cd3cc9c7f977921df2ab1cf8914c2907bf10fd3c741869de2173812042d277"
+    },
+    {
+      "file": "display/preview-proof.json",
+      "bytes": 9218,
+      "sha256": "f8ee5f58a9a2b8500a03d31ff7ebc716903981b2d456f4ed61a577ec4ead1534"
+    },
+    {
+      "file": "display/preview.webp",
+      "bytes": 361900,
+      "sha256": "fabb91bafb194a69c803b6d25f53e960e73adbac75b2b7c85d34ca03e1bd3a39"
+    },
+    {
+      "file": "display/rear-640.webp",
+      "bytes": 6536,
+      "sha256": "256f9b4f43252cd3f9c3b50da08830e905d9b2f712b07b830b86c029be4f1be1"
+    },
+    {
+      "file": "display/rear.webp",
+      "bytes": 306992,
+      "sha256": "f3e6b672e57136e55109eb459163d2fe5471edfc1fd958434fe2789935ecb308"
+    },
+    {
+      "file": "display/roof-detail-640.webp",
+      "bytes": 14364,
+      "sha256": "7a9b4e5f2d038237cd6a78001b51bab4de6fca174d228e428275f356f44ec94d"
+    },
+    {
+      "file": "display/roof-detail.webp",
+      "bytes": 628504,
+      "sha256": "90621e3e4ae1d446b264874bffaa168cb11f959276bb2182ecda09b4971eef50"
+    },
+    {
+      "file": "display/top-640.webp",
+      "bytes": 3994,
+      "sha256": "61fc22986373725e85c7d4bed38082ff4d142cfb30c6c369464cde1f7b41c01b"
+    },
+    {
+      "file": "display/top.webp",
+      "bytes": 437576,
+      "sha256": "fcb4707dda4cf70e078772e9d743ab13b1402358d47dd6d7d3724b2801c7a8ba"
+    },
+    {
+      "file": "display/west-640.webp",
+      "bytes": 3200,
+      "sha256": "7db841c6c4b893e218c41f8a1b3f08e3a50996218db48dff072b40a3f112b8ba"
+    },
+    {
+      "file": "display/west.webp",
+      "bytes": 287890,
+      "sha256": "0d7c1d533a7c775fff1c458a98893ca2c9dda99cf22333b634b391c54e444937"
     },
     {
       "file": "model.obj",
@@ -97,16 +177,6 @@
       "sha256": "f494e78bab25e9c0fedcb0e194691beb0875b54d3788a856587c728ae2ce5de5"
     },
     {
-      "file": "preview.png",
-      "bytes": 904829,
-      "sha256": "c1dc5f77fc6b901cb60dbc379b084548da5c2d1802e89c7fc3a00465c94664cb"
-    },
-    {
-      "file": "rear.png",
-      "bytes": 848230,
-      "sha256": "84c9d16124702aa8f18470a5c6f2f7fdd1ad237aa92627947e4be643057b52e2"
-    },
-    {
       "file": "rebuild_canopy_end.py",
       "bytes": 4707,
       "sha256": "588ba76f58888528ef3162fb6bf6c7e1de3cd298fd96c7f85fbef9c458b4203e"
@@ -117,24 +187,14 @@
       "sha256": "a4bc124f155bcc684bdcdc345febcb8f9214fb8287a7e8ed97f155eb5d9fb952"
     },
     {
-      "file": "roof-detail.png",
-      "bytes": 1301375,
-      "sha256": "ac324e1f79649ce9e5366475ad936c5babef7bfc7315f3b14365ac3880670d94"
-    },
-    {
       "file": "scene.blend",
       "bytes": 133455,
       "sha256": "21e0af503a1d8148fc565eb9d477faf2d58540192ee7f49809289b1e3a67c050"
     },
     {
-      "file": "top.png",
-      "bytes": 1053578,
-      "sha256": "8aa39f7bc51f24b2dc799726a39c7bd0af52cd2a915b0c26bc63cf132b344b73"
-    },
-    {
-      "file": "west.png",
-      "bytes": 824998,
-      "sha256": "00d95ec849362e865bb2228a48044c9130ab915bdc756da1706f36953cb9dec8"
+      "file": "verify_display.py",
+      "bytes": 1366,
+      "sha256": "19b295feaa3ac205d762c5f6f00bbcc169d4a8f5207c666f7444f0a5e6ca11bf"
     }
   ]
 }
