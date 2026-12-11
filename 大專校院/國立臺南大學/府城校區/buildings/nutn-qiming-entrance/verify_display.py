@@ -1,0 +1,29 @@
+
+from pathlib import Path
+from PIL import Image
+import argparse,hashlib,json,shutil,subprocess,tempfile
+d=Path(__file__).resolve().parent
+m=json.loads((d/'display/preview-proof.json').read_text())
+sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+def pix(p):
+ with Image.open(p) as z:return list(z.size),hashlib.sha256(z.convert('RGBA').tobytes()).hexdigest()
+ap=argparse.ArgumentParser();ap.add_argument('--rebuild',action='store_true');a=ap.parse_args()
+for n,h in m['models'].items():assert sha(d/n)==h,n
+for k,v in m['views'].items():
+ assert pix(d/v['webp'])==(v['size'],v['rgba_sha256']),k
+ assert sha(d/v['webp'])==v['webp_sha256'],k
+ thumb=d/v['thumbnail']
+ if thumb.exists():assert sha(thumb)==v['thumbnail_sha256'] and pix(thumb)[0]==v['thumbnail_size'],k
+ else:assert v['thumbnail'].startswith('../'),k
+if a.rebuild:
+ with tempfile.TemporaryDirectory(prefix='preview-') as z:
+  z=Path(z)
+  for n in ('build_appearance.py','scene.blend','model.stl'):shutil.copyfile(d/n,z/n)
+  subprocess.run(['blender','-b','-t','1','--python-exit-code','1','-P',str(z/'build_appearance.py')],cwd=z,check=True)
+  for k,v in m['views'].items():assert pix(z/v['source_path'])==(v['size'],v['rgba_sha256']),k
+print(len(m['views']),'current previews verified')
+
+
+
+
+

@@ -8,28 +8,29 @@
 
 
 
-### 入口端同構件延續補色 v2
+### 最新模型預覽
 
-依重新查看的三張官方實照及同構件延續，新增164個原中性面：高塔其餘磚紅外牆36面、低廳與門廊／陽台米白轉折128面。原374個已上色面保持；未見範圍是推估，不是全館或2026現況復原。人工後截斷、屋頂、階梯、塔帽及未辨明窗框等478面保留中性。
-
-| 正斜視 | 來源角度 | 正立面 |
+| 預覽 | 預覽 | 預覽 |
 | :---: | :---: | :---: |
-| ![彩色正斜視](appearance/front.png) | ![彩色來源角度](appearance/source-angle.png) | ![彩色正立面](appearance/elevation.png) |
-| 背向 | 上視 | 新外觀下載 |
-| ![彩色背向](appearance/rear.png) | ![彩色上視](appearance/top.png) | [3MF](appearance.3mf) · [Blender](appearance.blend) |
+| [![前斜視](../../../../../docs/display/catalog/887509dd5a4658b8ad2aafdf-640.webp)](display/front.webp) | [![後斜視](display/rear-640.webp)](display/rear.webp) | [![來源角度](display/source-angle-640.webp)](display/source-angle.webp) |
+| 前斜視 | 後斜視 | 來源角度 |
+| [![正立面](display/elevation-640.webp)](display/elevation.webp) | [![左側](display/left-640.webp)](display/left.webp) | [![右側](display/right-640.webp)](display/right.webp) |
+| 正立面 | 左側 | 右側 |
+| [![頂視](display/top-640.webp)](display/top.webp) |  |  |
+| 頂視 |  |  |
 
-| 左側 | 右側 | 同相機原圖 |
-| :---: | :---: | :---: |
-| ![彩色左側](appearance/left.png) | ![彩色右側](appearance/right.png) | [原正斜視](appearance-review-v2/original-front.png) · [原背向](appearance-review-v2/original-rear.png) |
+點圖開啟 900 × 800 無損 WebP。首頁、學校及校區採用同版前斜視。
 
-[材料與來源限制](APPEARANCE.md) · [v2視覺審核](appearance-review-v2/color-continuity-review.json)。原四張模型圖保留檔案但不再於README展示；原幾何與原列印警告不變。
+此版本保留同構件延續的高塔磚紅與低廳、門廊、陽台米白，以及最新入口階梯局部紅褐。背向與未見區域為有限推估；人工後截面、未知窗框與屋頂等不猜色。
+
+[彩色 3MF](appearance.3mf) · [彩色 Blender](appearance.blend) · [材料與限制](APPEARANCE.md) · [校驗及歷史檔案](CHECKSUM-SCOPE.md)
 
 ## 外觀與模型範圍
 高磚塔、低廳量體、大玻璃入口、挑高門廊、上層深凹走廊、彎曲突出陽台、懸挑大簷及屋頂低機房。
 
 僅入口端標段，長向廳體向後截斷；不是全館。端部深度、後截面及未見細節近似，未取得完整背面照片；側帶窗以可見外觀概括。
 
-官方舊照片可追至2011年前更新，拍攝日期未註明。2026官方校圖仍列本建物，但不據此保證所有外觀細節皆為2026現況。 [官方主要照片](https://www.nutn.edu.tw/gac780/picture/01/p017.htm)／[來源及近似限制](sources.json)。來源照片與校圖僅私用研究，不隨模型公開；原預覽檔仍保留；此頁只展示以相同原幾何新增材料的外觀場景預覽。
+官方舊照片可追至2011年前更新，拍攝日期未註明。2026官方校圖仍列本建物，但不據此保證所有外觀細節皆為2026現況。 [官方主要照片](https://www.nutn.edu.tw/gac780/picture/01/p017.htm)／[來源及近似限制](sources.json)。來源照片與校圖僅私用研究，不隨模型公開；此頁只展示最新彩色模型；原預覽可由固定歷史版本追溯。
 
 ## 檔案
 - [STL](model.stl)／[可編輯Blender場景](scene.blend)／[Python重建](build_model.py)／[依賴](requirements.txt)
