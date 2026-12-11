@@ -1,10 +1,12 @@
+> 歷史單色資料，不是現行材色模型。原樣文件見[固定版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/685776520b466207443a76b1103ad93b0bc02916/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8D%97%E8%97%9D%E8%A1%93%E5%A4%A7%E5%AD%B8/%E5%AE%98%E7%94%B0%E6%A0%A1%E5%8D%80/buildings/tnnua-library-information/ORIGINAL-MONOCHROME-README.zh-TW.md)。現行檔案見[README](README.md)。
+
 # 國立臺南藝術大學｜圖書資訊大樓
 
 ## 模型預覽
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>![正面](previews/front.png) | 背面（未見部分按詳頁明示簡化）<br>![背面](previews/rear.png) |  |
+| 正面<br>[正面（歷史 PNG）](https://github.com/hplin50643/taiwan-buildings-3d/blob/685776520b466207443a76b1103ad93b0bc02916/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8D%97%E8%97%9D%E8%A1%93%E5%A4%A7%E5%AD%B8/%E5%AE%98%E7%94%B0%E6%A0%A1%E5%8D%80/buildings/tnnua-library-information/previews/front.png) | 背面（未見部分按詳頁明示簡化）<br>[背面（歷史 PNG）](https://github.com/hplin50643/taiwan-buildings-3d/blob/685776520b466207443a76b1103ad93b0bc02916/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8D%97%E8%97%9D%E8%A1%93%E5%A4%A7%E5%AD%B8/%E5%AE%98%E7%94%B0%E6%A0%A1%E5%8D%80/buildings/tnnua-library-information/previews/rear.png) |  |
 
 公開外觀影像推估的獨立縮尺建築模型，含底座最長150 mm。不是測繪、竣工圖或同比例全校模型；無可信實際尺寸，故不標示1:N。
 

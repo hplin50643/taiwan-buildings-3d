@@ -2,12 +2,18 @@
 
 **彩繪底板、混主牆、屋背等未完成分色。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。僅140個有據原面，非全色重建。
 
-| 總覽 | 背側 | 正面 |
-|---|---|---|
-|![總覽](preview.png)|![背側](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂面](top.png)|![真弧帶](entry-detail.png)|![雙鳥前面](facade-detail.png)|
-|![中性屋部](roof-detail.png)|||
+十張圖沿用現有局部補色模型的視角。點縮圖可看 1200 × 900 無損 WebP。
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![前斜視](../../../../../docs/display/catalog/c100f9df5890db3e119a7c66-640.webp)](display/preview.webp) | [![後斜視](display/rear-640.webp)](display/rear.webp) | [![正面](display/front-640.webp)](display/front.webp) |
+| 前斜視 | 後斜視 | 正面 |
+| [![背面](display/back-640.webp)](display/back.webp) | [![西側](display/west-640.webp)](display/west.webp) | [![東側](display/east-640.webp)](display/east.webp) |
+| 背面 | 西側 | 東側 |
+| [![頂視](display/top-640.webp)](display/top.webp) | [![入口弧帶](display/entry-detail-640.webp)](display/entry-detail.webp) | [![雙鳥前面](display/facade-detail-640.webp)](display/facade-detail.webp) |
+| 頂視 | 入口弧帶 | 雙鳥前面 |
+| [![中性屋部](display/roof-detail-640.webp)](display/roof-detail.webp) |  |  |
+| 中性屋部 |  |  |
 
 ## 材色範圍
 同 `tnnua-library-information` 原項目，same-item、count_delta=0。**5406原三角面、STL與build_model.py字節不變**，不切面、不新增鳥羽／喙／尾或其他幾何。原公開包沒有OBJ，不假稱保留。
@@ -29,7 +35,7 @@ GO繼承review的notformal字句屬先期審查階段；正式來源有界放行
 ## 重建與 QA
 原 `build_model.py` → `colorize_model.py` → `export_appearance.py` → `validate_color.py`；Blender `render_color.py` 與 `verify_color_scene.py`。
 原字節／三角multiset、閉合正體積、3MF面材、完整隔離原build＋color重建、scene重開、十圖1200×900及圖文hash核對。程序不取代人工來源核。
-原README、單色previews／render／validation保留歷程，不冒充新QA，沒有刪除原件。
+原始 PNG 與舊版文件保留於固定歷史版本，不混入當前展示。見[現行校驗與歷史版本](CHECKSUM-SCOPE.md)。
 
 ## English scope
 Partial color only:124 existing finite curved coping outer faces offwhite and16 original simplified bird-profile fronts nominalgold. The remaining5266 triangles are unverifiedneutral, especially the multicolor crest slab, mixed brick/gray walls, roof/rear and bird sides. Original5406 triangles unchanged; no new ornament geometry. No original OBJ in immutable package. Capture dates unknown;2022EXIF modification is not capture proof. Not test printed or validated filament slicing.
