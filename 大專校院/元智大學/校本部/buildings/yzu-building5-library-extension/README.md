@@ -1,4 +1,4 @@
-# 元智五館暨圖書館擴建群｜上吊柱西中央有限淡石族補色
+# 元智大學｜五館暨圖書館擴建群
 
 僅原48邊上吊圓柱西中央8facet（k20..27）完整側面16三角，原前緣2面保留→18色／19104中性／19122原三角。原2palette與其餘面索引保持，新增index2名義淡石族#C9C4B8，非校準HEX或石材化學鑑定。全頂點有限弦與8完整共面域核對，0混域；原實露z31.95..46.65由原Boolean交接決定，非重新測量接縫。
 
@@ -8,18 +8,26 @@
 
 來源照與裁切私人研究不公開貼圖。原無OBJ，不新增。未試印/未驗多材切片；UPPER-HANGER來源pending固定快照，最終獨審另檔。qa/upper-hanger-previous保存原限縮色版歷史。下列原文為舊版範圍，2面/19120數量由本段取代，其餘工程和證據限制持續有效。
 
+## 現行模型預覽
+
+由同一上吊柱有限補色模型重繪核對。點圖可開啟 1200 × 900 無損 WebP。
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![正面斜視](../../../../../docs/display/catalog/0834114754d302088c7fe8c7-640.webp)](display/preview.webp) | [![背面斜視](display/rear-640.webp)](display/rear.webp) | [![正立面](display/front-640.webp)](display/front.webp) |
+| 正面斜視 | 背面斜視 | 正立面 |
+| [![背立面](display/back-640.webp)](display/back.webp) | [![西側](display/west-640.webp)](display/west.webp) | [![東側](display/east-640.webp)](display/east.webp) |
+| 背立面 | 西側 | 東側 |
+| [![頂視](display/top-640.webp)](display/top.webp) | [![懸吊柱與懸盒近景](display/entry-detail-640.webp)](display/entry-detail.webp) | [![懸盒自由端](display/facade-detail-640.webp)](display/facade-detail.webp) |
+| 頂視 | 懸吊柱與懸盒近景 | 懸盒自由端 |
+| [![原交接區近景](display/roof-detail-640.webp)](display/roof-detail.webp) |  |  |
+| 原交接區近景 |  |  |
+
 ## 原版歷史說明
 
-# 元智五館暨圖書館擴建群｜懸盒底前緣局部淺白灰
+### 前期兩面限縮色版沿革
 
 **此為獨立限縮材色變體；其餘未知域尚未完成分色。** partial_color_incomplete=true、fully_colored_exterior=false。僅懸盒底前緣完整2三角淺白灰；原2024光電展示與證據另版完整保留，不否定PV、不算新建築或真單色發現。
-
-| 總覽 | 背側 | 正面 |
-|---|---|---|
-|![總覽](preview.png)|![背側](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂面](top.png)|![完整懸盒底前緣](entry-detail.png)|![自由端](facade-detail.png)|
-|![原union接端](roof-detail.png)|||
 
 ## 材色範圍
 同 yzu-building5-library-extension 原項目，元智大學校本部五館暨2006圖書館擴建翼為單一相連群，不含相鄰六館、不拆新增套。same-item、count_delta=0，原19122三角/STL/build_model.py及29原件不變，immutable無OBJ。
@@ -33,8 +41,9 @@
 親看訪客16/17實照，原來源描述2018-07-01；圖片無可驗capture時鐘，不把發表/檔名當實測。2016正射/2018地面/2024 PV為不同時期，非同年調查/2026現況；原1997/1998進駐與2006擴建時序不當照片日期。原照私人保存、不公開貼圖、不建人物，未確認CC/商用授權；原官方服務圖不是材色證據。
 
 ## 格式與重建
+[校驗範圍](CHECKSUM-SCOPE.md)
 [原STL](model.stl) · [新限縮逐面3MF](appearance.3mf) · [新限縮Blender](scene.blend) · [原PV知情展示](ORIGINAL-SOURCE-GAP-scene.blend)
 原估計1.5mm/m、含底最長150mm非精測。STL無色，3MF/Blender逐面材色非耗材切片或四色試印驗證。原build_model.py→colorize_model.py→export_appearance.py→validate_color.py；render_color.py/verify_color_scene.py。隔離Shapely2.1.2原build+color精確重建、全三角multiset/原bytes/共面均一/3MF/scene重開/十圖1200×900與hash；舊QA保歷史不冒新驗證。
 
-## English scope
+## English scope (prior two-face study)
 Separate restricted source-gap variant:2 complete lower west suspended-box fascia triangles pale off-white;19120 neutral. Original PV-aware display and2024 evidence remain intact,not arbitrary or erased. This2018ground-photo study does not re-audit or count inheritedPV color;neutral here is not denial of evidence. Original19122 triangles/29files unchanged,no originalOBJ. Original HFU object label is stale metadata preserved;new identity explicitly YZU Building 5 Library Extension partial color. One connected group/count0,not same-year fullcolor or2026 survey,no filament test.
