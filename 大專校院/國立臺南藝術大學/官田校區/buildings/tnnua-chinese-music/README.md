@@ -2,12 +2,20 @@
 
 **局部補色未完成：僅九真前百葉18原面炭灰；木折板、院落碗、混材牆與其餘域未完成。非全色或2026現況。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。同項`tnnua-chinese-music`／`count_delta=0`，官田校區單一相連群，不另拆套。
 
-| 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![九百葉](entry-detail.png) | ![前面與中性葉厚](facade-detail.png) |
-| ![未證院碗與屋面](roof-detail.png) | | |
+## 現行模型預覽
+
+由同一國樂系館局部補色模型重繪核對。點圖可開啟 1200 × 900 無損 WebP。
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![正面斜視](../../../../../docs/display/catalog/5ad7bd6f242b7f969e87dc14-640.webp)](display/preview.webp) | [![背面斜視](display/rear-640.webp)](display/rear.webp) | [![正立面](display/front-640.webp)](display/front.webp) |
+| 正面斜視 | 背面斜視 | 正立面 |
+| [![背立面](display/back-640.webp)](display/back.webp) | [![西側](display/west-640.webp)](display/west.webp) | [![東側](display/east-640.webp)](display/east.webp) |
+| 背立面 | 西側 | 東側 |
+| [![頂視](display/top-640.webp)](display/top.webp) | [![九片百葉近景](display/entry-detail-640.webp)](display/entry-detail.webp) | [![百葉正面與中性側厚](display/facade-detail-640.webp)](display/facade-detail.webp) |
+| 頂視 | 九片百葉近景 | 百葉正面與中性側厚 |
+| [![中性院落碗與屋面近景](display/roof-detail-640.webp)](display/roof-detail.webp) |  |  |
+| 中性院落碗與屋面近景 |  |  |
 
 ## 材色範圍
 
@@ -23,9 +31,11 @@
 
 ## 檔案與 QA
 
+[STL](model.stl) · [局部材色 3MF](appearance.3mf) · [Blender](scene.blend) · [校驗範圍](CHECKSUM-SCOPE.md)
+
 `appearance.3mf`兩展示材、`scene.blend`真面材、`color-mesh.npz`原三角與材索引。原STL無色、原build字節保留。Immutable原包無OBJ，不冒稱原OBJ存在或保留。
 
-原README另存`ORIGINAL-MONOCHROME-README.md`或`.zh-TW.md`，舊previews與QA保留單色歷程不當新色審。依requirements跑`colorize_model.py`、`export_appearance.py`、`validate_color.py`；Blender跑`render_color.py`／`verify_color_scene.py`。原build+color全隔離重建保留不刪，3MF/STL座標multiset／封閉正體積／scene reopen／10張1200×900見COLOR-*QA、SCENE-QA、DELIVERY-QA，父另人工終審。
+較早單色圖與本次轉換前的重複說明只在固定版本查閱，不當作現版展示。依requirements跑`colorize_model.py`、`export_appearance.py`、`validate_color.py`；Blender跑`render_color.py`／`verify_color_scene.py`。原build+color全隔離重建保留不刪，3MF/STL座標multiset／封閉正體積／scene reopen／10張1200×900見COLOR-*QA、SCENE-QA、DELIVERY-QA，父另人工終審。
 
 **未實際列印。** 兩展示材非已驗四色切片工程，支撐／薄部／材料映射另驗。
 
