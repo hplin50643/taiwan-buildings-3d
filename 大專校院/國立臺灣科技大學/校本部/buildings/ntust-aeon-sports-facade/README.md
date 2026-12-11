@@ -8,18 +8,30 @@
 
 來源圖僅私人審核，不作公開貼圖。LOWER-LEFT-FIN來源QA固定為pending來源階段快照，最終獨立報告另檔。以下舊統計屬歷史。
 
+## 模型預覽
+
+這是現行 300 面局部版。點縮圖可開啟原尺寸無損 WebP；細節照刻意取局部。
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![總覽](../../../../../docs/display/catalog/9986fcbe9d0a3b9fa64c1ae8-640.webp)](display/preview-lossless.webp) | [![背側](display/rear-640.webp)](display/rear-lossless.webp) | [![正面](display/front-640.webp)](display/front-lossless.webp) |
+| 總覽 | 背側 | 正面 |
+| [![背面](display/back-640.webp)](display/back-lossless.webp) | [![西側](display/west-640.webp)](display/west-lossless.webp) | [![東側](display/east-640.webp)](display/east-lossless.webp) |
+| 背面 | 西側 | 東側 |
+| [![頂面](display/top-640.webp)](display/top-lossless.webp) | [![樹遮下層保留中性](display/entry-detail-640.webp)](display/entry-detail-lossless.webp) | [![中上鰭片](display/facade-detail-640.webp)](display/facade-detail-lossless.webp) |
+| 頂面 | 樹遮下層保留中性 | 中上鰭片 |
+| [![屋部](display/roof-detail-640.webp)](display/roof-detail-lossless.webp) |  |  |
+| 屋部 |  |  |
+
+[現行 SHA-256](SHA256SUMS) · [展示圖校驗](WEBP-CHECKSUM-SCOPE.md)
+
 ## 原版說明與限制
 
 # 台科研揚大樓運動場立面段｜中上鰭片局部淺色
 
 **樹遮下層、混材主牆、窗背與屋側後未完成分色。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。僅原立面段，不是獨立體育館／完整研揚大樓或全色完成。
 
-| 總覽 | 背側 | 正面 |
-|---|---|---|
-|![總覽](preview.png)|![背側](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂面](top.png)|![樹遮下層保留中性](entry-detail.png)|![中上鰭片](facade-detail.png)|
-|![屋部](roof-detail.png)|||
+[檢視原 240 面版本圖集](https://github.com/hplin50643/taiwan-buildings-3d/blob/38caa43aef914829c7c7b59716926ab94d4c3f17/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ntust-aeon-sports-facade/README.zh-TW.md)；下段原材色說明按該固定版本理解。
 
 ## 材色範圍
 同 `ntust-aeon-sports-facade` 原項目，same-item、count_delta=0。**原6892三角面、STL與build_model.py字節不變**；不切面或添幾何。原公開包無OBJ，不聲稱保留不存在原件。
