@@ -4,20 +4,22 @@
 
 | 視角一 | 視角二 | 視角三 |
 |---|---|---|
-| ![原設計斜視](preview.png)<br>原設計斜視 | ![背向斜視](rear.png)<br>背向斜視 | ![正面](front.png)<br>正面 |
-| ![背面](back.png)<br>背面 | ![西側](west.png)<br>西側 | ![東側](east.png)<br>東側 |
-| ![屋頂](top.png)<br>屋頂 | ![附堂細節](lecture-detail.png)<br>附堂細節 | ![入口細節](entrance-detail.png)<br>入口細節 |
-| ![連橋細節](bridge-detail.png)<br>連橋細節 |  |  |
+| [![原設計斜視](display/preview-640.webp)](display/preview-lossless.webp)<br>原設計斜視 | [![背向斜視](display/rear-640.webp)](display/rear-lossless.webp)<br>背向斜視 | [![正面](display/front-640.webp)](display/front-lossless.webp)<br>正面 |
+| [![背面](display/back-640.webp)](display/back-lossless.webp)<br>背面 | [![西側](display/west-640.webp)](display/west-lossless.webp)<br>西側 | [![東側](display/east-640.webp)](display/east-lossless.webp)<br>東側 |
+| [![屋頂](display/top-640.webp)](display/top-lossless.webp)<br>屋頂 | [![附堂細節](display/lecture-detail-640.webp)](display/lecture-detail-lossless.webp)<br>附堂細節 | [![入口細節](display/entrance-detail-640.webp)](display/entrance-detail-lossless.webp)<br>入口細節 |
+| [![連橋細節](display/bridge-detail-640.webp)](display/bridge-detail-lossless.webp)<br>連橋細節 |  |  |
 
 > **歷史原設計模型，不是竣工測繪或現況模型。** 原設計科學館現稱科學一館；本模型不包含 1981 年後加的天文台圓頂，也不描述 2026 年現況。來源設計者：**陳其寛、劉應昌、黃寶瑜**。以圖章日期民國 57 年 8 月 8 日（1968-08-08）的核心圖組為主，配合同案詳圖；**A10 可讀同日，A12、A13 日期欄未見填值，不推定全組同日**。
 
 
 
+點選縮圖可開啟同視角的全解析度無失真 WebP。
+
 ## 下載與範圍
 
-- `model.stl`：毫米，**1:300**，單一相連水密外觀展示模型。
-- `model.3mf`：同一網格、毫米單位與中性材質分區。
-- `scene.blend`：實際 Blender 場景，以原生壓縮儲存；內附同網格與攝影機。
+- [`model.stl`](model.stl)：毫米，**1:300**，單一相連水密外觀展示模型。
+- [`model.3mf`](model.3mf)：同一網格、毫米單位與中性材質分區。
+- [`scene.blend`](scene.blend)：實際 Blender 場景，以原生壓縮儲存；內附同網格與攝影機。
 - `build_model.py`、`render_model.py`：可重現建模與實渲程式；`mesh.npz` 是格式一致性基準。
 - 模型涵蓋三層主棟、中央屋頂樓梯塔、六米連橋、十八乘二十米階梯教室、折牆、三個屋頂抽風機、入口平台與梯步。展示底座是製作添加物，**不是基地地形或校地界線**。
 
@@ -66,7 +68,7 @@ A13 入口詳圖與 A2 示意投影不同，採 A13；未反推不明修訂日�
 
 ## 重建
 
-使用 Python（numpy、trimesh、manifold3d）執行 `build_model.py`、`export_3mf.py`、`validate_model.py`。以 Blender 4.3 執行 `render_model.py`，再執行 `render_bridge_detail.py` 補來源核對視角，最後執行 `verify_scene.py` 重新開檔核對。詳見各 `*-QA.json`；`SHA256SUMS` 與凍結清單限定交付版本。
+使用 Python（numpy、trimesh、manifold3d）執行 `build_model.py`、`export_3mf.py`、`validate_model.py`。以 Blender 4.3 執行 `render_model.py`，再執行 `render_bridge_detail.py` 補來源核對視角，最後執行 `verify_scene.py` 重新開檔核對。詳見各 `*-QA.json`；[現行檔案校驗](SHA256SUMS)與[展示及歷史校驗範圍](CHECKSUM-SCOPE.md)分開說明。
 
 ### 中央樓梯立面分開解讀
 A5 正面中央 6 m 柱間保留上兩層窗帶（GL 5.30–7.20、8.80–10.70 m），直條下至約 GL 4.30 m；背面只有約 GL 7.70–8.90 m 的單道窗帶，直條下至約 6.40 m。五個約 1.20 m 直條間隔、窗格與背面帶高為立面比例解讀，不套用一般 4.50 m 柱間的 A9 窗寬，也不冒稱找到對應明標窗型；一樓中央門不被連續窗臺條穿越。

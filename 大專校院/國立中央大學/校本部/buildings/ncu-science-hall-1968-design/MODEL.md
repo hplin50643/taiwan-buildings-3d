@@ -1,6 +1,6 @@
 # 模型檔與驗證
 
-![歷史設計模型](preview.png)
+[![歷史設計模型](display/preview-640.webp)](display/preview-lossless.webp)
 
 本包為國立中央大學科學館 1968 年原設計外觀重建（現稱科學一館），不是現況或竣工測繪。完整來源、設計者、圖面日期差異、明標與估讀值、權利區分及十張實渲見 [README](README.md)。
 
