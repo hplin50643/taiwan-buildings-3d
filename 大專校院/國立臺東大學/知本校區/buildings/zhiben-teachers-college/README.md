@@ -2,12 +2,18 @@
 
 **局部補色未完成：僅左右主翼前屋坡4原三角名義灰金屬；塔帽後坡混材牆未完成／非全色。** partial_color_incomplete=true、fully_colored_exterior=false。同項 zhiben-teachers-college／count_delta=0，保留主要相連教學外觀一群，不是全師範院落或2026現況精測。
 
+|  |  |  |
+| :---: | :---: | :---: |
+| [![前斜視](../../../../../docs/display/catalog/72283d5b8c17f600a5b28420-640.webp)](display/preview.webp) | [![後斜視](display/rear-640.webp)](display/rear.webp) | [![正面](display/front-640.webp)](display/front.webp) |
 | 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![左前坡完整域](entry-detail.png) | ![右前坡完整域](facade-detail.png) |
-| ![兩前坡與中性塔帽](roof-detail.png) | | |
+| [![背面](display/back-640.webp)](display/back.webp) | [![西側](display/west-640.webp)](display/west.webp) | [![東側](display/east-640.webp)](display/east.webp) |
+| 背面 | 西側 | 東側 |
+| [![頂視](display/top-640.webp)](display/top.webp) | [![左前坡完整域](display/entry-detail-640.webp)](display/entry-detail.webp) | [![右前坡完整域](display/facade-detail-640.webp)](display/facade-detail.webp) |
+| 頂視 | 左前坡完整域 | 右前坡完整域 |
+| [![兩前坡與中性塔帽](display/roof-detail-640.webp)](display/roof-detail.webp) |  |  |
+| 兩前坡與中性塔帽 |  |  |
+
+點圖查看 1200 × 900 無損 WebP。最後三張為局部近照。
 
 ## 材色範圍
 
@@ -23,8 +29,17 @@
 
 ## 檔案與 QA
 
+[原 STL](model.stl) · [局部材色 3MF](appearance.3mf) · [Blender](scene.blend)
+
 原STL/build字節與3626完整三角不變；immutable無OBJ，原builder只輸出STL。原README保留ORIGINAL-MONOCHROME-README.md，舊previews/QA是單色歷程。appearance.3mf兩展示材、scene.blend真面材、color-mesh.npz原幾何。精確requirements隔離重建build+color，驗封閉正體積、3MF全三角與材色、Blender重開、10張1200×900。重建保留不刪，未實際列印，不是已驗多色切片。
 
 ## English limitations
 
 Partial only: two entire front roof-slope components,2triangles each,4nominal gray-metal/3622neutral. Each original yz plane is independently enumerated and equals finite endpoint tangent/full-x domain. Original slab/tower Boolean truncations remain,not guessed paint cuts or filled gaps. All933 coplanar components uniform;original3626triangles/STL/build unchanged,noimmutableOBJ,count_delta0. Tower cap,rear slopes,roof thickness/gables/undersides,mixed walls/windows and unknowns neutral. Front/rear color difference denotes evidence coverage,not actual different roof materials. Official front and lower Teachers College composite photograph viewed;upper engineering photo excluded. Capture unknown,no2026current-state or geometric-accuracy claim. Principal connected teaching group only,not whole courtyard. No public source images or textures;not testprinted.
+
+
+## 現行與歷史校驗
+
+[現行 SHA-256](DISPLAY-SHA256SUMS) · [版本與校驗說明](CHECKSUM-SCOPE.md) · [影像來源與像素校驗](display/preview-proof.json)
+
+本次只改展示，不改幾何、配色或可下載的模型檔。
