@@ -2,11 +2,14 @@
 
 ## 模型預覽
 
+點縮圖可看 1200 × 900 無損 WebP。
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![浴場南側主體](../../docs/display/catalog/901563c61446eaaee82e20e4-640.webp)](display/front.webp) | [![浴場南立面](display/front_elevation-640.webp)](display/front_elevation.webp) | [![北面依官方復原圖表推定，非完整現況照片驗證](display/rear-640.webp)](display/rear.webp) |
 | 南面主體 | 南立面 | 北面（圖表推定） |
-|---|---|---|
-| ![浴場南側主體](previews/front.png) | ![浴場南立面](previews/front_elevation.png) | ![北面依官方復原圖表推定，非完整現況照片驗證](previews/rear.png) |
+| [![浴場與西側鍋爐間](display/left_end-640.webp)](display/left_end.webp) | [![雙坡屋面與氣樓](display/top-640.webp)](display/top.webp) | [![南入口局部](display/entry_detail-640.webp)](display/entry_detail.webp) |
 | 西側鍋爐間 | 屋頂與氣樓 | 南入口局部 |
-| ![浴場與西側鍋爐間](previews/left_end.png) | ![雙坡屋面與氣樓](previews/top.png) | ![南入口局部](previews/entry_detail.png) |
 
 ## 2. 模型範圍與證據
 
@@ -30,4 +33,4 @@
 
 ## 下載與導覽
 
-[STL](model.stl) · [3MF](model.3mf) · [Blender](scene.blend) · [重建](REBUILD.md) · [返回臺灣地標](../README.md)
+[STL](model.stl) · [3MF](model.3mf) · [Blender](scene.blend) · [重建](REBUILD.md) · [返回臺灣地標](../README.md) · [現行 SHA-256](SHA256SUMS) · [校驗範圍](CHECKSUM-SCOPE.md)
