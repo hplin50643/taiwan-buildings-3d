@@ -2,15 +2,18 @@
 
 ## 模型實際渲染
 
-| 前側透視 | 後側透視 | F側立面 |
-|---|---|---|
-| ![前側](preview.png) | ![後側](rear.png) | ![F側](north.png) |
-| A側立面 | 前正立面（1軸） | 後立面（11軸） |
-| ![A側](south.png) | ![前](west.png) | ![後](east.png) |
-| 屋頂 | 主入口細節 | 採光罩細節 |
-| ![屋頂](top.png) | ![入口](entrance-detail.png) | ![採光罩](rooflight-detail.png) |
-| 角部與屋簷細節 |  |  |
-| ![角部](corner-detail.png) |  |  |
+十張皆由同一版 1985 年 3 月修訂設計模型重繪核對。點圖可開啟 1200 × 900 無損 WebP。
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![前側透視](../../../../../docs/display/catalog/634cbc1a5bfca8d4ff91d48c-640.webp)](display/preview.webp) | [![後側透視](display/rear-640.webp)](display/rear.webp) | [![F 側立面](display/north-640.webp)](display/north.webp) |
+| 前側透視 | 後側透視 | F 側立面 |
+| [![A 側立面](display/south-640.webp)](display/south.webp) | [![前正立面（1 軸）](display/west-640.webp)](display/west.webp) | [![後立面（11 軸）](display/east-640.webp)](display/east.webp) |
+| A 側立面 | 前正立面（1 軸） | 後立面（11 軸） |
+| [![屋頂](display/top-640.webp)](display/top.webp) | [![主入口](display/entrance-detail-640.webp)](display/entrance-detail.webp) | [![採光罩](display/rooflight-detail-640.webp)](display/rooflight-detail.webp) |
+| 屋頂 | 主入口 | 採光罩 |
+| [![角部與屋簷](display/corner-detail-640.webp)](display/corner-detail.webp) |  |  |
+| 角部與屋簷 |  |  |
 
 ## 範圍
 
@@ -46,7 +49,9 @@
 
 ## 重建與檢查
 
-Python依 `requirements.txt` 安裝；Blender4.3.2。於此目錄執行：
+[STL](model.stl) · [中性色 3MF](model.3mf) · [Blender](scene.blend) · [現行 SHA-256](SHA256SUMS) · [預覽校驗](CHECKSUM-SCOPE.md)
+
+Python依 `requirements.txt` 安裝；Blender4.3.2。於本包副本執行；重繪 PNG 作暫存：
 
 ```sh
 python build_model.py
