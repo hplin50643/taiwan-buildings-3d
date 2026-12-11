@@ -2,11 +2,14 @@
 
 ## 模型預覽
 
+點縮圖可看 1200 × 900 無損 WebP。
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![典獄官舍主體外觀近似](../../docs/display/catalog/41f8da7ed49d8a1ef15aa86d-640.webp)](display/front.webp) | [![典獄官舍主立面](display/front_elevation-640.webp)](display/front_elevation.webp) | [![後側局部由復原圖推定，非全景現況核實](display/rear-640.webp)](display/rear.webp) |
 | 前側主體 | 主立面 | 後側（部分依圖推定） |
-|---|---|---|
-| ![典獄官舍主體外觀近似](previews/front.png) | ![典獄官舍主立面](previews/front_elevation.png) | ![後側局部由復原圖推定，非全景現況核實](previews/rear.png) |
+| [![洋館端側，部分開口依圖推定](display/left_end-640.webp)](display/left_end.webp) | [![兩個相接四坡屋頂](display/top-640.webp)](display/top.webp) | [![主玄關局部](display/entry_detail-640.webp)](display/entry_detail.webp) |
 | 洋館端側 | 兩館屋頂與緣廊 | 主玄關局部 |
-| ![洋館端側，部分開口依圖推定](previews/left_end.png) | ![兩個相接四坡屋頂](previews/top.png) | ![主玄關局部](previews/entry_detail.png) |
 
 ## 2. 範圍與證據界線
 
@@ -30,4 +33,4 @@
 
 ## 下載與導覽
 
-[STL](model.stl) · [3MF](model.3mf) · [Blender](scene.blend) · [重建](REBUILD.md) · [返回臺灣地標](../README.md)
+[STL](model.stl) · [3MF](model.3mf) · [Blender](scene.blend) · [重建](REBUILD.md) · [返回臺灣地標](../README.md) · [現行 SHA-256](SHA256SUMS) · [校驗範圍](CHECKSUM-SCOPE.md)
