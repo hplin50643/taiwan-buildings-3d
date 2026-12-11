@@ -4,19 +4,18 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面：南側<br>![actual STL南側](previews/front.png) | 背面：北側<br>![actual STL北側](previews/rear.png) |  |
+| [![actual STL南側](display/front-640.webp)](previews/front.png) | [![actual STL北側](display/rear-640.webp)](previews/rear.png) | [![頂視](display/top-640.webp)](previews/top.png) |
+| 正面：南側 | 背面：北側 | 頂視 |
+| [![西側](display/west-640.webp)](previews/west.png) | [![東側](display/east-640.webp)](previews/east.png) | [![南側正立面](display/south-elevation-640.webp)](previews/south-elevation.png) |
+| 西側 | 東側 | 南側正立面 |
+| [![北側正立面](display/north-elevation-640.webp)](previews/north-elevation.png) |  |  |
+| 北側正立面 |  |  |
 
 國立臺東專科學校｜誠樸校區｜完整主體、簡化細部。
 
-**狀態：凍結v1，外觀覆核與獨立數位QA通過。** 本件不代表整個校區或全校完成。
+**狀態：模型凍結 v1；本次只更新展示。** 既有外觀覆核與獨立數位 QA 紀錄保留；本件不代表整個校區或全校完成。
 
-
-[頂視](previews/top.png) · [西側](previews/west.png) · [東側](previews/east.png) · [南側正立面](previews/south-elevation.png) · [北側正立面](previews/north-elevation.png)
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 頂視<br>![頂視](previews/top.png) | 西側<br>![西側](previews/west.png) | 東側<br>![東側](previews/east.png) |
-| 南側正立面<br>![南側正立面](previews/south-elevation.png) | 北側正立面<br>![北側正立面](previews/north-elevation.png) |  |
+縮圖為 WebP。點圖可開啟原始 900 × 675 PNG；原 PNG 的檔案位元組仍是重建校驗的依據，這次不替換。另見[展示圖校驗清單](display/preview-proof.json)。
 
 ## 範圍與證據年代
 
@@ -72,4 +71,4 @@
 
 0.2 mm逐層（固定z起點0.071 mm）檢查degree2閉合、每個Polygon及合成輪廓有效；每個原Polygon做0.4 mm erosion及opening須零消失、零分裂。使用既核canonical v3，沒有buffer(0)或make_valid修補fallback。入口與陽台通空以原STL射線另核。
 
-這不是Cura／Prusa實際工具路徑、全面自交證明或實體試印。原創幾何可修改；公開来源影像版权属各來源。凍結記錄見 [freeze-record.json](freeze-record.json)；往後修改須另開新版，不能覆寫本版。
+這不是Cura／Prusa實際工具路徑、全面自交證明或實體試印。原創幾何可修改；公開来源影像版权属各來源。凍結記錄見 [freeze-record.json](freeze-record.json)。[展示更新前的 v1 檔案及校驗](https://github.com/hplin50643/taiwan-buildings-3d/tree/44d0526cbd1d4e523f8ec4c5e6a20733f6e0438e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E6%9D%B1%E5%B0%88%E7%A7%91%E5%AD%B8%E6%A0%A1/%E8%AA%A0%E6%A8%B8%E6%A0%A1%E5%8D%80/buildings/ntc-student-complex) 可供重現；本次未覆寫凍結的模型、渲染、PNG 或 QA。往後模型修改仍須另開新版。

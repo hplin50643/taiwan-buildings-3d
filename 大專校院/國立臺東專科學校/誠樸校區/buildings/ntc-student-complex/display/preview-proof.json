@@ -1,0 +1,147 @@
+{
+  "scope": "Display thumbnails only. Frozen model, raw QA PNGs, renderer and QA unchanged.",
+  "original_commit": "44d0526cbd1d4e523f8ec4c5e6a20733f6e0438e",
+  "original_sha256sums_sha256": "0fbbc47d8b695b9d0c0dd6b22689c46c528692843b0dfdcc5e65180bed752b8f",
+  "original_pinned_tree": "https://github.com/hplin50643/taiwan-buildings-3d/tree/44d0526cbd1d4e523f8ec4c5e6a20733f6e0438e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E6%9D%B1%E5%B0%88%E7%A7%91%E5%AD%B8%E6%A0%A1/%E8%AA%A0%E6%A8%B8%E6%A0%A1%E5%8D%80/buildings/ntc-student-complex",
+  "stl_sha256": "37f5ed549aa74f55d776e3d9d464d2148b9909c43059be78029f3d57f370e225",
+  "original_render_manifest_sha256": "5c16bb563a7f38c415b786e98fb8e67a734a050c0f9ec550175d4278204271e1",
+  "renderer_sha256": "a94ebafc8d607a832679c0c37c5957e3d892265a20c38102f7860cd4960a308a",
+  "original_frozen_qa_sha256": "429d3b4d1ca3cceeb9980ece94e67ef1ea6634eef0e530257586aab22757db7f",
+  "regeneration": "Blender 4.3.2 Workbench, original isolated renderer, all 7 exact PNG bytes and decoded RGBA",
+  "thumb_recipe": {
+    "maximum_pixels": 640,
+    "resize": "Lanczos",
+    "format": "WebP",
+    "quality": 92,
+    "lossless": false,
+    "transparent": false
+  },
+  "views": {
+    "front": {
+      "thumb": "display/front-640.webp",
+      "thumb_sha256": "38832d208e0f5116c0bf4033f48e71535fec42320a69192443059f6c5a2561f9",
+      "thumb_bytes": 16554,
+      "thumb_pixels": [
+        640,
+        480
+      ],
+      "source": "previews/front.png",
+      "source_sha256": "2a2d63572245bf8109bcd342725c696944421c1a522af1eb34a54969ba26ff5e",
+      "source_bytes": 681205,
+      "source_rgba_sha256": "d66ef5149a8948e1f26b9f3b460a5e1512f54429389d8368ebffc063d9fd05bc",
+      "source_pixels": [
+        900,
+        675
+      ],
+      "regeneration_sha256": "2a2d63572245bf8109bcd342725c696944421c1a522af1eb34a54969ba26ff5e"
+    },
+    "rear": {
+      "thumb": "display/rear-640.webp",
+      "thumb_sha256": "b8c0272afd87bac9fbad7a7e6877a7befd93ece079c62e341637dc2793d59805",
+      "thumb_bytes": 15532,
+      "thumb_pixels": [
+        640,
+        480
+      ],
+      "source": "previews/rear.png",
+      "source_sha256": "ed784feced5cb955efb6c1bb5c2f500dfd2ad24bbcf8344824e06a7f820cabf5",
+      "source_bytes": 666056,
+      "source_rgba_sha256": "549ede0981a69ee8cac01b0d004216572f3ada0260b2da51020c166c8c0c9226",
+      "source_pixels": [
+        900,
+        675
+      ],
+      "regeneration_sha256": "ed784feced5cb955efb6c1bb5c2f500dfd2ad24bbcf8344824e06a7f820cabf5"
+    },
+    "top": {
+      "thumb": "display/top-640.webp",
+      "thumb_sha256": "0c967564bbae4a5f7043b19d0d50eb0a39aacd2daa2c694d0e3e169f33bfaa89",
+      "thumb_bytes": 2612,
+      "thumb_pixels": [
+        640,
+        480
+      ],
+      "source": "previews/top.png",
+      "source_sha256": "a3f8a0ee5243fd7d12825602b4b73b6339e1cddef3b36e0b344da73ec5ce265c",
+      "source_bytes": 562070,
+      "source_rgba_sha256": "2d586f63f1b888d115a1cb6b3d4fb04e3d08fedb6fbcdb73a4471097903f411d",
+      "source_pixels": [
+        900,
+        675
+      ],
+      "regeneration_sha256": "a3f8a0ee5243fd7d12825602b4b73b6339e1cddef3b36e0b344da73ec5ce265c"
+    },
+    "west": {
+      "thumb": "display/west-640.webp",
+      "thumb_sha256": "a887842c69440c5d07c7ae8120c9ac9c44ff46bf2a77f9728a70629bf703ef7a",
+      "thumb_bytes": 14192,
+      "thumb_pixels": [
+        640,
+        480
+      ],
+      "source": "previews/west.png",
+      "source_sha256": "6ccaf91e47f8e760d9ef60606cc6e0230c1a522e52db923ef2c28b9605496a0c",
+      "source_bytes": 690529,
+      "source_rgba_sha256": "fbe10df37a20b28951bea29f0c7f79068700a77ba6078167964e6225d2333697",
+      "source_pixels": [
+        900,
+        675
+      ],
+      "regeneration_sha256": "6ccaf91e47f8e760d9ef60606cc6e0230c1a522e52db923ef2c28b9605496a0c"
+    },
+    "east": {
+      "thumb": "display/east-640.webp",
+      "thumb_sha256": "ba2bd1c8b00a06892cd5fd4e12ff8b4a634467de0b81b84840889a6ffb6aff96",
+      "thumb_bytes": 15140,
+      "thumb_pixels": [
+        640,
+        480
+      ],
+      "source": "previews/east.png",
+      "source_sha256": "177416d2c37ec3e445baebb7053016fb097bfebafd31b035d1b7cbe8fb1b3acc",
+      "source_bytes": 692199,
+      "source_rgba_sha256": "10ae1a9dec85db142a8b1fcbe8921915f7b830b2f02658a96865f4b373cd14aa",
+      "source_pixels": [
+        900,
+        675
+      ],
+      "regeneration_sha256": "177416d2c37ec3e445baebb7053016fb097bfebafd31b035d1b7cbe8fb1b3acc"
+    },
+    "south-elevation": {
+      "thumb": "display/south-elevation-640.webp",
+      "thumb_sha256": "aa41ab098f67329dd135f0fd6c875bce9f516aab194e0a5e7a0188999f1c5334",
+      "thumb_bytes": 3002,
+      "thumb_pixels": [
+        640,
+        480
+      ],
+      "source": "previews/south-elevation.png",
+      "source_sha256": "bb05a79a22571b319fa34e6ea57a9bdf643839726ad85e0f58954a11199360d8",
+      "source_bytes": 568295,
+      "source_rgba_sha256": "fdb59793deed34c1d2b957e7616556b5e848a67956afc70052354a63135d90a1",
+      "source_pixels": [
+        900,
+        675
+      ],
+      "regeneration_sha256": "bb05a79a22571b319fa34e6ea57a9bdf643839726ad85e0f58954a11199360d8"
+    },
+    "north-elevation": {
+      "thumb": "display/north-elevation-640.webp",
+      "thumb_sha256": "2c64a137928d2058a28f472d9aae7360f554c6977f0da8defa96d8d3bd7c54cb",
+      "thumb_bytes": 1494,
+      "thumb_pixels": [
+        640,
+        480
+      ],
+      "source": "previews/north-elevation.png",
+      "source_sha256": "7f12af36c7750336ef32202d4d001783b9f481209283dc5444b8e5047637b1a2",
+      "source_bytes": 570393,
+      "source_rgba_sha256": "ec665647a896cb4e2260de690fc511a84f3225a74e678a4dcb8dcf05473034c3",
+      "source_pixels": [
+        900,
+        675
+      ],
+      "regeneration_sha256": "7f12af36c7750336ef32202d4d001783b9f481209283dc5444b8e5047637b1a2"
+    }
+  }
+}
