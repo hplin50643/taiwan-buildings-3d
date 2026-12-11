@@ -6,12 +6,18 @@
 不建舊 CCCK238 已取消的高背梯，不重建隱蔽室內機電；保留新版低丙梯與開放外廊。
 **窗表與空間剖面有最大 65cm 基準解讀差；屋面絕對定位約 ±0.24m 不確定。薄件與成品均未實際列印。**
 
-| 視圖 | 視圖 | 視圖 |
-|---|---|---|
-| ![總覽](preview.png)<br>總覽 | ![後側總覽](rear.png)<br>後側總覽 | ![正面](front.png)<br>正面 |
-| ![背面](back.png)<br>背面 | ![側面 A](west.png)<br>側面 A | ![側面 B](east.png)<br>側面 B |
-| ![屋頂](top.png)<br>屋頂 | ![前入口細節](entry-detail.png)<br>前入口細節 | ![後低梯細節](rear-detail.png)<br>後低梯細節 |
-| ![採光罩與風機](roof-detail.png)<br>採光罩與風機 |  |  |
+十張圖使用既有歷史設計模型。點縮圖可看 1200 × 900 無損 WebP；細部圖刻意局部取景。現行展示無畫面標注，材質顏色為建模示意，非現況照片。
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![總覽](../../../../../docs/display/catalog/649b7788788801848f02a9d8-640.webp)](display/preview.webp) | [![後側總覽](display/rear-640.webp)](display/rear.webp) | [![正面](display/front-640.webp)](display/front.webp) |
+| 總覽 | 後側總覽 | 正面 |
+| [![背面](display/back-640.webp)](display/back.webp) | [![側面 A](display/west-640.webp)](display/west.webp) | [![側面 B](display/east-640.webp)](display/east.webp) |
+| 背面 | 側面 A | 側面 B |
+| [![屋頂](display/top-640.webp)](display/top.webp) | [![前入口細節](display/entry-detail-640.webp)](display/entry-detail.webp) | [![後低梯細節](display/rear-detail-640.webp)](display/rear-detail.webp) |
+| 屋頂 | 前入口細節 | 後低梯細節 |
+| [![採光罩與風機](display/roof-detail-640.webp)](display/roof-detail.webp) |  |  |
+| 採光罩與風機 |  |  |
 
 ## 圖面版本與外觀範圍
 
@@ -43,9 +49,11 @@
 
 ## 檔案與可重現流程
 
+[下載 STL](model.stl) · [下載 3MF](model.3mf) · [Blender 場景](scene.blend) · [現行 SHA-256](SHA256SUMS) · [校驗範圍](CHECKSUM-SCOPE.md)
+
 - `model.stl`：毫米、單色幾何。
 - `model.3mf`：毫米、分色三角形，與 `mesh.npz` 幾何一致。
-- `scene.blend`：同一模型與十視圖渲染設定；畫面說明文字不是列印幾何。
+- `scene.blend`：同一模型與十視圖渲染設定；場景保留隱藏說明文字物件，現行展示影像不顯示文字。
 - `build_model.py` + `geometry_helpers.py`：完整兩個建模輸入；不需要私人原圖即可重建已審核的幾何。
 - `export_3mf.py`、`validate_model.py`、`render_model.py`、`verify_scene.py`：格式輸出、驗證與渲染。
 - `components.json`、`SOURCE-REGISTER.json`、各 `*-QA.json`：元件、來源與檢查紀錄。數量檢查不代替來源與人工視覺審核。
