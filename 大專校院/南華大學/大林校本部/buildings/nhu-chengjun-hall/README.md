@@ -6,26 +6,29 @@
 
 ## 模型預覽
 
+點縮圖可開啟全尺寸無損 WebP。這八張由現行模型重繪，與先前已發布的同視角圖片逐像素一致；本次只調整展示格式。
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![成均館模型正面](display/front-640.webp)](display/front.webp) | [![成均館模型前右斜視](display/oblique-640.webp)](display/oblique.webp) | [![成均館模型來源照片對照斜視方向，非來源照片](display/model-source-angle-640.webp)](display/model-source-angle.webp) |
 | 正面 | 前右斜視 | 來源照片對照方向（斜視） |
-|---|---|---|
-| ![成均館模型正面](previews/front.png) | ![成均館模型前右斜視](previews/oblique.png) | ![成均館模型來源照片對照斜視方向，非來源照片](previews/source-side.png) |
-
+| [![成均館模型右側凹廊](display/right-640.webp)](display/right.webp) | [![成均館模型左側中性簡化](display/left-640.webp)](display/left.webp) | [![成均館模型背面中性簡化](display/rear-640.webp)](display/rear.webp) |
 | 右側（有來源支持的翼廊） | 左側（未見面中性簡化） | 背面（未見面中性簡化） |
-|---|---|---|
-| ![成均館模型右側凹廊](previews/right.png) | ![成均館模型左側中性簡化](previews/left.png) | ![成均館模型背面中性簡化](previews/rear.png) |
+| [![成均館模型俯視](display/top-640.webp)](display/top.webp) | [![成均館模型入口細部](display/front-detail-640.webp)](display/front-detail.webp) |  |
+| 俯視（屋頂接點仍屬推論） | 入口細部 |  |
 
-| 俯視（屋頂接點仍屬推論） | 入口細部 | 自繪平面關係圖（非測繪） |
-|---|---|---|
-| ![成均館模型俯視](previews/top.png) | ![成均館模型入口細部](previews/front-detail.png) | ![成均館模型自繪平面關係圖，非實測尺寸](previews/footprint.png) |
+## 自繪平面關係圖（非測繪）
+
+[![成均館模型自繪平面關係圖，非實測尺寸](display/footprint-640.webp)](display/footprint.webp)
 
 ## 檔案
 
-- `nhu-chengjun-hall.blend`：Blender 4.3.2；可列印的單體材質網格，以及隱藏的可編輯獨立構件集合。編輯集合的構件在布林聯集前相互重疊，**不可直接將全部構件當作列印體匯出**。
-- `nhu-chengjun-hall.stl`：單一封閉連通體；STL **不含材質顏色**。
-- `nhu-chengjun-hall.3mf`：9 種實際 base-material 定義及逐三角面指派；不是只有彩色縮圖。未設定特定印表機的耗材／噴頭對應。
+- [`nhu-chengjun-hall.blend`](nhu-chengjun-hall.blend)：Blender 4.3.2；可列印的單體材質網格，以及隱藏的可編輯獨立構件集合。編輯集合的構件在布林聯集前相互重疊，**不可直接將全部構件當作列印體匯出**。
+- [`nhu-chengjun-hall.stl`](nhu-chengjun-hall.stl)：單一封閉連通體；STL **不含材質顏色**。
+- [`nhu-chengjun-hall.3mf`](nhu-chengjun-hall.3mf)：9 種實際 base-material 定義及逐三角面指派；不是只有彩色縮圖。未設定特定印表機的耗材／噴頭對應。
 - `build_model.py`、`export_3mf.py`、`render_model.py`、`validate_model.py`：可重建幾何、材質、預覽與 QA。
 - `mesh-data.npz`、`construction-parts.json`、`editable-parts.json`：幾何／材質／構件證據與不確定性資料。
-- `footprint.svg`、`previews/footprint.png`：自繪的平面關係圖，不包含來源圖像；PNG 可用 `draw_footprint.py`（Pillow）重建。
+- [`footprint.svg`](footprint.svg)、[無損平面關係圖](display/footprint.webp)：自繪的平面關係圖，不包含來源圖像；可在暫存副本執行 `draw_footprint.py`（Pillow）產生 PNG，再比對解碼像素。
 - `sources.json`、`evidence-map.json`、`manifest.json`、`qa/`：來源、推論邊界與驗證。
 
 ## 看得見與不知道的部分
@@ -55,6 +58,8 @@
 
 來源照片、調查圖未找到允許再散布的開放授權；只作私人研究封存，不納入此模型套件，也不將模型授權延伸至第三方來源。套件僅有自製網格、無外部紋理的自製渲染與自製註記。模型授權依專案發布者的適用授權；此說明不是第三方影像的法律授權意見。
 
+現行檔案以 [SHA-256](SHA256SUMS) 核對；歷史紀錄和重繪方法見 [WebP 校驗範圍](WEBP-CHECKSUM-SCOPE.md)。
+
 ## 重建
 
 Python 建模環境需 `numpy`、`trimesh 5.1.1`、`manifold3d`、`shapely`；3MF 匯出用裝有 `lib3mf 2.5.0` 的 Python；渲染用 Blender 4.3.2。
@@ -67,3 +72,5 @@ blender --background --threads 4 --python render_model.py
 ```
 
 上述四支建模／驗證／3MF／渲染腳本都支援 `--out DIRECTORY`（Blender 參數放在 `--` 後）。`build_model.py` 不需要下載任何第三方圖像、使用網路或存取私人來源封存。軟體版本或布林核心改變可能影響三角剖分；請重跑全部 QA。
+
+請在暫存副本執行重建，上述渲染腳本輸出的 PNG 不屬於現行發布資產；用 `python verify_display.py <重繪資料夾>` 核對八個視角的解碼像素。另把獨立自繪圖的 `previews/footprint.png` 複製到該暫存目錄內，再執行同一指令可一起核對。

@@ -30,7 +30,7 @@
     "footprint": "footprint.svg",
     "sources": "sources.json",
     "certainty_map": "evidence-map.json",
-    "footprint_raster": "previews/footprint.png"
+    "footprint_raster": "display/footprint.webp"
   },
   "qa": {
     "topology": "qa/mesh-validation.json",
@@ -78,14 +78,14 @@
     "independently_authored_geometry_and_renders": true
   },
   "previews": [
-    "previews/front.png",
-    "previews/oblique.png",
-    "previews/right.png",
-    "previews/left.png",
-    "previews/rear.png",
-    "previews/top.png",
-    "previews/front-detail.png",
-    "previews/source-side.png"
+    "display/front.webp",
+    "display/oblique.webp",
+    "display/right.webp",
+    "display/left.webp",
+    "display/rear.webp",
+    "display/top.webp",
+    "display/front-detail.webp",
+    "display/model-source-angle.webp"
   ],
   "preview_count": 8,
   "diagram_count": 1
