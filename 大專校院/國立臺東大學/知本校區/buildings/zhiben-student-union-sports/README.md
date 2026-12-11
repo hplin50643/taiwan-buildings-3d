@@ -2,12 +2,18 @@
 
 **綠化屋、Y柱、窗牆與其餘材域未完成分色。** partial_color_incomplete=true、fully_colored_exterior=false。只低館上檐正面2原面局部灰色，不是全群完整補色。
 
+|  |  |  |
+| :---: | :---: | :---: |
+| [![總覽](../../../../../docs/display/catalog/d89b35b7eb99195602a9a691-640.webp)](display/preview.webp) | [![背側](display/rear-640.webp)](display/rear.webp) | [![正面](display/front-640.webp)](display/front.webp) |
 | 總覽 | 背側 | 正面 |
-|---|---|---|
-|![總覽](preview.png)|![背側](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂面](top.png)|![上檐正面](entry-detail.png)|![外部門廊](facade-detail.png)|
-|![屋面群](roof-detail.png)|||
+| [![背面](display/back-640.webp)](display/back.webp) | [![西側](display/west-640.webp)](display/west.webp) | [![東側](display/east-640.webp)](display/east.webp) |
+| 背面 | 西側 | 東側 |
+| [![頂面](display/top-640.webp)](display/top.webp) | [![上檐正面](display/entry-detail-640.webp)](display/entry-detail.webp) | [![外部門廊](display/facade-detail-640.webp)](display/facade-detail.webp) |
+| 頂面 | 上檐正面 | 外部門廊 |
+| [![屋面群](display/roof-detail-640.webp)](display/roof-detail.webp) |  |  |
+| 屋面群 |  |  |
+
+點圖查看 1200 × 900 無損 WebP。最後三張為局部近照。
 
 ## 材色範圍
 同 zhiben-student-union-sports 原項目，same-item、count_delta=0。1694原三角面、STL與build_model.py字節不變。學生活動／體館／露天門廊外觀同一群，不拆套，不稱全校運動建築，沒有室內配置。原公開包無OBJ，不假稱保存不存在的原件。
@@ -26,7 +32,7 @@
 
 ## 重建與 QA
 原build_model.py → colorize_model.py → export_appearance.py → validate_color.py；Blender render_color.py／verify_color_scene.py。完整隔離原build＋color重建、原bytes／全三角multiset、閉合正體積、3MF逐面材、scene重開、十圖1200×900及圖文hash。原依賴隔離使用，不改原碼；程序不替代人工來源核對。
-原README／previews／validation／renderer保留歷程，不冒充新QA；沒有刪檔。
+較早單色版說明、previews、validation 和 renderer 保留為歷程；本次只將已逐像素核對的十張展示 PNG 換為 WebP。
 
 ## English scope
 Partial only:2 original triangles onthe complete upper lowhall roofedge frontfascia,nominalgray;1692unverifiedneutral. Original1694triangles unchanged,no originalOBJ. One studentunion/sportshall/openaircourt exteriorgroup,nointeriors. Entire infiniteplane equalsfinite allvertex rectangle. Roofskins,plantedmixedroof,Ysupports,windows,walls andothers neutral. Captureunknown;twilight usedforrecognition only. Not fullcurrent survey or validatedfilament slicing;not testprinted.
@@ -34,4 +40,11 @@ Partial only:2 original triangles onthe complete upper lowhall roofedge frontfas
 
 ## 版本 2 名稱勘誤
 
-3MF 與 Blender 物件顯示名稱統一更正為「Zhiben Student Union Sports partial color」，並同步匯出、渲染與驗證程式的名稱。場景重新開啟與保存後，除物件名稱及非渲染執行期記錄外，網格、材質、變換、相機、燈光與字幕語義完全相同；場景檔案雜湊因此更新。原 STL、材色陣列與十張預覽位元不變，未重新渲染。原有局部補色及未試印限制不變。
+3MF 與 Blender 物件顯示名稱統一更正為「Zhiben Student Union Sports partial color」，並同步匯出、渲染與驗證程式的名稱。場景重新開啟與保存後，除物件名稱及非渲染執行期記錄外，網格、材質、變換、相機、燈光與字幕語義完全相同；場景檔案雜湊因此更新。名稱勘誤當時的原 STL、材色陣列與十張 PNG 位元未改；本次 WebP 與該版預覽像素相同。原有局部補色及未試印限制不變。
+
+
+## 現行與歷史校驗
+
+[現行 SHA-256](DISPLAY-SHA256SUMS) · [版本與校驗說明](CHECKSUM-SCOPE.md) · [影像來源與像素校驗](display/preview-proof.json)
+
+本次只改展示，不改幾何、配色或可下載的模型檔。

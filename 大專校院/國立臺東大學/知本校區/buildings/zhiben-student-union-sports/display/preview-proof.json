@@ -1,0 +1,226 @@
+{
+  "revision": "ea3937ee50f6a24301c3a159a79279b3a403ea39",
+  "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/tree/ea3937ee50f6a24301c3a159a79279b3a403ea39/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E6%9D%B1%E5%A4%A7%E5%AD%B8/%E7%9F%A5%E6%9C%AC%E6%A0%A1%E5%8D%80/buildings/zhiben-student-union-sports",
+  "blender": "4.3.2",
+  "models": {
+    "scene.blend": "dee27c3a5c5eed38a34f2878c1555b4e63754501f5698169fbcca6a564a65a2d",
+    "model.stl": "0afbbd065257870eddfee328bb13a17af62567428583b7b1cc389cede2857476",
+    "appearance.3mf": "b2b3c56129fd7326970f93a8ff0cb5bafdf1e8eea3cbe0e9c4f38c7798708803",
+    "color-mesh.npz": "7a6f4c954ea8555f12c2f58fd9e93f3f1da4b1c20691860bc7d6bd3bdcd5f36c",
+    "palette.json": "ace2a5121986ffa47b09536f790abfe3af024823d18953ff82b2b50569edb08d",
+    "render_color.py": "21edddffb9918d37ec74adf5ede8a0fd3c399696373797f9782d011330332450"
+  },
+  "views": {
+    "preview": {
+      "label": "總覽",
+      "source_path": "preview.png",
+      "source_sha256": "d362c851b3f8359debde86572e1b48664a245b567de97e049cba803895ae2fdf",
+      "source_bytes": 643893,
+      "size": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "cc385116e5f5cd256c471b400df58a48a7d36f6affaf068f93214ff206fcf4e5",
+      "webp": "display/preview.webp",
+      "webp_sha256": "b7852bf562fccf196517f8a23317d861edea55e2a064d3ca5764c9377e04cc0e",
+      "webp_bytes": 151672,
+      "thumbnail": "../../../../../docs/display/catalog/d89b35b7eb99195602a9a691-640.webp",
+      "thumbnail_sha256": "08811343fa4ec08e70fd159a37f7b810e7437e828c855a239d307df49dadaa0c",
+      "thumbnail_bytes": 4890,
+      "thumbnail_size": [
+        640,
+        480
+      ]
+    },
+    "rear": {
+      "label": "背側",
+      "source_path": "rear.png",
+      "source_sha256": "00504bab8e7c27dfe7daa0ae69e3cda13b4f6942080e34b91b6a384848e40eba",
+      "source_bytes": 649694,
+      "size": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "28d310604f2fb3fb39d7a612f81dd4d0e9ba86188a10496198fe921ddde06657",
+      "webp": "display/rear.webp",
+      "webp_sha256": "5263fc20e2f01d7ff590010bb8c536e2b376561d22b9c2f4adf163676f81f7e3",
+      "webp_bytes": 158900,
+      "thumbnail": "display/rear-640.webp",
+      "thumbnail_sha256": "93dade5489f1e8f166c01abd65250ecd23d01d5bf746bb09d1e87396e4edea9a",
+      "thumbnail_bytes": 4452,
+      "thumbnail_size": [
+        640,
+        480
+      ]
+    },
+    "front": {
+      "label": "正面",
+      "source_path": "front.png",
+      "source_sha256": "af72c8ec38eec682760e82cc3e984ab9b3e8fb7d03f757cdbe9bb3dfc364e0d2",
+      "source_bytes": 649669,
+      "size": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "3fd0d522b47252a9fb78b68564fe71d78edfb8d88cda562a668aa1de969b6a8a",
+      "webp": "display/front.webp",
+      "webp_sha256": "191259cb779fb3a6dd44ae9114cb310bfdf448e1dbb9cc5d31ac764a84ba7568",
+      "webp_bytes": 158844,
+      "thumbnail": "display/front-640.webp",
+      "thumbnail_sha256": "134e53c08d00da964d17cdf2d33591b30c7a3eee897286a1a9553b4ed4e68f2c",
+      "thumbnail_bytes": 4728,
+      "thumbnail_size": [
+        640,
+        480
+      ]
+    },
+    "back": {
+      "label": "背面",
+      "source_path": "back.png",
+      "source_sha256": "20d6d2267f2972f934075ad323da52a3f5d97915c28e581bd0f9a2c8d4c0774b",
+      "source_bytes": 631758,
+      "size": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "0568a14a059ed226ff5089914d33e1a73ed859b328c01744ebcf9918ad83f74f",
+      "webp": "display/back.webp",
+      "webp_sha256": "d0022347fc414500c1ec0b8eac1230c8dfdbde3275b721ce1fbec4d74d7b26ea",
+      "webp_bytes": 140486,
+      "thumbnail": "display/back-640.webp",
+      "thumbnail_sha256": "2e2b37d3cb79a8e9975fa5e6e5c8cbee810f1775a2ff6efc355454710717c034",
+      "thumbnail_bytes": 2436,
+      "thumbnail_size": [
+        640,
+        480
+      ]
+    },
+    "west": {
+      "label": "西側",
+      "source_path": "west.png",
+      "source_sha256": "562e2c43c7e78751d18e5091f7e3bc0f48c9e611b16919532a97f5a29c3db69c",
+      "source_bytes": 601173,
+      "size": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "c52b26a95a1ca1366c592890a920e7019ac7805b7e0928ff82f6c106f8a11c0e",
+      "webp": "display/west.webp",
+      "webp_sha256": "30225822a9ce8d33bd99818751b3154d42313f68d283cd8ca7815fc649353605",
+      "webp_bytes": 122266,
+      "thumbnail": "display/west-640.webp",
+      "thumbnail_sha256": "d19fa1dd519fa0c0261f5f826eccdf4f865d2bc09684479b3c1bd11678f73b0e",
+      "thumbnail_bytes": 1730,
+      "thumbnail_size": [
+        640,
+        480
+      ]
+    },
+    "east": {
+      "label": "東側",
+      "source_path": "east.png",
+      "source_sha256": "e72cf1e7749f8c6f4677d4bb911f1ad3730a911232fdbff35ab4590b9acc50a4",
+      "source_bytes": 608486,
+      "size": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "c484121cd3c05cfd32c19fd270fe20bb166725f135f00d36e8ada422a443b9ea",
+      "webp": "display/east.webp",
+      "webp_sha256": "f013bf408943bc2cce20a6b9da24d566d332de8d13a7b51f02b81c84b3b496ad",
+      "webp_bytes": 126164,
+      "thumbnail": "display/east-640.webp",
+      "thumbnail_sha256": "7a3236e0de6737167a855dab62a5cf002d5ee7c8da13791f3f7691c863058f0f",
+      "thumbnail_bytes": 2024,
+      "thumbnail_size": [
+        640,
+        480
+      ]
+    },
+    "top": {
+      "label": "頂面",
+      "source_path": "top.png",
+      "source_sha256": "9da7802737d29613eede41d842f839f5c6231a9947eb83f2067ca2f7aeff234d",
+      "source_bytes": 1114030,
+      "size": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "62a5a239bbc1b2a0c1fd4b00ccb694b2c4de1df7bdb0e69653f9c1d981dee6be",
+      "webp": "display/top.webp",
+      "webp_sha256": "eb835ecf1ed2f45e25cc58de28b63ee9db4c99cc9e3102de2547a71354974195",
+      "webp_bytes": 479086,
+      "thumbnail": "display/top-640.webp",
+      "thumbnail_sha256": "c58b6a3bacd3a4094087038a1a59b7902f5c2da593f33735374214386bcf5679",
+      "thumbnail_bytes": 5444,
+      "thumbnail_size": [
+        640,
+        480
+      ]
+    },
+    "entry-detail": {
+      "label": "上檐正面",
+      "source_path": "entry-detail.png",
+      "source_sha256": "a2e76cba4677ccf7edce14490b8382f712cbbc48a459913ee2b24e772ea3a2b1",
+      "source_bytes": 1290235,
+      "size": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "1b6cefa23aee74b979e1bf8b208ab03b880490c53a7127c0689a20e74dfc027f",
+      "webp": "display/entry-detail.webp",
+      "webp_sha256": "6c5a345230ce907de738c0addce0040aa40b8dbe925fdc031a710222a6f1b707",
+      "webp_bytes": 655080,
+      "thumbnail": "display/entry-detail-640.webp",
+      "thumbnail_sha256": "ae14eaa44f9e43c4b675f21ce1a501efeb595aa69f1c8f9585645a2d3b48f89c",
+      "thumbnail_bytes": 16160,
+      "thumbnail_size": [
+        640,
+        480
+      ]
+    },
+    "facade-detail": {
+      "label": "外部門廊",
+      "source_path": "facade-detail.png",
+      "source_sha256": "69e5dfef86f8045dddb457223f6a4c7f4be184b6bd60a349de0829b0c62a8c98",
+      "source_bytes": 1143934,
+      "size": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "7bb4e12b9924a28ff635d43cc933234525a6840a2cfb0b351fba0ec48241ca60",
+      "webp": "display/facade-detail.webp",
+      "webp_sha256": "1d6763b169ca17d5dcd598216f3e322cb3ece62414c17fdf6136df542e7f53c8",
+      "webp_bytes": 554510,
+      "thumbnail": "display/facade-detail-640.webp",
+      "thumbnail_sha256": "6e254fd7973111008c6baf8bcc574ec79de9774c1449ffbf4de107ec1ec3086f",
+      "thumbnail_bytes": 16254,
+      "thumbnail_size": [
+        640,
+        480
+      ]
+    },
+    "roof-detail": {
+      "label": "屋面群",
+      "source_path": "roof-detail.png",
+      "source_sha256": "ffad50f84b666f9b57fd4bf263375667f78d88f09b636f224a78b04d55f3b6f5",
+      "source_bytes": 1077427,
+      "size": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "bfbdba6fc6fb034a052f02ad7828334bf39fafc5ae22dc46f0c72a0133a4b6dd",
+      "webp": "display/roof-detail.webp",
+      "webp_sha256": "0e1d1e52a1ae7b5b943c5f2d35857882b98ac2b69011bf35332922f0d5f55925",
+      "webp_bytes": 472026,
+      "thumbnail": "display/roof-detail-640.webp",
+      "thumbnail_sha256": "eab546247da2a411caf66526516f359cf9faf43f2d832049262e6dff3e544d8f",
+      "thumbnail_bytes": 12934,
+      "thumbnail_size": [
+        640,
+        480
+      ]
+    }
+  },
+  "scene_preview_exact": true
+}
