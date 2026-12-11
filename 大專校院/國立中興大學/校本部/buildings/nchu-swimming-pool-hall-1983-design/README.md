@@ -4,15 +4,18 @@
 
 **依 1983 年 7 月「第一期未完成部分工程」圖示重建，不是現況測繪、竣工認證或泳池內部完整模型。** 一棟覆蓋兩座泳池的館舍，不拆成兩棟；與體育館主館及停車棚不同。原圖未標的 G/H 短縫、低端屋面高程採明示推導；未試印。
 
-| 東北鳥瞰 | 西南鳥瞰 | 東向開放柱廊 |
-|---|---|---|
-| ![東北鳥瞰](preview.png) | ![西南鳥瞰](rear.png) | ![東立面](east.png) |
-| 西向看台外牆 | 北立面 | 南立面 |
-| ![西立面](west.png) | ![北立面](north.png) | ![南立面](south.png) |
-| 屋頂俯視 | 單坡與檐帶細節 | 入口細節 |
-| ![俯視](top.png) | ![屋頂細節](roof-detail.png) | ![入口細節](entrance-detail.png) |
-| 開放柱廊細節 | 歷史外觀，不代表現況 | 原圖不隨公開包發布 |
-| ![柱廊細節](colonnade-detail.png) | 局部尺寸圖量約 ±0.15 m，非全案測量精度 | 細節及權利見下文 |
+十張圖使用既有歷史設計模型的無字幕渲染。點縮圖可看 1200 × 900 無損 WebP；細部刻意局部取景。中性色為示意，非現況照片。
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![東北鳥瞰](../../../../../docs/display/catalog/cdf491203b7c42c6eeabf596-640.webp)](display/preview.webp) | [![西南鳥瞰](display/rear-640.webp)](display/rear.webp) | [![東立面](display/east-640.webp)](display/east.webp) |
+| 東北鳥瞰 | 西南鳥瞰 | 東立面 |
+| [![西立面](display/west-640.webp)](display/west.webp) | [![北立面](display/north-640.webp)](display/north.webp) | [![南立面](display/south-640.webp)](display/south.webp) |
+| 西立面 | 北立面 | 南立面 |
+| [![俯視](display/top-640.webp)](display/top.webp) | [![屋頂細節](display/roof-detail-640.webp)](display/roof-detail.webp) | [![入口細節](display/entrance-detail-640.webp)](display/entrance-detail.webp) |
+| 俯視 | 屋頂細節 | 入口細節 |
+| [![柱廊細節](display/colonnade-detail-640.webp)](display/colonnade-detail.webp) |  |  |
+| 柱廊細節 |  |  |
 
 ## 尺度及原始控制
 
@@ -35,9 +38,11 @@
 
 ## 檔案與列印
 
+[下載 STL](model.stl) · [下載 3MF](model.3mf) · [Blender 場景](scene.blend) · [現行 SHA-256](SHA256SUMS) · [校驗範圍](CHECKSUM-SCOPE.md)
+
 - `model.stl`、`model.3mf`（mm）、`scene.blend`、`mesh.npz`、可重現程式、10 張原創渲染及來源／測試紀錄。
 - 比例 **1:300**；含支座外框約 **340×165×47.5 mm**。主檐下長跨、大面薄屋面與細欄杆需支撐／分件策略；單一水密網格**不等於免支撐或已可成功列印**。未切片、未試印，可能超出一般小型列印床。
-- 3MF 有材料分區，STL 不攜帶顏色；Blender 場景包含相同網格、燈光及不屬於列印幾何的歷史範圍字幕。
+- 3MF 有材料分區，STL 不攜帶顏色；Blender 場景包含相同網格、燈光及不屬於列印幾何、在目前預覽中隱藏的歷史範圍字幕。
 
 ## 重建方式
 
@@ -52,7 +57,7 @@ blender -b -t 4 --python render_model.py
 blender -b scene.blend --python verify_scene.py
 ```
 
-幾何建模使用公尺，輸出按 1:300 轉毫米。程式從參數建構，不需讀取私人原圖。數位檢查分別記錄格式、拓樸、重建 hash、場景重開、畫面邊界與來源視覺審核；不得把任一 PASS 解讀成結構安全或實體製作驗證。
+幾何建模使用公尺，輸出按 1:300 轉毫米。程式從參數建構，不需讀取私人原圖。若重繪預覽，PNG 僅作暫存輸出。安裝 Pillow 後，執行 `python verify_display.py .` 可核對重繪解碼像素與發布的全解析度 WebP。數位檢查分別記錄格式、拓樸、重建 hash、場景重開、畫面邊界與來源視覺審核；不得把任一 PASS 解讀成結構安全或實體製作驗證。
 
 ## 來源、作者及權利
 
