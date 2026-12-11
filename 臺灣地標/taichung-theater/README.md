@@ -1,15 +1,19 @@
-# 臺灣地標｜臺中國家歌劇院：原幾何補彩色
+# 臺灣地標｜臺中國家歌劇院
 
 ## 彩色模型預覽
 
-**同項目材色更新（count_delta = 0），有證前／左／右外殼灰白、原凹背灰綠、既有梃灰。屋頂沒有草地／步道面界，整個水平屋面中性，後牆與舞台箱中性。**
+十張都是現行補色模型的實際渲染。先看縮圖，點圖可開啟 1200 × 900 無損 WebP。
 
-| 正面斜視 | 背面斜視 | 正面 |
-|---|---|---|
-| ![預覽](preview.png) | ![背斜](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西面](west.png) | ![東面](east.png) |
-| ![頂面](top.png) | ![前凹窗](entry-detail.png) | ![左側原凹窗](corridor-detail.png) |
-| ![右碗殼及屋面](roof-detail.png) |  |  |
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![正面斜視](../../docs/display/catalog/3278df116adc73f6e6952757-640.webp)](display/preview.webp) | [![背面斜視](display/rear-640.webp)](display/rear.webp) | [![正立面](display/front-640.webp)](display/front.webp) |
+| 正面斜視 | 背面斜視 | 正立面 |
+| [![背立面](display/rear-elevation-640.webp)](display/back.webp) | [![西側](display/west-640.webp)](display/west.webp) | [![東側](display/right-elevation-640.webp)](display/east.webp) |
+| 背立面 | 西側 | 東側 |
+| [![頂視](display/top-640.webp)](display/top.webp) | [![前凹窗近景](display/entry-detail-640.webp)](display/entry-detail.webp) | [![左側凹窗近景](display/corridor-detail-640.webp)](display/corridor-detail.webp) |
+| 頂視 | 前凹窗近景 | 左側凹窗近景 |
+| [![屋頂與右側碗殼近景](display/roof-detail-640.webp)](display/roof-detail.webp) |  |  |
+| 屋頂與右側碗殼近景 |  |  |
 
 ## 材質範圍與限制
 
@@ -24,6 +28,8 @@
 
 ## 格式與重建
 
+[STL](model.stl) · [彩色 3MF](appearance.3mf) · [Blender](scene.blend) · [校驗範圍](CHECKSUM-SCOPE.md)
+
 原 `model.stl`、`build_model.py` bytes 不變，原包沒有OBJ。原單材 `scene.blend` 私人稽核副本保留；公開同名scene為本次實際shader。STL不含彩色；`appearance.3mf` 四種逐面材質、`color-mesh.npz` 保原三角座標。四種外觀標籤不是已驗證四耗材切片工程；未實際列印、未執行切片器驗證。
 
 ```sh
@@ -36,7 +42,7 @@ blender -b -t 3 --python render_color.py
 blender -b --python-exit-code 1 --python verify_color_scene.py
 ```
 
-沿原requirements與Blender4.3.2，表面辨識另需rtree。隔離重建保留不刪。新QA為COLOR-FORMAT-GEOMETRY-QA、SCENE-QA、DELIVERY-QA、SOURCE-VISUAL-QA；七全景與三刻意局部細景。舊validation／rebuild_check／scene_check／previews及原程式保留歷程，不當本次補彩QA或入口。
+沿原requirements與Blender4.3.2，表面辨識另需rtree。隔離重建保留不刪。新QA為COLOR-FORMAT-GEOMETRY-QA、SCENE-QA、DELIVERY-QA、SOURCE-VISUAL-QA；七全景與三刻意局部細景。舊版證據與原始模型檔案的校驗範圍分開；重繪請在副本執行，產生的 PNG 是暫存。
 
 ## 來源與權利
 
@@ -46,46 +52,6 @@ blender -b --python-exit-code 1 --python verify_color_scene.py
 
 來源hash與角色見COLOR-SOURCE-REGISTER.json。官網公開不等於CC或商用再授權；原照私人保留、不公開、不貼圖、不以儲存庫license再授權，不保證商用權利已清。僅建築外觀。
 
-## 原始模型說明與限制
+## 列印限制
 
-原文保留如下，新補色與重建入口段落優先，舊單色圖不是新成果。
-
-# 臺中國家歌劇院｜150 mm 外觀列印模型
-
-本模型以官方外觀照片重新建立幾何，是桌上型外觀詮釋，非實測、工程模型或館方授權複製品。單一封閉連通實體，沒有室內空腔；門窗以外露淺凹表現。所有尺寸以毫米為單位。
-
-歷史單色 STL 預覽（下載）：[正面](previews/front.png) · [背面](previews/rear.png)
-
-## 辨識重點及範圍
-- 方整外邊界中保留連續曲牆、瓶口狀玻璃立面、上寬下收再外張的不等寬曲線。
-- 主要玻璃凹槽深約 4 mm，有實際建入 STL 的窗格浮雕，並非僅貼圖；少量呼吸孔以淺凹點表現。
-- 屋頂四組縮頸曲面、空中花園起伏及後方機能量體作概略表示。
-- 含 150 × 116 × 3 mm 平底底座。整體約 150 × 116 × 59.5 mm；以 validation.json 為準。
-
-## 照片來源與不確定性
-檢視日期：2026-10-11。參考照片只用於觀察，未收入交付檔案。
-1. 場館官方「建築設計」：https://www.npac-ntt.org/about/architecture/design
-2. 官方側面曲牆實景：https://www.npac-ntt.org/images/img-build-new-03.jpg
-3. 觀光署主外觀照片：https://www.taiwan.net.tw/att/1/big_scenic_spots/pic_A12-00235.jpg
-4. 場館官方空中花園：https://www.npac-ntt.org/about/architecture/venue
-5. 已檢視的屋頂照片：https://www.npac-ntt.org/dispUploadBox/PJ-/Ckeditor/20200303150605451.jpg
-
-正面及左側以可見照片估形；其餘後、右側未有完整正投影，屬低可信度補形。屋頂曲面位置、大小、窗格數量及呼吸孔位置均為估計。未取得測繪平面圖或現場尺寸，不宣稱固定比例。內部 58 面曲牆與 29 洞窟並未重建，僅表達外牆輪廓。沒有將空間作錯誤的貫通孔洞。
-
-## 可列印性與限制
-- 建議平底朝下，PLA、0.4 mm 噴嘴、0.16–0.20 mm 層高，3 道壁；填充由切片器決定。
-- 窗格寬約 0.72 mm，僅浮雕在實心背板上；深凹部上緣、屋頂口緣可能需局部支撐。呼吸孔約 1.36 mm，縮小後可能消失。
-- 小於真實尺度的細節做厚化與省略。沒有細欄杆、樹木、招牌字或獨立透明片。
-- 封閉網格不代表任何機器都能無支撐列印；未實際切片、試印或測試支撐移除。請先看切片逐層預覽。禁止把數位驗證視為實物列印保證。
-
-## 檔案及重建
-- model.stl：毫米制單體最終列印網格。
-- scene.blend：以最終 STL 匯入的可編輯網格，附相機、燈光與非列印展示地板；另嵌入 build_model.py。
-- build_model.py：參數化重建來源。安裝 requirements.txt 後執行 python build_model.py。
-- render_preview.py：執行 blender -b -t 4 -P render_preview.py，直接讀取 STL 產生正、背面圖及 blend，重跑可額外生成正投影圖。
-- validate_model.py：執行 python validate_model.py model.stl --output validation.json。
-- validation.json、rebuild_check.json、checksums.sha256：網格與可重建性報告及交付檔案校驗碼。
-
-網格檢查包含座標、零面積、法向一致、每條邊雙面、每點單環鏈結、連通性、正體積及底面。構造使用 Manifold 實體布林；其外表面只有一個連通元件，沒有獨立封閉內殼。驗證不獨立證明所有幾何自交，也未作列印機公差測試。
-
-重建自檢可執行 python verify_rebuild.py；scene_check.json 另核對 blend 中的列印網格面數、尺寸，以及嵌入來源是否與交付程式一致。
+150 × 116 mm 近似底座與毫米制模型；深凹口和屋頂邊緣可能需支撐。未實測現場尺寸、切片或實體試印；封閉網格不代表任何列印機可直接使用。
