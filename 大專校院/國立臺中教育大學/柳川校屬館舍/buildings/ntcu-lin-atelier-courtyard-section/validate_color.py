@@ -16,7 +16,7 @@ def digest(data):
 
 for line in read("SHA256SUMS").decode().splitlines():
     expected, filename = line.split("  ", 1)
-    verify(Path(filename).name == filename and digest(read(filename)) == expected,
+    verify(not Path(filename).is_absolute() and ".." not in Path(filename).parts and digest(read(filename)) == expected,
            f"Release checksum: {filename}")
 for manifest in ("CHEEK-MANIFEST.json", "FREEZE-MANIFEST.json"):
     entries = json.loads(read(manifest))["files"]
