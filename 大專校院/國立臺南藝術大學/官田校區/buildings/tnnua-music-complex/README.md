@@ -1,13 +1,21 @@
-# 南藝音樂相連樓群｜僅突出室四前梃局部淺灰
+# 國立臺南藝術大學｜音樂系館 A–D 與第三、四宿舍相連樓群
 
 **局部補色未完成：僅突出室四原前梃淺灰；玻璃、混磚灰樓體與其餘域未完成。非全色或2026現況。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。同項`tnnua-music-complex`／`count_delta=0`，官田校區A–D與相連宿舍保持同一原群，不拆多套。
 
-| 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![突出室四梃](entry-detail.png) | ![梃與未知玻璃](facade-detail.png) |
-| ![未知連廊屋群](roof-detail.png) | | |
+## 現行模型預覽
+
+由同一音樂系館 A–D 與第三、四宿舍相連樓群局部補色模型重繪核對。點圖可開啟 1200 × 900 無損 WebP。
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![正面斜視](../../../../../docs/display/catalog/4bf8aff5d7e2dace5e4ba81a-640.webp)](display/preview.webp) | [![背面斜視](display/rear-640.webp)](display/rear.webp) | [![正立面](display/front-640.webp)](display/front.webp) |
+| 正面斜視 | 背面斜視 | 正立面 |
+| [![背立面](display/back-640.webp)](display/back.webp) | [![西側](display/west-640.webp)](display/west.webp) | [![東側](display/east-640.webp)](display/east.webp) |
+| 背立面 | 西側 | 東側 |
+| [![頂視](display/top-640.webp)](display/top.webp) | [![突出室四根前梃](display/entry-detail-640.webp)](display/entry-detail.webp) | [![前梃與未分色玻璃](display/facade-detail-640.webp)](display/facade-detail.webp) |
+| 頂視 | 突出室四根前梃 | 前梃與未分色玻璃 |
+| [![未分色連廊與屋群](display/roof-detail-640.webp)](display/roof-detail.webp) |  |  |
+| 未分色連廊與屋群 |  |  |
 
 ## 材色範圍
 
@@ -23,9 +31,11 @@
 
 ## 檔案與 QA
 
+[STL](model.stl) · [局部材色 3MF](appearance.3mf) · [Blender](scene.blend) · [校驗範圍](CHECKSUM-SCOPE.md)
+
 `appearance.3mf`兩展示材、`scene.blend`真面材、`color-mesh.npz`原三角／材索引。原STL無色、原build字節保留。Immutable原包無OBJ，不冒稱原OBJ存在或保留。
 
-原README另存`ORIGINAL-MONOCHROME-README.md`或`.zh-TW.md`，舊previews／QA保單色歷程不當本輪色審。依requirements執行`colorize_model.py`、`export_appearance.py`、`validate_color.py`；Blender跑`render_color.py`及`verify_color_scene.py`。原build+color全隔離重建保留不刪，3MF/STL三角multiset／封閉正體積／scene重開／10張1200×900綁定見COLOR-*QA、SCENE-QA、DELIVERY-QA；父另人工終審。
+較早單色圖與本次轉換前的重複說明只在固定版本查閱，不當作現版展示。依requirements執行`colorize_model.py`、`export_appearance.py`、`validate_color.py`；Blender跑`render_color.py`及`verify_color_scene.py`。原build+color全隔離重建保留不刪，3MF/STL三角multiset／封閉正體積／scene重開／10張1200×900綁定見COLOR-*QA、SCENE-QA、DELIVERY-QA；父另人工終審。
 
 **未實際列印。** 兩展示材不是已驗四色切片工程，支撐、材料對應、薄部強度須另核。
 
