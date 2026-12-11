@@ -3,16 +3,24 @@
 > **目前色版（2026-11-18 模型）**：本次只改 4 個原三角面的材質；現版共 2,498 面。面數以模型實際指派為準（材質索引／面數：0: Observed coarse brick relief fronts muted brick red = 156、1: Observed central fin and right box fronts offwhite = 26、2: UNVERIFIED mixed walls bases proxies roof neutral = 2,316）。舊統計及舊 QA 為前版歷史，不能作為現版驗證。現版檔案核對請用 [PUBLIC-MODEL-SHA256SUMS](PUBLIC-MODEL-SHA256SUMS)。
 
 
-**局部補色未完成：僅78原磚浮紋前面156三角紅及10 fin／右盒前面22三角白；混材牆透空代理未完成。非全色或2026現況。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。同項 `tnnua-art-history-cultural-heritage`／`count_delta=0`，官田校區。20261103為處理日期而非拍攝日。
+**局部補色仍未完成。** 混材牆、屋背與透空代理仍為中性；非全色或現況測繪。同項 `tnnua-art-history-cultural-heritage`／`count_delta=0`，官田校區。
 
+十張圖沿用現有局部補色模型的視角。點縮圖可看 1200 × 900 無損 WebP。
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![前斜視](../../../../../docs/display/catalog/317476089ed21a9f8ffa2f7b-640.webp)](display/preview.webp) | [![後斜視](display/rear-640.webp)](display/rear.webp) | [![正面](display/front-640.webp)](display/front.webp) |
 | 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![原粗磚前面](entry-detail.png) | ![前 fin 與盒](facade-detail.png) |
-| ![中性背屋及欄代理](roof-detail.png) | | |
+| [![背面](display/back-640.webp)](display/back.webp) | [![西側](display/west-640.webp)](display/west.webp) | [![東側](display/east-640.webp)](display/east.webp) |
+| 背面 | 西側 | 東側 |
+| [![頂視](display/top-640.webp)](display/top.webp) | [![原粗磚前面](display/entry-detail-640.webp)](display/entry-detail.webp) | [![前 fin 與盒](display/facade-detail-640.webp)](display/facade-detail.webp) |
+| 頂視 | 原粗磚前面 | 前 fin 與盒 |
+| [![中性背屋及欄代理](display/roof-detail-640.webp)](display/roof-detail.webp) |  |  |
+| 中性背屋及欄代理 |  |  |
 
-## 材色範圍
+## 歷史範圍：原前面補色版
+
+下列 22 白及 2,320 中性面數為 2026-11-18 延色前的歷史紀錄。2026-11-03 是前版處理日期，不是照片拍攝日。現行材料數以本文頂端及後文「單一中央 fin」段為準。
 
 78原獨立粗磚 relief 矩形前面 y−32.7，各3.2×1.2mm兩三角，13排×6塊共156紅。10原中央fin前面 y−24.5，原union後最左僅寬0.3×20mm、最右兩條僅1.6×14mm，其餘七條1.6×20mm，皆完整外露矩形各兩三角，共20白；右盒前面 y−36.5，x17..69/z33..51整矩形兩三角白。全三頂點核原完整面和面積，不面心截色、不切面；2320面中性。共面連通域全部同材。
 
@@ -26,13 +34,17 @@
 
 ## 檔案與 QA
 
+[局部材色 3MF](appearance.3mf) · [無色 STL](model.stl) · [Blender](scene.blend)
+
 `appearance.3mf`三展示材，`scene.blend`真面材，`color-mesh.npz`原三角材索引。原STL無色及build保字節；Immutable原包無OBJ，不冒稱原OBJ存在或保留。
 
-原README保`ORIGINAL-MONOCHROME-README.md`/`.zh-TW.md`，舊previews/QA保單色歷程非新色審。依requirements執行colorize/export/validate腳本；Blender執行render_color.py/verify_color_scene.py。原build+color全隔離重建保留不刪，3MF/STL三角同一/封閉正體積/reopen/10張1200×900見QA，父另終審。
+單色歷史 README、早期預覽及原 QA 保留作歷史查閱；現行展示圖見上方，影像檔查核見[現行校驗與歷史版本](CHECKSUM-SCOPE.md)。初版重建與校驗使用 colorize/export/validate 及 render_color.py/verify_color_scene.py；現行單域延色的重建與渲染見下方流程。原build+color全隔離重建保留不刪，3MF/STL三角同一/封閉正體積/reopen/10張1200×900見QA，父另終審。
 
 **未實際列印。** 三展示材不是已驗四色切片工程，薄部支撐另核。
 
-## English limitations
+## English limitations and prior-version record
+
+Current material counts: 156 muted red, 26 nominal offwhite, 2316 neutral. The prior counts in the next paragraph describe only the earlier version.
 
 Partial only:156original coarse brick-relief front triangles muted red;20central-fin front triangles and2right-projecting-box front triangles offwhite;2320neutral. Original union clips leftmost fin to0.3×20mm and rightmost two to1.6×14mm; seven others1.6×20mm. Every actual exposed independent rectangle is complete, allvertices and area verified, uniform coplanar components, no geometry cut. Coarse relief not accurate photographed brick/perforation screen; mixed fullheight leftwall/graybase/whiteframes remain neutral, as do all component sides/top/back, solid railing proxies, windowbacks and roof. Single actual PDFfigure29 viewed;2019report not capture date, banner503 not accessed.2498originaltriangles/STL/build unchanged/count_delta0; color review does not authenticate geometry or current condition. Reference PDF/photo private, not textures, no inferred commercial permission; not test-printed.
 
@@ -61,4 +73,4 @@ cp render_fin_left_views.py rebuilt/
 blender -b -t 2 --python-exit-code 1 -P rebuilt/render_fin_left_views.py
 ```
 
-可另下載 `rebuild-source.zip`。原單色／部分色歷史 QA 仍只約束其原版本，不因本次補色自動獲新認證。
+可另下載 [rebuild-source.zip](rebuild-source.zip)。原單色／部分色歷史 QA 仍只約束其原版本，不因本次補色自動獲新認證。
