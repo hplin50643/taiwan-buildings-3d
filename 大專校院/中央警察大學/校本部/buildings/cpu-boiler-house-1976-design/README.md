@@ -2,12 +2,18 @@
 
 ## 模型圖覽
 
-| 全貌／立面 | 全貌／立面 | 全貌／細部 |
-|---|---|---|
-| ![正面與北側鳥瞰](preview.png) | ![後側鳥瞰](rear.png) | ![屋頂俯視](top.png) |
-| ![正面三開間捲門](north.png) | ![後面三通氣口](south.png) | ![南側百葉](west.png) |
-| ![北側門與百葉](east.png) | ![捲門分格細部](roller-detail.png) | ![木百葉細部](louver-detail.png) |
-| ![屋頂側凸細部](roof-notch-detail.png) | 細部圖刻意局部取景 | 檔名方向依模型座標；方位以本表標題為準 |
+十張圖使用既有歷史設計模型。點縮圖可看 1200 × 900 無損 WebP；細部圖刻意局部取景；檔名方向依模型座標，方位以表中名稱為準。中性色為示意，非現況照片。
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![正面與北側鳥瞰](../../../../../docs/display/catalog/2d32f1af6858fa9fc3fb6e7f-640.webp)](display/preview.webp) | [![後側鳥瞰](display/rear-640.webp)](display/rear.webp) | [![屋頂俯視](display/top-640.webp)](display/top.webp) |
+| 正面與北側鳥瞰 | 後側鳥瞰 | 屋頂俯視 |
+| [![正面三開間捲門](display/north-640.webp)](display/north.webp) | [![後面三通氣口](display/south-640.webp)](display/south.webp) | [![南側百葉](display/west-640.webp)](display/west.webp) |
+| 正面三開間捲門 | 後面三通氣口 | 南側百葉 |
+| [![北側門與百葉](display/east-640.webp)](display/east.webp) | [![捲門分格細部](display/roller-detail-640.webp)](display/roller-detail.webp) | [![木百葉細部](display/louver-detail-640.webp)](display/louver-detail.webp) |
+| 北側門與百葉 | 捲門分格細部 | 木百葉細部 |
+| [![屋頂側凸細部](display/roof-notch-detail-640.webp)](display/roof-notch-detail.webp) |  |  |
+| 屋頂側凸細部 |  |  |
 
 ## 身分與限定範圍
 
@@ -32,6 +38,8 @@
 - 百葉採有背板的斜葉浮雕，12 排葉片與框線為有限細節解讀；沒有通透到室內。捲片間距、窗框突出、葉厚、門框接縫均有展示／網格製作簡化。原指定粉刷、木材及鋼捲門只用中性近似色，不聲稱原始選樣或今日實色。
 
 ## 檔案與製作限制
+
+[下載 STL](model.stl) · [下載 3MF](model.3mf) · [Blender 場景](scene.blend) · [現行 SHA-256](SHA256SUMS) · [校驗範圍](CHECKSUM-SCOPE.md)
 
 - `model.stl`：毫米、單一連通水密網格；`model.3mf`：相同幾何與逐面材料。
 - `scene.blend`：實際渲染場景；`mesh.npz`、`palette.json`、`components.json` 保留幾何、材料與構件記錄。
