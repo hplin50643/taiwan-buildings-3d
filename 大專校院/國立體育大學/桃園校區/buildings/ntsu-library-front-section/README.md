@@ -2,12 +2,20 @@
 
 **條紋石柱、窗牆與其餘材域未完成分色。** partial_color_incomplete=true、fully_colored_exterior=false。僅四道原橫帶正面局部紅色，不是全館補色完成。
 
+## 模型預覽
+
+點縮圖可看原尺寸無損 WebP。最後三張是局部細節。
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+|:---:|:---:|:---:|
+| [![總覽](../../../../../docs/display/catalog/8428e80a53d3dd05473619cf-640.webp)](display/preview-lossless.webp) | [![背側](display/rear-640.webp)](display/rear-lossless.webp) | [![正面](display/front-640.webp)](display/front-lossless.webp) |
 | 總覽 | 背側 | 正面 |
-|---|---|---|
-|![總覽](preview.png)|![背側](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂面](top.png)|![低橫帶](entry-detail.png)|![四橫帶](facade-detail.png)|
-|![上緣](roof-detail.png)|||
+| [![背面](display/back-640.webp)](display/back-lossless.webp) | [![西側](display/west-640.webp)](display/west-lossless.webp) | [![東側](display/east-640.webp)](display/east-lossless.webp) |
+| 背面 | 西側 | 東側 |
+| [![頂面](display/top-640.webp)](display/top-lossless.webp) | [![低橫帶](display/entry-detail-640.webp)](display/entry-detail-lossless.webp) | [![四橫帶](display/facade-detail-640.webp)](display/facade-detail-lossless.webp) |
+| 頂面 | 低橫帶 | 四橫帶 |
+| [![上緣](display/roof-detail-640.webp)](display/roof-detail-lossless.webp) |  |  |
+| 上緣 |  |  |
 
 ## 材色範圍
 同 ntsu-library-front-section 原項目，same-item、count_delta=0。3476原三角面、STL與build_model.py字節不變。國立體育大學（NTSU）桃園校區，圖書館與博物館同棟一群的前側及短左返片段，不是全館，也不是臺灣體育運動大學。原公開包無OBJ，不假稱保存不存在的原件。
@@ -26,7 +34,7 @@
 
 ## 重建與 QA
 原build_model.py → colorize_model.py → export_appearance.py → validate_color.py；Blender render_color.py／verify_color_scene.py。完整隔離原build＋color重建、原bytes／全三角multiset、閉合正體積、3MF逐面材、scene重開、十圖1200×900及圖文hash。原依賴隔離使用，不改原碼；程序不替代人工來源核對。
-原README／previews／validation／renderer保留歷程，不冒充新QA；沒有刪檔。
+原 README、校驗、previews 與原 renderer 分別保留於歷史固定版本或現行歷史檔，不冒充新版校驗。場景與幾何未改。
 
 ## English scope
 Partial only:8original triangles onfour complete front fascia rectangles,nominalred;3468unverifiedneutral. Original3476triangles unchanged,no originalOBJ. NTSU Taoyuan library/museum frontsection withshortleftreturn,notwholebuilding. Whole infiniteplane equalsfourfinite alldvertex rectangles;originalleft Booleanocclusion retained. Stripedpier,windows,stairproxies,sides androof neutral. Captureunknown;nightorange isillumination notmaterial. Not fullcurrent survey,testprinted or validatedfilament slicing.
@@ -35,3 +43,7 @@ Partial only:8original triangles onfour complete front fascia rectangles,nominal
 ## 版本 2 名稱勘誤
 
 3MF 與 Blender 物件顯示名稱統一更正為「NTSU Library Front Section partial color」，並同步匯出、渲染與驗證程式的名稱。場景重新開啟與保存後，除物件名稱及非渲染執行期記錄外，網格、材質、變換、相機、燈光與字幕語義完全相同；場景檔案雜湊因此更新。原 STL、材色陣列與十張預覽位元不變，未重新渲染。原有局部補色及未試印限制不變。
+
+## 現行預覽校驗
+
+[校驗版本說明](WEBP-CHECKSUM-SCOPE.md) · [現行 SHA256SUMS](SHA256SUMS) · [返回桃園校區](../../README.md)
