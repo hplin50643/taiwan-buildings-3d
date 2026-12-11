@@ -4,15 +4,20 @@
 
 **國立屏東農業專科學校 D 棟宿舍的歷史外觀重建，不是現況測繪或竣工認證。** 採 D 專屬平立剖與明確修訂，保留中央入口、三處端門階及 1987 年東側增建。不是把 E／F 棟鏡製；中央共用廣場、地下道與其他棟不納入。未試印。
 
+十張圖使用既有歷史設計模型。點縮圖可看 1200 × 900 無損 WebP；細部圖刻意局部取景。現行展示無畫面標注，材質顏色為建模示意，非現況照片。
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![南西鳥瞰](display/preview-640.webp)](display/preview.webp) | [![北東鳥瞰](display/rear-640.webp)](display/rear.webp) | [![南立面](display/south-640.webp)](display/south.webp) |
 | 南西鳥瞰 | 北東鳥瞰 | 南立面 |
-|---|---|---|
-| ![南西鳥瞰](preview.png) | ![北東鳥瞰](rear.png) | ![南立面](south.png) |
+| [![北立面](display/north-640.webp)](display/north.webp) | [![西立面](display/west-640.webp)](display/west.webp) | [![東立面](display/east-640.webp)](display/east.webp) |
 | 北立面 | 西立面 | 東立面 |
-| ![北立面](north.png) | ![西立面](west.png) | ![東立面](east.png) |
+| [![俯視](display/top-640.webp)](display/top.webp) | [![屋頂細節](display/roof-detail-640.webp)](display/roof-detail.webp) | [![入口細節](display/entrance-detail-640.webp)](display/entrance-detail.webp) |
 | 俯視 | 錯脊及排水槽 | 中央入口 |
-| ![俯視](top.png) | ![屋頂細節](roof-detail.png) | ![入口細節](entrance-detail.png) |
-| 東側增建 | 140／145 cm 欄頂差異保留 | 原圖不公開 |
-| ![增建細節](annex-detail.png) | 詳剖優先，不造 5 cm 抬台消差 | 細節與限制見下文 |
+| [![增建細節](display/annex-detail-640.webp)](display/annex-detail.webp) |  |  |
+| 東側增建 |  |  |
+
+東側增建欄頂 140／145 cm 的差異保留，詳剖優先，不造 5 cm 抬台消差；原圖不公開。
 
 ## 範圍與版本
 
@@ -45,6 +50,8 @@
 - 窗框加粗約 15 cm（1:300 約 0.50 mm），局部接縫互穿以消除數值裂縫；房間與閣樓採閉合實心外觀，非內部結構模型。支座不是現場地形，配筋與承載未驗證。
 
 ## 檔案、列印及重建
+
+[下載 STL](model.stl) · [下載 3MF](model.3mf) · [Blender 場景](scene.blend) · [現行 SHA-256](SHA256SUMS) · [校驗範圍](CHECKSUM-SCOPE.md)
 
 `model.stl`、彩色材料分區 `model.3mf`（mm）、`scene.blend`、`mesh.npz`、可重現程式、10 張原創渲染及測試紀錄。比例 **1:300**，含支座外框約 **324.0×87.67×61.93 mm**。
 
