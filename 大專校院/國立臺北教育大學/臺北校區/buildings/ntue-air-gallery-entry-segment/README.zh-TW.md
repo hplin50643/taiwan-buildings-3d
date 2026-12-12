@@ -2,12 +2,14 @@
 
 **局部補色未完成：僅正框、頂帽前面與左擋牆外面63原面洗石灰；玻璃門與未知面未完成／非全色。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。同項 `ntue-air-gallery-entry-segment`，`count_delta=0`，臺北校區。只跨年代第一地上入口片段，不是全館、地下本體、第二口或2026完整現況。
 
-| 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![入口框](entry-detail.png) | ![左擋牆外皮](facade-detail.png) |
-| ![帽前與中性頂面](roof-detail.png) | | |
+## 模型預覽
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![前斜視](../../../../../docs/display/catalog/f8280f87258de4b96ba051ec-640.webp)](preview.png)<br>**前斜視** | [![後斜視](display/rear-640.webp)](rear.png)<br>**後斜視** | [![正面](display/front-640.webp)](front.png)<br>**正面** |
+| [![背面](display/back-640.webp)](back.png)<br>**背面** | [![西側](display/west-640.webp)](west.png)<br>**西側** | [![東側](display/east-640.webp)](east.png)<br>**東側** |
+| [![頂視](display/top-640.webp)](top.png)<br>**頂視** | [![入口框](display/entry-detail-640.webp)](entry-detail.png)<br>**入口框** | [![左擋牆外皮](display/facade-detail-640.webp)](facade-detail.png)<br>**左擋牆外皮** |
+| [![帽前與中性頂面](display/roof-detail-640.webp)](roof-detail.png)<br>**帽前與中性頂面** | &nbsp; | &nbsp; |
 
 ## 材色範圍
 
@@ -30,3 +32,6 @@
 ## English limitations
 
 Partial only:63complete original exposed stone-plane triangles(10front frame,2cap front,51left retaining exterior),365neutral;428original triangles/STL/build unchanged,count_delta0. All vertices finite-plane/bounds tested and coplanar components uniform. No added texture or geometry. Glass/door/louvers, protruding courses, cap top/underside/ends, ground and unknown right/rear neutral. Only the first ground-level entrance segment across historical photographs, not underground gallery, second portal, whole building or2026current survey. Original photographic thickness/depth/side-slope approximations not endorsed by color QA. Visitor photos47/48/49 personally viewed;capture unknown;private only,no inferred commercial rights. Immutable OBJ absent; builder-generated OBJ only private isolated rebuild. Not test-printed or validated multicolor slicing.
+
+[本次整理前的展示與 QA 對照](https://github.com/hplin50643/taiwan-buildings-3d/blob/025e3d2cc54605a778df12f9d19b5a65fec44531/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-air-gallery-entry-segment/README.md)。
+[最初局部補色封存與當時的 README](https://github.com/hplin50643/taiwan-buildings-3d/blob/6f711e6f81736e5c677c053b078a4134c915db37/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-air-gallery-entry-segment/README.md)。
