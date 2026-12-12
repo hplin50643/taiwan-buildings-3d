@@ -1,0 +1,149 @@
+{
+  "format": "v1-model-preview-display-proof",
+  "verified_baseline_commit": "6632f66b11b993e5dace92c6b9a3fe931148318a",
+  "model_scene": "models/v11/scene.blend",
+  "native_scene_sha256": "ca2fd318422f3097ba166c4e1e7a74ca1e1961b3cb8fca797f80682dacd04d22",
+  "geometry_materials_unchanged": true,
+  "rerender": {
+    "blender": "4.3.2",
+    "samples": 64,
+    "threads": 1,
+    "mesh_vertices_faces_material_slots": [
+      8002,
+      16096,
+      9
+    ]
+  },
+  "thumbnail_policy": {
+    "long_side_max_px": 640,
+    "webp_quality": 92,
+    "front_reuses_existing_catalog_cover": true
+  },
+  "page_image_bytes": {
+    "before": 1520356,
+    "after": 39954
+  },
+  "views": {
+    "front": {
+      "sha256": "6fcf20e5ffbad8f706ed5d403c1ad040fccc6d4b4e6b9bc1bb37257b912bddc1",
+      "bytes": 774598,
+      "decoded_rgba_sha256": "acea02be534b2233d70ff6669cd4779ec26f0e4aa46388ffb16c9640bee83822",
+      "dimensions": [
+        1000,
+        780
+      ],
+      "original": "previews/v11/front.png",
+      "thumbnail": "docs/display/catalog/c9836a47c8715ac2adc8cc5b-640.webp",
+      "thumbnail_bytes": 24588,
+      "thumbnail_sha256": "258fd5acbc2d1d9e6e33c9c545936b5bc1a6daac20e144b7bfa272c2b4af6060",
+      "thumbnail_dimensions": [
+        640,
+        499
+      ],
+      "decoded_rgba_identical_to_fresh_native_render": true,
+      "encoded_png_identical_after_original_public_metadata_sanitization": true
+    },
+    "rear": {
+      "sha256": "397b8bf5a1e61781e5da4e5d19e0611db3089c8eda114bf2d1c3ccd343572d88",
+      "bytes": 745758,
+      "decoded_rgba_sha256": "7e08213b54c8facad7a121aae6fcbab00878059088c782343747209482bb0a5a",
+      "dimensions": [
+        1000,
+        780
+      ],
+      "original": "previews/v11/rear.png",
+      "thumbnail": "大專校院/中信金融管理學院/校本部/buildings/ctbc-dormitory-hall-early/display/rear-640.webp",
+      "thumbnail_bytes": 15366,
+      "thumbnail_sha256": "9dfaad0dc57a2a6ece42853f785c603de6dab2337a85ea3af7bc43b68cd4f75e",
+      "thumbnail_dimensions": [
+        640,
+        499
+      ],
+      "decoded_rgba_identical_to_fresh_native_render": true,
+      "encoded_png_identical_after_original_public_metadata_sanitization": true
+    }
+  },
+  "preserved_originals": {
+    "previews/v11/front.png": {
+      "sha256": "6fcf20e5ffbad8f706ed5d403c1ad040fccc6d4b4e6b9bc1bb37257b912bddc1",
+      "bytes": 774598,
+      "decoded_rgba_sha256": "acea02be534b2233d70ff6669cd4779ec26f0e4aa46388ffb16c9640bee83822",
+      "dimensions": [
+        1000,
+        780
+      ]
+    },
+    "previews/v11/rear.png": {
+      "sha256": "397b8bf5a1e61781e5da4e5d19e0611db3089c8eda114bf2d1c3ccd343572d88",
+      "bytes": 745758,
+      "decoded_rgba_sha256": "7e08213b54c8facad7a121aae6fcbab00878059088c782343747209482bb0a5a",
+      "dimensions": [
+        1000,
+        780
+      ]
+    },
+    "previews/v11/west.png": {
+      "sha256": "fa301d03a3b8ed71dbac7c57c861db5b79efb63e17cd5ac99534071a3d5f4fc0",
+      "bytes": 663601,
+      "decoded_rgba_sha256": "6ac20ce4a004967592abd9fd844ae186e57eceb4125453145d2c38b0cbfef07e",
+      "dimensions": [
+        1000,
+        780
+      ]
+    },
+    "previews/v11/east.png": {
+      "sha256": "a821bcaf012236ed14c9cd18348f6d230fc6203a9e1981e7d49e1cc896fc3a81",
+      "bytes": 717087,
+      "decoded_rgba_sha256": "ccb1ac51a2a83b9f0c306f472c2108ece02867b0412083de261a88cee2b8915e",
+      "dimensions": [
+        1000,
+        780
+      ]
+    },
+    "previews/v11/south.png": {
+      "sha256": "3c4ee1fae3810cda45757d38fa0a14b82bbed7bf252c2027ef99e539d226d5b3",
+      "bytes": 701462,
+      "decoded_rgba_sha256": "b26819ad0650a3022d3a73a6b44852aaf4339f4c617891ff30f1afa4e1f2ece1",
+      "dimensions": [
+        1000,
+        780
+      ]
+    },
+    "previews/v11/north.png": {
+      "sha256": "24a06514476553bd0fb170fdbaa1c420eba591371d23a558d3de2af117428012",
+      "bytes": 673120,
+      "decoded_rgba_sha256": "09603d2c116cfec3bb7f7169b79cb31705979574311842ed164e3d7489cba982",
+      "dimensions": [
+        1000,
+        780
+      ]
+    },
+    "previews/v11/top.png": {
+      "sha256": "73e46b04b61ed1892f77b3dd722db82cd6552c3e7311b7e877e49a710a097724",
+      "bytes": 893264,
+      "decoded_rgba_sha256": "e4086f53a17b6026077eca4c26d79f0fcc3c5758d66fa2397395f4fd577e6fa4",
+      "dimensions": [
+        1000,
+        780
+      ]
+    },
+    "previews/v11/entry-detail.png": {
+      "sha256": "1bad20257d2190b5d8417b41e9ce785c261784915d92b76fb37ecc15af6861fa",
+      "bytes": 1179540,
+      "decoded_rgba_sha256": "317b228b0a653e7f0dde3f9b1a2617a5993fddb70462e895d6560dee742c6b74",
+      "dimensions": [
+        1000,
+        780
+      ]
+    },
+    "previews/v11/roof-detail.png": {
+      "sha256": "d655bad994ac2acfa87586d6f17ae5ced0ecd16f44efd4ed9f73a7c72b1babc7",
+      "bytes": 845706,
+      "decoded_rgba_sha256": "d5c148147d742859ca64dbbb915bb967f9ee1a67908394ccf47bcf143050384a",
+      "dimensions": [
+        1000,
+        780
+      ]
+    }
+  }
+}
