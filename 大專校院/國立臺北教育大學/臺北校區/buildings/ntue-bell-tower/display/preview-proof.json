@@ -1,0 +1,110 @@
+{
+  "scope": "Display-only WebP from exact current signed 32-face gray roof patch. Historical v2 and original release QA retained without rewrite and without any new certification.",
+  "base": "273a592b9c36d76f4ce7568c61756d441af6ef67",
+  "physical_artifact_hashes": {
+    "appearance.3mf": "4bed520a65287d5ebab69111394a3c52ef3495e773ae815272528247771389b0",
+    "appearance.blend": "41b0eb7026c8eb93f7c99a3c3d99e09c755301e8ab1ed4f3ba9fa793b5d36b68",
+    "appearance-materials.json": "51c53022dcfb000c83d82a69c805a5656fb1f3c409eb3d9c34d47e3613cccd6e",
+    "model.stl": "8a5cfd1b3173cd7fd84e0bf9b7d0fff74761b2351027ca89ccc59205caff848b",
+    "scene.blend": "5ab9f89ed5c70b542dcb4a2feca246207e0acd8272f70f76ab60ccef2f8b845f",
+    "ROOF-INDEPENDENT-QA.json": "2e318388c9e75bd7a98a68c63dc38ba98eeec18f6e441616e995176d80e0c372",
+    "ROOF-DELIVERY-QA.json": "82b98405ed8fbd071f4874a4d8fc9ccaec7901a53c907d02d83f765a7d24af54"
+  },
+  "archive_v2_freeze_sha256": "3e1fd0c3a00000f5fb7316706451e4c9b15ef417ff310dfb1c04120dfd9ab593",
+  "baseline_release": "38caa43aef914829c7c7b59716926ab94d4c3f17",
+  "archive_readmes": {
+    "README.md": {
+      "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/273a592b9c36d76f4ce7568c61756d441af6ef67/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-bell-tower/README.md",
+      "sha256": "cdcb6bcd7ce3869b3fa014b483b0cf405833ce1adc142b964b65024ec04da909",
+      "previous_inline_pngs": [
+        "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-bell-tower/appearance/front.png",
+        "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-bell-tower/appearance/rear.png",
+        "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-bell-tower/appearance/elevation.png",
+        "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-bell-tower/appearance/source-angle.png",
+        "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-bell-tower/appearance/left.png",
+        "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-bell-tower/appearance/right.png",
+        "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-bell-tower/appearance/top.png"
+      ]
+    },
+    "README.zh-TW.md": {
+      "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/273a592b9c36d76f4ce7568c61756d441af6ef67/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-bell-tower/README.zh-TW.md",
+      "sha256": "a0b6d0090f2f290f8ba81c9483fb90e21abe6db554ed36a5a8a0ef8024f70a65",
+      "previous_inline_pngs": [
+        "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-bell-tower/appearance/front.png",
+        "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-bell-tower/appearance/source-angle.png",
+        "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-bell-tower/appearance/elevation.png",
+        "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-bell-tower/appearance/rear.png",
+        "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-bell-tower/appearance/top.png"
+      ]
+    }
+  },
+  "archive_sums": {
+    "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/273a592b9c36d76f4ce7568c61756d441af6ef67/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-bell-tower/SHA256SUMS",
+    "sha256": "1db4d60b2ff74154f053e858f8cf6d9210dc042b70ba2e93d7f3af00bf50cd85"
+  },
+  "views": {
+    "front": {
+      "source": "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-bell-tower/appearance/front.png",
+      "source_rgba_sha256": "eecc167506a299bf2ffb44754fe2bdaa717a111ed2e70b5aa7fe8d211dc60807",
+      "original_sha256": "55b2c9bfccca39abe40d2d0a392941b870803f8e323816c38f04aea9ed0495cc",
+      "original_bytes": 879718,
+      "webp": "docs/display/catalog/f54054b20f9397edbfbbc698-640.webp",
+      "webp_sha256": "2a07a690b5b938b9fa8fa239c8d636ae7061970afef02ae1f09dee1d107baf50",
+      "webp_bytes": 15836
+    },
+    "rear": {
+      "source": "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-bell-tower/appearance/rear.png",
+      "source_rgba_sha256": "f4a7d743ae56c10ad7e83dfbc86813e1df35ed5f74c241ea16de6409058d1da5",
+      "original_sha256": "b16730614ff2ef56287df572e4b2eb2ae964bcd583cba4196b8ccfcfb32b1b46",
+      "original_bytes": 872472,
+      "webp": "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-bell-tower/display/rear-640.webp",
+      "webp_sha256": "c8b2d279fcf6a8666962561d660ba654c75821507affbd12e700d15900c93444",
+      "webp_bytes": 14012
+    },
+    "elevation": {
+      "source": "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-bell-tower/appearance/elevation.png",
+      "source_rgba_sha256": "455ed530453186f85c21232270109298be549b3280ce6c65e9de60a0f9af26b5",
+      "original_sha256": "7cc88d58140985cc016e4c12d1cb6ea912b2a3cc1eeba1de9a70cc25baa4d435",
+      "original_bytes": 820118,
+      "webp": "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-bell-tower/display/elevation-640.webp",
+      "webp_sha256": "badd562da1fc911232239998234731e7b800653c765c510ddce5278a943a1b6f",
+      "webp_bytes": 8912
+    },
+    "source-angle": {
+      "source": "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-bell-tower/appearance/source-angle.png",
+      "source_rgba_sha256": "985e836c3a87fd86fc361265a902c396b03a5e3e7ef5a5894d6b92aee7d862c8",
+      "original_sha256": "c5987ddad100ffc8bb40dc5655451cfcb834c2ef650e4c70eb6845612c4c7081",
+      "original_bytes": 885582,
+      "webp": "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-bell-tower/display/source-angle-640.webp",
+      "webp_sha256": "255b13d5942319c92e931f32c80bab87cf602ac9fa7ec48ec7971d5fa5fc1ca3",
+      "webp_bytes": 15854
+    },
+    "left": {
+      "source": "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-bell-tower/appearance/left.png",
+      "source_rgba_sha256": "d91464f8751eb8bef282312a2c354237ede49445288379f4d87aa279a9087672",
+      "original_sha256": "3a41287219abb0b1cc16ca73eca56043aef40dc8d37182679189e445eb760e2b",
+      "original_bytes": 845038,
+      "webp": "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-bell-tower/display/left-640.webp",
+      "webp_sha256": "d9ed5c764250cad761b5d917397036d105b9309199dc538159fc835be407eacb",
+      "webp_bytes": 9316
+    },
+    "right": {
+      "source": "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-bell-tower/appearance/right.png",
+      "source_rgba_sha256": "ce6d0eef8fa95a3bdaa8d991792064597a203bbf9d602905715b34fa8dd252c0",
+      "original_sha256": "b9b31c75e15f1e2a37d2398871cb2ee733cc6f4f1cbe03898fe10c9c7d759153",
+      "original_bytes": 849629,
+      "webp": "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-bell-tower/display/right-640.webp",
+      "webp_sha256": "b92a612082ee7c037e8e8b25ebeafd82c17f05eb104e64e34f6634d07fa24867",
+      "webp_bytes": 9842
+    },
+    "top": {
+      "source": "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-bell-tower/appearance/top.png",
+      "source_rgba_sha256": "a04d42ac00b06f1dde146812941f436a82a79a70bc0802fb12e02c144e663309",
+      "original_sha256": "31a5385e6771e949da032035ac8b8a11cc27dab8ef7a30486ff43b41f7231f45",
+      "original_bytes": 910598,
+      "webp": "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-bell-tower/display/top-640.webp",
+      "webp_sha256": "984d3125c5470062680967bf21cb14fe4f7e00d67834194ebb966028f9973330",
+      "webp_bytes": 7792
+    }
+  }
+}
