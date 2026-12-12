@@ -1,0 +1,41 @@
+{
+  "source_commit": "c6e1bb92b88dae49cb07046eb15c7e04d0354184",
+  "model_root": "大專校院/國立臺灣海洋大學/馬祖校區/buildings/ntou-matsu-dorm-entrance-section",
+  "scope": "External university and campus index thumbnail only. Canonical model package, full-resolution original, geometries, archival and active checksums untouched. No reference photographs distributed.",
+  "png": "preview.png",
+  "png_sha256": "51c64c8b42252fc22c17c2186476bc72ab6e6911ff2966b34724470874a72a56",
+  "source_dimensions": [
+    1200,
+    900
+  ],
+  "source_rgba_sha256": "3c96e2914bb7cb7de1f2c64a109ac07dfca59e4894cbf37412b1598b8168286d",
+  "source_bytes": 920916,
+  "webp": "preview-640.webp",
+  "webp_sha256": "2696e515543b745c019cc92306d996686c9d3334e5388a224870fecacd986dbf",
+  "thumbnail_dimensions": [
+    640,
+    480
+  ],
+  "webp_bytes": 12618,
+  "method": "Lanczos 640×480 quality 92 WebP, thumbnail alpha matches scaled exact signed original",
+  "native": {
+    "model.stl": "85bfde8fc1fd94aba8d838a41cb7faf6e47199c387ac8649f277cc41c90b86c5",
+    "model.obj": "a2297ce35b5545d0f5e8b29e88e9fc4fb0093b0caec44f10f029e97e14f39e63",
+    "scene.blend": "2370b63f4d3cb54a07fbd8fd12d5b996919cf37649e82af104f0a08d373e9a8c",
+    "appearance.3mf": "4877af747f2c1809a0c57d25aedbfbeb8d589b338b800398d3157fd35bc4a9f1",
+    "color-mesh.npz": "3f0db2f33988e050c1deca02d13578c5d22b8ed369c0c42f1dc3733ec9a1a0bd",
+    "render_color.py": "7b70a0382bfb9e3edfe2749fa7df6b7a43dc7f64489e554b7397f822b1afd11c"
+  },
+  "bindings": {
+    "README.md": "62f6b58b61376e4edde9b5942e2c792e5c58a194373c46556fc388770693d6ec",
+    "README.zh-TW.md": "62f6b58b61376e4edde9b5942e2c792e5c58a194373c46556fc388770693d6ec",
+    "SHA256SUMS": "c7ac4ecf69f8ef458c7b01edb8804cc955d709d7303a5a0f528b9e3c5bd4bfe0",
+    "CHECKSUM-SCOPE.md": "179d6c6d863c9d1a83abcd76965cec6c4ffe92e14ab806be65593d3b2751ae07",
+    "FREEZE-MANIFEST.json": "8eebae5cc1fd94de35f5845884708f3537b15c01a3ecc78aafd43a51fcac62c1",
+    "UPPER-FIN-FRONT-FREEZE-MANIFEST.json": "f7764f9b2c009293f30bbc460cdcc9d39a3dbb7e1e333e690f060e0e38f725de",
+    "UPPER-FIN-FRONT-INDEPENDENT-QA.json": "c92f6d87ad1fa40fe9b1eac706245aea9f097e71829fc02407bbbdf431c83098",
+    "DELIVERY-QA.json": "b24bf0f2abfd996f877749b78ea05b23acbf5ab88a689fa2d23a65012ff4fbd6",
+    "UPPER-FIN-FRONT-SCENE-QA.json": "c860c92512b8e8b6e360081eb4e29070a1aaa3ad02bf0a421ed652e12e480e33",
+    "NO-TEXT-QA.json": "3beb97b779e3996d92ed4b8679a27f3cbebf2bc478d1834a91a9ddd110cccc7b"
+  }
+}
