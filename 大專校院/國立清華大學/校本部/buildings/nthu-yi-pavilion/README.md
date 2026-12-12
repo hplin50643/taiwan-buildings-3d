@@ -4,13 +4,13 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![奕亭完整簡化外觀](display/front-640.webp)](previews/front.png)<br>奕亭完整簡化外觀 | [![背側推定面](display/rear-640.webp)](previews/rear.png)<br>背側推定面 | [![正立面](display/elevation-640.webp)](previews/elevation.png)<br>正立面 |
-| [![俯視](display/top-640.webp)](previews/top.png)<br>俯視 | [![左斜視](display/left_oblique-640.webp)](previews/left_oblique.png)<br>左斜視 |  |
+| [![奕亭完整簡化外觀](display/front-640.webp)](display/full/front.webp)<br>奕亭完整簡化外觀 | [![背側推定面](display/rear-640.webp)](display/full/rear.webp)<br>背側推定面 | [![正立面](display/elevation-640.webp)](display/full/elevation.webp)<br>正立面 |
+| [![俯視](display/top-640.webp)](display/full/top.webp)<br>俯視 | [![左斜視](display/left_oblique-640.webp)](display/full/left_oblique.webp)<br>左斜視 |  |
 
 依2010、2012、2013、2018歷史照片重建的完整簡化木亭；位於校本部南側奕園。不是整座奕園、不是南大校區，也不是2026現況測繪。
 
 - [彩色可編輯 Blender](scene.blend)、[彩色3MF](model.3mf)、[單色STL](model.stl)
-- [正面斜視](previews/front.png) · [背側推定面](previews/rear.png) · [正立面](previews/elevation.png) · [俯視](previews/top.png) · [左斜視](previews/left_oblique.png)
+- [正面斜視](display/full/front.webp) · [背側推定面](display/full/rear.webp) · [正立面](display/full/elevation.webp) · [俯視](display/full/top.webp) · [左斜視](display/full/left_oblique.webp)
 - [來源與推定界線](SOURCES.md) · [檢測與列印限制](QA.md)
 
 
@@ -21,6 +21,15 @@
 3MF/Blend各面配置五色展示材質；沒有宣稱多色擠出機映射。STL沒有顏色。Blend保留實際三角網格、可個別編輯材質，不附原始照片、文字腳本或外部貼圖。
 
 ## 重建
-Python依 requirements.txt 安裝後執行 `python build_model.py`、`python qa_model.py`、`python check_features.py`。Blender：`blender -b -t 4 --python-exit-code 1 --python render_model.py`。交換測試 `verify_exchange.py` 需官方lib3mf Python binding，`BUILD_PYTHON` 可指定建模套件的Python。`verify_scene.py` 與 `verify_render.py` 以 Blender 同樣的 `--python-exit-code 1` 執行。所有預覽均來自同一交付網格，不是AI想像圖。
+- [SHA-256 校驗清單](SHA256SUMS) · [WebP 驗證程式](verify_full_webp.py)。
+點選各縮圖可開啟原尺寸無損 WebP。[原始 PNG 歷史存檔](https://github.com/hplin50643/taiwan-buildings-3d/tree/4e98a277c4fd3ec0794575ad445e8ed75fc1b18f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-yi-pavilion/previews)保留原始位元組校驗；網站與現行套件使用 WebP。所有預覽均來自同一交付網格，不是 AI 想像圖。
+
+Python 重建依賴見 [requirements-rebuild.txt](requirements-rebuild.txt)，Blender 4.3.2。原生重建會在指定的新目錄生成暫存 PNG，不會覆寫交付檔。拓樸、特徵與場景檢查分別見 [qa_model.py](qa_model.py)、[check_features.py](check_features.py)、[verify_scene.py](verify_scene.py)；[交換驗證](verify_exchange.py) 仍使用 lib3mf，BUILD_PYTHON 可指定建模環境。
+```sh
+python verify_package.py
+python verify_full_webp.py --strict-retired
+python rebuild.py --output ../independent-rebuild-new --blender blender
+blender -b -t 2 --python-exit-code 19 -P verify_render.py
+```
 
 **沒有實際試印。** 屋簷、屋下斜撐、橫格、長凳都有懸空/橋接；請先用切片器選擇方向與支撐並檢查薄處，不能稱免支撐可印。歷史照片明暗差異與風化使材色只屬近似。
