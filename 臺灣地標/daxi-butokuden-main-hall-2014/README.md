@@ -2,13 +2,15 @@
 
 ## 模型預覽
 
+以下為現行模型渲染圖。以 WebP 顯示縮圖，點選可開啟供重建校驗的原尺寸 PNG。 [檔案校驗碼](SHA256SUMS)。
+
 | 前右斜視 | 後左斜視 | 整體屋頂 |
 |---|---|---|
-| ![前右斜視](previews/front.png) | ![後左斜視](previews/oblique.png) | ![整體屋頂](previews/top.png) |
+| [![前右斜視](../../docs/display/catalog/1033a7ffc1a7177457dae785-640.webp)](previews/front.png) | [![後左斜視](display/oblique-640.webp)](previews/oblique.png) | [![整體屋頂](display/top-640.webp)](previews/top.png) |
 | 正立面 | 背立面 | 右立面 |
-| ![正立面](previews/front-elevation.png) | ![背立面](previews/rear-elevation.png) | ![右立面](previews/right-elevation.png) |
+| [![正立面](display/front-elevation-640.webp)](previews/front-elevation.png) | [![背立面](display/rear-elevation-640.webp)](previews/rear-elevation.png) | [![右立面](display/right-elevation-640.webp)](previews/right-elevation.png) |
 | 左立面 | 屋頂與入口 | 同一網格的水平切面 |
-| ![左立面](previews/left-elevation.png) | ![屋頂與入口](previews/roof-detail.png) | ![水平切面](previews/ground-plan.png) |
+| [![左立面](display/left-elevation-640.webp)](previews/left-elevation.png) | [![屋頂與入口](display/roof-detail-640.webp)](previews/roof-detail.png) | [![水平切面](display/ground-plan-640.webp)](previews/ground-plan.png) |
 
 **一棟完整主殿外觀的近似研究模型**。以 2014 年調查報告的照片、平面、屋頂、四向立面與剖面交叉核對，表達 2000–2001 年修復後、2016 年廊道重建前的主殿；**不是現今整個博物館園區，也不是未改動的 1935 年原貌。**
 
@@ -33,9 +35,9 @@ A03 的 **1780 × 1055 是內牆面間距**，不是外包絡；模型另外加�
 
 | 檔案 | 內容 |
 |---|---|
-| `daxi-butokuden-main-hall-2014.stl` | 單一連通、封閉的單色幾何，單位 mm |
-| `daxi-butokuden-main-hall-2014.3mf` | 相同幾何與逐三角形八種實際基礎材料顏色 |
-| `daxi-butokuden-main-hall-2014.blend` | 原生可編輯模型、材料、燈光、攝影機及個別構件集合 |
+| [`daxi-butokuden-main-hall-2014.stl`](daxi-butokuden-main-hall-2014.stl) | 單一連通、封閉的單色幾何，單位 mm |
+| [`daxi-butokuden-main-hall-2014.3mf`](daxi-butokuden-main-hall-2014.3mf) | 相同幾何與逐三角形八種實際基礎材料顏色 |
+| [`daxi-butokuden-main-hall-2014.blend`](daxi-butokuden-main-hall-2014.blend) | 原生可編輯模型、材料、燈光、攝影機及個別構件集合 |
 | `build_model.py`、`parameters.json` | 原創參數化建模原始碼及尺寸／比例設定 |
 | `construction-parts.json`、`editable-parts.json` | 合併前各構件幾何、材料及證據對應；原始構件間的重疊是布林合併設計 |
 | `sources.json`、`evidence-map.json` | 出處網址、時間邊界、特徵依據與不確定處；不含原圖 |
