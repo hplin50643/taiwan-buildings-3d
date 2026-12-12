@@ -2,12 +2,18 @@
 
 ## 模型圖覽
 
+畫面顯示 640 像素 WebP 縮圖，點圖可開啟 1,200 × 900 無損 WebP。十張大圖皆與歷史 PNG 及現行模型重繪的像素一致；原模型檔案未變。校驗與歷史版本見 [WebP 校驗範圍](WEBP-CHECKSUM-SCOPE.md)。
+
 | 全貌／立面 | 全貌／立面 | 全貌／細部 |
 |---|---|---|
-| ![北側鳥瞰](preview.png) | ![南側鳥瞰](rear.png) | ![屋頂俯視](top.png) |
-| ![北立面](north.png) | ![南立面](south.png) | ![西立面](west.png) |
-| ![東立面](east.png) | ![窗與外柱細部](facade-detail.png) | ![兩翼銜接與入口](connection-detail.png) |
-| ![屋突與柱墩細部](roof-detail.png) | 細部圖為刻意局部取景 | 中性配色，非現況照片 |
+| [![北側鳥瞰](display/preview-640.webp)](display/preview.webp) | [![南側鳥瞰](display/rear-640.webp)](display/rear.webp) | [![屋頂俯視](display/top-640.webp)](display/top.webp) |
+| 北側鳥瞰 | 南側鳥瞰 | 屋頂俯視 |
+| [![北立面](display/north-640.webp)](display/north.webp) | [![南立面](display/south-640.webp)](display/south.webp) | [![西立面](display/west-640.webp)](display/west.webp) |
+| 北立面 | 南立面 | 西立面 |
+| [![東立面](display/east-640.webp)](display/east.webp) | [![窗與外柱細部](display/facade-detail-640.webp)](display/facade-detail.webp) | [![兩翼銜接與入口](display/connection-detail-640.webp)](display/connection-detail.webp) |
+| 東立面 | 窗與外柱細部 | 兩翼銜接與入口 |
+| [![屋突與柱墩細部](display/roof-detail-640.webp)](display/roof-detail.webp) |  |  |
+| 屋突與柱墩細部 | 細部圖為刻意局部取景 | 中性配色，非現況照片 |
 
 ## 身分與範圍
 
@@ -29,9 +35,9 @@
 
 ## 檔案、比例與製作限制
 
-- `model.stl`：單一連通封閉外殼，毫米。
-- `model.3mf`：相同幾何、毫米、逐面基本材料。
-- `scene.blend`：實際輸出的 Blender 場景；非僅效果圖。
+- [model.stl](model.stl)：單一連通封閉外殼，毫米。
+- [model.3mf](model.3mf)：相同幾何、毫米、逐面基本材料。
+- [scene.blend](scene.blend)：實際輸出的 Blender 場景；非僅效果圖。
 - `mesh.npz`、`palette.json`、`components.json`：幾何、逐面材料及建模構件記錄。
 - 比例 **1:300**；含展示底座約 **241.33×102.00×71.50 mm**。模型空間平移以底座底面為 z＝0，不是把歷史 GL 改寫。
 - 室內封實，玻璃不透明有背板，窗框細分格（包括 W4 多小格）、門板百葉、馬賽克裝修框帶幾何和外包簡化。原 10 cm 女兒牆向內加厚為 18 cm；部分 6 cm 窗框在成品僅約 0.20 mm，**尚未實體列印**，切片、材質、朝向及細節可製造性須另驗證；水密網格不等於任意印表機都能成功。
@@ -40,7 +46,7 @@
 
 ## 重建與檢查
 
-Python 依 `requirements.txt` 安裝；Blender 4.3.2 實測。
+Python 依 `requirements.txt` 安裝；Blender 4.3.2 實測。重建請在獨立資料夾執行；原渲染腳本會寫出暫存 PNG 與場景，並非目前展示檔案的依賴。
 
 ```bash
 python build_model.py
@@ -50,7 +56,7 @@ blender -b -t 4 -P render_model.py
 blender -b scene.blend -P verify_scene.py
 ```
 
-幾何測試檢查單一連通、水密、方向一致、無零面積、有限座標；STL 重新讀取比較、3MF XML 頂點／面／材料／單位比較、獨立目錄重建幾何雜湊、Blender 重開與圖框檢查分別記於 `*-QA.json`。布林接縫浮點退化面以極小厚度和零體積雙條件清理，並記錄刪除數，不以此任意刪去建築構件。來源及視覺審核另記 `SOURCE-VISUAL-QA.json`；完整檔案雜湊列於 `SHA256SUMS`。
+幾何測試檢查單一連通、水密、方向一致、無零面積、有限座標；STL 重新讀取比較、3MF XML 頂點／面／材料／單位比較、獨立目錄重建幾何雜湊、Blender 重開與圖框檢查分別記於 `*-QA.json`。布林接縫浮點退化面以極小厚度和零體積雙條件清理，並記錄刪除數，不以此任意刪去建築構件。來源及視覺審核另記 `SOURCE-VISUAL-QA.json`；現行檔案雜湊列於 [SHA256SUMS](SHA256SUMS)。重繪後可執行 `python verify_display.py <重繪資料夾>`（需 Pillow）確認十視角解碼像素；不要求暫存 PNG 檔案編碼位元組一致。
 
 ## 來源與權利
 
