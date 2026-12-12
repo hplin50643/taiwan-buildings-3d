@@ -4,14 +4,15 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![完整薄殼主體模型](display/front-640.webp)](previews/front.png)<br>完整薄殼主體模型 | [![背斜視](display/rear-640.webp)](previews/rear.png)<br>背斜視 | [![立面](display/elevation-640.webp)](previews/elevation.png)<br>立面 |
-| [![頂視](display/top-640.webp)](previews/top.png)<br>頂視 | [![左斜視](display/left_oblique-640.webp)](previews/left_oblique.png)<br>左斜視 |  |
+| [![完整薄殼主體模型](display/front-640.webp)](display/full/front.webp)<br>完整薄殼主體模型 | [![背斜視](display/rear-640.webp)](display/full/rear.webp)<br>背斜視 | [![立面](display/elevation-640.webp)](display/full/elevation.webp)<br>立面 |
+| [![頂視](display/top-640.webp)](display/full/top.webp)<br>頂視 | [![左斜視](display/left_oblique-640.webp)](display/full/left_oblique.webp)<br>左斜視 |  |
 
 **新增幾何｜完整建築主體外觀近似，不是測繪復原。** 清華校本部梅園梅亭，亦稱機亭；不是月涵亭、月涵堂或寄梅亭。
 
 單片連續雙曲拋物面混凝土薄殼，兩個對角低角由短外張墩支撐，另外兩個對角高角為自由端；四道內縮深肋、簡化石桌和接合兩支點的人工展示底座。沒有額外高柱或後牆。官方記載設計者張昌華（華泰），1969-04-27落成啟用；桌凳1970-05-03啟用。這些不是照片拍攝日期。
 
 ## 檔案與使用
+- [SHA-256 校驗清單](SHA256SUMS) · [WebP 驗證程式](verify_full_webp.py)。
 - [可編輯 Blender 場景](scene.blend)：與 STL 相同三角面，一物件四種可逐面編輯材質；材質改色另存重開已檢查。
 - [彩色3MF](model.3mf)：逐三角面顯示材質，不是印表機噴頭／AMS配置。
 - [STL](model.stl)：同一連通水密網格，STL格式本身不含顏色。
@@ -26,15 +27,13 @@
 水密與單連通≠可直接列印。0.2mm水平切層中，自由高角頂端有0.8mm侵蝕測試失敗，局部薄特徵失敗亦照實保留。大面積鞍面底部、自由角懸挑、桌面槽口需切片器支撐／方向規劃；可能須加厚尖端。**未做實體試印，未認證免支撐、強度或逐點壁厚。**
 
 ## 重建與驗證
-Python依賴見requirements.txt；lib3mf官方SDK另裝於執行驗證的Python環境，Blender4.3.2。
+點選各縮圖可開啟原尺寸無損 WebP。[原始 PNG 歷史存檔](https://github.com/hplin50643/taiwan-buildings-3d/tree/b12c2d802145fac757342d033b7a62e64742cbe9/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-mei-pavilion/previews)保留原始位元組校驗；網站與現行套件使用 WebP。
+
+Python 重建依賴見 [requirements-rebuild.txt](requirements-rebuild.txt)，Blender 4.3.2。交換驗證仍需 lib3mf；原生重建會在指定的新目錄生成暫存 PNG，不會覆寫交付檔。
 ```sh
-python build_model.py
-python qa_model.py
-PYTHONDONTWRITEBYTECODE=1 python check_features.py
-BUILD_PYTHON=/path/to/model/python /path/to/lib3mf/python verify_exchange.py
-blender -b --python-exit-code 1 --python render_model.py
-blender -b --python-exit-code 1 --python verify_scene.py
-blender -b --python-exit-code 1 --python verify_render.py
 python verify_package.py
+python verify_full_webp.py --strict-retired
+python rebuild.py --output ../independent-rebuild-new --blender blender
+blender -b -t 2 --python-exit-code 19 -P verify_render.py
 ```
 重建後的對照文件可能需重新生成，不能把舊QA視為新改動已驗證。獨立目錄重建比較STL、3MF、mesh／palette及全部五張PNG；原始照片不包含於交付。
