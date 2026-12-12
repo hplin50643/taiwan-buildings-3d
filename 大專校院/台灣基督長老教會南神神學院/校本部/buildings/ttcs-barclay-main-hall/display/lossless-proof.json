@@ -1,0 +1,117 @@
+{
+  "original_commit": "66522a1ee9b3818e5da02262f9508cba92c6620e",
+  "original_subtree": "5bc8417dac4442b08d670aa808df69bcea8b1aed",
+  "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/tree/66522a1ee9b3818e5da02262f9508cba92c6620e/大專校院/台灣基督長老教會南神神學院/校本部/buildings/ttcs-barclay-main-hall/previews",
+  "encoder": {
+    "pillow": "13.0.0",
+    "libwebp": "1.6.0",
+    "lossless": true,
+    "quality": 100,
+    "method": 6,
+    "exact": true
+  },
+  "native": {
+    "python": "3.12.16",
+    "versions": {
+      "numpy": "2.3.5",
+      "trimesh": "5.1.1",
+      "manifold3d": "3.5.4",
+      "shapely": "2.1.2",
+      "rtree": "1.4.1",
+      "scipy": "1.17.0"
+    },
+    "blender": "4.3.2",
+    "threads": 4,
+    "rgba_matches_public_source_all_five": true,
+    "png_bytes_matches_public_source_all_five": true,
+    "independent_core_exact": true,
+    "unchanged_delivered_scene_reopened_front_exact": true
+  },
+  "historic_proof_sha256": {
+    "qa/isolated-rebuild.json": "f8f1e93824935f6329e5f76b0bd3002c2cdd172a2f7027a0da6ff5cacc612e47",
+    "qa/render-reopen-validation.json": "59683b274abec433c2f8d32fb25af97cfcdc8fb97c2fa9929a1553b0f8a04814",
+    "qa/render-manifest.json": "d30cf96ee8de255b88b24eaedccb303d3ca10a98715c596e2b96c9d159ac3eaa"
+  },
+  "views": [
+    {
+      "view": "front",
+      "original_png": "previews/front.png",
+      "original_png_sha256": "2828fa676127ec0a7b391f7024e74d5373b04ff58079c7a41ff135d72ea73a86",
+      "original_png_bytes": 1627774,
+      "full_webp": "display/full/front.webp",
+      "full_webp_sha256": "cf9e1e95861593ab997460e2781f1d1210f2e80d9769c143547a5f8ad68c91ff",
+      "full_webp_bytes": 336432,
+      "rgba_sha256": "bec9be88823332b0dfef69b168b329a2f6a157be3a097f4b4e04a9f4631b31ab",
+      "size": [
+        1200,
+        1200
+      ],
+      "display_webp": "display/front-640.webp",
+      "display_webp_sha256": "4973661bdf3c35e871ba011c8c95acc16b5787f28d08d4702b9c6b2ae5e84b62"
+    },
+    {
+      "view": "rear",
+      "original_png": "previews/rear.png",
+      "original_png_sha256": "cce79cae0491f21ebc46b2e8dc1a2acfd53f73ea00d3169692562f9b0a7313bd",
+      "original_png_bytes": 1632905,
+      "full_webp": "display/full/rear.webp",
+      "full_webp_sha256": "5a2b81a74cd956c8b6f8f10877204cc717c60fc3b1b6813dc2e1eda720d46289",
+      "full_webp_bytes": 341938,
+      "rgba_sha256": "2567c611ffc16855188425170454930970ba6fc77c9387aebadfbbcd1d0ba8b5",
+      "size": [
+        1200,
+        1200
+      ],
+      "display_webp": "display/rear-640.webp",
+      "display_webp_sha256": "ce5c3df5af3e42b59c9ff0437bb1716edb7d129888a9e49fa6e27fe0547d2df6"
+    },
+    {
+      "view": "elevation",
+      "original_png": "previews/elevation.png",
+      "original_png_sha256": "cca4cde0918cf05f84b5309439bdf6b9d914d1db951144fe2209a32fac30bd06",
+      "original_png_bytes": 1556090,
+      "full_webp": "display/full/elevation.webp",
+      "full_webp_sha256": "561e18c04cebe9bcf36321794ff7b4874019349249c4dc3412b8f794e3a3b1c2",
+      "full_webp_bytes": 290126,
+      "rgba_sha256": "ae9d515c420ccbe3b813bbc9fd9b75c10ef56561ad8d3148fec3e7b90155562b",
+      "size": [
+        1200,
+        1200
+      ],
+      "display_webp": "display/elevation-640.webp",
+      "display_webp_sha256": "2b489fa470a9b2cd075d27d11606f80ba2689244e7618326a83f6864cae7d933"
+    },
+    {
+      "view": "left_oblique",
+      "original_png": "previews/left_oblique.png",
+      "original_png_sha256": "5ab87c737a744de8e287e88e81540dbb34ea3e6853e996d9913d30e642c4987a",
+      "original_png_bytes": 1634983,
+      "full_webp": "display/full/left_oblique.webp",
+      "full_webp_sha256": "ac724247d99d4b8fa78f7316932de6f6632820ed14338477e95766238f152992",
+      "full_webp_bytes": 332226,
+      "rgba_sha256": "5bd649783d9eba491a7169a51e6e2cc2298320e383a677562c9f4908acf44a27",
+      "size": [
+        1200,
+        1200
+      ],
+      "display_webp": "display/left_oblique-640.webp",
+      "display_webp_sha256": "3e147dfdbbd27821788dc284c46178aa1ed332f5e8f4f289c4684d555d65bded"
+    },
+    {
+      "view": "top",
+      "original_png": "previews/top.png",
+      "original_png_sha256": "5a10bcf530633127724bc5ee11e648095aadc46b520f7b7f1a27918307f6cc32",
+      "original_png_bytes": 1552694,
+      "full_webp": "display/full/top.webp",
+      "full_webp_sha256": "8842c8f8d4ebba5ce269f721acb268f5137bf160e6ed4899bec9e9ab2864e065",
+      "full_webp_bytes": 287618,
+      "rgba_sha256": "4f30d01020c7f6535b58f4090b36ae424d51ca98d2fd231a8a775e823cb78393",
+      "size": [
+        1200,
+        1200
+      ],
+      "display_webp": "display/top-640.webp",
+      "display_webp_sha256": "9ec252ebcb6b2fbfe80246e09e7750d72e88c67bfd3045435103812658c5407b"
+    }
+  ]
+}
