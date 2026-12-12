@@ -2,21 +2,21 @@
 
 ## 模型預覽
 
-以下縮圖取自同一版模型。點圖可開啟原尺寸 PNG；原檔保留供校驗與重建。 [縮圖核對](appearance/display/preview-proof.json)。
+以下縮圖取自同一版模型。點圖可開啟原尺寸無損 WebP。原 PNG 保留在[固定歷史提交](https://github.com/hplin50643/taiwan-buildings-3d/tree/9b59f3f0e572ad21b6ce8c3cf0fc2fbb4586bb6f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E5%9C%8B%E6%96%87%E5%8C%96%E5%A4%A7%E5%AD%B8/%E9%99%BD%E6%98%8E%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/pccu-dacheng/appearance/previews)；可用[像素校驗記錄](appearance/display/full-resolution-proof.json)核對重建結果。 [縮圖核對](appearance/display/preview-proof.json)。
 
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>[![正面](appearance/display/front-640.webp)](appearance/previews/front.png) | 背面<br>[![背面](appearance/display/rear-640.webp)](appearance/previews/rear.png) |  |
+| 正面<br>[![正面](appearance/display/front-640.webp)](appearance/display/full/front.webp) | 背面<br>[![背面](appearance/display/rear-640.webp)](appearance/display/full/rear.webp) |  |
 
 中國文化大學・陽明山校本部。1963年3月啟用，盧毓駿設計；本件僅大成館，不代表全校完成。
 
 
-## 最新正面八材質外觀版（2026-10-20）
+## 現行八材質外觀版（2026-11-13）
 
 [材質、四視角與來源界線](appearance/README.md) · [表面色 3MF](appearance/pccu-appearance.3mf) · [可編輯材質場景](appearance/scene.blend)
 
-只改善可辨識的前屋頂與前立面配色；其他三屋頂與未知側背保持中性。原 STL、建模程式、原場景與歷史 QA 未改，不是新增幾何。原單色正面（歷史檔案留存，不作本頁預覽） · 原單色背面（歷史檔案留存，不作本頁預覽）
+前屋頂與前立面配色沿用原版，前角露臺欄柱側面有界補色；其他三屋頂與未知側背保持中性。原 STL、建模程式、原場景與歷史 QA 未改，不是新增幾何。原單色正面（歷史檔案留存，不作本頁預覽） · 原單色背面（歷史檔案留存，不作本頁預覽）
 
 
 ## 版本與限制
@@ -36,7 +36,7 @@
 
 [STL](model.stl)、[Blender場景](scene.blend)、[參數來源](build_model.py)、[渲染來源](render_preview.py)、[來源](sources.md)、[QA](QA.md)。Blender是實際交付STL的可編修網格，參數Python為主要重建來源。
 
-在Python環境安裝requirements.txt後執行build_model.py，再以Blender4.3.2執行render_preview.py；run_all_checks.py重跑全部作者檢查。未使用repair修補錯誤原輪廓；每個原Polygon及每層結果留在JSON，逾1%構件另有CSV。
+在Python環境安裝requirements.txt後執行build_model.py，再以Blender4.3.2執行render_preview.py；run_all_checks.py 是原幾何版的歷史作者檢查，包含當時的 README 版面假設，不適用目前展示；現行外觀與 WebP 驗證見[外觀說明](appearance/README.md)。未使用repair修補錯誤原輪廓；每個原Polygon及每層結果留在JSON，逾1%構件另有CSV。
 
 頂視（歷史檔案留存，不作本頁預覽）、左側（歷史檔案留存，不作本頁預覽）、右側（歷史檔案留存，不作本頁預覽）、屋頂（歷史檔案留存，不作本頁預覽）、正低角（歷史檔案留存，不作本頁預覽）、側低角（歷史檔案留存，不作本頁預覽）、背低角（歷史檔案留存，不作本頁預覽）。公開預覽均含完整底座；來源對照圖及原照片/PDF只私下研究，不隨包散布。
 

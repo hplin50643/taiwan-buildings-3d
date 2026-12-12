@@ -1,13 +1,13 @@
 # 大成館：正面有界八材質外觀版
 
-以下縮圖取自同一版模型。點圖可開啟原尺寸 PNG；原檔保留供校驗與重建。 [縮圖核對](display/preview-proof.json)。
+以下縮圖取自同一版模型。點圖可開啟原尺寸無損 WebP。原 PNG 保留在[固定歷史提交](https://github.com/hplin50643/taiwan-buildings-3d/tree/9b59f3f0e572ad21b6ce8c3cf0fc2fbb4586bb6f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E5%9C%8B%E6%96%87%E5%8C%96%E5%A4%A7%E5%AD%B8/%E9%99%BD%E6%98%8E%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/pccu-dacheng/appearance/previews)；可用[像素校驗記錄](display/full-resolution-proof.json)核對重建結果。 [縮圖核對](display/preview-proof.json)。
 
 由原有 STL 的 **21,848 個三角面／10,608 個頂點**直接分配材質，面序與座標不變、不細分、不增建。這是外觀改版，不是新增建築或完整實景重建；尺寸仍為 146 × 150 × 約 52.56 mm。
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面：僅一座屋頂與前立面配色<br>[![正面](display/front-640.webp)](previews/front.png) | 背面：未知處保留中性<br>[![背面](display/rear-640.webp)](previews/rear.png) | [![正立面](display/elevation-640.webp)](previews/elevation.png) |
-| [![頂視](display/top-640.webp)](previews/top.png) |  |  |
+| 正面：僅一座屋頂與前立面配色<br>[![正面](display/front-640.webp)](display/full/front.webp) | 背面：未知處保留中性<br>[![背面](display/rear-640.webp)](display/full/rear.webp) | [![正立面](display/elevation-640.webp)](display/full/elevation.webp) |
+| [![頂視](display/top-640.webp)](display/full/top.webp) |  |  |
 
 [表面色 3MF](pccu-appearance.3mf) · [可編輯 Blender](scene.blend) · [色表](palette.json) · [逐面指派與理由](face-materials.json) · [原 STL](../model.stl)
 
@@ -35,7 +35,9 @@
 3. `blender -b -t 4 --python-exit-code 1 -P appearance/source/render_appearance.py`
 4. `blender -b -t 4 --python-exit-code 1 -P appearance/source/verify_scene.py`
 
-[獨立重建 ZIP](rebuild-source.zip)包含原 STL、此四支腳本、依賴與操作說明；不取代原幾何建模程式。[逐檔 SHA256](SHA256SUMS)
+[獨立重建 ZIP](rebuild-source.zip)包含原 STL、此四支腳本、依賴與操作說明；不取代原幾何建模程式。[現行公開檔案 SHA256](../PUBLIC-MODEL-SHA256SUMS)；同目錄的舊 SHA256SUMS 和舊 QA 保留為先前版本記錄，不用來驗證本次公開檔案。
+
+從獨立 ZIP 在暫存目錄重建時，PNG 是比對用的中間輸出，不必留在現行儲存庫。安裝 Pillow 後執行 `python appearance/source/verify_published_previews.py --rerender <重建目錄>/appearance/previews`。
 
 [交換／拓撲 QA](qa/exchange-validation.json)逐面確認原座標與面序、完整材質指派、正體積、有向水密邊、頂點單環及單連通，零退化／重複面。lib3mf 嚴格讀取零警告並實際編輯一個材質、寫出再讀回；其他材質與指派保持，SDK 六位小數存檔誤差另列。
 
