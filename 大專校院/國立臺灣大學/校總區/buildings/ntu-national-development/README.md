@@ -8,17 +8,22 @@
 
 官方照片僅私人研究，未核明示可再授權，不公開照片或裁切、不作貼圖；HEX仍名義色族。46原包全件Git blob核。未試印、未驗多料切片。LOWER-PORTAL-WITHDRAWAL來源QA維持pending快照，最後獨立模型審核另檔。以下歷史原版只描述前一版本，被本勘誤撤回之20面整石指派不再適用。
 
+## 模型預覽
+
+下列十張縮圖來自撤色勘誤後的現行模型，不是歷史版本。點圖可開啟對應原尺寸 PNG；原 PNG 與其校驗證據保留。[現行檔案校驗碼](SHA256SUMS) · [縮圖核對](display/preview-proof.json)。
+
+| 預覽 | 背斜視 | 正面 |
+|---|---|---|
+| [![預覽](display/preview-640.webp)](preview.png) | [![背斜視](display/rear-640.webp)](rear.png) | [![正面](display/front-640.webp)](front.png) |
+| [![背面](display/back-640.webp)](back.png) | [![西側](display/west-640.webp)](west.png) | [![東側](display/east-640.webp)](east.png) |
+| [![頂視](display/top-640.webp)](top.png) | [![入口](display/entry-detail-640.webp)](entry-detail.png) | [![側格](display/corridor-detail-640.webp)](corridor-detail.png) |
+| [![冠部](display/roof-detail-640.webp)](roof-detail.png) | 原幾何保留 | 未證面中性 |
+
 ## 歷史原版說明
 
-# 臺大國發所 E10｜既有模型局部補彩
+### 臺大國發所 E10｜既有模型局部補彩
 
 本次只依臺大官方 **2010 E10 外觀照片組**，為既有簡化模型可對位面補上近似展示色；不代表搬遷後新館或 2026 全面現況，照片組年份不是精確拍攝日期。**前方與側方跨越灰基座的大牆整面保持中性**，不宣稱全立面已完整精確上色。原 4112 三角形、頂點、STL／OBJ 與建模程式不變；同項目更新，count_delta = 0。
-
-| ![預覽](preview.png) | ![背斜視](rear.png) | ![正面](front.png) |
-|---|---|---|
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![入口](entry-detail.png) | ![側格](corridor-detail.png) |
-| ![冠部](roof-detail.png) | 原幾何保留 | 未證面中性 |
 
 ## 材質範圍
 
@@ -30,6 +35,8 @@
 - HEX 為未校色照片的展示近似，不是量測色票。未增加題字、菱形裝飾、空調、植栽、精細格柵或任何新幾何。既有簡化形體／比例未因補色獲得實測精度背書。
 
 ## 檔案與重建
+
+[原 STL](model.stl) · [原 OBJ](model.obj) · [材色 3MF](appearance.3mf) · [Blender 場景](scene.blend)
 
 `model.stl`、`model.obj`、`build_model.py` 保留原檔位元；STL 本身無彩色。`appearance.3mf` 以逐面 base-material 標籤保存五種材色，`scene.blend` 使用實際節點材質；`color-mesh.npz` 保存原頂點／面序與材質索引。
 
@@ -57,3 +64,5 @@ blender -b --python-exit-code 1 --python verify_color_scene.py
 ## 列印限制
 
 **未實際列印**。五種展示材質並非已測試的四耗材專案；未提供已驗證的換料、可分件、支撐、壁厚或設備設定。保留既有模型的簡化與可列印性限制，不因格式檢核通過而稱已試印。
+
+[本次顯示調整前的 README 及原校驗紀錄](https://github.com/hplin50643/taiwan-buildings-3d/tree/29b5360011ebdd57364a8bc6cf738e5929b8b034/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-national-development)。
