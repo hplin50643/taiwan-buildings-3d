@@ -2,12 +2,14 @@
 
 ## 模型預覽
 
+以下十張為現行局部材色模型的渲染圖。點圖可開啟原尺寸 PNG；原 PNG 保留供既有重建與校驗。 [現行檔案校驗碼](CONTINUOUS-MULLIONS-SHA256SUMS) · [縮圖核對](display/preview-proof.json)。
+
 | 前斜視 | 後斜視 | 正面 |
 |---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![階梯細景](entry-detail.png) | ![原水平梃（含同材質推論）](facade-detail.png) |
-| ![中性屋頂](roof-detail.png) | | |
+| [![前斜視](../../../../../docs/display/catalog/a7658d6fed8830f4cc0031ee-640.webp)](preview.png) | [![後斜視](display/rear-640.webp)](rear.png) | [![正面](display/front-640.webp)](front.png) |
+| [![背面](display/back-640.webp)](back.png) | [![西側](display/west-640.webp)](west.png) | [![東側](display/east-640.webp)](east.png) |
+| [![頂視](display/top-640.webp)](top.png) | [![階梯細景](display/entry-detail-640.webp)](entry-detail.png) | [![原水平梃（含同材質推論）](display/facade-detail-640.webp)](facade-detail.png) |
+| [![中性屋頂](display/roof-detail-640.webp)](roof-detail.png) | | |
 
 ## 本次露德樓六片窗梃同材補色
 
@@ -48,6 +50,8 @@
 
 ## 檔案與重建
 
+[STL](model.stl) · [材色 3MF](appearance.3mf) · [Blender 場景](scene.blend)
+
 `appearance.3mf`含3展示材標；`scene.blend`含實際面材與相機，`color-mesh.npz`存原面與material index。STL無色且原字節不變。原公開包無OBJ；原build隔離產生的OBJ只私存，不稱原OBJ已保存。
 
 依`requirements.txt`先`python colorize_model.py`、`python export_appearance.py`、`python validate_color.py`；Blender執行`render_color.py`、`verify_color_scene.py`。完整原build＋color隔離重建目錄保留，不自動刪除。原場景與全部原件另私存；`ORIGINAL-MONOCHROME-README.md`、舊`previews/`及原QA為單色歷程，不是本次補色QA。
@@ -57,3 +61,5 @@
 原STL字節／三角座標multiset、封閉正體積、3MF索引與隔離重建見`COLOR-*QA.json`；Blender重開見`SCENE-QA.json`；10張1200×900圖與首段三欄／圖文hash見`DELIVERY-QA.json`。人工實看另交父終審。
 
 **未實際列印。** 三展示材標不是驗證過的四色列印工程，切片、色料映射、支撐與細節強度須另驗，不保證直接多料成功。
+
+[原發布版 README 與當時的校驗紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/b5764ce88ce2cc24f9530908c9e2e6812d0c09b0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-lourdes/README.md)。
