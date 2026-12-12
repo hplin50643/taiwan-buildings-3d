@@ -2,13 +2,13 @@
 
 ## 模型預覽
 
-| 北西整體斜視 | 南東整體／院落 | 西側正立面 |
+以下為這個版本的模型渲染圖；以 WebP 縮圖顯示，點圖可開啟供重建校驗的原尺寸 PNG。[檔案校驗碼](SHA256SUMS)。
+
+| 視角 | 視角 | 視角 |
 |---|---|---|
-| ![北西整體](previews/front.png) | ![南東整體](previews/rear.png) | ![西正面](previews/west_elevation.png) |
-| 東側院落立面 | 北側立面 | 南側立面 |
-| ![東面](previews/east_elevation.png) | ![北側](previews/north_elevation.png) | ![南側](previews/south_elevation.png) |
-| 全屋頂俯視 | 中央鐘塔局部（刻意裁切） | 南接廊局部（刻意裁切） |
-| ![屋頂](previews/top.png) | ![鐘塔細節](previews/clock_detail.png) | ![接廊細節](previews/gallery_detail.png) |
+| [![北西整體](../../docs/display/catalog/b3900bacf5477b5d52d0be8b-640.webp)](previews/front.png)<br>北西整體斜視 | [![南東整體](display/rear-640.webp)](previews/rear.png)<br>南東整體／院落 | [![西正面](display/west-elevation-640.webp)](previews/west_elevation.png)<br>西側正立面 |
+| [![東面](display/east-elevation-640.webp)](previews/east_elevation.png)<br>東側院落立面 | [![北側](display/north-elevation-640.webp)](previews/north_elevation.png)<br>北側立面 | [![南側](display/south-elevation-640.webp)](previews/south_elevation.png)<br>南側立面 |
+| [![屋頂](display/top-640.webp)](previews/top.png)<br>全屋頂俯視 | [![鐘塔細節](display/clock-detail-640.webp)](previews/clock_detail.png)<br>中央鐘塔局部（刻意裁切） | [![接廊細節](display/gallery-detail-640.webp)](previews/gallery_detail.png)<br>南接廊局部（刻意裁切） |
 
 ## 時期與模型範圍
 
