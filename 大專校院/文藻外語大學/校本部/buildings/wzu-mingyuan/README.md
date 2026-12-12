@@ -2,14 +2,14 @@
 
 ## 模型預覽
 
-以下十張為現行局部材色模型的渲染圖。點圖可開啟原尺寸 PNG；原 PNG 保留供既有重建與校驗。 [現行檔案校驗碼](CONTINUOUS-RAILS-SHA256SUMS) · [縮圖核對](display/preview-proof.json)。
+以下十張為現行局部材色模型的渲染圖。點圖可開啟原尺寸無損 WebP；公開頁面不再載入原 PNG。 [現行檔案校驗碼](CONTINUOUS-RAILS-SHA256SUMS) · [縮圖核對](display/preview-proof.json)。
 
 | 前斜視 | 後斜視 | 正面 |
 |---|---|---|
-| [![前斜視](../../../../../docs/display/catalog/4351d458d4bb72124d378535-640.webp)](preview.png) | [![後斜視](display/rear-640.webp)](rear.png) | [![正面](display/front-640.webp)](front.png) |
-| [![背面](display/back-640.webp)](back.png) | [![西側](display/west-640.webp)](west.png) | [![東側](display/east-640.webp)](east.png) |
-| [![頂視](display/top-640.webp)](top.png) | [![入口細景](display/entry-detail-640.webp)](entry-detail.png) | [![前廊細景](display/facade-detail-640.webp)](facade-detail.png) |
-| [![屋頂細景](display/roof-detail-640.webp)](roof-detail.png) | | |
+| [![前斜視](../../../../../docs/display/catalog/4351d458d4bb72124d378535-640.webp)](display/full/preview.webp) | [![後斜視](display/rear-640.webp)](display/full/rear.webp) | [![正面](display/front-640.webp)](display/full/front.webp) |
+| [![背面](display/back-640.webp)](display/full/back.webp) | [![西側](display/west-640.webp)](display/full/west.webp) | [![東側](display/east-640.webp)](display/full/east.webp) |
+| [![頂視](display/top-640.webp)](display/full/top.webp) | [![入口細景](display/entry-detail-640.webp)](display/full/entry-detail.webp) | [![前廊細景](display/facade-detail-640.webp)](display/full/facade-detail.webp) |
+| [![屋頂細景](display/roof-detail-640.webp)](display/full/roof-detail.webp) | | |
 
 ## 本次明園前廊欄帶背面與頂面延色
 
@@ -21,17 +21,17 @@
 
 來源攝影日期未知，2023 表格及 2025 PDF 版次不是拍攝時間，不宣稱 2026 現況。私照與 PDF 不入公開包。模型非測繪或施工圖，未實體試印／多料切片；原製造與簡化限制不變。
 
-歷史 QA、來源、校驗表與原補色／建模入口保留原 bytes；原文件反映舊 54 色面範圍。本版 QA 用 `qa-continuous-walls/`，新逐檔校驗用 `CONTINUOUS-RAILS-SHA256SUMS`，root scene 與十視角 PNG 為更新版。新版 3MF 完整保留原 float 座標，strict 讀入精確對回 STL；臨時編輯重存精度差另記，不用於交付。
+歷史 QA、來源、校驗表與原補色／建模入口保留原 bytes；原文件反映舊 54 色面範圍。本版 QA 用 `qa-continuous-walls/`，新逐檔校驗用 `CONTINUOUS-RAILS-SHA256SUMS`，root scene 與十視角為更新版。新版 3MF 完整保留原 float 座標，strict 讀入精確對回 STL；臨時編輯重存精度差另記，不用於交付。
 
-`rebuild-continuous-rails.zip` 含固定 SHA 原公開 baseline NPZ、原 STL、有限域與重建腳本。執行 `python build_continuous_rails.py`、`python verify_continuous_exchange.py`；Blender 執行 `render_continuous_rails.py`、`verify_continuous_scene.py`。原 `colorize_model.py`／`export_appearance.py` 是歷史入口，勿用來重建本版。
+`rebuild-continuous-rails.zip` 含固定 SHA 原公開 baseline NPZ、原 STL、有限域與重建腳本。執行 `python build_continuous_rails.py`、`python verify_continuous_exchange.py`；要重繪請在暫存副本執行 `render_continuous_rails.py`；現行場景驗證使用 `verify_continuous_scene_lossless.py`，不需要交付 PNG。原 `colorize_model.py`／`export_appearance.py` 是歷史入口，勿用來重建本版。
 
 場景僅同步更新 source_mesh_sha256 以對應本次含材質指派的 color-mesh.npz，並更新 scope，明示兩片原簡化實心欄帶背面與頂面同灰推論，非實景開孔欄杆重建。未知建築後側維持中性、未知牆面、屋頂及撤回黑山牆著色的限制保留；非逐面照片證實、非現況或實體列印保證；其餘原屬性、全部材質定義與幾何不變。兩槽 palette.json 原 bytes 完全保留。
 
-本頁為現行說明；根 README.zh-TW.md 保留舊版本原文及原 bytes，僅作歷史記錄。
+本頁為現行說明；[先前完整繁體中文頁面](https://github.com/hplin50643/taiwan-buildings-3d/blob/5187c909284fde70d4cb66d1dac7387f8aee34ff/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-mingyuan/README.zh-TW.md)原文及原圖保留於固定歷史版本。
 
 ## 前版說明與保留限制（完整歷史文字）
 
-# 明園｜既有模型局部灰白示意
+### 明園｜既有模型局部灰白示意
 
 **局部補色未完成：僅前廊欄杆、柱及門樓獨立橫帶局部灰白補色；磚瓦與混材立面仍未完成。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。同項目 `wzu-mingyuan`／`count_delta=0`，不新增套數。
 
@@ -65,3 +65,5 @@ Python依原`requirements.txt`：先`python colorize_model.py`，再`python expo
 **未實際列印。** 兩個展示色標不是已驗證四色列印工程；切片／材料分配／支撐與細節強度須另驗，不保證兩料或四色直接成功。
 
 [原發布版 README 與當時的校驗紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/b5764ce88ce2cc24f9530908c9e2e6812d0c09b0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-mingyuan/README.md)。
+
+[全尺寸無損驗證](FULL-WEBP-PROOF.json) · [原現行配色 PNG 與簽章清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/196e34f469420854fb8756a0b7a4c417a8540d51/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-mingyuan/qa-continuous-walls/render-manifest.json) · [更早版本的原校驗碼](https://github.com/hplin50643/taiwan-buildings-3d/blob/5187c909284fde70d4cb66d1dac7387f8aee34ff/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-mingyuan/SHA256SUMS)。完整重建與檢查請見 [無損預覽重建](REBUILD-LOSSLESS.md)。
