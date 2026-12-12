@@ -2,9 +2,11 @@
 
 ## 模型預覽
 
+以下為本包模型的實際渲染。以 WebP 顯示縮圖；點圖可開啟原尺寸 PNG，原檔保留供既有校驗。
+
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![前側預覽](previews/front.png) |  |  |
+| [![前側預覽](../../../../../docs/display/catalog/911bf395388d7b1553f3a4b4-640.webp)](previews/front.png) |  |  |
 
 **新建、來源限定的局部展示模型，不是整棟復原。** 主體依官方 PDF 第 13 頁空拍；2017 年 Cowky 地面照片補充窗格與色彩。兩份照片的入口上罩版本不同，本模型明確採空拍的垂直條狀罩，未混搭舊紅色布條。不是 2026 現況認證。
 
@@ -39,3 +41,5 @@ blender -b --python render_model.py
 blender -b --python verify_scene.py
 ```
 來源照片未隨包分發；參考連結與對應見 [SOURCES.md](SOURCES.md)。新創網格、程式與文件依本包 `LICENSE`；參考來源各自權利不變。
+
+[STL](model.stl) · [3MF](model.3mf) · [Blender](scene.blend) · [現行檔案 SHA-256](SHA256SUMS) · [縮圖核對](display/preview-proof.json)。

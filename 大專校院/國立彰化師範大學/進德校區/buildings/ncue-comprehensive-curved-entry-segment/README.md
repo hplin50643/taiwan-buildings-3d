@@ -2,9 +2,11 @@
 
 ## 模型預覽
 
+以下為本包模型的實際渲染。以 WebP 顯示縮圖；點圖可開啟原尺寸 PNG，原檔保留供既有校驗。
+
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![前方透視](previews/front.png) |  |  |
+| [![前方透視](../../../../../docs/display/catalog/2d0faec5c78aa560d8e2bcdf-640.webp)](previews/front.png) |  |  |
 
 這是進德校區綜合中心的**歷史影像參考、局部入口建築段模型**，不是整棟劇場，不是實測建築圖，也不代表 2026 年現況。以弧形屏牆、左右各四道通長狹縫、中央門洞、上方五個小方孔與弧形前階作為辨識特徵；孔洞是真幾何挖空，中央門洞後方另有後退的實心玻璃面與框架。
 
@@ -42,3 +44,5 @@ blender -b -t 4 --python verify_scene.py
 本校其他建築並未因此全部完成。
 
 模型／生成程式採 `LICENSE` 所示授權；來源照片僅作參考，不打包、不嵌入貼圖。
+
+[STL](model.stl) · [3MF](model.3mf) · [Blender](scene.blend) · [現行檔案 SHA-256](SHA256SUMS) · [縮圖核對](display/preview-proof.json)。
