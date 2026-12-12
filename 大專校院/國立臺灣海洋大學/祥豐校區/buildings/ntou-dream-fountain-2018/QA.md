@@ -43,4 +43,6 @@
 
 ## 不公開來源影像
 
-場景無外部圖像、貼圖、嵌入腳本或外連資產；公開包僅五張自己mesh實渲PNG，不含原圖／PDF／HTML／裁圖。來源日期及hash見`sources.json`。
+場景無外部圖像、貼圖、嵌入腳本或外連資產；公開包的五張原尺寸預覽是自有網格實際渲染的無損 WebP，不含來源原圖／PDF／HTML／裁圖。前段的 PNG 驗證是原發布紀錄。來源日期及hash見`sources.json`。
+
+現行 WebP 與歷史 PNG 的尺寸及解碼 RGBA 像素一致。[當前像素校驗](qa/preview-webp.json) · [歷史版本與 PNG 原檔](https://github.com/hplin50643/taiwan-buildings-3d/tree/69fb3d7e2a20128f25897d219e31d1eb9d36ded2/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E7%A5%A5%E8%B1%90%E6%A0%A1%E5%8D%80/buildings/ntou-dream-fountain-2018)。
