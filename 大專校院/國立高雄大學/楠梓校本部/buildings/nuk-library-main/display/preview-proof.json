@@ -1,0 +1,132 @@
+{
+  "scope": "Display-only from signed current +36 original-front-pier triangles. Exact native PNGs and all Qa/freeze artifacts remain.",
+  "base": "248d0f26bf5866b9cc7b4c89af0c8a5be026cbbb",
+  "before_display": {
+    "FRONT-PIER-FREEZE-MANIFEST.json": {
+      "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/248d0f26bf5866b9cc7b4c89af0c8a5be026cbbb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E5%A4%A7%E5%AD%B8/%E6%A5%A0%E6%A2%93%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nuk-library-main/FRONT-PIER-FREEZE-MANIFEST.json",
+      "sha256": "a094cf255233d8f2cd84c7d8375baeb332377a37b000f398227028bab6780284"
+    },
+    "README.md": {
+      "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/248d0f26bf5866b9cc7b4c89af0c8a5be026cbbb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E5%A4%A7%E5%AD%B8/%E6%A5%A0%E6%A2%93%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nuk-library-main/README.md",
+      "sha256": "15f855cef5cb074d7e1cdc1172c5edbb4a38aaa43edb1dcc11b7fcd3b8eda0f3"
+    },
+    "README.zh-TW.md": {
+      "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/248d0f26bf5866b9cc7b4c89af0c8a5be026cbbb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E5%A4%A7%E5%AD%B8/%E6%A5%A0%E6%A2%93%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nuk-library-main/README.zh-TW.md",
+      "sha256": "83e1930940e10eb5b9329f16290cf43f210e2386bd75ed9828712cfb27fdffb6"
+    },
+    "SHA256SUMS": {
+      "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/248d0f26bf5866b9cc7b4c89af0c8a5be026cbbb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E5%A4%A7%E5%AD%B8/%E6%A5%A0%E6%A2%93%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nuk-library-main/SHA256SUMS",
+      "sha256": "5b1b957a8987ec71b15bc691f2c305ad0fd1a7cc689b5d4fc5bb6794df194430"
+    },
+    "CHECKSUM-SCOPE.md": {
+      "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/248d0f26bf5866b9cc7b4c89af0c8a5be026cbbb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E5%A4%A7%E5%AD%B8/%E6%A5%A0%E6%A2%93%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nuk-library-main/CHECKSUM-SCOPE.md",
+      "sha256": "c5ec3d36fd85a381a8957907a14e1a61529bcde5f7fdd6a221f08fe05c5a1902"
+    }
+  },
+  "prior_alias_copy": {
+    "path": "qa/front-pier-previous/README.md",
+    "sha256": "83e1930940e10eb5b9329f16290cf43f210e2386bd75ed9828712cfb27fdffb6"
+  },
+  "current_geometry_and_qa_sha256": {
+    "appearance.3mf": "1b9065a5924beeae99ac2ccd91865cc0b4589b7be199f82cb3b2804384fb9958",
+    "scene.blend": "02d6f750b3bd09a7548fef95409f9be7093ba6c7525e252b4aa8594abdaa7724",
+    "palette.json": "0493f26ebac33a62e48ee782c1119d81800ee8ed1f2eb240f7630fd9c96d305c",
+    "color-mesh.npz": "42cb6af8c2315102bae4c1ffe094a959a9eb997fc7a2d885ef59da1a45693659",
+    "model.stl": "75adb22859253404b84620cb1960576f44b3b89b9a7bd100809056341755c94a",
+    "FRONT-PIER-DELIVERY-QA.json": "112ba27faefac9f93f2a12e9abb624c3f0bf588cdb3d8384fce5a6b77becbd16",
+    "FRONT-PIER-INDEPENDENT-QA.json": "389a0ddb7b26d4b8f634d534ff09def889cd63aba77d20cfa5c7417bc074e667",
+    "FRONT-PIER-SCENE-QA.json": "5a05d3fe9aaf064456e0386109d2714fb386a901cb8776aed9e67d4cce49114b"
+  },
+  "views": {
+    "preview": {
+      "source": "大專校院/國立高雄大學/楠梓校本部/buildings/nuk-library-main/preview.png",
+      "source_rgba_sha256": "5beca2910f94da61e4234f82df9e25fa4ef60463f3744d669f7fd505eac730ef",
+      "original_sha256": "2bc09d1ad8630fd58f238c5f50721c6b529731a3900003ff9bdb95a15c906d15",
+      "original_bytes": 934917,
+      "webp": "docs/display/catalog/92be7f40012b8852fa83964d-640.webp",
+      "webp_sha256": "7ca5c585156e78b1a16713855deb5224817c6ad774aea282f7a978ff6800a67c",
+      "webp_bytes": 13814
+    },
+    "rear": {
+      "source": "大專校院/國立高雄大學/楠梓校本部/buildings/nuk-library-main/rear.png",
+      "source_rgba_sha256": "f72dc9e5f6943d6cdbf69883a5e7722388ca15d6b451d050ec7ce797acdd1cfa",
+      "original_sha256": "8305541b10e39f4351c42107956f68984b71ab15e8c7bd36b45b8e27bf915c1d",
+      "original_bytes": 937445,
+      "webp": "大專校院/國立高雄大學/楠梓校本部/buildings/nuk-library-main/display/rear-640.webp",
+      "webp_sha256": "0f2327f5134dd2a8f7e6ae3b04451e486e1b29b8b45c6c73ce2ff1f34a51a599",
+      "webp_bytes": 12524
+    },
+    "front": {
+      "source": "大專校院/國立高雄大學/楠梓校本部/buildings/nuk-library-main/front.png",
+      "source_rgba_sha256": "0379f99dfd4a5bc7fa39b5872163e675d13ce3ed8568b56cd7bad0d811504598",
+      "original_sha256": "55c8a48a7035381767f9975ecccba0031657215e6c8b89150899b7843a7d929c",
+      "original_bytes": 899518,
+      "webp": "大專校院/國立高雄大學/楠梓校本部/buildings/nuk-library-main/display/front-640.webp",
+      "webp_sha256": "9a6679a7b34e845d9534d1dd025a7d6146635157eff19b0550827e15a46416f4",
+      "webp_bytes": 10792
+    },
+    "back": {
+      "source": "大專校院/國立高雄大學/楠梓校本部/buildings/nuk-library-main/back.png",
+      "source_rgba_sha256": "5700360766a83ac279e254f055dcaf229538eb74fff9fe4e6dc3969b61dacc70",
+      "original_sha256": "ca6e5141a6d5cf140c184c03d8ecd097fb7c4d626cc03793a08d34ffa063bd46",
+      "original_bytes": 885320,
+      "webp": "大專校院/國立高雄大學/楠梓校本部/buildings/nuk-library-main/display/back-640.webp",
+      "webp_sha256": "13c1a4c732805e8c134ac07beaa0132a83d5cab7e99f256564ba4c61b587218b",
+      "webp_bytes": 9386
+    },
+    "west": {
+      "source": "大專校院/國立高雄大學/楠梓校本部/buildings/nuk-library-main/west.png",
+      "source_rgba_sha256": "0040ffdc5796fddffaee6901a9032fb828e5d2531058085c8300681997c49bf4",
+      "original_sha256": "3163fae3f9a325acad413a4e1bb820be86e519b86bfba3b0b078782222a94fd3",
+      "original_bytes": 817749,
+      "webp": "大專校院/國立高雄大學/楠梓校本部/buildings/nuk-library-main/display/west-640.webp",
+      "webp_sha256": "62150e16004516fdd4b8043e6e3f2fe0a169896f8b85de6848a53eebaff4d39d",
+      "webp_bytes": 8668
+    },
+    "east": {
+      "source": "大專校院/國立高雄大學/楠梓校本部/buildings/nuk-library-main/east.png",
+      "source_rgba_sha256": "d13df7acc2b773d826c5b779fd1389552b5a29fdc017ecc31f13658e7458fe1c",
+      "original_sha256": "69af6c10be4f15a9d892c44a4c20011e70515835fc5c8d7762ab4228bbf8f929",
+      "original_bytes": 809269,
+      "webp": "大專校院/國立高雄大學/楠梓校本部/buildings/nuk-library-main/display/east-640.webp",
+      "webp_sha256": "aaec24595c39c1c5c7800fa80a7f56b666234f04c7ea7e04c344f6fc3ce2cddd",
+      "webp_bytes": 7830
+    },
+    "top": {
+      "source": "大專校院/國立高雄大學/楠梓校本部/buildings/nuk-library-main/top.png",
+      "source_rgba_sha256": "1f45c7041314de50008fd5e04ee47372dfd20feebdb17d10d382ce8f5377f35d",
+      "original_sha256": "721bec7973e356f983178882eba4a557ace6c855dadcd9a487e814ef1bc4ae23",
+      "original_bytes": 1028912,
+      "webp": "大專校院/國立高雄大學/楠梓校本部/buildings/nuk-library-main/display/top-640.webp",
+      "webp_sha256": "fac5670aa709fe1deab56dd3af36aa845771024501adf8e511e9ecb2fdccd8e3",
+      "webp_bytes": 3222
+    },
+    "entry-detail": {
+      "source": "大專校院/國立高雄大學/楠梓校本部/buildings/nuk-library-main/entry-detail.png",
+      "source_rgba_sha256": "52c056cd26243a0f65d108607704a148c007f49a1d58b41249996a34b200f04f",
+      "original_sha256": "d2a59f4a550d446e635879b2177fff90c301e33390561e1fe8e487d45da9dd59",
+      "original_bytes": 1636631,
+      "webp": "大專校院/國立高雄大學/楠梓校本部/buildings/nuk-library-main/display/entry-detail-640.webp",
+      "webp_sha256": "683181f266019369e4d4848e60046a754cf9cebfea92d910d9e795609aa8f908",
+      "webp_bytes": 28112
+    },
+    "facade-detail": {
+      "source": "大專校院/國立高雄大學/楠梓校本部/buildings/nuk-library-main/facade-detail.png",
+      "source_rgba_sha256": "ae759a15e5819aabbea9c903d85bdcbf5d407f3ea28ae4574445355b80f5a176",
+      "original_sha256": "36e1da292ee825dd0d52357d519d4f4d9190ad8e3c5317a32d63df062b2dfa4a",
+      "original_bytes": 1657341,
+      "webp": "大專校院/國立高雄大學/楠梓校本部/buildings/nuk-library-main/display/facade-detail-640.webp",
+      "webp_sha256": "84347c29ef32db14d1db28aac770a56e1a1411520dbb40c9c7263bb6169b391c",
+      "webp_bytes": 24268
+    },
+    "roof-detail": {
+      "source": "大專校院/國立高雄大學/楠梓校本部/buildings/nuk-library-main/roof-detail.png",
+      "source_rgba_sha256": "abc98f94efde4c63c76458a651f90ce41204f7f592d20a1ec034963917d09110",
+      "original_sha256": "7e9450b34f08cef79e2606065be325640a087129e5b9c8c8277be4bdd0efefdd",
+      "original_bytes": 1366785,
+      "webp": "大專校院/國立高雄大學/楠梓校本部/buildings/nuk-library-main/display/roof-detail-640.webp",
+      "webp_sha256": "468b490895bb6d228e55aa7e62f22564efcfbee5c00f8e67417c1e6185f63a91",
+      "webp_bytes": 18412
+    }
+  }
+}
