@@ -1,0 +1,362 @@
+{
+  "kind": "display-only-webp-no-source-migration",
+  "base_commit": "6632f66b11b993e5dace92c6b9a3fe931148318a",
+  "package_tree": "0f0043f621f22e3be0c90a9f62d8c9708d119037",
+  "native": "Blender 4.3.2 CPU Cycles 48 samples, cores 2–3; detached upstream render_color.py, color-mesh.npz and palette.json",
+  "exact_renderer_inputs": {
+    "render_color.py": "b22d6b72f602fd98a0b835161d0d60c4ba2e8a1e",
+    "color-mesh.npz": "0431e177d0a16bce1802c72ca608450bb492bc63",
+    "palette.json": "31ded75822b2b9096e55f1a34ac076c1bd2f5dc9"
+  },
+  "byte_frozen_native_pngs": "Current DELIVERY-QA and NO-TEXT-QA hash original encoded PNGs. Preserve these proofs, raw inputs, historical image manifest/scene, and unaltered renderer. The decoded-exact lossless candidates are not published and replacing raw files is outside this display-only scope.",
+  "unchanged_geometry": "Original 6356 triangles, 64 pale-gray left roof arc and 6292 neutral. Wing exterior segment only, not the entire sports facility. No physical print or survey claim.",
+  "mesh_format_checks": {
+    "stl_triangle_count": 6356,
+    "npz_vertex_count": 2952,
+    "coordinate_multiset_stl_eq_native": true,
+    "edges_two_faces": true,
+    "finite_non_degenerate": true,
+    "threeMF_mm_faces_vertex_materials_match_npz": true
+  },
+  "native_saved_scene_inspection_sha256": "dd42893775e6498ae302057997c064085eea5b49aa121d9df00ab66ecb534a2b",
+  "framing_json_matches_exactly": true,
+  "historical_freezes_unchanged": "The historical MANIFEST.sha256 aliases resolve to the retained ORIGINAL-SOURCE-GAP pair. FREEZE-MANIFEST.json documents the earlier pre-no-text release, not the active README checksum authority.",
+  "original_current_readme_sha256": "7709e9a4d3f529da25d77153eff6148af1d2c38493fe2c938c758e5513d60546",
+  "same_asset_reused_across_pages": true,
+  "former_display_bytes": 10351130,
+  "webp_display_bytes": 102606,
+  "display_reduction_percent": 99.01,
+  "local_full_lossless_pilot_bytes": 4521526,
+  "files": {
+    "back.png": {
+      "native": {
+        "png_sha256": "c0a376cd214f7fd3e5baf7b30552d13a5b08e0d4e856a98f5f4cefb2b45c30b9",
+        "rgba_sha256": "374c83aaad247ca00a46fbd4ce82332b58d72e7b59523978870d84bfd239b709",
+        "exact_rgba": true,
+        "pixels_differ": 0,
+        "max_channel_error": 0,
+        "mae": 0.0,
+        "png_changed_chunk_types": [
+          "tEXt"
+        ]
+      },
+      "source_sha256": "22ef2a435a2438041c22133266946f768b019ed3ec569b0823cbd473ec74d56a",
+      "source_bytes": 831227,
+      "source_rgba_sha256": "374c83aaad247ca00a46fbd4ce82332b58d72e7b59523978870d84bfd239b709",
+      "source_blob": "6c7e281689240900d457bc17e059b6dd697c1453",
+      "rgba_dimensions": [
+        1200,
+        900
+      ],
+      "thumbnail_path": "大專校院/國立暨南國際大學/埔里校區/buildings/ncnu-swimming-wing-segment/back-current-640.webp",
+      "thumbnail_bytes": 3150,
+      "thumbnail_sha256": "025f12c737f4ab9f2fb6df01781404b18a2a48797e1c227f69d301ee9f642afb",
+      "thumbnail_dimensions": [
+        640,
+        480
+      ],
+      "thumbnail_rgb_mean_absolute_error_from_downscaled_png": 0.377796,
+      "thumbnail_rgb_max_absolute_error_from_downscaled_png": 10,
+      "full_lossless_pilot_bytes": 298576,
+      "full_lossless_pilot_sha256": "6e353d9e4657343a1b27da919e9bf08b4f82fdebf580d31a5bdcf2e8c3139887",
+      "full_lossless_pilot_exact_rgba": true
+    },
+    "east.png": {
+      "native": {
+        "png_sha256": "c1f2669593c6dd24138616028b79bad41372211dc581cb559f9f9ec24c63fe72",
+        "rgba_sha256": "b23b7a38b690787dc3571599d1b09ac976e64aee3b20725a0e63cd5027f3fd6a",
+        "exact_rgba": true,
+        "pixels_differ": 0,
+        "max_channel_error": 0,
+        "mae": 0.0,
+        "png_changed_chunk_types": [
+          "tEXt"
+        ]
+      },
+      "source_sha256": "b75dcafbeafd909946f4d14122fe2e33dc5d818ab5aa17c3c126b002e19fed9e",
+      "source_bytes": 708031,
+      "source_rgba_sha256": "b23b7a38b690787dc3571599d1b09ac976e64aee3b20725a0e63cd5027f3fd6a",
+      "source_blob": "51f1ec3ca278c2dae51686d411bb14dd7a48a4c8",
+      "rgba_dimensions": [
+        1200,
+        900
+      ],
+      "thumbnail_path": "大專校院/國立暨南國際大學/埔里校區/buildings/ncnu-swimming-wing-segment/east-current-640.webp",
+      "thumbnail_bytes": 3100,
+      "thumbnail_sha256": "4cac0d45650aafb4df5b4d76db25a277b331ef2f04b8d31b782df239a34b70df",
+      "thumbnail_dimensions": [
+        640,
+        480
+      ],
+      "thumbnail_rgb_mean_absolute_error_from_downscaled_png": 0.271934,
+      "thumbnail_rgb_max_absolute_error_from_downscaled_png": 11,
+      "full_lossless_pilot_bytes": 212318,
+      "full_lossless_pilot_sha256": "a6a44c8cabd1df5c3cc7ff36fb2b0959c0ae63834f306903d2f6739e456d658b",
+      "full_lossless_pilot_exact_rgba": true
+    },
+    "entry-detail.png": {
+      "native": {
+        "png_sha256": "f88406ac18f46f87e4977415e811b54acc0bc198749cee3d7933ab58898146d3",
+        "rgba_sha256": "7037a3a98c719722e4d78eb2159927083c6d20d33a07947e5e6c4bfa6f583870",
+        "exact_rgba": true,
+        "pixels_differ": 0,
+        "max_channel_error": 0,
+        "mae": 0.0,
+        "png_changed_chunk_types": [
+          "tEXt"
+        ]
+      },
+      "source_sha256": "88ecf881513d2da949adc96466a862315562eaddefea1ed3e53829b18609fc07",
+      "source_bytes": 1400861,
+      "source_rgba_sha256": "7037a3a98c719722e4d78eb2159927083c6d20d33a07947e5e6c4bfa6f583870",
+      "source_blob": "43317e7eb4a611cce164fad931b3b886b119d428",
+      "rgba_dimensions": [
+        1200,
+        900
+      ],
+      "thumbnail_path": "大專校院/國立暨南國際大學/埔里校區/buildings/ncnu-swimming-wing-segment/entry-detail-current-640.webp",
+      "thumbnail_bytes": 21542,
+      "thumbnail_sha256": "31f22f5175a06cac346a4358445b481532bc871f93e49a4056617f7ead6bc058",
+      "thumbnail_dimensions": [
+        640,
+        480
+      ],
+      "thumbnail_rgb_mean_absolute_error_from_downscaled_png": 0.972101,
+      "thumbnail_rgb_max_absolute_error_from_downscaled_png": 11,
+      "full_lossless_pilot_bytes": 747108,
+      "full_lossless_pilot_sha256": "c16689be285f33cad65ca6eeff0d137e636bd3a42b227d8db39a89fda5bacb28",
+      "full_lossless_pilot_exact_rgba": true
+    },
+    "facade-detail.png": {
+      "native": {
+        "png_sha256": "0fa39e5fe2f2e66ec765f54942f7a1bcda6c7a71da956161d3811b784dce27d2",
+        "rgba_sha256": "552aa15f10a8cf613fa723d40f908cd18ca08a8ddf5b9a58de9a22edf0542c4a",
+        "exact_rgba": true,
+        "pixels_differ": 0,
+        "max_channel_error": 0,
+        "mae": 0.0,
+        "png_changed_chunk_types": [
+          "tEXt"
+        ]
+      },
+      "source_sha256": "ba8dc7e807c32c173c89beeb423b0bcdcc77e733a894d129c447062ff988d1f7",
+      "source_bytes": 1618207,
+      "source_rgba_sha256": "552aa15f10a8cf613fa723d40f908cd18ca08a8ddf5b9a58de9a22edf0542c4a",
+      "source_blob": "cc89137aca0565b4770f5cbcfbec1091564a69ec",
+      "rgba_dimensions": [
+        1200,
+        900
+      ],
+      "thumbnail_path": "大專校院/國立暨南國際大學/埔里校區/buildings/ncnu-swimming-wing-segment/facade-detail-current-640.webp",
+      "thumbnail_bytes": 22040,
+      "thumbnail_sha256": "78c33a7225a92f0b34aa843b4da6cfb364767348ec1dae642cc98fa246d88a94",
+      "thumbnail_dimensions": [
+        640,
+        480
+      ],
+      "thumbnail_rgb_mean_absolute_error_from_downscaled_png": 1.218395,
+      "thumbnail_rgb_max_absolute_error_from_downscaled_png": 12,
+      "full_lossless_pilot_bytes": 888648,
+      "full_lossless_pilot_sha256": "d2087a17d47ddeed62ecc99decde98c38cd3c59f03e74bceaeba5385cf8e91cc",
+      "full_lossless_pilot_exact_rgba": true
+    },
+    "front.png": {
+      "native": {
+        "png_sha256": "d69505f812f84195dc573b7725b3ec8c2d4f901208e0a6d33a9416758a7fa277",
+        "rgba_sha256": "6d9a6d4150a02734093e6b08560d84d5deb6fc754ec2a16a81454f6a32bfd03e",
+        "exact_rgba": true,
+        "pixels_differ": 0,
+        "max_channel_error": 0,
+        "mae": 0.0,
+        "png_changed_chunk_types": [
+          "tEXt"
+        ]
+      },
+      "source_sha256": "4d60faec4bbcece7c6a4f89cfae4a7403b22469420b87410c1d048b68ce8563b",
+      "source_bytes": 862010,
+      "source_rgba_sha256": "6d9a6d4150a02734093e6b08560d84d5deb6fc754ec2a16a81454f6a32bfd03e",
+      "source_blob": "1932afd92b6aa368d18c010840b2aaf0ee6edeb7",
+      "rgba_dimensions": [
+        1200,
+        900
+      ],
+      "thumbnail_path": "大專校院/國立暨南國際大學/埔里校區/buildings/ncnu-swimming-wing-segment/front-current-640.webp",
+      "thumbnail_bytes": 8758,
+      "thumbnail_sha256": "9d218c5ccd29fb705a75ab43404dcd40f45941fce9f4b2c34433e8efff6d63f3",
+      "thumbnail_dimensions": [
+        640,
+        480
+      ],
+      "thumbnail_rgb_mean_absolute_error_from_downscaled_png": 0.47734,
+      "thumbnail_rgb_max_absolute_error_from_downscaled_png": 12,
+      "full_lossless_pilot_bytes": 350636,
+      "full_lossless_pilot_sha256": "29dc410d77ee6da335f9843eda5c45265b2a83be837c2ad961a011d4a2c40aac",
+      "full_lossless_pilot_exact_rgba": true
+    },
+    "preview.png": {
+      "native": {
+        "png_sha256": "777cf176a683ee5b30384646ae770060db7965ef63a0f4253ad563f68012af80",
+        "rgba_sha256": "357b622f978ec1ccaa2b92bb91b5bf935c7637362093b7e28b30a6a730723f0f",
+        "exact_rgba": true,
+        "pixels_differ": 0,
+        "max_channel_error": 0,
+        "mae": 0.0,
+        "png_changed_chunk_types": [
+          "tEXt"
+        ]
+      },
+      "source_sha256": "2ae957c959fc85a649061c538a09161e4c5f1c980f07d4e0de31dae55fb59ed7",
+      "source_bytes": 748890,
+      "source_rgba_sha256": "357b622f978ec1ccaa2b92bb91b5bf935c7637362093b7e28b30a6a730723f0f",
+      "source_blob": "635a4450f5ad0953919dac3beb9efd09a53c4055",
+      "rgba_dimensions": [
+        1200,
+        900
+      ],
+      "thumbnail_path": "docs/display/catalog/c3fecd040993986b7aa2e030-640.webp",
+      "thumbnail_bytes": 9106,
+      "thumbnail_sha256": "04cd5e4abe22e89033bec2041135b38ace1daf2ac0648a2900d3db06fefc0b5b",
+      "thumbnail_dimensions": [
+        640,
+        480
+      ],
+      "thumbnail_rgb_mean_absolute_error_from_downscaled_png": 0.350743,
+      "thumbnail_rgb_max_absolute_error_from_downscaled_png": 12,
+      "full_lossless_pilot_bytes": 240396,
+      "full_lossless_pilot_sha256": "e545cd8d037261b808730550c712199319a0313f1f8b8e57d4d2c2e48d4ac84b",
+      "full_lossless_pilot_exact_rgba": true
+    },
+    "rear.png": {
+      "native": {
+        "png_sha256": "ccfda049b2ccc76358a6e365ba6aee1e0d162d6dcdaffce9229bece5123e82c6",
+        "rgba_sha256": "fcd9fbfa4e964410dfe41b281121dd817ed88adb826bdb161781d7aa6428ae58",
+        "exact_rgba": true,
+        "pixels_differ": 0,
+        "max_channel_error": 0,
+        "mae": 0.0,
+        "png_changed_chunk_types": [
+          "tEXt"
+        ]
+      },
+      "source_sha256": "ff2ef260490264965a1d09b7f7cd76259fa36788b7f308363078881f0a6d5aad",
+      "source_bytes": 728122,
+      "source_rgba_sha256": "fcd9fbfa4e964410dfe41b281121dd817ed88adb826bdb161781d7aa6428ae58",
+      "source_blob": "0956403ac48557787ea732d29f0955f50ca2ed61",
+      "rgba_dimensions": [
+        1200,
+        900
+      ],
+      "thumbnail_path": "大專校院/國立暨南國際大學/埔里校區/buildings/ncnu-swimming-wing-segment/rear-current-640.webp",
+      "thumbnail_bytes": 4666,
+      "thumbnail_sha256": "ac1903b3185db0bfed26fe4482c9d8d6b4ba7569c2ca6812463aa05294dcacc8",
+      "thumbnail_dimensions": [
+        640,
+        480
+      ],
+      "thumbnail_rgb_mean_absolute_error_from_downscaled_png": 0.302072,
+      "thumbnail_rgb_max_absolute_error_from_downscaled_png": 12,
+      "full_lossless_pilot_bytes": 215096,
+      "full_lossless_pilot_sha256": "190d355fec7cfa43e7c307a24ccdb1df57a9000e7b45a902b3c2557d384bd513",
+      "full_lossless_pilot_exact_rgba": true
+    },
+    "roof-detail.png": {
+      "native": {
+        "png_sha256": "cd1ab5190088178e01ce40bd6558b2b1bf3c4d2fa2398275c665e63333d4a916",
+        "rgba_sha256": "65dee8debb94f19ecdff4293bb9516a55dda01166bc4817bd5e6377944175ddf",
+        "exact_rgba": true,
+        "pixels_differ": 0,
+        "max_channel_error": 0,
+        "mae": 0.0,
+        "png_changed_chunk_types": [
+          "tEXt"
+        ]
+      },
+      "source_sha256": "906dd949b23d1921fda22d9bd5ee6706d738a83868734fe434feb83315662bfb",
+      "source_bytes": 1595790,
+      "source_rgba_sha256": "65dee8debb94f19ecdff4293bb9516a55dda01166bc4817bd5e6377944175ddf",
+      "source_blob": "228b95c843a59e06e4710906e2c48e9b726b81fb",
+      "rgba_dimensions": [
+        1200,
+        900
+      ],
+      "thumbnail_path": "大專校院/國立暨南國際大學/埔里校區/buildings/ncnu-swimming-wing-segment/roof-detail-current-640.webp",
+      "thumbnail_bytes": 20248,
+      "thumbnail_sha256": "0801367af865c04225ece9deedcb2a8b6da17d6792712a5fd1aaa7a2a1ff31d7",
+      "thumbnail_dimensions": [
+        640,
+        480
+      ],
+      "thumbnail_rgb_mean_absolute_error_from_downscaled_png": 1.183745,
+      "thumbnail_rgb_max_absolute_error_from_downscaled_png": 12,
+      "full_lossless_pilot_bytes": 848046,
+      "full_lossless_pilot_sha256": "3d1b1cdf9709fef57d20d6a644f5169afba58ce34713d4fcfb60558cf43da782",
+      "full_lossless_pilot_exact_rgba": true
+    },
+    "top.png": {
+      "native": {
+        "png_sha256": "9cd72789421b32bad5eacb69d40101e36a474e5bd29f63b0ec3ded6bf3717fc4",
+        "rgba_sha256": "f78e966b05f8e7811a7b005945ed30bd6e844ed18d351e8ebf38765ab1ab9349",
+        "exact_rgba": true,
+        "pixels_differ": 0,
+        "max_channel_error": 0,
+        "mae": 0.0,
+        "png_changed_chunk_types": [
+          "tEXt"
+        ]
+      },
+      "source_sha256": "c48a9b66002e383c299129a193786d0eef8f2af81696ebf2d0237ffd120da066",
+      "source_bytes": 1121046,
+      "source_rgba_sha256": "f78e966b05f8e7811a7b005945ed30bd6e844ed18d351e8ebf38765ab1ab9349",
+      "source_blob": "d13c69e3ddd4a0d369ad63917be0990703753d55",
+      "rgba_dimensions": [
+        1200,
+        900
+      ],
+      "thumbnail_path": "大專校院/國立暨南國際大學/埔里校區/buildings/ncnu-swimming-wing-segment/top-current-640.webp",
+      "thumbnail_bytes": 3712,
+      "thumbnail_sha256": "7af1b163457f9d72eb321960b61e59edd02943c62378f29dfca37220b589924c",
+      "thumbnail_dimensions": [
+        640,
+        480
+      ],
+      "thumbnail_rgb_mean_absolute_error_from_downscaled_png": 0.622763,
+      "thumbnail_rgb_max_absolute_error_from_downscaled_png": 12,
+      "full_lossless_pilot_bytes": 483958,
+      "full_lossless_pilot_sha256": "33567c7d5e30007005c0065c780516c1bbc6d4589aef96fd6782e00110780fe0",
+      "full_lossless_pilot_exact_rgba": true
+    },
+    "west.png": {
+      "native": {
+        "png_sha256": "b70c4102986d561c3fe74603949790cfd5147981b63f76d45e57f93ffd47a19d",
+        "rgba_sha256": "44cdc5ce1f394ef8e609b53a892449187a5968579f8a20747b7be04940e9549c",
+        "exact_rgba": true,
+        "pixels_differ": 0,
+        "max_channel_error": 0,
+        "mae": 0.0,
+        "png_changed_chunk_types": [
+          "tEXt"
+        ]
+      },
+      "source_sha256": "2e29f0997cf4c8c8f27703df3c660b600080e607050bf324936dabdf3640e58a",
+      "source_bytes": 736946,
+      "source_rgba_sha256": "44cdc5ce1f394ef8e609b53a892449187a5968579f8a20747b7be04940e9549c",
+      "source_blob": "e3a155e6a35eb85ef18eb6e946dc3884712c9955",
+      "rgba_dimensions": [
+        1200,
+        900
+      ],
+      "thumbnail_path": "大專校院/國立暨南國際大學/埔里校區/buildings/ncnu-swimming-wing-segment/west-current-640.webp",
+      "thumbnail_bytes": 6284,
+      "thumbnail_sha256": "ae1bec09da2a116d7d731df7cea38b73eb7e94f1289c017dc7cdc6da38673fed",
+      "thumbnail_dimensions": [
+        640,
+        480
+      ],
+      "thumbnail_rgb_mean_absolute_error_from_downscaled_png": 0.337074,
+      "thumbnail_rgb_max_absolute_error_from_downscaled_png": 11,
+      "full_lossless_pilot_bytes": 236744,
+      "full_lossless_pilot_sha256": "39708a9e9ab7b0f69870fdb011360ac70339e4d25a00ab8d9887c05d3fe0a104",
+      "full_lossless_pilot_exact_rgba": true
+    }
+  }
+}

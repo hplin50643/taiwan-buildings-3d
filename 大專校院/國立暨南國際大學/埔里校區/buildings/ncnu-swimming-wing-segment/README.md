@@ -4,10 +4,10 @@
 
 | 總覽 | 背側 | 正面 |
 |---|---|---|
-|![總覽](preview.png)|![背側](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂面](top.png)|![完整左端弧緣](entry-detail.png)|![前端界](facade-detail.png)|
-|![後端界](roof-detail.png)|||
+|[![總覽](../../../../../docs/display/catalog/c3fecd040993986b7aa2e030-640.webp)](preview.png)|[![背側](rear-current-640.webp)](rear.png)|[![正面](front-current-640.webp)](front.png)|
+|[![背面](back-current-640.webp)](back.png)|[![西側](west-current-640.webp)](west.png)|[![東側](east-current-640.webp)](east.png)|
+|[![頂面](top-current-640.webp)](top.png)|[![完整左端弧緣](entry-detail-current-640.webp)](entry-detail.png)|[![前端界](facade-detail-current-640.webp)](facade-detail.png)|
+|[![後端界](roof-detail-current-640.webp)](roof-detail.png)|||
 
 ## 材色範圍
 同 ncnu-swimming-wing-segment 原項目，國立暨南國際大學埔里校區體育健康中心矩窗翼長側及陽台端片段，不是完整泳館、SPA/室內邊界或全體健中心。same-item、count_delta=0，原6356三角/STL/build_model.py及20原件字節不變，immutable無OBJ，不新增。
@@ -21,6 +21,8 @@
 親看官方sport-l實照與建築師architect04日照。官方EXIF2012-07-03及修改2013只是元資料，拍攝時鐘未獨立確認；建築師網址2024/08是儲存路徑非capture，2010/2011竣工說法未解不當照片日期，不稱2026現況。原照片私存、不公開不貼圖、不建人，不保證商用/未確認CC。
 
 ## 格式與重建
+[檔案校驗碼](SHA256SUMS) · [WebP 與原圖核對](WEBP-DISPLAY-QA.json)
+
 [原STL](model.stl) · [逐面材色3MF](appearance.3mf) · [新Blender](scene.blend)
 原150mm底座是示意非測量比例。物件 NCNU Swimming Wing Segment partial color。STL無色；逐面材色3MF/scene非兩色或四色耗材切片驗證，未試印。原build_model.py→colorize_model.py→export_appearance.py→validate_color.py；render_color.py/verify_color_scene.py。隔離Shapely2.1.2原build+color精確重建、全三角multiset/共面均一/原bytes/3MF/scene重開/十圖1200×900/hash，舊QA不冒新驗證。
 
