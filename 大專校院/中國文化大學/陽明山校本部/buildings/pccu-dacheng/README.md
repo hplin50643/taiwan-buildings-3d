@@ -2,10 +2,12 @@
 
 ## 模型預覽
 
+以下縮圖取自同一版模型。點圖可開啟原尺寸 PNG；原檔保留供校驗與重建。 [縮圖核對](appearance/display/preview-proof.json)。
+
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>![正面](appearance/previews/front.png) | 背面<br>![背面](appearance/previews/rear.png) |  |
+| 正面<br>[![正面](appearance/display/front-640.webp)](appearance/previews/front.png) | 背面<br>[![背面](appearance/display/rear-640.webp)](appearance/previews/rear.png) |  |
 
 中國文化大學・陽明山校本部。1963年3月啟用，盧毓駿設計；本件僅大成館，不代表全校完成。
 
