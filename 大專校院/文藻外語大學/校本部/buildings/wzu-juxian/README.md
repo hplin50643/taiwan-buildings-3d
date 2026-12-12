@@ -2,14 +2,14 @@
 
 ## 模型預覽
 
-以下十張為現行局部材色模型的渲染圖。點圖可開啟原尺寸 PNG；原 PNG 保留供既有重建與校驗。 [現行檔案校驗碼](CONTINUOUS-BANDS-SHA256SUMS) · [縮圖核對](display/preview-proof.json)。
+以下十張為現行局部材色模型的渲染圖。點圖可開啟 1200 × 900 無失真 WebP，與已校驗的 PNG 解碼像素完全一致。 [現行校驗與歷史版本](CHECKSUM-SCOPE.md) · [現行檔案校驗碼](CONTINUOUS-BANDS-SHA256SUMS) · [全尺寸逐張證據](display/lossless-proof.json)。
 
 | 總覽 | 背側 | 正面 |
 |---|---|---|
-|[![總覽](../../../../../docs/display/catalog/042d9ce0ecd3989ed248e3da-640.webp)](preview.png)|[![背側](display/rear-640.webp)](rear.png)|[![正面](display/front-640.webp)](front.png)|
-|[![背面](display/back-640.webp)](back.png)|[![西側](display/west-640.webp)](west.png)|[![東側](display/east-640.webp)](east.png)|
-|[![頂面](display/top-640.webp)](top.png)|[![窄段磚屏](display/entry-detail-640.webp)](entry-detail.png)|[![右寬段](display/facade-detail-640.webp)](facade-detail.png)|
-|[![屋部](display/roof-detail-640.webp)](roof-detail.png)|||
+|[![總覽](../../../../../docs/display/catalog/042d9ce0ecd3989ed248e3da-640.webp)](display/full/preview.webp)|[![背側](display/rear-640.webp)](display/full/rear.webp)|[![正面](display/front-640.webp)](display/full/front.webp)|
+|[![背面](display/back-640.webp)](display/full/back.webp)|[![西側](display/west-640.webp)](display/full/west.webp)|[![東側](display/east-640.webp)](display/full/east.webp)|
+|[![頂面](display/top-640.webp)](display/full/top.webp)|[![窄段磚屏](display/entry-detail-640.webp)](display/full/entry-detail.webp)|[![右寬段](display/facade-detail-640.webp)](display/full/facade-detail.webp)|
+|[![屋部](display/roof-detail-640.webp)](display/full/roof-detail.webp)| | |
 
 ## 本次聚賢館樓帶垂直端返補色
 
@@ -19,17 +19,17 @@
 
 已親看校方聚賢館中庭照片，既有灰樓帶與紅磚屏可辨；細小端返仍明示為同一樓帶材料延續推論，不是每面獨立照片確證或精確校色。照片拍攝時間未知，2007 年落成不當作拍攝日期，不宣稱 2026 現況。模型屬簡化近似造型，非測繪或施工圖；未做實體試印／多料切片。照片只存私人研究，不入公開包。
 
-舊 QA、來源、原建模／補色入口及校驗表保持原 bytes。新版驗證在 `qa-continuous-walls/`，逐檔校驗用 `CONTINUOUS-BANDS-SHA256SUMS`。root scene 與十視角 PNG 為本次新版；舊 README 的 24 灰面或正面限制屬先前範圍，本節記錄新增 30 面。新版 3MF 以完整原 float 座標輸出，原生 lib3mf strict 讀入精確對回 STL；臨時編輯重存精度差另記，不用於交付幾何。
+舊 QA、來源、原建模／補色入口及校驗表保持原 bytes。新版驗證在 `qa-continuous-walls/`，逐檔校驗用 `CONTINUOUS-BANDS-SHA256SUMS`。root scene 與十視角原生預覽為本次新版（目前原尺寸展示用 WebP）；舊 README 的 24 灰面或正面限制屬先前範圍，本節記錄新增 30 面。新版 3MF 以完整原 float 座標輸出，原生 lib3mf strict 讀入精確對回 STL；臨時編輯重存精度差另記，不用於交付幾何。
 
 `rebuild-continuous-bands.zip` 含固定 SHA 原公開 baseline NPZ、STL、域報告與新重建腳本，不含照片。執行 `python build_continuous_bands.py`、`python verify_continuous_exchange.py`；Blender 執行 `render_continuous_bands.py` 與 `verify_continuous_scene.py`。原 `colorize_model.py`／`export_appearance.py` 是歷史入口，勿用於新版；原製造與模型限制完整保留。
 
 場景僅同步更新 source_mesh_sha256 以對應本次含材質指派的 color-mesh.npz，並更新 scope，明示 15 個完整樓帶端返同灰推論，以及未知牆、屋頂與背面維持中性、非現況證明；其餘原屬性、全部材質定義與幾何不變。
 
-本頁為現行說明；根 README.zh-TW.md 保留舊版本原文及原 bytes，僅作歷史記錄。
+本頁為現行說明；[前版繁中 README 原文](https://github.com/hplin50643/taiwan-buildings-3d/blob/5187c909284fde70d4cb66d1dac7387f8aee34ff/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-juxian/README.zh-TW.md) 保留於固定歷史版本。
 
 ## 前版說明與保留限制（完整歷史文字）
 
-# 文藻聚賢館｜磚屏及樓帶局部材色示意
+### 文藻聚賢館｜磚屏及樓帶局部材色示意
 
 **右寬格屏、混材主牆及屋面未完成分色。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。只有前三窄段有據格條與獨立樓帶，不是全館完成。
 
