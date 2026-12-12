@@ -1,0 +1,182 @@
+{
+  "model_root": "大專校院/國立高雄大學/楠梓校本部/buildings/nuk-sports-leisure",
+  "source_commit": "cc41b4f71d3848b3bb45ed4baf6ad132f77fe1c9",
+  "native_sha256": {
+    "model.stl": "b3da4b8e792d706e2aeb8ae7481e40183c81a5a010b18ccdd09c56432cd75720",
+    "model.obj": "9ebbdcb079f64a42d39a5f8dcfdad7851052cb25e940fbaf96652ed934ead9a9",
+    "appearance.3mf": "9035fd60f39186db8c1fe06d25ba2b2e9c234b59cf461ffa6d16c41065f003df",
+    "scene.blend": "36af7585dc9ebe6fe8bae2a7cd753fbd172971f1dd905ee3d64c0a3591dcf0d5",
+    "color-mesh.npz": "62e493f1ac268d9819eba17a372cda2cc5719add5d7c391e32bc527447fe4048",
+    "model-info.json": "e5efaecda284aa368947178f747c124041c91798ad2d29e84f32f9ac5bb3ff4f",
+    "FREEZE-MANIFEST.json": "d3effa4845d292d55080e7ed981d992fe04c3cf3e07abbe66a39f023d2060e7c",
+    "NO-TEXT-QA.json": "421fa450443ce50fab296613acffebcf4e6a339f6ca75aa43761638b581ca8bb",
+    "DELIVERY-QA.json": "59240ac6391dd6018531889704393b62c7522f270b5ad5870dbca8b4012c14a8",
+    "SCENE-QA.json": "756f3759e3e89b3d57a9cfa7a6f21b4def992f5ee45527f180b08fb97a92a916"
+  },
+  "original_frozen_docs_commit": "18b1d2f072f02770d3008be2b45f95abf78253be",
+  "original_frozen_model_path": "國立高雄大學/楠梓校本部/buildings/nuk-sports-leisure",
+  "readme_sha256": "128af8d786c797260e5a43c82e719c69c6455a49d02831ddb958c29c61cdfcaf",
+  "views": {
+    "preview.png": {
+      "display": "docs/display/catalog/cc3e1f60670e4ceb854c03a2-640.webp",
+      "source_dims": [
+        1200,
+        900
+      ],
+      "size": [
+        640,
+        480
+      ],
+      "sha256": "b750383943004e82faecf18d2e7b4aa9afaab6535045c0edbfbdb36d116379b7",
+      "original_sha256": "fb76b7eafb1280631439d13ad09ae458ceb338f3dcb647f1b6860a149223fcfa",
+      "original_rgba_sha256": "1bff147d75c57d9a71671f71cf29cb8deff49be6e0fbebeabaad734111f9c4d5",
+      "png_bytes": 856804,
+      "webp_bytes": 9178
+    },
+    "rear.png": {
+      "display": "大專校院/國立高雄大學/楠梓校本部/buildings/nuk-sports-leisure/display/rear-640.webp",
+      "source_dims": [
+        1200,
+        900
+      ],
+      "size": [
+        640,
+        480
+      ],
+      "sha256": "043837bee57784ea3e7ede987a321bcd2dac7e91e4f6945e4197c8d19fb4b38d",
+      "original_sha256": "da6b6631fe8c242f1b90806a686258795bb35a637bffec719af3f8f2615e66c5",
+      "original_rgba_sha256": "a903aeece05af1339c7549d0852b33dd0ace5884eed1b7f9fd3d441adf097c9b",
+      "png_bytes": 862719,
+      "webp_bytes": 8266
+    },
+    "front.png": {
+      "display": "大專校院/國立高雄大學/楠梓校本部/buildings/nuk-sports-leisure/display/front-640.webp",
+      "source_dims": [
+        1200,
+        900
+      ],
+      "size": [
+        640,
+        480
+      ],
+      "sha256": "59eafe0790548be61c3e43ea5ec06246a88d1a8f886138e572a1e2e3cc6665e2",
+      "original_sha256": "e61c14fe7d2f8dfd8ce4c42cd9e3267ff81c0b5d41bd292e56712e060317f1ad",
+      "original_rgba_sha256": "884811c98d195bb3e6e19a8bb38313c9d81d1775c92da9b428ce921e065e72cb",
+      "png_bytes": 825568,
+      "webp_bytes": 6814
+    },
+    "back.png": {
+      "display": "大專校院/國立高雄大學/楠梓校本部/buildings/nuk-sports-leisure/display/back-640.webp",
+      "source_dims": [
+        1200,
+        900
+      ],
+      "size": [
+        640,
+        480
+      ],
+      "sha256": "d332e65bdebf7f4b31f03b5f232920c16e5bc79a2f2b0ec5b8c6ffb2bd6e4f49",
+      "original_sha256": "111b693ad7aac3a9ff95e5613c1609d6b122882e73b1399bd2e680971ae48fda",
+      "original_rgba_sha256": "2d08677015ff3860bc1cc875834304ab996a6e9cc27ed9b7d22f40ed76624f01",
+      "png_bytes": 817222,
+      "webp_bytes": 5948
+    },
+    "west.png": {
+      "display": "大專校院/國立高雄大學/楠梓校本部/buildings/nuk-sports-leisure/display/west-640.webp",
+      "source_dims": [
+        1200,
+        900
+      ],
+      "size": [
+        640,
+        480
+      ],
+      "sha256": "fc4531d6dd9d3cd5cae927dd101dd909dd064856ea8282e667913f85b853a18f",
+      "original_sha256": "f18aef9c64ed0be721c00f1a1cf7b082ee7e924940b0dfb57722bf59fbbb73e6",
+      "original_rgba_sha256": "b055c4b95547cdb936ed623c022fbae64ed9a12b044dcce3bad936e2952fa141",
+      "png_bytes": 757294,
+      "webp_bytes": 4624
+    },
+    "east.png": {
+      "display": "大專校院/國立高雄大學/楠梓校本部/buildings/nuk-sports-leisure/display/east-640.webp",
+      "source_dims": [
+        1200,
+        900
+      ],
+      "size": [
+        640,
+        480
+      ],
+      "sha256": "69885dccc85aba1f2c89a9f5798b41cb8c13d8bc5e43372cc36207f5d060a3fe",
+      "original_sha256": "2b7a53c7d689d123b9804c229083b06438cfc43d5086498e6298593812a547aa",
+      "original_rgba_sha256": "b9f04960507682bbc6f9d42f02b2d044ae3aef74c941e47c7b131080f7585b25",
+      "png_bytes": 762949,
+      "webp_bytes": 3778
+    },
+    "top.png": {
+      "display": "大專校院/國立高雄大學/楠梓校本部/buildings/nuk-sports-leisure/display/top-640.webp",
+      "source_dims": [
+        1200,
+        900
+      ],
+      "size": [
+        640,
+        480
+      ],
+      "sha256": "125b75062ca965f828352f9c096f9cfb0b44fde70041c837fcdc50258f19e10c",
+      "original_sha256": "c6a0225659dbe18aaada7fab906a03a00d1bed4cb481ae51aca4f17ff5cc2754",
+      "original_rgba_sha256": "aa399a614fbd144e5cb3744fe0c4a60ddff36ff0ed5963e8a95c6df0c188d805",
+      "png_bytes": 1095605,
+      "webp_bytes": 4090
+    },
+    "entry-detail.png": {
+      "display": "大專校院/國立高雄大學/楠梓校本部/buildings/nuk-sports-leisure/display/entry-detail-640.webp",
+      "source_dims": [
+        1200,
+        900
+      ],
+      "size": [
+        640,
+        480
+      ],
+      "sha256": "a0ed04c34529a9f5b00e967849f57d4552deb232e752713997c3f0c39926be09",
+      "original_sha256": "b1087d2461583482dd2f2c25d8ee9d941e80d6c8863efa31ce155c3354afa929",
+      "original_rgba_sha256": "ef0a36f16105aefd0a42b7da62cb97a70d6af69b9882eaa886a5822f5a34891b",
+      "png_bytes": 1534668,
+      "webp_bytes": 18916
+    },
+    "facade-detail.png": {
+      "display": "大專校院/國立高雄大學/楠梓校本部/buildings/nuk-sports-leisure/display/facade-detail-640.webp",
+      "source_dims": [
+        1200,
+        900
+      ],
+      "size": [
+        640,
+        480
+      ],
+      "sha256": "2166179a303cd22e81e0857d6c76c5ccb57df4b99e051a8ae80963881da805f6",
+      "original_sha256": "1eb725635621b21d902a8c09f40377a9ec32ec0fabd7f64a0a2ed419c5ec994c",
+      "original_rgba_sha256": "287f4d0a82bb1eee5207b5151f5d9f15cd8204477338f8371c5f0e5c8d9025f7",
+      "png_bytes": 1271286,
+      "webp_bytes": 14396
+    },
+    "roof-detail.png": {
+      "display": "大專校院/國立高雄大學/楠梓校本部/buildings/nuk-sports-leisure/display/roof-detail-640.webp",
+      "source_dims": [
+        1200,
+        900
+      ],
+      "size": [
+        640,
+        480
+      ],
+      "sha256": "eb2476ede31ea2e3ef049f28d15f73daafdd397a82395ebd8de82d944ee1e139",
+      "original_sha256": "de3e93269b0e6c05b8d6356877168014a653058e4a0fd7be450b57ca7a6f8419",
+      "original_rgba_sha256": "bc5f27236e03c535683f4dfcadddbecaa7980292d5fa5bf7dda33182bd3ed72c",
+      "png_bytes": 1324421,
+      "webp_bytes": 14556
+    }
+  },
+  "scope": "Current signed no-text preview derivatives only; native model unchanged; full PNG and historical evidence retained."
+}

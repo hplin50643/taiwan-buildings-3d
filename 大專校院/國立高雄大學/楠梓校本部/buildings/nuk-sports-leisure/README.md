@@ -2,12 +2,14 @@
 
 **大屋頂、塔、混材主牆、底面與窗背未完成分色。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。僅16原面簷緣，不是全色或2026現況完成。
 
-| 總覽 | 背側 | 正面 |
-|---|---|---|
-|![總覽](preview.png)|![背側](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂面](top.png)|![入口及中性塔](entry-detail.png)|![高翼前西簷](facade-detail.png)|
-|![低翼前東簷](roof-detail.png)|||
+## 模型預覽
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![總覽](../../../../../docs/display/catalog/cc3e1f60670e4ceb854c03a2-640.webp)](preview.png)<br>**總覽** | [![背側](display/rear-640.webp)](rear.png)<br>**背側** | [![正面](display/front-640.webp)](front.png)<br>**正面** |
+| [![背面](display/back-640.webp)](back.png)<br>**背面** | [![西側](display/west-640.webp)](west.png)<br>**西側** | [![東側](display/east-640.webp)](east.png)<br>**東側** |
+| [![頂面](display/top-640.webp)](top.png)<br>**頂面** | [![入口及中性塔](display/entry-detail-640.webp)](entry-detail.png)<br>**入口及中性塔** | [![高翼前西簷](display/facade-detail-640.webp)](facade-detail.png)<br>**高翼前西簷** |
+| [![低翼前東簷](display/roof-detail-640.webp)](roof-detail.png)<br>**低翼前東簷** | &nbsp; | &nbsp; |
 
 ## 材色範圍
 同 `nuk-sports-leisure` 原項目，same-item、count_delta=0。**原2558三角面、STL、OBJ與build_model.py字節不變**；無切面／新增幾何。
@@ -30,3 +32,5 @@
 原 `build_model.py` → `colorize_model.py` → `export_appearance.py` → `validate_color.py`；Blender `render_color.py` 與 `verify_color_scene.py`。
 原字節／三角multiset、閉合正體積、3MF面材、完整隔離原build＋color重建、scene重開、十圖1200×900及圖文hash皆核，程序不取代來源人工判讀。
 原README與單色previews/render/validation保留歷程，不冒稱新QA，沒有刪除原件。
+
+[本次整理前的展示與 QA 對照](https://github.com/hplin50643/taiwan-buildings-3d/blob/cc41b4f71d3848b3bb45ed4baf6ad132f77fe1c9/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E5%A4%A7%E5%AD%B8/%E6%A5%A0%E6%A2%93%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nuk-sports-leisure/README.md)。
