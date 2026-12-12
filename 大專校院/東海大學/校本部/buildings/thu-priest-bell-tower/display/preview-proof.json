@@ -1,0 +1,84 @@
+{
+  "scope": "Display-only from signed current six-material model. Keep original PNGs, source geometry, print warnings, author CC0 self-rendered model rights and third-party media exclusion.",
+  "source_commit": "c6e1bb92b88dae49cb07046eb15c7e04d0354184",
+  "archive_checksum": {
+    "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/c6e1bb92b88dae49cb07046eb15c7e04d0354184/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%9D%B1%E6%B5%B7%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/thu-priest-bell-tower/SHA256SUMS",
+    "sha256": "e946d94cd53e58bd0f9f3628648d79849e1280c246afc986b4867c90d65fbe16"
+  },
+  "historical_school_snapshot_commit": "35e83e92c49e8e616c6aa6e0d9bb8d776b8d4198",
+  "encoder": "Pillow 13.0.0, Lanczos 640×640 q92 m6",
+  "model_sha256": {
+    "model.stl": "a8f5f4743fcf0197752adc9f02598ad091accef6a994cbbfa53a8364f93fabad",
+    "model.3mf": "17eee57b199868d7213b38a77df76becf2793f84c5a88e04c001b69e404f5333",
+    "scene.blend": "9eddad9dbbe83a66cecb8fd4457bb67a937f65d6f5f70441d3dddd54d5ddb116",
+    "qa/isolated-rebuild.json": "ea3ab039db8d0da552cbe8d98a36f2001e9a202db471cf6fce2e6c2ee59b0a7e",
+    "render_model.py": "dab24826bef1fae6124950e2ed3ef2ddee63a5f3fdbb143b080966d1a016639b"
+  },
+  "views": {
+    "front": {
+      "source": "大專校院/東海大學/校本部/buildings/thu-priest-bell-tower/previews/front.png",
+      "png_bytes": 1862185,
+      "png_sha256": "2fcfa7444b32d187ca0702e64c5e3c03374ee61cb56be64084510d24be88b98a",
+      "source_rgba_sha256": "be7caabd3bb3f2c3e2eb908fbdd078fab8a65ca83b7cc5087001580b38c017fc",
+      "webp": "docs/display/catalog/thu-priest-bell-tower-640.webp",
+      "webp_bytes": 20202,
+      "webp_sha256": "14e982730e39c89d8a2ce00bbacd6c16a43bd78e8982e95bc462472035e04ddc",
+      "webp_size": [
+        640,
+        640
+      ]
+    },
+    "rear": {
+      "source": "大專校院/東海大學/校本部/buildings/thu-priest-bell-tower/previews/rear.png",
+      "png_bytes": 1869052,
+      "png_sha256": "bd842d20b9a50b233878abd8a31cd2fa19da573aba7c94a04470ea13f47cb5a0",
+      "source_rgba_sha256": "3c49246c907d63f0543e2e65bcd9433be887b556c7aa3658cbf6ddd34c8f358e",
+      "webp": "大專校院/東海大學/校本部/buildings/thu-priest-bell-tower/display/rear-640.webp",
+      "webp_bytes": 20316,
+      "webp_sha256": "70efda6b51fbf436f019e9cd3472c6533caae44abdf672c1a5b173829fad527e",
+      "webp_size": [
+        640,
+        640
+      ]
+    },
+    "elevation": {
+      "source": "大專校院/東海大學/校本部/buildings/thu-priest-bell-tower/previews/elevation.png",
+      "png_bytes": 1552774,
+      "png_sha256": "efb9988e7d86e9a48a9c4f6dbfffb2e7fc0afaf28dba26c3697c0aa2ad3d8db8",
+      "source_rgba_sha256": "9f43589a8bfb0a7331c9d2c19e0e4bb3e95162ed696a74f39246264d34f7e4cb",
+      "webp": "大專校院/東海大學/校本部/buildings/thu-priest-bell-tower/display/elevation-640.webp",
+      "webp_bytes": 5238,
+      "webp_sha256": "72a490e9c2a89ad9d163ac4466fbd72a757b79508ed5cc5690f62a9de0bee9b1",
+      "webp_size": [
+        640,
+        640
+      ]
+    },
+    "top": {
+      "source": "大專校院/東海大學/校本部/buildings/thu-priest-bell-tower/previews/top.png",
+      "png_bytes": 1920031,
+      "png_sha256": "06893b672df257557210483f855ea987c1d6d080e7abe1517e6e7478cb18b3a9",
+      "source_rgba_sha256": "a45b0731351362f10c229969e7ecce09ca79054a6b47dbc7a61e9973c94f3be6",
+      "webp": "大專校院/東海大學/校本部/buildings/thu-priest-bell-tower/display/top-640.webp",
+      "webp_bytes": 7444,
+      "webp_sha256": "7ec14d497dad6c25edaba4240a5d74baf533fb89b87d5b21ceb86f92c6dc1c17",
+      "webp_size": [
+        640,
+        640
+      ]
+    },
+    "left_oblique": {
+      "source": "大專校院/東海大學/校本部/buildings/thu-priest-bell-tower/previews/left_oblique.png",
+      "png_bytes": 1808957,
+      "png_sha256": "3ae3b9289f2e523f9b99c063f1f02f8aaf01f4ab52dcbd9199d6e9f7a505bb83",
+      "source_rgba_sha256": "dbd4d46b12c3037261d1b49fa8f1e02d1dcb60083bf5f03a5d7199fd1a1ff45d",
+      "webp": "大專校院/東海大學/校本部/buildings/thu-priest-bell-tower/display/left_oblique-640.webp",
+      "webp_bytes": 22186,
+      "webp_sha256": "47461b38cae38fce5d6c910e44b92209665e52da1479a9a5fbe8a3df5f2db5d7",
+      "webp_size": [
+        640,
+        640
+      ]
+    }
+  }
+}
