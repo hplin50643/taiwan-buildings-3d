@@ -8,8 +8,9 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>![正面](previews/front.png) | 背面<br>![背面](previews/rear.png) | 正立面<br>![正立面](previews/elevation.png) |
-| 左斜視<br>![左斜視](previews/left_oblique.png) | 俯視<br>![俯視](previews/top.png) |  |
+| 正面<br>[![正面](display/front-640.webp)](previews/front.png) | 背面<br>[![背面](display/rear-640.webp)](previews/rear.png) | 正立面<br>[![正立面](display/elevation-640.webp)](previews/elevation.png) |
+| 左斜視<br>[![左斜視](display/left_oblique-640.webp)](previews/left_oblique.png) | 俯視<br>[![俯視](display/top-640.webp)](previews/top.png) |  |
+頁面使用 WebP 縮圖；點圖可查看有校驗碼的原尺寸 PNG。 縮圖沿用此模型的 CC BY-SA 4.0；無原始照片。 [來源與校驗關係](display/preview-proof.json)。
 
 ## 檔案
 - `scene.blend`：可編輯三角網格、11材質、燈光與相機。

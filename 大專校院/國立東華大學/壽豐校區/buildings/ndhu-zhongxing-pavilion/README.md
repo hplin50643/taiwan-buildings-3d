@@ -4,10 +4,11 @@
 
 | <a name="五個實際網格視角"></a>五個實際網格視角 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![忠興亭實際模型](previews/front.png)<br>正斜視 | ![](previews/rear.png)<br>後斜視 | ![](previews/elevation.png)<br>正立面 |
-| ![](previews/top.png)<br>俯視 | ![側斜視：兩葉低梁與開放曲腿](previews/left_oblique.png)<br>側斜視：兩葉低梁與開放曲腿 |  |
+| [![忠興亭實際模型](display/front-640.webp)](previews/front.png)<br>正斜視 | [![後斜視](display/rear-640.webp)](previews/rear.png)<br>後斜視 | [![正立面](display/elevation-640.webp)](previews/elevation.png)<br>正立面 |
+| [![俯視](display/top-640.webp)](previews/top.png)<br>俯視 | [![側斜視：兩葉低梁與開放曲腿](display/left_oblique-640.webp)](previews/left_oblique.png)<br>側斜視：兩葉低梁與開放曲腿 |  |
 
 依校方兩張完整照片獨立建模，呈現東湖旁「忠興亭／東華之眼」的**兩片向外上揚半橢圓葉、共用直徑低梁、四支寬曲腿與開放亭下空間**。不是兩個完整橢圓盤，也不是完整景觀場地或精密測繪成果。
+頁面使用 WebP 縮圖；點圖可查看有校驗碼的原尺寸 PNG。 [來源與校驗關係](display/preview-proof.json)。
 
 ## 下載與編輯
 - [STL](model.stl)：無色、單一連通封閉表面。
