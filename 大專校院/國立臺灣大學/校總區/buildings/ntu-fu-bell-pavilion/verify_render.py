@@ -14,5 +14,9 @@ with tempfile.TemporaryDirectory() as td:
    n=struct.unpack('>I',raw[pos:pos+4])[0];kind=raw[pos+4:pos+8]
    if kind not in [b'tEXt',b'zTXt',b'iTXt',b'eXIf']:clean+=raw[pos:pos+n+12]
    pos+=n+12
-  assert clean==(A/r['path']).read_bytes(),r['path'];results[r['path']]=hashlib.sha256(clean).hexdigest()
-(A/'qa/render-reopen-validation.json').write_text(json.dumps(dict(all_five_camera_reopen_render_exact=True,front_sha256=results['previews/front.png'],files_identical=results,method='same Blender CPU Cycles seed 0; strip PNG text/date metadata only; unchanged geometry and materials'),indent=2)+'\n')
+  assert hashlib.sha256(clean).hexdigest()==r['sha256'] and len(clean)==r['bytes'],r['path'];results[r['path']]=hashlib.sha256(clean).hexdigest()
+signed=json.loads((A/'qa/render-reopen-validation.json').read_text())
+assert signed['all_five_camera_reopen_render_exact'] and results==signed['files_identical']
+current=json.loads((A/'display/lossless-proof.json').read_text())['views']
+assert results=={x['original_png']:x['png_sha256'] for x in current.values()}
+print('Reopened delivered scene: native bytes match all five historical PNG hashes without overwriting the package.')
