@@ -5,8 +5,10 @@
 
 | 新版模型預覽 | 新版模型預覽 | 新版模型預覽 |
 | :---: | :---: | :---: |
-| ![正面](appearance/previews/front.png) | ![左面](appearance/previews/left.png) | ![右面](appearance/previews/right.png) |
-| ![背面](appearance/previews/rear.png) | ![頂面](appearance/previews/top.png) |  |
+| [![正面](appearance/display/front-640.webp)](appearance/previews/front.png) | [![左面](appearance/display/left-640.webp)](appearance/previews/left.png) | [![右面](appearance/display/right-640.webp)](appearance/previews/right.png) |
+| [![背面](appearance/display/rear-640.webp)](appearance/previews/rear.png) | [![頂面](appearance/display/top-640.webp)](appearance/previews/top.png) |  |
+
+五個角度為同一現行補色模型。點圖可開啟原尺寸 PNG，原檔保留供校驗與重建。 [材色 3MF](appearance/wzu-administration-appearance.3mf) · [材色 Blender](appearance/scene.blend) · [現行校驗碼](PUBLIC-MODEL-SHA256SUMS) · [外觀檔案校驗碼](appearance/SHA256SUMS) · [縮圖核對](appearance/display/preview-proof.json)。
 
 ## 本次主屋頂左坡同材質補色
 
@@ -54,3 +56,5 @@ STL SHA-256：aeb72efac741a2f0c4e8a878fbef02f7b33d34f7f425c10ac0964d1a3219d81f
 
 [三材質3MF、可編輯Blend與五視角](appearance/README.md)：只染前紅屋坡9面與綠灰窗背42面，1391面維持未查證中性。官方AAA圖EXIF三日期為2008-09-24 16:08:20，無offset；非2026整樓現況。這項新年代辨識補充上文歷史原始來源說明；本輪未重看2025 PDF。原幾何及製造限制不變。
 
+
+[原發布版 README 與當時的校驗紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/b5764ce88ce2cc24f9530908c9e2e6812d0c09b0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-administration/README.md)。
