@@ -4,10 +4,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![模型前斜視圖](display/front-640.webp)](previews/front.png)<br>模型前斜視圖 | [![正面](display/elevation-640.webp)](previews/elevation.png)<br>正面 | [![背斜](display/rear-640.webp)](previews/rear.png)<br>背斜 |
-| [![頂面](display/top-640.webp)](previews/top.png)<br>頂面 | [![左前斜](display/left_oblique-640.webp)](previews/left_oblique.png)<br>左前斜 |  |
+| [![模型前斜視圖](display/front-640.webp)](display/full/front.webp)<br>模型前斜視圖 | [![正面](display/elevation-640.webp)](display/full/elevation.webp)<br>正面 | [![背斜](display/rear-640.webp)](display/full/rear.webp)<br>背斜 |
+| [![頂面](display/top-640.webp)](display/full/top.webp)<br>頂面 | [![左前斜](display/left_oblique-640.webp)](display/full/left_oblique.webp)<br>左前斜 |  |
 
-展示圖採 WebP；點選圖片可開啟原尺寸 PNG，原始圖檔保留供校驗。
+點選縮圖可開啟原尺寸無損 WebP。[原始 PNG 歷史存檔](https://github.com/hplin50643/taiwan-buildings-3d/tree/248d0f26bf5866b9cc7b4c89af0c8a5be026cbbb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-si-nian-memorial-hall/previews)保留原始位元組校驗；既有縮圖與來源紀錄不變。
 
 **2009–2011 公開照片歷史完整外觀近似**，非2026現況測繪。短4長6、角柱共用共16柱的矩形柱廊；雙坡綠屋頂、前後三角山牆、三階平台與中央矩形紀念墓座。
 
@@ -27,18 +27,15 @@
 **未實體試印，不是免支撐模型。** 雖然原始網格拓樸通過，屋簷橫切仍有薄片警告，白天花與楣梁存在大跨度懸空；須在切片器評估方向、支撐、縮放或分件，不保證FFF可印或強度。
 
 ## 重建與核對
+以 [requirements-rebuild.txt](requirements-rebuild.txt) 與 Blender 4.3.2 於新目錄重建，校驗原始 PNG 的 SHA-256 與公開 WebP 像素。不覆寫交付模型、原始校驗紀錄或來源資料。拓樸、建築截面及局部特徵分別見 [qa_model.py](qa_model.py)、[check_architecture.py](check_architecture.py) 和 [check_features.py](check_features.py)；交換驗證需 lib3mf SDK。
 ```sh
-python build_model.py
-python qa_model.py
-python check_features.py
-blender -b --threads 4 --python-exit-code 1 --python render_model.py
-blender -b --threads 4 --python-exit-code 1 --python verify_scene.py
-blender -b --threads 4 --python-exit-code 1 --python verify_render.py
-# verify_exchange.py 需 lib3mf SDK；BUILD_PYTHON 指向具建模依賴的 Python。
 python verify_package.py
+python verify_full_webp.py --strict-retired
+python rebuild.py --output ../independent-rebuild-new --blender blender --threads 2
+blender -b -t 2 --python-exit-code 19 -P verify_render.py
 ```
-重建依賴列於requirements.txt。5張1200px圖片由實際交付3MF三角面、CPU Cycles固定種子渲染，不使用參考照片貼圖或AI外觀替代。
+歷史建模原始依賴記於 requirements.txt。5張1200px圖片由實際交付3MF三角面、CPU Cycles固定種子渲染，不使用參考照片貼圖或AI外觀替代。
 
 授權見[LICENSE](LICENSE)，不涵蓋外部來源照片。
 
-[現行檔案 SHA-256](SHA256SUMS) · [縮圖來源與校驗](display/preview-proof.json)。
+[現行檔案 SHA-256](SHA256SUMS) · [縮圖來源與校驗](display/preview-proof.json) · [無損 WebP 校驗程式](verify_full_webp.py)。
