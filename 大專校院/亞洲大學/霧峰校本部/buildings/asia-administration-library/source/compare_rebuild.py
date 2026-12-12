@@ -5,6 +5,9 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 p=argparse.ArgumentParser();p.add_argument('--original',type=Path,required=True);p.add_argument('--fresh',type=Path,required=True);p.add_argument('--report',type=Path,required=True);a=p.parse_args()
+if (a.original/'display/lossless-proof.json').is_file():
+ from verify_webp import validate,compare
+ result=compare(a.original,a.fresh,validate(a.original));a.report.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n');raise SystemExit(0)
 D=np.load(a.original/'mesh-data.npz');E=np.load(a.fresh/'mesh-data.npz')
 arrays={k:bool(np.array_equal(D[k],E[k])) for k in D.files};assert all(arrays.values())
 stl=(a.original/'model.stl').read_bytes()==(a.fresh/'model.stl').read_bytes();assert stl
