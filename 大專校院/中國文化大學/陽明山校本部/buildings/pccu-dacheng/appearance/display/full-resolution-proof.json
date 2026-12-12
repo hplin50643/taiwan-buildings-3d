@@ -1,0 +1,103 @@
+{
+  "scope": "Current full-resolution, pixel-identical native WebP for four original current appearance views only",
+  "source_commit": "9b59f3f0e572ad21b6ce8c3cf0fc2fbb4586bb6f",
+  "native_environment": {
+    "Python": "3.12.16",
+    "numpy": "2.3.5",
+    "lib3mf": "2.5.0",
+    "blender": "4.3.2",
+    "threads": 4,
+    "samples": 48
+  },
+  "independent_signed_scene_reopen": "Front PNG matches normalized original bytes",
+  "original_3mf_sha256": "008265353d8727174ed814d1fc121ebdae3fcbaf7a2ce8921b1ef8ff41d66621",
+  "original_palette_sha256": "2b7134ec1832139f5897a8f1933cface0eb4518dac3a363a81bcac7d9ed1716f",
+  "original_face_materials_sha256": "fe41b768be5f5cff91a2aab4d69d28a98451486cb8a4619c46635160c1a817e9",
+  "unchanged_source_zip_sha256": "7b41a888a8108adc47c9e93095c163c8ad75be7aa1b629f52ea01c63331df57e",
+  "views": [
+    {
+      "original": "previews/front.png",
+      "sha256": "9de12329566a84ccb465552b99e96a24322d5621a0fd11bd839922b33e00111e",
+      "original_git_blob": "de330b5387d791cc882d1f26520adf739a0943d7",
+      "original_bytes": 1675793,
+      "original_dimensions": [
+        1200,
+        1200
+      ],
+      "original_rgba_sha256": "55d51159ea0b96814705bfc8c590d3abac17780c9c35cd1e664450a943356048",
+      "display": "display/front-640.webp",
+      "display_bytes": 15714,
+      "display_sha256": "5b206be85ec1678d2aabf1183c99a66606b400145815c1da30534cd9becf588f",
+      "display_dimensions": [
+        640,
+        640
+      ],
+      "full": "display/full/front.webp",
+      "full_bytes": 446084,
+      "full_sha256": "dc8082bb08a245dc80d0d5d95c63db066c351c4566c49aa4798362b08ac58199"
+    },
+    {
+      "original": "previews/rear.png",
+      "sha256": "6efc1259ab3c715a1df3291fe4721fe2c1582e9cd4bf562c0c08f519ea96aed7",
+      "original_git_blob": "9db54d11fe8021b542ced8f5c4a19f444030ee24",
+      "original_bytes": 1654721,
+      "original_dimensions": [
+        1200,
+        1200
+      ],
+      "original_rgba_sha256": "632fad2c9dc605413f2cd1415461028cc65dbccee811082822e83ea501e98878",
+      "display": "display/rear-640.webp",
+      "display_bytes": 13400,
+      "display_sha256": "de4989b49d4140db948b84d5ca0e57473f138a15cd1870cf37fc66086cbb0581",
+      "display_dimensions": [
+        640,
+        640
+      ],
+      "full": "display/full/rear.webp",
+      "full_bytes": 441980,
+      "full_sha256": "a6c177518f596b4068ef10a7ab59d0e51dc38bfb1ce7b9d1370239e45fc37ec1"
+    },
+    {
+      "original": "previews/elevation.png",
+      "sha256": "76ee9f5c0299746c434d5779f1899b48caa70b65b2cab6a77813da735ebfea36",
+      "original_git_blob": "1ac5adba7900e858def849fffcd4a5b0b5a38c16",
+      "original_bytes": 1599532,
+      "original_dimensions": [
+        1200,
+        1200
+      ],
+      "original_rgba_sha256": "f1044450c7b1032957d5dad9740b7201345d0cd01ffe156ddde6167a08f14b74",
+      "display": "display/elevation-640.webp",
+      "display_bytes": 8986,
+      "display_sha256": "1e0522ee62a90ae655e1b69cd35c149638d60c3de392a0f827eae62533741137",
+      "display_dimensions": [
+        640,
+        640
+      ],
+      "full": "display/full/elevation.webp",
+      "full_bytes": 364038,
+      "full_sha256": "ebd5e5215f76f42d379011986d5d2482f1be19793fe1fe97b3ac3682e0ae022e"
+    },
+    {
+      "original": "previews/top.png",
+      "sha256": "1e4f4830e5f6dfcbaa1619a261461eaf24ebde5972024cd1790e02f30826cb3b",
+      "original_git_blob": "f0d6d9885a704853bcd19b746fa41eabe73b154b",
+      "original_bytes": 1816085,
+      "original_dimensions": [
+        1200,
+        1200
+      ],
+      "original_rgba_sha256": "596fbbecc95b9e11f027b086139908bff5f656da091f2cca34b0d83a76d1f24f",
+      "display": "display/top-640.webp",
+      "display_bytes": 8650,
+      "display_sha256": "1e598b2c1befd2e8ee6613baad32dcd6c9192d0b8ad4a481221b43dfd02970e2",
+      "display_dimensions": [
+        640,
+        640
+      ],
+      "full": "display/full/top.webp",
+      "full_bytes": 827496,
+      "full_sha256": "56cce13145eef9b58f1aa2c7d05dfe90dabab1ca9509ff1567ce8473b3b52aac"
+    }
+  ]
+}
