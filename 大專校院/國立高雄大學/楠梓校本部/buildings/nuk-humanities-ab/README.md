@@ -8,8 +8,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>![正面](previews/front.png) | 背面<br>![背面](previews/rear.png) | 正立面<br>![正立面](previews/elevation.png) |
-| 左斜視<br>![左斜視](previews/left_oblique.png) | 俯視<br>![俯視](previews/top.png) |  |
+| [![正面](../../../../../docs/display/catalog/f7ced447320190a371cafb95-640.webp)](previews/front.png)<br>**正面** | [![背面](display/rear-640.webp)](previews/rear.png)<br>**背面** | [![正立面](display/elevation-640.webp)](previews/elevation.png)<br>**正立面** |
+| [![左斜視](display/left_oblique-640.webp)](previews/left_oblique.png)<br>**左斜視** | [![俯視](display/top-640.webp)](previews/top.png)<br>**俯視** | &nbsp; |
 
 ## 下載與編輯
 - `scene.blend`：單一可編輯三角網格、5 個可改色材質；無嵌入腳本或外部圖片。

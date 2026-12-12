@@ -6,11 +6,10 @@
 
 ## 模型預覽
 
-| 代表斜視 | 教室側 | 看臺側正立面 |
+| 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![代表斜視](previews/front.png) | ![教室側](previews/rear.png) | ![看臺側正立面](previews/elevation.png) |
-| 另一側斜視 | 俯視 | 中央看臺細節 |
-| ![另一側斜視](previews/left_oblique.png) | ![俯視](previews/top.png) | ![中央看臺](previews/central_detail.png) |
+| [![代表斜視](../../../../../docs/display/catalog/e819921ecf2626fa7766bcc3-640.webp)](previews/front.png)<br>**代表斜視** | [![教室側](display/rear-640.webp)](previews/rear.png)<br>**教室側** | [![看臺側正立面](display/elevation-640.webp)](previews/elevation.png)<br>**看臺側正立面** |
+| [![另一側斜視](display/left_oblique-640.webp)](previews/left_oblique.png)<br>**另一側斜視** | [![俯視](display/top-640.webp)](previews/top.png)<br>**俯視** | [![中央看臺細節](display/central_detail-640.webp)](previews/central_detail.png)<br>**中央看臺細節** |
 
 全部是交付網格的實際 Blender Cycles 渲染，不是 AI 示意圖。代表斜視採 yaw 36.87°、elevation 23.43°，完整底座入鏡。`front` 是本模型選定的看臺側代表視角，不聲稱地理正北或原照片「正面」。另附 `grandstand_overview.png` 與 `rear_detail.png`。
 
