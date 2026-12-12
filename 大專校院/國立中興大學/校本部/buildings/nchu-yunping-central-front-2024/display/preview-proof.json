@@ -1,0 +1,70 @@
+{
+  "scope": "Current procedural model display-only; no geometry, source photo or original QA PNG changes. School/campus already share exact current front WebP.",
+  "source_commit": "9b59f3f0e572ad21b6ce8c3cf0fc2fbb4586bb6f",
+  "encoder": "Pillow 13.0.0, Lanczos 640 × 480, WebP q92 m6",
+  "model_sha256": {
+    "model.stl": "798431f34218bebf4e30ac82b7788fafc37c1684e4db3167fa0a1e08e44625b6",
+    "model.3mf": "c8b6946fc2f87bcc2c9e080d1f260326e318ecb16ce0aacc3810bc4536bc6d64",
+    "scene.blend": "33eed30f50765c8a86f6467b0868d9acb00d32cf04f6aca76baa14061a668989",
+    "mesh-data.npz": "b87640b88f6d1da7956f652f7ce2c3ca1d9cee563783c8384677bfbc011649e2",
+    "render_model.py": "b5147b73bbba4b1e6fedd5b9c347b32a6c3231801f691fb66a10ad4b4ebe51f6",
+    "render-manifest.json": "f8d202bbf87a5a8abfb1972094cf73ac6f8e9ea9c955e3f8b7e79a77a5d7ca01",
+    "RENDER-BINDING-QA.json": "cf0b09e0a54884fdb08e5cce8fe1d47a6504792ffa3b5689dcaeff9d4aedcbde"
+  },
+  "views": {
+    "front": {
+      "source": "previews/front.png",
+      "source_sha256": "55722813184134be09fe99a9294d084e936150bbd9d4bd0d4ca59a5eab60f8a2",
+      "source_rgba_sha256": "dbd340c17757b9c34328ac99bee6d1fb51dd83984fdfd9044a8b49aa08c94771",
+      "source_bytes": 1293077,
+      "source_size": [
+        1200,
+        900
+      ],
+      "webp_repo_path": "docs/display/catalog/8f77786547f706ed3f225887-640.webp",
+      "webp_sha256": "ed0eda4905100af0b244302f27f60fb2d4c19c10250a988b55ec9da39f4df4ec",
+      "webp_bytes": 18628,
+      "webp_dimensions": [
+        640,
+        480
+      ],
+      "existing_catalog_identical": true
+    },
+    "front_elevation": {
+      "source": "previews/front_elevation.png",
+      "source_sha256": "386e38540b405f2eca1c6c7f44756e4a6c48d3dfc1f76cc28bbaaf7eedaac45f",
+      "source_rgba_sha256": "9ea4a5dedd05116f9414d109196a16e8627aa4bbec50d516d03e0556cd3327d8",
+      "source_bytes": 1267084,
+      "source_size": [
+        1200,
+        900
+      ],
+      "webp_repo_path": "大專校院/國立中興大學/校本部/buildings/nchu-yunping-central-front-2024/display/front_elevation-640.webp",
+      "webp_sha256": "edd2afdf9538c0c2be01a7060cf2650c957a52a165dbd3d9b22c6ceeac0be5f8",
+      "webp_bytes": 12226,
+      "webp_dimensions": [
+        640,
+        480
+      ],
+      "existing_catalog_identical": false
+    },
+    "top": {
+      "source": "previews/top.png",
+      "source_sha256": "82754d95bfbfbba3f0ab94cfd3e36a50019e783a44d0034dc0b59657a10d91d1",
+      "source_rgba_sha256": "61263a978d810aa64a79770cfc7196c0ef7c9218d40a5e7de1b7e7cda322ab48",
+      "source_bytes": 1123217,
+      "source_size": [
+        1200,
+        900
+      ],
+      "webp_repo_path": "大專校院/國立中興大學/校本部/buildings/nchu-yunping-central-front-2024/display/top-640.webp",
+      "webp_sha256": "9133d5df4acbc9e15ac948d560fd31624fa6cf2b67375a0970bf5b3d45977a67",
+      "webp_bytes": 5108,
+      "webp_dimensions": [
+        640,
+        480
+      ],
+      "existing_catalog_identical": false
+    }
+  }
+}
