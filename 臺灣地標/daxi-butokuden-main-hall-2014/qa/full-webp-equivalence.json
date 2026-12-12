@@ -1,0 +1,123 @@
+{
+  "base_commit": "19c72d6e426a3ad2035256a7557e5e42696a45c7",
+  "method": "Single VP8L lossless WebP; exact decoded RGBA and dimensions; regenerate temporary PNG and validate against frozen bytes. Source PNG files remain available in the pinned baseline revision.",
+  "files": [
+    {
+      "png": "previews/front-elevation.png",
+      "webp": "previews/front-elevation.webp",
+      "png_sha256": "bbcd3239cbef6d2bc2eca6ee0041308beef115c7032af61f380b64d984e28e9b",
+      "webp_sha256": "749eced2249579101fd05eda77a86391a9286760588776eea491533f44713b2c",
+      "rgba_sha256": "ec89641938f8d18078e0656ddc73de395078fea020a1d19084ac62e38bf7ea91",
+      "dimensions": [
+        1100,
+        600
+      ],
+      "png_bytes": 827708,
+      "webp_bytes": 311570
+    },
+    {
+      "png": "previews/front.png",
+      "webp": "previews/front.webp",
+      "png_sha256": "748efc5c0c1c40e149d925ef5fc70ef6cc559fc292f00be7575e9e009bcdd9d5",
+      "webp_sha256": "b4a918f94482897da9d86cf477ef3c5ab3c20f1ab784f379ac705d2d11723e51",
+      "rgba_sha256": "b353b007c723432313894cbfda7ebeb5f9b4e9787a0cd2892506370968260702",
+      "dimensions": [
+        1100,
+        920
+      ],
+      "png_bytes": 1223631,
+      "webp_bytes": 360254
+    },
+    {
+      "png": "previews/ground-plan.png",
+      "webp": "previews/ground-plan.webp",
+      "png_sha256": "0cbfc0b53e2807f982cececb0ff69603b8fc2dbf83f0c8e012ca915233faa2b5",
+      "webp_sha256": "e2f3e5ad8e0d439f0d0befc6b0eb4431dcae0a9828fbdad83964062b7de73abb",
+      "rgba_sha256": "862c969c67feb32219e1f63f22d922601cfe80d73d517e05d00e13b36be23195",
+      "dimensions": [
+        1100,
+        920
+      ],
+      "png_bytes": 1096472,
+      "webp_bytes": 278348
+    },
+    {
+      "png": "previews/left-elevation.png",
+      "webp": "previews/left-elevation.webp",
+      "png_sha256": "d93d94242aafababaefe146497738077516e39203267fd7487b725c288488510",
+      "webp_sha256": "6e9cf76d02f76f3d689d358565d4dec9a7ca1716b6e1e73dd965b525cf1ec21c",
+      "rgba_sha256": "86351f5462dbe8f3f3fb88ff9e43b1426de3c72cfcff1f8ffabbdf7a279798bb",
+      "dimensions": [
+        1100,
+        600
+      ],
+      "png_bytes": 812810,
+      "webp_bytes": 258666
+    },
+    {
+      "png": "previews/oblique.png",
+      "webp": "previews/oblique.webp",
+      "png_sha256": "c726e1efa1c22b6012657b5ed8382c11b507a7431b785ae7b6ef1fcb1dd0f5e3",
+      "webp_sha256": "cfbf109c8aed08fd7e5979c7a0b137c63861bd9ac95f65d229d1f880489826fb",
+      "rgba_sha256": "f3b103facb179575b76807b8f2ef6a83aba6aa2873670169a3dd45a854f98b29",
+      "dimensions": [
+        1100,
+        920
+      ],
+      "png_bytes": 1205636,
+      "webp_bytes": 341806
+    },
+    {
+      "png": "previews/rear-elevation.png",
+      "webp": "previews/rear-elevation.webp",
+      "png_sha256": "f60600ac2d21c2be059018ef2e183c57f4b25f3bc2e444dd50bce53999cbb7bb",
+      "webp_sha256": "547bc08e691074cc16e244f6c3a461c5f67db3cd9c6e55a3ce18233934f536df",
+      "rgba_sha256": "9e8eedf8144a2eb4f1819234f1e79f2e7f800d8567ec5e8038f1db9b0f39c92e",
+      "dimensions": [
+        1100,
+        600
+      ],
+      "png_bytes": 817037,
+      "webp_bytes": 303900
+    },
+    {
+      "png": "previews/right-elevation.png",
+      "webp": "previews/right-elevation.webp",
+      "png_sha256": "2f4ce5991d95dc812522994139c5f702aed77c1ce5fb8524e03ac5b547f03b54",
+      "webp_sha256": "f3c7b5c63ef3457f78a4678da5cc431432e1ec46a72e3df61c87289b03aafde0",
+      "rgba_sha256": "55e03d0bc1ccf7b5b3a0ad997204e1936443f23a54f3b0813126c88eec21c2d2",
+      "dimensions": [
+        1100,
+        600
+      ],
+      "png_bytes": 815238,
+      "webp_bytes": 259158
+    },
+    {
+      "png": "previews/roof-detail.png",
+      "webp": "previews/roof-detail.webp",
+      "png_sha256": "51fc0f05561bcd6162b8556b2635b613859062065c68ae9ac4e2b90195dac906",
+      "webp_sha256": "933b791bc44ed10d7440c97320330916118a65662c4be4bfd2f50acf8d443c56",
+      "rgba_sha256": "6ef8a9f34c1b7bbfc8f43976c007003a42d03c66f22038402aea8ffdc8b7eeaa",
+      "dimensions": [
+        1100,
+        920
+      ],
+      "png_bytes": 1220639,
+      "webp_bytes": 379278
+    },
+    {
+      "png": "previews/top.png",
+      "webp": "previews/top.webp",
+      "png_sha256": "9a7f9a07f551cebad9c324274f973c393b589d63ab27ce291d0d986636f26e0f",
+      "webp_sha256": "d3071ea274e06b24b9013d8f53f17ba763f3903f4162559d272491f11e03240c",
+      "rgba_sha256": "709b9ab515c824d3d980ca0c404cb8378fde381e8b3530d1651d4db09ff33c3f",
+      "dimensions": [
+        1100,
+        920
+      ],
+      "png_bytes": 1214426,
+      "webp_bytes": 415990
+    }
+  ]
+}
