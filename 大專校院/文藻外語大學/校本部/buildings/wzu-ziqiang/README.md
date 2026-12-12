@@ -2,12 +2,16 @@
 
 **屋頂、混材柱牆與未知面未完成分色。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。只保有據欄板／樓板邊／階梯外面，並非全館完成。
 
+## 模型預覽
+
+以下十張為現行局部材色模型的渲染圖。點圖可開啟原尺寸 PNG；原 PNG 保留供既有重建與校驗。 [現行檔案校驗碼](SHA256SUMS) · [縮圖核對](display/preview-proof.json)。
+
 | 總覽 | 背側 | 正面 |
 |---|---|---|
-|![總覽](preview.png)|![背側](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂面](top.png)|![入口](entry-detail.png)|![前欄板](facade-detail.png)|
-|![屋部](roof-detail.png)|||
+|[![總覽](../../../../../docs/display/catalog/6108fecf909f93bd1b84b6ef-640.webp)](preview.png)|[![背側](display/rear-640.webp)](rear.png)|[![正面](display/front-640.webp)](front.png)|
+|[![背面](display/back-640.webp)](back.png)|[![西側](display/west-640.webp)](west.png)|[![東側](display/east-640.webp)](east.png)|
+|[![頂面](display/top-640.webp)](top.png)|[![入口](display/entry-detail-640.webp)](entry-detail.png)|[![前欄板](display/facade-detail-640.webp)](facade-detail.png)|
+|[![屋部](display/roof-detail-640.webp)](roof-detail.png)|||
 
 ## 材色範圍
 同 `wzu-ziqiang` 原項目，same-item、count_delta=0。原1928三角面及STL/build_model.py字節完全保留，無切面／新增幾何。原公開包沒有OBJ，隔離重建產出的OBJ不冒稱原件。
@@ -29,3 +33,5 @@
 原 `build_model.py` → `colorize_model.py` → `export_appearance.py` → `validate_color.py`，Blender執行 `render_color.py` 與 `verify_color_scene.py`。
 逐三角座標、原字節、閉合正體積、3MF面材、完整隔離重建、scene重新開啟、十圖及圖文hash檢核。整個共面連通域同材另驗，程式不取代人工來源判讀。
 原單色previews/renderer/validation保存為歷程，不當新材色QA；未刪除原檔。
+
+[原發布版 README 與當時的校驗紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/49cb250f7170d5b4705fa71c5cbefec2eda686d7/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-ziqiang/README.md)。
