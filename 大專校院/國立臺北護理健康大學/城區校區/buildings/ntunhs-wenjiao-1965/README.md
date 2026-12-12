@@ -4,7 +4,9 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 南面斜視，實際STL<br>![南面](previews/front.png) | 北面斜視，實際STL<br>![北面](previews/rear.png) |  |
+| 南面斜視，實際STL<br>[![南面](../../../../../docs/display/catalog/6577843d14b464cadcbc7395-640.webp)](previews/front.png) | 北面斜視，實際STL<br>[![北面](display/rear-640.webp)](previews/rear.png) |  |
+
+縮圖為 WebP，點圖可查看原尺寸 PNG；[縮圖來源及校驗](display/preview-proof.json)。[原凍結說明](https://github.com/hplin50643/taiwan-buildings-3d/blob/086d54d50a7fa93bec57a41268298a110d7d7596/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%AD%B7%E7%90%86%E5%81%A5%E5%BA%B7%E5%A4%A7%E5%AD%B8/%E5%9F%8E%E5%8D%80%E6%A0%A1%E5%8D%80/buildings/ntunhs-wenjiao-1965/README.md)與[原校驗表](https://github.com/hplin50643/taiwan-buildings-3d/blob/086d54d50a7fa93bec57a41268298a110d7d7596/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%AD%B7%E7%90%86%E5%81%A5%E5%BA%B7%E5%A4%A7%E5%AD%B8/%E5%9F%8E%E5%8D%80%E6%A0%A1%E5%8D%80/buildings/ntunhs-wenjiao-1965/SHA256SUMS)仍可核對。
 
 這是一件依公開資料自行建立、供3D列印使用的完整四層主棟外形近似模型，不是全校區、精密測繪或2025修復後現況。模型年代為1965竣工原始形態，排除1966–1967及後續底層增建教室、現代電梯、相鄰體育館與宿舍等另外建物。
 
@@ -37,8 +39,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 北面近照<br>![北面近照](previews/rear-detail.png) | 正立面<br>![正立面](previews/south.png) | 背立面<br>![背立面](previews/north.png) |
-| 東側面<br>![東側面](previews/east.png) | 俯視<br>![俯視](previews/top.png) |  |
+| 北面近照<br>[![北面近照](display/rear-detail-640.webp)](previews/rear-detail.png) | 正立面<br>[![正立面](display/south-640.webp)](previews/south.png) | 背立面<br>[![背立面](display/north-640.webp)](previews/north.png) |
+| 東側面<br>[![東側面](display/east-640.webp)](previews/east.png) | 俯視<br>[![俯視](display/top-640.webp)](previews/top.png) |  |
 
 使用Python 3.12及Blender 4.3.2測試。先安裝requirements，執行build_model.py產生STL，再用Blender背景模式執行render_preview.py，接著執行clean_previews.py清除PNG中繼資料。執行validate_all.py重跑全部檢查。請在副本操作，勿更改已凍結原件。
 

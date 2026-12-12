@@ -1,0 +1,147 @@
+{
+  "scope": "Display-only from unchanged frozen authored STL. All historical PNGs and verification artifacts retained. The earlier README and ledger are pinned below.",
+  "source_commit": "086d54d50a7fa93bec57a41268298a110d7d7596",
+  "archive_readme": {
+    "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/086d54d50a7fa93bec57a41268298a110d7d7596/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%AD%B7%E7%90%86%E5%81%A5%E5%BA%B7%E5%A4%A7%E5%AD%B8/%E5%9F%8E%E5%8D%80%E6%A0%A1%E5%8D%80/buildings/ntunhs-wenjiao-1965/README.md",
+    "sha256": "2ab999df4ca2ce77c6ab68327805c582bad335de542e71da06430459638dbb27"
+  },
+  "archive_checksum": {
+    "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/086d54d50a7fa93bec57a41268298a110d7d7596/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%AD%B7%E7%90%86%E5%81%A5%E5%BA%B7%E5%A4%A7%E5%AD%B8/%E5%9F%8E%E5%8D%80%E6%A0%A1%E5%8D%80/buildings/ntunhs-wenjiao-1965/SHA256SUMS",
+    "sha256": "1c8e5101ac60be9d15fe18cfaeb442075ef27dd3f7a7cbc9b4bccb480a63a7c6"
+  },
+  "encoder": "Pillow 13.0.0, Lanczos 640 × 427, WebP q92 m6",
+  "model_sha256": {
+    "model.stl": "68a41525726440ce8623460139d24ed907bc6242e328bfd2426fd7c7171ba007",
+    "scene.blend": "144918a39a328865a4ef4db623e4c93ea6fa38765fe9354bb7e9b549358e8967",
+    "render_preview.py": "57acfee240aa457a6eca1fb5665ca2d1323a14cba16cf077109289187b7cc1a0",
+    "preview-check.json": "6a2453a704573cbf87b35e823bf6b64c88b48e546932876b5108b82996b083c2"
+  },
+  "views": {
+    "front": {
+      "source": "大專校院/國立臺北護理健康大學/城區校區/buildings/ntunhs-wenjiao-1965/previews/front.png",
+      "source_sha256": "1a4aa06bdfe4d6d80ad23ec3118793100a79f76bd346aa0060e0aa433c87f393",
+      "source_rgba_sha256": "eaf447c8144ae6088f8aa9cd83a4b7af39dfd7da40c8237fc6ee3394d7ff397f",
+      "source_bytes": 458007,
+      "source_size": [
+        900,
+        600
+      ],
+      "webp_repo_path": "docs/display/catalog/6577843d14b464cadcbc7395-640.webp",
+      "webp_sha256": "ad3b714ebe0ca0822ef93d20514a69d397b90e45dc252198f048c6770e701c94",
+      "webp_bytes": 17468,
+      "webp_dimensions": [
+        640,
+        427
+      ],
+      "existing_catalog_identical": true
+    },
+    "rear": {
+      "source": "大專校院/國立臺北護理健康大學/城區校區/buildings/ntunhs-wenjiao-1965/previews/rear.png",
+      "source_sha256": "d222879d6d0a5a17ca22426767c05b6f7ab06c14aa49b1d6d0d96c53b63e0cda",
+      "source_rgba_sha256": "8a0caaa79feea1256030c5d0ce0d9abd5c6caadd7e152d86956c461be2ffec70",
+      "source_bytes": 476032,
+      "source_size": [
+        900,
+        600
+      ],
+      "webp_repo_path": "大專校院/國立臺北護理健康大學/城區校區/buildings/ntunhs-wenjiao-1965/display/rear-640.webp",
+      "webp_sha256": "8795fd971660e18402bd7700a1c894b8dba3f2e881506fe53d99240acacec47d",
+      "webp_bytes": 18232,
+      "webp_dimensions": [
+        640,
+        427
+      ],
+      "existing_catalog_identical": false
+    },
+    "rear-detail": {
+      "source": "大專校院/國立臺北護理健康大學/城區校區/buildings/ntunhs-wenjiao-1965/previews/rear-detail.png",
+      "source_sha256": "589d1730417dda4a2a7e56600c6a83d7505ffad67d167dc5fd8b4ae4260954f2",
+      "source_rgba_sha256": "bf7d52b5cd53f50cb34153fce0e4a5c25cebedb03026ae7817f93336dc80fc25",
+      "source_bytes": 480554,
+      "source_size": [
+        900,
+        600
+      ],
+      "webp_repo_path": "大專校院/國立臺北護理健康大學/城區校區/buildings/ntunhs-wenjiao-1965/display/rear-detail-640.webp",
+      "webp_sha256": "e25638cac2b66ca125344dc4c908dee2786bc4e5099343f0e69fb7bfc6cf9b97",
+      "webp_bytes": 21042,
+      "webp_dimensions": [
+        640,
+        427
+      ],
+      "existing_catalog_identical": false
+    },
+    "south": {
+      "source": "大專校院/國立臺北護理健康大學/城區校區/buildings/ntunhs-wenjiao-1965/previews/south.png",
+      "source_sha256": "794990a96aed35fc2e2118423dcd99f673e97b4500b4c7fd76efd8ebd834d7bb",
+      "source_rgba_sha256": "fa36dab899ce8daa7cfb2094e46a7c5848e18e40bb71f6a06341f36e4c999d2e",
+      "source_bytes": 388129,
+      "source_size": [
+        900,
+        600
+      ],
+      "webp_repo_path": "大專校院/國立臺北護理健康大學/城區校區/buildings/ntunhs-wenjiao-1965/display/south-640.webp",
+      "webp_sha256": "91381f143e6d41600a0b22a200271f2d15662bddb1e34b4634a7f9773fa83e0b",
+      "webp_bytes": 10458,
+      "webp_dimensions": [
+        640,
+        427
+      ],
+      "existing_catalog_identical": false
+    },
+    "north": {
+      "source": "大專校院/國立臺北護理健康大學/城區校區/buildings/ntunhs-wenjiao-1965/previews/north.png",
+      "source_sha256": "ab43bbf38baa5820c0cee78f338aebb409e49b900994c93896149694a0ba0424",
+      "source_rgba_sha256": "d9ae28ecd9a45030f19c02bc2178b34ab81e2c6809a38389917df60c144304dc",
+      "source_bytes": 363187,
+      "source_size": [
+        900,
+        600
+      ],
+      "webp_repo_path": "大專校院/國立臺北護理健康大學/城區校區/buildings/ntunhs-wenjiao-1965/display/north-640.webp",
+      "webp_sha256": "b49b486cedcb5e2b211d0047261f41fda7bd3b8d3df2321deef450f1818149c6",
+      "webp_bytes": 2730,
+      "webp_dimensions": [
+        640,
+        427
+      ],
+      "existing_catalog_identical": false
+    },
+    "east": {
+      "source": "大專校院/國立臺北護理健康大學/城區校區/buildings/ntunhs-wenjiao-1965/previews/east.png",
+      "source_sha256": "808181360578b2f45e2bd165eed65c5f46091283e81e7205d8e9e3c32342777f",
+      "source_rgba_sha256": "015b717f9b1e7f28b19b11eabdbf8fb5ae668337d52832b6b161ef09a26a4b59",
+      "source_bytes": 373592,
+      "source_size": [
+        900,
+        600
+      ],
+      "webp_repo_path": "大專校院/國立臺北護理健康大學/城區校區/buildings/ntunhs-wenjiao-1965/display/east-640.webp",
+      "webp_sha256": "0d2f5c99973893143e12483ba13cdc8ee8eee248eff4678d62619326353e861b",
+      "webp_bytes": 4940,
+      "webp_dimensions": [
+        640,
+        427
+      ],
+      "existing_catalog_identical": false
+    },
+    "top": {
+      "source": "大專校院/國立臺北護理健康大學/城區校區/buildings/ntunhs-wenjiao-1965/previews/top.png",
+      "source_sha256": "edea0f8724a7f42c5bf5988d06ccc9325d163cea2e3898b10cb56e4f23056dea",
+      "source_rgba_sha256": "00033555e5226efe49868f5feec08ae3e7592663944b49237a6a6e7a1b66990c",
+      "source_bytes": 350779,
+      "source_size": [
+        900,
+        600
+      ],
+      "webp_repo_path": "大專校院/國立臺北護理健康大學/城區校區/buildings/ntunhs-wenjiao-1965/display/top-640.webp",
+      "webp_sha256": "dc76fd9eaf05b5f24c6281d84e7a2caa4af1fe0e6344eda105e7d2ebde94a316",
+      "webp_bytes": 1620,
+      "webp_dimensions": [
+        640,
+        427
+      ],
+      "existing_catalog_identical": false
+    }
+  }
+}
