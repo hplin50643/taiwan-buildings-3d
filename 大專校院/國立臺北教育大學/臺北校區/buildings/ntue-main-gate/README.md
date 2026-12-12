@@ -4,9 +4,11 @@
 
 | 新彩色正斜視 | 新彩色來源角度 | 新彩色立面 |
 | :---: | :---: | :---: |
-| ![正斜視](appearance/front.png) | ![來源角度](appearance/source-angle.png) | ![立面](appearance/elevation.png) |
+| [![正斜視](../../../../../docs/display/catalog/80c89180ce7815c98ab4bea3-640.webp)](appearance/front.png) | [![來源角度](display/source-angle-640.webp)](appearance/source-angle.png) | [![立面](display/elevation-640.webp)](appearance/elevation.png) |
 | 新彩色背向 | 新彩色上視 | 彩色下載 |
-| ![背向](appearance/rear.png) | ![上視](appearance/top.png) | [彩色3MF](appearance.3mf) · [Blender](appearance.blend) |
+| [![背向](display/rear-640.webp)](appearance/rear.png) | [![上視](display/top-640.webp)](appearance/top.png) | [彩色3MF](appearance.3mf) · [Blender](appearance.blend) |
+
+展示使用目前補色模型的 WebP 縮圖，點圖可開啟同一視角的原尺寸 PNG。[縮圖來源與校驗](display/preview-proof.json)。
 
 
 臺北校區，自行用Python／實體布林建模，沒有下載第三方3D模型。模型為照片支持的近似，非實測或施工圖。
@@ -44,6 +46,6 @@
 
 重跑：python validate_model.py；python check_contour_validity.py；python check_thin_features.py；python check_portal_geometry.py。
 
-原appearance-review保留為前版歷史。本版以appearance-review-v2、appearance-freeze.json及模型SHA256SUMS綁定；校級checksum未改，待授權發布整合。
+原 appearance-review 為前版歷史。補色原版校驗記錄維持不變；可用[原凍結清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/4e98a277c4fd3ec0794575ad445e8ed75fc1b18f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-main-gate/appearance-freeze.json)和[原 README](https://github.com/hplin50643/taiwan-buildings-3d/blob/4e98a277c4fd3ec0794575ad445e8ed75fc1b18f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-main-gate/README.md)核對當時內容。本次只更新展示文件及縮圖，以[現行校驗表](SHA256SUMS)核對，不更動模型、原圖或 QA。
 
 [逐點逐面驗證](appearance-review-v2/model-verification.json) · [面界審核](appearance-review-v2/boundary-continuity-audit.json) · [來源判讀](appearance-review-v2/source-register.json) · [乾淨重建](appearance-review-v2/clean-rebuild-equality.json)。
