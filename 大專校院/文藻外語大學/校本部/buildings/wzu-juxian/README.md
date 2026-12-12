@@ -2,12 +2,14 @@
 
 ## 模型預覽
 
+以下十張為現行局部材色模型的渲染圖。點圖可開啟原尺寸 PNG；原 PNG 保留供既有重建與校驗。 [現行檔案校驗碼](CONTINUOUS-BANDS-SHA256SUMS) · [縮圖核對](display/preview-proof.json)。
+
 | 總覽 | 背側 | 正面 |
 |---|---|---|
-|![總覽](preview.png)|![背側](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂面](top.png)|![窄段磚屏](entry-detail.png)|![右寬段](facade-detail.png)|
-|![屋部](roof-detail.png)|||
+|[![總覽](../../../../../docs/display/catalog/042d9ce0ecd3989ed248e3da-640.webp)](preview.png)|[![背側](display/rear-640.webp)](rear.png)|[![正面](display/front-640.webp)](front.png)|
+|[![背面](display/back-640.webp)](back.png)|[![西側](display/west-640.webp)](west.png)|[![東側](display/east-640.webp)](east.png)|
+|[![頂面](display/top-640.webp)](top.png)|[![窄段磚屏](display/entry-detail-640.webp)](entry-detail.png)|[![右寬段](display/facade-detail-640.webp)](facade-detail.png)|
+|[![屋部](display/roof-detail-640.webp)](roof-detail.png)|||
 
 ## 本次聚賢館樓帶垂直端返補色
 
@@ -54,3 +56,5 @@
 依原 requirements 安裝後 `build_model.py` → `colorize_model.py` → `export_appearance.py` → `validate_color.py`。Blender 執行 `render_color.py`、`verify_color_scene.py`。
 包含原位元組、逐三角座標、正體積閉合、3MF材質與完整隔離重建；scene重開、十圖與README/hash另驗。材域檢查另驗相鄰共面連續面同色，但程式不能取代來源人工判讀。
 原previews/render/validation保留為單色歷程，不當新材色QA；未刪原件。
+
+[原發布版 README 與當時的校驗紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/49cb250f7170d5b4705fa71c5cbefec2eda686d7/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-juxian/README.md)。
