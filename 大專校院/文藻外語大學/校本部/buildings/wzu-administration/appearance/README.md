@@ -2,8 +2,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>![正面](previews/front.png) | 左面<br>![左面](previews/left.png) | 右面<br>![右面](previews/right.png) |
-| 背面<br>![背面](previews/rear.png) | 頂面<br>![頂面](previews/top.png) |  |
+| 正面<br>[![正面](display/front-640.webp)](previews/front.png) | 左面<br>[![左面](display/left-640.webp)](previews/left.png) | 右面<br>[![右面](display/right-640.webp)](previews/right.png) |
+| 背面<br>[![背面](display/rear-640.webp)](previews/rear.png) | 頂面<br>[![頂面](display/top-640.webp)](previews/top.png) |  |
+
+五個角度與主頁共用同一組現行補色模型圖。點圖可開啟原尺寸 PNG。 [現行校驗碼](SHA256SUMS) · [縮圖核對](display/preview-proof.json)。
 
 ## 本次主屋頂左坡同材質補色
 
@@ -33,3 +35,5 @@
 
 ## 重建
 appearance上層放原model.stl，安裝source/requirements.txt，依序執行 `python source/build_appearance.py`、`python source/verify_exchange.py`，再以Blender背景模式執行 `source/render_appearance.py`、`source/verify_scene.py`。strict 3MF讀取零警告並實際材質修改存讀；Blend驗證真頂點／材質修改存讀及原檔reopen render。乾淨重建比較3MF、map、palette及五張PNG bytes，Blend比較語義不宣稱二進位一致。
+
+[原發布版 README 與當時的校驗紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/b5764ce88ce2cc24f9530908c9e2e6812d0c09b0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-administration/appearance/README.md)。

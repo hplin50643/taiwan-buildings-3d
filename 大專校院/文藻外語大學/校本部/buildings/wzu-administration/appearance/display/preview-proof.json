@@ -1,0 +1,109 @@
+{
+  "status": "PASS",
+  "source_commit": "b5764ce88ce2cc24f9530908c9e2e6812d0c09b0",
+  "scope": "Two README pages share five current appearance views; keep source renders and model",
+  "scene_sha256": "b408980596590cd8da45fd06cf161d34cb9c8741db7841f5d1aa524b46142c53",
+  "mesh_stl_sha256": "aeb72efac741a2f0c4e8a878fbef02f7b33d34f7f425c10ac0964d1a3219d81f",
+  "material_3mf_sha256": "6ce36a692388c98d481a97a5aa4cbb0d02d04eb9c05a82bb7ba4e298a098b3d8",
+  "signed_qa_sha256": "e4ca07630f25d5c9d1dda0068bd6d3830dbaba490a3f0f0b11c289ad67b919f7",
+  "settings": {
+    "resample": "LANCZOS",
+    "width": 640,
+    "quality": 92,
+    "alpha_check": "exact"
+  },
+  "catalog_cover": "docs/display/catalog/d91e38fe55175eecd719a995-640.webp",
+  "catalog_cover_reused": false,
+  "files": [
+    {
+      "original": "previews/front.png",
+      "original_sha256": "d5d122d13a54a4b7666ff5fa7298333f0e034472293d8d562953d347932b152e",
+      "original_bytes": 1687487,
+      "original_rgba_sha256": "0283982bf69990034f1982408e2efb3b0272fb19101057e20791938e11eef76c",
+      "thumbnail": "display/front-640.webp",
+      "thumbnail_sha256": "ec335c4afa8b8dd35eb4b94b51606c42209b4be2c75f0eb1b9c0fde7ee7c6e0d",
+      "thumbnail_bytes": 11646,
+      "original_dimensions": [
+        1200,
+        1200
+      ],
+      "thumbnail_dimensions": [
+        640,
+        640
+      ],
+      "alpha_exact": true
+    },
+    {
+      "original": "previews/left.png",
+      "original_sha256": "15eddb3a247eb3361a2b3dde569204be4b04c5007d212b1e7bd920144e3264ad",
+      "original_bytes": 1674143,
+      "original_rgba_sha256": "450cd005dac713010d31ae3cc42c5d6346c64164439184147fe174bce98c32bc",
+      "thumbnail": "display/left-640.webp",
+      "thumbnail_sha256": "218309912932b8816666f02362c8456e6d3c56ad71761906851e000a432c518f",
+      "thumbnail_bytes": 11482,
+      "original_dimensions": [
+        1200,
+        1200
+      ],
+      "thumbnail_dimensions": [
+        640,
+        640
+      ],
+      "alpha_exact": true
+    },
+    {
+      "original": "previews/right.png",
+      "original_sha256": "fefd49de51acee26c851a0290ad95bcbebb3526a12a0ba8ec0c33543e1148dfd",
+      "original_bytes": 1605016,
+      "original_rgba_sha256": "54840f4c5fe50d040cab6904d1123c40bf67e041f36bbea347029778dddf6de9",
+      "thumbnail": "display/right-640.webp",
+      "thumbnail_sha256": "61b3ac6b8ac6b8da2264e1612bcede29c1e4c279a0826913de1d2964c8e37960",
+      "thumbnail_bytes": 7064,
+      "original_dimensions": [
+        1200,
+        1200
+      ],
+      "thumbnail_dimensions": [
+        640,
+        640
+      ],
+      "alpha_exact": true
+    },
+    {
+      "original": "previews/rear.png",
+      "original_sha256": "e221fc9313194c1316fd891fb20a4f4f9de41cc933e49d8558ee6cf4a911ca60",
+      "original_bytes": 1656007,
+      "original_rgba_sha256": "ae5578dc5d85f4ef3968760b5cd2e71ff9a52440fdcd5a98acc5b0ce37f5a573",
+      "thumbnail": "display/rear-640.webp",
+      "thumbnail_sha256": "e2fa591384f82849e1c1f05c4346c8a3ec3099ba32ca5b8bd4a29e6e7c83fae3",
+      "thumbnail_bytes": 7984,
+      "original_dimensions": [
+        1200,
+        1200
+      ],
+      "thumbnail_dimensions": [
+        640,
+        640
+      ],
+      "alpha_exact": true
+    },
+    {
+      "original": "previews/top.png",
+      "original_sha256": "3aef7bcb11e7dd4d91746a7d689409ad3cba2f51d596a757f71ecd107696e09a",
+      "original_bytes": 1829891,
+      "original_rgba_sha256": "9ac617f0ce5674688e91a1ddc739f6d2a26a10592553321cf771aa8bbe1d0528",
+      "thumbnail": "display/top-640.webp",
+      "thumbnail_sha256": "0f25fd15d7d2123747ab70c0587593d87e1f9eda612d6431b8088eade28e4378",
+      "thumbnail_bytes": 7568,
+      "original_dimensions": [
+        1200,
+        1200
+      ],
+      "thumbnail_dimensions": [
+        640,
+        640
+      ],
+      "alpha_exact": true
+    }
+  ]
+}
