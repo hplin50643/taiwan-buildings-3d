@@ -1,0 +1,198 @@
+{
+  "status": "PASS",
+  "scope": "README display; retain original signed PNGs and current colored model",
+  "source_commit": "49cb250f7170d5b4705fa71c5cbefec2eda686d7",
+  "mesh_sha256": "de94238a41be14c7f0dcb3bf130d36e7af1cf2fb03cf7a7935f1ebb80f2e7c28",
+  "scene_sha256": "a5f138cfe4e1fb643acde493228566cfb3b65be8a49b4518e2282cafd2c6cacc",
+  "signed_qa_sha256": "56cef718a264e1a68bd6faeb0081aa2de272a2bade65aeab4c2a2aec271ea248",
+  "settings": {
+    "resample": "LANCZOS",
+    "width": 640,
+    "quality": 92,
+    "alpha_check": "exact"
+  },
+  "catalog_cover": "docs/display/catalog/90a500563ae236b38559eedc-640.webp",
+  "catalog_cover_reused": true,
+  "files": [
+    {
+      "original": "preview.png",
+      "original_sha256": "4467f1c4e12b4948763eed40971e8b37b5544fef64a3d640ec09e72058296745",
+      "original_bytes": 830545,
+      "original_dimensions": [
+        1200,
+        900
+      ],
+      "original_rgba_sha256": "8c9423fe3e1ddbe326f9043f37a02951847560d465e520364a485e8758713049",
+      "thumbnail": "../../../../../docs/display/catalog/90a500563ae236b38559eedc-640.webp",
+      "thumbnail_sha256": "568bef8d3a149deeac30a8e44eb55d8b53efc47e2b4f39905b05f6ef149923f6",
+      "thumbnail_bytes": 10204,
+      "thumbnail_dimensions": [
+        640,
+        480
+      ],
+      "alpha_exact": true
+    },
+    {
+      "original": "rear.png",
+      "original_sha256": "36e63328d1b72a4bb7cc9c3cce262f85630e1a010c34b66e57b040f6f6f5dc3a",
+      "original_bytes": 810828,
+      "original_dimensions": [
+        1200,
+        900
+      ],
+      "original_rgba_sha256": "ddf12d3e4ea41c69387dea9ec6adf68af828bd99ae5c28332d0515c80375c76f",
+      "thumbnail": "display/rear-640.webp",
+      "thumbnail_sha256": "5c4f496c4383514639121f8aa887fdcc9c9423537c451689bc17208ec865b0cd",
+      "thumbnail_bytes": 6174,
+      "thumbnail_dimensions": [
+        640,
+        480
+      ],
+      "alpha_exact": true
+    },
+    {
+      "original": "front.png",
+      "original_sha256": "50e1c7378580d78d25d2d19f918e4dfbcda330a573c5cada041e41690ba1139d",
+      "original_bytes": 968056,
+      "original_dimensions": [
+        1200,
+        900
+      ],
+      "original_rgba_sha256": "9a76b82ecec34eade2fd2a097abf5b03fc3c408428bf94bf1e4010eb9fae7b57",
+      "thumbnail": "display/front-640.webp",
+      "thumbnail_sha256": "b60bdc9c71088d1275301e8bbfdc614ee7381cab23ae147872d6b579884c9f62",
+      "thumbnail_bytes": 8820,
+      "thumbnail_dimensions": [
+        640,
+        480
+      ],
+      "alpha_exact": true
+    },
+    {
+      "original": "back.png",
+      "original_sha256": "8d5571b447c79acddd3774432b7e1ce3f2dc23910d2188f3ef8ef949c057f43d",
+      "original_bytes": 925377,
+      "original_dimensions": [
+        1200,
+        900
+      ],
+      "original_rgba_sha256": "ca89829b46581ae431cc1452fcc22eeace732599c9ac1316a11bf67d392e793c",
+      "thumbnail": "display/back-640.webp",
+      "thumbnail_sha256": "f77c139a1fb60c6da7aab498d5f6a255fafba82b1ef8a7c38efd3ce8fdd0611a",
+      "thumbnail_bytes": 3614,
+      "thumbnail_dimensions": [
+        640,
+        480
+      ],
+      "alpha_exact": true
+    },
+    {
+      "original": "west.png",
+      "original_sha256": "12416732fe4c09221fb77fa7ae3fe96c7c8f6054b45233e72f5e362bfa0483be",
+      "original_bytes": 745801,
+      "original_dimensions": [
+        1200,
+        900
+      ],
+      "original_rgba_sha256": "d01df9f7350e8234152fc7cd77073541eb14e5b71b455f41985e70614938465f",
+      "thumbnail": "display/west-640.webp",
+      "thumbnail_sha256": "80c88dcfff48824ef1712991628dc314230df72a8d84e2331db88e40ed3a77d8",
+      "thumbnail_bytes": 2600,
+      "thumbnail_dimensions": [
+        640,
+        480
+      ],
+      "alpha_exact": true
+    },
+    {
+      "original": "east.png",
+      "original_sha256": "db10e8a69229eee03171bac6c3938aa42d896cd058ed062e97970128e23b6d9c",
+      "original_bytes": 762182,
+      "original_dimensions": [
+        1200,
+        900
+      ],
+      "original_rgba_sha256": "f634c8aed9b8245736ed6cd69b4dca4c89cee7d4e30bb8469576439844169a76",
+      "thumbnail": "display/east-640.webp",
+      "thumbnail_sha256": "f80e06cc3f282ceecb686cc7efd4b31ac79c72b6020e6424483b0e348a835b96",
+      "thumbnail_bytes": 5750,
+      "thumbnail_dimensions": [
+        640,
+        480
+      ],
+      "alpha_exact": true
+    },
+    {
+      "original": "top.png",
+      "original_sha256": "8112457a37167ed4a654ba92fff129654a1774fe657083ec171748cbc81097b4",
+      "original_bytes": 1059718,
+      "original_dimensions": [
+        1200,
+        900
+      ],
+      "original_rgba_sha256": "ce74d0551abfec68800c41fa923548a4c3c81093d1d2c1e9745b6018c2303352",
+      "thumbnail": "display/top-640.webp",
+      "thumbnail_sha256": "81de1a11e87075688d042c861764ddcd37b48f07a07022b2754ec43d9039e2b1",
+      "thumbnail_bytes": 5008,
+      "thumbnail_dimensions": [
+        640,
+        480
+      ],
+      "alpha_exact": true
+    },
+    {
+      "original": "entry-detail.png",
+      "original_sha256": "b76aba7f33539da104c983fc46d017706f9f864e0c929f0a0477ba06f88dc9eb",
+      "original_bytes": 1514197,
+      "original_dimensions": [
+        1200,
+        900
+      ],
+      "original_rgba_sha256": "274387a504c119e6539b055b2a00cca3ad558ddf9df50b07dc9d7d387920d1e3",
+      "thumbnail": "display/entry-detail-640.webp",
+      "thumbnail_sha256": "9ccf952562f26faa82e529451554048ebea02fb1bd08d8a3cc235f4032d0e5ef",
+      "thumbnail_bytes": 19816,
+      "thumbnail_dimensions": [
+        640,
+        480
+      ],
+      "alpha_exact": true
+    },
+    {
+      "original": "facade-detail.png",
+      "original_sha256": "6f08db34e7e7ed63d60f006b056e060dc5ff5546002dad8fba27eb1257805d0e",
+      "original_bytes": 1354277,
+      "original_dimensions": [
+        1200,
+        900
+      ],
+      "original_rgba_sha256": "6715ecfd790137c38e257aded9472bbfb2401528c7d93a279963b87c8b57dca1",
+      "thumbnail": "display/facade-detail-640.webp",
+      "thumbnail_sha256": "455f570e742e19512522d8fa0a74b9d3d14d36bdaff4e52e210a0ebde9c5ea78",
+      "thumbnail_bytes": 18542,
+      "thumbnail_dimensions": [
+        640,
+        480
+      ],
+      "alpha_exact": true
+    },
+    {
+      "original": "roof-detail.png",
+      "original_sha256": "f6053f2c344f55e1897f111ebfa30a3a303ce8eddfbde766b8b7c70ffa530f68",
+      "original_bytes": 1166914,
+      "original_dimensions": [
+        1200,
+        900
+      ],
+      "original_rgba_sha256": "bfda3a54b3efec86620a5061ea258cecf5e43d75f027d638513e68a02940ffd4",
+      "thumbnail": "display/roof-detail-640.webp",
+      "thumbnail_sha256": "6e3de0dfad590922b6f10cb2b5fd85f99307614567aa5bac4642deba33a2dc51",
+      "thumbnail_bytes": 15806,
+      "thumbnail_dimensions": [
+        640,
+        480
+      ],
+      "alpha_exact": true
+    }
+  ]
+}
