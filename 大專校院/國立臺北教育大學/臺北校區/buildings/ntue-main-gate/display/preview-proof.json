@@ -1,0 +1,69 @@
+{
+  "scope": "Display-only from signed current color v2 render; no changes to geometry, materials, source images, review evidence or original PNGs.",
+  "base": "4e98a277c4fd3ec0794575ad445e8ed75fc1b18f",
+  "archive_freeze": {
+    "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/4e98a277c4fd3ec0794575ad445e8ed75fc1b18f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-main-gate/appearance-freeze.json",
+    "sha256": "87fdfcf5ee2dc459f7a9b8a4aa51599b3f59c3075fc14f186be73abc34190905"
+  },
+  "archive_readmes": {
+    "README.md": {
+      "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/4e98a277c4fd3ec0794575ad445e8ed75fc1b18f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-main-gate/README.md",
+      "sha256": "6a665c54b27ceaf5defdaa4ebc36ffd8d94a992086a8f77fa5352c8b2fa195c4"
+    },
+    "README.zh-TW.md": {
+      "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/4e98a277c4fd3ec0794575ad445e8ed75fc1b18f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-main-gate/README.zh-TW.md",
+      "sha256": "6a665c54b27ceaf5defdaa4ebc36ffd8d94a992086a8f77fa5352c8b2fa195c4"
+    }
+  },
+  "archive_sums": {
+    "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/4e98a277c4fd3ec0794575ad445e8ed75fc1b18f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-main-gate/SHA256SUMS",
+    "sha256": "7ab923b30f88574d8d37ff9871b1026c66f70bccc9c783d0d86fd19b7367f818"
+  },
+  "views": {
+    "front": {
+      "source": "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-main-gate/appearance/front.png",
+      "source_rgba_sha256": "9ab8b6f790ba1f1bee7f70dffb46983c13d043002a00fcfff46faa2e86150dbd",
+      "original_sha256": "8da0ae78e322da6e4a51705d56f97e52ed43e7946931592b56bd8baf3b517ea2",
+      "original_bytes": 870463,
+      "webp": "docs/display/catalog/80c89180ce7815c98ab4bea3-640.webp",
+      "webp_sha256": "f50b192e540404158d91947014760a2dbf1a0a9b3be2eca51ae66b177a2e9248",
+      "webp_bytes": 14090
+    },
+    "source-angle": {
+      "source": "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-main-gate/appearance/source-angle.png",
+      "source_rgba_sha256": "549cdce1b832c62a0ea4c418c5380e32b485c1643266a61ee95d12f90da7cc97",
+      "original_sha256": "9fd36f15407fa29f7583e3011615591d5580366472d8c2b48581f61b1b46931d",
+      "original_bytes": 876054,
+      "webp": "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-main-gate/display/source-angle-640.webp",
+      "webp_sha256": "32a87ba76c1ecc8c74f05f03d17a5847d1aba93fbed0f1ea362af79d5c355640",
+      "webp_bytes": 13484
+    },
+    "elevation": {
+      "source": "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-main-gate/appearance/elevation.png",
+      "source_rgba_sha256": "ef3740fd181ad37ac72291f62386732f9c647a856d6ecf0dbeba15cbd6613d39",
+      "original_sha256": "f5ce1933d59fc675da0db3f0aaca39b4f703e505fd0e777e219a87e359b75f8b",
+      "original_bytes": 794233,
+      "webp": "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-main-gate/display/elevation-640.webp",
+      "webp_sha256": "36785b58b4877ee83a22af8dd3175393a65e5517934a8e1b45ae9c05c0d1e86f",
+      "webp_bytes": 5948
+    },
+    "rear": {
+      "source": "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-main-gate/appearance/rear.png",
+      "source_rgba_sha256": "d69094ddafe387c8fd22a88f85a4f38a7bba2708e03115959698f062dd30de9d",
+      "original_sha256": "19f21965d3a16b3ddf209d0c8d4b0230e1de78f6b174983d35a00113f754b835",
+      "original_bytes": 866798,
+      "webp": "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-main-gate/display/rear-640.webp",
+      "webp_sha256": "b32545ff09a4964ed87f0b0191f8a7d0c10a5f58f9f5629a929e0e0a6fac3045",
+      "webp_bytes": 13432
+    },
+    "top": {
+      "source": "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-main-gate/appearance/top.png",
+      "source_rgba_sha256": "d3a0e63702f85a6323e38d063350cace9f172a1d1a58e57d4f919d19a3f3b743",
+      "original_sha256": "46bf7e5e5e50e2169e8141d254b7cb8be2dd7d8c55069490e0d1d17e7b1231c7",
+      "original_bytes": 766568,
+      "webp": "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-main-gate/display/top-640.webp",
+      "webp_sha256": "4a58595891bc859264e85f48d74d9fd291a9bf58c940eed02f43b719fc534424",
+      "webp_bytes": 3226
+    }
+  }
+}
