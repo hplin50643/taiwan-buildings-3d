@@ -4,8 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![同一交付mesh的前斜視：四向四高圓柱臂、頂鼓管束與完整環槽](../../../../../docs/display/catalog/3403535bebbc5ba497594053-640.webp)](previews/front.png)<br>前斜視 | [![反斜視](display/rear-640.webp)](previews/rear.png)<br>反斜視 | [![正立面](display/elevation-640.webp)](previews/elevation.png)<br>正立面 |
-| [![俯視](display/top-640.webp)](previews/top.png)<br>俯視 | [![另一側斜視](display/left_oblique-640.webp)](previews/left_oblique.png)<br>另一側斜視 |  |
+| [![同一交付mesh的前斜視：四向四高圓柱臂、頂鼓管束與完整環槽](../../../../../docs/display/catalog/3403535bebbc5ba497594053-640.webp)](previews/front.webp)<br>前斜視 | [![反斜視](display/rear-640.webp)](previews/rear.webp)<br>反斜視 | [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |
+| [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 | [![另一側斜視](display/left_oblique-640.webp)](previews/left_oblique.webp)<br>另一側斜視 |  |
 
 **國立臺灣海洋大學｜祥豐校區｜完整夢泉噴泉地標外觀近似。** 包含中央雕塑、七級圓階及完整環形圓池；不是夢泉商場建築，也不是整個夢泉廣場。
 
@@ -42,11 +42,11 @@ Blend及3MF保留**5種逐面材質**；STL不含顏色。交付是融合單閉�
 | `build_model.py`、`render_model.py` | 參數生成及五張實際mesh渲染 |
 | `mesh.json`、`palette.json` | 幾何與逐面材質對照 |
 | `qa_model.py`、`check_features.py`、`verify_*.py` | 原始拓樸、切層、局部實體／空氣、格式與場景往返 |
-| `rebuild.py` | 隔離生成核心4檔與5PNG，逐檔bytes核對 |
+| `rebuild.py` | 隔離重建核心四檔與五張無損 WebP，核對核心檔位元組及預覽像素 |
 | `QA.md`、`qa/`、`qa-*.json` | 數值結果、警告及綁hash來源終審 |
 | `SOURCES.md`、`sources.json`、`SHA256SUMS` | 來源、版本限制及完整校驗 |
 
-[前斜視](previews/front.png) · [反斜視](previews/rear.png) · [正立面](previews/elevation.png) · [俯視](previews/top.png) · [另一側斜視](previews/left_oblique.png)
+[前斜視](previews/front.webp) · [反斜視](previews/rear.webp) · [正立面](previews/elevation.webp) · [俯視](previews/top.webp) · [另一側斜視](previews/left_oblique.webp)
 
 
 五圖由同一交付網格渲染，不是來源照片、AI概念圖或實印成果。
@@ -56,15 +56,11 @@ Blend及3MF保留**5種逐面材質**；STL不含顏色。交付是融合單閉�
 依賴版本見`requirements.txt`，Blender須另行安裝。同環境、CPU與固定seed下可重建：
 
 ```bash
-python build_model.py
-python qa_model.py
-python check_features.py
-blender -b -t 8 --python-exit-code 1 --python render_model.py
-python verify_exchange.py
-blender -b -t 8 --python-exit-code 1 --python verify_scene.py
 blender -b -t 8 --python-exit-code 1 --python verify_render.py
 python rebuild.py --output ../independent-rebuild-new --blender blender --threads 8
 python verify_package.py
 ```
 
-`rebuild.py`要求不存在的新目錄；比較STL、3MF、mesh.json、palette.json及五個PNG的精確bytes。變更幾何／材質後須重建五圖與QA，不能沿用舊hash審查。模型授權見`LICENSE`，不移轉第三方素材權利。
+兩個驗證工具不改動現行模型包；`rebuild.py` 要求不存在的新目錄。PNG 中間檔只在暫存產生，與原尺寸無損 WebP 比對解碼像素。需要另做幾何檢測時，請在副本執行 `qa_model.py`、`check_features.py`、`verify_exchange.py` 與 `verify_scene.py`，而非覆寫本包 QA。變更幾何／材質後須重建五圖與QA，不能沿用舊hash審查。模型授權見`LICENSE`，不移轉第三方素材權利。
+
+[五張原尺寸 WebP 校驗](qa/preview-webp.json) · [原始 PNG 與該次發布紀錄](https://github.com/hplin50643/taiwan-buildings-3d/tree/69fb3d7e2a20128f25897d219e31d1eb9d36ded2/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E7%A5%A5%E8%B1%90%E6%A0%A1%E5%8D%80/buildings/ntou-dream-fountain-2018)。

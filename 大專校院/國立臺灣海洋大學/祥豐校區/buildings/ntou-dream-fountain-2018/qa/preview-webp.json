@@ -1,0 +1,79 @@
+{
+  "archive_commit": "69fb3d7e2a20128f25897d219e31d1eb9d36ded2",
+  "archive_package": "https://github.com/hplin50643/taiwan-buildings-3d/tree/69fb3d7e2a20128f25897d219e31d1eb9d36ded2/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E7%A5%A5%E8%B1%90%E6%A0%A1%E5%8D%80/buildings/ntou-dream-fountain-2018",
+  "views": {
+    "front": {
+      "archive_png": "previews/front.png",
+      "archive_png_sha256": "7dfabbe729788a1168f575b61ddea1cb051a08a3525455be5bd5b12b957b1b5a",
+      "archive_png_bytes": 1719420,
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "5f9abb281b9fc4b784290c830074ee830cd4f162f099d8569cad0dbdde17fdfb",
+      "webp_sha256": "ad3fbed4aebd0ef48519f881d82551b59249b0ef9ebcddd870a1bb671c5301d8",
+      "webp_bytes": 530230
+    },
+    "rear": {
+      "archive_png": "previews/rear.png",
+      "archive_png_sha256": "afeffca8c37e215e062be1448667f7a7204776fa05c2eb17bb0db540b667533d",
+      "archive_png_bytes": 1704591,
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "67919c690040a1e6a1b8253a8aaeb1fa24afd98ecda87548f5dd99ffcc36d319",
+      "webp_sha256": "c3db9cce60ebb3968801809e9483307998ad445744719e6d3821c48b5de6aea6",
+      "webp_bytes": 523286
+    },
+    "elevation": {
+      "archive_png": "previews/elevation.png",
+      "archive_png_sha256": "4387cd23e3d3daf09775ba92a9e639426ba8b414c00c6b3261c01c8ccd1da8df",
+      "archive_png_bytes": 1602742,
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "f7ae732c61d8ae3b75089e7e0df2e4016a40fb6330e816bd45abfa3bb79072c2",
+      "webp_sha256": "6a45240bc6dec8d862b7fb7933ec078a4ff7d607050381a70aea10113beb0781",
+      "webp_bytes": 381674
+    },
+    "top": {
+      "archive_png": "previews/top.png",
+      "archive_png_sha256": "3a93995df81caed06253a49060fffcfe3384f7c077e0a64dbb6e1e4bf97cbf77",
+      "archive_png_bytes": 1843151,
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "9ee6f80e537ae2c9ae0a0d77391eab2e100c10a000598ba33406281e641eddb0",
+      "webp_sha256": "8c6587b88eb1281eb00b48fb2348f821c0c0b2e1678c7d382ccc1f38125bb0ad",
+      "webp_bytes": 734932
+    },
+    "left_oblique": {
+      "archive_png": "previews/left_oblique.png",
+      "archive_png_sha256": "1f2dd768e774210f0a5699ce796de2672374e81009db2a51dec805e4c43c4b5a",
+      "archive_png_bytes": 1708176,
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "e704ce1d2b9b9f3fcc68634b2413369d746c3ea8585d87d38d64192d8564902a",
+      "webp_sha256": "a5ce8c5ea26ef3b3e0ffdeaa284d50c9e2b28e4bd20b85038cabef5a425535a9",
+      "webp_bytes": 515620
+    }
+  },
+  "current_native_reproduction": {
+    "checked_utc": "2026-12-12",
+    "unchanged_core": {
+      "model.stl": "d2697e7fe84e1a2cbcb9686e9439df9646f2fcf85cfdee17da5a93d6967dbe95",
+      "model.3mf": "ecf6e4f83d30f41107eac4cc8b01a3ca891794f9ffca9ce8aec2ebbbda484e07",
+      "mesh.json": "632af241c681d24272f73a712729f7c5b34fdaa6f3608e46f41590b9159d84d0",
+      "palette.json": "27bd78f9b1d8611d6fdef35acca3f013291f912983647f684478b5a2a9a8e671"
+    },
+    "five_independent_png_bytes_exact": true,
+    "original_saved_scene_front_png_exact": true,
+    "original_saved_scene_sha256": "66b0b1e196a8232f14e5f470e70cc731f57fe90470f3e1d74e573038b12da137",
+    "environment": "Python 3.12.16, original pinned core packages, Blender 4.3.2 CPU; WebP output Pillow 13.0.0/libwebp 1.6.0"
+  }
+}
