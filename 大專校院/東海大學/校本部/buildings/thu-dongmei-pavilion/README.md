@@ -2,9 +2,11 @@
 
 ## 模型預覽
 
+縮圖採 WebP；點圖可開啟原尺寸 PNG，原圖保留供既有驗證。
+
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![東美亭實際網格透視](previews/front.png) |  |  |
+| [![真實最終網格前斜視](../../../../../docs/display/catalog/6f4a091941e7804733707fa7-640.webp)](previews/front.png) |  |  |
 
 以東海大學官方牧場相簿與兩位獨立攝影者的2017–2019照片，建立東海湖旁的**完整東美亭外觀**，不是金門同名八角亭，也不是東海兩座鐘樓。校區沿用既有圖鑑「校本部」分類；活動頁亦稱二校東美亭。
 
@@ -38,3 +40,5 @@ python rebuild.py --output ../rebuilt-dongmei
 python verify_package.py
 ```
 重建比對STL、3MF、mesh/palette及五張PNG全部bytes；Blend容器本身不要求跨次byte一致，但幾何、材質與重新渲染已驗證。修改模型後須重作來源終審及hash報告，不能繼續使用原QA當成新版證據。詳見[SOURCES](SOURCES.md)與[QA](QA.md)。
+
+[STL](model.stl) · [3MF](model.3mf) · [Blender](scene.blend) · [現行檔案 SHA-256](SHA256SUMS) · [縮圖核對](display/preview-proof.json)。
