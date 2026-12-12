@@ -45,8 +45,8 @@
   "public_files": [
     {
       "path": "README.md",
-      "bytes": 6294,
-      "sha256": "e77b7206c2ac31de7b33fcb9e399169b18d488f26e144b41e2758771d07f6860"
+      "bytes": 7102,
+      "sha256": "8014cfbfb27c8edba224bdba9e212d8abf71402aaacb60043110f983e6cf220e"
     },
     {
       "path": "RIGHTS-AND-RESPONSIBILITY.md",
@@ -84,9 +84,59 @@
       "sha256": "aabb3d22e39f99333e1be6f26f676675f2612de82808433ba3a22c061fad08db"
     },
     {
+      "path": "display/full/admin-east.webp",
+      "bytes": 83838,
+      "sha256": "4075f42dda7ff3ff8478c2ba896ee08a3c8112fc5a5f225750547267feda65c3"
+    },
+    {
+      "path": "display/full/admin-west.webp",
+      "bytes": 82912,
+      "sha256": "6c46417a0c8a641cbd00ccd7e9a340822c2ad742a5d4585f9f563c963da26d1b"
+    },
+    {
+      "path": "display/full/canopy-detail.webp",
+      "bytes": 226518,
+      "sha256": "6009164c3375b311bc7142d5dc5a27ae29b845656d0b76ad1cb44dd9f379a86b"
+    },
+    {
+      "path": "display/full/front.webp",
+      "bytes": 89334,
+      "sha256": "8a898217dceff3522094fabde3c93fa0a7c9802ea4925727514f2d67a0788914"
+    },
+    {
+      "path": "display/full/ground-plan.webp",
+      "bytes": 513204,
+      "sha256": "2b6e84ac23e20fade99b934ceb392ff3c7dc89980dc975d17a8558bd5e342176"
+    },
+    {
+      "path": "display/full/oblique.webp",
+      "bytes": 329194,
+      "sha256": "188e8052352f787a5ab97a4d5f1f485bd4054047a36c6e049546763e23343f17"
+    },
+    {
+      "path": "display/full/top.webp",
+      "bytes": 630850,
+      "sha256": "7753df2e3835fba30dd1ef7261036c8bd858764d1816137f1c1a3811276d2f68"
+    },
+    {
+      "path": "display/full/visitor-east.webp",
+      "bytes": 72380,
+      "sha256": "a8d5d479766cca03842770d5c60ce6bf6d8a6f06122115555fee941300374316"
+    },
+    {
+      "path": "display/full/visitor-west.webp",
+      "bytes": 77736,
+      "sha256": "1317511d08ff152d0b94c3161ce5b7f4d5b67b16a590a7c216f64bc461f5d72b"
+    },
+    {
       "path": "display/ground-plan-640.webp",
       "bytes": 13740,
       "sha256": "20292bd5cbd42b0fdf6943f6bed5294acb893d930eb2790a6dcaeba0232c5a2e"
+    },
+    {
+      "path": "display/lossless-proof.json",
+      "bytes": 5410,
+      "sha256": "2f83a8c39d30516d7962b38ec949e748a87a703438a91972cc277ef89a77de65"
     },
     {
       "path": "display/oblique-640.webp",
@@ -147,51 +197,6 @@
       "path": "parameters.json",
       "bytes": 881,
       "sha256": "8b1753b9f523e72ccf3a37ef211a0ba36d5e703d5a81b15e15519ade02cefb8b"
-    },
-    {
-      "path": "previews/admin-east.png",
-      "bytes": 414216,
-      "sha256": "e1acf23512b91d3d07c353648fabcf905e88ff7049c93831e73d8a846513596d"
-    },
-    {
-      "path": "previews/admin-west.png",
-      "bytes": 413042,
-      "sha256": "480e5a993f1398f5a835eaa164c4189c05e4c0898b93c4d5872a731504c32dd7"
-    },
-    {
-      "path": "previews/canopy-detail.png",
-      "bytes": 630532,
-      "sha256": "8d52b5b4b6bd3a057b237ada2efe1e3b57140155672bd90272aeb5ec76dd4edc"
-    },
-    {
-      "path": "previews/front.png",
-      "bytes": 419235,
-      "sha256": "8bb6cd3a6f04c540c8d2c4feb9831863653e2b947798a331b428d03f2427f3a9"
-    },
-    {
-      "path": "previews/ground-plan.png",
-      "bytes": 1233998,
-      "sha256": "76d259269ce6b8e8c08d213f9e15b88281f1a186536ac6dd3b9f7bbfb8ea9098"
-    },
-    {
-      "path": "previews/oblique.png",
-      "bytes": 1197546,
-      "sha256": "2a65b9a0102fc357cbe3cb18ad29bd6560a97c1fb592346067694d477b0eaaf2"
-    },
-    {
-      "path": "previews/top.png",
-      "bytes": 1369793,
-      "sha256": "52ad419c92efe8f89bb44d1ed2a9cbb2ad947b4b97ba69cefd1d498bb6b9c423"
-    },
-    {
-      "path": "previews/visitor-east.png",
-      "bytes": 402573,
-      "sha256": "99d6a2ca1cdb9a03cc4209899c0dec57d764435c87cf03bce97852554599dbe6"
-    },
-    {
-      "path": "previews/visitor-west.png",
-      "bytes": 407511,
-      "sha256": "80e31a9927bc958c37bf9148000fef33eeed3c9404b3912efa9ef71a1f409cc0"
     },
     {
       "path": "qa-probes.json",
@@ -355,8 +360,13 @@
     },
     {
       "path": "verify_reproducibility.py",
-      "bytes": 3272,
-      "sha256": "950da7593e12802d84244c322c0f649259d2009d8fd416c16dc84d0158e7ca9e"
+      "bytes": 314,
+      "sha256": "2f1ad2f5802733fae1f41fbae0c308aef1f61693a07e5155861840f79f9c1209"
+    },
+    {
+      "path": "verify_xiangshan_full.py",
+      "bytes": 6801,
+      "sha256": "229a1e8b1dd94a79feb4437520bfaecd77e674c03e354912e716f58ff085cb05"
     },
     {
       "path": "xiangshan-whole-2010.3mf",

@@ -2,17 +2,17 @@
 
 ## 模型預覽
 
-以下九張均由本包實際模型渲染；表格以 WebP 載入，點選可看供重建校驗的原尺寸 PNG。 [檔案校驗碼](SHA256SUMS)。
+以下九張均由本包實際模型渲染；表格以 WebP 縮圖載入，點選可看原尺寸無損 WebP。 [檔案校驗碼](SHA256SUMS)。
 
 以下九張皆來自本包的實際模型幾何與材質，**不是建築原照**。四張單翼立面暫時隱藏另一翼與地面，以實際合併網格的三角面檢視；地面關係圖是模型高度 2.5 mm 的水平剖切，不是室內平面設計。
 
 | 湖側完整北立面 | 雙翼斜視 | 完整屋頂俯視 |
 |---|---|---|
-| [![湖側完整模型](../../docs/display/catalog/2b5d9f3b64f7999b518de163-640.webp)](previews/front.png) | [![雙翼斜視模型](display/oblique-640.webp)](previews/oblique.png) | [![屋頂俯視模型](display/top-640.webp)](previews/top.png) |
+| [![湖側完整模型](../../docs/display/catalog/2b5d9f3b64f7999b518de163-640.webp)](display/full/front.webp) | [![雙翼斜視模型](display/oblique-640.webp)](display/full/oblique.webp) | [![屋頂俯視模型](display/top-640.webp)](display/full/top.webp) |
 | 行政翼西立面對照 | 行政翼東立面對照 | 遊客翼東立面對照 |
-| [![行政翼西側模型](display/admin-west-640.webp)](previews/admin-west.png) | [![行政翼東側模型](display/admin-east-640.webp)](previews/admin-east.png) | [![遊客翼東側模型](display/visitor-east-640.webp)](previews/visitor-east.png) |
+| [![行政翼西側模型](display/admin-west-640.webp)](display/full/admin-west.webp) | [![行政翼東側模型](display/admin-east-640.webp)](display/full/admin-east.webp) | [![遊客翼東側模型](display/visitor-east-640.webp)](display/full/visitor-east.webp) |
 | 遊客翼西立面對照 | 雙層次開放雨棚 | 地面與開口關係剖切 |
-| [![遊客翼西側模型](display/visitor-west-640.webp)](previews/visitor-west.png) | [![兩道開放雨棚模型](display/canopy-detail-640.webp)](previews/canopy-detail.png) | [![模型水平剖切](display/ground-plan-640.webp)](previews/ground-plan.png) |
+| [![遊客翼西側模型](display/visitor-west-640.webp)](display/full/visitor-west.webp) | [![兩道開放雨棚模型](display/canopy-detail-640.webp)](display/full/canopy-detail.webp) | [![模型水平剖切](display/ground-plan-640.webp)](display/full/ground-plan.webp) |
 
 **2010 完成設計的微縮外觀詮釋，不是現況測繪。** 以建築師完整 1F／2F／RF 圖、五個立面及完成建築照片交叉核對；個別照片拍攝日期未確認，不能稱為已測量的 2026 現況。設計：**Norihiko Dan and Associates**；專案頁攝影署名：**Anew Chen**（頁面層級）。
 
@@ -51,6 +51,8 @@ python verify_reproducibility.py --out . --blender blender --export-python pytho
 ```
 
 只讀本包程式與數值，不需要網路、來源照片、圖說、外部材質或 Blender 外掛。固定種子與 CPU 執行緒可在已驗證環境重現九張 PNG；不同 Blender／Cycles 或硬體版本不保證逐位元相同。
+
+原尺寸 WebP 的 [像素及檔案校驗紀錄](display/lossless-proof.json) 保存來源與新檔各自的 SHA-256；[原 PNG 固定版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/1c6c13e10ba5b9f4ebd59943ed4851e4be1205b3/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/xiangshan-whole-2010/previews)及[原驗證程式](https://github.com/hplin50643/taiwan-buildings-3d/blob/1c6c13e10ba5b9f4ebd59943ed4851e4be1205b3/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/xiangshan-whole-2010/verify_reproducibility.py)可追溯。原生場景的 PNG 攝影輸出路徑不變，只在重建暫存目錄產生 PNG。要核對現行交付，也可執行 [完整驗證程式](verify_xiangshan_full.py)，它會在暫存目錄重新渲染九個角度，並重開原生場景核對。
 
 ## 驗證與列印注意
 
