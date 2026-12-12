@@ -1,15 +1,17 @@
 # 國立臺灣大學｜明達館：原幾何補彩色
 
-## 彩色模型預覽
+## 模型預覽
 
 **同一項目材色更新（count_delta = 0）。前低基座與兩長側低層暖黃褐、原凸格柵灰；上層混合材色後退牆整面中性。不是全館精準材質重建，未證背面及水平屋面中性。**
 
+以下為現行模型的十張 WebP 縮圖。點圖可開啟同次模型渲染的原尺寸 PNG；既有 QA 所用的原檔不移除。[檔案校驗碼](SHA256SUMS) · [縮圖核對](display/preview-proof.json)。
+
 | 正面斜視 | 背面斜視 | 正面 |
 |---|---|---|
-| ![預覽](preview.png) | ![背斜](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂面](top.png) | ![入口拱圈](entry-detail.png) | ![側格柵](corridor-detail.png) |
-| ![屋面](roof-detail.png) |  |  |
+| [![預覽](display/preview-640.webp)](preview.png) | [![背斜](display/rear-640.webp)](rear.png) | [![正面](display/front-640.webp)](front.png) |
+| [![背面](display/back-640.webp)](back.png) | [![西側](display/west-640.webp)](west.png) | [![東側](display/east-640.webp)](east.png) |
+| [![頂面](display/top-640.webp)](top.png) | [![入口拱圈](display/entry-detail-640.webp)](entry-detail.png) | [![側格柵](display/corridor-detail-640.webp)](corridor-detail.png) |
+| [![屋面](display/roof-detail-640.webp)](roof-detail.png) |  |  |
 
 ## 材質範圍與限制
 
@@ -50,20 +52,20 @@ blender -b --python-exit-code 1 --python verify_color_scene.py
 
 下列原文保留，其舊場景／驗證入口以本次新說明優先。
 
-# 國立臺灣大學 明達館（電機四館）
+### 國立臺灣大學 明達館（電機四館）
 
 ## 模型預覽
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>![實際STL正面](previews/front.png) | 背面<br>![實際STL背面](previews/rear.png) |  |
+| 正面<br>[實際STL正面歷史圖](previews/front.png) | 背面<br>[實際STL背面歷史圖](previews/rear.png) |  |
 
 [返回校區圖鑑](../../README.md) · [返回臺大總圖鑑](../../../README.md)
 
 ## 實際 STL 正面與背面
 
 
-[下載 STL](model.stl) · [Blender 場景](scene.blend) · [參數化來源](build_model.py) · [驗證結果](validation.json)
+[下載 STL](model.stl) · [下載 OBJ](model.obj) · [材色 3MF](appearance.3mf) · [Blender 場景](scene.blend) · [參數化來源](build_model.py) · [驗證結果](validation.json)
 
 [新增34件列印幾何補查與細節警示](../../../qa/printability-20261013/README.md)
 
@@ -103,3 +105,5 @@ blender -b --python-exit-code 1 --python verify_color_scene.py
 - [臺大官方建物索引，檢索標題2026-08-17](https://cpo.ntu.edu.tw/map/C_01_list.pdf)
 
 照片版權屬原權利人；沒有轉授原建築設計或照片權利。不同拍攝日期不等於已核實目前全部外觀。
+
+[本次顯示調整前的 README 及原校驗紀錄](https://github.com/hplin50643/taiwan-buildings-3d/tree/a28c83ae1bf1935a8e3846acf9dccaeaf51afb4f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-mingda-hall)。
