@@ -1,0 +1,193 @@
+{
+  "schema": "wzu-native-full-preview-lossless-v1",
+  "source_commit": "d48997f6ca5e50bd2c07b11ee24576cf0f2e3234",
+  "historical_freeze_commit": "18b1d2f072f02770d3008be2b45f95abf78253be",
+  "render_exact_pixels_not_png_bytes": true,
+  "source_archive": "https://github.com/hplin50643/taiwan-buildings-3d/tree/d48997f6ca5e50bd2c07b11ee24576cf0f2e3234/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-zhishan",
+  "frozen_archive": "https://github.com/hplin50643/taiwan-buildings-3d/tree/18b1d2f072f02770d3008be2b45f95abf78253be/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-zhishan",
+  "models_sha256": {
+    "model.stl": "d7419f9bfbc65e746413bd49cb8fdd9f807c06ce6cff21bc265ddbe61f3f84f4",
+    "appearance.3mf": "efcc84d077285eb920897a70f4df458c4d1e3420f02673e5f17fa274163a65b0",
+    "scene.blend": "5451ffdc22c8013bc816dec1f8ff0e6aac6f23fa02b60a358045abb15a0c7e69",
+    "color-mesh.npz": "f9839085ee801b8b38cb10815d2c81108eb6f7c9f1db39f83679a65cc93deee8",
+    "palette.json": "8020e288fcef8dfb9ed22792ce2d1b1d3f96def0a5dc6455a7798e59cffd2a57"
+  },
+  "preserved_records_sha256": {
+    "NO-TEXT-QA.json": "fd9d3a9ef3d68ea75c1eac4f4d8a4891c2dab2a6c87a98d32abba73de450870f",
+    "DELIVERY-QA.json": "f9cf1902ac57efd06620fc530035467c817db1762be279f10e283e5c5d3e8665",
+    "SCENE-QA.json": "5a540fa511ea875db971b637836a13f531b0734a1e4fb579de774e65bb17f2cc",
+    "FREEZE-MANIFEST.json": "ea65675de2ef4e21388043a9a4dd45659bb75e8c2fdd4737cab0a052e74a9ce3",
+    "INDEPENDENT-COLOR-VISUAL-QA.json": "22d2e4d2130600f0e8df1b5188c330340b5da7b119e2e745cb68e602648a6e94",
+    "display/preview-proof.json": "eff8b3a12957495d4a23974e3446af6a16977b03142e702e0a3a869fb8b768f4"
+  },
+  "link_audit_sha256": "f96faea1cf6ae1987a356d549d735fa7eaa27e95ec8ed16327ecba17fba0cbd8",
+  "native": {
+    "scope": "fresh renderer from signed public color NPZ and palette, plus native scene checks and signed saved scene reopening",
+    "views": [
+      "preview",
+      "rear",
+      "front",
+      "back",
+      "west",
+      "east",
+      "top",
+      "entry-detail",
+      "facade-detail",
+      "roof-detail"
+    ],
+    "report_sha256": "fa032e97d52487d5f9781ed84dbecf1d02011bebfbb9b0a1b875f51cc75b09f2",
+    "scene_qa_sha256": "5a540fa511ea875db971b637836a13f531b0734a1e4fb579de774e65bb17f2cc"
+  },
+  "files": [
+    {
+      "view": "preview",
+      "source_png": "preview.png",
+      "source_png_sha256": "2d917eb075e524acce8bf67d1e50b5f55ec11fb5d7bb599dfa3338b629939344",
+      "source_png_bytes": 741932,
+      "fresh_png_sha256": "448bb0b7a4115bb60dcfd805909487b08899e30fffaaea4ac073f9cfd526b6ed",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "c368ea6100348efb76d092bf480cf6146f48554af3b06d5949e35a0dea4298bb",
+      "webp": "display/full/preview.webp",
+      "webp_sha256": "d6e887caf5ea4cfa372b81cb2686d7ba9598918669fcf7614e0317a48d75006d",
+      "webp_bytes": 181830
+    },
+    {
+      "view": "rear",
+      "source_png": "rear.png",
+      "source_png_sha256": "c4ccdd38c49ed549c1f36930a63953d55d89f01da976fb4708fc6efb72dd24c7",
+      "source_png_bytes": 713249,
+      "fresh_png_sha256": "bc1ef495cc5a519c71c9d01e8ffeb8dbbef0429ed83afea062123cb9d168276c",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "e0461ab5d96adeb3aad1e590ce3192b0503c6d060f6d1e03c01cf5a04f3757a9",
+      "webp": "display/full/rear.webp",
+      "webp_sha256": "8a8cc2bb82824fe224b35f7c6a22dc2ff89da48a1f4fa1b4c9861c43f6711c5a",
+      "webp_bytes": 148704
+    },
+    {
+      "view": "front",
+      "source_png": "front.png",
+      "source_png_sha256": "b338fef480a3ab0044619ceb951507cb8ead6f5278bab4efffc092843380913b",
+      "source_png_bytes": 767947,
+      "fresh_png_sha256": "c44a79ec368af84a5c69bb279d853ef8114abfc1abde106aaffc86e95b751bc6",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "cc348bee68edd805cb10a5699168b06af5f8819ab5a28305cae5754609b5cf6e",
+      "webp": "display/full/front.webp",
+      "webp_sha256": "87217baf6b769cecf893d26cab7a657c890ce24084f9636526a61a8b91951c5b",
+      "webp_bytes": 199218
+    },
+    {
+      "view": "back",
+      "source_png": "back.png",
+      "source_png_sha256": "62da9d6ad9a6f8367e69828e20a7ef98c5cbe866807e55520cd9038afe1ef910",
+      "source_png_bytes": 717109,
+      "fresh_png_sha256": "15fdbeee82fd7275d4aa55918fdd959ccac8f732fe67a0dc6f877ffae9be7b4e",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "770d1a75172e157ea10ddb2bb4bd9ba2fd85afb5290d344f181a6728201db301",
+      "webp": "display/full/back.webp",
+      "webp_sha256": "6f28fb43b151d2789b46bc237b5bd54666551097d508039017bd26eb6fb18c43",
+      "webp_bytes": 131688
+    },
+    {
+      "view": "west",
+      "source_png": "west.png",
+      "source_png_sha256": "360cbd82981b1f59211735b312e96be6a6a26a80146cbf2e2c5b1e743bc0f435",
+      "source_png_bytes": 728698,
+      "fresh_png_sha256": "47b1c386d24b190269239a9a34b8be800900a1d49ec6fd48cf453ac81f8f51d4",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "a0bce31240f16b3e7acb65e0113a72723c81b954f968a3e9a91a30606d2cdde9",
+      "webp": "display/full/west.webp",
+      "webp_sha256": "69f773ef8928280455604c43ba416aa7c78947e9c0a1776a62a3a0bf985355d2",
+      "webp_bytes": 163616
+    },
+    {
+      "view": "east",
+      "source_png": "east.png",
+      "source_png_sha256": "57225eaa45133557a863d76a28621729004091f0b5cd25f3f83a3b415e6ae909",
+      "source_png_bytes": 720726,
+      "fresh_png_sha256": "33434e7bea64964e6fe35b9c897e39e0aee1262fc596c87a3b8e253bb298c47b",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "36c99a786d57ea086a9bb3ade7ac7a1ac9c306303702a2bc29971e89e9b99481",
+      "webp": "display/full/east.webp",
+      "webp_sha256": "1116047a400bda11b363119a9522a3b128049d8ce1e55f498835c0a162509ced",
+      "webp_bytes": 155284
+    },
+    {
+      "view": "top",
+      "source_png": "top.png",
+      "source_png_sha256": "48a435f0ab7185d346d495f870e16848ebe7af9bb1188769fdb752c331bad504",
+      "source_png_bytes": 916219,
+      "fresh_png_sha256": "191f93b524dfd79cf8ba665579423fd4d3e6d18984fb72030643bd975400d71f",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "508ffb2ffb98b1058310176edee35f5e5626d93660663c74b76142346803b045",
+      "webp": "display/full/top.webp",
+      "webp_sha256": "7e3b0dbbed4baca12de16fafd0ee69a83a83a8e2ea58e1293bd153856dc41704",
+      "webp_bytes": 260802
+    },
+    {
+      "view": "entry-detail",
+      "source_png": "entry-detail.png",
+      "source_png_sha256": "0b2c2d3c1c2ce2fc61d2b21e72fd4844ad7dc379249a1f9eae3f829fe885b67d",
+      "source_png_bytes": 1188933,
+      "fresh_png_sha256": "6c147b1e23d5c1b44672f0697167c47365980dfc6bd35dd017f7642ef5b2284f",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "2ccdafb402240a143929a31b6b4b75b684337b9541ca40290d7e613387e1f6f0",
+      "webp": "display/full/entry-detail.webp",
+      "webp_sha256": "b66fd2113e448b2dd996d82e0309625ee2dd2573fb5c1dd783345f465f6ba6ff",
+      "webp_bytes": 565900
+    },
+    {
+      "view": "facade-detail",
+      "source_png": "facade-detail.png",
+      "source_png_sha256": "c38c4d39250ae1ae447844e15162c62b02ade023fcc94776fedb208f500dbae2",
+      "source_png_bytes": 1127352,
+      "fresh_png_sha256": "53ada45c1dcac3f4d58e354bad18eab1f19cce10005004d2c9baf1aa687dc88f",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "e31e5d82d57443f27fe91a24c1c35b121a9eab7e2684abcf029e471b8e6279ca",
+      "webp": "display/full/facade-detail.webp",
+      "webp_sha256": "a0e3806db984b7034109003cdfaae786ebcf0535765eda47404ebc3a14eafe7b",
+      "webp_bytes": 488618
+    },
+    {
+      "view": "roof-detail",
+      "source_png": "roof-detail.png",
+      "source_png_sha256": "120898bf13b50ca90c24f7bfb49c9c09c10f1fcf5f38d4a09c9bf61fd4384634",
+      "source_png_bytes": 1060680,
+      "fresh_png_sha256": "c3e9ed21ad88becd80b49e520626c60503e60ce3b757748dc360098c3c16a06a",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "e21b6ed33995e300d75ac9669e87783fc8c4cab992e8913ec53aa3239f5ec786",
+      "webp": "display/full/roof-detail.webp",
+      "webp_sha256": "9f9fa4a523f5f93dabaea62610df11357e0b46546b1201f954cef531ddaf7190",
+      "webp_bytes": 436152
+    }
+  ]
+}
