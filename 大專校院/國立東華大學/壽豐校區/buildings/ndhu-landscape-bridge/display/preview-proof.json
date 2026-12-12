@@ -1,0 +1,92 @@
+{
+  "scope": "Display-only WebP from signed current model-render PNGs; no model, original PNG, renderer, or QA changes.",
+  "source_commit": "c9181ed6e2637cd736d63b7c32cb5f254c6cf4a3",
+  "encoder": "Pillow 13.0.0 / 640px max / Lanczos q92 m6 / retained exact resized alpha; lossy display RGB",
+  "views": {
+    "front": {
+      "source": "previews/front.png",
+      "source_bytes": 1833394,
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "d9430fd4545d78f80a5aec1b808baf542080adaf082a2b6f85fa2188915474c8",
+      "source_rgba_sha256": "e2b2baa4b69b2643da501c8951fc34bb579dd38533cc491b5844533b1eed8c91",
+      "webp": "display/front-640.webp",
+      "webp_bytes": 32766,
+      "webp_sha256": "9aec72d0ecee3e49f3f9141e6bc6f04a55df5a0dcdb05b94a0a4ea8308cbcfa5",
+      "webp_size": [
+        640,
+        640
+      ]
+    },
+    "rear": {
+      "source": "previews/rear.png",
+      "source_bytes": 1834207,
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "27247a304e6a32f1028dc5df4ef9ed005c6647d42e2c81b30dfc6358f9c433f1",
+      "source_rgba_sha256": "4a5f7faf281aadabe53da20fdaaea4f6ca52905467de6b046e5b30f00cf916c7",
+      "webp": "display/rear-640.webp",
+      "webp_bytes": 33022,
+      "webp_sha256": "40f283539ea99813587a6d92793b2cafb1072fb9f613d962663124f78396820c",
+      "webp_size": [
+        640,
+        640
+      ]
+    },
+    "elevation": {
+      "source": "previews/elevation.png",
+      "source_bytes": 1514435,
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "26fdd4d9d94411ff13b7a72362bb7663f5ff45473d1cc0076be6e5ee443f339a",
+      "source_rgba_sha256": "5afebd2dacc59fd6c1cea40d20023d667c0de0e2d9e2e6f4f96ae86a09f8b992",
+      "webp": "display/elevation-640.webp",
+      "webp_bytes": 11978,
+      "webp_sha256": "9a54979aadb96cc2d8824e046edc67a6b32527ef5b2a25cb38213134912fd735",
+      "webp_size": [
+        640,
+        640
+      ]
+    },
+    "left_oblique": {
+      "source": "previews/left_oblique.png",
+      "source_bytes": 1791654,
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "9e469655edf4cf360df187384a2c8645230178ec472a17636b939efe9720c1f0",
+      "source_rgba_sha256": "1ad0e291dec51aea51b9ca13edb142453ecf6246d2e58df9edbac38edaea8696",
+      "webp": "display/left_oblique-640.webp",
+      "webp_bytes": 29302,
+      "webp_sha256": "3cc772ed11117c3557891b9bc1fddd80de60248e43b0d993fb3b4003905fd0a7",
+      "webp_size": [
+        640,
+        640
+      ]
+    },
+    "top": {
+      "source": "previews/top.png",
+      "source_bytes": 1737940,
+      "source_size": [
+        1200,
+        1200
+      ],
+      "source_sha256": "8d36085631f2489a84ce6912818d04039359f6b9cb3e1ee28201555c2a9e4681",
+      "source_rgba_sha256": "da6ef2d3f3faaff928aa0240eb8589fc2a86aa290d661b293d12d1f11fd1ab93",
+      "webp": "display/top-640.webp",
+      "webp_bytes": 13064,
+      "webp_sha256": "92ae0e2714e297bc459d92f32b45a123a0f8b9101b9243e97ffcc49ebd601c43",
+      "webp_size": [
+        640,
+        640
+      ]
+    }
+  }
+}

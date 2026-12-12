@@ -1,0 +1,114 @@
+{
+  "scope": "Display-only WebP from signed current model-render PNGs; no model, original PNG, renderer, or QA changes.",
+  "source_commit": "c9181ed6e2637cd736d63b7c32cb5f254c6cf4a3",
+  "encoder": "Pillow 13.0.0 / 640px max / Lanczos q92 m6 / retained exact resized alpha; lossy display RGB",
+  "views": {
+    "front": {
+      "source": "previews/front.png",
+      "source_bytes": 799680,
+      "source_size": [
+        900,
+        700
+      ],
+      "source_sha256": "7266961d1becff53c0c8b78b44ae04358b2da336f282a82ed61445bd6ac4f0c3",
+      "source_rgba_sha256": "96b09a035c238b9a693cdf4e50c99724f786ce1d8435a303f122b1238fb4b7e9",
+      "webp": "display/front-640.webp",
+      "webp_bytes": 35956,
+      "webp_sha256": "964387def74c06dd777c9057409a0da023e4651523e1e570bcfda63c626ef1a6",
+      "webp_size": [
+        640,
+        498
+      ]
+    },
+    "rear": {
+      "source": "previews/rear.png",
+      "source_bytes": 761217,
+      "source_size": [
+        900,
+        700
+      ],
+      "source_sha256": "884309763003485d0fd93332efbdfafa8cac218aa3ef71960164e40464c05a10",
+      "source_rgba_sha256": "5b9b28d1a2bf8089a80b1c49926fb6e53ec13aa695a91343275e7ffb0179235f",
+      "webp": "display/rear-640.webp",
+      "webp_bytes": 28902,
+      "webp_sha256": "d804192213c49e0e40762e58e0ed1e869371924571f770539efa482768d64661",
+      "webp_size": [
+        640,
+        498
+      ]
+    },
+    "top": {
+      "source": "previews/top.png",
+      "source_bytes": 651969,
+      "source_size": [
+        900,
+        700
+      ],
+      "source_sha256": "8d24c834de32c54d3658eef21c5715864d226b9f1353188dfd09ff007bc3a05a",
+      "source_rgba_sha256": "a232508ce80c7c433d80cc927688bf22b78afd22abfb85c3fd3103fd8421e17c",
+      "webp": "display/top-640.webp",
+      "webp_bytes": 8636,
+      "webp_sha256": "f53e51e965933c686f765f7a43117b266e0024ecaffc2e873be9f8355c3dc573",
+      "webp_size": [
+        640,
+        498
+      ]
+    },
+    "front-elevation": {
+      "source": "previews/front-elevation.png",
+      "source_bytes": 623956,
+      "source_size": [
+        900,
+        700
+      ],
+      "source_sha256": "881b656b66018b0cea29afdeccc6b8744457a66dadcceeb3f95e4a6cc02a0ef2",
+      "source_rgba_sha256": "c68e0d08290d1a86ecc4af6323517191f511354cce6bfed4b4005ed6a9cacbfa",
+      "webp": "display/front-elevation-640.webp",
+      "webp_bytes": 9052,
+      "webp_sha256": "8b19455eabcdd1b07d3328cab225f8183bfd8b4364629a51b07d917b0bb0cf59",
+      "webp_size": [
+        640,
+        498
+      ]
+    },
+    "courtyard": {
+      "source": "previews/courtyard.png",
+      "source_bytes": 866329,
+      "source_size": [
+        900,
+        700
+      ],
+      "source_sha256": "ee5e7641313645a5ec54e61f49730911a363b41254cf94f3e1083cf381cc2a74",
+      "source_rgba_sha256": "f509f8e324e8c3a3d240bee2c4f0f24c3d0e57bdb01d87b5abcf307da5a00158",
+      "webp": "display/courtyard-640.webp",
+      "webp_bytes": 35072,
+      "webp_sha256": "91318f5a0f6bf58bc7c5dc0051611259957ef4d2bb9ec84f2b65cb53fec0a404",
+      "webp_size": [
+        640,
+        498
+      ]
+    },
+    "west-roof-detail": {
+      "source": "previews/west-roof-detail.png",
+      "source_bytes": 822379,
+      "source_size": [
+        900,
+        700
+      ],
+      "source_sha256": "66038379f215b68cd925506cc1cec8eaabfae439a6759c28cc8f3dd7ed343d7d",
+      "source_rgba_sha256": "04e57f0d238311a83201cc06e8c7a14f5336de8add1ddeb82c6cbcfaf6cbe876",
+      "webp": "display/west-roof-detail-640.webp",
+      "webp_bytes": 27234,
+      "webp_sha256": "20457eac0b4325a661cd0202087990663ab5c5ec63dd14ee4b13b71857e83231",
+      "webp_size": [
+        640,
+        498
+      ]
+    }
+  },
+  "original_captioned_collage": {
+    "path": "previews/front-rear.png",
+    "sha256": "7d04d9db3a8b6eedbb51906945202c8afef7ef357329b0556eab49818a8e6ead",
+    "disposition": "No inline captioned composite; exact archived output retained for existing QA. Each view points at its unchanged signed uncropped clean render."
+  }
+}
