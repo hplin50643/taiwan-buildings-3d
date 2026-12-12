@@ -1,0 +1,91 @@
+{
+  "scope": "Display-only WebP from current seven-material rear-roof continuation. Exact original signed images, geometry, materials, scene, original reference rights and archived QA retained.",
+  "source_commit": "21a9f79a40990313c907367d157afc47463b9342",
+  "encoder": "Pillow 13.0.0, Lanczos 640 × 640, WebP q92 m6",
+  "model_sha256": {
+    "model.stl": "5ad3e706ccff2624837ef436f6670cde090fa49231c5ba8a3e409a3a03ae5ee0",
+    "appearance/nqu-appearance.3mf": "691f8644b5694e0a0fae7e44f6d8aa78c3858bcc9d01c317037ac874727d88f8",
+    "appearance/scene.blend": "2a59d7e458f51f9090ddd02d7c958bdb0bb5b90484ba2cc17950fe3910e9af97",
+    "appearance/face-materials.json": "ffb955ea3c88b238e810f0d51771c4f403068933da778122a8783acbae975875",
+    "appearance/qa-continuous-walls/render-manifest.json": "ef04ef4afa06939541a8342230c7affb604e91f7881ac4d0dd0d8b8ed557d8f9"
+  },
+  "views": {
+    "front": {
+      "source": "大專校院/國立金門大學/金寧校本部/buildings/nqu-library-tower-segment/appearance/previews/front.png",
+      "source_sha256": "cebfa1604fb1a74f89a587f96b4ab3b6435f8469a7d2b257a6bd4f33d8d6bc4d",
+      "source_rgba_sha256": "a62cdf2e1d96cc6ee3a4d9262099f30d1df458cb00b8a7e27d57deeb6ad02d33",
+      "source_bytes": 1660712,
+      "source_size": [
+        1200,
+        1200
+      ],
+      "webp_repo_path": "docs/display/catalog/1eb0df8d98a71dd03cfc0de4-640.webp",
+      "webp_sha256": "db81eb7182f94165f71333947fadde1cede221dab662d6b2118ae4931d4dcc30",
+      "webp_bytes": 14040,
+      "webp_dimensions": [
+        640,
+        640
+      ],
+      "existing_catalog_identical": true
+    },
+    "rear": {
+      "source": "大專校院/國立金門大學/金寧校本部/buildings/nqu-library-tower-segment/appearance/previews/rear.png",
+      "source_sha256": "908a42905387dfe5def4e759d5a95c46b824b8f1283609463aeb0c793e9942a0",
+      "source_rgba_sha256": "7b07b9333f4f4f4a740ccf43b2e5e654810bcc6b342f86abe149b3cf022a4b3a",
+      "source_bytes": 1625838,
+      "source_size": [
+        1200,
+        1200
+      ],
+      "webp_repo_path": "大專校院/國立金門大學/金寧校本部/buildings/nqu-library-tower-segment/appearance/display/rear-640.webp",
+      "webp_sha256": "83ee0f608616faf9d8c9777c28acda34d41192a01abb2f5a7b63039c84c30836",
+      "webp_bytes": 8966,
+      "webp_dimensions": [
+        640,
+        640
+      ],
+      "existing_catalog_identical": false
+    },
+    "elevation": {
+      "source": "大專校院/國立金門大學/金寧校本部/buildings/nqu-library-tower-segment/appearance/previews/elevation.png",
+      "source_sha256": "af234fc22d2f2903aeec73d4a2e16f97b9d2cc1bc545f2a87399a3e9f3a4510a",
+      "source_rgba_sha256": "f2a904d30f61553dc5e96dd03568d291b3399538b5b0237df22734850b608143",
+      "source_bytes": 1568659,
+      "source_size": [
+        1200,
+        1200
+      ],
+      "webp_repo_path": "大專校院/國立金門大學/金寧校本部/buildings/nqu-library-tower-segment/appearance/display/elevation-640.webp",
+      "webp_sha256": "fe1a6d840ec613fce93422918a4115f6881b800e6c25aafa273d38f2ca3e8611",
+      "webp_bytes": 7736,
+      "webp_dimensions": [
+        640,
+        640
+      ],
+      "existing_catalog_identical": false
+    },
+    "top": {
+      "source": "大專校院/國立金門大學/金寧校本部/buildings/nqu-library-tower-segment/appearance/previews/top.png",
+      "source_sha256": "558cd2b3eb95c5ed523e431ee703fe4b51b4ae85d2b72867e7838de7b68b2fc4",
+      "source_rgba_sha256": "8373624b0e2c3c7ae933d311bef91cb412de217088c2248156a493678ecf8e9d",
+      "source_bytes": 1743558,
+      "source_size": [
+        1200,
+        1200
+      ],
+      "webp_repo_path": "大專校院/國立金門大學/金寧校本部/buildings/nqu-library-tower-segment/appearance/display/top-640.webp",
+      "webp_sha256": "8d166c9961d21c202558491dc48ec14365ae47c69128c5df39930af0a1ec5e49",
+      "webp_bytes": 5824,
+      "webp_dimensions": [
+        640,
+        640
+      ],
+      "existing_catalog_identical": false
+    }
+  },
+  "legacy_monochrome_front": {
+    "path": "大專校院/國立金門大學/金寧校本部/buildings/nqu-library-tower-segment/previews/front.png",
+    "sha256": "3cb37fd93fc5ceec28969932b1f6a074c47f0cc19788a4bec9c506724e62d954",
+    "disposition": "Retain signed historical QA image; do not use it as the current registry cover."
+  }
+}

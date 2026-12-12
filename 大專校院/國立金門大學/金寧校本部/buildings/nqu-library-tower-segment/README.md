@@ -5,7 +5,9 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面原幾何配色<br>![正面](appearance/previews/front.png) | 後坡限域延色，其餘背牆中性<br>![背面](appearance/previews/rear.png) |  |
+| 正面原幾何配色<br>[![正面](../../../../../docs/display/catalog/1eb0df8d98a71dd03cfc0de4-640.webp)](appearance/previews/front.png) | 後坡限域延色，其餘背牆中性<br>[![背面](appearance/display/rear-640.webp)](appearance/previews/rear.png) |  |
+
+縮圖為 WebP，點圖可查看該視角有校驗碼的原尺寸 PNG；[縮圖來源及校驗](appearance/display/preview-proof.json)。
 
 ## 本次中央後瓦坡同材質延續
 
