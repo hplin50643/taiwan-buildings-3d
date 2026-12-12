@@ -2,12 +2,20 @@
 
 ## 模型預覽
 
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![前斜視](../../../../../docs/display/catalog/e2edf71f380b239dab1d4491-640.webp)](preview.png) | [![後斜視](display/rear-640.webp)](rear.png) | [![正面](display/front-640.webp)](front.png) |
 | 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![兩塔位置](entry-detail.png) | ![左塔帽（側緣含推論）](facade-detail.png) |
-| ![右塔帽（側緣含推論）](roof-detail.png) | | |
+| [![背面](display/back-640.webp)](back.png) | [![西側](display/west-640.webp)](west.png) | [![東側](display/east-640.webp)](east.png) |
+| 背面 | 西側 | 東側 |
+| [![頂視](display/top-640.webp)](top.png) | [![兩塔位置](display/entry-detail-640.webp)](entry-detail.png) | [![左塔帽（側緣含推論）](display/facade-detail-640.webp)](facade-detail.png) |
+| 頂視 | 兩塔位置 | 左塔帽（側緣含推論） |
+| [![右塔帽（側緣含推論）](display/roof-detail-640.webp)](roof-detail.png) |  |  |
+| 右塔帽（側緣含推論） |  |  |
+
+展示用 WebP；點圖可看原尺寸 PNG。原 PNG 保留供現行重建校驗。參閱[展示圖與校驗範圍](WEBP-CHECKSUM-SCOPE.md)及[現行校驗表](CONTINUOUS-CAPS-SHA256SUMS)。
+
+[原 STL](model.stl) · [彩色 3MF](appearance.3mf) · [Blender 場景](scene.blend)
 
 ## 本次前梯塔帽側緣同材質延續
 
@@ -17,7 +25,7 @@
 
 本輪親看總務處官方完整中庭照片 mobilead_4469_4517116_97186.jpg，可見兩塔正面帽緣及內側上緣同屬淺色。外側緣明示為同一帽構件的材料延續推論，不是四側各自照片確證。模型仍是原簡化帽板，非測繪或實際構造細節；原影像 EXIF 2015-06-17 僅日期線索，未獨立驗證時鐘，不是 2026 現況。私人參考照片不入公開包，不表示色彩量測、照片授權或實體試印。
 
-所有舊 QA、來源登錄、原建模／配色程式及舊 checksum 保留。舊說明中的「側緣中性」記錄原版範圍，本節明示新增 8 面。同色推論驗證在 `qa-continuous-walls/`，新版校驗表 `CONTINUOUS-CAPS-SHA256SUMS`。新版 root PNG 與 scene.blend 無文字覆蓋；舊 previews/ 仍是歷史基準，不應當作新版預覽。
+所有舊 QA、來源登錄、原建模／配色程式及舊 checksum 保留。舊說明中的「側緣中性」記錄原版範圍，本節明示新增 8 面。同色推論驗證在 `qa-continuous-walls/`，新版校驗表 `CONTINUOUS-CAPS-SHA256SUMS`。現行 PNG、WebP 展示圖與 scene.blend 均無文字覆蓋；舊 previews/ 仍是歷史基準，不應當作新版預覽。
 
 新版 3MF 完整精度字串精確對回原 STL，避免舊輸出小數截位傳播；不改幾何。lib3mf 在臨時材料編輯副本的重存精度誤差另記，交付不採重存副本。重建包 `rebuild-continuous-caps.zip` 含固定 SHA 的原公開 NPZ／STL／色盤，執行 `python build_continuous_caps.py`，再 `python verify_continuous_exchange.py`；Blender 執行 `render_continuous_caps.py`、`verify_continuous_scene.py`。numpy、lib3mf 2.5.0、Blender 4.3.2。原 colorize_model.py 及 export_appearance.py 是歷史入口，會還原舊 4 面版本。原製造限制與未經多料切片／試印限制完整保留。
 
