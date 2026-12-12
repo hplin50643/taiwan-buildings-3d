@@ -2,13 +2,15 @@
 
 ## 模型預覽
 
+以下為現行模型渲染圖。以 WebP 顯示縮圖，點選可開啟供重建校驗的原尺寸 PNG。 [檔案校驗碼](SHA256SUMS)。
+
 | 正面斜視 | 後方與池側斜視 | 完整屋頂俯視 |
 |---|---|---|
-| ![紙教堂正面模型](previews/front.png) | ![後方與池側模型](previews/oblique.png) | ![屋頂模型](previews/top.png) |
+| [![紙教堂正面模型](../../docs/display/catalog/5e223a19208840aa8ca45b8a-640.webp)](previews/front.png) | [![後方與池側模型](display/oblique-640.webp)](previews/oblique.png) | [![屋頂模型](display/top-640.webp)](previews/top.png) |
 | 正立面 | 完整背立面 | 非池側短立面 |
-| ![正立面模型](previews/front-elevation.png) | ![背立面模型](previews/rear-elevation.png) | ![非池側模型](previews/nonpond-elevation.png) |
+| [![正立面模型](display/front-elevation-640.webp)](previews/front-elevation.png) | [![背立面模型](display/rear-elevation-640.webp)](previews/rear-elevation.png) | [![非池側模型](display/nonpond-elevation-640.webp)](previews/nonpond-elevation.png) |
 | 池側短立面 | 內部向上檢視 | 58 柱與開口剖切 |
-| ![池側模型](previews/pond-elevation.png) | ![內部模型](previews/interior.png) | ![水平剖切模型](previews/ground-plan.png) |
+| [![池側模型](display/pond-elevation-640.webp)](previews/pond-elevation.png) | [![內部模型](display/interior-640.webp)](previews/interior.png) | [![水平剖切模型](display/ground-plan-640.webp)](previews/ground-plan.png) |
 
 **2008 年重組完成、2009 年照片佐證的歷史近似模型，不是臺灣竣工實測或 2026 現況。** 建築設計：**Shigeru Ban Architects（坂茂建築設計）**。本包是一棟完整獨立紙教堂，不含整個新故鄉園區。
 
