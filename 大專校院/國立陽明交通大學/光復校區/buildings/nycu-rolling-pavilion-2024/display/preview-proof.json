@@ -1,0 +1,71 @@
+{
+  "scope": "Display-only outputs from exact signed generated model renders, CC0 1.0 generated imagery and original limitations in LICENSE; source photos are not redistributed.",
+  "base": "7c0960d4273adf0059c807f71288e8980266b9e0",
+  "before_display": {
+    "README.md": {
+      "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/7c0960d4273adf0059c807f71288e8980266b9e0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/nycu-rolling-pavilion-2024/README.md",
+      "sha256": "797642b28df96f7fbddf6bd2cf4c013270668f2f41def6af58a4e03f301340e7"
+    },
+    "SHA256SUMS": {
+      "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/7c0960d4273adf0059c807f71288e8980266b9e0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/nycu-rolling-pavilion-2024/SHA256SUMS",
+      "sha256": "9a0ae60502145112fa1b32be6270ea2bec705a0ebe0aff77b7dd2f002058c6a9"
+    }
+  },
+  "current_signed_hashes": {
+    "model.3mf": "fc545db8438985b4b7b66178c8d61659c1d28751f058e2f9b2567646482d15d4",
+    "scene.blend": "4b725f2ef30142d33aaba0713881c84ccb08fd64cf42854935c16d034f42ef7a",
+    "model.stl": "b1efc56d16c1d1b340de641ff625a1d17459c4295dfd941008db2ac14e8d808e",
+    "LICENSE": "af1fda63a16ec2bd38edff1546b941ef615539e798eaa3fa4212303eaf756e4b",
+    "qa/source-visual-review.json": "6a8854891971477cc48969322626b2262a42598f0e87e2c9184b6a91b5026e23",
+    "qa/render-manifest.json": "7871e780599e8f5dc005ab6745e3ae9f1dfdf5705b8466638824eb14d7654814",
+    "qa/isolated-rebuild.json": "2a5a51c8f3428adf50f2cfe6eb762ccd12a67f8235994d54ec675ae7493294c3",
+    "qa/scene-validation.json": "7c061c4fd9612ccee2ddb507baf37790e700840d25f944deb338583ae3c27956"
+  },
+  "views": {
+    "front": {
+      "source": "大專校院/國立陽明交通大學/光復校區/buildings/nycu-rolling-pavilion-2024/previews/front.png",
+      "source_rgba_sha256": "cb7434c89bbfd9dbc92e9c4c44628786806b5ce4b73a3d4664d19d1f49808c56",
+      "original_sha256": "e197def7f516f27f3da0b8efedd61c87196405393f9b81e8afb6f5e8deee7368",
+      "original_bytes": 1669420,
+      "webp": "大專校院/國立陽明交通大學/光復校區/buildings/nycu-rolling-pavilion-2024/display/front-640.webp",
+      "webp_sha256": "e1f3e0c215678c54bf638c28a1e38e652249fda3fb2b3871838f3f4dbf2708c2",
+      "webp_bytes": 17958
+    },
+    "rear": {
+      "source": "大專校院/國立陽明交通大學/光復校區/buildings/nycu-rolling-pavilion-2024/previews/rear.png",
+      "source_rgba_sha256": "96b5c523db49333085ada34894d259c60c834c80baefbdcacd1f729ac2bcbad0",
+      "original_sha256": "a65b71b3bc0b7a60df3b32ef1ae97a175268d2c8881581add2fce962beeea987",
+      "original_bytes": 1720243,
+      "webp": "大專校院/國立陽明交通大學/光復校區/buildings/nycu-rolling-pavilion-2024/display/rear-640.webp",
+      "webp_sha256": "7ab6a2e32841106d1dc18e6f9f33485ebcc8b8ec9401a6950707fbe0078435da",
+      "webp_bytes": 23904
+    },
+    "elevation": {
+      "source": "大專校院/國立陽明交通大學/光復校區/buildings/nycu-rolling-pavilion-2024/previews/elevation.png",
+      "source_rgba_sha256": "334779beeb3883da34c1ab0d46c455c3e8ebabc693e819ad91eecf35ad5953b2",
+      "original_sha256": "3f2257b77d99c1ebc32de988a682d060f06296ab2574ed8cbb99065382b9ddaf",
+      "original_bytes": 1605237,
+      "webp": "大專校院/國立陽明交通大學/光復校區/buildings/nycu-rolling-pavilion-2024/display/elevation-640.webp",
+      "webp_sha256": "ca1adc17a025abc6ec39fc52e2b21e61e17b47ee98231c3740406e0d592fab6e",
+      "webp_bytes": 13166
+    },
+    "top": {
+      "source": "大專校院/國立陽明交通大學/光復校區/buildings/nycu-rolling-pavilion-2024/previews/top.png",
+      "source_rgba_sha256": "114ede9a7559ad269c5b900c00e17f384357201f21a5d52b8183c730cfc54983",
+      "original_sha256": "ea2abe34896ad1088be52611b8ef32cf4ecd30d06d98d24fe8adfe23f011c497",
+      "original_bytes": 1959012,
+      "webp": "大專校院/國立陽明交通大學/光復校區/buildings/nycu-rolling-pavilion-2024/display/top-640.webp",
+      "webp_sha256": "21ef6c67872266529613abc2395e478209a5cae8d413607792334b69c27c01f3",
+      "webp_bytes": 22876
+    },
+    "left_oblique": {
+      "source": "大專校院/國立陽明交通大學/光復校區/buildings/nycu-rolling-pavilion-2024/previews/left_oblique.png",
+      "source_rgba_sha256": "a0ac0113f53a5800ca229d3e3b843f70afb80a5cfac5e38499b784651684b3f9",
+      "original_sha256": "98b46fa066ac3edc33243164089904a7bdbeda1c6d4cf718a5198cdd5820d3e1",
+      "original_bytes": 1719073,
+      "webp": "大專校院/國立陽明交通大學/光復校區/buildings/nycu-rolling-pavilion-2024/display/left_oblique-640.webp",
+      "webp_sha256": "a628ce88974f298e0a86a66724bde086815c892c85e175a029a139cb199570ae",
+      "webp_bytes": 21612
+    }
+  }
+}
