@@ -1,0 +1,43 @@
+{
+  "source_commit": "b0ef5c9266a3e25d7fb3db45c9c64264955b7afb",
+  "model_root": "大專校院/國立臺灣海洋大學/北寧校區/buildings/ntou-gymnasium",
+  "scope": "External university and campus index thumbnail only. Canonical model package, full-resolution original, geometries, archival and active checksums untouched. No reference photographs distributed.",
+  "png": "preview.png",
+  "png_sha256": "2176341bfceb67f6d105416f0e9b9e5264f399c1991c826a5ced818e184c1d0c",
+  "source_dimensions": [
+    1200,
+    900
+  ],
+  "source_rgba_sha256": "ba6db83521ef563941c955fa05731481ca12cb02735c56e2da47418b3e1328b6",
+  "source_bytes": 695724,
+  "webp": "preview-640.webp",
+  "webp_sha256": "6ef52b60ba887eb56a8b864593efcd370048b71fad479e48367bd110dd4113a6",
+  "thumbnail_dimensions": [
+    640,
+    480
+  ],
+  "webp_bytes": 6174,
+  "method": "Lanczos 640×480 quality 92 WebP, thumbnail alpha matches scaled exact signed original",
+  "native": {
+    "model.stl": "752b4c147bd18874b1c49890596c260e58015520f71f60cebc6ee6144700ef49",
+    "scene.blend": "4d4e131cd2ba5f8934ce69b57915bf153f3d0ba6f749a18add4b1cd25a2c0452",
+    "appearance.3mf": "6d3014aa5a166d3bec4119573171b129b92df353a218f750c8dd3a669717482c",
+    "color-mesh.npz": "6d40886b7c18f5934d0bf467735962d898c3e990e10d9c0a462a35a3efdce965",
+    "render_color.py": "9a983bfe21be15b7228158ec62905233ab58824de8949f503c7948e4e39d59eb"
+  },
+  "bindings": {
+    "README.md": "5c8f9cc0312747a71bcdb0c68f15d449a55b279314f3fbb3519556e3b68895f6",
+    "README.zh-TW.md": "5c8f9cc0312747a71bcdb0c68f15d449a55b279314f3fbb3519556e3b68895f6",
+    "SHA256SUMS": "ea100b3cf899e3995a53472bda8e1a78faabcc513b3a540101a89db49c2d49f3",
+    "CHECKSUM-SCOPE.md": "00dd264db6687d99a55ec26a9a5539636bebb890c4fe43514c97b068c5bb88b4",
+    "FREEZE-MANIFEST.json": "143b6be84c660a2d5fbc1617784a6a9f937eee13bbe6ea7633767b6f8dfb7fe8",
+    "CENTRAL-RIB-FRONT-FREEZE-MANIFEST.json": "b2bf2a9d5e2fc45f7e16c216776078e921a439cbc3593e70e3be527ba60f09ba",
+    "CENTRAL-RIB-FRONT-INDEPENDENT-QA.json": "dd61a02f9a0a9507b82a777dabbcd1b00caf8fed5dbf81a99ab1df101385a1c1",
+    "DELIVERY-QA.json": "a8bd1b95d667b16f3cd1630ffe0f077d4a4efdb7c010e52f39c23961949169df",
+    "CENTRAL-RIB-FRONT-SCENE-QA.json": "07086f887ecd56321d33ff798990f0d4c6a89d973a1ad90e49b0fcf5ec7a36a7",
+    "NO-TEXT-QA.json": "0d5033b78840db8414cbd0c4277ff6ba0e638b8fd8bc3455a0a17c8027ffdc70",
+    "ORIGINAL-FILE-DELIVERY-SCOPE.md": "255623c957cbf69f1e893368e51db88b81bccf9da008a390491b54a0bc812ece",
+    "INDEPENDENT-REVISION-AUDIT.md": "ac5fe54b44248d3be881cb235215eac866017761fb1fcf28cb5aff224072b6b5",
+    "QA.md": "00759dfbdccfd75f6ca7213407c208c040740f566557872252a4aec76aabe4bd"
+  }
+}
