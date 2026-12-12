@@ -2,15 +2,15 @@
 
 ## 模型預覽
 
-以下為現行模型渲染圖。以 WebP 顯示縮圖，點選可開啟供重建校驗的原尺寸 PNG。 [檔案校驗碼](SHA256SUMS)。
+以下為現行模型渲染圖。以 WebP 顯示縮圖，點選可開啟原尺寸無失真 WebP。 [檔案校驗碼](SHA256SUMS)。
 
 | 前右斜視 | 後左斜視 | 整體屋頂 |
 |---|---|---|
-| [![前右斜視](../../docs/display/catalog/1033a7ffc1a7177457dae785-640.webp)](previews/front.png) | [![後左斜視](display/oblique-640.webp)](previews/oblique.png) | [![整體屋頂](display/top-640.webp)](previews/top.png) |
+| [![前右斜視](../../docs/display/catalog/1033a7ffc1a7177457dae785-640.webp)](previews/front.webp) | [![後左斜視](display/oblique-640.webp)](previews/oblique.webp) | [![整體屋頂](display/top-640.webp)](previews/top.webp) |
 | 正立面 | 背立面 | 右立面 |
-| [![正立面](display/front-elevation-640.webp)](previews/front-elevation.png) | [![背立面](display/rear-elevation-640.webp)](previews/rear-elevation.png) | [![右立面](display/right-elevation-640.webp)](previews/right-elevation.png) |
+| [![正立面](display/front-elevation-640.webp)](previews/front-elevation.webp) | [![背立面](display/rear-elevation-640.webp)](previews/rear-elevation.webp) | [![右立面](display/right-elevation-640.webp)](previews/right-elevation.webp) |
 | 左立面 | 屋頂與入口 | 同一網格的水平切面 |
-| [![左立面](display/left-elevation-640.webp)](previews/left-elevation.png) | [![屋頂與入口](display/roof-detail-640.webp)](previews/roof-detail.png) | [![水平切面](display/ground-plan-640.webp)](previews/ground-plan.png) |
+| [![左立面](display/left-elevation-640.webp)](previews/left-elevation.webp) | [![屋頂與入口](display/roof-detail-640.webp)](previews/roof-detail.webp) | [![水平切面](display/ground-plan-640.webp)](previews/ground-plan.webp) |
 
 **一棟完整主殿外觀的近似研究模型**。以 2014 年調查報告的照片、平面、屋頂、四向立面與剖面交叉核對，表達 2000–2001 年修復後、2016 年廊道重建前的主殿；**不是現今整個博物館園區，也不是未改動的 1935 年原貌。**
 
@@ -60,7 +60,7 @@ python reproduce.py --out rebuilt --blender blender --export-python /path/to/pyt
 
 ## 實際 QA 與限制
 
-檢查重新載入 STL 的邊、頂點連結、重複／退化三角形、完整三角形交叉掃描、逐高度剖面、14 組空隙／實心射線與注入阻擋物負對照，以及屋頂、前階、右梯的高度剖面。另檢查 3MF 嚴格讀取／往返、每面材料、原生構件可編輯性、重新開啟原生場景的算圖、所有固定長度 SDNA 字元緩衝區及實際 factory-startup／負對照。乾淨目錄只用公開程式與參數重建，九張 PNG 同時核對位元組和像素。
+檢查重新載入 STL 的邊、頂點連結、重複／退化三角形、完整三角形交叉掃描、逐高度剖面、14 組空隙／實心射線與注入阻擋物負對照，以及屋頂、前階、右梯的高度剖面。另檢查 3MF 嚴格讀取／往返、每面材料、原生構件可編輯性、重新開啟原生場景的算圖、所有固定長度 SDNA 字元緩衝區及實際 factory-startup／負對照。乾淨目錄只用公開程式與參數重建。重建仍在暫存目錄產生九張 PNG，查核格式與原始位元組；儲存庫目前提供的九張無失真 WebP 另逐張核對尺寸、RGBA 像素和檔案校驗碼。見[對照校驗紀錄](qa/full-webp-equivalence.json)與[保留原始 PNG 的固定歷史版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/19c72d6e426a3ad2035256a7557e5e42696a45c7/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/daxi-butokuden-main-hall-2014/previews)。
 
 來源 RF 與四向立面的實際網格投影另經逐一視覺核對；私有來源像素及疊圖不隨套件散布。主要外包絡、曲線屋面、側梯不對稱與後方淺凸出保留；細部構件並非逐一測繪。
 

@@ -40,8 +40,8 @@
   "public_files": [
     {
       "path": "README.md",
-      "bytes": 6089,
-      "sha256": "4acebc4e63c61a7f4215e147f67fa44849aebdf85ea9a295d2030c6822cbbc7a"
+      "bytes": 6496,
+      "sha256": "ea80b6a1f984c6e7b3f5d8c15992b4df68e2efd132b6479b311ceaf501c4cea0"
     },
     {
       "path": "RIGHTS-AND-RESPONSIBILITY.md",
@@ -159,49 +159,49 @@
       "sha256": "bc6905fd1f5ddb1eeaae0de6a0fd7ef4fbfacc9309a857ba0e0e31e6ce97848d"
     },
     {
-      "path": "previews/front-elevation.png",
-      "bytes": 827708,
-      "sha256": "bbcd3239cbef6d2bc2eca6ee0041308beef115c7032af61f380b64d984e28e9b"
+      "path": "previews/front-elevation.webp",
+      "bytes": 311570,
+      "sha256": "749eced2249579101fd05eda77a86391a9286760588776eea491533f44713b2c"
     },
     {
-      "path": "previews/front.png",
-      "bytes": 1223631,
-      "sha256": "748efc5c0c1c40e149d925ef5fc70ef6cc559fc292f00be7575e9e009bcdd9d5"
+      "path": "previews/front.webp",
+      "bytes": 360254,
+      "sha256": "b4a918f94482897da9d86cf477ef3c5ab3c20f1ab784f379ac705d2d11723e51"
     },
     {
-      "path": "previews/ground-plan.png",
-      "bytes": 1096472,
-      "sha256": "0cbfc0b53e2807f982cececb0ff69603b8fc2dbf83f0c8e012ca915233faa2b5"
+      "path": "previews/ground-plan.webp",
+      "bytes": 278348,
+      "sha256": "e2f3e5ad8e0d439f0d0befc6b0eb4431dcae0a9828fbdad83964062b7de73abb"
     },
     {
-      "path": "previews/left-elevation.png",
-      "bytes": 812810,
-      "sha256": "d93d94242aafababaefe146497738077516e39203267fd7487b725c288488510"
+      "path": "previews/left-elevation.webp",
+      "bytes": 258666,
+      "sha256": "6e9cf76d02f76f3d689d358565d4dec9a7ca1716b6e1e73dd965b525cf1ec21c"
     },
     {
-      "path": "previews/oblique.png",
-      "bytes": 1205636,
-      "sha256": "c726e1efa1c22b6012657b5ed8382c11b507a7431b785ae7b6ef1fcb1dd0f5e3"
+      "path": "previews/oblique.webp",
+      "bytes": 341806,
+      "sha256": "cfbf109c8aed08fd7e5979c7a0b137c63861bd9ac95f65d229d1f880489826fb"
     },
     {
-      "path": "previews/rear-elevation.png",
-      "bytes": 817037,
-      "sha256": "f60600ac2d21c2be059018ef2e183c57f4b25f3bc2e444dd50bce53999cbb7bb"
+      "path": "previews/rear-elevation.webp",
+      "bytes": 303900,
+      "sha256": "547bc08e691074cc16e244f6c3a461c5f67db3cd9c6e55a3ce18233934f536df"
     },
     {
-      "path": "previews/right-elevation.png",
-      "bytes": 815238,
-      "sha256": "2f4ce5991d95dc812522994139c5f702aed77c1ce5fb8524e03ac5b547f03b54"
+      "path": "previews/right-elevation.webp",
+      "bytes": 259158,
+      "sha256": "f3c7b5c63ef3457f78a4678da5cc431432e1ec46a72e3df61c87289b03aafde0"
     },
     {
-      "path": "previews/roof-detail.png",
-      "bytes": 1220639,
-      "sha256": "51fc0f05561bcd6162b8556b2635b613859062065c68ae9ac4e2b90195dac906"
+      "path": "previews/roof-detail.webp",
+      "bytes": 379278,
+      "sha256": "933b791bc44ed10d7440c97320330916118a65662c4be4bfd2f50acf8d443c56"
     },
     {
-      "path": "previews/top.png",
-      "bytes": 1214426,
-      "sha256": "9a7f9a07f551cebad9c324274f973c393b589d63ab27ce291d0d986636f26e0f"
+      "path": "previews/top.webp",
+      "bytes": 415990,
+      "sha256": "d3071ea274e06b24b9013d8f53f17ba763f3903f4162559d272491f11e03240c"
     },
     {
       "path": "qa-probes.json",
@@ -222,6 +222,11 @@
       "path": "qa/clean-public-rebuild-validation.json",
       "bytes": 15190,
       "sha256": "d6208364eb8fc8d832621445e9da3206404c0f786a37a3ff42245b6c7904fb70"
+    },
+    {
+      "path": "qa/full-webp-equivalence.json",
+      "bytes": 4548,
+      "sha256": "f278bfc7b4f65b010f04e5aef8e1eeffcddd6719fbb7c84db2d9d56faef66905"
     },
     {
       "path": "qa/mesh-validation.json",
@@ -355,8 +360,8 @@
     },
     {
       "path": "verify_reproducibility.py",
-      "bytes": 3276,
-      "sha256": "317332653dbe9243f31f0827d7ea75e77ad33e74dafd5e104e60ac62a1bd7702"
+      "bytes": 5454,
+      "sha256": "de4937f3d367a0218f2b7b71a4cdce13679120e1ad5f2c8e2d70282d8d8a6d81"
     }
   ],
   "source_pixels_or_private_workflow_included": false,
