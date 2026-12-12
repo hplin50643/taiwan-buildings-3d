@@ -4,7 +4,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![模型前斜視圖](previews/front.png) |  |  |
+| [![模型前斜視圖](display/front-640.webp)](previews/front.png)<br>模型前斜視圖 | [![正面](display/elevation-640.webp)](previews/elevation.png)<br>正面 | [![背斜](display/rear-640.webp)](previews/rear.png)<br>背斜 |
+| [![頂面](display/top-640.webp)](previews/top.png)<br>頂面 | [![左前斜](display/left_oblique-640.webp)](previews/left_oblique.png)<br>左前斜 |  |
+
+展示圖採 WebP；點選圖片可開啟原尺寸 PNG，原始圖檔保留供校驗。
 
 **2009–2011 公開照片歷史完整外觀近似**，非2026現況測繪。短4長6、角柱共用共16柱的矩形柱廊；雙坡綠屋頂、前後三角山牆、三階平台與中央矩形紀念墓座。
 
@@ -17,12 +20,6 @@
 | [build_model.py](build_model.py) | 可重建幾何與3MF |
 | [SOURCES.md](SOURCES.md) | 來源、年代、觀察與省略 |
 | [QA.md](QA.md) | 原始拓樸、截面、薄特徵及支撐限制 |
-
-## 預覽
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 正面<br>![](previews/elevation.png) | 背斜<br>![](previews/rear.png) | 頂面<br>![](previews/top.png) |
-| 左前斜<br>![](previews/left_oblique.png) |  |  |
 
 ## 比例與限制
 模型約96×144×106.8mm，未取得實測尺寸，沒有保證比例尺。後立面局部遮擋；精細盾紋雕花、文字、瓦片數與園區方尖碑／水池皆省略。不是傅鐘模型，也不是整座傅園。
@@ -43,3 +40,5 @@ python verify_package.py
 重建依賴列於requirements.txt。5張1200px圖片由實際交付3MF三角面、CPU Cycles固定種子渲染，不使用參考照片貼圖或AI外觀替代。
 
 授權見[LICENSE](LICENSE)，不涵蓋外部來源照片。
+
+[現行檔案 SHA-256](SHA256SUMS) · [縮圖來源與校驗](display/preview-proof.json)。

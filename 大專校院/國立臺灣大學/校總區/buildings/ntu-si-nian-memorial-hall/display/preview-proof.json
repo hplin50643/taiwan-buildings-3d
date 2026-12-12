@@ -1,0 +1,107 @@
+{
+  "source_commit": "901a3ebf04bc19f6ddb07e5cc35f0346f082ea89",
+  "method": "Five current exact signed native previews (checksums, independent clean rebuild, stored scene and saved camera verified through published QA); thumbnail only, preserve original PNGs and unrelated geometry and QA. Lanczos 640×640 WebP quality 92, preserve resized alpha exactly.",
+  "native": {
+    "model.stl": "64fa7f57e4dd0f19fc7f802227413ed887afab80abdbdad6321dabcec27c780d",
+    "model.3mf": "c1d90b197ce7507c9020c3bfecc70d75f7ba9f8f70365e10025c110919ace154",
+    "scene.blend": "b144e0a2cd658ab55618a9d63d231a9df4f1fa618e8cea47c7a890d5a9d913c5",
+    "release.json": "41e8bade0a8719c5aa4c5886489c2e56963c04d910a51e6632387a5206d4e86a",
+    "qa/architecture-sections.json": "92a2e3c7bbc0c1238ab98fa2b24b3e1db0eecce94c02bee4ea896c07a6330a75",
+    "qa-topology.json": "bc44ad3b2926173d0dd1b20c7c76ea179ec4246d1d61addf1124a59a03c308d8",
+    "qa-layers.json": "e1410129f24e2fb23ca51a108fbb73423a4d073be7e96ba5ebf8e63eab82ee3c",
+    "qa/local-features.json": "d86a76939ce0664ec9e93f6cbb04f3e3dc05198b873f7c26de078f9a5091fd50",
+    "qa/exchange-validation.json": "1b2f1276b65666fe3c605c3e9fe0e93be9e7c83c7a7252f7ba84a62c7887532a",
+    "qa/scene-validation.json": "3cff6444594b3c8ee69014f67e8537ef22f066a5d0676a87087e14c884d03df2",
+    "qa/render-manifest.json": "1f0caa9ee38ed93d28797e9deb09c212f28a57bfcb72fdde4a2fdf690d015999",
+    "qa/render-reopen-validation.json": "f49439914c1737702de11ebded77bbf62d9c6453f29e52985e4313d602c19f1e",
+    "qa/isolated-rebuild.json": "8603af3b471ff7eb874a38c7f905a9abf1fed15c2317b61a183242cac0ccd982",
+    "qa/source-visual-review.json": "2a2c0508fd1fb94ab7f1ceb6e22b1173da26faffb3e563ac4ce2c9e2ab49514e"
+  },
+  "views": {
+    "front": {
+      "original": "previews/front.png",
+      "original_sha256": "9da6545bb871b0d90e17873e851982bf0a806ce780fe12a93cc799d63b9c2152",
+      "original_rgba_sha256": "3b94b2171ed6e86bd8b02847b3cc300411355990e3ddc7b7cef48df94fc3b1ee",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "original_bytes": 1757452,
+      "thumbnail": "display/front-640.webp",
+      "thumbnail_sha256": "c28f1cfec3f4fd8b303233c09ad3e0ebd0c29ff56443b27c410a5643eb6fec59",
+      "thumbnail_bytes": 14752,
+      "thumbnail_dimensions": [
+        640,
+        640
+      ]
+    },
+    "elevation": {
+      "original": "previews/elevation.png",
+      "original_sha256": "2631b04af9ae3bc4d19812220072a19c8b3009151ced3ade04a39defbaa5ad20",
+      "original_rgba_sha256": "c8444aee080a195107a72a763a056629ab10c3c42522b3892f7ec07be05f2036",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "original_bytes": 1564498,
+      "thumbnail": "display/elevation-640.webp",
+      "thumbnail_sha256": "ed44b1ea3d0630e152fd47a772a7ec4e79db72b2727b20ca6999a98c493339ec",
+      "thumbnail_bytes": 6088,
+      "thumbnail_dimensions": [
+        640,
+        640
+      ]
+    },
+    "rear": {
+      "original": "previews/rear.png",
+      "original_sha256": "af41de535eadc63ba8d0cfe94df8dd3bb9f2158143293b72dfb6539146783bbf",
+      "original_rgba_sha256": "1338181421c77d7b178b7be6741134f06d9ad4702b8084f8489729815d597dad",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "original_bytes": 1788941,
+      "thumbnail": "display/rear-640.webp",
+      "thumbnail_sha256": "8a237bfc1645c1a6bd1940ef0c9da2e2961e162606d33012da5d7664404d2fce",
+      "thumbnail_bytes": 15382,
+      "thumbnail_dimensions": [
+        640,
+        640
+      ]
+    },
+    "top": {
+      "original": "previews/top.png",
+      "original_sha256": "44a73f980a8ad6f58e55e172b81de59a33a51e4147fa4fbfa0ce154257e49e54",
+      "original_rgba_sha256": "0a2674100e75ca8c98c8592b5364a77559ccddff08861766f01e004998db4438",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "original_bytes": 1594218,
+      "thumbnail": "display/top-640.webp",
+      "thumbnail_sha256": "0ceff39775e86ae0888caaf13b0bd2fa5c1866766fdc537de74ca8f2cd504e0e",
+      "thumbnail_bytes": 2664,
+      "thumbnail_dimensions": [
+        640,
+        640
+      ]
+    },
+    "left_oblique": {
+      "original": "previews/left_oblique.png",
+      "original_sha256": "36e2fe5a2058c685eeedf5e57990bf2c0a130963d585f9bf23e303c23d88d7d9",
+      "original_rgba_sha256": "ffcbb76961b9c7aa3fcf123ac4f681542be68ab08cdb9443550c59c138a0b9c8",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "original_bytes": 1744469,
+      "thumbnail": "display/left_oblique-640.webp",
+      "thumbnail_sha256": "205985eae45ecbdf6c8011cd61257db04d23a51849aeaba6773d82d744900fc0",
+      "thumbnail_bytes": 13158,
+      "thumbnail_dimensions": [
+        640,
+        640
+      ]
+    }
+  }
+}
