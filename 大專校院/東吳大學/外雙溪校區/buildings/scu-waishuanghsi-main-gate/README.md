@@ -2,9 +2,11 @@
 
 ## 模型預覽
 
+縮圖採 WebP；點圖可開啟原尺寸 PNG，原圖保留供既有驗證。
+
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![真實最終網格前斜視](previews/front.png) |  |  |
+| [![真實最終網格前斜視](../../../../../docs/display/catalog/cf7d34f895f3723341a3e93a-640.webp)](previews/front.png) |  |  |
 
 臨溪路上王大閎設計的**完整單跨白色校門門架**，不是蘇州三拱舊校門，也不是望星橋旁三面入口標誌。以2003、2010、2013、2019年的正面照片、拍攝日期未知的完整後斜面，以及文化部託管文章的完整原圖交叉取形；不是2026現況測繪。
 
@@ -43,3 +45,5 @@ python verify_package.py
 `rebuild.py`要求全新空輸出位置，核對STL、3MF、mesh/palette和全部五PNG bytes相同。Blend檔本身不要求每次容器bytes相同，但原座標、面順序、材質、變換、材質編輯重存重開與確定性重新渲染皆已驗證。`prepare_glyphs.py`僅供另有fontTools及指定Noto字型時重新擷取輪廓，常規重建不執行。
 
 本包先經隔離建模及獨立審查，再納入校園模型圖鑑。正式分類為`東吳大學/外雙溪校區/buildings/scu-waishuanghsi-main-gate`，去重詳`qa/deduplication.json`。變更模型後必須重做QA及來源hash終審，不可沿用本版證據。
+
+[STL](model.stl) · [3MF](model.3mf) · [Blender](scene.blend) · [現行檔案 SHA-256](SHA256SUMS) · [縮圖核對](display/preview-proof.json)。
