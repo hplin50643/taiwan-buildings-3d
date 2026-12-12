@@ -2,20 +2,19 @@
 
 ## 模型預覽
 
-| 球劇場正面 | 大劇院側前斜視 | 大劇院側 |
-|---|---|---|
-| ![球劇場正面模型](previews/front.png) | ![側前斜視模型](previews/oblique.png) | ![大劇院側模型](previews/grand-side.png) |
-| 藍盒子側 | 後方服務屏體 | 俯視 |
-| ![藍盒子側模型](previews/blue-side.png) | ![後方模型](previews/rear.png) | ![完整屋頂俯視模型](previews/top.png) |
-| 球劇場細部 | 後側平台與坡道 | 屋頂斜視 |
-| ![球劇場細部模型](previews/globe-detail.png) | ![後側平台模型](previews/rear-detail.png) | ![屋頂斜視模型](previews/roof-oblique.png) |
-
-**2022 完成建築設計的微縮詮釋，不是現況測繪。** 以官方 2022 年報告平面及建築師圖庫交叉核對；個別照片拍攝日期不明，不能稱為精確 2022 照片或已確認的 2026 現況。建築設計：OMA 與 KRIS YAO | ARTECH。
-
-## 模型預覽
+以下為現行模型渲染圖。以 WebP 顯示縮圖，點選可開啟供重建校驗的原尺寸 PNG。 [檔案校驗碼](SHA256SUMS)。
 
 以下九張均由本包實際幾何與材質渲染，**不是建築原照**。
 
+| 球劇場正面 | 大劇院側前斜視 | 大劇院側 |
+|---|---|---|
+| [![球劇場正面模型](../../docs/display/catalog/6895f82e314f733c07fdfae4-640.webp)](previews/front.png) | [![側前斜視模型](display/oblique-640.webp)](previews/oblique.png) | [![大劇院側模型](display/grand-side-640.webp)](previews/grand-side.png) |
+| 藍盒子側 | 後方服務屏體 | 俯視 |
+| [![藍盒子側模型](display/blue-side-640.webp)](previews/blue-side.png) | [![後方模型](display/rear-640.webp)](previews/rear.png) | [![完整屋頂俯視模型](display/top-640.webp)](previews/top.png) |
+| 球劇場細部 | 後側平台與坡道 | 屋頂斜視 |
+| [![球劇場細部模型](display/globe-detail-640.webp)](previews/globe-detail.png) | [![後側平台模型](display/rear-detail-640.webp)](previews/rear-detail.png) | [![屋頂斜視模型](display/roof-oblique-640.webp)](previews/roof-oblique.png) |
+
+**2022 完成建築設計的微縮詮釋，不是現況測繪。** 以官方 2022 年報告平面及建築師圖庫交叉核對；個別照片拍攝日期不明，不能稱為精確 2022 照片或已確認的 2026 現況。建築設計：OMA 與 KRIS YAO | ARTECH。
 
 ## 下載與編輯
 
