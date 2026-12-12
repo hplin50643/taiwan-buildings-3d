@@ -2,12 +2,16 @@
 
 **局部補色未完成：只入口左外側原短返完整14面中灰；金字窗與內斜底未完成。不是全棟完成補色。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。同項 `ntue-duxing`／`count_delta=0`，臺北校區。原篤行單館不含獨立MoNTUE或前景走廊棚。處理日期非拍攝日期。
 
+## 模型預覽
+
 | 前斜視 | 後斜視 | 正面 |
 |---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![入口外側短返](entry-detail.png) | ![短返與中性金字前面](facade-detail.png) |
-| ![中性屋頂院落](roof-detail.png) | | |
+| [![前斜視](../../../../../docs/display/catalog/82c94a293277dc7739173a9d-640.webp)](preview.png) | [![後斜視](display/rear-640.webp)](rear.png) | [![正面](display/front-640.webp)](front.png) |
+| [![背面](display/back-640.webp)](back.png) | [![西側](display/west-640.webp)](west.png) | [![東側](display/east-640.webp)](east.png) |
+| [![頂視](display/top-640.webp)](top.png) | [![入口外側短返](display/entry-detail-640.webp)](entry-detail.png) | [![短返與中性金字前面](display/facade-detail-640.webp)](facade-detail.png) |
+| [![中性屋頂院落](display/roof-detail-640.webp)](roof-detail.png) | | |
+
+縮圖為現行補色模型的 WebP；點圖可看同角度的原尺寸 PNG。[預覽來源與校驗](display/preview-proof.json)。
 
 ## 材色範圍
 

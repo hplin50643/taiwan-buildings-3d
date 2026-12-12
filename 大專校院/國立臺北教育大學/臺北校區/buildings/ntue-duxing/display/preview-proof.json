@@ -1,0 +1,123 @@
+{
+  "schema": "display-webp-v1",
+  "base": "025e3d2cc54605a778df12f9d19b5a65fec44531",
+  "scope": "Only current README gallery display. All original PNG, geometry, private source rights and frozen QA remain unchanged.",
+  "archive_signed_sums": "https://github.com/hplin50643/taiwan-buildings-3d/blob/025e3d2cc54605a778df12f9d19b5a65fec44531/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-duxing/SHA256SUMS",
+  "archive_readme": "https://github.com/hplin50643/taiwan-buildings-3d/blob/025e3d2cc54605a778df12f9d19b5a65fec44531/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-duxing/README.md",
+  "archive_alias": "https://github.com/hplin50643/taiwan-buildings-3d/blob/025e3d2cc54605a778df12f9d19b5a65fec44531/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-duxing/README.zh-TW.md",
+  "native_signed_scene_sha256": "63803310cd52e52eabb6c590952f4d1eeb67f6ae918e3991858afb5ee0fd41eb",
+  "signed_model_npz_sha256": "bb05596b274d04a85dddaa4d454ead5c92889307ea9a03a9109c88b7ef140780",
+  "native_front_reopen_rgba_sha256": "a7e31d64d87269865299492d0f637bad54bc7f2c3ba1d7ea0ca987e80e1d1cb7",
+  "native_scene_checks": {
+    "mesh_vertices_match": true,
+    "mesh_faces_exact": true,
+    "mesh_sha_property_matches": true,
+    "scale_property": true,
+    "camera_exists": true,
+    "triangulated": true,
+    "historical_notice_exists": true,
+    "material_indices_match": true,
+    "two_material_slots": true,
+    "shader_0": true,
+    "shader_1": true,
+    "saved_camera_full_model_margin": true
+  },
+  "encoding": {
+    "width": 640,
+    "fit": "Lanczos",
+    "quality": 92,
+    "method": 6
+  },
+  "views": [
+    {
+      "source": "preview.png",
+      "png_sha256": "bc8072606ae55c147ca18e382c9a3e9c7c8b1f666ebcb31d34818959c1150fb1",
+      "png_bytes": 958666,
+      "png_rgba_sha256": "a7e31d64d87269865299492d0f637bad54bc7f2c3ba1d7ea0ca987e80e1d1cb7",
+      "webp": "../../../../../docs/display/catalog/82c94a293277dc7739173a9d-640.webp",
+      "webp_bytes": 10952,
+      "webp_sha256": "81e96dfaa521a593b445b371fed611562abdbd2f964fd281b03f7582146bc9ef"
+    },
+    {
+      "source": "rear.png",
+      "png_sha256": "11576d07d7532ae7f62e31b6fcf83e8f0b4fac205291c02e0465c1b3aef80a37",
+      "png_bytes": 982819,
+      "png_rgba_sha256": "3878be130c005f037e909ed161aea14e29ceeec1fad5d40bed251fcf8ef2a5c9",
+      "webp": "display/rear-640.webp",
+      "webp_bytes": 13342,
+      "webp_sha256": "1b4c6454a9acf398e67e70f4dc285667dfa6ddd9f2d1b54701b3129f31b2889f"
+    },
+    {
+      "source": "front.png",
+      "png_sha256": "6363b80a363352c5e8d71e58c030a58ffacff513defa59714e6d86bc34c25605",
+      "png_bytes": 994502,
+      "png_rgba_sha256": "03e1cce0c8d5638d5f6f01dddac992d2d2e70a3754ac3702d858facf36d5c73b",
+      "webp": "display/front-640.webp",
+      "webp_bytes": 8722,
+      "webp_sha256": "e6c314f0e80fdf9252b08d5bce91a9fd5063f525ac571e6f9a4e67db04f4f965"
+    },
+    {
+      "source": "back.png",
+      "png_sha256": "61cc0d206631319fa88623bf8c20570aa465668a2cb772c54fdcea75588fa6f6",
+      "png_bytes": 1046090,
+      "png_rgba_sha256": "8ef19dff5f8edfa59d2dbefa47255a5c78248fbc951f23a5b1ba7d5d9ba5357a",
+      "webp": "display/back-640.webp",
+      "webp_bytes": 10716,
+      "webp_sha256": "40baaca49af215ba40e387f0226e7cb74be13d8abf98de873403379430a24577"
+    },
+    {
+      "source": "west.png",
+      "png_sha256": "57c8bf11c2da84beb116b2a623eed1a214356c0f449d9d33723557b7ae8f1ee4",
+      "png_bytes": 929572,
+      "png_rgba_sha256": "5a541c35185f65ba0f75f586e352bc56fe645248df3c2b650ff637bcaa60c845",
+      "webp": "display/west-640.webp",
+      "webp_bytes": 3288,
+      "webp_sha256": "2d2f6f185f7ae5c448e207b09c3fc702cced848d439e7cbdddd7260eed8c3567"
+    },
+    {
+      "source": "east.png",
+      "png_sha256": "39090923ddc8fdb293b66e417907589b429b98ce44cd0c338002cb059b7eb51a",
+      "png_bytes": 1005854,
+      "png_rgba_sha256": "9f788c4a52362827a35aa9b2547b64a12e3f34b9be0e79db5144fb627c985647",
+      "webp": "display/east-640.webp",
+      "webp_bytes": 9464,
+      "webp_sha256": "c1d2c91b6e92ab4778aad9563a8f7617e0d44c49cd1e4d701c1c496e7fcf4e5e"
+    },
+    {
+      "source": "top.png",
+      "png_sha256": "d1b4fdab9d57731c9c64c53d7752e50623ce3a2177c6a18ec1abad5c327b17cd",
+      "png_bytes": 974658,
+      "png_rgba_sha256": "cf47ca5bfa336d8450cbf609a740c3f9319ecb4aa4b881e6b62eb65bbe854225",
+      "webp": "display/top-640.webp",
+      "webp_bytes": 4998,
+      "webp_sha256": "a1978bac5d6a854a799abd97b69a3c1d2b5780c84d958c9db38afe37f2510085"
+    },
+    {
+      "source": "entry-detail.png",
+      "png_sha256": "b9adaef40cac915b5d11d5a25114eaeb1440654bde74d19ea3ef4edd16039fba",
+      "png_bytes": 1567972,
+      "png_rgba_sha256": "9614ef79a9edfbcf1e8ef26d4ae86d5bcb3db5d9b717a053fc4d0d44818626b6",
+      "webp": "display/entry-detail-640.webp",
+      "webp_bytes": 22164,
+      "webp_sha256": "f1edd32f68d4c3b475bd9bffc295cfc3c35a1df737a3f903759c30dc84f5684f"
+    },
+    {
+      "source": "facade-detail.png",
+      "png_sha256": "0fe92f064a8acb0c216507ccd8127803a9fb114187eba59c0dd9cdb5b2c631e9",
+      "png_bytes": 1610824,
+      "png_rgba_sha256": "1df5ce328950778bcb099c12c7a2c5a27774195360a327e9c592acc71431ffdd",
+      "webp": "display/facade-detail-640.webp",
+      "webp_bytes": 22798,
+      "webp_sha256": "eaf433ebe688a5edf23647d1f5bddfb036d2ed3178d42eab3b0cac9f15d27614"
+    },
+    {
+      "source": "roof-detail.png",
+      "png_sha256": "acf7217c7bc08106b4857767149b378f2205e2a879cab6207cf73c710719c3b4",
+      "png_bytes": 1260957,
+      "png_rgba_sha256": "25694a5570ea5b45900897d39d5ef0b9c1d9d89914441d1a9d591f72ffc1a7a3",
+      "webp": "display/roof-detail-640.webp",
+      "webp_bytes": 14210,
+      "webp_sha256": "9c67ae4f60725d851ca925b2e7b8a5fa2575232127a0dfc1503c4f1e2b09dbb4"
+    }
+  ]
+}
