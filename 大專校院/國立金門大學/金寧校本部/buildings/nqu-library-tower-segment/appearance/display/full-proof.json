@@ -1,0 +1,53 @@
+{
+  "archive_commit": "69fb3d7e2a20128f25897d219e31d1eb9d36ded2",
+  "tool": "Pillow 13.0.0 and libwebp 1.6.0; VP8L q100 m6 exact, no metadata",
+  "fixed_manifest_sha256": "ef04ef4afa06939541a8342230c7affb604e91f7881ac4d0dd0d8b8ed557d8f9",
+  "frozen_rebuild_zip_sha256": "1fa3b254e68fb06069b6d82376c4c1dbc666e1392b69b371dfdda98950ea9a48",
+  "views": {
+    "front": {
+      "original": "previews/front.png",
+      "original_sha256": "cebfa1604fb1a74f89a587f96b4ab3b6435f8469a7d2b257a6bd4f33d8d6bc4d",
+      "original_bytes": 1660712,
+      "rgba_sha256": "a62cdf2e1d96cc6ee3a4d9262099f30d1df458cb00b8a7e27d57deeb6ad02d33",
+      "webp_sha256": "211c45f70284587bb8a5e7a2f83a6e82cda61bf3c3dd91c3295683c9162024ee",
+      "webp_bytes": 401672
+    },
+    "rear": {
+      "original": "previews/rear.png",
+      "original_sha256": "908a42905387dfe5def4e759d5a95c46b824b8f1283609463aeb0c793e9942a0",
+      "original_bytes": 1625838,
+      "rgba_sha256": "7b07b9333f4f4f4a740ccf43b2e5e654810bcc6b342f86abe149b3cf022a4b3a",
+      "webp_sha256": "aa90b31fdbd508ec7eb07d915134fec4d598d9417d6495209f0b5b5f05bd9956",
+      "webp_bytes": 368584
+    },
+    "elevation": {
+      "original": "previews/elevation.png",
+      "original_sha256": "af234fc22d2f2903aeec73d4a2e16f97b9d2cc1bc545f2a87399a3e9f3a4510a",
+      "original_bytes": 1568659,
+      "rgba_sha256": "f2a904d30f61553dc5e96dd03568d291b3399538b5b0237df22734850b608143",
+      "webp_sha256": "d4b3d763ea28308fbb554f0c9b17fb28433945c4038420f0a6a837f4d093f249",
+      "webp_bytes": 304956
+    },
+    "top": {
+      "original": "previews/top.png",
+      "original_sha256": "558cd2b3eb95c5ed523e431ee703fe4b51b4ae85d2b72867e7838de7b68b2fc4",
+      "original_bytes": 1743558,
+      "rgba_sha256": "8373624b0e2c3c7ae933d311bef91cb412de217088c2248156a493678ecf8e9d",
+      "webp_sha256": "7de4806d0d8f99f805477735ee5d2400e93369e2efe9c3733a9494ec6583927b",
+      "webp_bytes": 624160
+    }
+  },
+  "native_replay": {
+    "verified_utc": "2026-12-12",
+    "public_source_zip": true,
+    "core_and_strict_exchange": {
+      "nqu-appearance.3mf": "691f8644b5694e0a0fae7e44f6d8aa78c3858bcc9d01c317037ac874727d88f8",
+      "face-materials.json": "ffb955ea3c88b238e810f0d51771c4f403068933da778122a8783acbae975875",
+      "palette.json": "0429f33e8af74b2d532050721005144ea19170da6944efcf12e096cf4079b1f0",
+      "qa-continuous-walls/exchange-validation.json": "01f1e3fe89bf8e73d100b37104779346e77c937d424d8d19636f246b3c1297a1"
+    },
+    "original_scene_sha256": "2a59d7e458f51f9090ddd02d7c958bdb0bb5b90484ba2cc17950fe3910e9af97",
+    "four_fresh_native_pngs_match_signed_hash_and_pixels": true
+  },
+  "historical_pngs_url_base": "https://github.com/hplin50643/taiwan-buildings-3d/tree/69fb3d7e2a20128f25897d219e31d1eb9d36ded2/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%87%91%E9%96%80%E5%A4%A7%E5%AD%B8/%E9%87%91%E5%AF%A7%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nqu-library-tower-segment/appearance/previews"
+}
