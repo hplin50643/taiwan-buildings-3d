@@ -1,0 +1,71 @@
+{
+  "scope": "Display-only outputs from exact signed generated model renders, CC BY-SA 4.0 same attribution and limitations in LICENSE; source photos are not redistributed.",
+  "base": "025e3d2cc54605a778df12f9d19b5a65fec44531",
+  "before_display": {
+    "README.md": {
+      "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/025e3d2cc54605a778df12f9d19b5a65fec44531/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/nycu-huang-courtyard/README.md",
+      "sha256": "7e951a6a1c2a7ca6c7d643490f1e42f59b22c3e8d63bf76ef907bf0c09ba331b"
+    },
+    "SHA256SUMS": {
+      "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/025e3d2cc54605a778df12f9d19b5a65fec44531/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/nycu-huang-courtyard/SHA256SUMS",
+      "sha256": "d4bdd917d28db60e378b3b134a045aa07389a2386f954f5573f1ffe7e540eef4"
+    }
+  },
+  "current_signed_hashes": {
+    "model.3mf": "7cbaf4183b77920d188190de51135e714c4af03a48da4cc1a8f46b13ee419303",
+    "scene.blend": "02d5f15c4a82c9fc3de0a84a3e7fca0ea0b762e29056cf2a2231dd7fb32732cf",
+    "model.stl": "aba9539f329602c61872bfc35801040f1d432eb17ce821831f7e997980352daa",
+    "LICENSE": "e0bc89916eb9eebbb0f5948e539890246a0e54d597a3ad411c5fc8068a9cc26f",
+    "qa/source-visual-review.json": "f3bfe5700584740fa3f3899ccb263de9be7c4aa30edf99e7392cd7eba50fdec3",
+    "qa/render-manifest.json": "cb24864e4067d18888ed7a27998310ed8d069219f873156e0d1a20dbd8087440",
+    "qa/isolated-rebuild.json": "a879b653542592c5408051a1c124ad58cf13c727bf3e95c9e9f6385a2e6d8503",
+    "qa/scene-validation.json": "21a91dde2e3d7d9c4f036b93e6ff3e3e5744defab3fd8cff4e900c7431650747"
+  },
+  "views": {
+    "front": {
+      "source": "大專校院/國立陽明交通大學/光復校區/buildings/nycu-huang-courtyard/previews/front.png",
+      "source_rgba_sha256": "c429f624215350284881c3ee1c0d5e5fa5b9ffd55622a4c94c8c2c4a3d3c6906",
+      "original_sha256": "5afdf8262910ff2d7de294ad24e927e76cf635f19969f2baa13b00e770e9e9a7",
+      "original_bytes": 1915547,
+      "webp": "大專校院/國立陽明交通大學/光復校區/buildings/nycu-huang-courtyard/display/front-640.webp",
+      "webp_sha256": "3d6038ae93b48f8766e2e42bb823f48c47b2fca1e313138c9e39b325c51cc384",
+      "webp_bytes": 38756
+    },
+    "rear": {
+      "source": "大專校院/國立陽明交通大學/光復校區/buildings/nycu-huang-courtyard/previews/rear.png",
+      "source_rgba_sha256": "7aa24f0823100d89690902068f059c3f46d76b2870236ff651a58b1dd280f5ce",
+      "original_sha256": "a16c2024c71ad0cd0c13c3277f46cff5b20fe055c86a2c91620bf785d803a065",
+      "original_bytes": 1499769,
+      "webp": "大專校院/國立陽明交通大學/光復校區/buildings/nycu-huang-courtyard/display/rear-640.webp",
+      "webp_sha256": "a2a395045f8a724c4bcf9dda7476789ba7f7ef56269ee1b4957d150ac7971ce9",
+      "webp_bytes": 5756
+    },
+    "elevation": {
+      "source": "大專校院/國立陽明交通大學/光復校區/buildings/nycu-huang-courtyard/previews/elevation.png",
+      "source_rgba_sha256": "49737f01d61ec3f318d92c583b04addc8d3b249ce713988243da28443f560e07",
+      "original_sha256": "827ca6de97685fec7063512cd8d76049a01351431a64feb53b23adfc77f9b89e",
+      "original_bytes": 1676870,
+      "webp": "大專校院/國立陽明交通大學/光復校區/buildings/nycu-huang-courtyard/display/elevation-640.webp",
+      "webp_sha256": "cdbed487889f75a9ef68dc57be7624d1f27654af5d6d9390280feba098d4a73a",
+      "webp_bytes": 17902
+    },
+    "top": {
+      "source": "大專校院/國立陽明交通大學/光復校區/buildings/nycu-huang-courtyard/previews/top.png",
+      "source_rgba_sha256": "df6501142a75e3b924d8e6bac6225d4f28a442541d724eb9f0d86a7901a524fb",
+      "original_sha256": "66a25e0201a8e801253942672dd01e20bc5fff1e7aa558982cd2106419355a93",
+      "original_bytes": 1899461,
+      "webp": "大專校院/國立陽明交通大學/光復校區/buildings/nycu-huang-courtyard/display/top-640.webp",
+      "webp_sha256": "c395c6e2834dcd9709f96c28d4ed9236abe22ab92deafb305eb5020a6367298d",
+      "webp_bytes": 43204
+    },
+    "left_oblique": {
+      "source": "大專校院/國立陽明交通大學/光復校區/buildings/nycu-huang-courtyard/previews/left_oblique.png",
+      "source_rgba_sha256": "0fab8ffa88ae77ff37391ccbb7800483bd950bd26155483d4f2966bb14c48da5",
+      "original_sha256": "f826c7d4fac3961cd92c8270a0e7ebc26b983ac52e86e728ddcf5ad18023fdbe",
+      "original_bytes": 1708693,
+      "webp": "大專校院/國立陽明交通大學/光復校區/buildings/nycu-huang-courtyard/display/left_oblique-640.webp",
+      "webp_sha256": "21a4904bbc382a54e95963ff3b093544ad016046801daaac3276db558009d500",
+      "webp_bytes": 21202
+    }
+  }
+}
