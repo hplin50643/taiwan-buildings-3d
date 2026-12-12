@@ -2,12 +2,16 @@
 
 **混基座牆、樹遮長面與未知域未完成分色。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。僅兩個原面局部補色，非全棟完成。
 
+## 模型預覽
+
 | 總覽 | 背側 | 正面 |
 |---|---|---|
-|![總覽](preview.png)|![背側](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂面](top.png)|![短端屋沿](entry-detail.png)|![原短端與長面](facade-detail.png)|
-|![原平屋頂](roof-detail.png)|||
+|[![總覽](../../../../../docs/display/catalog/d1d227ebc522e6c306d169c9-640.webp)](preview.png)|[![背側](display/rear-640.webp)](rear.png)|[![正面](display/front-640.webp)](front.png)|
+|[![背面](display/back-640.webp)](back.png)|[![西側](display/west-640.webp)](west.png)|[![東側](display/east-640.webp)](east.png)|
+|[![頂面](display/top-640.webp)](top.png)|[![短端屋沿](display/entry-detail-640.webp)](entry-detail.png)|[![原短端與長面](display/facade-detail-640.webp)](facade-detail.png)|
+|[![原平屋頂](display/roof-detail-640.webp)](roof-detail.png)|||
+
+縮圖為現行補色模型的 WebP；點圖可看同角度的原尺寸 PNG。[預覽來源與校驗](display/preview-proof.json)。
 
 ## 材色範圍
 同 `ntue-mingde` 原項目，same-item、count_delta=0。**2150原三角面、STL與build_model.py字節不變**，不切面或加隱蔽窗。原公開包沒有OBJ，不因code會輸出而假稱保留。
@@ -36,3 +40,5 @@ Partial only:2 complete short end vertical roof fascia faces mediumgray;2148 oth
 ## 版本 2 名稱勘誤
 
 3MF 與 Blender 物件顯示名稱統一更正為「NTUE Mingde partial color」，並同步匯出、渲染與驗證程式的名稱。場景重新開啟與保存後，除物件名稱及非渲染執行期記錄外，網格、材質、變換、相機、燈光與字幕語義完全相同；場景檔案雜湊因此更新。原 STL、材色陣列與十張預覽位元不變，未重新渲染。原有局部補色及未試印限制不變。
+
+[版本 2 名稱勘誤與當時檔案](https://github.com/hplin50643/taiwan-buildings-3d/blob/6f711e6f81736e5c677c053b078a4134c915db37/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-mingde/VERSION-2-OBJECT-NAME-ERRATUM.json) · [轉換前原始 README](https://github.com/hplin50643/taiwan-buildings-3d/blob/c685c6a5577c93f3262cf50c8a8b0aa35256565f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-mingde/README.md)。勘誤記錄是當時的快照；現行檔案以[現行校驗表](SHA256SUMS)核對。
