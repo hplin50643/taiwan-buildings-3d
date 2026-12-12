@@ -1,0 +1,99 @@
+{
+  "source_commit": "086d54d50a7fa93bec57a41268298a110d7d7596",
+  "reproducibility": "Exact published preview SHA and separately published native clean rebuild receipts. Only displayed thumbnails are derived from these originals.",
+  "model": {
+    "scene.blend": "b7455e70b3ca1d4b05979fa118bf0f72b298d8980ca7b23c7ff5b37c5460a1df",
+    "model.stl": "a455f65f2d1ed17d16381e6c763d536d6e4bd383b80adb5ff0253144e43a2b63",
+    "model.3mf": "59ac1c6db7286b7d679ef40a40f8cffb2ea29ac15c5788a42b896a0f1100a6ac",
+    "qa/render-manifest.json": "da12c9dd0252a71798675912104b9230d41925a49ba9ec0f878435309b834a7c",
+    "qa/isolated-rebuild.json": "c9fca71cf1c0460cc0d334d4465c5235f1a1e81b440278d48a0a2f4a2e4b9374",
+    "qa/scene-validation.json": "71ca7ca618507dc9fdf20444b67b548e686d0ada8bc246013ab48f2506161833"
+  },
+  "files": [
+    {
+      "original": "previews/front.png",
+      "original_bytes": 1763118,
+      "original_sha256": "f43bcfdb776b0445d54ba6059c3141814838d68da74ab01da5396fc83538e5be",
+      "original_rgba_sha256": "4d8bdd68539649e7eb235e899534816e28fbc88bf5e7fdf2363296e1b3021245",
+      "original_size": [
+        1200,
+        1200
+      ],
+      "thumbnail": "display/front-640.webp",
+      "thumbnail_sha256": "33d43d2a22f46aee041e3df6d18c698f89bb78ad6ade9fd400d52b5bb8922b84",
+      "thumbnail_bytes": 20558,
+      "thumbnail_size": [
+        640,
+        640
+      ]
+    },
+    {
+      "original": "previews/elevation.png",
+      "original_bytes": 1576508,
+      "original_sha256": "9070f97d8a47b377d62e8e74be10e52676f839526b91fca8d77ce6ebe659ba99",
+      "original_rgba_sha256": "0988213dadc63d9b83d5eb50794964c6d95102328298663064e50a686058aeeb",
+      "original_size": [
+        1200,
+        1200
+      ],
+      "thumbnail": "display/elevation-640.webp",
+      "thumbnail_sha256": "268d555c80c43f2f1ead0e267e3207ee8a206c5162b5e1f02f9d6390093f3ea6",
+      "thumbnail_bytes": 6692,
+      "thumbnail_size": [
+        640,
+        640
+      ]
+    },
+    {
+      "original": "previews/rear.png",
+      "original_bytes": 1768631,
+      "original_sha256": "3d5abf8ae6501e363a6043d56a3f7a728a082978b58a545abb958cda9955b164",
+      "original_rgba_sha256": "710c11e297cd793eddb7ad4b38c4e7f03a7d2acc12a1052f3df361149c33e250",
+      "original_size": [
+        1200,
+        1200
+      ],
+      "thumbnail": "display/rear-640.webp",
+      "thumbnail_sha256": "4a8cea39ef5879d9af3e0b5de5dacc644b939b7fea7a5b762522ad856d13c9a7",
+      "thumbnail_bytes": 21840,
+      "thumbnail_size": [
+        640,
+        640
+      ]
+    },
+    {
+      "original": "previews/top.png",
+      "original_bytes": 1695378,
+      "original_sha256": "a1e6b6498de0d2bf0ce61de5862c31300d6da92114f72eb4daaa6cdac301ebab",
+      "original_rgba_sha256": "476db5ffabedf1f9eb95d9bcc1beb4fde79c518562f07a009658370360701bb0",
+      "original_size": [
+        1200,
+        1200
+      ],
+      "thumbnail": "display/top-640.webp",
+      "thumbnail_sha256": "2849959e04a097e9ed78cffeb47c01a25079b55e971de447a482aa559853a7fb",
+      "thumbnail_bytes": 5560,
+      "thumbnail_size": [
+        640,
+        640
+      ]
+    },
+    {
+      "original": "previews/left_oblique.png",
+      "original_bytes": 1743927,
+      "original_sha256": "65296fae2c3b6f49027f9b33e5bbb730b03b27edab11be747fa2fa630bdcd911",
+      "original_rgba_sha256": "599f7ce0cd5b608f77f2472ed0999f1e156b6ba62e7c2733f063c01f71917680",
+      "original_size": [
+        1200,
+        1200
+      ],
+      "thumbnail": "display/left_oblique-640.webp",
+      "thumbnail_sha256": "044b8912db74de88331a62574aa9af3874eb19a8f72011dbe3e74aa6b8ced84c",
+      "thumbnail_bytes": 18938,
+      "thumbnail_size": [
+        640,
+        640
+      ]
+    }
+  ]
+}
