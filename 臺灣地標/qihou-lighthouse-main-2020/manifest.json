@@ -41,8 +41,8 @@
   "public_files": [
     {
       "path": "README.md",
-      "bytes": 8799,
-      "sha256": "837778a130ba089266eb5b361044bdb4a08f27980634b431d3fd0f85457f4cf3"
+      "bytes": 9650,
+      "sha256": "bd5dc751794e8b72689f35359ab508b9884e7297e72fac9475fbd7eb7759ee04"
     },
     {
       "path": "RIGHTS-AND-RESPONSIBILITY.md",
@@ -70,9 +70,59 @@
       "sha256": "4ac1ff20c8c57ebb6707f821d59952a4cd0be0ad70f9f4cfcc0355d132e311f5"
     },
     {
+      "path": "display/full/front-elevation.webp",
+      "bytes": 313588,
+      "sha256": "846daa2df4ee5920d64ab15bc9ca46c2d3675389ae11ac55eb382b49e7daad20"
+    },
+    {
+      "path": "display/full/front.webp",
+      "bytes": 286960,
+      "sha256": "845049bc767bf245cf39f9721c45640f81673dbfd7344af14a8dcf400a4b45a2"
+    },
+    {
+      "path": "display/full/ground-plan.webp",
+      "bytes": 231708,
+      "sha256": "a911da8862fd61d8530db82c3583cf8a5ec9e5dfa34558e8d2115ecb9c40da58"
+    },
+    {
+      "path": "display/full/northeast-elevation.webp",
+      "bytes": 261816,
+      "sha256": "4478ec5761790541b372d91503b674353091cc5353fd89d2cc6ec7d0397274b6"
+    },
+    {
+      "path": "display/full/oblique.webp",
+      "bytes": 298062,
+      "sha256": "0ad56133551017ccb566110bbfb2c22f94d16b5e7106f3bbc22449085402db66"
+    },
+    {
+      "path": "display/full/rear-elevation.webp",
+      "bytes": 305934,
+      "sha256": "534009b571cdfe61c4988053ee712e1bccf9c09eadd799f97808eb9e82822740"
+    },
+    {
+      "path": "display/full/roof-oblique.webp",
+      "bytes": 241354,
+      "sha256": "c64d16bf6f4c5397b1e8696c93437e71a7a2fc28cf8e91cea58413bfae8f97a4"
+    },
+    {
+      "path": "display/full/southwest-elevation.webp",
+      "bytes": 268870,
+      "sha256": "9b45fe79c09459234bf0f9029a24dfd796022d4a577472b2d04935f45c442b78"
+    },
+    {
+      "path": "display/full/top.webp",
+      "bytes": 415812,
+      "sha256": "7dbecda1b668ac30d5bfffd32a930222d49341e1de8e3a1ae723aea6d3409989"
+    },
+    {
       "path": "display/ground-plan-640.webp",
       "bytes": 3966,
       "sha256": "6a2f993ea76ec5dbc1ca7d005800269cdcf2588bc49bdc84392b04d581743a84"
+    },
+    {
+      "path": "display/lossless-proof.json",
+      "bytes": 5918,
+      "sha256": "c741aee742d9072ecee7ee1a21df3799a2f3a6fd23d92cd77caa528a4753939b"
     },
     {
       "path": "display/northeast-elevation-640.webp",
@@ -148,51 +198,6 @@
       "path": "parameters.json",
       "bytes": 1961,
       "sha256": "fbe50a75773ecc0a9a130d7b6a225bdf4585a74b5737ab3b83bef2510fe10dad"
-    },
-    {
-      "path": "previews/front-elevation.png",
-      "bytes": 1188492,
-      "sha256": "662f91c51fb134c8f00bb418450d5a0eee49d31e5d16af803ed8996fc14ca8a9"
-    },
-    {
-      "path": "previews/front.png",
-      "bytes": 1198539,
-      "sha256": "b39cbf94f140cfd17f98abd99206e52ea485cee2c2dad958917387ea8e1b0114"
-    },
-    {
-      "path": "previews/ground-plan.png",
-      "bytes": 1078557,
-      "sha256": "50cafe67d90bf54936eb15ca790ef4769680103063e49b29925b146fb579aead"
-    },
-    {
-      "path": "previews/northeast-elevation.png",
-      "bytes": 1143382,
-      "sha256": "66892b16f6eea9a277b148628cf4a5e7198e19483f25d4e282c602ddbec7db6e"
-    },
-    {
-      "path": "previews/oblique.png",
-      "bytes": 1194093,
-      "sha256": "b9b091c83aa74455c67f3628378dfbcabef90f1bc0b02d3c94dc3b4a593fc55c"
-    },
-    {
-      "path": "previews/rear-elevation.png",
-      "bytes": 1171055,
-      "sha256": "2eb663f37e92c5a289ba93d309242d0d85c83442d04148328e99736edfcb6ca7"
-    },
-    {
-      "path": "previews/roof-oblique.png",
-      "bytes": 1162490,
-      "sha256": "a029a67cf2b1a94c64f65d497c3dacb93310a40d1a8885282c816b3a3b9c5552"
-    },
-    {
-      "path": "previews/southwest-elevation.png",
-      "bytes": 1155501,
-      "sha256": "1dc190b3a6be760bd91148034a08043d2fc945232b080a55c89b2bf7f4a958b4"
-    },
-    {
-      "path": "previews/top.png",
-      "bytes": 1236590,
-      "sha256": "8f4942381f5cc9281e2d36851aa136ca4e3d57f2a5797899ef1905394891f720"
     },
     {
       "path": "qa-probes.json",
@@ -380,9 +385,14 @@
       "sha256": "16c8ea2afcfc02ddb40bbd0558dbc6552bf8521474bc6c29ede1a996fb604c1f"
     },
     {
+      "path": "verify_qihou_full.py",
+      "bytes": 7559,
+      "sha256": "cd70bb9d9dc741b89c4caeb0f3bb2ad8f093458c69a769f95ebf3adb6e4b4ee2"
+    },
+    {
       "path": "verify_reproducibility.py",
-      "bytes": 3505,
-      "sha256": "ff5fb7aab49d5a11882e885d601be6ca8ecf091dce8904a2375627cff437c085"
+      "bytes": 317,
+      "sha256": "fe407b4ed06a2ee36aa03836fedc3f1b89b82d17083ac8c975937e2f816414b1"
     }
   ],
   "source_pixels_or_private_workflow_included": false,

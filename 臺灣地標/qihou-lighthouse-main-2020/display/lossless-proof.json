@@ -1,0 +1,139 @@
+{
+  "schema": "qihou-full-webp-release-v1",
+  "original_full_previews_commit": "f8e1dbe99efe279d405be5fe603adc1468d409ff",
+  "preserved_sha256": {
+    "qa/clean-public-rebuild-validation.json": "ac1803b33a4fb0ee2f75a1bc2a71991a597375cc6c25c1530a982e0af5b30b8e",
+    "qa/png-metadata-validation.json": "d0519fc84225acfb01468e38bd8319989be492cef21e232227c3aa66606ba89d",
+    "qa/saved-scene-render-validation.json": "06f539cae6847351e5e3336f7139b2f61c2ce7460cdf5d8567f5a84f6e4d7f52",
+    "qa/material-correction-validation.json": "1047fae58ce5db503f19c9dee8a85b3f68c876eaab808d3795e0024a25d6dfcd",
+    "qa/lighthouse-layout-validation.json": "c5ae50d37daffbe1130bded7f51c7ff2c7e6ea5464334eb50932556c5b73e1ba",
+    "material-correction-baseline.json": "a47337c1d785b351256399b4ff856a8bd11b4e3721e460e4fa19877830a55410",
+    "RIGHTS-AND-RESPONSIBILITY.md": "fc21091e9f3baa644e9158e8817a15f678438c0516ad142b447148b79dae6ddc",
+    "qihou-lighthouse-main-2020.stl": "dbaa1979f69d170d9e5df5c1d7c45a93f8480386393d145f3f7af7b1ca9ff9f8",
+    "qihou-lighthouse-main-2020.blend": "d91cd2c8eed275e8068fa7a11a5d1638e0e35147f1f918f90299818bffccb547",
+    "qihou-lighthouse-main-2020.3mf": "9ca74da576e14d36abc3b8f699504ae3d906d67a5c89126cd7b69b2286a1e7b2",
+    "mesh-data.npz": "28a8e993fe4a902c331abbd5e623aca1ae2d931751f911b5e7fcf633ac3b4f7b",
+    "construction-parts.json": "cecb96e427206a9a727979af4c788a025273798345d9b9e20bb997f4c4a6e754",
+    "editable-parts.json": "d773da35c6d4d645705da13e6bed52608fb17c75e91cc29097cdddfc5e99a4e5",
+    "build-summary.json": "227e82bce5dc015bba833ef7cf0f6c450a28c0470d267092d2144fce5d9a62e9"
+  },
+  "files": [
+    {
+      "file": "previews/front-elevation.png",
+      "webp": "display/full/front-elevation.webp",
+      "dims": [
+        1100,
+        920
+      ],
+      "png_bytes": 1188492,
+      "png_sha256": "662f91c51fb134c8f00bb418450d5a0eee49d31e5d16af803ed8996fc14ca8a9",
+      "webp_bytes": 313588,
+      "webp_sha256": "846daa2df4ee5920d64ab15bc9ca46c2d3675389ae11ac55eb382b49e7daad20",
+      "rgba_sha256": "0405442b621ee86bcdf3c159da11741fbd745bbdc13b6f10b80b209bd9e0a1fe"
+    },
+    {
+      "file": "previews/front.png",
+      "webp": "display/full/front.webp",
+      "dims": [
+        1100,
+        920
+      ],
+      "png_bytes": 1198539,
+      "png_sha256": "b39cbf94f140cfd17f98abd99206e52ea485cee2c2dad958917387ea8e1b0114",
+      "webp_bytes": 286960,
+      "webp_sha256": "845049bc767bf245cf39f9721c45640f81673dbfd7344af14a8dcf400a4b45a2",
+      "rgba_sha256": "3c72dfe3f6dcab7cbfa345b5de819fff8fbd2546d2794da2bb10bde6f0087030"
+    },
+    {
+      "file": "previews/ground-plan.png",
+      "webp": "display/full/ground-plan.webp",
+      "dims": [
+        1100,
+        920
+      ],
+      "png_bytes": 1078557,
+      "png_sha256": "50cafe67d90bf54936eb15ca790ef4769680103063e49b29925b146fb579aead",
+      "webp_bytes": 231708,
+      "webp_sha256": "a911da8862fd61d8530db82c3583cf8a5ec9e5dfa34558e8d2115ecb9c40da58",
+      "rgba_sha256": "0d596811b436728dafb5ae1ab218eb0325ca019be87f5e6026db4c9059eb54b9"
+    },
+    {
+      "file": "previews/northeast-elevation.png",
+      "webp": "display/full/northeast-elevation.webp",
+      "dims": [
+        1100,
+        920
+      ],
+      "png_bytes": 1143382,
+      "png_sha256": "66892b16f6eea9a277b148628cf4a5e7198e19483f25d4e282c602ddbec7db6e",
+      "webp_bytes": 261816,
+      "webp_sha256": "4478ec5761790541b372d91503b674353091cc5353fd89d2cc6ec7d0397274b6",
+      "rgba_sha256": "e6521a7f50943383388ff53759ffe01b858eaab03f57734cb19cf37de6bd77bd"
+    },
+    {
+      "file": "previews/oblique.png",
+      "webp": "display/full/oblique.webp",
+      "dims": [
+        1100,
+        920
+      ],
+      "png_bytes": 1194093,
+      "png_sha256": "b9b091c83aa74455c67f3628378dfbcabef90f1bc0b02d3c94dc3b4a593fc55c",
+      "webp_bytes": 298062,
+      "webp_sha256": "0ad56133551017ccb566110bbfb2c22f94d16b5e7106f3bbc22449085402db66",
+      "rgba_sha256": "0ab538795f68c2343039fe69290e2cc126e763cfcb95ee349bdaf722287b0779"
+    },
+    {
+      "file": "previews/rear-elevation.png",
+      "webp": "display/full/rear-elevation.webp",
+      "dims": [
+        1100,
+        920
+      ],
+      "png_bytes": 1171055,
+      "png_sha256": "2eb663f37e92c5a289ba93d309242d0d85c83442d04148328e99736edfcb6ca7",
+      "webp_bytes": 305934,
+      "webp_sha256": "534009b571cdfe61c4988053ee712e1bccf9c09eadd799f97808eb9e82822740",
+      "rgba_sha256": "379d8a6ded9181401a3a395e202056a57065fefad618c9f4a438c735aa98d69f"
+    },
+    {
+      "file": "previews/roof-oblique.png",
+      "webp": "display/full/roof-oblique.webp",
+      "dims": [
+        1100,
+        920
+      ],
+      "png_bytes": 1162490,
+      "png_sha256": "a029a67cf2b1a94c64f65d497c3dacb93310a40d1a8885282c816b3a3b9c5552",
+      "webp_bytes": 241354,
+      "webp_sha256": "c64d16bf6f4c5397b1e8696c93437e71a7a2fc28cf8e91cea58413bfae8f97a4",
+      "rgba_sha256": "95a5d00c55625ee5c43b8096c00d6c95f66a80559232962e8ffe85dcab4679e7"
+    },
+    {
+      "file": "previews/southwest-elevation.png",
+      "webp": "display/full/southwest-elevation.webp",
+      "dims": [
+        1100,
+        920
+      ],
+      "png_bytes": 1155501,
+      "png_sha256": "1dc190b3a6be760bd91148034a08043d2fc945232b080a55c89b2bf7f4a958b4",
+      "webp_bytes": 268870,
+      "webp_sha256": "9b45fe79c09459234bf0f9029a24dfd796022d4a577472b2d04935f45c442b78",
+      "rgba_sha256": "5a03b2d8a94743642a2b3ffa42b50d4761bf882b33afa83cd510e4dd522d5e6e"
+    },
+    {
+      "file": "previews/top.png",
+      "webp": "display/full/top.webp",
+      "dims": [
+        1100,
+        920
+      ],
+      "png_bytes": 1236590,
+      "png_sha256": "8f4942381f5cc9281e2d36851aa136ca4e3d57f2a5797899ef1905394891f720",
+      "webp_bytes": 415812,
+      "webp_sha256": "7dbecda1b668ac30d5bfffd32a930222d49341e1de8e3a1ae723aea6d3409989",
+      "rgba_sha256": "6222208a8875260a2dc662c7b531714e6660730f820f5c0a76391c33fa5f8f23"
+    }
+  ]
+}

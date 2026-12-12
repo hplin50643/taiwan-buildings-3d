@@ -2,20 +2,17 @@
 
 ## 模型預覽
 
-以下為現行模型渲染圖。以 WebP 顯示縮圖，點選可開啟供重建校驗的原尺寸 PNG。 / Click a WebP preview to open the original-size PNG. [檔案校驗碼](SHA256SUMS)。
+以下九張均由現行模型渲染，並非來源照片。點選 WebP 縮圖可開啟原尺寸無損 WebP。 / Click a thumbnail to open the original-size lossless WebP. [檔案校驗碼](SHA256SUMS)。
 
 | 視角 1 | 視角 2 | 視角 3 |
 | --- | --- | --- |
-| [![入口斜視 / Entrance oblique](../../docs/display/catalog/968c36ef5a64acb8ed6f3dd8-640.webp)](previews/front.png)<br>入口斜視 / Entrance oblique | [![背面斜視 / Rear oblique](display/oblique-640.webp)](previews/oblique.png)<br>背面斜視 / Rear oblique | [![屋頂斜視 / Roof oblique](display/roof-oblique-640.webp)](previews/roof-oblique.png)<br>屋頂斜視 / Roof oblique |
-| [![東南正立面 / SE front](display/front-elevation-640.webp)](previews/front-elevation.png)<br>東南正立面 / SE front | [![西北背立面 / NW rear](display/rear-elevation-640.webp)](previews/rear-elevation.png)<br>西北背立面 / NW rear | [![西南側立面 / SW side](display/southwest-elevation-640.webp)](previews/southwest-elevation.png)<br>西南側立面 / SW side |
-| [![東北側立面 / NE side](display/northeast-elevation-640.webp)](previews/northeast-elevation.png)<br>東北側立面 / NE side | [![俯視 / Top](display/top-640.webp)](previews/top.png)<br>俯視 / Top | [![30 mm水平剖面 / Horizontal cut](display/ground-plan-640.webp)](previews/ground-plan.png)<br>30 mm水平剖面 / Horizontal cut |
+| [![入口斜視 / Entrance oblique](../../docs/display/catalog/968c36ef5a64acb8ed6f3dd8-640.webp)](display/full/front.webp)<br>入口斜視 / Entrance oblique | [![背面斜視 / Rear oblique](display/oblique-640.webp)](display/full/oblique.webp)<br>背面斜視 / Rear oblique | [![屋頂斜視 / Roof oblique](display/roof-oblique-640.webp)](display/full/roof-oblique.webp)<br>屋頂斜視 / Roof oblique |
+| [![東南正立面 / SE front](display/front-elevation-640.webp)](display/full/front-elevation.webp)<br>東南正立面 / SE front | [![西北背立面 / NW rear](display/rear-elevation-640.webp)](display/full/rear-elevation.webp)<br>西北背立面 / NW rear | [![西南側立面 / SW side](display/southwest-elevation-640.webp)](display/full/southwest-elevation.webp)<br>西南側立面 / SW side |
+| [![東北側立面 / NE side](display/northeast-elevation-640.webp)](display/full/northeast-elevation.webp)<br>東北側立面 / NE side | [![俯視 / Top](display/top-640.webp)](display/full/top.webp)<br>俯視 / Top | [![30 mm水平剖面 / Horizontal cut](display/ground-plan-640.webp)](display/full/ground-plan.webp)<br>30 mm水平剖面 / Horizontal cut |
 
 Original, source-bounded exterior approximation of **one complete connected building**: the octagonal lighthouse tower, short linking neck, and entire one-storey office/exhibition wing. It is **not a tower-only fragment, full precinct, current-2026 survey, complete interior or physically print-certified object**.
 
-## 模型預覽 / Model gallery
-
-以下九張均為本模型的渲染圖，並非原始來源照片。水平剖面取自實際模型網格的 z = 30 mm 切面。
-
+水平剖面取自實際模型網格的 z = 30 mm 切面。
 
 ## Deliverables
 
@@ -23,7 +20,7 @@ Original, source-bounded exterior approximation of **one complete connected buil
 - [`qihou-lighthouse-main-2020.stl`](qihou-lighthouse-main-2020.stl): one material-free connected closed exterior mesh.
 - [`qihou-lighthouse-main-2020.3mf`](qihou-lighthouse-main-2020.3mf): same mesh with actual per-triangle base-material assignments, not a renamed STL.
 - `parameters.json`, `build_model.py`, supporting scripts and `requirements-model.txt`: public-only deterministic rebuilding; no photographs, source PDF, network, texture assets or private inputs are needed.
-- `previews/`: nine actual Blender renders, including four facade elevations, top/roof views, and a final-mesh horizontal section.
+- [`display/full/`](display/full): nine lossless full-size Blender renders, including four facade elevations, top/roof views, and a final-mesh horizontal section.
 - `qa/`: actual mesh, export, editability, privacy, projection, section/ray, negative-control and clean-rebuild checks. QA is evidence of the stated checks, not physical fabrication or legal certification.
 
 ## Completed-photo material correction
@@ -48,6 +45,8 @@ Window, door and lantern glazing is modeled as opaque attached recessed geometry
 
 Thin railing/lattice/ladder/vane and roof/canopy/balcony overhangs require printer-specific scale, support and process assessment. Horizontal section erosion and upward-growth checks are diagnostics, **not a global minimum-wall proof or slicer toolpath**. No physical print has been performed. Do not use for engineering, navigation, conservation intervention or structural safety.
 
+原尺寸 WebP 的 [像素及檔案校驗紀錄](display/lossless-proof.json) 保存來源與新檔各自的 SHA-256；[原 PNG 固定版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/f8e1dbe99efe279d405be5fe603adc1468d409ff/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/qihou-lighthouse-main-2020/previews)及[原驗證程式](https://github.com/hplin50643/taiwan-buildings-3d/blob/f8e1dbe99efe279d405be5fe603adc1468d409ff/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/qihou-lighthouse-main-2020/verify_reproducibility.py)可追溯。原生場景的 PNG 攝影輸出路徑不變，只在重建暫存目錄產生 PNG。要核對現行交付，也可執行 [完整驗證程式](verify_qihou_full.py)，它會在暫存目錄重新渲染九個角度，並重開原生場景核對。
+
 ## Rebuild
 
 Use Python 3.12 with the pinned packages and Blender 4.3.2. A separate Python containing lib3mf may be provided with `--export-python`.
@@ -57,7 +56,7 @@ python reproduce.py --out rebuilt --blender blender --export-python python
 python verify_reproducibility.py --out . --blender blender --export-python python
 ```
 
-The clean-rebuild check requires identical numeric arrays, STL bytes, component data and all nine PNG bytes/pixels. Native Blender and 3MF are checked for geometry/material equivalence and successful editing/strict readback; their container bytes are not claimed byte-identical.
+The clean-rebuild check requires identical numeric arrays, STL bytes, component data and all nine archived PNG hashes after temporary rerender and current decoded WebP pixels. Native Blender and 3MF are checked for geometry/material equivalence and successful editing/strict readback; their container bytes are not claimed byte-identical.
 
 Run only one memory-intensive chain at a time in a constrained environment. The renderer uses two threads. To edit native components, unhide the `EDITABLE authored components (hidden; overlaps pre-union)` collection; its components deliberately overlap before union. Editing them does not automatically update the final STL/3MF—change numeric parameters/code and rebuild for consistent exports.
 
@@ -67,4 +66,4 @@ Run only one memory-intensive chain at a time in a constrained environment. The 
 
 [Specific dataset 174433](https://data.gov.tw/dataset/174433) · [OGDL Taiwan v1 terms](https://data.gov.tw/license).
 
-Independent approximate exterior reconstruction; not an official model, certified survey or endorsement by the source institutions. Raw source pages, photos, logos, personnel material and private workflow records are excluded. See `sources.json`, `evidence-map.json` and `RIGHTS-AND-RESPONSIBILITY.md`.
+Independent approximate exterior reconstruction; not an official model, certified survey or endorsement by the source institutions. Raw source pages, photos, logos, personnel material and private workflow records are excluded. See `sources.json`, `evidence-map.json` and [RIGHTS-AND-RESPONSIBILITY.md](RIGHTS-AND-RESPONSIBILITY.md).
