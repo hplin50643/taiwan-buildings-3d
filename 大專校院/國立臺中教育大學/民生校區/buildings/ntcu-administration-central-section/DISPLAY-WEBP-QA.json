@@ -1,0 +1,290 @@
+{
+  "status": "PASS",
+  "from_commit": "6632f66b11b993e5dace92c6b9a3fe931148318a",
+  "source_subtree": "fe5ff1ee81398c2f3ccc7b03337dfb72ff61f804",
+  "source_original_no_text_commit": "18b1d2f072f02770d3008be2b45f95abf78253be",
+  "scope": "大專校院/國立臺中教育大學/民生校區/buildings/ntcu-administration-central-section",
+  "native_renderer": {
+    "name": "Blender",
+    "version": "4.3.2",
+    "engine": "Cycles",
+    "samples": 48,
+    "cpu_only": true,
+    "seed": 0,
+    "no_denoise": true,
+    "script_sha256": "419636b4299a92c93c6f58e9cc37f4e631c2b2ff68e517017a283fb36f7e1c6d",
+    "input_mesh_sha256": "ae8c7a2b641ddccc5687d958f67455631622373d26872997ab1f4a94d77f6623",
+    "input_palette_sha256": "3af9f9d1fec398313fa4c2302900a8c825913e66c7dc253bf77befa50d3b9074",
+    "native_scene_sha256_unchanged": "917575a0a13fc084363031b280ff32c03d0dc0c4ff58e764a0798f451ed735ed",
+    "original_framing_qa_reproduced_exact_bytes": true
+  },
+  "geometry_or_material_change": false,
+  "partial_coloring_limit": "Only 4 sloped front coping triangles colored; 7132 neutral, entrance fragment only.",
+  "earlier_frozen_manifest_preserved_exact": {
+    "path": "FREEZE-MANIFEST.json",
+    "verified_entries": 48,
+    "historical_unprefixed_commit": "18b1d2f072f02770d3008be2b45f95abf78253be",
+    "historical_entries_recovered": 14
+  },
+  "original_qa_files_unchanged": {
+    "DELIVERY-QA.json": "2ca1b6370365deca9f98f6861de664b8570e6990dedaed936bd9131010644e4e",
+    "NO-TEXT-QA.json": "aeb92e4f7f779c394a356971b71f203d969c5522923695d72babd3c875aba9ea"
+  },
+  "archived_unchanged_pre_webp_SHA256SUMS": {
+    "path": "qa-archive/SHA256SUMS.pre-webp.txt",
+    "sha256": "90289ab111dd556ae81fe829627c48c18e7ce06ca48062fea61eedb097c43e4f",
+    "old_PNG_filenames_resolve_at_pinned_commit": true
+  },
+  "thumbnail_quality": 92,
+  "thumbnail_resample": "Pillow LANCZOS",
+  "maximum_thumbnail_dimension": 640,
+  "reused_exact_catalog_cover": "docs/display/catalog/1763411524444b606e57d873-640.webp",
+  "historical_monochrome_paths_preserved": [
+    "previews/elevation.png",
+    "previews/front.png",
+    "previews/rear.png",
+    "previews/top.png"
+  ],
+  "views": [
+    {
+      "previous_png": "back.png",
+      "previous_png_commit": "6632f66b11b993e5dace92c6b9a3fe931148318a",
+      "previous_png_bytes": 959141,
+      "previous_png_git_blob": "28c9cc3c76134e81176b43e4aef1bd40bc7c3c72",
+      "previous_png_sha256": "3484f51b4b9c27be57ba50a7e9def066dac995e5f625aff4b9fdbcb439348649",
+      "fresh_render_png_sha256": "143e29c6fd26455385d02603ee74601b9fcbe16f56e52a40f20b62efebb96a8e",
+      "rgba_order": "row-major RGBA8",
+      "rgba_sha256": "ad0e0346fdf4158926b2656b5d0291541c545c9358bd1c7bad33feee2ea51b9b",
+      "full_resolution_path": "full-res/back.webp",
+      "full_resolution_dimensions": [
+        1200,
+        900
+      ],
+      "full_resolution_bytes": 375268,
+      "full_resolution_sha256": "1d8b8e6609d28e5ce4bb8e7a8df62d92892bf4b7c614e690c1b40763de9f1212",
+      "thumbnail_path": "display/back-640.webp",
+      "thumbnail_dimensions": [
+        640,
+        480
+      ],
+      "thumbnail_sha256": "0fcb359c5a536040b4b32c100476b6267d31498a57725c1a8f08193b9af5e6f6",
+      "thumbnail_bytes": 3094
+    },
+    {
+      "previous_png": "east.png",
+      "previous_png_commit": "6632f66b11b993e5dace92c6b9a3fe931148318a",
+      "previous_png_bytes": 667046,
+      "previous_png_git_blob": "8cee5f0815de0c3a4c31f9278d36451570797dc7",
+      "previous_png_sha256": "a6557ef61f547fef651bd624c6502ed8a95499fd8826b9d577ec6d3346eeab08",
+      "fresh_render_png_sha256": "26d112d62e302b62c7b99930f395c69bf7fa2e2275006e1a50c07f73585a2e55",
+      "rgba_order": "row-major RGBA8",
+      "rgba_sha256": "41a3cecc9538b92fb32432dbe51be41a04200fb298cd7a7e046bb0f13b6281f0",
+      "full_resolution_path": "full-res/east.webp",
+      "full_resolution_dimensions": [
+        1200,
+        900
+      ],
+      "full_resolution_bytes": 177532,
+      "full_resolution_sha256": "59b6b8ce3c41d0929e8a2b75ff0a9991aa79ffb5ce7c0b948050a51a58d95ca0",
+      "thumbnail_path": "display/east-640.webp",
+      "thumbnail_dimensions": [
+        640,
+        480
+      ],
+      "thumbnail_sha256": "a4defe486043f6f4c93b3035cc45809644a987859e698f561b36b12617e6b4ed",
+      "thumbnail_bytes": 1858
+    },
+    {
+      "previous_png": "entry-detail.png",
+      "previous_png_commit": "6632f66b11b993e5dace92c6b9a3fe931148318a",
+      "previous_png_bytes": 1536200,
+      "previous_png_git_blob": "8648c8744afd1cd6eccb8b570ac7a2fe72751459",
+      "previous_png_sha256": "3e89da5d58672350178fa66bab7a9071db089decf9e5e6171c9dab9172b7fbb9",
+      "fresh_render_png_sha256": "c3dfa2ef5a00c32ac67f1a66addfe1528b6efd9ee604fdc06153b711cdd54155",
+      "rgba_order": "row-major RGBA8",
+      "rgba_sha256": "9f69f6c20ed020447a53c1b61968735517f25929193e308779c74e6fff5bad4b",
+      "full_resolution_path": "full-res/entry-detail.webp",
+      "full_resolution_dimensions": [
+        1200,
+        900
+      ],
+      "full_resolution_bytes": 821056,
+      "full_resolution_sha256": "4095ed8597b275d6488d679fede70b05fca0528ba8d87216530d95176ad04fdd",
+      "thumbnail_path": "display/entry-detail-640.webp",
+      "thumbnail_dimensions": [
+        640,
+        480
+      ],
+      "thumbnail_sha256": "4b2a65bf93d3030b9a358637b876b780059aec8056e8990fd55340707018634b",
+      "thumbnail_bytes": 23080
+    },
+    {
+      "previous_png": "facade-detail.png",
+      "previous_png_commit": "6632f66b11b993e5dace92c6b9a3fe931148318a",
+      "previous_png_bytes": 1631748,
+      "previous_png_git_blob": "60292a89fefc4cdbee0762ebdedcbcc6810f7d53",
+      "previous_png_sha256": "d9283f4efd5d4b2c43321dfb1f88923edcd33aa1765c8bf471fa843b49346732",
+      "fresh_render_png_sha256": "60f9bf98cdde9c913f57b75ae6345f1639e4c0666348dc6873558aa9ba8c96bf",
+      "rgba_order": "row-major RGBA8",
+      "rgba_sha256": "e351e6ab4e8a743854cb6f3549f17b97172358e0a4e6f9c9b4f03a4363d49b09",
+      "full_resolution_path": "full-res/facade-detail.webp",
+      "full_resolution_dimensions": [
+        1200,
+        900
+      ],
+      "full_resolution_bytes": 918746,
+      "full_resolution_sha256": "df0d1a73a950334929cb0390311fab0b5a6126a77b1f96560ef6fe63d49374a2",
+      "thumbnail_path": "display/facade-detail-640.webp",
+      "thumbnail_dimensions": [
+        640,
+        480
+      ],
+      "thumbnail_sha256": "b842c49ce518fd9c5c73bf0f389c3278b1ee4ef755a638d11883ab704d3aefc2",
+      "thumbnail_bytes": 25728
+    },
+    {
+      "previous_png": "front.png",
+      "previous_png_commit": "6632f66b11b993e5dace92c6b9a3fe931148318a",
+      "previous_png_bytes": 1000239,
+      "previous_png_git_blob": "e9ebf85afa823e9c29d72f8e4dd2483674222563",
+      "previous_png_sha256": "09a158a3944b550b3550c92cdb8ee7a093b4e9e801af5acde5c356bcd40bfde0",
+      "fresh_render_png_sha256": "05c147507abc14078dd3e164e8ec72fda4871b901e6ec4ed4850bc0f13c50f0c",
+      "rgba_order": "row-major RGBA8",
+      "rgba_sha256": "91c0899a1c714c3e8cf99823b066014a1ea958f3039d68088848d4faee1f383a",
+      "full_resolution_path": "full-res/front.webp",
+      "full_resolution_dimensions": [
+        1200,
+        900
+      ],
+      "full_resolution_bytes": 459326,
+      "full_resolution_sha256": "d128024a61f65282d5c10fab3e854e0dff6f3f4283cbbc5ef1f0f955032a3847",
+      "thumbnail_path": "display/front-640.webp",
+      "thumbnail_dimensions": [
+        640,
+        480
+      ],
+      "thumbnail_sha256": "ed99d4c914332d5aafb2bf95e88c6ac68cab67316c1bf80455711bf8505f53ba",
+      "thumbnail_bytes": 14198
+    },
+    {
+      "previous_png": "preview.png",
+      "previous_png_commit": "6632f66b11b993e5dace92c6b9a3fe931148318a",
+      "previous_png_bytes": 867132,
+      "previous_png_git_blob": "2c539a69fe340706b048192eaa954573dfc5e6f4",
+      "previous_png_sha256": "46dc2ace6e9d1d4e17db86d7462eddb089b230b98e3e8678737dfd14bdb5ea6a",
+      "fresh_render_png_sha256": "61abfaa966083fd1c1673832e85e8b9ddeebcb3f5f52e8c94d94866fd501e715",
+      "rgba_order": "row-major RGBA8",
+      "rgba_sha256": "01d72bfbb204b8faeee71d1c14d8bb356c41f0a1eafdceef49d0d7884f59eb70",
+      "full_resolution_path": "full-res/preview.webp",
+      "full_resolution_dimensions": [
+        1200,
+        900
+      ],
+      "full_resolution_bytes": 319888,
+      "full_resolution_sha256": "63f4995241947b9b1857ef2b711042710b6f214984a8e2e34157834b74b81541",
+      "thumbnail_path": "../../../../../docs/display/catalog/1763411524444b606e57d873-640.webp",
+      "thumbnail_dimensions": [
+        640,
+        480
+      ],
+      "thumbnail_sha256": "5b2e0bbec4aff65e6ef6d8372ea272d25d04d3b4f3d6ae44ac81fdc094b0e6a6",
+      "thumbnail_bytes": 11910
+    },
+    {
+      "previous_png": "rear.png",
+      "previous_png_commit": "6632f66b11b993e5dace92c6b9a3fe931148318a",
+      "previous_png_bytes": 772405,
+      "previous_png_git_blob": "96773fc6153f232ae6d80bc4b95053885aa80572",
+      "previous_png_sha256": "19fa07b9db22217b306a9b1bf97ef7abef413bd5d29933b949ecb05d941577c5",
+      "fresh_render_png_sha256": "ea7d65b20d3280ac4bd639e0001863548398925d5f28bba3ea313e5dfa4f1c83",
+      "rgba_order": "row-major RGBA8",
+      "rgba_sha256": "8ccd4fd05289bcec7c076368ca8b3bc33ed53ac1ab6f41a51b05276289c3ed7d",
+      "full_resolution_path": "full-res/rear.webp",
+      "full_resolution_dimensions": [
+        1200,
+        900
+      ],
+      "full_resolution_bytes": 248498,
+      "full_resolution_sha256": "c0c9b3b1a1c774fa21afc5d5d88e53e69b739b8fe7eac57361a63c3040755a9a",
+      "thumbnail_path": "display/rear-640.webp",
+      "thumbnail_dimensions": [
+        640,
+        480
+      ],
+      "thumbnail_sha256": "0e36bb253b901dc7fb9685ba6ccc023792cca74a2a01ef0c4006dfcf8963170c",
+      "thumbnail_bytes": 3840
+    },
+    {
+      "previous_png": "roof-detail.png",
+      "previous_png_commit": "6632f66b11b993e5dace92c6b9a3fe931148318a",
+      "previous_png_bytes": 1491981,
+      "previous_png_git_blob": "a8ce5a27f7224f718d9063bba0d0fccf62ddead7",
+      "previous_png_sha256": "d71e97619dc18a30b8709f6bed90e6677fb9fbbc8f20796e8dedc4dc6bd150d8",
+      "fresh_render_png_sha256": "a0ec9a5261a496a5ceb455cd6b7ef597e6f7027b17da66dc62e26a666ff4e546",
+      "rgba_order": "row-major RGBA8",
+      "rgba_sha256": "7d9c62ddbb5d8f21568982a4fdeb4b0e23c991b388f5cab80331039b34347971",
+      "full_resolution_path": "full-res/roof-detail.webp",
+      "full_resolution_dimensions": [
+        1200,
+        900
+      ],
+      "full_resolution_bytes": 777514,
+      "full_resolution_sha256": "17372bb557692d35dfc3f648f0a9e84527cde43e7ed5be00ed5182b2ecfe5815",
+      "thumbnail_path": "display/roof-detail-640.webp",
+      "thumbnail_dimensions": [
+        640,
+        480
+      ],
+      "thumbnail_sha256": "8b502cfc092633ca8e18bd8beeed825522cca840ac18d3eeceb8c61af533657d",
+      "thumbnail_bytes": 22716
+    },
+    {
+      "previous_png": "top.png",
+      "previous_png_commit": "6632f66b11b993e5dace92c6b9a3fe931148318a",
+      "previous_png_bytes": 831403,
+      "previous_png_git_blob": "83b4269c493ba252aa8b5d765774aded8cc548e2",
+      "previous_png_sha256": "cec23abecbae316a5ab0c9117156421ddb51933e1228744335e5670bcb450919",
+      "fresh_render_png_sha256": "6bd8e6035cbafcfa645ee9926433dea9f7c6edd85cd4b5438d73451eb3a97aaa",
+      "rgba_order": "row-major RGBA8",
+      "rgba_sha256": "7ebf344ec3d10b7990d0e6011dd71e352ed9623a74975c863f3db44d01d46230",
+      "full_resolution_path": "full-res/top.webp",
+      "full_resolution_dimensions": [
+        1200,
+        900
+      ],
+      "full_resolution_bytes": 286508,
+      "full_resolution_sha256": "d00f94483a3152163a2ae60e3dd23ad16c01d21b4924892617acd2506c7633b6",
+      "thumbnail_path": "display/top-640.webp",
+      "thumbnail_dimensions": [
+        640,
+        480
+      ],
+      "thumbnail_sha256": "153a4ac45e2d7d5027b8caae3d64d9ca31e16901732e943abe8ad2243805cb7a",
+      "thumbnail_bytes": 3328
+    },
+    {
+      "previous_png": "west.png",
+      "previous_png_commit": "6632f66b11b993e5dace92c6b9a3fe931148318a",
+      "previous_png_bytes": 673587,
+      "previous_png_git_blob": "426a7f6f011f53248f59c6e7562554e733b40d39",
+      "previous_png_sha256": "a15e1e85e509839cfb22d656704dcd14cc90f196eb9924f1bbc0b8321960917f",
+      "fresh_render_png_sha256": "f59a5cf1c745957de7b5dc437cd65a2496d7b6f04a35f0f7b57146e0b1a5977a",
+      "rgba_order": "row-major RGBA8",
+      "rgba_sha256": "d3496930da3839446933e4cbd1be01286e0fc759663619e48e75f03dd0430a4d",
+      "full_resolution_path": "full-res/west.webp",
+      "full_resolution_dimensions": [
+        1200,
+        900
+      ],
+      "full_resolution_bytes": 177030,
+      "full_resolution_sha256": "347308c8d2a246e4f8d6a79088e3823625659e58df199ba346d364f9a4a7e6ba",
+      "thumbnail_path": "display/west-640.webp",
+      "thumbnail_dimensions": [
+        640,
+        480
+      ],
+      "thumbnail_sha256": "522af4c90a360c548f8a5ff3a70a9dcaad691f6fa138c40ce6d438998373e1ac",
+      "thumbnail_bytes": 2054
+    }
+  ]
+}
