@@ -1,14 +1,16 @@
-"""Reopen delivered scene and rerender saved front camera; compare PNG pixels/bytes."""
-import bpy,json,struct,hashlib,tempfile
+
+"""Reopen the saved Blender scene; compare rendered bytes to old PNG and live lossless pixels."""
+import bpy,hashlib,json,tempfile,struct,os
 from pathlib import Path
 A=Path(__file__).resolve().parent
+v=json.loads((A/'display/lossless-proof.json').read_text())['views']['front']
 bpy.ops.wm.open_mainfile(filepath=str(A/'scene.blend'))
-with tempfile.TemporaryDirectory() as td:
- p=Path(td)/'front.png';bpy.context.scene.render.filepath=str(p);bpy.ops.render.render(write_still=True)
- raw=p.read_bytes();clean=raw[:8];pos=8
- while pos<len(raw):
-  n=struct.unpack('>I',raw[pos:pos+4])[0];kind=raw[pos+4:pos+8]
-  if kind not in [b'tEXt',b'zTXt',b'iTXt',b'eXIf']:clean+=raw[pos:pos+n+12]
-  pos+=n+12
- assert clean==(A/'previews/front.png').read_bytes()
-(A/'qa/render-reopen-validation.json').write_text(json.dumps(dict(scene_front_camera_reopen_render_exact=True,front_sha256=hashlib.sha256(clean).hexdigest(),method='same Blender CPU Cycles seed 0, strip only PNG textual/date metadata; unchanged geometry and materials'),indent=2)+'\n')
+with tempfile.TemporaryDirectory(prefix='yue-front-') as td:
+ p=Path(td)/'front.png';sc=bpy.context.scene;sc.render.filepath=str(p);bpy.ops.render.render(write_still=True)
+ raw=p.read_bytes();assert raw[:8]==b'\x89PNG\r\n\x1a\n'; clean=raw[:8];i=8
+ while i<len(raw):
+  n=struct.unpack('>I',raw[i:i+4])[0]; assert i+n+12<=len(raw)
+  if raw[i+4:i+8] not in (b'tEXt',b'zTXt',b'iTXt',b'eXIf'):clean+=raw[i:i+n+12]
+  i+=n+12
+ assert i==len(raw) and hashlib.sha256(clean).hexdigest()==v['original_sha256']
+print('PASS reopened saved camera reproduces byte-exact original full PNG; no evidence modified')

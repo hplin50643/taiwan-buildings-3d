@@ -1,0 +1,89 @@
+{
+  "archive_commit": "4e98a277c4fd3ec0794575ad445e8ed75fc1b18f",
+  "archive_package": "https://github.com/hplin50643/taiwan-buildings-3d/tree/4e98a277c4fd3ec0794575ad445e8ed75fc1b18f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-yue-han-pavilion",
+  "native": {
+    "model.stl": "fe930161127cc81f9eb11710af51c645b9554f4ecb12532f13b7ce07b533d4c7",
+    "model.3mf": "522fa5c57bbe126404a3e1cbae02f2f25e9c6a0a26f9742624f639dcf42d61a7",
+    "mesh.json": "c284f7080f859c2e738db400bec0d84172a095dee22be98cbfdd30d3e5d222f2",
+    "palette.json": "eab398bab888f29bf1cb74610b816919d75a3e79b95402923b26542036860456",
+    "scene.blend": "d22ea0df1f4becda5f1544764cf83feeef0ec7362a6264b281f5c16cec5d1082",
+    "build_model.py": "4275acac5e0ec3e6f6c941d3832f9ba5cc28e86e663a9dfdcab13b574451f419",
+    "render_model.py": "81dafa14a970582820a7474309619abb6e71f12cb3cd6b54e62aa8cfadbb5067",
+    "qa/render-manifest.json": "97decec7da504c33e45fc52b4d092b88659a8f78dc932cb300a22854457455a7",
+    "qa/render-reopen-validation.json": "688230ea41f8dc2694a5bf24ab55b3eeaaf268ac00d94cd3ae8ae738191a78c8",
+    "qa/isolated-rebuild.json": "9fe3c9d371d07fa30ba9dbee8bc9736b11afc36a60635ce072d72c7f4804fa7c",
+    "qa/scene-validation.json": "1b2551bccb11e2231cb8f28e6f52d1f6a7b62d0d78d4346a5c598372d0a1631b",
+    "qa/source-visual-review.json": "28800aef21cf8eeaea8f93c720b335616e6ead4c31105de6b5a8af7e30029872"
+  },
+  "historical_records": {
+    "大專校院/國立清華大學/SHA256SUMS_YUEHAN_PAVILION_20261021.txt": "452c48ae3e768993186176315c99440bf22c574e",
+    "全國大專院校/publication-gallery-updates.json": "ce0e560691ab8f3ef66f110e150bc7d6734a2b49"
+  },
+  "views": {
+    "front": {
+      "original": "previews/front.png",
+      "original_sha256": "383a47f0a8509cb09d13444200d204e558e5dd5f4e1f80ddc37b1273e85087d3",
+      "original_bytes": 1678157,
+      "size": [
+        1200,
+        1200
+      ],
+      "source_rgba_sha256": "d3aa294c954a12f81ea45b2be789039250613cf5ac197f28b05366d81be3c3e0",
+      "lossless": "display/full/front.webp",
+      "lossless_sha256": "d1caad8d8e4a02d1c23846752eca5d7b147fece2c7d1ec2194283e1be950f05a",
+      "lossless_bytes": 474314
+    },
+    "rear": {
+      "original": "previews/rear.png",
+      "original_sha256": "8572d8e2f670b312ed06cc94526442bed0fc194b9ad803fda745d923569d726d",
+      "original_bytes": 1662891,
+      "size": [
+        1200,
+        1200
+      ],
+      "source_rgba_sha256": "61a1bcf7dfb53acc14ffcdb10c62bcf3bb9d5b4bc623d0df1bba3e0346a48555",
+      "lossless": "display/full/rear.webp",
+      "lossless_sha256": "b6cabbdcc7953fd460b829ee189891448ac1332146e819a2c04f150d8c8960d9",
+      "lossless_bytes": 443644
+    },
+    "elevation": {
+      "original": "previews/elevation.png",
+      "original_sha256": "b7943ac86546c963138979525acf6d5ee7bb8bfe39b78bcf8b65cc47f19d708a",
+      "original_bytes": 1554663,
+      "size": [
+        1200,
+        1200
+      ],
+      "source_rgba_sha256": "52ea829ae1040368536aac7852c9c1b6e2925331a069fa8d2a70fede0a290afd",
+      "lossless": "display/full/elevation.webp",
+      "lossless_sha256": "e1ec02483c532a34d89995aec528a5ba398595f0a87e8c036cc34d7349b0bd08",
+      "lossless_bytes": 292560
+    },
+    "top": {
+      "original": "previews/top.png",
+      "original_sha256": "6069ed37e757466b7564c8e0b5a5103218d9f9f4d7a75d957006ddf139d43ec6",
+      "original_bytes": 1533354,
+      "size": [
+        1200,
+        1200
+      ],
+      "source_rgba_sha256": "7808ec7990eac7862ac9f44a18e76f00a6254b9b2461c8f8b9a2a6bd0fba0a99",
+      "lossless": "display/full/top.webp",
+      "lossless_sha256": "69a8fbd3e8210556251549675cd6ca5b05d269b16e2025f0cec8b46a92303ba0",
+      "lossless_bytes": 375500
+    },
+    "left_oblique": {
+      "original": "previews/left_oblique.png",
+      "original_sha256": "e9d30811a82e7c3a423444f7d3337aedb6553461ec9a23e567cdf18bf363b255",
+      "original_bytes": 1665247,
+      "size": [
+        1200,
+        1200
+      ],
+      "source_rgba_sha256": "9f6a31982d7b4ae2d7fe2ec06c98907d3f46cca34325af624b8a3949fb28c4da",
+      "lossless": "display/full/left_oblique.webp",
+      "lossless_sha256": "4d1dc469c6b87a70b48b53df6a5d3c49e0fca68cc3b8f4b1f141d42407602b8c",
+      "lossless_bytes": 456624
+    }
+  }
+}
