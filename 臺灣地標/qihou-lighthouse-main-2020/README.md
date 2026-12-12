@@ -2,11 +2,13 @@
 
 ## 模型預覽
 
+以下為現行模型渲染圖。以 WebP 顯示縮圖，點選可開啟供重建校驗的原尺寸 PNG。 / Click a WebP preview to open the original-size PNG. [檔案校驗碼](SHA256SUMS)。
+
 | 視角 1 | 視角 2 | 視角 3 |
 | --- | --- | --- |
-| ![入口斜視 / Entrance oblique](previews/front.png)<br>入口斜視 / Entrance oblique | ![背面斜視 / Rear oblique](previews/oblique.png)<br>背面斜視 / Rear oblique | ![屋頂斜視 / Roof oblique](previews/roof-oblique.png)<br>屋頂斜視 / Roof oblique |
-| ![東南正立面 / SE front](previews/front-elevation.png)<br>東南正立面 / SE front | ![西北背立面 / NW rear](previews/rear-elevation.png)<br>西北背立面 / NW rear | ![西南側立面 / SW side](previews/southwest-elevation.png)<br>西南側立面 / SW side |
-| ![東北側立面 / NE side](previews/northeast-elevation.png)<br>東北側立面 / NE side | ![俯視 / Top](previews/top.png)<br>俯視 / Top | ![30 mm水平剖面 / Horizontal cut](previews/ground-plan.png)<br>30 mm水平剖面 / Horizontal cut |
+| [![入口斜視 / Entrance oblique](../../docs/display/catalog/968c36ef5a64acb8ed6f3dd8-640.webp)](previews/front.png)<br>入口斜視 / Entrance oblique | [![背面斜視 / Rear oblique](display/oblique-640.webp)](previews/oblique.png)<br>背面斜視 / Rear oblique | [![屋頂斜視 / Roof oblique](display/roof-oblique-640.webp)](previews/roof-oblique.png)<br>屋頂斜視 / Roof oblique |
+| [![東南正立面 / SE front](display/front-elevation-640.webp)](previews/front-elevation.png)<br>東南正立面 / SE front | [![西北背立面 / NW rear](display/rear-elevation-640.webp)](previews/rear-elevation.png)<br>西北背立面 / NW rear | [![西南側立面 / SW side](display/southwest-elevation-640.webp)](previews/southwest-elevation.png)<br>西南側立面 / SW side |
+| [![東北側立面 / NE side](display/northeast-elevation-640.webp)](previews/northeast-elevation.png)<br>東北側立面 / NE side | [![俯視 / Top](display/top-640.webp)](previews/top.png)<br>俯視 / Top | [![30 mm水平剖面 / Horizontal cut](display/ground-plan-640.webp)](previews/ground-plan.png)<br>30 mm水平剖面 / Horizontal cut |
 
 Original, source-bounded exterior approximation of **one complete connected building**: the octagonal lighthouse tower, short linking neck, and entire one-storey office/exhibition wing. It is **not a tower-only fragment, full precinct, current-2026 survey, complete interior or physically print-certified object**.
 
@@ -17,9 +19,9 @@ Original, source-bounded exterior approximation of **one complete connected buil
 
 ## Deliverables
 
-- `qihou-lighthouse-main-2020.blend`: native editable Blender scene, actual per-face materials, final connected mesh, plus 79 individually editable authored construction components in a hidden collection.
-- `qihou-lighthouse-main-2020.stl`: one material-free connected closed exterior mesh.
-- `qihou-lighthouse-main-2020.3mf`: same mesh with actual per-triangle base-material assignments, not a renamed STL.
+- [`qihou-lighthouse-main-2020.blend`](qihou-lighthouse-main-2020.blend): native editable Blender scene, actual per-face materials, final connected mesh, plus 79 individually editable authored construction components in a hidden collection.
+- [`qihou-lighthouse-main-2020.stl`](qihou-lighthouse-main-2020.stl): one material-free connected closed exterior mesh.
+- [`qihou-lighthouse-main-2020.3mf`](qihou-lighthouse-main-2020.3mf): same mesh with actual per-triangle base-material assignments, not a renamed STL.
 - `parameters.json`, `build_model.py`, supporting scripts and `requirements-model.txt`: public-only deterministic rebuilding; no photographs, source PDF, network, texture assets or private inputs are needed.
 - `previews/`: nine actual Blender renders, including four facade elevations, top/roof views, and a final-mesh horizontal section.
 - `qa/`: actual mesh, export, editability, privacy, projection, section/ray, negative-control and clean-rebuild checks. QA is evidence of the stated checks, not physical fabrication or legal certification.
