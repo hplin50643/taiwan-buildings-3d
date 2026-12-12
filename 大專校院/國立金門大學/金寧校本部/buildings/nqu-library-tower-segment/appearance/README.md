@@ -2,10 +2,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>[![正面](../../../../../../docs/display/catalog/1eb0df8d98a71dd03cfc0de4-640.webp)](previews/front.png) | 後坡限域延色，其餘背牆中性／同構山牆淡色延伸<br>[![背面](display/rear-640.webp)](previews/rear.png) | [![正立面](display/elevation-640.webp)](previews/elevation.png) |
-| [![頂視](display/top-640.webp)](previews/top.png) |  |  |
+| 正面<br>[![正面](../../../../../../docs/display/catalog/1eb0df8d98a71dd03cfc0de4-640.webp)](display/full/front.webp) | 後坡限域延色，其餘背牆中性／同構山牆淡色延伸<br>[![背面](display/rear-640.webp)](display/full/rear.webp) | [![正立面](display/elevation-640.webp)](display/full/elevation.webp) |
+| [![頂視](display/top-640.webp)](display/full/top.webp) |  |  |
 
-縮圖為 WebP，點圖可查看該視角有校驗碼的原尺寸 PNG；[縮圖來源及校驗](display/preview-proof.json)。
+縮圖為 WebP，點圖可查看該視角逐像素相同的原尺寸無損 WebP；[縮圖來源及校驗](display/preview-proof.json)，另有[無損圖與歷史 PNG 的對照](display/full-proof.json)。
 
 ## 本次中央後瓦坡同材質延續
 
@@ -59,3 +59,5 @@
 尺寸仍為 70 × 70 × 150 mm；原 STL、建模程式、場景及歷史 QA 保留。原層檢與薄特徵檢查本次未重跑，不能由材質 QA 代替。
 
 3MF 是同一網格的表面色，不是七個封閉分色實體、切片專案、噴頭映射或 G-code。切片 GUI、多材料路徑與實體列印未測；曲線挑簷、陽台凹槽、窗框及凸角石仍須評估材料、支撐及拆除風險，沒有保證可印或免支撐。
+
+現行無損全尺寸圖可用 `python appearance/verify_full_webp.py` 核對；Blender 腳本仍在獨立重建目錄生成原 PNG 供逐位元重播比對，原場景與檢驗記錄不改。描述前版的製造 QA 與舊校驗不代表本次圖片移轉。
