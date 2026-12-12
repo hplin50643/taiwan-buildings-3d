@@ -1,0 +1,231 @@
+{
+  "schema": 1,
+  "status": "PASS",
+  "base_commit": "7dfa7598561b69bc40b278b55822fd9f657dc18b",
+  "link_audit_sha256": "668d471fda638c77970bad90817860b7e3e11fd1874c4ae90e96bd68a6987f10",
+  "variant": "wzu-yumei-gym",
+  "scope": "Current full preview equivalence; preserve model and historical QA. PNG encoding and volatile metadata are not equated to fresh renders.",
+  "scene_qa": "PASS",
+  "reopened_preview_rgba_exact": true,
+  "history": {
+    "service_cap_commit": "b5764ce88ce2cc24f9530908c9e2e6812d0c09b0",
+    "pre_service_cap_commit": "38caa43aef914829c7c7b59716926ab94d4c3f17",
+    "pre_service_cap_old_path": "文藻外語大學/校本部/buildings/wzu-yumei-gym",
+    "service_cap_verified_files": [
+      "README.md",
+      "README.zh-TW.md",
+      "SHA256SUMS",
+      "preview.png",
+      "rear.png",
+      "front.png",
+      "back.png",
+      "west.png",
+      "east.png",
+      "top.png",
+      "entry-detail.png",
+      "facade-detail.png",
+      "roof-detail.png"
+    ],
+    "pre_service_cap_verified_files": [
+      "SHA256SUMS",
+      "COLOR-ASSIGNMENT-QA.json",
+      "COLOR-FORMAT-GEOMETRY-QA.json",
+      "COLOR-SOURCE-REGISTER.json",
+      "DELIVERY-QA.json",
+      "FRAMING-QA.json",
+      "INDEPENDENT-COLOR-VISUAL-QA.json",
+      "NO-TEXT-QA.json",
+      "ORIGINAL-MONOCHROME-README.md",
+      "README.md",
+      "README.zh-TW.md",
+      "SCENE-QA.json",
+      "appearance-materials.json",
+      "appearance.3mf",
+      "back.png",
+      "build_model.py",
+      "check_contour_validity.py",
+      "check_thin_features.py",
+      "color-mesh.npz",
+      "colorize_model.py",
+      "contour-validity-check.json",
+      "east.png",
+      "entry-detail.png",
+      "export_appearance.py",
+      "facade-detail.png",
+      "front.png",
+      "model.stl",
+      "palette.json",
+      "preview.png",
+      "previews/elevation.png",
+      "previews/front.png",
+      "previews/rear.png",
+      "previews/top.png",
+      "rear.png",
+      "render_color.py",
+      "render_preview.py",
+      "requirements.txt",
+      "roof-detail.png",
+      "scene.blend",
+      "sources.json",
+      "thin-feature-check.json",
+      "top.png",
+      "validate_color.py",
+      "validate_model.py",
+      "validation.json",
+      "verify_color_scene.py",
+      "west.png"
+    ]
+  },
+  "files": [
+    {
+      "former_png": "preview.png",
+      "former_png_sha256": "2e96463e59530a64dc947c502d38bb58c1de55ca9201ce50d1f5712a498b4fd9",
+      "former_png_bytes": 820655,
+      "former_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/b5764ce88ce2cc24f9530908c9e2e6812d0c09b0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-yumei-gym/preview.png",
+      "rgba_sha256": "86d6e63b256a4bd6fe4226270635f010974a29895dbf9ab070a432572d96bab4",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "webp": "display/full/preview.webp",
+      "webp_sha256": "3deac226e96beaa2b955c8f7d9d260dc79bd20382b2ff2740703ed732c1b3198",
+      "webp_bytes": 271020,
+      "fresh_render_rgba_exact": true
+    },
+    {
+      "former_png": "rear.png",
+      "former_png_sha256": "7dadbe22ea8ccafc6669409e833270fa8f86d952eb3dd1d17bbfc6ae85b39909",
+      "former_png_bytes": 821323,
+      "former_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/b5764ce88ce2cc24f9530908c9e2e6812d0c09b0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-yumei-gym/rear.png",
+      "rgba_sha256": "fca9f584d8935fb96a99e0dd72a77ac99d955b6cd7e8a0960e62a8836d1c54bd",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "webp": "display/full/rear.webp",
+      "webp_sha256": "fe3b37ccf0a1c96ea346da194c7e37458efaa0beba3d41c4f23489163b7c8ea4",
+      "webp_bytes": 258574,
+      "fresh_render_rgba_exact": true
+    },
+    {
+      "former_png": "front.png",
+      "former_png_sha256": "c865d1c720ff4019be0842ec556cbec012049fea3718276ac46c3fdaa9d2d225",
+      "former_png_bytes": 1024349,
+      "former_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/b5764ce88ce2cc24f9530908c9e2e6812d0c09b0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-yumei-gym/front.png",
+      "rgba_sha256": "343c1366587e1a75430d892e5a1a3df765e9725021b4fa32f2ee108f86a260ce",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "webp": "display/full/front.webp",
+      "webp_sha256": "7eff5bf5b1c684a5443d1a0f5ccdffedc4a05c68e138e0f10f264ba9f9f2d9ba",
+      "webp_bytes": 442532,
+      "fresh_render_rgba_exact": true
+    },
+    {
+      "former_png": "back.png",
+      "former_png_sha256": "2f03dd2c51555cce3752fdd68005c1691d8af2ec6cc0a21258bf08132ccef43e",
+      "former_png_bytes": 1025386,
+      "former_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/b5764ce88ce2cc24f9530908c9e2e6812d0c09b0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-yumei-gym/back.png",
+      "rgba_sha256": "a9f29bf94dc338263073033ecaf2fba66aa7d11e0d4f205c28f50a53ffcbaaf4",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "webp": "display/full/back.webp",
+      "webp_sha256": "1348e8d2b8ddc5c2fd21efd07343205fabd97e81b7825fb0735fabf7c6ca5986",
+      "webp_bytes": 433944,
+      "fresh_render_rgba_exact": true
+    },
+    {
+      "former_png": "west.png",
+      "former_png_sha256": "8825e6c1d62d77f080666d26f3ce52fdb4c587b97912404853aeedd87a9b06ef",
+      "former_png_bytes": 908349,
+      "former_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/b5764ce88ce2cc24f9530908c9e2e6812d0c09b0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-yumei-gym/west.png",
+      "rgba_sha256": "19d49b98af6f37964a1b8d0a6f3b999d090b255578b467ec2236c7669debc215",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "webp": "display/full/west.webp",
+      "webp_sha256": "c2f7d0712c4ecc7b1d870acd5592fc7432dfd9b3a132a47ec3e781f7651d03b3",
+      "webp_bytes": 316606,
+      "fresh_render_rgba_exact": true
+    },
+    {
+      "former_png": "east.png",
+      "former_png_sha256": "892a9749e749d8ccba36d2e26214cf9f565ceeba5d40a22ac25a8333a205fd08",
+      "former_png_bytes": 886023,
+      "former_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/b5764ce88ce2cc24f9530908c9e2e6812d0c09b0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-yumei-gym/east.png",
+      "rgba_sha256": "e210efb9025de7a6caa9c79c0e7900f0bc04c80ca4ec571257d744bfa98bdec5",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "webp": "display/full/east.webp",
+      "webp_sha256": "670a3b5d11ccf65de2e9a85ad690f50af09540dc5bf64d3d137ab7743fb8555b",
+      "webp_bytes": 309812,
+      "fresh_render_rgba_exact": true
+    },
+    {
+      "former_png": "top.png",
+      "former_png_sha256": "dcdbabcd4b61786d20178a5f448a6fe6bd86f5b269154e0058f3f935663542f9",
+      "former_png_bytes": 1157037,
+      "former_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/b5764ce88ce2cc24f9530908c9e2e6812d0c09b0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-yumei-gym/top.png",
+      "rgba_sha256": "043451066d493ccc9fa7f00ac3f7bd5016d1fe200919de19c8654d5de445bf53",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "webp": "display/full/top.webp",
+      "webp_sha256": "46fcfacfded95111b5215dbb847d2d81caebd599dd0ee04132fe1112fc1d2747",
+      "webp_bytes": 461566,
+      "fresh_render_rgba_exact": true
+    },
+    {
+      "former_png": "entry-detail.png",
+      "former_png_sha256": "627ab3cee42c9e5b23dae293aa2b0a76550ea366c06d76ed2f4db3edfe02346c",
+      "former_png_bytes": 1463663,
+      "former_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/b5764ce88ce2cc24f9530908c9e2e6812d0c09b0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-yumei-gym/entry-detail.png",
+      "rgba_sha256": "6942e66bbd04a3c7947c1c304971fc3b95f03f1e4f6654a3f05ccb33e285f1a5",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "webp": "display/full/entry-detail.webp",
+      "webp_sha256": "d13d6f63ed120c9223d33714cb792dd4bdcf26eb9e7eff6a334ae2906522f2e7",
+      "webp_bytes": 781158,
+      "fresh_render_rgba_exact": true
+    },
+    {
+      "former_png": "facade-detail.png",
+      "former_png_sha256": "6c9a53b6e54bdfea3ce4c3a1a0891b0190682bb657fa4f704a2f726faa5d8b3e",
+      "former_png_bytes": 1522226,
+      "former_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/b5764ce88ce2cc24f9530908c9e2e6812d0c09b0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-yumei-gym/facade-detail.png",
+      "rgba_sha256": "e809bb578d20e3c3626a12e8d954066ef9a7fea8ccaf2525cf1caf82cf9564d2",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "webp": "display/full/facade-detail.webp",
+      "webp_sha256": "ff1548ace70f61028a2d37a9c5b73917425c5b71fa667d095795ee33356f60d0",
+      "webp_bytes": 801264,
+      "fresh_render_rgba_exact": true
+    },
+    {
+      "former_png": "roof-detail.png",
+      "former_png_sha256": "a751fb34cd1d30b1c91060f5d6eca40fcc2baad7317f3d4b5bdc44f88d00043a",
+      "former_png_bytes": 1408987,
+      "former_png_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/b5764ce88ce2cc24f9530908c9e2e6812d0c09b0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-yumei-gym/roof-detail.png",
+      "rgba_sha256": "01babe853f5fd5f519dfb3e4720b363913d6f58dc83a6ec2b8bd00586deff9d6",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "webp": "display/full/roof-detail.webp",
+      "webp_sha256": "b799a5717642a68b984f8ba4fb53a7306dc872970cb383c5774a324fee22e12f",
+      "webp_bytes": 761542,
+      "fresh_render_rgba_exact": true
+    }
+  ]
+}

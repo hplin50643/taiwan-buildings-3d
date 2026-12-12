@@ -6,22 +6,22 @@
 
 中間兩原橫條高度未唯一對位，均不取；不取頂、左右、背、整磚牆、柱灰磚交界、雨庇褐框/底、主曲牆或玻璃。新證不改原球場與前腰帶例外。原工程/薄件/印製限制及舊alias全保，未作多料列印認證。來源照片私人保存，不貼圖不公開。SOURCE pending固定快照，最終獨審另檔。
 
-## 原版說明與限制
-
-# 育美體育館｜既有模型局部參考補色
-
-**局部補色未完成：僅原有球場內部分格、獨立環梁及階梯局部補色；弧牆、窗帶、設備與未知面未完成。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。同項目 `wzu-yumei-gym`／`count_delta=0`，不新增套數。
-
 ## 模型預覽
 
-以下十張為現行局部材色模型的渲染圖。點圖可開啟原尺寸 PNG；原 PNG 保留供既有重建與校驗。 [現行檔案校驗碼](SHA256SUMS) · [校驗範圍](CHECKSUM-SCOPE.md) · [縮圖核對](display/preview-proof.json)。
+以下十張為現行局部材色模型的渲染圖。點圖可開啟全解析度無失真 WebP（1200×900）；現行驗證比對解碼像素。 [現行檔案校驗碼](SHA256SUMS) · [校驗範圍](CHECKSUM-SCOPE.md) · [縮圖歷史證據](display/preview-proof.json) · [全圖驗證](display/lossless-proof.json)。
 
 | 前斜視 | 後斜視 | 正面 |
 |---|---|---|
-| [![前斜視](../../../../../docs/display/catalog/0d9854845b2f90ae6895b0bd-640.webp)](preview.png) | [![後斜視](display/rear-640.webp)](rear.png) | [![正面](display/front-640.webp)](front.png) |
-| [![背面](display/back-640.webp)](back.png) | [![西側](display/west-640.webp)](west.png) | [![東側](display/east-640.webp)](east.png) |
-| [![頂視](display/top-640.webp)](top.png) | [![原階細景](display/entry-detail-640.webp)](entry-detail.png) | [![前腰環](display/facade-detail-640.webp)](facade-detail.png) |
-| [![球場細景](display/roof-detail-640.webp)](roof-detail.png) | | |
+| [![前斜視](../../../../../docs/display/catalog/0d9854845b2f90ae6895b0bd-640.webp)](display/full/preview.webp) | [![後斜視](display/rear-640.webp)](display/full/rear.webp) | [![正面](display/front-640.webp)](display/full/front.webp) |
+| [![背面](display/back-640.webp)](display/full/back.webp) | [![西側](display/west-640.webp)](display/full/west.webp) | [![東側](display/east-640.webp)](display/full/east.webp) |
+| [![頂視](display/top-640.webp)](display/full/top.webp) | [![原階細景](display/entry-detail-640.webp)](display/full/entry-detail.webp) | [![前腰環](display/facade-detail-640.webp)](display/full/facade-detail.webp) |
+| [![球場細景](display/roof-detail-640.webp)](display/full/roof-detail.webp) | | |
+
+## 原版說明與限制
+
+### 育美體育館｜既有模型局部參考補色
+
+**局部補色未完成：僅原有球場內部分格、獨立環梁及階梯局部補色；弧牆、窗帶、設備與未知面未完成。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。同項目 `wzu-yumei-gym`／`count_delta=0`，不新增套數。
 
 ## 材色範圍
 
@@ -51,4 +51,6 @@
 
 **未實際列印。** 三展示材不是已驗證四色工程；切片材料映射、支撐、薄件強度須另驗，不能保證直接多料列印。
 
-[原發布版 README 與當時的校驗紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/b5764ce88ce2cc24f9530908c9e2e6812d0c09b0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-yumei-gym/README.md)。`README.zh-TW.md` 為同次補色簽核的舊版說明快照；現行展示請以本頁為準。
+[原發布版 README 與當時的校驗紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/b5764ce88ce2cc24f9530908c9e2e6812d0c09b0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-yumei-gym/README.md)。
+
+現行轉檔不更改模型、縮圖或渲染器。PNG 只在獨立重建輸出中生成；歷史封存的原檔與舊校驗碼仍可由 [此版補色原始套件](https://github.com/hplin50643/taiwan-buildings-3d/tree/b5764ce88ce2cc24f9530908c9e2e6812d0c09b0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-yumei-gym) 及 [補色前歷史套件](https://github.com/hplin50643/taiwan-buildings-3d/tree/38caa43aef914829c7c7b59716926ab94d4c3f17/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-yumei-gym) 查閱。歷史 QA 目錄保留原有文檔與雜湊，不是完整獨立影像套件，請從對應固定提交查找舊圖。
