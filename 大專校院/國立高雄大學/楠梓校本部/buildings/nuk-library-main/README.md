@@ -1,13 +1,19 @@
 # 高大圖資主體｜前後屏板與前廊柱側面局部補淺
 
-**局部補色未完成：僅前後屏真外平面及三前廊柱淺色；主牆、窗背與未知面未完成。非2026現況，不含低館與長橋。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。同項目`nuk-library-main`／`count_delta=0`，不新增套數。
+## 模型預覽
 
 | 前斜視 | 後斜視 | 正面 |
 |---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![前屏與柱](entry-detail.png) | ![反面屏](facade-detail.png) |
-| ![未知屋面](roof-detail.png) | | |
+| [![前斜視](../../../../../docs/display/catalog/92be7f40012b8852fa83964d-640.webp)](preview.png) | [![後斜視](display/rear-640.webp)](rear.png) | [![正面](display/front-640.webp)](front.png) |
+| [![背面](display/back-640.webp)](back.png) | [![西側](display/west-640.webp)](west.png) | [![東側](display/east-640.webp)](east.png) |
+| [![頂視](display/top-640.webp)](top.png) | [![前屏與柱](display/entry-detail-640.webp)](entry-detail.png) | [![反面屏](display/facade-detail-640.webp)](facade-detail.png) |
+| [![未知屋面](display/roof-detail-640.webp)](roof-detail.png) | | |
+
+十張皆為同一現行補色模型的 WebP 縮圖；點圖可查看原尺寸 PNG。[展示校驗與原簽核範圍](DISPLAY-CHECKSUM-SCOPE.md)。
+
+**局部補色未完成：僅前後屏真外平面及三前廊柱淺色；主牆、窗背與未知面未完成。非2026現況，不含低館與長橋。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。同項目`nuk-library-main`／`count_delta=0`，不新增套數。
+
+
 
 ## 本次前廊柱側面補色
 
@@ -43,4 +49,4 @@ Partial reference only: front125/reverse127 true screen outer-field triangles pl
 
 ## Current bounded update
 
-The original258 colored faces remain. Adds36 original vertical side triangles of three front piers, for294 colored and12302 unknown-neutral faces. Visible pale side returns are photo-supported; unseen same-pier continuity is inferred. Caps, rear piers, screen grooves, mixed walls and glazing are unchanged. Geometry and count unchanged; not fully colored or physically print-tested. Historical manifests and independent QA remain historical; current FRONT-PIER QA and manifest bind this update.
+The original258 colored faces remain. Adds36 original vertical side triangles of three front piers, for294 colored and12302 unknown-neutral faces. Visible pale side returns are photo-supported; unseen same-pier continuity is inferred. Caps, rear piers, screen grooves, mixed walls and glazing are unchanged. Geometry and count unchanged; not fully colored or physically print-tested. The signed front-pier model and images are unchanged. The [display checksum note](DISPLAY-CHECKSUM-SCOPE.md) distinguishes the frozen release from the current gallery files.
