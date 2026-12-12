@@ -4,9 +4,11 @@
 
 |  |  |  |
 | :---: | :---: | :---: |
-| ![正面透視](previews/front.png) | ![正立面](previews/front_elevation.png) | ![頂視](previews/top.png) |
+| [![正面透視](../../../../../docs/display/catalog/8f77786547f706ed3f225887-640.webp)](previews/front.png) | [![正立面](display/front_elevation-640.webp)](previews/front_elevation.png) | [![頂視](display/top-640.webp)](previews/top.png) |
 | 正面透視 | 正立面 | 頂視 |
 
+
+縮圖為 WebP，點圖可查看原尺寸 PNG；[縮圖來源及校驗](display/preview-proof.json)。
 
 - `model.stl`：單色幾何；`model.3mf`：同網格逐面色材質。
 - `scene.blend`：實際網格與隱藏可編輯原始零件，不含來源影像。
