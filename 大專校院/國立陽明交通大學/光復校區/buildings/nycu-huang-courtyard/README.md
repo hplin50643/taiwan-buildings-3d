@@ -4,8 +4,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![同一交付網格的前斜視：低圓盤舞臺、七排格柵座臺與左側半階](previews/front.png)<br>前斜視 | ![背殼斜視](previews/rear.png)<br>背殼斜視 | ![前立面](previews/elevation.png)<br>前立面 |
-| ![俯視](previews/top.png)<br>俯視 | ![左側斜視](previews/left_oblique.png)<br>左側斜視 |  |
+| [![同一交付網格的前斜視：低圓盤舞臺、七排格柵座臺與左側半階](display/front-640.webp)](previews/front.png)<br>前斜視 | [![背殼斜視](display/rear-640.webp)](previews/rear.png)<br>背殼斜視 | [![前立面](display/elevation-640.webp)](previews/elevation.png)<br>前立面 |
+| [![俯視](display/top-640.webp)](previews/top.png)<br>俯視 | [![左側斜視](display/left_oblique-640.webp)](previews/left_oblique.png)<br>左側斜視 |  |
+
+頁面使用現行模型的 WebP 縮圖；點圖可查看同一視角的原尺寸 PNG。[縮圖來源與校驗](display/preview-proof.json)。原創模型渲染及其縮圖依[原授權](LICENSE)提供。
 
 **科學三館中庭的完整獨立紀念看臺／舞臺外觀近似，不是科學三館整棟，也不是整座中庭模型。** 依2024專案刊載的完成照片製作，沒有現場測繪；個別照片拍攝日期未知，**不宣稱2026現況**。
 
