@@ -2,9 +2,11 @@
 
 ## 模型預覽
 
+以下為本包模型的實際渲染。以 WebP 顯示縮圖；點圖可開啟原尺寸 PNG，原檔保留供既有校驗。
+
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![湖面右前視角](previews/lake_right.png) |  |  |
+| [![湖面右前視角](../../../../../docs/display/catalog/27949d369603fd054c905bd3-640.webp)](previews/lake_right.png) |  |  |
 
 **新建、七色、來源限定的局部展示模型，不是全棟復原或測繪模型。**
 
@@ -42,3 +44,5 @@ blender -b -t 3 -P render_model.py
 blender -b -t 3 -P verify_scene.py
 ```
 建模腳本及原創幾何依 `LICENSE`；來源 URL 與使用邊界見 `SOURCES.md`。
+
+[STL](model.stl) · [3MF](model.3mf) · [Blender](scene.blend) · [現行檔案 SHA-256](SHA256SUMS) · [縮圖核對](display/preview-proof.json)。

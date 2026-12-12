@@ -2,9 +2,11 @@
 
 ## 模型預覽
 
+以下為本包模型的實際渲染。以 WebP 顯示縮圖；點圖可開啟原尺寸 PNG，原檔保留供既有校驗。
+
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![正面](previews/front.png) |  |  |
+| [![正面](../../../../../docs/display/catalog/c0f2cf534a921f492c5fd7e8-640.webp)](previews/front.png) |  |  |
 
 **新增幾何，不是既有模型換色。** 以 2018 年可核對正面照片建立中央入口及左右各兩跨的局部外觀研究；不是整棟、不是校園完成宣告、不是 2026 現況紀錄。
 
@@ -36,3 +38,5 @@ blender -b --python verify_scene.py
 `QA.md` 和 `qa/` 保存數位測試。懸挑屋頂、柱廊間隙、入口橫梁須由使用者在切片軟體判斷方向與支撐；0.9 mm 窗框浮雕可能被實際擠出寬度弱化。**未經 FFF 機器切片與實體試印，不能稱為免支撐或保證可印。**
 
 第三方照片與 PDF 不在交付包內；來源與取捨見 `SOURCES.md`。
+
+[STL](model.stl) · [3MF](model.3mf) · [Blender](scene.blend) · [現行檔案 SHA-256](SHA256SUMS) · [縮圖核對](display/preview-proof.json)。
