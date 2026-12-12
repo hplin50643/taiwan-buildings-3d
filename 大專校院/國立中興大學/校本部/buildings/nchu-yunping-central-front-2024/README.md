@@ -4,11 +4,11 @@
 
 |  |  |  |
 | :---: | :---: | :---: |
-| [![正面透視](../../../../../docs/display/catalog/8f77786547f706ed3f225887-640.webp)](previews/front.png) | [![正立面](display/front_elevation-640.webp)](previews/front_elevation.png) | [![頂視](display/top-640.webp)](previews/top.png) |
+| [![正面透視](../../../../../docs/display/catalog/8f77786547f706ed3f225887-640.webp)](display/full/front.webp) | [![正立面](display/front_elevation-640.webp)](display/full/front_elevation.webp) | [![頂視](display/top-640.webp)](display/full/top.webp) |
 | 正面透視 | 正立面 | 頂視 |
 
 
-縮圖為 WebP，點圖可查看原尺寸 PNG；[縮圖來源及校驗](display/preview-proof.json)。
+縮圖為 WebP，點圖可查看原尺寸無損 WebP；[固定版本的原 PNG](https://github.com/hplin50643/taiwan-buildings-3d/tree/91e385243858ddc862cba053c7dec2a4b48f8d4f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E8%88%88%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nchu-yunping-central-front-2024/previews)仍可下載；[縮圖來源及校驗](display/preview-proof.json)。
 
 - `model.stl`：單色幾何；`model.3mf`：同網格逐面色材質。
 - `scene.blend`：實際網格與隱藏可編輯原始零件，不含來源影像。
