@@ -2,20 +2,19 @@
 
 ## 模型預覽
 
-| 湖側完整北立面 | 雙翼斜視 | 完整屋頂俯視 |
-|---|---|---|
-| ![湖側完整模型](previews/front.png) | ![雙翼斜視模型](previews/oblique.png) | ![屋頂俯視模型](previews/top.png) |
-| 行政翼西立面對照 | 行政翼東立面對照 | 遊客翼東立面對照 |
-| ![行政翼西側模型](previews/admin-west.png) | ![行政翼東側模型](previews/admin-east.png) | ![遊客翼東側模型](previews/visitor-east.png) |
-| 遊客翼西立面對照 | 雙層次開放雨棚 | 地面與開口關係剖切 |
-| ![遊客翼西側模型](previews/visitor-west.png) | ![兩道開放雨棚模型](previews/canopy-detail.png) | ![模型水平剖切](previews/ground-plan.png) |
-
-**2010 完成設計的微縮外觀詮釋，不是現況測繪。** 以建築師完整 1F／2F／RF 圖、五個立面及完成建築照片交叉核對；個別照片拍攝日期未確認，不能稱為已測量的 2026 現況。設計：**Norihiko Dan and Associates**；專案頁攝影署名：**Anew Chen**（頁面層級）。
-
-## 模型預覽
+以下九張均由本包實際模型渲染；表格以 WebP 載入，點選可看供重建校驗的原尺寸 PNG。 [檔案校驗碼](SHA256SUMS)。
 
 以下九張皆來自本包的實際模型幾何與材質，**不是建築原照**。四張單翼立面暫時隱藏另一翼與地面，以實際合併網格的三角面檢視；地面關係圖是模型高度 2.5 mm 的水平剖切，不是室內平面設計。
 
+| 湖側完整北立面 | 雙翼斜視 | 完整屋頂俯視 |
+|---|---|---|
+| [![湖側完整模型](../../docs/display/catalog/2b5d9f3b64f7999b518de163-640.webp)](previews/front.png) | [![雙翼斜視模型](display/oblique-640.webp)](previews/oblique.png) | [![屋頂俯視模型](display/top-640.webp)](previews/top.png) |
+| 行政翼西立面對照 | 行政翼東立面對照 | 遊客翼東立面對照 |
+| [![行政翼西側模型](display/admin-west-640.webp)](previews/admin-west.png) | [![行政翼東側模型](display/admin-east-640.webp)](previews/admin-east.png) | [![遊客翼東側模型](display/visitor-east-640.webp)](previews/visitor-east.png) |
+| 遊客翼西立面對照 | 雙層次開放雨棚 | 地面與開口關係剖切 |
+| [![遊客翼西側模型](display/visitor-west-640.webp)](previews/visitor-west.png) | [![兩道開放雨棚模型](display/canopy-detail-640.webp)](previews/canopy-detail.png) | [![模型水平剖切](display/ground-plan-640.webp)](previews/ground-plan.png) |
+
+**2010 完成設計的微縮外觀詮釋，不是現況測繪。** 以建築師完整 1F／2F／RF 圖、五個立面及完成建築照片交叉核對；個別照片拍攝日期未確認，不能稱為已測量的 2026 現況。設計：**Norihiko Dan and Associates**；專案頁攝影署名：**Anew Chen**（頁面層級）。
 
 ## 下載與編輯
 
