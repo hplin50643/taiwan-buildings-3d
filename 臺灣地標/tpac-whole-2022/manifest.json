@@ -47,8 +47,8 @@
   "public_files": [
     {
       "path": "README.md",
-      "bytes": 5828,
-      "sha256": "0cf6530985c60ede9f4c1a9a5e0527687a3a9b445ff65c45daf56be3b202b3cc"
+      "bytes": 6813,
+      "sha256": "0e94b3fed1dde8c7214d11baf531d8dd53ac750ae8c71aa7ad1f607ec4d91667"
     },
     {
       "path": "RIGHTS-AND-RESPONSIBILITY.md",
@@ -76,6 +76,51 @@
       "sha256": "09ed017febe52e155947aa394f274bd0bdd55473de31dcb006ec5c3a6f6ae02f"
     },
     {
+      "path": "display/full/blue-side.webp",
+      "bytes": 443876,
+      "sha256": "14cabf40b6a7833218da20d07dd20a914e1198f39e159e6fbf72a372a933e63a"
+    },
+    {
+      "path": "display/full/front.webp",
+      "bytes": 468090,
+      "sha256": "50ae9c40e03ffedc5fbaad806b76dc606ad297e5c261d3814d32d1b0a70454ee"
+    },
+    {
+      "path": "display/full/globe-detail.webp",
+      "bytes": 868690,
+      "sha256": "4f7f81d083818eb66796d52341f2360e6222af45ccc42b1a9b0c1a3c1b703a1e"
+    },
+    {
+      "path": "display/full/grand-side.webp",
+      "bytes": 452532,
+      "sha256": "9a1ec7fcd85412aeefcdec0a151aa4d0497d866a7bfe7b39f6c58af32387c08d"
+    },
+    {
+      "path": "display/full/oblique.webp",
+      "bytes": 521220,
+      "sha256": "b8ed61b2bb471192cf311b319afcb3778a869359c0043b4b41c381765d252d31"
+    },
+    {
+      "path": "display/full/rear-detail.webp",
+      "bytes": 508470,
+      "sha256": "15395c1c63b0c3c066ce362a2eaf1cd9d1e6cb1dd239b23f5ec25aef847782ed"
+    },
+    {
+      "path": "display/full/rear.webp",
+      "bytes": 417650,
+      "sha256": "184d2b96e78d4ba2a4808d55dcc09fdca6d05bf960f0b6dd990161c3f3793f0c"
+    },
+    {
+      "path": "display/full/roof-oblique.webp",
+      "bytes": 545130,
+      "sha256": "c044e4f8df1c905cf88e35aeb5cb5bf52ed889e4cf9d56211a0001515957a7b9"
+    },
+    {
+      "path": "display/full/top.webp",
+      "bytes": 693552,
+      "sha256": "854ea17ea10a0d99094ee26b20cbebfdad474b24daae857da48f53411e1241eb"
+    },
+    {
       "path": "display/globe-detail-640.webp",
       "bytes": 38888,
       "sha256": "e69955560b688b2ea533c7f624fc99c2240c7dcb5bad1e5a0b53cad527d6eaee"
@@ -84,6 +129,11 @@
       "path": "display/grand-side-640.webp",
       "bytes": 14220,
       "sha256": "d3df776ac985a0a8a134b31ea609a5b05471d87bcea86f1a27a94bb462c4face"
+    },
+    {
+      "path": "display/lossless-proof.json",
+      "bytes": 8621,
+      "sha256": "57510fbf74acae9ce7df3f0b648b308801dc4591630711654bd6516e26ae6717"
     },
     {
       "path": "display/oblique-640.webp",
@@ -149,51 +199,6 @@
       "path": "parameters.json",
       "bytes": 1108,
       "sha256": "abc41e29c025bdc6a2cb8f43e344b98ea759940c19338374121adc95ec42f321"
-    },
-    {
-      "path": "previews/blue-side.png",
-      "bytes": 1382307,
-      "sha256": "03e76ec93c59f0dd3a3779562545dc54c909c4149a4cc6235e86bee85dd88265"
-    },
-    {
-      "path": "previews/front.png",
-      "bytes": 1400684,
-      "sha256": "b9cbdfb43477808e1ba538e8b9c78b830efc34e5bece4cae87b25ce1db4521a2"
-    },
-    {
-      "path": "previews/globe-detail.png",
-      "bytes": 1755494,
-      "sha256": "3d03f45ba75495e1c3ecf2697638a013348b142a34c75fe65757c4b93aff85bc"
-    },
-    {
-      "path": "previews/grand-side.png",
-      "bytes": 1386988,
-      "sha256": "b572d3693e5e14ca8ca7e09eea23c658df3b39a53485ab00130381685d5d49bc"
-    },
-    {
-      "path": "previews/oblique.png",
-      "bytes": 1443295,
-      "sha256": "1a905811b7fda121beccadf4e79d209b52f30d947b2a1ea84728fd140ea114b9"
-    },
-    {
-      "path": "previews/rear-detail.png",
-      "bytes": 1432690,
-      "sha256": "f054e2871ae4ebbe130ee3d6be007f0bbfb82e97360102ec50923f4ba69c51c4"
-    },
-    {
-      "path": "previews/rear.png",
-      "bytes": 1337284,
-      "sha256": "8e759af0e2924d9cef586f0755743908e1e56273095b48e8b0c24b1398896d2e"
-    },
-    {
-      "path": "previews/roof-oblique.png",
-      "bytes": 1482853,
-      "sha256": "875e01e7aa7046c20c9ba4d0b2b6f474aad4f20856ee8001b74da1c9cc444bb2"
-    },
-    {
-      "path": "previews/top.png",
-      "bytes": 1520286,
-      "sha256": "8dce3a199ea4af9c830b869bc33fbf7f424a343ee90e37936e3969d40ddc126d"
     },
     {
       "path": "qa-probes.json",
@@ -357,8 +362,13 @@
     },
     {
       "path": "verify_reproducibility.py",
-      "bytes": 3248,
-      "sha256": "af5e658334f12f83c07c7dc04dfd052bdc74043b5ba5eb6be6034d63f8a512ed"
+      "bytes": 3847,
+      "sha256": "e29ef36c1d6d1d39c94f894967b86351e0b891c30386c22007e0c2b9cbc4fe4e"
+    },
+    {
+      "path": "verify_tpac_full.py",
+      "bytes": 6579,
+      "sha256": "e04fc198a4b531d53f64274b62d4cbef67e072182816da741e5d064e76c396a8"
     }
   ],
   "source_pixels_or_private_workflow_included": false,
