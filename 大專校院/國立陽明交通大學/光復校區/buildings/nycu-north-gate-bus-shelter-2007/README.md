@@ -4,8 +4,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![2007北門候車亭，完整網格正面斜視](previews/front.png)<br>正面斜視 | ![後斜視](previews/rear.png)<br>後斜視 | ![正立面](previews/elevation.png)<br>正立面 |
-| ![俯視](previews/top.png)<br>俯視 | ![左前斜視](previews/left_oblique.png)<br>左前斜視 |  |
+| [![2007北門候車亭，完整網格正面斜視](display/front-640.webp)](previews/front.png)<br>正面斜視 | [![後斜視](display/rear-640.webp)](previews/rear.png)<br>後斜視 | [![正立面](display/elevation-640.webp)](previews/elevation.png)<br>正立面 |
+| [![俯視](display/top-640.webp)](previews/top.png)<br>俯視 | [![左前斜視](display/left_oblique-640.webp)](previews/left_oblique.png)<br>左前斜視 |  |
+
+頁面使用現行模型的 WebP 縮圖；點圖可查看同一視角的原尺寸 PNG。[縮圖來源與校驗](display/preview-proof.json)。原創模型渲染及其縮圖依[原授權](LICENSE)提供。
 
 **光復校區，來源限定的完整外觀近似模型。不是2020南大門／工程六館旁的植草地景候車亭，也不是2024蜷蜷亭。** 本模型依2007專案公開照片與平面／爆炸圖重建；不是測繪、施工圖、結構分析，也不宣稱2026現況或實印成功。
 

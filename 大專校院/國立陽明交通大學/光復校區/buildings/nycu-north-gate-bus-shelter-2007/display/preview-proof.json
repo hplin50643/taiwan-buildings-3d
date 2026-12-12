@@ -1,0 +1,71 @@
+{
+  "scope": "Display-only outputs from exact signed generated model renders, CC BY-SA 4.0 same attribution and limitations in LICENSE; source photos are not redistributed.",
+  "base": "c685c6a5577c93f3262cf50c8a8b0aa35256565f",
+  "before_display": {
+    "README.md": {
+      "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/c685c6a5577c93f3262cf50c8a8b0aa35256565f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/nycu-north-gate-bus-shelter-2007/README.md",
+      "sha256": "c7f5a3918edf9529b76c12a98edad0b16b210beb008cefc1b6175552f3630d0b"
+    },
+    "SHA256SUMS": {
+      "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/c685c6a5577c93f3262cf50c8a8b0aa35256565f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/nycu-north-gate-bus-shelter-2007/SHA256SUMS",
+      "sha256": "3b38b1603e1e8810ded9778efe334e57c5807df63edf25f7a0acfb5c49f6895e"
+    }
+  },
+  "current_signed_hashes": {
+    "model.3mf": "76f4f6b29dc5dd8573a5dc70a9485229a321ef2f8a231a99616e9ec43373551a",
+    "scene.blend": "a48fd3ce5ef1f52e3d34826cefe2131e4e1be738744815bce776d2090e9b2635",
+    "model.stl": "67a32e11cdda88b985c74b179945155a95c5c2463715195fcd5e232c820c1f8c",
+    "LICENSE": "267e92e2fabe46af90df0fd91d554d537166b2994663e9d55524190e757405fc",
+    "qa/source-visual-review.json": "1b6bb94adc28e31fad06360075d97d97f4fd77d42a5bb1f4414ce62b63ac4b67",
+    "qa/render-manifest.json": "a42f57a0c0efd517347c7e16f289a6dcbba7e7224d1d6817255635ea3e2f2d2d",
+    "qa/isolated-rebuild.json": "5df600bb8027aa41ecc02b56777ab040aaafbf0214e952218a6a49c3509950d7",
+    "qa/scene-validation.json": "5b081dc955e7941a6ba52afcafad4ea8c7bb9373362f0239a681b73ca9a3b7e1"
+  },
+  "views": {
+    "front": {
+      "source": "大專校院/國立陽明交通大學/光復校區/buildings/nycu-north-gate-bus-shelter-2007/previews/front.png",
+      "source_rgba_sha256": "96020afdc82ab3c9c0f8b62cc85c00f253f03b324093dc378f61ce1114185260",
+      "original_sha256": "bc15799212cc28c0d96552c1838d3f6254598e1acb8f54f5e0610d70ec6f8012",
+      "original_bytes": 1629069,
+      "webp": "大專校院/國立陽明交通大學/光復校區/buildings/nycu-north-gate-bus-shelter-2007/display/front-640.webp",
+      "webp_sha256": "4cb445b56d5136ac89d04f43412a5c0fa0f9519983bea51d944081a2a1dc9e27",
+      "webp_bytes": 9108
+    },
+    "rear": {
+      "source": "大專校院/國立陽明交通大學/光復校區/buildings/nycu-north-gate-bus-shelter-2007/previews/rear.png",
+      "source_rgba_sha256": "66aa79d78ae5c9ac8a92514f4bed030c252f27b0fb89caef5daa6d52b689a530",
+      "original_sha256": "abc42eee8496b1920c35456542be572fcba2bf9169a48426a5a2113c2926f5c2",
+      "original_bytes": 1591024,
+      "webp": "大專校院/國立陽明交通大學/光復校區/buildings/nycu-north-gate-bus-shelter-2007/display/rear-640.webp",
+      "webp_sha256": "d729a81893cdefb59c726e0fe3e2e8f114f5a69e8ddb928b4e5bf9144b4bf5aa",
+      "webp_bytes": 9084
+    },
+    "elevation": {
+      "source": "大專校院/國立陽明交通大學/光復校區/buildings/nycu-north-gate-bus-shelter-2007/previews/elevation.png",
+      "source_rgba_sha256": "3966c1def191557e94198d382ba4c767863905904a4814be34be04d8a6df207c",
+      "original_sha256": "01b727ca5c724150d0fd824f6362a4743785c0a1f7d1df48df827f597bba2136",
+      "original_bytes": 1581468,
+      "webp": "大專校院/國立陽明交通大學/光復校區/buildings/nycu-north-gate-bus-shelter-2007/display/elevation-640.webp",
+      "webp_sha256": "c22eefc9815563572bb105897cda062e1f6fb4ff486d7d17b5f3266ba478f3cd",
+      "webp_bytes": 4566
+    },
+    "top": {
+      "source": "大專校院/國立陽明交通大學/光復校區/buildings/nycu-north-gate-bus-shelter-2007/previews/top.png",
+      "source_rgba_sha256": "ed13d9c98ddfa670e1de9b36a97719124e8743a02958ad4b4c185a70e9254093",
+      "original_sha256": "5247e095d8649ab3390724f5f87015e72d8dde234e39bef62674c89a66200e5b",
+      "original_bytes": 1586490,
+      "webp": "大專校院/國立陽明交通大學/光復校區/buildings/nycu-north-gate-bus-shelter-2007/display/top-640.webp",
+      "webp_sha256": "b073fcd2c3fa2d3ef07bff3148e83540d94617617d485db1890e34718e208748",
+      "webp_bytes": 4324
+    },
+    "left_oblique": {
+      "source": "大專校院/國立陽明交通大學/光復校區/buildings/nycu-north-gate-bus-shelter-2007/previews/left_oblique.png",
+      "source_rgba_sha256": "b0b4e31484c59a11b43b2653b606723e8ab3bd16d6f1955c1122e66ecefb4d9c",
+      "original_sha256": "449bb447d3038e3d4b5616fb00f9fc56de6838689645ba022f36bbdeef15351b",
+      "original_bytes": 1597795,
+      "webp": "大專校院/國立陽明交通大學/光復校區/buildings/nycu-north-gate-bus-shelter-2007/display/left_oblique-640.webp",
+      "webp_sha256": "1f099b1a0198909b02344717a190aba49a401636ad6e5d5b0b48724b842cb64d",
+      "webp_bytes": 8294
+    }
+  }
+}
