@@ -4,8 +4,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![傅鐘鐘亭模型：正面斜視](display/front-640.webp)](previews/front.png)<br>**正面斜視** | [![傅鐘鐘亭模型：背面斜視](display/rear-640.webp)](previews/rear.png)<br>**背面斜視** | [![傅鐘鐘亭模型：正立面](display/elevation-640.webp)](previews/elevation.png)<br>**正立面** |
-| [![傅鐘鐘亭模型：左斜視](display/left_oblique-640.webp)](previews/left_oblique.png)<br>**左斜視** | [![傅鐘鐘亭模型：俯視](display/top-640.webp)](previews/top.png)<br>**俯視** | &nbsp; |
+| [![傅鐘鐘亭模型：正面斜視](display/front-640.webp)](display/full/front.webp)<br>**正面斜視** | [![傅鐘鐘亭模型：背面斜視](display/rear-640.webp)](display/full/rear.webp)<br>**背面斜視** | [![傅鐘鐘亭模型：正立面](display/elevation-640.webp)](display/full/elevation.webp)<br>**正立面** |
+| [![傅鐘鐘亭模型：左斜視](display/left_oblique-640.webp)](display/full/left_oblique.webp)<br>**左斜視** | [![傅鐘鐘亭模型：俯視](display/top-640.webp)](display/full/top.webp)<br>**俯視** | &nbsp; |
+
+點選縮圖可開啟 1200×1200 原尺寸無損 WebP。[原始 PNG 歷史存檔](https://github.com/hplin50643/taiwan-buildings-3d/tree/bc0c71c33c20692dc98a0ed9488f4612c48d0689/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-fu-bell-pavilion/previews)保留原始位元組；[簽核時的模型說明](https://github.com/hplin50643/taiwan-buildings-3d/blob/5354ee826e3c86c78b7a437c5a225f45ccb56a22/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-fu-bell-pavilion/README.md)與小圖不變。
 
 **2005–2021 歷史外觀近似・完整有限範圍鐘亭・彩色可編輯模型**。不是現況測繪，也尚未實體列印。
 
@@ -23,4 +25,13 @@
 **列印注意：需要自行檢查支撐與方向。** 懸鐘、圓盤底、環桿與上彎柱具有大幅懸空；高細柱仍可能脆弱。原始切片在曲柱最高端最後兩個檢查平面出現 0.8 mm 侵蝕警告，完整保留，不宣稱薄壁全面合格或免支撐。最底 2 mm 中性圓底為人為展示支承。
 
 ## 重建
-Python 套件見 requirements.txt；執行 `python build_model.py`、`python qa_model.py`、`python check_features.py`。以 `blender -b --python-exit-code 1 --python render_model.py` 產生場景與全部五張實際網格圖，再執行 `verify_scene.py`、`verify_render.py`。`verify_exchange.py` 需 lib3mf SDK；檢查報告不等於實體製造認證。
+歷史建模依賴見 requirements.txt；[已驗證重建環境](requirements-rebuild.txt)可在獨立目錄重建同一模型及五張歷史 PNG，保留已交付檔案不覆寫。裝好 Blender 4.3.2 與 Python 套件後：
+
+```sh
+python verify_package.py
+python verify_full_webp.py --strict-retired
+python rebuild.py --output ../fu-bell-rebuild-new --blender blender --threads 6
+blender -b -t 6 --python-exit-code 1 --python verify_render.py
+```
+
+[現行校驗表](SHA256SUMS) · [全尺寸無損圖校驗](verify_full_webp.py)。原拓樸、局部特徵、場景、交換及來源報告不變。舊校方資料和全國圖鑑發表紀錄仍記當時的 PNG 路徑及雜湊，非現行校驗清單；交換驗證需 lib3mf SDK。數位檢查不等於實體製造認證。
