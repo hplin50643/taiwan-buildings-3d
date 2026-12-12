@@ -4,14 +4,14 @@
 
 ## 模型預覽
 
-以下十張為現行局部材色模型的渲染圖。點圖可開啟原尺寸 PNG；原 PNG 保留供既有重建與校驗。 [現行檔案校驗碼](SHA256SUMS) · [縮圖核對](display/preview-proof.json)。
+以下十張為現行局部材色模型的渲染圖。點圖可開啟 1200 × 900 無失真 WebP，與已校驗的 PNG 解碼像素完全一致。 [現行校驗與歷史版本](CHECKSUM-SCOPE.md) · [檔案 SHA-256](SHA256SUMS) · [全尺寸逐張證據](display/lossless-proof.json)。
 
 | 前斜視 | 後斜視 | 正面 |
 |---|---|---|
-| [![前斜視](../../../../../docs/display/catalog/1e27d0e7c1bb5cd359cb4d83-640.webp)](preview.png) | [![後斜視](display/rear-640.webp)](rear.png) | [![正面](display/front-640.webp)](front.png) |
-| [![背面](display/back-640.webp)](back.png) | [![西側](display/west-640.webp)](west.png) | [![東側](display/east-640.webp)](east.png) |
-| [![頂視](display/top-640.webp)](top.png) | [![帆前細景](display/entry-detail-640.webp)](entry-detail.png) | [![原格框](display/facade-detail-640.webp)](facade-detail.png) |
-| [![塔孔細景](display/roof-detail-640.webp)](roof-detail.png) | | |
+| [![前斜視](../../../../../docs/display/catalog/1e27d0e7c1bb5cd359cb4d83-640.webp)](display/full/preview.webp) | [![後斜視](display/rear-640.webp)](display/full/rear.webp) | [![正面](display/front-640.webp)](display/full/front.webp) |
+| [![背面](display/back-640.webp)](display/full/back.webp) | [![西側](display/west-640.webp)](display/full/west.webp) | [![東側](display/east-640.webp)](display/full/east.webp) |
+| [![頂視](display/top-640.webp)](display/full/top.webp) | [![帆前細景](display/entry-detail-640.webp)](display/full/entry-detail.webp) | [![原格框](display/facade-detail-640.webp)](display/full/facade-detail.webp) |
+| [![塔孔細景](display/roof-detail-640.webp)](display/full/roof-detail.webp) | | |
 
 ## 材色範圍
 
@@ -42,3 +42,5 @@
 **未實際列印。** 三展示材標不是驗證過的四色列印工程，切片、材料映射、支撐和薄細部強度另驗，不保證直接多料成功。
 
 [原發布版 README 與當時的校驗紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/49cb250f7170d5b4705fa71c5cbefec2eda686d7/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-convent/README.md)。
+
+[舊版繁中 README 原文（固定歷史版本）](https://github.com/hplin50643/taiwan-buildings-3d/blob/b5764ce88ce2cc24f9530908c9e2e6812d0c09b0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-convent/README.zh-TW.md)。
