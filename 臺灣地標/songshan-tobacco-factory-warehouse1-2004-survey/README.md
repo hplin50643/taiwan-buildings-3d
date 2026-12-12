@@ -2,13 +2,13 @@
 
 ## 模型預覽
 
-以下為這個版本的模型渲染圖；以 WebP 縮圖顯示，點圖可開啟供重建校驗的原尺寸 PNG。[檔案校驗碼](SHA256SUMS)。
+以下為這個版本的模型渲染圖；以 WebP 縮圖顯示，點圖可開啟原尺寸無損 WebP。[檔案校驗碼](SHA256SUMS) · [原尺寸無損驗證](display/lossless-proof.json) · [保留原 PNG 的固定版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/f8e1dbe99efe279d405be5fe603adc1468d409ff/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/songshan-tobacco-factory-warehouse1-2004-survey/previews)。
 
 | 視角 | 視角 | 視角 |
 |---|---|---|
-| [![南西整體](../../docs/display/catalog/0b585f5b5e4553edecbc0d28-640.webp)](previews/front.png)<br>南西整體斜視 | [![北東整體](display/rear-640.webp)](previews/rear.png)<br>北東整體斜視 | [![北端](display/north-elevation-640.webp)](previews/north_elevation.png)<br>北端立面 |
-| [![南端](display/south-elevation-640.webp)](previews/south_elevation.png)<br>南端五拱廊 | [![東側](display/east-elevation-640.webp)](previews/east_elevation.png)<br>東側全立面 | [![西側](display/west-elevation-640.webp)](previews/west_elevation.png)<br>西側全立面 |
-| [![全屋頂](display/top-640.webp)](previews/top.png)<br>全屋頂俯視 | [![南段細節](display/south-detail-640.webp)](previews/south_detail.png)<br>南段局部（刻意裁切） | [![北段細節](display/north-detail-640.webp)](previews/north_detail.png)<br>北段局部（刻意裁切） |
+| [![南西整體](../../docs/display/catalog/0b585f5b5e4553edecbc0d28-640.webp)](display/full/front.webp)<br>南西整體斜視 | [![北東整體](display/rear-640.webp)](display/full/rear.webp)<br>北東整體斜視 | [![北端](display/north-elevation-640.webp)](display/full/north_elevation.webp)<br>北端立面 |
+| [![南端](display/south-elevation-640.webp)](display/full/south_elevation.webp)<br>南端五拱廊 | [![東側](display/east-elevation-640.webp)](display/full/east_elevation.webp)<br>東側全立面 | [![西側](display/west-elevation-640.webp)](display/full/west_elevation.webp)<br>西側全立面 |
+| [![全屋頂](display/top-640.webp)](display/full/top.webp)<br>全屋頂俯視 | [![南段細節](display/south-detail-640.webp)](display/full/south_detail.webp)<br>南段局部（刻意裁切） | [![北段細節](display/north-detail-640.webp)](display/full/north_detail.webp)<br>北段局部（刻意裁切） |
 
 ## 範圍及時期
 
