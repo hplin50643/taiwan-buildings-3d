@@ -2,12 +2,14 @@
 
 **局部補色未完成：僅入口雙柱原可見前皮20面淺灰；磚端鋸齒帽與玻璃未完成。不是全棟完成補色。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。同項 `ntue-dormitory-1`／`count_delta=0`，臺北校區。只第一宿舍，不借第二宿舍後面證據。處理日期非拍攝日期。
 
-| 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![入口雙柱原外皮](entry-detail.png) | ![原扇體埋柱界線](facade-detail.png) |
-| ![中性鋸齒帽及屋頂](roof-detail.png) | | |
+## 模型預覽
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![前斜視](../../../../../docs/display/catalog/ab7c178a5744eed5fe179ef7-640.webp)](preview.png)<br>**前斜視** | [![後斜視](display/rear-640.webp)](rear.png)<br>**後斜視** | [![正面](display/front-640.webp)](front.png)<br>**正面** |
+| [![背面](display/back-640.webp)](back.png)<br>**背面** | [![西側](display/west-640.webp)](west.png)<br>**西側** | [![東側](display/east-640.webp)](east.png)<br>**東側** |
+| [![頂視](display/top-640.webp)](top.png)<br>**頂視** | [![入口雙柱原外皮](display/entry-detail-640.webp)](entry-detail.png)<br>**入口雙柱原外皮** | [![原扇體埋柱界線](display/facade-detail-640.webp)](facade-detail.png)<br>**原扇體埋柱界線** |
+| [![中性鋸齒帽及屋頂](display/roof-detail-640.webp)](roof-detail.png)<br>**中性鋸齒帽及屋頂** | &nbsp; | &nbsp; |
 
 ## 材色範圍
 
@@ -30,3 +32,6 @@
 ## English limitations
 
 Very limited partial:20original outward entrance-column triangles,10per original24gon cylinder at(+/-10.5,-29),r1.3,z3..17;3150neutral. Every vertex tested against finite chordplane/tangent/z for front-facing primitive facets. Five Boolean-clipped facets survive per column; embedded shafts are NOT reconstructed. Whole coplanar components uniform. Mixed brick ends/base/pipes, tree-obscured sawtooth caps, central fan body and bands, glazing backs, rear/unknown surfaces and roofs neutral. Original3170triangles/STL/build bytes unchanged/count_delta0, only Dormitory1. No immutableOBJ although original builder generates a private isolated OBJ. Official PDF physical63 exterior images viewed;2023form date not capture. No2026current or surveyed-accuracy endorsement, no public source images/photo textures/commercial-rights inference. No actual print or validated multi-filament slicing.
+
+[本次整理前的展示與 QA 對照](https://github.com/hplin50643/taiwan-buildings-3d/blob/c685c6a5577c93f3262cf50c8a8b0aa35256565f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-dormitory-1/README.md)。
+[最初局部補色封存與當時的 README](https://github.com/hplin50643/taiwan-buildings-3d/blob/18b1d2f072f02770d3008be2b45f95abf78253be/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-dormitory-1/README.md)。
