@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "README.md",
-      "bytes": 6096,
-      "sha256": "413951495bc30d4151f257c113e7962f0f82811d2d25c78a616ad9453c447e6d"
+      "bytes": 7331,
+      "sha256": "89b9ccac9d80b16f763273051489a1d399d2662bdd9a4052c8e1542e61c5592c"
     },
     {
       "path": "asia-administration-library.3mf",
@@ -15,6 +15,101 @@
       "path": "asia-administration-library.blend",
       "bytes": 3025928,
       "sha256": "178d072c8daf62e0aac5d895b6788776131dbe4a5e169a7b346c0a29a6532d3f"
+    },
+    {
+      "path": "display/front-640.webp",
+      "bytes": 16320,
+      "sha256": "e18965d290d802091c77a4008b9cb56544b7120e7e7ea7dd86313efe8689258f"
+    },
+    {
+      "path": "display/full/front.webp",
+      "bytes": 467630,
+      "sha256": "3412e87f08e239c49e20de807f712438bbf315252b17f074d78a9296b27ea3ad"
+    },
+    {
+      "path": "display/full/left.webp",
+      "bytes": 379912,
+      "sha256": "13535bcbfa26a427c48603b7c8397d0093c5bc2cb0168c296858278f99c3adc8"
+    },
+    {
+      "path": "display/full/low-front.webp",
+      "bytes": 358346,
+      "sha256": "e1e35f85a8b904fdb3916741186b5b7c73d5ad73b968ecef296ae4e295984ea3"
+    },
+    {
+      "path": "display/full/oblique.webp",
+      "bytes": 462956,
+      "sha256": "3d56f9dd6f8961984c2094a3b9f20d6a0f235190638c005ebe4f4c30765432ff"
+    },
+    {
+      "path": "display/full/rear-oblique.webp",
+      "bytes": 405696,
+      "sha256": "70e96aecaea3fc7b9883d7b5af96b6ce6c95c1fc5d838f6f87141024eb616928"
+    },
+    {
+      "path": "display/full/rear.webp",
+      "bytes": 378432,
+      "sha256": "c614e9076eed8b4ae5735a1c225ea838a5d6f1285a6e73bfc740117451700e65"
+    },
+    {
+      "path": "display/full/right.webp",
+      "bytes": 380732,
+      "sha256": "fc8309298f90f99e99692fc47a90a7618f44ea4ff0409cf2469202db935d82b9"
+    },
+    {
+      "path": "display/full/top.webp",
+      "bytes": 527968,
+      "sha256": "503aba3bb4888754221e1e160907d9d8a5bffbf5a8f6218de7b7e0ac39bd06fa"
+    },
+    {
+      "path": "display/full/underside.webp",
+      "bytes": 257886,
+      "sha256": "58e65c12d1608a8b9b105a862c0c3fbe1c40a966cf9c0122786288f2242f74af"
+    },
+    {
+      "path": "display/left-640.webp",
+      "bytes": 16370,
+      "sha256": "a6faada8d76d82b3b6754cc21208121176521278b354d1cf841a6a80ea2b62ba"
+    },
+    {
+      "path": "display/lossless-proof.json",
+      "bytes": 7313,
+      "sha256": "817f05dc30f7fc4f65cd08f0ce6175ff127cecfde3496fb2cb1d6bca18d93e54"
+    },
+    {
+      "path": "display/low-front-640.webp",
+      "bytes": 16286,
+      "sha256": "bd5658140be2d4a50ecee5c2ad2e041c2cb94a170b52fcbae7c8a4426581837d"
+    },
+    {
+      "path": "display/oblique-640.webp",
+      "bytes": 22152,
+      "sha256": "80858b3fe9c509d27cb97aca1cb2d15a15ba576d34ac2adc7b9c2097974a60f9"
+    },
+    {
+      "path": "display/rear-640.webp",
+      "bytes": 15592,
+      "sha256": "db21bf292bc35b407af6d3d754bf6b088b8f3435ce72058a2dd4757c7eaffee8"
+    },
+    {
+      "path": "display/rear-oblique-640.webp",
+      "bytes": 23740,
+      "sha256": "c028497db5ae615fde5021246c6cb2bf95f471ae9bb82f70f704826a48e99fca"
+    },
+    {
+      "path": "display/right-640.webp",
+      "bytes": 16484,
+      "sha256": "a9d93169597ab9ae8c7007fdcfa175a13eb60d4874fc8b855b90c5f5b4b442e0"
+    },
+    {
+      "path": "display/top-640.webp",
+      "bytes": 8878,
+      "sha256": "028815b8d7a8824d6fcd3a1cd2dff14ba0bcec65b0ceeb22a6f3c6237da9534b"
+    },
+    {
+      "path": "display/underside-640.webp",
+      "bytes": 9562,
+      "sha256": "a8921bcca3b8aabe2e8586541bcdee353eff43a01a8e3a5e4ba729a52676c4c4"
     },
     {
       "path": "face-materials.csv",
@@ -45,51 +140,6 @@
       "path": "parameters.json",
       "bytes": 1397,
       "sha256": "474def33cff771588da0a84edededa9ce3de3e18808876433aa8ae8e2bacc2e9"
-    },
-    {
-      "path": "previews/front.png",
-      "bytes": 1393511,
-      "sha256": "6039b32cb75c655ad9118c72aad87d289096da94831a56eae8e034c71c776a04"
-    },
-    {
-      "path": "previews/left.png",
-      "bytes": 1359728,
-      "sha256": "a74e398ba0c865bef30c32175cbbafe1e199b505885a6a149b3219b0e5b99b61"
-    },
-    {
-      "path": "previews/low-front.png",
-      "bytes": 1323470,
-      "sha256": "299e045d8c124778f9f21db33b1243ccd688f0a91bf2e4da97013f55e2db0216"
-    },
-    {
-      "path": "previews/oblique.png",
-      "bytes": 1441835,
-      "sha256": "16dbe70eb88526e5b9af432031ddc9730d67401b152c821fa2788b82a52ec5c5"
-    },
-    {
-      "path": "previews/rear-oblique.png",
-      "bytes": 1362759,
-      "sha256": "ac1cdbd45c06dec9796d1bbea773219819cb4a2bf34eba729b5791ce2f2b2add"
-    },
-    {
-      "path": "previews/rear.png",
-      "bytes": 1276128,
-      "sha256": "5b93afc27f4d0078de1c1cf10a482496ab7881a70482ff3a60a5934ab234eb0e"
-    },
-    {
-      "path": "previews/right.png",
-      "bytes": 1371022,
-      "sha256": "890221c83462c3755637c5fbcffe9aba26639325ddffec49413d20c484141b07"
-    },
-    {
-      "path": "previews/top.png",
-      "bytes": 1405105,
-      "sha256": "50c32a61c0fadbdd65ef2604d38f5e247348c1015a4154c6e1aa5b275dc99fc1"
-    },
-    {
-      "path": "previews/underside.png",
-      "bytes": 1195963,
-      "sha256": "e2af14b14cf65a287975a93e3dd9ffd6d078504c76b25f06c93296fe49ce89fd"
     },
     {
       "path": "qa/3mf-validation.json",
@@ -158,8 +208,8 @@
     },
     {
       "path": "source/compare_rebuild.py",
-      "bytes": 1745,
-      "sha256": "807fbe7c20679c397436f9b5f7e02fba6333271dc6c65d15023fc22097379c2b"
+      "bytes": 1994,
+      "sha256": "1a40709198485b2f71fe9e37bd7931fbc5b012d999ddeddc9b85bcb02f68821d"
     },
     {
       "path": "source/export_3mf.py",
@@ -193,13 +243,18 @@
     },
     {
       "path": "source/verify_package.py",
-      "bytes": 3172,
-      "sha256": "eea6fbfa961ff06fe2ad9d777f97e9621dae1f39cbb1164356a0336320a36b93"
+      "bytes": 3414,
+      "sha256": "e0b9d93153b65b8b009b09aa67a7ce52cf09cd7cade105298c4e2f7b145ddec4"
     },
     {
       "path": "source/verify_path_buffers.py",
       "bytes": 4537,
       "sha256": "77b9710390e7de115464bcd2f8d9a06224cc5a89501236ea1fc045144ee4e0b8"
+    },
+    {
+      "path": "source/verify_webp.py",
+      "bytes": 4897,
+      "sha256": "80b6ff93caea993884c8640556ea52754ae0b5913d557948d520ae6b6be19c24"
     },
     {
       "path": "sources.json",

@@ -2,22 +2,17 @@
 
 ## 模型預覽
 
-| 正面 | 背面 | 前方斜視 |
+九張圖均由本包同一份網格渲染，不是來源照片或示意生成圖。點縮圖可開啟 1200×900 的原尺寸無損 WebP。相機方向為模型局部座標，並非測量方位。
+
+| 視角 | 視角 | 視角 |
 |---|---|---|
-| ![正面](previews/front.png) | ![背面](previews/rear.png) | ![前方斜視](previews/oblique.png) |
-| 左側 | 右側 | 俯視 |
-| ![左側](previews/left.png) | ![右側](previews/right.png) | ![俯視](previews/top.png) |
-| 後方斜視 | 底面／製造封閉 | 低角度柱廊 |
-| ![後方斜視](previews/rear-oblique.png) | ![底面](previews/underside.png) | ![低角度柱廊](previews/low-front.png) |
+| [![正面](display/front-640.webp)](display/full/front.webp)<br>正面 | [![背面](display/rear-640.webp)](display/full/rear.webp)<br>背面 | [![前方斜視](display/oblique-640.webp)](display/full/oblique.webp)<br>前方斜視 |
+| [![左側](display/left-640.webp)](display/full/left.webp)<br>左側 | [![右側](display/right-640.webp)](display/full/right.webp)<br>右側 | [![俯視](display/top-640.webp)](display/full/top.webp)<br>俯視 |
+| [![後方斜視](display/rear-oblique-640.webp)](display/full/rear-oblique.webp)<br>後方斜視 | [![底面／製造封閉](display/underside-640.webp)](display/full/underside.webp)<br>底面／製造封閉 | [![低角度柱廊](display/low-front-640.webp)](display/full/low-front.webp)<br>低角度柱廊 |
 
 **自建歷史資料綜合外觀近似版**，含主要全棟量體、凹弧柱廊、中央鼓座與穹頂、兩端小塔及塔外紅磚翼部。不是竣工測繪、室內模型或 2026 現況紀錄；也不是旁邊的現代美術館。
 
 依 2008–2011 年官方照片、年代未明空拍及單側圖書館導覽平面綜合推定。**所有尺寸、重複數量、行政側對應量體與未見接合均有簡化／推定**，不宣稱相同比例或單一年度的完整復原。
-
-## 模型預覽
-
-以下全部直接渲染本包同一份網格；非來源照片、非示意生成圖。正背面並列於第一列；相機方向為模型局部座標，並非測量方位。
-
 
 ## 檔案
 
@@ -54,6 +49,8 @@ STL 重新讀取檢查邊及頂點流形、封閉性、面朝向、重複／退�
 
 **尚未實體列印。**長曲廊頂、塔亭橫樑及中央燈亭頂需要支撐評估；完整模型柱徑約 1.86 mm，小燈亭柱約 0.9–1.05 mm。縮小可能折斷，拆支撐亦有風險；建議先測試局部或放大。細色帶不保證 0.4 mm 噴嘴能保留；3MF 色彩支援因切片器而異。沒有承載、結構、抗震、疏散或施工用途。
 
+[現行校驗碼](SHA256SUMS) · [無損圖校驗](display/lossless-proof.json) · [原 PNG 固定歷史版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/66522a1ee9b3818e5da02262f9508cba92c6620e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%B4%B2%E5%A4%A7%E5%AD%B8/%E9%9C%A7%E5%B3%B0%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/asia-administration-library/previews)。既有 QA 保留為原始發行紀錄；本頁改用現行 WebP。
+
 ## 從程式重建
 
 使用 [環境版本表](source/requirements-model.txt) 的 Python／Blender 工具鏈。幾何與 3MF 可用不同既有 Python 環境：
@@ -62,4 +59,11 @@ STL 重新讀取檢查邊及頂點流形、封閉性、面朝向、重複／退�
 python source/rebuild.py --out NEW_OUTPUT --geometry-python GEOMETRY_PYTHON --three-mf-python LIB3MF_PYTHON --blender blender --threads 4
 ```
 
-僅需 `source/*.py`、`parameters.json`、`palette.json`；不需要來源照片或現有 STL、NPZ、Blend、3MF、預覽。建議使用全新目錄；可另用 [重建比對器](source/compare_rebuild.py) 比較權威陣列、STL 位元組與預覽像素。輸出的模型不以 Blend／ZIP 封裝的日期位元組相等作判準。
+僅需 `source/*.py`、`parameters.json`、`palette.json`；不需要來源照片或現有 STL、NPZ、Blend、3MF、預覽。建議使用全新目錄；重建仍在指定目錄產生暫存 PNG。以下核對現行圖檔、重建 PNG 與 WebP 像素、權威陣列及 STL。原 PNG 專用檢查仍可從[原始工具固定版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/66522a1ee9b3818e5da02262f9508cba92c6620e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%B4%B2%E5%A4%A7%E5%AD%B8/%E9%9C%A7%E5%B3%B0%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/asia-administration-library/source)追溯。
+
+```sh
+python source/verify_webp.py --out .
+python source/verify_webp.py --out . --fresh NEW_OUTPUT
+```
+
+輸出的模型不以 Blend／ZIP 封裝的日期位元組相等作判準。
