@@ -2,12 +2,14 @@
 
 **磚牆、弧陽臺、玻璃及未知域未完成分色。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。只原正面框前皮局部補色，不是全棟完成。
 
-| 總覽 | 背側 | 正面 |
-|---|---|---|
-|![總覽](preview.png)|![背側](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂面](top.png)|![框前皮與入口](entry-detail.png)|![斜邊階梯帽](facade-detail.png)|
-|![原屋頂及側面](roof-detail.png)|||
+## 模型預覽
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![總覽](../../../../../docs/display/catalog/f15e1027dc4b3f4ef7acd703-640.webp)](preview.png)<br>**總覽** | [![背側](display/rear-640.webp)](rear.png)<br>**背側** | [![正面](display/front-640.webp)](front.png)<br>**正面** |
+| [![背面](display/back-640.webp)](back.png)<br>**背面** | [![西側](display/west-640.webp)](west.png)<br>**西側** | [![東側](display/east-640.webp)](east.png)<br>**東側** |
+| [![頂面](display/top-640.webp)](top.png)<br>**頂面** | [![框前皮與入口](display/entry-detail-640.webp)](entry-detail.png)<br>**框前皮與入口** | [![斜邊階梯帽](display/facade-detail-640.webp)](facade-detail.png)<br>**斜邊階梯帽** |
+| [![原屋頂及側面](display/roof-detail-640.webp)](roof-detail.png)<br>**原屋頂及側面** | &nbsp; | &nbsp; |
 
 ## 材色範圍
 同 `ntue-gym` 原項目，same-item、count_delta=0。**3794原三角面、STL與build_model.py字節不變**。不切面，不改框形或新增金字。原公開包沒有OBJ，不因code可輸出而假稱保留。
@@ -36,3 +38,6 @@ Partial original stepped frame frontplane only:28 faces lightgray,including slop
 ## 版本 2 名稱勘誤
 
 3MF 與 Blender 物件顯示名稱統一更正為「NTUE Gym partial color」，並同步匯出、渲染與驗證程式的名稱。場景重新開啟與保存後，除物件名稱及非渲染執行期記錄外，網格、材質、變換、相機、燈光與字幕語義完全相同；場景檔案雜湊因此更新。原 STL、材色陣列與十張預覽位元不變，未重新渲染。原有局部補色及未試印限制不變。
+
+[本次整理前的展示與 QA 對照](https://github.com/hplin50643/taiwan-buildings-3d/blob/248d0f26bf5866b9cc7b4c89af0c8a5be026cbbb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-gym/README.md)。
+[最初局部補色封存與當時的 README](https://github.com/hplin50643/taiwan-buildings-3d/blob/6f711e6f81736e5c677c053b078a4134c915db37/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-gym/README.md)。
