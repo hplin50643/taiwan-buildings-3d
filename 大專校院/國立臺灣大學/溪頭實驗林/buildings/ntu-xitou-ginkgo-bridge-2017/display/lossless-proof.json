@@ -1,0 +1,97 @@
+{
+  "archive_commit": "cc41b4f71d3848b3bb45ed4baf6ad132f77fe1c9",
+  "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/tree/cc41b4f71d3848b3bb45ed4baf6ad132f77fe1c9/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%BA%AA%E9%A0%AD%E5%AF%A6%E9%A9%97%E6%9E%97/buildings/ntu-xitou-ginkgo-bridge-2017/previews",
+  "archive_subtree": "28364aca07865337054b5fac71fb8d68e5ff783c",
+  "native": {
+    "core": {
+      "model.stl": "de1d5c410d863cc8ed100dc80cfb5372ccc366f447ba50445a1e70cb840bac59",
+      "model.3mf": "231d92ed6902f66932acfc5888bbc10c3cd5c2fe5e94f69b84e6acab460e7499",
+      "mesh.json": "e76604d4aa289d72c8f89ddb843c6d5f920a361f4b50cc7537003410bf0fa414",
+      "palette.json": "df9b4a938e012099e200fef370dfcf9d080463afbb6b8e94e560018f2218e005"
+    },
+    "actual_delivered_blend": "71950dac187f729b0a16256609de2cc7dfb0c24229a598f055d010f6dcbd6d1f",
+    "fresh_delivered_front_reopen": "62f22eecfa1a6ece5d359d70e3648dd02c0467e98834069ef6fe86081fd4fd43",
+    "runtime": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ] {'numpy': '2.3.5', 'trimesh': '5.1.1', 'manifold3d': '3.5.4', 'shapely': '2.1.2', 'rtree': '1.4.1', 'scipy': '1.17.0'}",
+    "lossless_encoder": {
+      "pillow": "13.0.0",
+      "libwebp": "1.6.0",
+      "quality": 100,
+      "method": 6
+    }
+  },
+  "historic_records_sha256": {
+    "qa/render-manifest.json": "5eb40aff004e3bedd881cc9bf3a834841eff49091d788720755407c782245ed5",
+    "qa/render-reopen-validation.json": "621f935cecde18db8ebbf2adb78387bf24184364aa0fbd5b6a42577a783dc8c0",
+    "qa/source-visual-review.json": "9596dbe88497af6306992c8d40793e17f9fe66e8950260054cf338f866552b70",
+    "qa/isolated-rebuild.json": "3579809c5f102c32cee149d6332c6e532e4ca03fbd877c8d3278e78658ceff32",
+    "qa/scene-validation.json": "43626ee3aaf7a852cf728c6bb3e4d437916c1fda3e12a29e7049c131a09dc313"
+  },
+  "views": {
+    "front": {
+      "png_sha256": "62f22eecfa1a6ece5d359d70e3648dd02c0467e98834069ef6fe86081fd4fd43",
+      "png_bytes": 2146252,
+      "rgba_sha256": "e39d5fe3a98c53cdd6ff6cfff8798915810199d85525e76680c64d4cf53db38e",
+      "webp_bytes": 521866,
+      "webp_sha256": "f1a53cbf4f9af85cc4255cdc95179d110bb6a332fbc300a5cc892dcd464740e7",
+      "original_png": "previews/front.png",
+      "full_webp": "display/full/front.webp",
+      "thumbnail_webp": "../../../../../docs/display/catalog/deb4b11eeb9bfe50e7512f96-640.webp",
+      "thumbnail_asset": "docs/display/catalog/deb4b11eeb9bfe50e7512f96-640.webp",
+      "thumb_sha256": "eed79b991d86c2d980dd69de1f29e72248219d7fdda92c45923fb119e20c79a6"
+    },
+    "rear": {
+      "png_sha256": "34626e61314c81384951672748e37f87f609a9cb10ef08bc4ffb3ba783611501",
+      "png_bytes": 2110517,
+      "rgba_sha256": "9728d756adf662b9959e8d9d12f24f88e3ed3c403076067a3673d836692f9b8c",
+      "webp_bytes": 468340,
+      "webp_sha256": "e90025225d0376de769174fe38007d88438dac2cd26bb8ddfb70ec5277d8c5b0",
+      "original_png": "previews/rear.png",
+      "full_webp": "display/full/rear.webp",
+      "thumbnail_webp": "display/rear-640.webp",
+      "thumbnail_asset": "大專校院/國立臺灣大學/溪頭實驗林/buildings/ntu-xitou-ginkgo-bridge-2017/display/rear-640.webp",
+      "thumb_sha256": "023d6e27c73c57f0bb07ce5b2070c4556f7723d3d7e067fcc1c0c455342fd4aa"
+    },
+    "elevation": {
+      "png_sha256": "438223a15ce9fd101d819467c06c8a3cf08e5c2b1914406b56944531d4b2e6fb",
+      "png_bytes": 1949268,
+      "rgba_sha256": "641c0850c87743214c05203bdcfc54c29c31b7c51192455856dfca17ac161d26",
+      "webp_bytes": 299818,
+      "webp_sha256": "4e4527b513709044d7b2b972f651e2275d8491ce75ef7ea705df2057ab4fc590",
+      "original_png": "previews/elevation.png",
+      "full_webp": "display/full/elevation.webp",
+      "thumbnail_webp": "display/elevation-640.webp",
+      "thumbnail_asset": "大專校院/國立臺灣大學/溪頭實驗林/buildings/ntu-xitou-ginkgo-bridge-2017/display/elevation-640.webp",
+      "thumb_sha256": "a34ab5484ecd0a52e45843b589225bcd47e87625d53351a9799880a7960e5e5e"
+    },
+    "top": {
+      "png_sha256": "ae11c114d19a9c59bf8093cf2ce21886137de655eca5574f653af03004112086",
+      "png_bytes": 2010595,
+      "rgba_sha256": "9de4c6cd76eafb0ce0c535674620aaec7cd7464a2a58d25ebd9a30e33c607d45",
+      "webp_bytes": 443402,
+      "webp_sha256": "3973fa7011c3b2f017b96f23060137db83f7d574602c2f9efe4b061c6ee82f4d",
+      "original_png": "previews/top.png",
+      "full_webp": "display/full/top.webp",
+      "thumbnail_webp": "display/top-640.webp",
+      "thumbnail_asset": "大專校院/國立臺灣大學/溪頭實驗林/buildings/ntu-xitou-ginkgo-bridge-2017/display/top-640.webp",
+      "thumb_sha256": "97e3c91ceae1f1a5af6a29307d2e1aa2ec8323ba55e122354f677c77e2674c5f"
+    },
+    "left_oblique": {
+      "png_sha256": "b113195bc3fe40386d2edeac4eb52430c2b6e32cdf70c2f44782109749d1b357",
+      "png_bytes": 2082278,
+      "rgba_sha256": "591fbbd8e675375fc4ca1f870f367eb7b2dca4c5d3a27adbf4038f738ba1b497",
+      "webp_bytes": 433006,
+      "webp_sha256": "8f57f02a8134beb4912409e82637938905f8cf24274ff3ce6b79d1f98bb97b43",
+      "original_png": "previews/left_oblique.png",
+      "full_webp": "display/full/left_oblique.webp",
+      "thumbnail_webp": "display/left_oblique-640.webp",
+      "thumbnail_asset": "大專校院/國立臺灣大學/溪頭實驗林/buildings/ntu-xitou-ginkgo-bridge-2017/display/left_oblique-640.webp",
+      "thumb_sha256": "d136f9d10e2fb7dd5edb3b0bbe1a466b6260ba47b4eee6ebe840132e5cd340cc"
+    }
+  },
+  "front_catalog": {
+    "path": "docs/display/catalog/deb4b11eeb9bfe50e7512f96-640.webp",
+    "relative": "../../../../../docs/display/catalog/deb4b11eeb9bfe50e7512f96-640.webp",
+    "git_blob": "9d292f2575b78f0901aa2242e2d118285906578d",
+    "sha256": "eed79b991d86c2d980dd69de1f29e72248219d7fdda92c45923fb119e20c79a6"
+  }
+}

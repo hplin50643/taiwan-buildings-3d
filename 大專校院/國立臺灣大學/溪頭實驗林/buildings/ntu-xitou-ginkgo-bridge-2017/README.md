@@ -4,8 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![同一交付網格的整橋斜視：雙峰中央下凹、雙墩四扇與透空橋底](../../../../../docs/display/catalog/deb4b11eeb9bfe50e7512f96-640.webp)](previews/front.png)<br>整橋前斜視 | [![反側整橋斜視](display/rear-640.webp)](previews/rear.png)<br>反側整橋斜視 | [![側立面／雙峰與四肋](display/elevation-640.webp)](previews/elevation.png)<br>側立面／雙峰與四肋 |
-| [![俯視／直線橋身與左折接續](display/top-640.webp)](previews/top.png)<br>俯視／直線橋身與左折接續 | [![左側低斜視／透空橋底](display/left_oblique-640.webp)](previews/left_oblique.png)<br>左側低斜視／透空橋底 |  |
+| [![同一交付網格的整橋斜視：雙峰中央下凹、雙墩四扇與透空橋底](../../../../../docs/display/catalog/deb4b11eeb9bfe50e7512f96-640.webp)](display/full/front.webp)<br>整橋前斜視 | [![反側整橋斜視](display/rear-640.webp)](display/full/rear.webp)<br>反側整橋斜視 | [![側立面／雙峰與四肋](display/elevation-640.webp)](display/full/elevation.webp)<br>側立面／雙峰與四肋 |
+| [![俯視／直線橋身與左折接續](display/top-640.webp)](display/full/top.webp)<br>俯視／直線橋身與左折接續 | [![左側低斜視／透空橋底](display/left_oblique-640.webp)](display/full/left_oblique.webp)<br>左側低斜視／透空橋底 |  |
 
 **國立臺灣大學｜溪頭實驗林完整橋梁地標外觀近似。** 以2017年設計團隊的完整平／立面與施工、竣工照片為依據，保留整座主橋、兩岸橋台及有限範圍的接續落岸。不是中央單跨抽段，也不是大學池竹拱橋；**不是2014年尖角40m方案，更不是2026年現況測繪。**
 
@@ -37,6 +37,7 @@ Blend與3MF保留**8種全不透明逐面材質**，區分主木構、深色欄�
 **未實印、尚未證實可列印，不保證免支撐。** 此模型狹長，細欄約0.55–0.60mm，另有細小螺栓、鋼件、橫梁及橋底斜撐；薄件脆弱、長跨橋接、懸挑、變形與支撐拆除均有風險。原始拓樸、全局切層、局部薄件／空氣佔據與懸挑報告保留警告，不能為消除警告而封死扇孔。水密或單連通不等於強度、支撐或實印認證；請依設備、材料、縮放與擺向實際切片，必要時放大、分件或調整構件後重新驗證。[完整QA](QA.md)。
 
 ## 交付內容
+- 下載：[STL](model.stl) · [3MF](model.3mf) · [可編輯 Blender](scene.blend) · [SHA-256 校驗清單](SHA256SUMS) · [WebP 驗證程式](verify_full_webp.py)。
 
 | 檔案 | 用途 |
 |---|---|
@@ -46,34 +47,30 @@ Blend與3MF保留**8種全不透明逐面材質**，區分主木構、深色欄�
 | `build_model.py`、`render_model.py` | 參數生成與同一交付mesh的五視圖 |
 | `mesh.json`、`palette.json` | 幾何及材質對照 |
 | `qa_model.py`、`check_features.py`、`verify_*.py` | 原始拓樸、切層、局部薄件／空氣及交換格式驗證 |
-| `rebuild.py` | 隔離重建四個核心檔及五PNG，逐檔比較bytes |
+| `rebuild.py` | 隔離重建四個核心檔及五張暫存 PNG，逐檔比對歷史雜湊及無損 WebP 像素 |
 | `QA.md`、`qa/`、`qa-*.json` | 數值證據、警告及最終來源終審 |
 | `SOURCES.md`、`sources.json` | 來源、日期、用途及原始資料hash，不含原圖 |
 | `SHA256SUMS` | 包內檔案SHA256清單 |
 
 ## 五個最終網格實渲圖
 
-[整橋前斜視](previews/front.png) · [反側整橋斜視](previews/rear.png) · [側立面／雙峰與四肋](previews/elevation.png) · [俯視／直線橋身與左折接續](previews/top.png) · [左側低斜視／透空橋底](previews/left_oblique.png)
+[整橋前斜視](display/full/front.webp) · [反側整橋斜視](display/full/rear.webp) · [側立面／雙峰與四肋](display/full/elevation.webp) · [俯視／直線橋身與左折接續](display/full/top.webp) · [左側低斜視／透空橋底](display/full/left_oblique.webp)
 
 
 五圖各1800×1000像素，來自同一交付網格，不是來源照片拼貼、AI概念圖或實印成品照。
 
 ## 重建與驗證
 
-環境與版本見`requirements.txt`，Blender為另行安裝的可執行程式。使用相同依賴、Blender版本與CPU渲染設定，從模型目錄執行：
+點選各縮圖可開啟原尺寸無損 WebP。[原始 PNG 歷史存檔](https://github.com/hplin50643/taiwan-buildings-3d/tree/cc41b4f71d3848b3bb45ed4baf6ad132f77fe1c9/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%BA%AA%E9%A0%AD%E5%AF%A6%E9%A9%97%E6%9E%97/buildings/ntu-xitou-ginkgo-bridge-2017/previews)保留原始位元組校驗；網站與現行套件使用 WebP。所有預覽均來自同一交付網格，不是 AI 想像圖。
 
-```bash
-python build_model.py
-python qa_model.py
-python check_features.py
-blender -b -t 8 --python-exit-code 1 --python render_model.py
-python verify_exchange.py
-blender -b -t 8 --python-exit-code 1 --python verify_scene.py
-blender -b -t 8 --python-exit-code 1 --python verify_render.py
-python rebuild.py --output ../independent-rebuild-new --blender blender --threads 8
+Python 重建依賴見 [requirements-rebuild.txt](requirements-rebuild.txt)，Blender 4.3.2。原生重建會在指定的新目錄生成暫存 PNG，不會覆寫交付檔。拓樸、特徵與場景檢查分別見 [qa_model.py](qa_model.py)、[check_features.py](check_features.py)、[verify_scene.py](verify_scene.py)；[交換驗證](verify_exchange.py) 仍使用 lib3mf，BUILD_PYTHON 可指定建模環境。
+```sh
 python verify_package.py
+python verify_full_webp.py --strict-retired
+python rebuild.py --output ../independent-rebuild-new --blender blender --threads 2
+blender -b -t 2 --python-exit-code 19 -P verify_render.py
 ```
 
-`rebuild.py`要求不存在的新輸出目錄，並比較`model.stl`、`model.3mf`、`mesh.json`、`palette.json`與全部五PNG的bytes。最終來源審查另以STL及五PNG的hash綁定；它不是結構計算或實測證書，數值結果以交付QA檔為準。
+`rebuild.py`要求不存在的新輸出目錄，並比較`model.stl`、`model.3mf`、`mesh.json`、`palette.json`及五張暫存 PNG 對應的原始 SHA-256 與無損 WebP 像素。原有最終來源審查仍綁定 STL 與五張歷史 PNG 的 SHA-256；它不是結構計算或實測證書，數值結果以交付QA檔為準。
 
 原設計、攝影與出版資料之權利仍屬原權利人。本包不附來源照片、圖紙、PDF、裁圖或HTML；模型授權見`LICENSE`，不移轉第三方素材權利。
