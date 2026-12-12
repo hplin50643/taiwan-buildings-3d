@@ -1,5 +1,20 @@
 # 國立臺北教育大學百年紀念鐘樓：交叉灰瓦屋面近似
 
+## 模型預覽
+
+|  |  |  |
+| :---: | :---: | :---: |
+| [![正面斜視](../../../../../docs/display/catalog/f54054b20f9397edbfbbc698-640.webp)](appearance/front.png) | [![背面斜視](display/rear-640.webp)](appearance/rear.png) | [![正立面](display/elevation-640.webp)](appearance/elevation.png) |
+| 正面斜視 | 背面斜視 | 正立面 |
+| [![來源角度](display/source-angle-640.webp)](appearance/source-angle.png) | [![左側](display/left-640.webp)](appearance/left.png) | [![右側](display/right-640.webp)](appearance/right.png) |
+| 來源角度 | 左側 | 右側 |
+| [![俯視](display/top-640.webp)](appearance/top.png) |  |  |
+| 俯視 |  |  |
+
+七張均為同一現行補色模型 WebP 縮圖。點圖可查看同一視角的原尺寸 PNG。[縮圖來源與校驗](display/preview-proof.json)。
+
+[彩色 3MF](appearance.3mf) · [彩色 Blender](appearance.blend) · [來源與限制](APPEARANCE.md) · [補色驗證](ROOF-DELIVERY-QA.json) · [現行檔案校驗](SHA256SUMS)
+
 百年紀念是鐘樓名稱，不代表日治原建或實際塔齡百年。本包沿用原3468頂點、6988三角面、110×110×150mm、transform、STL、scene及6張原預覽。不是測繪、BIM或現況認證；原交付無OBJ。
 
 ## 本次範圍
@@ -14,12 +29,4 @@
 ## 工程與歷史範圍
 原四向通拱、懸鐘、鐘盤及球飾皆既有近似，不加時針、刻字或玻璃封板。原validation/contour/thin-feature等報告保留為歷史範圍，不是本輪完整工程重測；未實體試印或實際切片，不保證AMS、任意切片器、多色支撐或任意縮放可印。原拱頂、懸鐘連接、鐘框、屋面及細部風險不變。舊公開版本在原Git歷史保留。
 
-|  |  |  |
-| :---: | :---: | :---: |
-| ![正面斜視](appearance/front.png) | ![背面斜視](appearance/rear.png) | ![正立面](appearance/elevation.png) |
-| 正面斜視 | 背面斜視 | 正立面 |
-| ![來源角度](appearance/source-angle.png) | ![左側](appearance/left.png) | ![右側](appearance/right.png) |
-| 來源角度 | 左側 | 右側 |
-| ![俯視](appearance/top.png) |  |  |
-| 俯視 |  |  |
-
+原補色工程資料不變；[轉換前現行說明](https://github.com/hplin50643/taiwan-buildings-3d/blob/273a592b9c36d76f4ce7568c61756d441af6ef67/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-bell-tower/README.md)和[前版中文說明](https://github.com/hplin50643/taiwan-buildings-3d/blob/273a592b9c36d76f4ce7568c61756d441af6ef67/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-bell-tower/README.zh-TW.md)保留於固定提交，前版的屋面敘述不是目前狀態。
