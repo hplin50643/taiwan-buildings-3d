@@ -7,13 +7,14 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>![正面](previews/front.png) | 背面<br>![背面](previews/rear.png) | 正立面<br>![正立面](previews/elevation.png) |
-| 左斜視<br>![左斜視](previews/left_oblique.png) | 俯視<br>![俯視](previews/top.png) |  |
+| 正面<br>[![正面](display/front-640.webp)](display/full/front.webp) | 背面<br>[![背面](display/rear-640.webp)](display/full/rear.webp) | 正立面<br>[![正立面](display/elevation-640.webp)](display/full/elevation.webp) |
+| 左斜視<br>[![左斜視](display/left_oblique-640.webp)](display/full/left_oblique.webp) | 俯視<br>[![俯視](display/top-640.webp)](display/full/top.webp) |  |
 
 ## 檔案與範圍
+- 下載：[STL](model.stl)｜[3MF](model.3mf)｜[Blender](scene.blend)｜[SHA-256 校驗清單](CHECKSUMS.sha256)｜[WebP 驗證程式](verify_full_webp.py)
 - `scene.blend`：可編輯網格、逐面材質與五視角設定，非單純貼圖。
 - `model.3mf`：毫米、7種基礎材質，逐三角面指派；`model.stl`：相同實體幾何，STL不帶顏色。
-- `previews/`：5張最終實mesh渲染，不是想像實景或AI圖。
+- `display/`：5 張最終實 mesh 渲染縮圖；點圖可開啟原尺寸無損 WebP，並非實景照片或 AI 圖。原始 PNG 保留於[歷史提交](https://github.com/hplin50643/taiwan-buildings-3d/tree/66522a1ee9b3818e5da02262f9508cba92c6620e/大專校院/台灣基督長老教會南神神學院/校本部/buildings/ttcs-barclay-main-hall/previews)，現行重建使用暫存 PNG 校驗。
 - `build_model.py` / `render_model.py` / `rebuild.py`：可重建程式；`mesh.json`與`palette.json`為可讀資料。
 - 兩層H形本體、較深兩端翼與凸出中央門廳、五座交接雙坡（3南北屋脊＋2東西屋脊）、四組成對谷線、四立面及入口均保留。北中央圈十字與尖塔、南中央四葉飾孔不鏡像混用。
 - 西南二樓外接穿廊僅保留本館側實際矩形門口與短門檻，外接穿廊及西校舍排除。截斷是展示範圍，不宣稱實景存在封閉外牆；門口沒有補成對稱窗。
@@ -25,7 +26,7 @@
 **未實印，不宣稱免支撐或全域最小壁厚認證。** 屋簷、拱頂、接口與內樓板需要依打印方向與切片器評估支撐。0.2mm全高切片及0.8mm連通區侵蝕測試不是每個局部薄細節的厚度保證；請另讀QA與局部光線/剖面記錄。
 
 ## 重建與檢查
-Python 3 + numpy/trimesh/manifold3d/shapely/rtree；Blender 4.3.2；交換驗證另需lib3mf。
+原尺寸 WebP 校驗需 Pillow；完整重建使用 `requirements-rebuild.txt` 的 Python 3.12.16 套件版本與 Blender 4.3.2；交換驗證另需 lib3mf。原渲染程式會輸出 PNG，請在隔離工作目錄執行。
 ```sh
 python build_model.py
 blender -b -t 4 --python-exit-code 1 --python render_model.py
@@ -34,6 +35,7 @@ python check_features.py
 BUILD_PYTHON=/path/to/model-python /path/to/lib3mf-python verify_exchange.py
 blender -b -t 4 --python-exit-code 1 --python verify_scene.py
 blender -b -t 4 --python-exit-code 1 --python verify_render.py
+python verify_full_webp.py --strict-retired
 python rebuild.py --output /new/empty/directory --blender blender --threads 4
 ```
 詳見`QA.md`、`SOURCES.md`、`LICENSE`及`CHECKSUMS.sha256`。來源PDF與照片僅私有研究，不在模型包內。
