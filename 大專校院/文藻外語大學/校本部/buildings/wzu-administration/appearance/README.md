@@ -1,11 +1,13 @@
-# 文藻外語大學行政大樓：歷史限域外觀層
+# 文藻外語大學行政大樓：現行外觀與歷史紀錄
+
+## 模型預覽
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>[![正面](display/front-640.webp)](previews/front.png) | 左面<br>[![左面](display/left-640.webp)](previews/left.png) | 右面<br>[![右面](display/right-640.webp)](previews/right.png) |
-| 背面<br>[![背面](display/rear-640.webp)](previews/rear.png) | 頂面<br>[![頂面](display/top-640.webp)](previews/top.png) |  |
+| 正面<br>[![正面](display/front-640.webp)](display/full/front.webp) | 左面<br>[![左面](display/left-640.webp)](display/full/left.webp) | 右面<br>[![右面](display/right-640.webp)](display/full/right.webp) |
+| 背面<br>[![背面](display/rear-640.webp)](display/full/rear.webp) | 頂面<br>[![頂面](display/top-640.webp)](display/full/top.webp) |  |
 
-五個角度與主頁共用同一組現行補色模型圖。點圖可開啟原尺寸 PNG。 [現行校驗碼](SHA256SUMS) · [縮圖核對](display/preview-proof.json)。
+五個角度與主頁共用同一組現行補色模型圖。點圖可開啟原尺寸無失真 WebP。正面 PNG 暫留給圖鑑重建與現行場景校驗。 [現行校驗碼](SHA256SUMS) · [縮圖核對](display/preview-proof.json) · [原尺寸校驗與保留範圍](PREVIEW-CHECKSUM-SCOPE.md)。
 
 ## 本次主屋頂左坡同材質補色
 
@@ -22,7 +24,7 @@
 既有模型的局部材質改善，新增模型套數為零；不是整樓全彩復原，也不是2026現況調查。
 
 - [三材質3MF](wzu-administration-appearance.3mf) · [可編輯Blender](scene.blend) · [材質表](palette.json) · [逐面對照](face-materials.json)
-- [正面](previews/front.png) · [左面](previews/left.png) · [右面](previews/right.png) · [背面](previews/rear.png) · [頂面](previews/top.png)
+- [正面](display/full/front.webp) · [左面](display/full/left.webp) · [右面](display/full/right.webp) · [背面](display/full/rear.webp) · [頂面](display/full/top.webp)
 - [來源與年代](SOURCES.md) · [授權說明](LICENSE-NOTICE.md) · [重建原始碼包](rebuild-source.zip)
 
 

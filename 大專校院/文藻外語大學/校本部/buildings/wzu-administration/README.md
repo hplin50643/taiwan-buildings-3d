@@ -5,10 +5,10 @@
 
 | 新版模型預覽 | 新版模型預覽 | 新版模型預覽 |
 | :---: | :---: | :---: |
-| [![正面](appearance/display/front-640.webp)](appearance/previews/front.png) | [![左面](appearance/display/left-640.webp)](appearance/previews/left.png) | [![右面](appearance/display/right-640.webp)](appearance/previews/right.png) |
-| [![背面](appearance/display/rear-640.webp)](appearance/previews/rear.png) | [![頂面](appearance/display/top-640.webp)](appearance/previews/top.png) |  |
+| [![正面](appearance/display/front-640.webp)](appearance/display/full/front.webp) | [![左面](appearance/display/left-640.webp)](appearance/display/full/left.webp) | [![右面](appearance/display/right-640.webp)](appearance/display/full/right.webp) |
+| [![背面](appearance/display/rear-640.webp)](appearance/display/full/rear.webp) | [![頂面](appearance/display/top-640.webp)](appearance/display/full/top.webp) |  |
 
-五個角度為同一現行補色模型。點圖可開啟原尺寸 PNG，原檔保留供校驗與重建。 [材色 3MF](appearance/wzu-administration-appearance.3mf) · [材色 Blender](appearance/scene.blend) · [現行校驗碼](PUBLIC-MODEL-SHA256SUMS) · [外觀檔案校驗碼](appearance/SHA256SUMS) · [縮圖核對](appearance/display/preview-proof.json)。
+五個角度為同一現行補色模型。點圖可開啟原尺寸無失真 WebP。正面 PNG 暫留給圖鑑重建與現行場景校驗。 [材色 3MF](appearance/wzu-administration-appearance.3mf) · [材色 Blender](appearance/scene.blend) · [現行校驗碼](PUBLIC-MODEL-SHA256SUMS) · [外觀檔案校驗碼](appearance/SHA256SUMS) · [縮圖核對](appearance/display/preview-proof.json) · [原尺寸校驗與保留範圍](appearance/PREVIEW-CHECKSUM-SCOPE.md)。
 
 ## 本次主屋頂左坡同材質補色
 
