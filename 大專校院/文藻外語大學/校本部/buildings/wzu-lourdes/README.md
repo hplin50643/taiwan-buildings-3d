@@ -2,14 +2,14 @@
 
 ## 模型預覽
 
-以下十張為現行局部材色模型的渲染圖。點圖可開啟原尺寸 PNG；原 PNG 保留供既有重建與校驗。 [現行檔案校驗碼](CONTINUOUS-MULLIONS-SHA256SUMS) · [縮圖核對](display/preview-proof.json)。
+以下十張為現行局部材色模型的渲染圖。點圖可開啟原尺寸無損 WebP；公開頁面不再載入原 PNG。 [現行檔案校驗碼](CONTINUOUS-MULLIONS-SHA256SUMS) · [縮圖核對](display/preview-proof.json)。
 
 | 前斜視 | 後斜視 | 正面 |
 |---|---|---|
-| [![前斜視](../../../../../docs/display/catalog/a7658d6fed8830f4cc0031ee-640.webp)](preview.png) | [![後斜視](display/rear-640.webp)](rear.png) | [![正面](display/front-640.webp)](front.png) |
-| [![背面](display/back-640.webp)](back.png) | [![西側](display/west-640.webp)](west.png) | [![東側](display/east-640.webp)](east.png) |
-| [![頂視](display/top-640.webp)](top.png) | [![階梯細景](display/entry-detail-640.webp)](entry-detail.png) | [![原水平梃（含同材質推論）](display/facade-detail-640.webp)](facade-detail.png) |
-| [![中性屋頂](display/roof-detail-640.webp)](roof-detail.png) | | |
+| [![前斜視](../../../../../docs/display/catalog/a7658d6fed8830f4cc0031ee-640.webp)](display/full/preview.webp) | [![後斜視](display/rear-640.webp)](display/full/rear.webp) | [![正面](display/front-640.webp)](display/full/front.webp) |
+| [![背面](display/back-640.webp)](display/full/back.webp) | [![西側](display/west-640.webp)](display/full/west.webp) | [![東側](display/east-640.webp)](display/full/east.webp) |
+| [![頂視](display/top-640.webp)](display/full/top.webp) | [![階梯細景](display/entry-detail-640.webp)](display/full/entry-detail.webp) | [![原水平梃（含同材質推論）](display/facade-detail-640.webp)](display/full/facade-detail.webp) |
+| [![中性屋頂](display/roof-detail-640.webp)](display/full/roof-detail.webp) | | |
 
 ## 本次露德樓六片窗梃同材補色
 
@@ -19,17 +19,17 @@
 
 親看校方官方 PDF 第 50 實頁／印刷 2-44 的正面與側面外觀，中央窗格可見暖白框族；原模型六片粗化窗梃的背／上／下色仍是同一構件延續推論，不是每個隱藏面獨立照片確證。原近似比例與缺少細框不因補色獲得精確性背書。拍攝日未知；2023 表格日、2025 文件版次都不是攝影日期，不宣稱 2026 現況或量測色票。
 
-舊 QA、來源、原建模／補色入口及舊校驗表保留原 bytes。新版 QA 在 `qa-continuous-walls/`；新版逐檔校驗為 `CONTINUOUS-MULLIONS-SHA256SUMS`。root scene 與十視角 PNG 更新為此次配色；下方舊文件的 12 白面／正面限制是歷史範圍。本模型仍局部未完成、非測繪／施工圖，未實印或多料切片。照片／PDF 僅私人研究，不入公開包。
+舊 QA、來源、原建模／補色入口及舊校驗表保留原 bytes。新版 QA 在 `qa-continuous-walls/`；新版逐檔校驗為 `CONTINUOUS-MULLIONS-SHA256SUMS`。root scene 與重新產生的十視角對應此次配色；下方舊文件的 12 白面／正面限制是歷史範圍。本模型仍局部未完成、非測繪／施工圖，未實印或多料切片。照片／PDF 僅私人研究，不入公開包。
 
-`rebuild-continuous-mullions.zip` 含固定 SHA 的原公開 baseline NPZ、STL、面域與重建腳本，不含照片。新版入口 `python build_continuous_mullions.py`、`python verify_continuous_exchange.py`；Blender 執行 `render_continuous_mullions.py`、`verify_continuous_scene.py`。原 `colorize_model.py`／`export_appearance.py` 是歷史入口，不用於新版。新版 3MF 完整保留原 float 座標，lib3mf strict 讀入精確對回 STL；臨時編輯重存的十進位精度差另記，不作交付幾何。
+`rebuild-continuous-mullions.zip` 含固定 SHA 的原公開 baseline NPZ、STL、面域與重建腳本，不含照片。新版入口 `python build_continuous_mullions.py`、`python verify_continuous_exchange.py`；要重繪請在暫存副本執行 `render_continuous_mullions.py`；現行場景驗證使用 `verify_continuous_scene_lossless.py`，不需要交付 PNG。原 `colorize_model.py`／`export_appearance.py` 是歷史入口，不用於新版。新版 3MF 完整保留原 float 座標，lib3mf strict 讀入精確對回 STL；臨時編輯重存的十進位精度差另記，不作交付幾何。
 
 場景僅同步更新 source_mesh_sha256 以對應本次含材質指派的 color-mesh.npz，並更新 scope，明示六窗梃背面、頂面與底面同暖白推論，混材牆、窗與屋頂中性且攝影日期未知。原簡化幾何與未知建築後側維持中性的限制仍保留；非逐面照片證實、非現況或實體列印保證；其餘原屬性、全部材質定義與幾何不變。
 
-本頁為現行說明；根 README.zh-TW.md 保留舊版本原文及原 bytes，僅作歷史記錄。
+本頁為現行說明；[先前完整繁體中文頁面](https://github.com/hplin50643/taiwan-buildings-3d/blob/5187c909284fde70d4cb66d1dac7387f8aee34ff/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-lourdes/README.zh-TW.md)原文及原圖保留於固定歷史版本。
 
 ## 前版說明與保留限制（完整歷史文字）
 
-# 露德樓｜既有模型少量局部補色
+### 露德樓｜既有模型少量局部補色
 
 **局部補色未完成：僅中央六片水平窗梃與入口階梯少量補色；立面、窗背、屋瓦與紅檐仍未完成。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。同項目`wzu-lourdes`／`count_delta=0`，不新增套數。
 
@@ -63,3 +63,5 @@
 **未實際列印。** 三展示材標不是驗證過的四色列印工程，切片、色料映射、支撐與細節強度須另驗，不保證直接多料成功。
 
 [原發布版 README 與當時的校驗紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/b5764ce88ce2cc24f9530908c9e2e6812d0c09b0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-lourdes/README.md)。
+
+[全尺寸無損驗證](FULL-WEBP-PROOF.json) · [原現行配色 PNG 與簽章清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/196e34f469420854fb8756a0b7a4c417a8540d51/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-lourdes/qa-continuous-walls/render-manifest.json) · [更早版本的原校驗碼](https://github.com/hplin50643/taiwan-buildings-3d/blob/5187c909284fde70d4cb66d1dac7387f8aee34ff/%E6%96%87%E8%97%BB%E5%A4%96%E8%AA%9E%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wzu-lourdes/SHA256SUMS)。完整重建與檢查請見 [無損預覽重建](REBUILD-LOSSLESS.md)。

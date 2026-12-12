@@ -1,0 +1,138 @@
+{
+  "status": "PASS",
+  "source_commit": "196e34f469420854fb8756a0b7a4c417a8540d51",
+  "historical_commit": "5187c909284fde70d4cb66d1dac7387f8aee34ff",
+  "source_render_manifest": "qa-continuous-walls/render-manifest.json",
+  "source_render_manifest_sha256": "64902affac937c965c2dc690884a9b9e514b2f86f6db5f27d2a50bfd758d1302",
+  "dimensions": [
+    1200,
+    900
+  ],
+  "invariants": {
+    "appearance.3mf": "eb2bcab8e3fc2252f22605f6fc3c67209723609adf7d7ce9e5fd89df487e9a97",
+    "color-mesh.npz": "c79e483d58d8184efcb12e5d17ded38c596364c9a1b25a32889f4ce50eacc72f",
+    "scene.blend": "a6c4f82ec656d141dae8c4e6d3e2dcb9d5d3743f9e063d0e7f477111a737673c",
+    "palette.json": "76aabfff8267cfa85768fbdaadb9d6c0f6bae5430be05f0ca876e69cd90825ce",
+    "model.stl": "f8a4030924c912a3b6e435b7f0b20790b822a290a7ea03b5c6dc87713b726453",
+    "SHA256SUMS": "a6c307669ce0fbc50663a253487915432291dfbec0640b6789afa879df22ba6b",
+    "qa-continuous-walls/render-manifest.json": "64902affac937c965c2dc690884a9b9e514b2f86f6db5f27d2a50bfd758d1302",
+    "render_continuous_mullions.py": "1b7e454d482afc001a2ac01afeca1a1b214e0871374b1a7f29918a848a930178",
+    "verify_continuous_scene.py": "e08e84c0705458e0062fee8884d5dd6e17a16b4627812967f7500145f02c2a73",
+    "rebuild-continuous-mullions.zip": "6acd9973462307233a6009bfd8281a9faa311247e8289fe8b163eebbbc54c6bc",
+    "qa-continuous-walls/scene-validation.json": "ef4f5cd0b04e30fb868d0ae414887cb0a2069b04666efee56305dd367aa98f3e"
+  },
+  "files": [
+    {
+      "view": "preview",
+      "source_bytes": 856815,
+      "source_sha256": "0af4841152de662519c6e19cb5c8f38143a2377d67a060b098babede3ffa9ad6",
+      "rgba_sha256": "de1a099ebf86a08e82ef11e9d359b158a5f3fef8f2e4b6d7adeffa2188921f21",
+      "webp_bytes": 286144,
+      "webp_sha256": "b8bc695448d65055688c0ab76843f45bba468b346ed5b6e6f47ea830aa6e6dba",
+      "native_exact": true,
+      "source_path": "preview.png",
+      "file": "display/full/preview.webp"
+    },
+    {
+      "view": "rear",
+      "source_bytes": 799791,
+      "source_sha256": "b50f248758c15321bd6b3f6f019e531d003d2ad598e2f2eb1f83b252264229f7",
+      "rgba_sha256": "1afddbfb5b713efdd7e28984a35b355b06dc65b4e84d7cfe10b05f22798dcb33",
+      "webp_bytes": 229546,
+      "webp_sha256": "4374c59967054e642e687ec0ae877c0ed3f3ce29389ccbea93fb45086fe4b2cc",
+      "native_exact": true,
+      "source_path": "rear.png",
+      "file": "display/full/rear.webp"
+    },
+    {
+      "view": "front",
+      "source_bytes": 981967,
+      "source_sha256": "888692b9454d6d6550a863ef7822d9f7c0e647427ba32626e4ab500ef8353d2e",
+      "rgba_sha256": "4da6cfef14c9e167c154896024032b7c2cc5d14c9bad83621fa72c6c6681acbe",
+      "webp_bytes": 381490,
+      "webp_sha256": "bda8a35193d400e23959c1824352ce737076ad2f3a17a995cb6b3a65873a81f2",
+      "native_exact": true,
+      "source_path": "front.png",
+      "file": "display/full/front.webp"
+    },
+    {
+      "view": "back",
+      "source_bytes": 905354,
+      "source_sha256": "8efe7f5d406109fffdac54b2f2e3f656371955d9d4241532109b88a10a8be5f7",
+      "rgba_sha256": "52c816fa3ea50bbec042317e38d8a0d93eb356969f9c73a4a9dd35eedc57ebf8",
+      "webp_bytes": 278354,
+      "webp_sha256": "45ba24c78ff5396ba9684ebbde8b9e953be2a70c2b9a64d8026f7008b74781b8",
+      "native_exact": true,
+      "source_path": "back.png",
+      "file": "display/full/back.webp"
+    },
+    {
+      "view": "west",
+      "source_bytes": 854518,
+      "source_sha256": "b63e8c6cc9dba8655afe5f1d3a6d6f3939ca73e64948df3e5c9b3cc7d3d08e92",
+      "rgba_sha256": "e9b78cde1417dd5cebcafd680778ca1c7aa87468a5bac7840d8755fa819f121b",
+      "webp_bytes": 267036,
+      "webp_sha256": "c6a66056fe37c2e33ace1f473d46445b1d8ee26f33a760fef4b8ebbeb6a2fb2a",
+      "native_exact": true,
+      "source_path": "west.png",
+      "file": "display/full/west.webp"
+    },
+    {
+      "view": "east",
+      "source_bytes": 804459,
+      "source_sha256": "5ba3c05a4e6ad31a591513224fbf3b5405bfb43085bfad8bffd0c4ec3487cefe",
+      "rgba_sha256": "0a7d4a68e9e28c295f842a51c3db2e638800cc34fc635892d0611aae18626d59",
+      "webp_bytes": 218748,
+      "webp_sha256": "8a00fe8729188163589243b73483ec735ef7dffcb78c494f5c9e9e0b837d5010",
+      "native_exact": true,
+      "source_path": "east.png",
+      "file": "display/full/east.webp"
+    },
+    {
+      "view": "top",
+      "source_bytes": 1048789,
+      "source_sha256": "82109fa3947dc9e6790021872a21b6334536a00b4ad4e86d33b3c391472c4977",
+      "rgba_sha256": "74423506b3e7c8d6b22d8244dd1768cf4427dddcc2924f101682040ba9628e19",
+      "webp_bytes": 371374,
+      "webp_sha256": "f2b007cbba71e7bb41cec73b43af4c3f2f2237939465db857b4be066846d02de",
+      "native_exact": true,
+      "source_path": "top.png",
+      "file": "display/full/top.webp"
+    },
+    {
+      "view": "entry-detail",
+      "source_bytes": 1717778,
+      "source_sha256": "ce22583acbe264c24790ab42df66a76e6ffa336e507e48d6ddab12908140d60c",
+      "rgba_sha256": "2ca92d775cb60423e5740ee4da918d28aa715f30671b7c010b79a2f827205f46",
+      "webp_bytes": 906824,
+      "webp_sha256": "ca2ca8dab1c92409eb8ecc2ba6be1c075c27678a9ae4646f0bdb5f0b230553c0",
+      "native_exact": true,
+      "source_path": "entry-detail.png",
+      "file": "display/full/entry-detail.webp"
+    },
+    {
+      "view": "facade-detail",
+      "source_bytes": 1705087,
+      "source_sha256": "87dd5e4e69c17d9ccc70ca67c1a0d171ff15a9bf17eef3e1d7ac9614eada4ab3",
+      "rgba_sha256": "f9ea1d157a98d782abcce2050fcbeab81610d01a8faa5caac956db7ca64e7b64",
+      "webp_bytes": 937736,
+      "webp_sha256": "94e786a0b253661d9201d5d47c3c260607e116ed108b80e7fd0079e02c787daa",
+      "native_exact": true,
+      "source_path": "facade-detail.png",
+      "file": "display/full/facade-detail.webp"
+    },
+    {
+      "view": "roof-detail",
+      "source_bytes": 1293977,
+      "source_sha256": "b851504995d22177febd3cea0a60b7d7ac11acaa6c522f928b9e7a1055eb16d3",
+      "rgba_sha256": "e3b08fdbf8ec4d80a7bddda59f9d99771237c92553d841a08d38390d4404b73b",
+      "webp_bytes": 615244,
+      "webp_sha256": "fe4ee726830521846c4dadf7d7ae090edee04f93d07f5bb5a0972c74ff92622a",
+      "native_exact": true,
+      "source_path": "roof-detail.png",
+      "file": "display/full/roof-detail.webp"
+    }
+  ],
+  "inbound_sha256": "cca04814aa1842f7f3eceb534778cb14feb083f86f6175f28433dc870efe3622",
+  "inbound_head": "54673d4732af88d9363a39dddaf75f5bc09577a1"
+}
