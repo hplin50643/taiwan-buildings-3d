@@ -4,12 +4,12 @@
 
 | 前斜視 | 後斜視 | 正面 |
 |---|---|---|
-| [![前斜視](../../../../../docs/display/catalog/92be7f40012b8852fa83964d-640.webp)](preview.png) | [![後斜視](display/rear-640.webp)](rear.png) | [![正面](display/front-640.webp)](front.png) |
-| [![背面](display/back-640.webp)](back.png) | [![西側](display/west-640.webp)](west.png) | [![東側](display/east-640.webp)](east.png) |
-| [![頂視](display/top-640.webp)](top.png) | [![前屏與柱](display/entry-detail-640.webp)](entry-detail.png) | [![反面屏](display/facade-detail-640.webp)](facade-detail.png) |
-| [![未知屋面](display/roof-detail-640.webp)](roof-detail.png) | | |
+| [![前斜視](../../../../../docs/display/catalog/92be7f40012b8852fa83964d-640.webp)](display/full/preview.webp) | [![後斜視](display/rear-640.webp)](display/full/rear.webp) | [![正面](display/front-640.webp)](display/full/front.webp) |
+| [![背面](display/back-640.webp)](display/full/back.webp) | [![西側](display/west-640.webp)](display/full/west.webp) | [![東側](display/east-640.webp)](display/full/east.webp) |
+| [![頂視](display/top-640.webp)](display/full/top.webp) | [![前屏與柱](display/entry-detail-640.webp)](display/full/entry-detail.webp) | [![反面屏](display/facade-detail-640.webp)](display/full/facade-detail.webp) |
+| [![未知屋面](display/roof-detail-640.webp)](display/full/roof-detail.webp) | | |
 
-十張皆為同一現行補色模型的 WebP 縮圖；點圖可查看原尺寸 PNG。[展示校驗與原簽核範圍](DISPLAY-CHECKSUM-SCOPE.md)。
+十張皆為同一現行補色模型的 WebP 縮圖；點圖可查看 1200×900 原尺寸無損 WebP，與簽核 PNG 逐像素一致。[展示校驗與原簽核範圍](DISPLAY-CHECKSUM-SCOPE.md)。
 
 **局部補色未完成：僅前後屏真外平面及三前廊柱淺色；主牆、窗背與未知面未完成。非2026現況，不含低館與長橋。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。同項目`nuk-library-main`／`count_delta=0`，不新增套數。
 
@@ -39,7 +39,9 @@
 
 `appearance.3mf`2展示材、`scene.blend`實面材、`color-mesh.npz`原頂點面與材索引。原STL無色、原build字節保留。原包OBJ存在且原字節保留。
 
-舊README另存`ORIGINAL-MONOCHROME-README.md`或`.zh-TW.md`、舊previews/QA保留作單色歷程非本次新審。依`requirements.txt`跑`python colorize_model.py`、`python export_appearance.py`、`python validate_color.py`；Blender跑`render_color.py`與`verify_color_scene.py`。原build+color全隔離重建目錄保留不刪。格式／三角multiset／封閉正體積見`COLOR-*QA.json`，重開`SCENE-QA.json`，10張1200×900與hash綁定`DELIVERY-QA.json`，父另人工終審。
+[STL](model.stl) · [3MF](appearance.3mf) · [Blender](scene.blend) · [現行校驗表](SHA256SUMS) · [無損圖驗證](verify_current_webp.py) · [原簽核 PNG 圖集](https://github.com/hplin50643/taiwan-buildings-3d/blob/248d0f26bf5866b9cc7b4c89af0c8a5be026cbbb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E5%A4%A7%E5%AD%B8/%E6%A5%A0%E6%A2%93%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nuk-library-main/README.md) · [原同版中文版存檔](https://github.com/hplin50643/taiwan-buildings-3d/blob/c685c6a5577c93f3262cf50c8a8b0aa35256565f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E5%A4%A7%E5%AD%B8/%E6%A5%A0%E6%A2%93%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nuk-library-main/README.zh-TW.md)
+
+舊README另存`ORIGINAL-MONOCHROME-README.md`或`.zh-TW.md`、舊previews/QA保留作單色歷程非本次新審。依`requirements.txt`跑`python colorize_model.py`、`python export_appearance.py`、`python validate_color.py`；Blender跑`render_color.py`與`verify_color_scene.py`。原build+color全隔離重建目錄保留不刪。格式／三角multiset／封閉正體積見`COLOR-*QA.json`，重開`SCENE-QA.json`，10 張原 PNG 的雜湊綁定 `DELIVERY-QA.json`，父另人工終審。
 
 **未實際列印。** 2展示材不是已驗四色切片工程，支撐／薄部強度／材料對應另驗。
 
@@ -49,4 +51,4 @@ Partial reference only: front125/reverse127 true screen outer-field triangles pl
 
 ## Current bounded update
 
-The original258 colored faces remain. Adds36 original vertical side triangles of three front piers, for294 colored and12302 unknown-neutral faces. Visible pale side returns are photo-supported; unseen same-pier continuity is inferred. Caps, rear piers, screen grooves, mixed walls and glazing are unchanged. Geometry and count unchanged; not fully colored or physically print-tested. The signed front-pier model and images are unchanged. The [display checksum note](DISPLAY-CHECKSUM-SCOPE.md) distinguishes the frozen release from the current gallery files.
+The original258 colored faces remain. Adds36 original vertical side triangles of three front piers, for294 colored and12302 unknown-neutral faces. Visible pale side returns are photo-supported; unseen same-pier continuity is inferred. Caps, rear piers, screen grooves, mixed walls and glazing are unchanged. Geometry and count unchanged; not fully colored or physically print-tested. The signed front-pier model is unchanged. The full-size lossless WebP files preserve the exact 1200×900 decoded pixels of the fixed signed PNG originals. The [display checksum note](DISPLAY-CHECKSUM-SCOPE.md) distinguishes the frozen release from the current gallery files.
