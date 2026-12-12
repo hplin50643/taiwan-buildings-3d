@@ -32,5 +32,7 @@ with tempfile.TemporaryDirectory() as td:
   n=struct.unpack('>I',raw[pos:pos+4])[0];kind=raw[pos+4:pos+8]
   if kind not in [b'tEXt',b'zTXt',b'iTXt',b'eXIf']:clean+=raw[pos:pos+n+12]
   pos+=n+12
- assert clean==(A/'preview.png').read_bytes()
+ seed=A/'qa-continuous-walls'/'render-manifest.json'
+ expected_preview=json.loads(seed.read_bytes())['previews']['preview.png']
+ assert hashlib.sha256(clean).hexdigest()==expected_preview
 (A/'qa-continuous-walls/scene-validation.json').write_text(json.dumps({'scene_sha256':hashlib.sha256((A/'scene.blend').read_bytes()).hexdigest(),'vertices':len(v),'triangles':len(f),'original_triangle_geometry_exact':True,'material_names_and_srgb_verified':True,'material_count':len(pal),'all_palette_materials_used':True,'identity_transform':True,'single_material_edit_save_reopen_verified':True,'single_vertex_edit_save_reopen_verified':True,'reopened_scene_render_matches_preview_bytes':True,'other_materials_and_geometry_preserved_on_edit':True,'external_assets_or_embedded_scripts':0,'physical_print_tested':False},indent=2)+'\n')
