@@ -2,17 +2,17 @@
 
 ## 模型預覽
 
-以下為現行模型渲染圖。以 WebP 顯示縮圖，點選可開啟供重建校驗的原尺寸 PNG。 [檔案校驗碼](SHA256SUMS)。
+以下為現行模型渲染圖。以 WebP 顯示縮圖，點選可開啟 1100×1000 原尺寸無損 WebP，解碼像素與原 PNG 相同。 [檔案校驗碼](SHA256SUMS) · [原尺寸驗證](display/lossless-proof.json) · [原 PNG 歷史快照](https://github.com/hplin50643/taiwan-buildings-3d/tree/2a3bd25d4eb867c0bab4287d7e2272306dbe5684/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/tpac-whole-2022/previews)。
 
 以下九張均由本包實際幾何與材質渲染，**不是建築原照**。
 
 | 球劇場正面 | 大劇院側前斜視 | 大劇院側 |
 |---|---|---|
-| [![球劇場正面模型](../../docs/display/catalog/6895f82e314f733c07fdfae4-640.webp)](previews/front.png) | [![側前斜視模型](display/oblique-640.webp)](previews/oblique.png) | [![大劇院側模型](display/grand-side-640.webp)](previews/grand-side.png) |
+| [![球劇場正面模型](../../docs/display/catalog/6895f82e314f733c07fdfae4-640.webp)](display/full/front.webp) | [![側前斜視模型](display/oblique-640.webp)](display/full/oblique.webp) | [![大劇院側模型](display/grand-side-640.webp)](display/full/grand-side.webp) |
 | 藍盒子側 | 後方服務屏體 | 俯視 |
-| [![藍盒子側模型](display/blue-side-640.webp)](previews/blue-side.png) | [![後方模型](display/rear-640.webp)](previews/rear.png) | [![完整屋頂俯視模型](display/top-640.webp)](previews/top.png) |
+| [![藍盒子側模型](display/blue-side-640.webp)](display/full/blue-side.webp) | [![後方模型](display/rear-640.webp)](display/full/rear.webp) | [![完整屋頂俯視模型](display/top-640.webp)](display/full/top.webp) |
 | 球劇場細部 | 後側平台與坡道 | 屋頂斜視 |
-| [![球劇場細部模型](display/globe-detail-640.webp)](previews/globe-detail.png) | [![後側平台模型](display/rear-detail-640.webp)](previews/rear-detail.png) | [![屋頂斜視模型](display/roof-oblique-640.webp)](previews/roof-oblique.png) |
+| [![球劇場細部模型](display/globe-detail-640.webp)](display/full/globe-detail.webp) | [![後側平台模型](display/rear-detail-640.webp)](display/full/rear-detail.webp) | [![屋頂斜視模型](display/roof-oblique-640.webp)](display/full/roof-oblique.webp) |
 
 **2022 完成建築設計的微縮詮釋，不是現況測繪。** 以官方 2022 年報告平面及建築師圖庫交叉核對；個別照片拍攝日期不明，不能稱為精確 2022 照片或已確認的 2026 現況。建築設計：OMA 與 KRIS YAO | ARTECH。
 
@@ -51,6 +51,10 @@ python verify_reproducibility.py --out . --blender blender --export-python pytho
 ```
 
 重建只讀公開數值及程式，不需要網路、私有來源照片、PDF、外部材質或 Blender 外掛。Blender 渲染使用固定種子及 CPU 執行緒；不同 Blender／Cycles 或硬體版本不保證逐位元相同。
+
+`verify_reproducibility.py` 會在暫存目錄完整重建，核對九張 PNG 的原位元組與 WebP 的逐像素內容，並以已核對的暫存 PNG 重開、驗證實際交付的 Blender。不更動模型或歷史 QA。若只檢查現在的交付檔案而不重建，可加 `--static-only`；這不等於完成原生重建與列印驗證。
+
+如只重做編碼中繼資料檢核，請先執行上方 `reproduce.py`，之後用 `python verify_png_metadata.py --out rebuilt` 檢查暫存輸出。原生場景的 PNG 路徑是算圖輸出，不是輸入貼圖。歷史 PNG 的解析度欄位及輸出偏移仍可在固定快照查閱；現行 WebP 保留的是像素。
 
 ## 驗證與列印注意
 

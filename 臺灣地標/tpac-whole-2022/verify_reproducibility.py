@@ -3,7 +3,16 @@
 import argparse,pathlib,tempfile,subprocess,shutil,json,hashlib,sys
 import numpy as np
 from PIL import Image
-p=argparse.ArgumentParser();p.add_argument('--out',type=pathlib.Path,default=pathlib.Path(__file__).resolve().parent);p.add_argument('--blender',default='blender');p.add_argument('--export-python',default=sys.executable);a=p.parse_args();root=a.out
+p=argparse.ArgumentParser();p.add_argument('--out',type=pathlib.Path,default=pathlib.Path(__file__).resolve().parent);p.add_argument('--blender',default='blender');p.add_argument('--export-python',default=sys.executable);p.add_argument('--static-only',action='store_true');a=p.parse_args();root=a.out
+# Release mode: original PNGs live in private scratch during native QA.
+if (root/'display/lossless-proof.json').is_file():
+ successor=pathlib.Path(__file__).resolve().with_name('verify_tpac_full.py')
+ subprocess.run([sys.executable,str(successor),'--out',str(root.resolve()),'--strict-retired',
+                 '--blender',a.blender,'--export-python',a.export_python]
+                + (['--static-only'] if a.static_only else []),check=True)
+ raise SystemExit(0)
+if a.static_only:
+ p.error('--static-only requires a current full-WebP delivery')
 names=['build_model.py','parameters.json','qa-probes.json','mesh_topology.py','topology_controls.py','export_3mf.py','render_model.py','validate_model.py','validate_self_intersections.py','intersection_controls.py','verify_blend.py','verify_path_buffers.py','verify_png_metadata.py','reproduce.py','requirements-model.txt']
 with tempfile.TemporaryDirectory(prefix='tpac-public-rebuild-')as tmp:
  base=pathlib.Path(tmp);src=base/'public-inputs';src.mkdir();out=base/'output'
