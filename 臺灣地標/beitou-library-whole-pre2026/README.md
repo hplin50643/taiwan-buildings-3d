@@ -2,13 +2,13 @@
 
 ## 模型預覽
 
-以下九張均由本包實際模型渲染，不是來源照片；表格以 WebP 載入，點選可看原尺寸 PNG。原 PNG 同時供重建的位元組核對使用。
+以下九張均由本包實際模型渲染，不是來源照片；表格以 WebP 載入，點選可看原尺寸無損 WebP，像素與原 PNG 相同。
 
 | 模型視圖 | 模型視圖 | 模型視圖 |
 | :---: | :---: | :---: |
-| [![北投圖書館模型：公園／東端斜視](../../docs/display/catalog/62b7d063d6662517a4d8c3c6-640.webp)](previews/front.png)<br>**公園／東端斜視** | [![北投圖書館模型：溪側斜視](display/oblique-640.webp)](previews/oblique.png)<br>**溪側斜視** | [![北投圖書館模型：溪側長面](display/north-640.webp)](previews/north.png)<br>**溪側長面** |
-| [![北投圖書館模型：公園服務面](display/south-640.webp)](previews/south.png)<br>**公園服務面** | [![北投圖書館模型：高玻璃端](display/east-640.webp)](previews/east.png)<br>**高玻璃端** | [![北投圖書館模型：低端](display/west-640.webp)](previews/west.png)<br>**低端** |
-| [![北投圖書館模型：整體屋頂](display/top-640.webp)](previews/top.png)<br>**整體屋頂** | [![北投圖書館模型：屋頂分區](display/roof-detail-640.webp)](previews/roof-detail.png)<br>**屋頂分區** | [![北投圖書館模型：同一完整網格高度18mm布林切面](display/ground-plan-640.webp)](previews/ground-plan.png)<br>**同一完整網格高度18mm布林切面** |
+| [![北投圖書館模型：公園／東端斜視](../../docs/display/catalog/62b7d063d6662517a4d8c3c6-640.webp)](display/full/front.webp)<br>**公園／東端斜視** | [![北投圖書館模型：溪側斜視](display/oblique-640.webp)](display/full/oblique.webp)<br>**溪側斜視** | [![北投圖書館模型：溪側長面](display/north-640.webp)](display/full/north.webp)<br>**溪側長面** |
+| [![北投圖書館模型：公園服務面](display/south-640.webp)](display/full/south.webp)<br>**公園服務面** | [![北投圖書館模型：高玻璃端](display/east-640.webp)](display/full/east.webp)<br>**高玻璃端** | [![北投圖書館模型：低端](display/west-640.webp)](display/full/west.webp)<br>**低端** |
+| [![北投圖書館模型：整體屋頂](display/top-640.webp)](display/full/top.webp)<br>**整體屋頂** | [![北投圖書館模型：屋頂分區](display/roof-detail-640.webp)](display/full/roof-detail.webp)<br>**屋頂分區** | [![北投圖書館模型：同一完整網格高度18mm布林切面](display/ground-plan-640.webp)](display/full/ground-plan.webp)<br>**同一完整網格高度18mm布林切面** |
 
 臺北市立圖書館北投分館的**完整歷史原設計外觀近似模型**：以 2006 年完成設計、2008 年出版資料及建築師未註拍攝日期的完成照片互相核對。**不是 2026 年整修後現況、不是測量或施工圖。**
 
@@ -31,8 +31,8 @@
 | [`beitou-library-whole-pre2026.blend`](beitou-library-whole-pre2026.blend) | 可編輯原生模型、材料、攝影機與隱藏構件集合 |
 | `build_model.py`、`parameters.json` | 可重建的原創參數化幾何 |
 | `construction-parts.json`、`editable-parts.json` | 各獨立構件幾何、材料與來源對應；布林合併前重疊是刻意設計 |
-| [`previews/`](previews/) | 九張原尺寸模型算圖，供放大與重建核對 |
-| [`display/`](display/) | README 內嵌 WebP 縮圖及[圖片對照](display/preview-proof.json) |
+| [`display/full/`](display/full/) | 九張原尺寸無損 WebP，供放大查看；[原 PNG 歷史快照](https://github.com/hplin50643/taiwan-buildings-3d/tree/8a7a81093fe7c5a8bf695cf906811c106076ffb8/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/beitou-library-whole-pre2026/previews) |
+| [`display/`](display/) | 內嵌 WebP 縮圖、[原縮圖驗證紀錄](display/preview-proof.json)與[全尺寸無損對照](display/lossless-proof.json) |
 | [`SHA256SUMS`](SHA256SUMS) | 本次套件檔案的 SHA-256 |
 | `qa/` | 實際幾何、色彩、原生編輯、隱私及全重建驗證 |
 | `sources.json`、`evidence-map.json` | 來源網址、權利及建築特徵對應；不包含原圖或 PDF |
@@ -51,6 +51,8 @@ python reproduce.py --out rebuilt --blender blender --export-python /path/to/pyt
 ```
 
 完整流程不需要網路、原始照片、受保護 PDF 或外掛。重新生成 STL、彩色 3MF、Blend 與九張 PNG，並執行 QA。`--skip-slow-checks` 只供開發，**不等於完整通過**。
+
+驗證目前交付請執行 `python verify_beitou_full.py --strict-retired`。它在暫存目錄重建 PNG，核對已簽署的 PNG 位元組、WebP 尺寸與逐像素內容，也用暫存 PNG 重新開啟並驗證已交付的 Blender。原指令 `verify_reproducibility.py` 也會執行相同的新驗證；`verify_png_metadata.py` 可針對重建輸出執行。
 
 ## 驗證範圍與限制
 
