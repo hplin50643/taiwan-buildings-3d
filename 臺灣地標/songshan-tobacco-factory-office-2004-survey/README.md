@@ -2,13 +2,13 @@
 
 ## 模型預覽
 
-以下為這個版本的模型渲染圖；以 WebP 縮圖顯示，點圖可開啟供重建校驗的原尺寸 PNG。[檔案校驗碼](SHA256SUMS)。
+以下為這個版本的模型渲染圖；以 WebP 縮圖顯示，點圖可開啟 1800×950 原尺寸無損 WebP，像素與原 PNG 相同。[檔案校驗碼](SHA256SUMS) · [原尺寸驗證資料](display/lossless-proof.json) · [原 PNG 歷史快照](https://github.com/hplin50643/taiwan-buildings-3d/tree/f8e1dbe99efe279d405be5fe603adc1468d409ff/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/songshan-tobacco-factory-office-2004-survey/previews)。
 
 | 視角 | 視角 | 視角 |
 |---|---|---|
-| [![北西整體](../../docs/display/catalog/b3900bacf5477b5d52d0be8b-640.webp)](previews/front.png)<br>北西整體斜視 | [![南東整體](display/rear-640.webp)](previews/rear.png)<br>南東整體／院落 | [![西正面](display/west-elevation-640.webp)](previews/west_elevation.png)<br>西側正立面 |
-| [![東面](display/east-elevation-640.webp)](previews/east_elevation.png)<br>東側院落立面 | [![北側](display/north-elevation-640.webp)](previews/north_elevation.png)<br>北側立面 | [![南側](display/south-elevation-640.webp)](previews/south_elevation.png)<br>南側立面 |
-| [![屋頂](display/top-640.webp)](previews/top.png)<br>全屋頂俯視 | [![鐘塔細節](display/clock-detail-640.webp)](previews/clock_detail.png)<br>中央鐘塔局部（刻意裁切） | [![接廊細節](display/gallery-detail-640.webp)](previews/gallery_detail.png)<br>南接廊局部（刻意裁切） |
+| [![北西整體](../../docs/display/catalog/b3900bacf5477b5d52d0be8b-640.webp)](display/full/front.webp)<br>北西整體斜視 | [![南東整體](display/rear-640.webp)](display/full/rear.webp)<br>南東整體／院落 | [![西正面](display/west-elevation-640.webp)](display/full/west_elevation.webp)<br>西側正立面 |
+| [![東面](display/east-elevation-640.webp)](display/full/east_elevation.webp)<br>東側院落立面 | [![北側](display/north-elevation-640.webp)](display/full/north_elevation.webp)<br>北側立面 | [![南側](display/south-elevation-640.webp)](display/full/south_elevation.webp)<br>南側立面 |
+| [![屋頂](display/top-640.webp)](display/full/top.webp)<br>全屋頂俯視 | [![鐘塔細節](display/clock-detail-640.webp)](display/full/clock_detail.webp)<br>中央鐘塔局部（刻意裁切） | [![接廊細節](display/gallery-detail-640.webp)](display/full/gallery_detail.webp)<br>南接廊局部（刻意裁切） |
 
 ## 時期與模型範圍
 

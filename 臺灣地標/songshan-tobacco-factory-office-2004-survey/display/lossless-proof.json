@@ -1,0 +1,243 @@
+{
+  "schema": "songshan-office-full-webp-v1",
+  "model_version": "v3",
+  "original_full_previews_commit": "f8e1dbe99efe279d405be5fe603adc1468d409ff",
+  "preserved_sha256": {
+    "build_model.py": "8067651b95a7b8815fe5f9801d1fd3d06e7e8a041a28f47cdb623bb71d332338",
+    "validate_model.py": "32b8a5280e4f7644d5a4b9fc8fa2169fd474ce11d29b22cdbbfeaa4faee873a3",
+    "render_model.py": "66eb3768a6de8950ec29b4421e2b11cbd188eb4cd512bf43bd97aa936254a912",
+    "normalize_previews.py": "1e71ea3af7fa3969355bca80493f8d2fc8a11990dd7bfea8323c636a823aec2c",
+    "verify_scene.py": "22eece7ef185b4296bf9285f125e747217afce434a9f852507c5c34034458085",
+    "requirements.txt": "5aa82da490f10be66b343961d9053a2a59292f218efe028519d087864a3fb838",
+    "model.stl": "c26d00b06b3922954f238a101aab95aae68b9bf8f138096575a6096cdd27ed5e",
+    "model.3mf": "d3e30dd3bfa70cf233ab3c4c21aeb6e88b8d8a9fd1eb1a3e2e45543c9cb6762b",
+    "mesh-data.npz": "baac1dabf1d740b40b150bf88a29467605e257f02c333af439609e6380fc2526",
+    "construction-parts.json": "321312aa68602c7278942e8d357936ea19e55c8b6c91d23c5e59aeae49a83319",
+    "editable-parts.json": "d8a9c310a70bccad509484f92e9b110e13fe66a7a5e288a6de4914bbfc4868da",
+    "scene.blend": "aa9b514778ac24bf32206c68d70e3af5fffd533d8c42cea870f6981d92e1a365",
+    "REBUILD-QA.json": "2044da7c00dbd5a8556d3694dbefb78909df1107a73e551f7df7beafa7aaaa83",
+    "BLEND-QA.json": "9e59ec0700c8201b9bbcc0768b1e8c2aa131b8f0cf9453bfe1a074cc1869df12",
+    "review/visual-review.json": "e6cff79f07af7ff87e328392b0dd248af3ddfe9e176845e0741b9386d69833eb",
+    "display/preview-proof.json": "7509ebef0b9aae5b3812e1a7d148ecf22e9a51a2d358d2cc50d690c2caeddd6d",
+    "SOURCES.md": "1a57ac8d244139973eef13062a81e8a60de32734f63e4a444692f8c681e50b8e",
+    "render-manifest.json": "433c6ab4872fa94155c743315bd8cdf3c73a8c80bea60bdf643d356735990ffd"
+  },
+  "files": [
+    {
+      "file": "previews/clock_detail.png",
+      "webp": "display/full/clock_detail.webp",
+      "png_sha256": "7556a8b84e617ccb63e47bed04370c8dec8dfe840be332850bb63a042e2b390c",
+      "png_bytes": 2567692,
+      "webp_sha256": "c1896720fc438523eaa8875d49c3e6e59d8c38d42f1a0e261a1f761e784294e0",
+      "webp_bytes": 1351586,
+      "rgba_sha256": "68325cd64d46a505ab25362cd4bdf92c82444be3399891722ddef68ba7bf6d8f",
+      "dims": [
+        1800,
+        950
+      ],
+      "png_encoded_chunk_types": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "oFFs",
+        "pHYs"
+      ],
+      "original_png_auxiliary_chunk_payload_hex": {
+        "oFFs": "000000000000000000",
+        "pHYs": "00000b1200000b1201"
+      }
+    },
+    {
+      "file": "previews/east_elevation.png",
+      "webp": "display/full/east_elevation.webp",
+      "png_sha256": "f70444ec5096be35fa91cf55ee81555add0dbee59fc2ad9c788af4e658a671b0",
+      "png_bytes": 1682691,
+      "webp_sha256": "6b4ee499d6929e7f30e13fc00bae7f6db6545624f62c42abb2e4dbe6e3af78f2",
+      "webp_bytes": 547394,
+      "rgba_sha256": "be565aed92aac8b800e62ff2e3def1b1eaa10c020a4c6d66541a1a09f8a831ec",
+      "dims": [
+        1800,
+        950
+      ],
+      "png_encoded_chunk_types": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "oFFs",
+        "pHYs"
+      ],
+      "original_png_auxiliary_chunk_payload_hex": {
+        "oFFs": "000000000000000000",
+        "pHYs": "00000b1200000b1201"
+      }
+    },
+    {
+      "file": "previews/front.png",
+      "webp": "display/full/front.webp",
+      "png_sha256": "2c0d5d1c23a48cd19feada77481cb0d745bb5208107f3174b7109e891a3023c3",
+      "png_bytes": 1838039,
+      "webp_sha256": "131dbd7e9cf55f62968f7ad54752f995a0b7f173034ceff3e6141a033ca654f8",
+      "webp_bytes": 661788,
+      "rgba_sha256": "f251eec7edca480a97865e3157d688a70cbfbf8567f3f47aab777c29ddac9d5c",
+      "dims": [
+        1800,
+        950
+      ],
+      "png_encoded_chunk_types": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "oFFs",
+        "pHYs"
+      ],
+      "original_png_auxiliary_chunk_payload_hex": {
+        "oFFs": "000000000000000000",
+        "pHYs": "00000b1200000b1201"
+      }
+    },
+    {
+      "file": "previews/gallery_detail.png",
+      "webp": "display/full/gallery_detail.webp",
+      "png_sha256": "9ded376ab1bed5e575958be68bc857d8b0a1124c13dee6e0eb8d180ae91e5b27",
+      "png_bytes": 2372447,
+      "webp_sha256": "fb4ed7fce16ebcf2bc2ceafe8de2b0af908fff1d7a5eb54f858bf09b7683a994",
+      "webp_bytes": 1209444,
+      "rgba_sha256": "5e0eb68def2d79718f9aedc70e08e882acc4959ce1cf23f2e8aa4f2701671c33",
+      "dims": [
+        1800,
+        950
+      ],
+      "png_encoded_chunk_types": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "oFFs",
+        "pHYs"
+      ],
+      "original_png_auxiliary_chunk_payload_hex": {
+        "oFFs": "000000000000000000",
+        "pHYs": "00000b1200000b1201"
+      }
+    },
+    {
+      "file": "previews/north_elevation.png",
+      "webp": "display/full/north_elevation.webp",
+      "png_sha256": "e8bfa58bf541f134940fce8aa6313b3fd87187872a4ba5f32853a5bfb3fff83d",
+      "png_bytes": 1505223,
+      "webp_sha256": "316d74c1cea51366898a6a7aceae1e2c27f6411194280bee659c6a2c912bcf1a",
+      "webp_bytes": 366834,
+      "rgba_sha256": "b0c81c1efe80891e0915125075e1597b74287e89fb4d6c9c979aec4e7e33667e",
+      "dims": [
+        1800,
+        950
+      ],
+      "png_encoded_chunk_types": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "oFFs",
+        "pHYs"
+      ],
+      "original_png_auxiliary_chunk_payload_hex": {
+        "oFFs": "000000000000000000",
+        "pHYs": "00000b1200000b1201"
+      }
+    },
+    {
+      "file": "previews/rear.png",
+      "webp": "display/full/rear.webp",
+      "png_sha256": "cfcfa4853f6b689fe016d2d0e5623927bc00e234cf0bc35a8a81ced7169e70f7",
+      "png_bytes": 1967804,
+      "webp_sha256": "ebb85560a9e5f37c7a5f071a47c8defd87763656e91ef9b80384de0e066afa0d",
+      "webp_bytes": 797360,
+      "rgba_sha256": "d10e57506030041144a32c84706087b2927ca91594176994811445cc0a05b2ed",
+      "dims": [
+        1800,
+        950
+      ],
+      "png_encoded_chunk_types": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "oFFs",
+        "pHYs"
+      ],
+      "original_png_auxiliary_chunk_payload_hex": {
+        "oFFs": "000000000000000000",
+        "pHYs": "00000b1200000b1201"
+      }
+    },
+    {
+      "file": "previews/south_elevation.png",
+      "webp": "display/full/south_elevation.webp",
+      "png_sha256": "782207c7dff0814f2dfdd44c2ae97e10cd0ca4594c04cc4e88397d75fca4366c",
+      "png_bytes": 1582674,
+      "webp_sha256": "37b5ef5cf6e9122185fc76ea522d8ea3b117fd0b6eefcbd69ac4496563e149f0",
+      "webp_bytes": 452742,
+      "rgba_sha256": "e68ec53d136184c08abeb3e8205a5823fc65085a5d4306f42107989be5340a14",
+      "dims": [
+        1800,
+        950
+      ],
+      "png_encoded_chunk_types": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "oFFs",
+        "pHYs"
+      ],
+      "original_png_auxiliary_chunk_payload_hex": {
+        "oFFs": "000000000000000000",
+        "pHYs": "00000b1200000b1201"
+      }
+    },
+    {
+      "file": "previews/top.png",
+      "webp": "display/full/top.webp",
+      "png_sha256": "64252c08eb2c2979fa77b8ff3ce39785165b33414831d693de6867efef933649",
+      "png_bytes": 2252841,
+      "webp_sha256": "30512b08f0d8e69d86c00fe3a3d52b459c7e46a7902638f6bab094e9eeb62e97",
+      "webp_bytes": 1032762,
+      "rgba_sha256": "b33475eb8fdbb86b26f0cfd5bd1136af96fdd98166b60c60dc77d733d61411d7",
+      "dims": [
+        1800,
+        950
+      ],
+      "png_encoded_chunk_types": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "oFFs",
+        "pHYs"
+      ],
+      "original_png_auxiliary_chunk_payload_hex": {
+        "oFFs": "000000000000000000",
+        "pHYs": "00000b1200000b1201"
+      }
+    },
+    {
+      "file": "previews/west_elevation.png",
+      "webp": "display/full/west_elevation.webp",
+      "png_sha256": "cd04984866bfb10df8fa284d6789a9e8103902e61393287303a0ec33c17077d6",
+      "png_bytes": 1642626,
+      "webp_sha256": "0f4b04c044be8a6dd3ebbf440382f43f0eff2f20315e57564e1acd2b13697536",
+      "webp_bytes": 534526,
+      "rgba_sha256": "153f46b982545609034ae78001d76941e4ea658dd2cc195e8fae92aea0257e03",
+      "dims": [
+        1800,
+        950
+      ],
+      "png_encoded_chunk_types": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "oFFs",
+        "pHYs"
+      ],
+      "original_png_auxiliary_chunk_payload_hex": {
+        "oFFs": "000000000000000000",
+        "pHYs": "00000b1200000b1201"
+      }
+    }
+  ]
+}
