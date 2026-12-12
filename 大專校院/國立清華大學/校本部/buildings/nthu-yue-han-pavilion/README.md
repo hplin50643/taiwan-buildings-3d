@@ -4,14 +4,14 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![月涵亭模型實際網格預覽](display/front-640.webp)](previews/front.png)<br>月涵亭模型實際網格預覽 | [![正立面](display/elevation-640.webp)](previews/elevation.png)<br>正立面 | [![左前斜視](display/left_oblique-640.webp)](previews/left_oblique.png)<br>左前斜視 |
-| [![推定背側](display/rear-640.webp)](previews/rear.png)<br>推定背側 | [![推定屋頂俯視](display/top-640.webp)](previews/top.png)<br>推定屋頂俯視 |  |
+| [![月涵亭模型實際網格預覽](display/front-640.webp)](display/full/front.webp)<br>月涵亭模型實際網格預覽 | [![正立面](display/elevation-640.webp)](display/full/elevation.webp)<br>正立面 | [![左前斜視](display/left_oblique-640.webp)](display/full/left_oblique.webp)<br>左前斜視 |
+| [![推定背側](display/rear-640.webp)](display/full/rear.webp)<br>推定背側 | [![推定屋頂俯視](display/top-640.webp)](display/full/top.webp)<br>推定屋頂俯視 |  |
 
 **2016 官方照片來源的全亭外觀近似模型，不是測繪復原，也不代表已核實的 2026 現況。**
 
 
 - [可編輯彩色 Blender](scene.blend) · [彩色 3MF](model.3mf) · [單色 STL](model.stl)
-- [正立面](previews/elevation.png) · [左前斜視](previews/left_oblique.png) · [推定背側](previews/rear.png) · [推定屋頂俯視](previews/top.png)
+- [正立面](display/full/elevation.webp) · [左前斜視](display/full/left_oblique.webp) · [推定背側](display/full/rear.webp) · [推定屋頂俯視](display/full/top.webp)
 - [來源與建模界線](SOURCES.md) · [檢查及列印限制](QA.md) · [參數生成器](build_model.py)
 
 
@@ -27,14 +27,22 @@
 ## 使用
 Blender 內是一個可直接編輯頂點及逐面材質的連通網格。以毫米為單位；材料面分組可另行編輯。3MF 保留逐面色彩；STL 沒有色彩。
 
+以下建模與 QA 命令請在獨立暫存目錄執行，不覆寫交付檔。
+
 ```sh
 python -m pip install -r requirements.txt
 python build_model.py
 python qa_model.py
 PYTHONDONTWRITEBYTECODE=1 python check_features.py
-blender -b --threads 6 --python-exit-code 1 --python render_model.py
+# 原生重繪請於獨立暫存目錄執行；勿寫回本包（見下方校驗說明）。
 ```
 
 3MF 交換測試另外需要 lib3mf；詳細證據見 `qa/`。CPU Cycles 48 samples；五張預覽皆來自交付模型，不是生成式建築照片。
 
 **未實際列印；不宣稱免支撐。** 大面積淺屋頂下表面、十二道楣板及挑簷需先做切片支撐與方向評估。人工地形座較耗料，薄端點、階梯與翹曲風險不能只靠封閉網格判斷。
+
+## 展示圖與歷史校驗
+
+現行五張大圖為無失真 WebP；原始 PNG 及舊版驗證程式仍可從[固定版歷史原檔](https://github.com/hplin50643/taiwan-buildings-3d/tree/4e98a277c4fd3ec0794575ad445e8ed75fc1b18f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-yue-han-pavilion)核對。原生渲染如需重跑，請將公開生成器、模型與場景複製到新暫存目錄後執行，勿覆寫本包校驗證據。新版 [校驗程式](verify_lossless_webp.py) 可核對現行 WebP，並接受原版或重繪目錄比對五張原始 PNG 位元組及 RGBA 像素。
+
+[校驗範圍](CHECKSUM-SCOPE.md) · [SHA-256](SHA256SUMS) · [像素校驗](display/lossless-proof.json)。
