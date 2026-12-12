@@ -2,12 +2,12 @@
 
 ## 模型預覽
 
-縮圖採 WebP；點圖可開啟原尺寸 PNG，保留原檔供既有校驗。
+縮圖採 WebP；點圖可開啟原尺寸的無損 WebP。
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![實際模型預覽](display/front-640.webp)](previews/front.png)<br>實際模型預覽 | [![正立面](display/elevation-640.webp)](previews/elevation.png)<br>正立面 | [![背面](display/rear-640.webp)](previews/rear.png)<br>背面 |
-| [![俯視](display/top-640.webp)](previews/top.png)<br>俯視 | [![左前側](display/left_oblique-640.webp)](previews/left_oblique.png)<br>左前側 |  |
+| [![實際模型預覽](../../../../../docs/display/catalog/4adcda32c287fca13a6528d0-640.webp)](previews/front.webp)<br>實際模型預覽 | [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 | [![背面](display/rear-640.webp)](previews/rear.webp)<br>背面 |
+| [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 | [![左前側](display/left_oblique-640.webp)](previews/left_oblique.webp)<br>左前側 |  |
 
 [彩色可編輯 Blender](scene.blend) · [七色 3MF](model.3mf) · [無色 STL](model.stl) · [生成器](build_model.py) · [檢測與限制](QA.md)
 
@@ -21,10 +21,12 @@
 ## 尺寸與操作
 整體 126 × 126 × 107 mm，含人造展示底座；記錄地坪寬108 mm、屋簷寬108 mm。沒有測量資料，不指定真實 1:N 比例。STL 不含色；3MF 展示材質不是多色擠出機配置。Blender 含同一實際網格與七材質，可修改材色及頂點；生成器提供構件參數。五張預覽均由交付網格渲染，無照片貼圖。
 
-`python build_model.py` 生成 STL/3MF/mesh/palette；`python qa_model.py` 與 `python check_features.py` 檢查原始網格；`blender -b --threads 4 --python-exit-code 1 --python render_model.py` 重建場景及五圖。依 requirements.txt 安裝依賴。交換檢驗另需官方 lib3mf。
+`python build_model.py` 生成 STL/3MF/mesh/palette；`python qa_model.py` 與 `python check_features.py` 檢查原始網格；`python rebuild.py --output ../new-clean-rebuild` 在新目錄重建場景及五張預覽；`python verify_package.py` 核對現行檔案。依 requirements.txt 安裝依賴；精確重建採 Blender 4.3.2、Pillow 13.0.0 與 libwebp 1.6.0。交換檢驗另需官方 lib3mf。
 
 **屋簷、凳面、長橫梁及欄杆需要切片器支撐/方向規劃。薄處測試仍有失敗，詳 QA.md；沒有免支撐或成功列印保證。** 不含山坡、樹木、階梯、路燈及遠處建物。來源照片不隨包散布。
 
-[正立面](previews/elevation.png) · [背面](previews/rear.png) · [俯視](previews/top.png) · [左前側](previews/left_oblique.png)
+[正立面](previews/elevation.webp) · [背面](previews/rear.webp) · [俯視](previews/top.webp) · [左前側](previews/left_oblique.webp)
 
 [現行檔案 SHA-256](SHA256SUMS) · [縮圖核對](display/preview-proof.json)。
+
+[原始 PNG 與原發布校驗](https://github.com/hplin50643/taiwan-buildings-3d/tree/0817c1d6d6e52b8a888839bcbeeede50cc84f843/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%A4%A7%E8%91%89%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/dyu-xuesi-pavilion) · [原尺寸無損 WebP 校驗](qa/preview-webp.json)。

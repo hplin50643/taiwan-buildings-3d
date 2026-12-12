@@ -1,0 +1,80 @@
+{
+  "archive_commit": "0817c1d6d6e52b8a888839bcbeeede50cc84f843",
+  "archive_package": "https://github.com/hplin50643/taiwan-buildings-3d/tree/0817c1d6d6e52b8a888839bcbeeede50cc84f843/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%A4%A7%E8%91%89%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/dyu-xuesi-pavilion",
+  "historical_source_review": "qa/source-visual-review.json",
+  "historical_source_review_sha256": "b3a8862b15982829147571b5a7235a6d6a35f327a8aaaadacab3557517fd4cc7",
+  "historical_review_files": {},
+  "views": {
+    "front": {
+      "archive_png": "previews/front.png",
+      "archive_png_sha256": "f43bcfdb776b0445d54ba6059c3141814838d68da74ab01da5396fc83538e5be",
+      "archive_png_bytes": 1763118,
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "4d8bdd68539649e7eb235e899534816e28fbc88bf5e7fdf2363296e1b3021245",
+      "webp_sha256": "6bb9cfc81dec5597d108405d86f0c8276a90e211f365f69b8c6c8d9158bf6fad",
+      "webp_bytes": 514484
+    },
+    "rear": {
+      "archive_png": "previews/rear.png",
+      "archive_png_sha256": "3d5abf8ae6501e363a6043d56a3f7a728a082978b58a545abb958cda9955b164",
+      "archive_png_bytes": 1768631,
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "710c11e297cd793eddb7ad4b38c4e7f03a7d2acc12a1052f3df361149c33e250",
+      "webp_sha256": "2ce44a799a8055b6312fdfc18d49296e8b3b1cb8180d48fab8fd990d4b94ca8c",
+      "webp_bytes": 525328
+    },
+    "elevation": {
+      "archive_png": "previews/elevation.png",
+      "archive_png_sha256": "9070f97d8a47b377d62e8e74be10e52676f839526b91fca8d77ce6ebe659ba99",
+      "archive_png_bytes": 1576508,
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "0988213dadc63d9b83d5eb50794964c6d95102328298663064e50a686058aeeb",
+      "webp_sha256": "44b20f52aad63cc501711a6edbe5301a5e68da8119fbe9fbc34209914e030299",
+      "webp_bytes": 338650
+    },
+    "top": {
+      "archive_png": "previews/top.png",
+      "archive_png_sha256": "a1e6b6498de0d2bf0ce61de5862c31300d6da92114f72eb4daaa6cdac301ebab",
+      "archive_png_bytes": 1695378,
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "476db5ffabedf1f9eb95d9bcc1beb4fde79c518562f07a009658370360701bb0",
+      "webp_sha256": "10f764f9df96429a8a97c15ec6a573af4f698000ae09e7969df70bc7196b9439",
+      "webp_bytes": 533834
+    },
+    "left_oblique": {
+      "archive_png": "previews/left_oblique.png",
+      "archive_png_sha256": "65296fae2c3b6f49027f9b33e5bbb730b03b27edab11be747fa2fa630bdcd911",
+      "archive_png_bytes": 1743927,
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "599f7ce0cd5b608f77f2472ed0999f1e156b6ba62e7c2733f063c01f71917680",
+      "webp_sha256": "30f7980fc596df302fbc520c0f6668dc696f66383ca40665a83ffe4fdb8542fc",
+      "webp_bytes": 519878
+    }
+  },
+  "current_native_reproduction": {
+    "date": "2026-12-12",
+    "method": "isolated rebuild from exact original Python scripts and original public inputs; original PNG five byte matches; decoded front RGBA matches independent reopened delivered scene",
+    "native_byte_identical": [
+      "model.stl",
+      "model.3mf",
+      "mesh.json",
+      "palette.json"
+    ],
+    "reopened_front_rgba_sha256": "4d8bdd68539649e7eb235e899534816e28fbc88bf5e7fdf2363296e1b3021245"
+  }
+}
