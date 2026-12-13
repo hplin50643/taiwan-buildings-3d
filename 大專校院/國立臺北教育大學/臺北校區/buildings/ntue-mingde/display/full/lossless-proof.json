@@ -1,0 +1,178 @@
+{
+  "base": "ecf14e7616019306d5ed3bf5ffb47d50a89cb9c3",
+  "description": "Original size, VP8L, full RGBA equality. Existing presentation images and limitations retained. Source photographs not included.",
+  "historical_freeze": "https://github.com/hplin50643/taiwan-buildings-3d/blob/18b1d2f072f02770d3008be2b45f95abf78253be/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-mingde/FREEZE-MANIFEST.json",
+  "prior_active_ledger": "https://github.com/hplin50643/taiwan-buildings-3d/blob/ecf14e7616019306d5ed3bf5ffb47d50a89cb9c3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-mingde/SHA256SUMS",
+  "prior_display_proof": "https://github.com/hplin50643/taiwan-buildings-3d/blob/ecf14e7616019306d5ed3bf5ffb47d50a89cb9c3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-mingde/display/preview-proof.json",
+  "models": {
+    "appearance.3mf": "a018cfa7802c15390e5d4179d87bafb919df45b7bffdff446e5a5d370c8c5933",
+    "color-mesh.npz": "842c7032901c5554f13949d720ded31fe437f8baca7dd5ee5a52b3c618bcef51",
+    "model.stl": "968dfdd9cbbe8b96268f737ae5cda3cc66ff890f8eeccb83d54a3723cd5fa8b8",
+    "palette.json": "79c145063bcaee1b4ae23e30633e11c0f5cf2ab51787b36bf3e0d773ad8b2e66",
+    "render_color.py": "de74bafa05ad742ae3496133179ab2171df6ab80e31f4ddd61964359b58cda7e",
+    "scene.blend": "288b735135da586aa5025cd82f06e8f574defc53b41acae4dc9ce66e5cde21b0",
+    "verify_color_scene.py": "12a4f538f5c119a08a86a836fcd1f56bfc9e5109e7dd7a4145b459d504144adb"
+  },
+  "views": {
+    "back": {
+      "source_path": "back.png",
+      "source_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/ecf14e7616019306d5ed3bf5ffb47d50a89cb9c3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-mingde/back.png",
+      "source_sha256": "30615ea8eb768f6acedea25bb0ae368e90a9c7df23d2bb3dad3191c2308a77ad",
+      "source_bytes": 692315,
+      "size": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "95fcbdb29ea29f3403e1fe1b3392f3a419bcd712dcc5bca10deb7d386f32d55d",
+      "webp": "display/full/back.webp",
+      "webp_sha256": "3cd3f0f797941d02525b28db4d309ad400e33617837cd0d207586c86ddf14322",
+      "webp_bytes": 200480,
+      "thumbnail": "display/back-640.webp",
+      "thumbnail_sha256": "cb4bb4004b9429b346902676cf7a76632f1f91b900a6e1a4aae2cbf11939c7dd"
+    },
+    "east": {
+      "source_path": "east.png",
+      "source_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/ecf14e7616019306d5ed3bf5ffb47d50a89cb9c3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-mingde/east.png",
+      "source_sha256": "8f5f70208e24386c5c8b205da0bc231154c58773e33a0d720c9a278c8008a688",
+      "source_bytes": 572072,
+      "size": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "5d24955ae9c99e544786cb42ad71fdf5e4f5916739d23dabc2dedc7a00fb8efc",
+      "webp": "display/full/east.webp",
+      "webp_sha256": "47cf6ef7ddfe660f4b6119683f533b9dcd276cc31bcaef62ebb0536f78271441",
+      "webp_bytes": 88938,
+      "thumbnail": "display/east-640.webp",
+      "thumbnail_sha256": "8c2328d2a90e048e95dd283f35af77f1ab42e33449e8c9dfa32037399e263030"
+    },
+    "entry-detail": {
+      "source_path": "entry-detail.png",
+      "source_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/ecf14e7616019306d5ed3bf5ffb47d50a89cb9c3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-mingde/entry-detail.png",
+      "source_sha256": "ba38a2e23fedf212eb05ceb4bfdd4ca9251b1e0dd88c6a8a8cd1961fe52d2a43",
+      "source_bytes": 1176703,
+      "size": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "0cd261df8a80c379f0cb6209622b77e5b21193f91d9cdef5abc9f8dc6b200c20",
+      "webp": "display/full/entry-detail.webp",
+      "webp_sha256": "7bf3cc962ca675d5e9667e19f2e7df751930778ff2127a573ffcb890c594f20f",
+      "webp_bytes": 540110,
+      "thumbnail": "display/entry-detail-640.webp",
+      "thumbnail_sha256": "a6898305d6f209f000d3888ef0c3e6930f49157933144725db2588745f0a8190"
+    },
+    "facade-detail": {
+      "source_path": "facade-detail.png",
+      "source_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/ecf14e7616019306d5ed3bf5ffb47d50a89cb9c3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-mingde/facade-detail.png",
+      "source_sha256": "46894bd1ebe513b1b52d22ab956d1e03a1d18af87e9771e591ec3199399ae005",
+      "source_bytes": 911871,
+      "size": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "117aad65c32665c2f79ef35c971b676a2e40ebce53fac07a00a4a56fae18fff9",
+      "webp": "display/full/facade-detail.webp",
+      "webp_sha256": "a20295bc57af721016e291bf4785942e1576561a0d83dbe93b542e9aa268b56b",
+      "webp_bytes": 379014,
+      "thumbnail": "display/facade-detail-640.webp",
+      "thumbnail_sha256": "68a060c55f128718abd824014d66aff452b7d591d2482f9857fb5c93dfe08ad1"
+    },
+    "front": {
+      "source_path": "front.png",
+      "source_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/ecf14e7616019306d5ed3bf5ffb47d50a89cb9c3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-mingde/front.png",
+      "source_sha256": "22142e1acd4ca3035641b9de0183bc33fdf5ce622dc7097b8a3670f452a7e6db",
+      "source_bytes": 682563,
+      "size": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "638f90ee3122e694aa59098ea185068c5d406160bc1355d231ab17f1fbf33bff",
+      "webp": "display/full/front.webp",
+      "webp_sha256": "b31e05aaad0493a5780d935c5f4a807ef973197d545b744ee3d71211bce097a2",
+      "webp_bytes": 190136,
+      "thumbnail": "display/front-640.webp",
+      "thumbnail_sha256": "4e0dfdb495a9c5ecc094f87a7c0818f0fcaaa25b954acb2cf73029ef31462646"
+    },
+    "preview": {
+      "source_path": "preview.png",
+      "source_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/ecf14e7616019306d5ed3bf5ffb47d50a89cb9c3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-mingde/preview.png",
+      "source_sha256": "6442235b89cfa4185779a98952d68a2e94f904a0f576c78c667253f6f6800eef",
+      "source_bytes": 643009,
+      "size": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "e63abce3d0e001beca723868c89f65ab85fc76b663e3a1c788ec9b221ac0efea",
+      "webp": "display/full/preview.webp",
+      "webp_sha256": "647b4d70ec4a720b5df23ecbc2b9d48afa7317deeea97f8105f798f2c936b907",
+      "webp_bytes": 154208,
+      "thumbnail": "../../../../../docs/display/catalog/d1d227ebc522e6c306d169c9-640.webp",
+      "thumbnail_sha256": "0f5afa7c1b945b8ee03df010cc26e6657afdfc3e3c028c8d8d2347a5e8c9c14c"
+    },
+    "rear": {
+      "source_path": "rear.png",
+      "source_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/ecf14e7616019306d5ed3bf5ffb47d50a89cb9c3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-mingde/rear.png",
+      "source_sha256": "9e8ad547a6b92c609973c7a4355e5ddf290272571cf4a01c4c345324296fd889",
+      "source_bytes": 653183,
+      "size": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "581d72b306e575f6e6b373cb34d92cfefa5a8a37163ed079bafccc97c9e79102",
+      "webp": "display/full/rear.webp",
+      "webp_sha256": "e9301950778748d0bf3209eda3263c56ac88d6cb6338d7af24fa5708bd1b04e1",
+      "webp_bytes": 161748,
+      "thumbnail": "display/rear-640.webp",
+      "thumbnail_sha256": "d15e99aa2a4b65668cedfb012efff979a9bc53e5984f9700612de72c761ac133"
+    },
+    "roof-detail": {
+      "source_path": "roof-detail.png",
+      "source_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/ecf14e7616019306d5ed3bf5ffb47d50a89cb9c3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-mingde/roof-detail.png",
+      "source_sha256": "79da255c98a8148c7860e78a7e6a113c4131b8bff44185ae6971c2bdc6699388",
+      "source_bytes": 922722,
+      "size": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "f6a5536ed5996efbfc912348f92b54f681fca8f6b3710c6f933ea8b62a8c284e",
+      "webp": "display/full/roof-detail.webp",
+      "webp_sha256": "c4eff07c3516fd95411240f5d3380afcec39e0938f65d96fff7ece512bf1d00f",
+      "webp_bytes": 365420,
+      "thumbnail": "display/roof-detail-640.webp",
+      "thumbnail_sha256": "bf57af6edcc854aff1f97cf849d1b41e21dfbc1406bdd47747a565bd6948ab6c"
+    },
+    "top": {
+      "source_path": "top.png",
+      "source_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/ecf14e7616019306d5ed3bf5ffb47d50a89cb9c3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-mingde/top.png",
+      "source_sha256": "a599257bf7476053f3c7b08c7ab296444ff93f1cb2b1bc51b50033757492b048",
+      "source_bytes": 833810,
+      "size": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "72a0dd42b7115385762ae6c9a840b9efc7ac77122a2751d6bce0994f0bb09633",
+      "webp": "display/full/top.webp",
+      "webp_sha256": "83de84243dee88fbcf6fd6603bb6b670da45440dde0f2e60ff292badfbe8be6b",
+      "webp_bytes": 282808,
+      "thumbnail": "display/top-640.webp",
+      "thumbnail_sha256": "a79cf22b857ec72081a443015b7d3fbc496ad03fe21bf9df31dc749c9f4bfe3b"
+    },
+    "west": {
+      "source_path": "west.png",
+      "source_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/ecf14e7616019306d5ed3bf5ffb47d50a89cb9c3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-mingde/west.png",
+      "source_sha256": "eb3bf804d39f5e5d4f44d19333cc7ce8bc793b63156a9edf3e5a02a20bf4daee",
+      "source_bytes": 576828,
+      "size": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "87ba0929fe78ab84de4172abdeedddbb8489a6b63d147065899162644e07287b",
+      "webp": "display/full/west.webp",
+      "webp_sha256": "27acbda4e656cb4223675e00130c7656b649f9e2a6d21d70b185d0c3d872bbd1",
+      "webp_bytes": 91110,
+      "thumbnail": "display/west-640.webp",
+      "thumbnail_sha256": "6691a1e8335271649ec94e90f97bbb4b488728ba243a5474754e3e425cbe8ddb"
+    }
+  }
+}
