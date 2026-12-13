@@ -4,8 +4,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![完整模型](previews/front.png)<br>陸側入口 | ![](previews/rear.png)<br>湖側反向 | ![](previews/elevation.png)<br>正立面 |
-| ![](previews/top.png)<br>俯視 | ![](previews/left_oblique.png)<br>側向 |  |
+| [![完整模型](previews/display/front-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7615944fec7d1e4a537cd9baae03081cd66fb93a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-yuning-island-pavilion-2023/previews/front.png)<br>陸側入口 | [![湖側反向](previews/display/rear-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7615944fec7d1e4a537cd9baae03081cd66fb93a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-yuning-island-pavilion-2023/previews/rear.png)<br>湖側反向 | [![正立面](previews/display/elevation-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7615944fec7d1e4a537cd9baae03081cd66fb93a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-yuning-island-pavilion-2023/previews/elevation.png)<br>正立面 |
+| [![俯視](previews/display/top-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7615944fec7d1e4a537cd9baae03081cd66fb93a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-yuning-island-pavilion-2023/previews/top.png)<br>俯視 | [![側向](previews/display/left_oblique-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7615944fec7d1e4a537cd9baae03081cd66fb93a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-yuning-island-pavilion-2023/previews/left_oblique.png)<br>側向 |  |
+
+點擊縮圖可開啟同一視角的原尺寸渲染。[縮圖與原始渲染的校驗](previews/display/proof.json)。
 
 2023 實建外觀引導的完整簡化模型；不是 2022 山牆提案、舊西瓜亭或其他清華亭。尺寸為設計 mm，非實測比例。
 
