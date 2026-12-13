@@ -1,0 +1,199 @@
+{
+  "archive_commit": "14eca09fad49848b231970c1aa0810a7cad134fb",
+  "original_readme": "https://github.com/hplin50643/taiwan-buildings-3d/blob/14eca09fad49848b231970c1aa0810a7cad134fb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/README.md",
+  "historical_ledger": "https://github.com/hplin50643/taiwan-buildings-3d/blob/14eca09fad49848b231970c1aa0810a7cad134fb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/CONTINUOUS-CANOPYENDS-SHA256SUMS",
+  "method": "640px Q92 method6; ten originally rendered native views; no geometry/material change; full PNG and existing current QA still present",
+  "core": {
+    "scene.blend": "7d26f7ccf760605441312050fa81acfed3168cfddc8c1c0832e76266a48206c4",
+    "model.stl": "0ebcc5cec5e4c51b7138efdabf1feaf4bea0360b97bd7e5c34fdeb1e1cc1face",
+    "color-mesh.npz": "a8950bc52665c97ca137ba97b49b40c81765c34baa0a1d98589c58ffb0ae9d17",
+    "appearance.3mf": "9d9bf60fae17b1183235b4a29983b2cc6634b7ed46ca637d7ba984c1eccd037b",
+    "palette.json": "1347d3a0ee103e53369548d617ad86fa04aaf464b69450ab69d3ab54fa8ade71",
+    "qa-continuous-walls/render-manifest.json": "67c7d78f7fd0ba7abb00117a5a2c20f83e1d3a3d5917c5d966693fad2b97f0c5",
+    "qa-continuous-walls/scene-validation.json": "c95391fa9d5224c146aee84c22c21414b8a28c12cd2a2c26d8b80ebeb0f54f60",
+    "qa-continuous-walls/FRAMING-QA.json": "cc88010768c58cdf0f06302f8e57e96f2ba3ebcd080f9e87fbd19e5968b86988",
+    "qa-continuous-walls/exchange-validation.json": "76cf9c7b1b61755c5cf418e91663d832549cd0b7d37c3eb5e89633f47eef3a97"
+  },
+  "views": [
+    {
+      "view": "preview",
+      "src": "大專校院/弘光科技大學/校本部/buildings/hku-jk-technology-gymnasium/preview.png",
+      "source_sha256": "741f30c50e7aa2d94cfa02f47830fef23010d885087c1a989cda8c0758dfd008",
+      "source_bytes": 935519,
+      "decoded_rgba_sha256": "e3d8489ef5efa58d26ba8c0706ba9fd34e8ff7d373919940704fdf00e88dcfce",
+      "source_size": [
+        1200,
+        900
+      ],
+      "thumb": "docs/display/catalog/a8c0a503ec833c5ee55c7206-640.webp",
+      "thumb_sha256": "64ef10953d5706689ffa10b713ed30edcaffd680dc673d1e94383ea220dce317",
+      "thumb_bytes": 14210,
+      "size": [
+        640,
+        480
+      ]
+    },
+    {
+      "view": "rear",
+      "src": "大專校院/弘光科技大學/校本部/buildings/hku-jk-technology-gymnasium/rear.png",
+      "source_sha256": "b8fedf43fdb87385e0f56c6d210819cd1c70463f0d8b735c87e1e92509046e22",
+      "source_bytes": 843960,
+      "decoded_rgba_sha256": "cf8bc5eee476f5d78b7fa952be346766d809eefff56f5cfa880f41e74f0ee7e6",
+      "source_size": [
+        1200,
+        900
+      ],
+      "thumb": "大專校院/弘光科技大學/校本部/buildings/hku-jk-technology-gymnasium/display/rear-640.webp",
+      "thumb_sha256": "170b4f59e4fc51219b1793494750590389a7d47027aa4cb3c7eabed6c1f8f197",
+      "thumb_bytes": 5442,
+      "size": [
+        640,
+        480
+      ]
+    },
+    {
+      "view": "front",
+      "src": "大專校院/弘光科技大學/校本部/buildings/hku-jk-technology-gymnasium/front.png",
+      "source_sha256": "6dd202f88bb3b51874d44a243a2b099b94dcee42b42da681fa3283668ddf30ff",
+      "source_bytes": 960046,
+      "decoded_rgba_sha256": "e68b0ddd13af5f078eebfaabd7419d349865058db518b93cd5c0311476156edc",
+      "source_size": [
+        1200,
+        900
+      ],
+      "thumb": "大專校院/弘光科技大學/校本部/buildings/hku-jk-technology-gymnasium/display/front-640.webp",
+      "thumb_sha256": "16a098e9d50c19e886f2212a2b145184d63f296bedb8aa287cbe2a6c433af597",
+      "thumb_bytes": 13598,
+      "size": [
+        640,
+        480
+      ]
+    },
+    {
+      "view": "back",
+      "src": "大專校院/弘光科技大學/校本部/buildings/hku-jk-technology-gymnasium/back.png",
+      "source_sha256": "971dbef24ca96c41c2c619c885a4c63fceb58e0d1cac146ca030b323f9c340e7",
+      "source_bytes": 894538,
+      "decoded_rgba_sha256": "a999cfcab87ad00d931d2125d3195ebd62f894aaf7eb0eaae3ec3a799a57f532",
+      "source_size": [
+        1200,
+        900
+      ],
+      "thumb": "大專校院/弘光科技大學/校本部/buildings/hku-jk-technology-gymnasium/display/back-640.webp",
+      "thumb_sha256": "dcc720b81695a803ee55c1518e811466091d212d97aa3cf26b6209ca03c90edd",
+      "thumb_bytes": 3314,
+      "size": [
+        640,
+        480
+      ]
+    },
+    {
+      "view": "west",
+      "src": "大專校院/弘光科技大學/校本部/buildings/hku-jk-technology-gymnasium/west.png",
+      "source_sha256": "aeea56c81bfda372e66a9486297fdc427aa941567e075165ce35742d6eee700c",
+      "source_bytes": 700793,
+      "decoded_rgba_sha256": "6c91c60e2e0e20763ceb70d4cdface5afe90e10fb1888c71386e4edae3db9c84",
+      "source_size": [
+        1200,
+        900
+      ],
+      "thumb": "大專校院/弘光科技大學/校本部/buildings/hku-jk-technology-gymnasium/display/west-640.webp",
+      "thumb_sha256": "8e8edc811f4ac566cfe188f3c326e9a1b1f5dc263e415a28518b6c676108c5a4",
+      "thumb_bytes": 2346,
+      "size": [
+        640,
+        480
+      ]
+    },
+    {
+      "view": "east",
+      "src": "大專校院/弘光科技大學/校本部/buildings/hku-jk-technology-gymnasium/east.png",
+      "source_sha256": "14fcd92cf73fad5b4deb65c0679562c5776040ea94ec8f8229bb2b4a21f6cdd7",
+      "source_bytes": 690345,
+      "decoded_rgba_sha256": "39ef6112be3483af72c0de081c7d4ab9ff129583c084bda6689b27b5a23d0249",
+      "source_size": [
+        1200,
+        900
+      ],
+      "thumb": "大專校院/弘光科技大學/校本部/buildings/hku-jk-technology-gymnasium/display/east-640.webp",
+      "thumb_sha256": "9aa3bf8b9a34193d35a77ec44f34f35c15b30b3875db2ffdf7da798069945b46",
+      "thumb_bytes": 2122,
+      "size": [
+        640,
+        480
+      ]
+    },
+    {
+      "view": "top",
+      "src": "大專校院/弘光科技大學/校本部/buildings/hku-jk-technology-gymnasium/top.png",
+      "source_sha256": "84dbd2e72e5c043ae3fe3f9bf77f2afd9d0da390ff8f60dbceaecfdc00dec4fd",
+      "source_bytes": 1032947,
+      "decoded_rgba_sha256": "4549e9c30b484db2075dfa7b75f6d238674a77fae5df3e80336581e45cc627a5",
+      "source_size": [
+        1200,
+        900
+      ],
+      "thumb": "大專校院/弘光科技大學/校本部/buildings/hku-jk-technology-gymnasium/display/top-640.webp",
+      "thumb_sha256": "a56a1062cd7a04bbafd06f18e53489d3251529dadd67593978a118f6526b3ffa",
+      "thumb_bytes": 4472,
+      "size": [
+        640,
+        480
+      ]
+    },
+    {
+      "view": "entry-detail",
+      "src": "大專校院/弘光科技大學/校本部/buildings/hku-jk-technology-gymnasium/entry-detail.png",
+      "source_sha256": "f4100ba6f8ff93252d2f7456f8a9ce31c3099af087dbfbe72a548b9b5576bbde",
+      "source_bytes": 1460169,
+      "decoded_rgba_sha256": "1dd7ccf4155a259a3fb52204d72b5f648b1cdef09a82ad8bb8e7e78a2784b89d",
+      "source_size": [
+        1200,
+        900
+      ],
+      "thumb": "大專校院/弘光科技大學/校本部/buildings/hku-jk-technology-gymnasium/display/entry-detail-640.webp",
+      "thumb_sha256": "9baa033b85f3e52301f6deaa91bf38b20ac706fa7c2a64266a9178f58073bd68",
+      "thumb_bytes": 22714,
+      "size": [
+        640,
+        480
+      ]
+    },
+    {
+      "view": "facade-detail",
+      "src": "大專校院/弘光科技大學/校本部/buildings/hku-jk-technology-gymnasium/facade-detail.png",
+      "source_sha256": "28d8a9188df833a39259dc2e4efd88de3173774c18aa846f325a66f6c76a8e38",
+      "source_bytes": 1334347,
+      "decoded_rgba_sha256": "cb50b0b82ec193f5e911fedf2554370bdbf40cf5d29852a78e48cb2d43a2c89e",
+      "source_size": [
+        1200,
+        900
+      ],
+      "thumb": "大專校院/弘光科技大學/校本部/buildings/hku-jk-technology-gymnasium/display/facade-detail-640.webp",
+      "thumb_sha256": "b7dad3544e26e2bf1ccb28383029387605693d7be9f7102d57563dd3caa8d0f9",
+      "thumb_bytes": 18850,
+      "size": [
+        640,
+        480
+      ]
+    },
+    {
+      "view": "roof-detail",
+      "src": "大專校院/弘光科技大學/校本部/buildings/hku-jk-technology-gymnasium/roof-detail.png",
+      "source_sha256": "27bdaa50109ea727f9ee8acc046f76af74c5a6f9436b918f72480b1b0b2d49c8",
+      "source_bytes": 1223703,
+      "decoded_rgba_sha256": "a0cd56fc94ebdda629e2e83902cfcda836c4de327d8f531d4f26a485ccf87a64",
+      "source_size": [
+        1200,
+        900
+      ],
+      "thumb": "大專校院/弘光科技大學/校本部/buildings/hku-jk-technology-gymnasium/display/roof-detail-640.webp",
+      "thumb_sha256": "e394ba0808a7d87c6a96fcb1ff576623cacf1670dd113611a5bdb9caa16f019a",
+      "thumb_bytes": 19376,
+      "size": [
+        640,
+        480
+      ]
+    }
+  ]
+}
