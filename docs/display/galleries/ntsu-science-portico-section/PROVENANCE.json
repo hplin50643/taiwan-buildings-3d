@@ -1,0 +1,242 @@
+{
+  "source_commit": "fd5c5b08c250decb1a10b9ebbfcbd1a0b01c57f8",
+  "scope": "大專校院/國立體育大學/桃園校區/buildings/ntsu-science-portico-section",
+  "evidence_status": "Current 150-face bounded partial-color release with exact left-parapet freeze. New files are presentation-only; no frozen payload, rights, model, sources or QA modified. Native outputs independently reproduce all non-runtime-text PNG chunks and exact RGBA; archived originals have their published file hashes.",
+  "source_limit": "No original imagery or sources republished. Unknown side/rear and other domains not inferred.",
+  "saved_scene_native": {
+    "rgba_sha256": "f2898d642847fcb89d9bb70759c13587b5cfa6fee2e299d839edca04d3914456",
+    "native_png_sha256": "1f1ad615cf6f70945ff20ea69af24e351c66aea64c55dab97f7b31a4a60f897c",
+    "runtime_text_fields": [
+      "Date",
+      "File",
+      "RenderTime",
+      "cycles.ViewLayer.render_time",
+      "cycles.ViewLayer.total_time"
+    ]
+  },
+  "fresh_geometry_and_format_report_verified": true,
+  "camera_framing_receipt_exact": true,
+  "author_bindings": {
+    "LEFT-PARAPET-FREEZE-MANIFEST.json": "dbb34c2004abfb4bf4b481f17253be870a1fb377a767183b128f84e21caa26e5",
+    "LEFT-PARAPET-DELIVERY-QA.json": "45d8b2d7e1706210d4b21404c76a7aa9df1fdaa7f9d290f98a706972a2cfe9ab",
+    "LEFT-PARAPET-SOURCE-QA.json": "7ee9575de3e05c1a9195e8340ad3503a3fd2370926d0104f168278e95112ecd3",
+    "LEFT-PARAPET-INDEPENDENT-QA.json": "acfca85a47447c78575ae90302b6282e9006b15dd422341a2dfdf77debb0ce76",
+    "LEFT-PARAPET-SCENE-QA.json": "57b2d9bd7cfb99634949ed44d401079b12196a1556d992121a13eaab6294b4d4",
+    "NO-TEXT-QA.json": "3eaa45ebbaa750ccd4605cebdf1b743ecbc157a1a71f52be463b876c71c6d177",
+    "SHA256SUMS": "cfb62535f6190b4693289604c847372088a01256519dd866a2bbf03e3e9cd0c0",
+    "FRAMING-QA.json": "d3d3ccf3d7249b548eef5a636aeff17278fde0ee09dd2265a91e9ef42b80583d",
+    "COLOR-FORMAT-GEOMETRY-QA.json": "155114879811fa341f3bbb7573a993efad7ec60852c80dc9035531ded950f1e2",
+    "scene.blend": "86b8e978741764b519a0fb7acc0eaa9db1e789c5321263bce25736aa86205e13",
+    "render_color.py": "2e56459aba82dd60208572c1f376542ea542633be0fc155591c9c60c89c1c78f",
+    "model.stl": "93cb3e2b361f55b50301286b8b4242ce8e538814a084d95871cd37780adfa224",
+    "appearance.3mf": "73eea2366a0bbf16def68c0f64af7e15bca55ee48eafd9b36f8a8430b070a69b",
+    "color-mesh.npz": "925686ce622900d83b80e464cb3377f1321ed63ab17a40023239cd4af669b804",
+    "palette.json": "c6664d738219f2fba23bbf7353b33d2f951fd5ea238787bd8a87fbe2c78749a7"
+  },
+  "encoder": "Pillow RGB Lanczos max 640 px WebP q92 method 6",
+  "original_bytes": 11294816,
+  "gallery_bytes": 124542,
+  "views": {
+    "preview": {
+      "caption": "前斜視",
+      "source": "大專校院/國立體育大學/桃園校區/buildings/ntsu-science-portico-section/preview.png",
+      "source_oid": "1e9236e8572f8604701ad520028f42bb4a47646c",
+      "source_sha256": "c9ad161f263f3880a1479364f032c6061dab3a936b95f5d121c09679b985e0cb",
+      "source_bytes": 1036015,
+      "thumbnail": "docs/display/catalog/69ce325db0b5463eba9cc03b-640.webp",
+      "thumbnail_sha256": "bce994ad1cba22f0df9dc28c93a55b79a72946a23c86023e7d445738c58cdcbd",
+      "thumbnail_bytes": 13992,
+      "native": {
+        "rgba_sha256": "f2898d642847fcb89d9bb70759c13587b5cfa6fee2e299d839edca04d3914456",
+        "native_png_sha256": "97e37c141b9b48a1323d318e21e2c499db3f5e3d941966a68dc06d8a9f39358e",
+        "runtime_text_fields": [
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.render_time",
+          "cycles.ViewLayer.total_time"
+        ]
+      }
+    },
+    "rear": {
+      "caption": "後斜視",
+      "source": "大專校院/國立體育大學/桃園校區/buildings/ntsu-science-portico-section/rear.png",
+      "source_oid": "ddd26a94ff3293e5aaef2a266139688ca4f8ee8d",
+      "source_sha256": "ea2a8f793f5b5069f422003d7a0f51f1c0f6dd24c2d9f3694e02424379a716d0",
+      "source_bytes": 843967,
+      "thumbnail": "docs/display/galleries/ntsu-science-portico-section/rear-640.webp",
+      "thumbnail_sha256": "c3e40bcf8bd0ac1728ceb329f685a833b5eaa08ae659396c08ee848aafccc22e",
+      "thumbnail_bytes": 4680,
+      "native": {
+        "rgba_sha256": "5c2280a6f0ec72b8aa6c286b71b51dd35d3a14e260962df914de9e855a87c4e8",
+        "native_png_sha256": "df59f9c664f8b8c3cba056821e736f649ca4fec18b8886f38489916c23e00d3d",
+        "runtime_text_fields": [
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.render_time",
+          "cycles.ViewLayer.total_time"
+        ]
+      }
+    },
+    "front": {
+      "caption": "正面",
+      "source": "大專校院/國立體育大學/桃園校區/buildings/ntsu-science-portico-section/front.png",
+      "source_oid": "f05b2d2e26f6ff1a90ae03d50227657e595dd2df",
+      "source_sha256": "f034c2cafdc3ba42ab39692089696bcadeefa90bb39e4c1a3f7505f201fa4090",
+      "source_bytes": 1214452,
+      "thumbnail": "docs/display/galleries/ntsu-science-portico-section/front-640.webp",
+      "thumbnail_sha256": "788c5f2e49ea34d9785ac60329371d0685f45a03db2a3a6cfe1b88b5a29a6baf",
+      "thumbnail_bytes": 17270,
+      "native": {
+        "rgba_sha256": "6bd8467a2ff2a4ebc7c72f42d9447880fc097961830fa6717f8a10a8f37e3387",
+        "native_png_sha256": "103b19819c4e8a8111e9af2df5cd5cdc6230bf249449d1230d104e275bb50d9e",
+        "runtime_text_fields": [
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.render_time",
+          "cycles.ViewLayer.total_time"
+        ]
+      }
+    },
+    "back": {
+      "caption": "背面",
+      "source": "大專校院/國立體育大學/桃園校區/buildings/ntsu-science-portico-section/back.png",
+      "source_oid": "8b71529d62324dc1a2dbf64a8fa26f932dd954f4",
+      "source_sha256": "6db57af458662eccc7ef374e65212bcf86a0f9e57098023f0bede5c28548fff2",
+      "source_bytes": 1124784,
+      "thumbnail": "docs/display/galleries/ntsu-science-portico-section/back-640.webp",
+      "thumbnail_sha256": "7acea98556e6744dfdb13f263ec6dbfd613cbdf0e950b699f222db8e44429828",
+      "thumbnail_bytes": 4476,
+      "native": {
+        "rgba_sha256": "05a33f3360e61ce19c45ef725c6694b4d77e4848f8913af5133f5167196fbf55",
+        "native_png_sha256": "074b5ee7696bedbcb1f06e027168dd1e65bdbb1fc5f42e56642dd6ca3b2ad02f",
+        "runtime_text_fields": [
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.render_time",
+          "cycles.ViewLayer.total_time"
+        ]
+      }
+    },
+    "west": {
+      "caption": "西側",
+      "source": "大專校院/國立體育大學/桃園校區/buildings/ntsu-science-portico-section/west.png",
+      "source_oid": "5d4082c2225d4932b71a5d36194157359637837a",
+      "source_sha256": "a3844a36aa526fe4d521374e4b536b73c69f8ea286c5f9486a53185bd5aac29f",
+      "source_bytes": 831469,
+      "thumbnail": "docs/display/galleries/ntsu-science-portico-section/west-640.webp",
+      "thumbnail_sha256": "17e0322df72b8abb7a27bdcd582e220a81aa995e15170f71aca7993c2aed30c2",
+      "thumbnail_bytes": 4430,
+      "native": {
+        "rgba_sha256": "9454e40dc2ac96fff40d8c53bb3f5cdebb8eaab7237064c98178dbb38b8a6e65",
+        "native_png_sha256": "32e6d970a03ee7d803c443c181cd44ef393759eae7df3f72ddfc39a4c525a19b",
+        "runtime_text_fields": [
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.render_time",
+          "cycles.ViewLayer.total_time"
+        ]
+      }
+    },
+    "east": {
+      "caption": "東側",
+      "source": "大專校院/國立體育大學/桃園校區/buildings/ntsu-science-portico-section/east.png",
+      "source_oid": "3a7d4c66f0ffdc2db906d4988e8928829744a48b",
+      "source_sha256": "f3e2d8e4eabf4afbfbb861c4aa8f36b656e4f6000617af4f3be7c8856d122251",
+      "source_bytes": 824250,
+      "thumbnail": "docs/display/galleries/ntsu-science-portico-section/east-640.webp",
+      "thumbnail_sha256": "fb0d45b541e39585777cb1143df2d421291cda56c8841fcf1d10d49e0193123a",
+      "thumbnail_bytes": 4312,
+      "native": {
+        "rgba_sha256": "a3e86797163a95341321b462ad116421bcc2958a5c47dc1d43458dd70673cc93",
+        "native_png_sha256": "65d6549e79012a4efa575c1e9a11e12ba03ba0a8ddd3623c125966d55aebde62",
+        "runtime_text_fields": [
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.render_time",
+          "cycles.ViewLayer.total_time"
+        ]
+      }
+    },
+    "top": {
+      "caption": "頂視",
+      "source": "大專校院/國立體育大學/桃園校區/buildings/ntsu-science-portico-section/top.png",
+      "source_oid": "e95580070f56d98f898ffdc8192799d4d8313fc1",
+      "source_sha256": "9719c8bd800e9d3cce2a935f550df12c2cf55b8d19d9cbe87080c912128c892c",
+      "source_bytes": 1049856,
+      "thumbnail": "docs/display/galleries/ntsu-science-portico-section/top-640.webp",
+      "thumbnail_sha256": "6c06f45579887c420a4dfdef809b595c51dc8a0ab896dc9aba33bbb024021761",
+      "thumbnail_bytes": 6880,
+      "native": {
+        "rgba_sha256": "d2f49b3a56e1700779508b12694001e96b4727cab89210492b940874f36bb730",
+        "native_png_sha256": "c9fa96f28b5be4d25e1db39bfd101a49d7f9f0c1700adcb5f25f943c5e3812eb",
+        "runtime_text_fields": [
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.render_time",
+          "cycles.ViewLayer.synchronization_time",
+          "cycles.ViewLayer.total_time"
+        ]
+      }
+    },
+    "entry-detail": {
+      "caption": "門廊薄板",
+      "source": "大專校院/國立體育大學/桃園校區/buildings/ntsu-science-portico-section/entry-detail.png",
+      "source_oid": "c993deaa7770634c55de903e892f62a6844ad0ab",
+      "source_sha256": "01394bca94c81759d4107fd3fd4c3d7ef0afb69c8c062db47a2cd8a9f89a8960",
+      "source_bytes": 1425010,
+      "thumbnail": "docs/display/galleries/ntsu-science-portico-section/entry-detail-640.webp",
+      "thumbnail_sha256": "dec72a7486d2ed64cf06fe93d0b85f3c55fe1450915ab37dfc087c4dbd9594de",
+      "thumbnail_bytes": 22248,
+      "native": {
+        "rgba_sha256": "68e40600e7645d17169de05b1769ceb184dcc34d433b247a320f98c18cfab45c",
+        "native_png_sha256": "8e80ab800ed0eb1363af81b7d9199ea20e821481a179e3add2f6cf2075b1d835",
+        "runtime_text_fields": [
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.render_time",
+          "cycles.ViewLayer.total_time"
+        ]
+      }
+    },
+    "facade-detail": {
+      "caption": "外緣細節",
+      "source": "大專校院/國立體育大學/桃園校區/buildings/ntsu-science-portico-section/facade-detail.png",
+      "source_oid": "17868705ecf6ed11efc9a0ec9bcb3f46670689f2",
+      "source_sha256": "775144ecb4d332a799944ed4980804f61aed8c0db9b2bab136a8893e6e1e8d14",
+      "source_bytes": 1443713,
+      "thumbnail": "docs/display/galleries/ntsu-science-portico-section/facade-detail-640.webp",
+      "thumbnail_sha256": "199dce9c9ea9283a93be096ac650caf754258b6a8140ca1f37e51f6ece555b82",
+      "thumbnail_bytes": 22638,
+      "native": {
+        "rgba_sha256": "84722b1b1d523562a6adfa38d8d92807f7dd3f3c9af40148c8d760021a882f33",
+        "native_png_sha256": "4b5573b6d8829742567d69504a636ca9f21e0fb66e69c382b7646c73079bd88f",
+        "runtime_text_fields": [
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.render_time",
+          "cycles.ViewLayer.total_time"
+        ]
+      }
+    },
+    "roof-detail": {
+      "caption": "上弧欄與薄板",
+      "source": "大專校院/國立體育大學/桃園校區/buildings/ntsu-science-portico-section/roof-detail.png",
+      "source_oid": "b5eb6dce7f38511de5e0149dc37fa011ff382eab",
+      "source_sha256": "f1f688574447e3e9e29fe17949a90ef78a2454c5c5b6eb2c664d901197398e1b",
+      "source_bytes": 1501300,
+      "thumbnail": "docs/display/galleries/ntsu-science-portico-section/roof-detail-640.webp",
+      "thumbnail_sha256": "cb4992a83bb5131dd34ab0a5e3a4fe616b62276c5201cbd993efefc600ffb0fd",
+      "thumbnail_bytes": 23616,
+      "native": {
+        "rgba_sha256": "8432624b21b0f3e6ed06ce53cab6d45564cb497b315bf5c098826fa3ff626368",
+        "native_png_sha256": "9eb52712ab29c2436a71a99386bdd9189bdd47f2aa2b54f287767c4d8ce4c227",
+        "runtime_text_fields": [
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.render_time",
+          "cycles.ViewLayer.total_time"
+        ]
+      }
+    }
+  }
+}
