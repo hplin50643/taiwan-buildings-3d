@@ -16,11 +16,13 @@
 
 以下為本套件模型的實際渲染，非建築現場照片；建模範圍與限制仍以本文說明為準。
 
-|  |  |
-| :---: | :---: |
-| ![模型正面立體預覽](previews/front.png) | ![模型正立面預覽](previews/front_elevation.png) |
-| 模型正面立體預覽 | 模型正立面預覽 |
+|  |  |  |
+| :---: | :---: | :---: |
+| [![模型正面立體預覽](display/front-640.webp)](previews/front.png) | [![模型正立面預覽](display/front_elevation-640.webp)](previews/front_elevation.png) |  |
+| 模型正面立體預覽 | 模型正立面預覽 |  |
 
+
+點擊可開啟同視角的原尺寸渲染。 [展示圖來源與校驗](display/preview-proof.json)。
 
 ## 檔案
 - `model.stl`：單色單連通封閉網格。
