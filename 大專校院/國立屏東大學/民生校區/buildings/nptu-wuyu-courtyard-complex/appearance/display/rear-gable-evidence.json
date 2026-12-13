@@ -1,0 +1,85 @@
+{
+  "view": "court-facing gable of front entrance vestibule, not the high main-block rear",
+  "model_local_normal": [
+    0,
+    1,
+    0
+  ],
+  "position_mm": {
+    "y": -26.5,
+    "x_bounds": [
+      -17.37391281,
+      17.37391281
+    ],
+    "z_bounds": [
+      42.20000076,
+      53.29999924
+    ]
+  },
+  "triangle_index_zero_based": 4061,
+  "area_mm2": 192.85,
+  "original_material": 0,
+  "new_existing_material": 4,
+  "same_existing_proxy_srgb": "#B3B5AC",
+  "named_material_id_unchanged": true,
+  "official_gallery_image": "https://gallery.nptu.edu.tw/var/file/37/1037/gallery/25/1925/gallery_1925_6719875_38802.jpg",
+  "reference_sha256": "4b164af3ce890b429547b0ca986b209b01ba01fea39e29fa9d56e3a75b845d0e",
+  "rights": "copyright remains original publisher; source JPEG not redistributed; links only",
+  "EXIF_original_unverified_camera_clock": "2016:10:23 11:02:51",
+  "modification_not_capture": "2019:07:02 15:40:55",
+  "geometry_registration": "Courtyard high view shows triangular wall between two silver roof slopes and above recessed arch band. Existing opposite front gable is already an approximate gray stone proxy. One complete court-facing triangle is reused; 12 rear/lintel slivers near mouths and cap, roof planes, wall, openings and relief excluded. The photo is shaded and uncalibrated; material class and full elevations are not asserted.",
+  "latest_native_and_independent_geometry_and_pixels": {
+    "original_saved_reopen_matches_all_four_served_WebPs_rgba": true,
+    "original_vs_candidate_scene_changed_exactly": [
+      4061
+    ],
+    "independent_source_render_matches_all_five_candidate_rgba": true,
+    "image_qa": {
+      "front": {
+        "pixels_gt4": 0,
+        "bbox_gt4": null,
+        "max_delta": 3,
+        "pixels_gt4_outside_exact_triangle_plus_10px": null
+      },
+      "rear": {
+        "pixels_gt4": 0,
+        "bbox_gt4": null,
+        "max_delta": 1,
+        "pixels_gt4_outside_exact_triangle_plus_10px": null
+      },
+      "elevation": {
+        "pixels_gt4": 3,
+        "bbox_gt4": [
+          427,
+          426,
+          618,
+          578
+        ],
+        "max_delta": 7,
+        "pixels_gt4_outside_exact_triangle_plus_10px": null
+      },
+      "top": {
+        "pixels_gt4": 4,
+        "bbox_gt4": [
+          346,
+          563,
+          736,
+          693
+        ],
+        "max_delta": 8,
+        "pixels_gt4_outside_exact_triangle_plus_10px": null
+      },
+      "courtyard-gable": {
+        "pixels_gt4": 90882,
+        "bbox_gt4": [
+          105,
+          387,
+          1183,
+          1175
+        ],
+        "max_delta": 17,
+        "pixels_gt4_outside_exact_triangle_plus_10px": 14
+      }
+    }
+  }
+}
