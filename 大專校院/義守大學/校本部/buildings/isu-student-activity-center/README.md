@@ -19,11 +19,14 @@
 
 新版 QA 在 `appearance/qa-continuous-walls/`；歷史 QA、`source-manifest.json` 及 `SHA256SUMS.txt` 原樣保留作歷史記錄，舊檔案雜湊不代表本次產品。新版使用 `appearance/SHA256SUMS` 與根 `PUBLIC-MODEL-SHA256SUMS`。重建 `python appearance/source/build_continuous_walls.py`；交換驗證 `python appearance/source/verify_continuous_exchange.py`；渲染 `blender -b --python appearance/source/render_continuous_walls.py`；場景驗證 `blender -b --python appearance/source/verify_continuous_scene.py`。ZIP 含原 STL、建模程式、原選取域與新增東帶域，不含照片。原兩材質的中性並非實景灰材質，維持原權利聲明。
 
-## 前版說明與保留限制
+## 建物沿革與照片年代
+
+[義守大學數位校史館](https://sh.isu.edu.tw/page/%E5%88%9D%E7%94%9F-2CjodIM2CtZS)記載活動中心早期即供全校師生休閒使用，原為地下一層、地上五層。[校方圖書館史展](https://isu35th.isu.edu.tw/page/preview-zjUagtUPmuJL)記載 1990 年 8 月創校設立圖書館，最初設於活動中心四樓。這些是早期使用沿革，不是模型要復原的年代；校方建築時序及地坪面積的不同口徑仍保留於下方。
+
+## 外觀來源與保留限制
 
 2022正面/西側照片與2024全屋頂為主要依據，2009池側及官方其他角度補證的完整主體有界近似；不是測繪、同年完整復原或全校完成。
 
-頂圖（歷史檔案留存，不作本頁預覽） · 側東（歷史檔案留存，不作本頁預覽） · 側西（歷史檔案留存，不作本頁預覽） · 正立向（歷史檔案留存，不作本頁預覽） · 斜俯視（歷史檔案留存，不作本頁預覽）
 
 ## 檔案與尺度
 - [model.stl](model.stl)：毫米，含底座150×145×66.550003mm，底座朝下。
@@ -45,7 +48,6 @@
 
 [來源](sources.md) · [完整QA](QA.md) · [驗證JSON](validation.json) · [逐構件](component-detail.json) · [原面射線](surface-chords.json)
 
-## 原面有限磚材外觀層
+## 現行彩色模型與重建
 
-[彩色3MF、可編輯Blend與五視角](appearance/README.md)：只染238個原+Y入口／−X花園上兩帶磚面，2900.7799204075227 mm²；其餘9388面中性。框窗／白帶／下牆／屋頂／東背全不染，不新增幾何。原9626面／4775頂點、STL bytes與原QA保留。官方2022為caption年非EXIF攝年，圖片來源秘書處、ARR保留，照片不附。歷史strict pass不是實印或全域厚度保證。
-
+[彩色 3MF、可編輯 Blender、五視角與現行重建方式](appearance/README.md)。入口與花園側原 238 面、東池側上兩帶 164 面，共 402 面沿用同族磚色；南背面仍保持中性，模型幾何與原 STL 不變。歷史數位檢驗不等於實體試印或全域厚度保證。

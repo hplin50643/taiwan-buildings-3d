@@ -17,17 +17,20 @@
 
 新版 QA 在 `qa-continuous-walls/`；歷史 QA、`source-manifest.json` 及 `SHA256SUMS.txt` 原樣保留作歷史記錄，舊檔案雜湊不代表本次產品。新版使用 `appearance/SHA256SUMS` 與根 `PUBLIC-MODEL-SHA256SUMS`。重建 `python appearance/source/build_continuous_walls.py`；交換驗證 `python appearance/source/verify_continuous_exchange.py`；渲染 `blender -b --python appearance/source/render_continuous_walls.py`；場景驗證 `blender -b --python appearance/source/verify_continuous_scene.py`。ZIP 含原 STL、建模程式、原選取域與新增東帶域，不含照片。原兩材質的中性並非實景灰材質，維持原權利聲明。
 
-## 前版說明與保留限制
+## 前版基線（不是現行配色總數）
 
 既有模型的有限外觀改善，不是新增建築或全棟實景精準復原。只將+Y入口與−X花園側上兩帶的238個完整原磚面染為低彩度暖紅褐不透明代理色，合計2900.7799204075227 mm²；其餘9388面保持中性。兩組入口33／41面、兩組花園82／82面。沒有量測實景RGB、反射或材質厚度。
+
+## 現行檔案與重建
 
 - [彩色3MF](isu-student-activity-center-appearance.3mf)：單網格、全部原頂點、兩個可獨立改色材質。
 - [Blender原生可編輯檔](scene.blend)：全部原面；材質與頂點實際修改／保存／重開驗證。
 - [入口正面](previews/front.webp)・[花園側](previews/left.webp)・[東側](previews/right.webp)・[背面](previews/rear.webp)・[俯視](previews/top.webp)
-- [重建原始碼ZIP](rebuild-source.zip)：解壓後依序執行 appearance/source/build_appearance.py、verify_exchange.py，再用 Blender --background --python 執行 render_appearance.py、verify_scene.py。Python numpy、lib3mf 2.5.0、Blender 4.3.2。
+- [現行重建原始碼 ZIP](rebuild-source.zip)：在暫存副本解壓後，依本頁上方四支現行腳本操作。前版腳本不能用來核對現行東池側配色。依賴為 NumPy、lib3mf 2.5.0、Blender 4.3.2。
 
-## 嚴格範圍
-四個有限外牆平面，原三角形三頂點與實際外法向全部落域才選取。框窗、白色橫帶、窗洞側壁、下牆與柱、入口山牆與門廊、屋頂、東側與背面、底座全不染。窗灰是未確認的原中性，不代表白色玻璃。不新增磚縫貼圖、切面或幾何。前／花園與東／背的配色分界是證據範圍，不宣稱真實建築材料接縫。
+## 現行配色界線
+
+入口、花園側與東池側上兩帶只選完整既有三角面，三頂點與外法向都要符合範圍。東池側其他區域、整個南背面、窗框及凹窗回邊、白色橫帶、下牆與柱、入口山牆及門廊、屋頂、底座均未補色。未染區的中性材質不代表現場顏色；不新增貼圖、切面或幾何，色界也不等於真實接縫。
 
 ## 幾何、可編輯性與歷史QA
 原STL bytes不變：9626三角面／4775頂點，150×145×66.55000305 mm。原面順序、三頂點、有向繞序、單位、底座與簡化保留；完整原34件另存私有完整備份，包括原QA／原預覽／原生檔。交付STL／3MF座標精確，SDK另存的隔離編輯測試副本有float32微量化（精確值見qa），不把它宣稱原位元完全不變。
