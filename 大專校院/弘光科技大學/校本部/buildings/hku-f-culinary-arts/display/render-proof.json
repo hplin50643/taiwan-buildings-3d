@@ -1,0 +1,222 @@
+{
+  "basis": "679e6d7590a9ee1c661da2c2cbac1a38b6342924",
+  "renderer": "Blender 4.3.2 official render_continuous_frames.py",
+  "original_scene_front_byte_exact": true,
+  "active_scene_validation": {
+    "scene_sha256": "991e49763512b4c260e6308736b74a4a899ad5ae0f9f7913821c8ed257334751",
+    "vertices": 1884,
+    "triangles": 4180,
+    "original_triangle_geometry_exact": true,
+    "material_names_and_srgb_verified": true,
+    "material_count": 2,
+    "all_palette_materials_used": true,
+    "identity_transform": true,
+    "single_material_edit_save_reopen_verified": true,
+    "single_vertex_edit_save_reopen_verified": true,
+    "reopened_scene_render_matches_preview_bytes": true,
+    "other_materials_and_geometry_preserved_on_edit": true,
+    "external_assets_or_embedded_scripts": 0,
+    "physical_print_tested": false
+  },
+  "encoding": {
+    "quality": 92,
+    "method": 6,
+    "exact": true,
+    "pillow": "13.0.0",
+    "libwebp": "1.6.0"
+  },
+  "contract": {
+    "README.md": "04bb97f43db5c7d30a53ad74a7139e964f59cc6938ec6a681dffa39eb9249c7e",
+    "README.zh-TW.md": "e450b1aafbfefe94a73f8944d4ba75e71514f4bc50c94ba384599d91b78d9527",
+    "FREEZE-MANIFEST.json": "3d7a02ed46db5c81b882b29d098cfa18656bacb57a6ff53dd942625796429b92",
+    "CONTINUOUS-FRAMES-SHA256SUMS": "5ef8731193cfe423ca9a7514ff8c101425794c697223ae921018edbc06e7944c",
+    "qa-continuous-walls/render-manifest.json": "fac5e0d2b80cee260efdbf11fef81b45170af95c109e01c807e81a2d5f5c5f8e",
+    "qa-continuous-walls/scene-validation.json": "1f189471399af698c59e1edf90122974c47d9c24ee434581c792172a05010681",
+    "render_continuous_frames.py": "3b675cadd8525825deabc0fa43c17fbcdd150aeb48ab8d491e9d8170eaf0e888",
+    "scene.blend": "991e49763512b4c260e6308736b74a4a899ad5ae0f9f7913821c8ed257334751",
+    "color-mesh.npz": "4015346f5e905856bbef883ee35f55e86fd7221a61dae59378f34d745583eff5",
+    "appearance.3mf": "029472cfd9bcf42ed868dd9679a4df6a5aad442c9bec4f640a46a43b6f34c7c3"
+  },
+  "views": {
+    "preview": {
+      "source": "preview.png",
+      "source_bytes": 784882,
+      "source_sha256": "9fbf80ab5a9060076008f283ed53e5c5b0879fbbaf93d7a7a6e3e8a45a7c30d4",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "41573677bf7ffc249415e56efef201e3546fa9b7b26691767183e8e4338cdb2a",
+      "fresh_png_byte_exact": true,
+      "preview": "docs/display/catalog/1afb22804ed08837b1e24b14-640.webp",
+      "preview_bytes": 9784,
+      "preview_sha256": "fd6ad09cbcada58f3f3dea5b0dbab1a0b05d875f86a1a037dbafe0895d0f70d1",
+      "preview_dimensions": [
+        640,
+        480
+      ]
+    },
+    "rear": {
+      "source": "rear.png",
+      "source_bytes": 738398,
+      "source_sha256": "dbcdf6d683d34fe6ed22a22609e71556c8dd9be920398639e2e25dae8659f78d",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "27ae7f757bedd8b3693c53d9fe0d3986a49ac3054748bc31ed374d7d436cb753",
+      "fresh_png_byte_exact": true,
+      "preview": "大專校院/弘光科技大學/校本部/buildings/hku-f-culinary-arts/display/rear-640.webp",
+      "preview_bytes": 4840,
+      "preview_sha256": "3175bcf5d81fb75ae3857b9311498bb0785adc0a5cb9aeaf7492fbc485e1537b",
+      "preview_dimensions": [
+        640,
+        480
+      ]
+    },
+    "front": {
+      "source": "front.png",
+      "source_bytes": 901236,
+      "source_sha256": "5c7db7b9f7f31bf81aac2c0499966a1b53514d12aa6ed03659531a8cc4f5196f",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "de454833be093d0e8483c24549d5cc23f7d601fbf370909d76f13dc65f3c07b0",
+      "fresh_png_byte_exact": true,
+      "preview": "大專校院/弘光科技大學/校本部/buildings/hku-f-culinary-arts/display/front-640.webp",
+      "preview_bytes": 9976,
+      "preview_sha256": "8db22f396a287e8696c1aa7e0b5a68f05019ecaeeb01fb8f65b211e5fd386034",
+      "preview_dimensions": [
+        640,
+        480
+      ]
+    },
+    "back": {
+      "source": "back.png",
+      "source_bytes": 830695,
+      "source_sha256": "4355b0fe608617123a3d2cdb6dfb225ed198c1edb998410e027c9dc18e75e779",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "c8f5867394c8e9b6905acb0c2e12e5163a6a0e83e1cbec322f7ce63800c42914",
+      "fresh_png_byte_exact": true,
+      "preview": "大專校院/弘光科技大學/校本部/buildings/hku-f-culinary-arts/display/back-640.webp",
+      "preview_bytes": 2566,
+      "preview_sha256": "19818fb9c4fb21f6a3dadedc34928c8eeca735ff8051341ea6af88558ebc02d1",
+      "preview_dimensions": [
+        640,
+        480
+      ]
+    },
+    "west": {
+      "source": "west.png",
+      "source_bytes": 711487,
+      "source_sha256": "41e0855d68c4aa3cfbfb0e9cc804e2291e0942f5d86cd6196bf335d4f4fd80f4",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "6613e9f6a57e82daf94a6340c8a1d3c6f77e774d29662e403d33c77d41e2b572",
+      "fresh_png_byte_exact": true,
+      "preview": "大專校院/弘光科技大學/校本部/buildings/hku-f-culinary-arts/display/west-640.webp",
+      "preview_bytes": 2440,
+      "preview_sha256": "a63ee3bf053239f60be71fe418a805e25ab6de6f683e46b439917be27761eb85",
+      "preview_dimensions": [
+        640,
+        480
+      ]
+    },
+    "east": {
+      "source": "east.png",
+      "source_bytes": 729870,
+      "source_sha256": "d10645e4cad178557523b42846ea45ed613c38c9eb143ac3625bf9de83543a4c",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "b8e0d808ee43c3ae1e53557436701a5b05bcd1b77f2705a776745486e982dad2",
+      "fresh_png_byte_exact": true,
+      "preview": "大專校院/弘光科技大學/校本部/buildings/hku-f-culinary-arts/display/east-640.webp",
+      "preview_bytes": 3776,
+      "preview_sha256": "aa7714e25680a520f7f985d629b090461a48269dc070001b2ec0c9f713afeaf5",
+      "preview_dimensions": [
+        640,
+        480
+      ]
+    },
+    "top": {
+      "source": "top.png",
+      "source_bytes": 1070142,
+      "source_sha256": "39141ec4db6f1beb7157e81030e3727fb167a3589e78639a36f9d25039712ea0",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "b9b34162d44515ff4a030e3345c958cfb844f8f41e1322e33353e81424c03b7d",
+      "fresh_png_byte_exact": true,
+      "preview": "大專校院/弘光科技大學/校本部/buildings/hku-f-culinary-arts/display/top-640.webp",
+      "preview_bytes": 4174,
+      "preview_sha256": "e63282d50ce6528f05c1c2708d380db47d04663a14db241788d5e36292f63ee4",
+      "preview_dimensions": [
+        640,
+        480
+      ]
+    },
+    "entry-detail": {
+      "source": "entry-detail.png",
+      "source_bytes": 1661398,
+      "source_sha256": "d0579c1f8631f78c40a1588ae3f172fd158fc6f16b6264b6631c92178c0eb32f",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "dc9a8072369665075098f12630eb13fe12690bba4e87ca85046cc9755c5da512",
+      "fresh_png_byte_exact": true,
+      "preview": "大專校院/弘光科技大學/校本部/buildings/hku-f-culinary-arts/display/entry-detail-640.webp",
+      "preview_bytes": 31654,
+      "preview_sha256": "6713163be2b082b8f3cc71b5c14eec9e6ab22a60794b5c4a806e77b506d87745",
+      "preview_dimensions": [
+        640,
+        480
+      ]
+    },
+    "facade-detail": {
+      "source": "facade-detail.png",
+      "source_bytes": 1565599,
+      "source_sha256": "b698d4256ff15c9187927a75d96f2d4bd9fbddac9dc93d9dff0ae7751500687f",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "e8e15290449a61c217b56dbe16de0ce133f58395746a1b0ca00be88fb377e801",
+      "fresh_png_byte_exact": true,
+      "preview": "大專校院/弘光科技大學/校本部/buildings/hku-f-culinary-arts/display/facade-detail-640.webp",
+      "preview_bytes": 31476,
+      "preview_sha256": "5b0a986682ff25c9751205a6198e0efaad194efe6fb00f35896849e47a6603cc",
+      "preview_dimensions": [
+        640,
+        480
+      ]
+    },
+    "roof-detail": {
+      "source": "roof-detail.png",
+      "source_bytes": 1332255,
+      "source_sha256": "bda387666ad59db81580170c493fff96956c16e388f976e8a3c99c4e50ee0a83",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "1be15bf64ed1669f4c2ab0c55e5eb02fcecceb1c4208cc16d61802153f17198e",
+      "fresh_png_byte_exact": true,
+      "preview": "大專校院/弘光科技大學/校本部/buildings/hku-f-culinary-arts/display/roof-detail-640.webp",
+      "preview_bytes": 20506,
+      "preview_sha256": "bf2a34ab8fc31f1fe0f9a5df7f1fa30c9d601a6f3c1935c073639ebf5fe16856",
+      "preview_dimensions": [
+        640,
+        480
+      ]
+    }
+  }
+}
