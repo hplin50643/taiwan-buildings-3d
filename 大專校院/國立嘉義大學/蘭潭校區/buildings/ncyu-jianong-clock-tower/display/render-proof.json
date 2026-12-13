@@ -1,0 +1,118 @@
+{
+  "basis": "14eca09fad49848b231970c1aa0810a7cad134fb",
+  "encoding": {
+    "pillow": "13.0.0",
+    "libwebp": "1.6.0",
+    "resample": "LANCZOS",
+    "quality": 92,
+    "method": 6,
+    "exact": true
+  },
+  "contract": {
+    "README.md": "f371980c1e0a6f0bf6b12054ddb72e2958a5cfbd2b74303d83cde28887047735",
+    "README.zh-TW.md": "f371980c1e0a6f0bf6b12054ddb72e2958a5cfbd2b74303d83cde28887047735",
+    "SHA256SUMS.txt": "f75ab1dc7cfbbf5c87330fb6d5125499d11cf5391ab8313fb5143ed78312bdc0",
+    "appearance-freeze.json": "548118c1ab9a80d1709cb4c1ae550e0c6e1193d67a44fd348cc86cc3183e7402",
+    "appearance.blend": "c24241c7bb42b019715dd03521c4916ea79593fdc5698c7dc365176dad883269",
+    "appearance.3mf": "31b136845e586fe99df73c004a1536f14dc0477227a57cefd5e2a15847dda9c3",
+    "appearance-materials.json": "33327ab98e99ab9709f68f9e718f569a9f7b9b5f2f0d6f42826b8a790fd3724e",
+    "build_appearance.py": "b05f0ca09350ac1e86f463bf95a7e4bb821c5b5128759809a9f85966968b75a9",
+    "render-cameras.json": "cf4714dfbd2189bd95ae92e77d3a343acffaa1e0ff2276e7c2917ccf1bb6835f"
+  },
+  "renderer": "Blender 4.3.2",
+  "fresh_materials_and_exchange_exact": true,
+  "fresh_and_original_scene_semantics_equal": true,
+  "original_front_reopen_rgba_exact": true,
+  "views": {
+    "front": {
+      "source": "appearance/front.png",
+      "source_bytes": 867460,
+      "source_sha256": "481bab248a0d77387a6c3a5452a100df99ee1e61a44e96bc34ecae8aa0032056",
+      "fresh_png_byte_exact": true,
+      "rgba_sha256": "6f0d2a3186402bda5627f8706d4258d0c537c605c8e5377d0eb884920bb6aa5f",
+      "source_dimensions": [
+        900,
+        800
+      ],
+      "preview": "docs/display/catalog/942ce7468e5ec334c54625e8-640.webp",
+      "preview_dimensions": [
+        640,
+        569
+      ],
+      "preview_bytes": 13440,
+      "preview_sha256": "a9deda3ed79be13973c45b053020e3e6b00e0f40d10af20f4e4b9d21802305a2"
+    },
+    "source-angle": {
+      "source": "appearance/source-angle.png",
+      "source_bytes": 863419,
+      "source_sha256": "a288a6cddfab75ded1dd59da4d9b716b4ac82703b0ff50434707467473f7da7c",
+      "fresh_png_byte_exact": true,
+      "rgba_sha256": "2173167232ffb91595ae5fded36a47b6bca017c54b901901af6cee35e252be47",
+      "source_dimensions": [
+        900,
+        800
+      ],
+      "preview": "大專校院/國立嘉義大學/蘭潭校區/buildings/ncyu-jianong-clock-tower/display/source-angle-640.webp",
+      "preview_dimensions": [
+        640,
+        569
+      ],
+      "preview_bytes": 13704,
+      "preview_sha256": "92d4c0a2d024ca888991e1d2437ce7db8bbf6a5cea18fa2d909dc294cbe81d7a"
+    },
+    "elevation": {
+      "source": "appearance/elevation.png",
+      "source_bytes": 802556,
+      "source_sha256": "26d2f2e6c9868bd04e3d75013e0ff16e9a9e5f11f38318a67eb32c2a45b5fd0e",
+      "fresh_png_byte_exact": true,
+      "rgba_sha256": "6bb121688c5475001cd25a5570b664ee2f8f0b6d99187e940b2e313837554869",
+      "source_dimensions": [
+        900,
+        800
+      ],
+      "preview": "大專校院/國立嘉義大學/蘭潭校區/buildings/ncyu-jianong-clock-tower/display/elevation-640.webp",
+      "preview_dimensions": [
+        640,
+        569
+      ],
+      "preview_bytes": 6530,
+      "preview_sha256": "4c27236d763be14990e0e89c6b82d35ed2cd3f3d5d7e649a8ea0feb8313b040c"
+    },
+    "rear": {
+      "source": "appearance/rear.png",
+      "source_bytes": 859781,
+      "source_sha256": "6002f3b115f12f7c7d98009dd4138a4e0aa2287e9029a91ae474f77c17f28b0d",
+      "fresh_png_byte_exact": true,
+      "rgba_sha256": "61c0ac426a8116351e98509521b2dff90e84182cf514f5c4a7e24ded8c63a725",
+      "source_dimensions": [
+        900,
+        800
+      ],
+      "preview": "大專校院/國立嘉義大學/蘭潭校區/buildings/ncyu-jianong-clock-tower/display/rear-640.webp",
+      "preview_dimensions": [
+        640,
+        569
+      ],
+      "preview_bytes": 12068,
+      "preview_sha256": "0d47d8d565284963be02356b611604474bd9a94e17f62ae4b873b527c8675d3c"
+    },
+    "top": {
+      "source": "appearance/top.png",
+      "source_bytes": 905136,
+      "source_sha256": "5b63603b3b5c547bc6b131e24f4b15f33d4b5dd91f86a8465775e946c8c725fe",
+      "fresh_png_byte_exact": true,
+      "rgba_sha256": "37be6769ecabab0ba6f9bea73262effae7ec045bc9917cf93ea719fd0e50575e",
+      "source_dimensions": [
+        900,
+        800
+      ],
+      "preview": "大專校院/國立嘉義大學/蘭潭校區/buildings/ncyu-jianong-clock-tower/display/top-640.webp",
+      "preview_dimensions": [
+        640,
+        569
+      ],
+      "preview_bytes": 7716,
+      "preview_sha256": "37fb4cb00f59c777d549fb360cde5f08c2f3a61b1fea0d268ccc149cfca40ee7"
+    }
+  }
+}
