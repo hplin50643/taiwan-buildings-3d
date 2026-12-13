@@ -1,0 +1,97 @@
+{
+  "immutable_source_main": "042416426de0f7fae7304ad4d179254d3d8f0498",
+  "model_doc": "大專校院/實踐大學/臺北校區/buildings/usc-c-human-ecology/README.md",
+  "source_hash_ledger": "大專校院/實踐大學/臺北校區/buildings/usc-c-human-ecology/SHA256SUMS",
+  "freeze_record": "大專校院/實踐大學/臺北校區/buildings/usc-c-human-ecology/freeze-record.json",
+  "freeze_record_sha256": "f96add0d2c4244f3531a9bcbdd9b47a6873de35225f39251cc3873b13f919223",
+  "stl_sha256": "8e6a46017cf59eb230e4071a4920da66ad466b6494f3634f300a81bf50154c2d",
+  "authorization": "Existing public source-limited original model only; no third-party source media reproduced.",
+  "native_renderer": "Blender 4.3.2 Workbench, unchanged authored renderer from exact delivered STL",
+  "native_renderer_sha256": "e170579973d627e38f00fe994103b66055e21cf940862e7c9580a748a96b1ead",
+  "native_render_manifest_sha256": "dd34672452da88cc9018ed4ba57a469800296e2ce39d0bd9d8d251cf4a7f2922",
+  "fresh_source_rebuild_and_delivered_blend_author_qa_report_sha256": "34122081ff11669094b758de294a18000b92b90a927db61d869d28f330e368bd",
+  "geometry_triangles": 5838,
+  "geometry_vertices": 2585,
+  "source_bytes": 4413107,
+  "webp_bytes": 74384,
+  "lossless_full_resolution_test_bytes": 1085070,
+  "images": [
+    {
+      "view": "front",
+      "original": "大專校院/實踐大學/臺北校區/buildings/usc-c-human-ecology/previews/front.png",
+      "original_bytes": 672851,
+      "original_png_sha256": "5633ee535a38448074936ed02d57b826e8c0fae683c24d1e23dd0e68b3603c7f",
+      "fresh_native_png_sha256": "5633ee535a38448074936ed02d57b826e8c0fae683c24d1e23dd0e68b3603c7f",
+      "webp": "docs/display/catalog/06ce714b3343948f86fdf181-640.webp",
+      "webp_bytes": 18530,
+      "webp_sha256": "1545dfd8b235149e04c62eef2900e9203fc7e2e960087c0f609e29c33f530cfd",
+      "full_resolution_test_lossless_webp_bytes": 186676
+    },
+    {
+      "view": "rear",
+      "original": "大專校院/實踐大學/臺北校區/buildings/usc-c-human-ecology/previews/rear.png",
+      "original_bytes": 661025,
+      "original_png_sha256": "b964bbbfe4e7ebe43e091ef4796d6e55b2859fbe4b78778df0127b6dbc6fa8ed",
+      "fresh_native_png_sha256": "b964bbbfe4e7ebe43e091ef4796d6e55b2859fbe4b78778df0127b6dbc6fa8ed",
+      "webp": "docs/display/usc/usc-c-human-ecology/rear-640.webp",
+      "webp_bytes": 15340,
+      "webp_sha256": "a4ee744793189fe9564153e8204ae2eb1e02fe0ec988a6d524474e1931d06b61",
+      "full_resolution_test_lossless_webp_bytes": 183934
+    },
+    {
+      "view": "top",
+      "original": "大專校院/實踐大學/臺北校區/buildings/usc-c-human-ecology/previews/top.png",
+      "original_bytes": 562531,
+      "original_png_sha256": "167310f4a618438f91bf07b4076a8b9965a5921967f5b35956f234f410d97fde",
+      "fresh_native_png_sha256": "167310f4a618438f91bf07b4076a8b9965a5921967f5b35956f234f410d97fde",
+      "webp": "docs/display/usc/usc-c-human-ecology/top-640.webp",
+      "webp_bytes": 2046,
+      "webp_sha256": "2b7de2d312ba342bfc3923b6b996f92cb9b3dac82875c901c8701d5a899551c3",
+      "full_resolution_test_lossless_webp_bytes": 143034
+    },
+    {
+      "view": "west",
+      "original": "大專校院/實踐大學/臺北校區/buildings/usc-c-human-ecology/previews/west.png",
+      "original_bytes": 676176,
+      "original_png_sha256": "0b1903c649bccfe0e88bca704ea2e7a6b7b5503bb12df4500ec389aad08bd8c9",
+      "fresh_native_png_sha256": "0b1903c649bccfe0e88bca704ea2e7a6b7b5503bb12df4500ec389aad08bd8c9",
+      "webp": "docs/display/usc/usc-c-human-ecology/west-640.webp",
+      "webp_bytes": 13624,
+      "webp_sha256": "fe53f4a17579ff2eeab547bcfc29c8c7c0615bd90605421cb3bd8bf1317c57a4",
+      "full_resolution_test_lossless_webp_bytes": 173540
+    },
+    {
+      "view": "east",
+      "original": "大專校院/實踐大學/臺北校區/buildings/usc-c-human-ecology/previews/east.png",
+      "original_bytes": 690665,
+      "original_png_sha256": "3e2b61d107829b2156bc844fbb3ca17da25ac56f1745b09c298929655b719b90",
+      "fresh_native_png_sha256": "3e2b61d107829b2156bc844fbb3ca17da25ac56f1745b09c298929655b719b90",
+      "webp": "docs/display/usc/usc-c-human-ecology/east-640.webp",
+      "webp_bytes": 16864,
+      "webp_sha256": "7c2b63d643f80d2948769848e4a3c656bec27f0b654cdcd79c9504aac6194e53",
+      "full_resolution_test_lossless_webp_bytes": 188322
+    },
+    {
+      "view": "south-elevation",
+      "original": "大專校院/實踐大學/臺北校區/buildings/usc-c-human-ecology/previews/south-elevation.png",
+      "original_bytes": 576875,
+      "original_png_sha256": "1ac37e85efb84d544407e9e3249e3114ecfef91aa2de9529accb6eaef08d3f25",
+      "fresh_native_png_sha256": "1ac37e85efb84d544407e9e3249e3114ecfef91aa2de9529accb6eaef08d3f25",
+      "webp": "docs/display/usc/usc-c-human-ecology/south-elevation-640.webp",
+      "webp_bytes": 5198,
+      "webp_sha256": "339791e1987a448b4ef519cd34671a66b5661370e36066f0065bb62d5e6f3939",
+      "full_resolution_test_lossless_webp_bytes": 107440
+    },
+    {
+      "view": "north-elevation",
+      "original": "大專校院/實踐大學/臺北校區/buildings/usc-c-human-ecology/previews/north-elevation.png",
+      "original_bytes": 572984,
+      "original_png_sha256": "ff32f9e9024889e2ab864bf4528f6872ca57c709fe1905705936b1c26eb80589",
+      "fresh_native_png_sha256": "ff32f9e9024889e2ab864bf4528f6872ca57c709fe1905705936b1c26eb80589",
+      "webp": "docs/display/usc/usc-c-human-ecology/north-elevation-640.webp",
+      "webp_bytes": 2782,
+      "webp_sha256": "63aef9e835953a464454ee7fbca313116c844d7ea028320b246eb6b85a8dac8b",
+      "full_resolution_test_lossless_webp_bytes": 102124
+    }
+  ]
+}
