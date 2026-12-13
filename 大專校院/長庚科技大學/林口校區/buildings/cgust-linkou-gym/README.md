@@ -4,7 +4,9 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 入口A端與球場S側<br>![入口A端與球場S側斜視](previews/v10/front.png) | 設備B端與教學樓T側<br>![設備B端與教學樓T側斜視](previews/v10/rear.png) |  |
+| [![入口A端與球場S側斜視](../../../../../docs/display/catalog/74ca1bd68c5a0ea7472dd757-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7d2e2b19894284f558e1a3370ed97070592a19eb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%95%B7%E5%BA%9A%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%9E%97%E5%8F%A3%E6%A0%A1%E5%8D%80/buildings/cgust-linkou-gym/previews/v10/front.png)<br>入口A端與球場S側 | [![設備B端與教學樓T側斜視](../../display/cgust-linkou-gym-v10/rear-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7d2e2b19894284f558e1a3370ed97070592a19eb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%95%B7%E5%BA%9A%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%9E%97%E5%8F%A3%E6%A0%A1%E5%8D%80/buildings/cgust-linkou-gym/previews/v10/rear.png)<br>設備B端與教學樓T側 | [![球場側窗群、雨棚與外架](../../display/cgust-linkou-gym-v10/west-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7d2e2b19894284f558e1a3370ed97070592a19eb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%95%B7%E5%BA%9A%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%9E%97%E5%8F%A3%E6%A0%A1%E5%8D%80/buildings/cgust-linkou-gym/previews/v10/west.png)<br>球場S側：球場側窗群、雨棚與外架 |
+| [![教學樓側可見上窗與支架，未知下牆省略](../../display/cgust-linkou-gym-v10/east-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7d2e2b19894284f558e1a3370ed97070592a19eb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%95%B7%E5%BA%9A%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%9E%97%E5%8F%A3%E6%A0%A1%E5%8D%80/buildings/cgust-linkou-gym/previews/v10/east.png)<br>教學樓T側：教學樓側可見上窗與支架，未知下牆省略 | [![A低B高主弧段與偏T次弧頂](../../display/cgust-linkou-gym-v10/top-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7d2e2b19894284f558e1a3370ed97070592a19eb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%95%B7%E5%BA%9A%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%9E%97%E5%8F%A3%E6%A0%A1%E5%8D%80/buildings/cgust-linkou-gym/previews/v10/top.png)<br>屋頂俯視：A低B高主弧段與偏T次弧頂 | [![A端正向](../../display/cgust-linkou-gym-v10/north-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7d2e2b19894284f558e1a3370ed97070592a19eb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%95%B7%E5%BA%9A%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%9E%97%E5%8F%A3%E6%A0%A1%E5%8D%80/buildings/cgust-linkou-gym/previews/v10/north.png)<br>A端入口與寬弧窗帶：A端正向 |
+| [![B端正向](../../display/cgust-linkou-gym-v10/south-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7d2e2b19894284f558e1a3370ed97070592a19eb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%95%B7%E5%BA%9A%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%9E%97%E5%8F%A3%E6%A0%A1%E5%8D%80/buildings/cgust-linkou-gym/previews/v10/south.png)<br>B端窄弧窗帶與平台：B端正向 | [![主外架斜桿與中央三角露空](../../display/cgust-linkou-gym-v10/courtyard-gallery-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7d2e2b19894284f558e1a3370ed97070592a19eb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%95%B7%E5%BA%9A%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%9E%97%E5%8F%A3%E6%A0%A1%E5%8D%80/buildings/cgust-linkou-gym/previews/v10/courtyard-gallery.png)<br>主外架近景：主外架斜桿與中央三角露空 | [![B端偏置次弧頂及S側、B向雙向平台近景](../../display/cgust-linkou-gym-v10/courtyard-arcade-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7d2e2b19894284f558e1a3370ed97070592a19eb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%95%B7%E5%BA%9A%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%9E%97%E5%8F%A3%E6%A0%A1%E5%8D%80/buildings/cgust-linkou-gym/previews/v10/courtyard-arcade.png)<br>B端偏置次弧頂及S側、B向雙向平台近景 |
 
 依公開實景資料製作的原創、相對比例、低細節外觀代表。保留入口A端較低、設備B端較高的兩段主弧頂，偏教學樓T側的窄低次弧頂、球場S側及B向平台、不同附翼與入口退縮。
 
@@ -21,21 +23,7 @@
 
 原normal／-O各10 flags、strict=false與實際exit1原樣保留；同次actualhex精確有界補證另列，沒有移樣本、替換理想線或降低0.8 mm門檻。原generic strict不改稱通過。STL SHA-256：66f0516f35df2df734b6d8a4d37a8f93b73e5685fd47b0b7d74ff15c88ccf978。
 
-## 其他視角
-
-| 球場S側 | 教學樓T側 | 屋頂俯視 |
-| :---: | :---: | :---: |
-| ![球場側窗群、雨棚與外架](previews/v10/west.png) | ![教學樓側可見上窗與支架，未知下牆省略](previews/v10/east.png) | ![A低B高主弧段與偏T次弧頂](previews/v10/top.png) |
-
-| A端入口與寬弧窗帶 | B端窄弧窗帶與平台 | 主外架近景 |
-| :---: | :---: | :---: |
-| ![A端正向](previews/v10/north.png) | ![B端正向](previews/v10/south.png) | ![主外架斜桿與中央三角露空](previews/v10/courtyard-gallery.png) |
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| ![B端偏置次弧頂及S側、B向雙向平台近景](previews/v10/courtyard-arcade.png) |  |  |
-
-圖片中文名稱見[圖說](VIEW-CAPTIONS.zh-TW.json)。east/west/north/south為固定機器鍵名，不主張真北；兩個courtyard代號分別為外架與B端屋面近景，不表示本棟有中庭。公開九圖僅移除指定非視覺metadata，原圖像資料及解碼像素保持一致。
+圖片中文名稱見[圖說](VIEW-CAPTIONS.zh-TW.json)。east/west/north/south為固定機器鍵名，不主張真北；兩個courtyard代號分別為外架與B端屋面近景，不表示本棟有中庭。點選 WebP 縮圖可開啟固定版本的原解析度 PNG；原公開九張 PNG 僅移除指定非視覺中繼資料，原圖像資料及解碼像素保持一致。[展示縮圖及原圖校驗](../../display/cgust-linkou-gym-v10/preview-proof.json)。
 
 ## 來源與範圍
 
