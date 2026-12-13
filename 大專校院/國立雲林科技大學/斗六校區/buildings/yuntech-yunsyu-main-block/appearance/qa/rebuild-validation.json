@@ -1,16 +1,9 @@
 {
-  "method": "Independent extraction of rebuild-source.zip and all four documented commands",
-  "exact_sha256_matches": {
-    "palette.json": true,
-    "face-materials.json": true,
-    "yunsyu-appearance.3mf": true,
-    "previews/front.png": true,
-    "previews/rear.png": true,
-    "previews/elevation.png": true,
-    "previews/top.png": true
-  },
-  "independent_exchange_and_scene_validation_passed": true,
-  "scene_semantic_checks_match": true,
+  "independent_clean_source_reconstruction": true,
+  "deterministic_3mf_palette_face_assignments": true,
+  "strict_exchange_passed": true,
+  "native_scene_semantics_verifier_passed": true,
+  "all_4_rendered_decoded_rgba_equal_to_reopened_original_derived_candidate": true,
   "blend_binary_determinism_claimed": false,
-  "all_four_previews_visually_reviewed": true
+  "all_photos_excluded": true
 }

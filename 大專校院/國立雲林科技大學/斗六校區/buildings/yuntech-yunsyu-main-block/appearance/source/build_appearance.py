@@ -28,6 +28,14 @@ def classify(tri):
    frame=w&(lo[:,1]>=-13.0501)&(hi[:,1]<=-11.5499)&~back
    paint(frame,4 if z>10 else 5,'existing_upper_mullion_pale_yellow' if z>10 else 'existing_lower_mullion_dark')
  paint(hi[:,2]<=3.0001,6,'display_base_not_real_ground')
+ # Registered center third-floor rear wall below the upper sash, two complete facets.
+ ids=np.array([392,718])
+ assert np.all(color[ids]==0) and np.all(n[ids,1]>.99999)
+ assert np.allclose(lo[ids],[[-9.4,22,34.8]]*2,rtol=0,atol=1e-5)
+ assert np.allclose(hi[ids],[[9.4,22,38.1]]*2,rtol=0,atol=1e-5)
+ color[ids]=1
+ why[ids]='registered_2024_center_rear_upper_sill_wall_below_sash_offwhite_proxy'
+
  return color,why
 
 def writezip(path,files):
@@ -53,7 +61,7 @@ def main():
  ('[Content_Types].xml',b'<?xml version="1.0" encoding="UTF-8"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="model" ContentType="application/vnd.ms-package.3dmanufacturing-3dmodel+xml"/></Types>'),
  ('_rels/.rels',b'<?xml version="1.0" encoding="UTF-8"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Target="/3D/3dmodel.model" Id="rel0" Type="http://schemas.microsoft.com/3dmanufacturing/2013/01/3dmodel"/></Relationships>'),
  ('3D/3dmodel.model',E.tostring(model,encoding='utf-8',xml_declaration=True))])
- (A/'palette.json').write_text(json.dumps({'materials':[{'id':n,'srgb':c} for n,c in PALETTE],'colors':'Uncalibrated official 2023 article facade photograph approximations, not measured material swatches','scope':'Front main block only, 2023 post-restoration source; hidden rear, roof and stairs neutral; no annex canopy.'},ensure_ascii=False,indent=2)+'\n')
+ (A/'palette.json').write_text(json.dumps({'materials':[{'id':n,'srgb':c} for n,c in PALETTE],'colors':'Uncalibrated 2023 front and 2024 rear photograph evidence; existing palette, not measured material swatches','scope':'2023 front retained; only the two exact center upper rear sill-wall facets use an existing off-white proxy from a 2024 rear visual reference; remaining rear, roof and stairs neutral; no annex canopy.'},ensure_ascii=False,indent=2)+'\n')
  (A/'face-materials.json').write_text(json.dumps({'source_stl_sha256':SOURCE_SHA,'vertices':len(v),'triangles':len(f),'original_triangle_order_unchanged':True,'face_material_indices':colors.tolist(),'face_reasons':why.tolist()},indent=2)+'\n')
  print(json.dumps({'faces':len(f),'vertices':len(v),'materials':dict(zip([x[0] for x in PALETTE],np.bincount(colors).tolist()))}))
 if __name__=='__main__':main()

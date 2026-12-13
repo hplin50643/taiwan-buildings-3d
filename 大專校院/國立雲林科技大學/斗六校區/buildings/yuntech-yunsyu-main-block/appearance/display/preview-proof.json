@@ -2,14 +2,15 @@
   "renderer": "Blender Cycles 4.3.2",
   "archive_commit": "a04601281a886fc44aa8871dbc7504f38991e705",
   "model_sha256": {
-    "yunsyu-appearance.3mf": "5abc14668a581484f89a9576219472bc130003c44d506da194bd349164986458",
-    "scene.blend": "59737b1cae20f3732f0162fd9402f50a1cf3d2648508bdda4a51e25a087bb62c",
-    "face-materials.json": "003f6e745173cb538ffb668910b7b9ab5fba93890a160027d7149d91ef6fb21b",
-    "palette.json": "8be110421a954322dd0a1b145b1a628ed838cef414cde773faa8034bf9127fc9",
+    "yunsyu-appearance.3mf": "dc21a054898ab90500fff2267427c80e90a24bd8ca462b0299892ddf345eeb3b",
+    "scene.blend": "7b357149b92a669df626a735ad8eba05337ff2327008c14bfd137ba2e8ea7ae9",
+    "face-materials.json": "96b416e03138101b68a95c8500f97125bdae3839ad2913bd28c4eb1fedad2d1e",
+    "palette.json": "7f6ed2af3a71320e89839e574074748a8179bb1be39a2f170be73d975ba2565c",
     "../model.stl": "150e20b3d21638149eae6afd4549b72e1f1417f7a7021b0f5783f4af59160587",
-    "qa/render-manifest.json": "b31d32ccccc9672ad4ced862293fa915e24c44b81850923f572ae30490002f5b",
-    "qa/scene-validation.json": "69aa54a76640e74dd12b0c5dcac8c5eba4edd70e8a525a3d3b23e91b0bcc9e7a",
-    "source/render_appearance.py": "96f05ab4ce4975e6fd677a492130c2b45bbdae3b8d3d427668f54e7d595767b6"
+    "qa/render-manifest.json": "5fd412e8d0d1a4e027eb1d25720bc0887befe8bfbca02b34936e7a196f09ec13",
+    "qa/scene-validation.json": "2fce11c2accd83441fe3a8b12eec93c610487310f1e07fd9c5747edf8c2dfd3b",
+    "source/render_appearance.py": "826c96a2dc48c5ff621c426f8f9ecb8cea91ddc6f9c431a1fc8173d21ef93507",
+    "qa/rear-native-validation.json": "aab4cf630363ab1b88260350f89a8d7d7fb8dbbc13e03770a0208f3d04afed00"
   },
   "views": {
     "elevation": {
@@ -45,9 +46,9 @@
     },
     "front": {
       "source_path": "previews/front.png",
-      "source_bytes": 1723765,
-      "source_sha256": "0f90699be9c626da9e7bf7c14c5407b4c6a32948908e051b74318e89a005bd69",
-      "source_rgba_sha256": "58f1278372a7e8cfab5ced31a9a6f6922ac2deb84fff07d8ae74ac1d049531f5",
+      "source_bytes": 1723775,
+      "source_sha256": "7299c074ee7d9585aeb54b2a9a40e267d6cd7517aad5761c83c30087a679bbd3",
+      "source_rgba_sha256": "b0c76257132db3714b97b3b541a0606e718dc3677fe21fb6c52fdab63aefe064",
       "source_size": [
         1200,
         1200
@@ -55,30 +56,30 @@
       "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/a04601281a886fc44aa8871dbc7504f38991e705/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%9B%B2%E6%9E%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%96%97%E5%85%AD%E6%A0%A1%E5%8D%80/buildings/yuntech-yunsyu-main-block/appearance/previews/front.png",
       "files": {
         "previews/front.webp": {
-          "bytes": 456218,
+          "bytes": 467014,
           "size": [
             1200,
             1200
           ],
-          "sha256": "f2a1384a2554f515204d16d840a260810f545296b98921fb499b73d485e3161a",
+          "sha256": "223b38697bf10969920be785aab54e5c15981a23917579536baed469c9e3b4c0",
           "lossless": true
         },
         "display/front-640.webp": {
-          "bytes": 18358,
+          "bytes": 10720,
           "size": [
             640,
             640
           ],
-          "sha256": "1e35e1838cf68d95fea173a6dd5296a23304d496431c2e7ca0c9294ef25bc905",
+          "sha256": "48f110925532a1ef341fff6aad25e04728e6f1c236244683861797b18d11aab9",
           "lossless": false
         }
       }
     },
     "rear": {
       "source_path": "previews/rear.png",
-      "source_bytes": 1678364,
-      "source_sha256": "4900c060e441412494d9492feb60de25c7fb476cfcaa877ec9006376e087a7f4",
-      "source_rgba_sha256": "b4fdbedcb0c3a6dafb8ab01a941690111136243e91bf056624ecd1a67635be04",
+      "source_bytes": 1678259,
+      "source_sha256": "6f6d00279549f8aa8cd0d40d93a19112d9a0283d96ee00973ffd1a2cd34125ae",
+      "source_rgba_sha256": "7e3846b6ef87eca226549545cc1a9a7f9718f9adce5b441fda50a681282c38a5",
       "source_size": [
         1200,
         1200
@@ -86,30 +87,30 @@
       "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/a04601281a886fc44aa8871dbc7504f38991e705/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%9B%B2%E6%9E%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%96%97%E5%85%AD%E6%A0%A1%E5%8D%80/buildings/yuntech-yunsyu-main-block/appearance/previews/rear.png",
       "files": {
         "previews/rear.webp": {
-          "bytes": 425852,
+          "bytes": 443318,
           "size": [
             1200,
             1200
           ],
-          "sha256": "e6a5be85abdd4f1646cbe6a29cf01f3e187eada0dfb940143bda68bf4dd0089a",
+          "sha256": "7057bfe5bd9377f193dd2320de9c4704bac33571ae2a8c358f49e0b28f9528d1",
           "lossless": true
         },
         "display/rear-640.webp": {
-          "bytes": 15916,
+          "bytes": 9448,
           "size": [
             640,
             640
           ],
-          "sha256": "65166bbed04781d0f77ae66748ea63daf1db22b501fcfd12ae084654187aa477",
+          "sha256": "f077a34a5beca2886edda1c1145a5abb2791abc796cdfac03b63dbbbceaee4c3",
           "lossless": false
         }
       }
     },
     "top": {
       "source_path": "previews/top.png",
-      "source_bytes": 1555554,
-      "source_sha256": "7a6d4d478577e046e3cf7e8b329170c9e5e7120efb4b70e0dd2b93cfaeb8d40e",
-      "source_rgba_sha256": "6eff36159c2c611cb63608e2f41fb62ecf4f85d7749c1cc449d07e3f022e1189",
+      "source_bytes": 1555464,
+      "source_sha256": "aafcdbf479a9f9fd70ce736d74c7eed3f3047ccd39a6bd48660cd0f046fdc5f0",
+      "source_rgba_sha256": "773ff97b32cc8c78e5c15e260716035c95920617121cb02fe4139133ed3469bc",
       "source_size": [
         1200,
         1200
@@ -117,24 +118,26 @@
       "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/a04601281a886fc44aa8871dbc7504f38991e705/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%9B%B2%E6%9E%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%96%97%E5%85%AD%E6%A0%A1%E5%8D%80/buildings/yuntech-yunsyu-main-block/appearance/previews/top.png",
       "files": {
         "previews/top.webp": {
-          "bytes": 347454,
+          "bytes": 399126,
           "size": [
             1200,
             1200
           ],
-          "sha256": "3ea7fa7066b7cbc5b7903794069098eec8819e9f528b72369706bbf09c0f9597",
+          "sha256": "622200f7b84e705f9c2362d9ececfe082a431f6c5aaf4471e84d15f866ab7582",
           "lossless": true
         },
         "display/top-640.webp": {
-          "bytes": 3412,
+          "bytes": 2192,
           "size": [
             640,
             640
           ],
-          "sha256": "2c93cfeee0362f3fba035b9a8b10e883b5a11474479b4bd12df5406fd6f62396",
+          "sha256": "5d48411fa93db4a21198f4cbe04a6c73dfee4d3a36ad9800bd00ecc311a7b9e0",
           "lossless": false
         }
       }
     }
-  }
+  },
+  "previous_webp_version_commit": "679e6d7590a9ee1c661da2c2cbac1a38b6342924",
+  "archive_note": "Archive URLs point to the original front-only baseline PNGs, not the present re-rendered images."
 }

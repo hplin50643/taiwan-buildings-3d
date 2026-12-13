@@ -1,0 +1,47 @@
+{
+  "original_reopened_baseline_all_4_exact_webp": true,
+  "current_reopened_native_state_exact_except_triangles": [
+    392,
+    718
+  ],
+  "image_qa": {
+    "front": {
+      "pixels_gt4": 0,
+      "bbox_gt4": null,
+      "max_delta": 1,
+      "current_rgba_sha256": "b0c76257132db3714b97b3b541a0606e718dc3677fe21fb6c52fdab63aefe064",
+      "current_lossless_sha256": "223b38697bf10969920be785aab54e5c15981a23917579536baed469c9e3b4c0",
+      "current_thumbnail_sha256": "48f110925532a1ef341fff6aad25e04728e6f1c236244683861797b18d11aab9"
+    },
+    "rear": {
+      "pixels_gt4": 1576,
+      "bbox_gt4": [
+        474,
+        558,
+        564,
+        599
+      ],
+      "max_delta": 30,
+      "current_rgba_sha256": "7e3846b6ef87eca226549545cc1a9a7f9718f9adce5b441fda50a681282c38a5",
+      "current_lossless_sha256": "7057bfe5bd9377f193dd2320de9c4704bac33571ae2a8c358f49e0b28f9528d1",
+      "current_thumbnail_sha256": "f077a34a5beca2886edda1c1145a5abb2791abc796cdfac03b63dbbbceaee4c3",
+      "pixels_gt4_outside_projected_exact_facets_plus_5px": 0
+    },
+    "elevation": {
+      "pixels_gt4": 0,
+      "bbox_gt4": null,
+      "max_delta": 0,
+      "current_rgba_sha256": "577c81ead0cb4bf67ecfc7f3999c1744d8263ec98ab700d015f93c6f01db0ac3",
+      "current_lossless_sha256": "3f7611ca4bdb04f817606e1597ad684610cc5b81cac570f5547484d451c6c4ea",
+      "current_thumbnail_sha256": "fc3f0ebcaef291e5639d296d4ebcdf54a36906573abd68044b84184ba90c4b19"
+    },
+    "top": {
+      "pixels_gt4": 0,
+      "bbox_gt4": null,
+      "max_delta": 3,
+      "current_rgba_sha256": "773ff97b32cc8c78e5c15e260716035c95920617121cb02fe4139133ed3469bc",
+      "current_lossless_sha256": "622200f7b84e705f9c2362d9ececfe082a431f6c5aaf4471e84d15f866ab7582",
+      "current_thumbnail_sha256": "5d48411fa93db4a21198f4cbe04a6c73dfee4d3a36ad9800bd00ecc311a7b9e0"
+    }
+  }
+}
