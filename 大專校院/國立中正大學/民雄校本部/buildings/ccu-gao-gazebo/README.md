@@ -2,7 +2,7 @@
 
 |  |
 | :---: |
-| [![高師亭模型](display/front-640.webp)](previews/front.png) |
+| [![高師亭模型](display/front-640.webp)](previews/front.webp) |
 | 高師亭模型 |
 
 
@@ -23,5 +23,7 @@
 `build_model.py` 可重建；`scene.blend` 同時保存完成單體及隱藏的可編輯重疊構造分件。列印以完成網格為準，不直接列印隱藏分件集合。
 
 `QA.json`：14 項網格／格式／七色／STL 正面積檢查；`REBUILD-QA.json`：乾淨重建；`BLEND-QA.json`：場景與實際網格對照；`FRAMING-QA.json`：五張整體視圖至少 1% 留白，`entry_detail` 允許細節裁切。獨立來源審查若提供，見 `SOURCE-VISUAL-QA.json`。
+
+六張原尺寸圖：[正斜視](previews/front.webp) · [正立面](previews/front_elevation.webp) · [背向](previews/rear.webp) · [端面](previews/left_end.webp) · [頂面](previews/top.webp) · [入口細部](previews/entry_detail.webp)。PNG 原檔與原雜湊可從[固定歷史版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/61a427ca4a83cfb21aef3d9adf330b493546b0b6/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E6%AD%A3%E5%A4%A7%E5%AD%B8/%E6%B0%91%E9%9B%84%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ccu-gao-gazebo/SHA256SUMS)查到；[現行 WebP 像素對照](display/lossless-proof.json)。
 
 來源照片不附公開包、不作材質貼圖。詳見 [SOURCES.md](SOURCES.md) 與 [REBUILD.md](REBUILD.md)。
