@@ -2,11 +2,12 @@
 
 ## 模型預覽
 
-| 新彩色正斜視 | 新彩色來源角度 | 新彩色立面 |
+模型照片為現行 v3；點圖可開啟同角度原尺寸圖。
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![正斜視](appearance/front.png) | ![來源角度](appearance/source-angle.png) | ![立面](appearance/elevation.png) |
-| 新彩色背向 | 新彩色上視 | 彩色下載 |
-| ![背向](appearance/rear.png) | ![上視](appearance/top.png) | [彩色3MF](appearance.3mf) · [Blender](appearance.blend) |
+| [![正斜視](../../../../../docs/display/catalog/e8ffd8160bf63652d9a3b2ed-640.webp)](appearance/front.png)<br>正斜視 | [![來源角度](display/source-angle-640.webp)](appearance/source-angle.png)<br>來源角度 | [![立面](display/elevation-640.webp)](appearance/elevation.png)<br>立面 |
+| [![背向](display/rear-640.webp)](appearance/rear.png)<br>背向 | [![上視](display/top-640.webp)](appearance/top.png)<br>上視 | |
 
 
 校本部公開外觀近似模型，局部建築段。含底座尺寸 150.00 × 62.00 × 66.30 mm，最長150mm。各件獨立縮放，不能直接組成等比例校園。
@@ -23,7 +24,7 @@
 
 [左側](appearance/left.png) · [右側](appearance/right.png) · [來源與限制](APPEARANCE.md) · [本輪九圖審核](appearance-review-v2/color-continuity-review.json)
 
-原 STL、scene、四張 previews 與歷史 QA 不改。原四支數位 QA 已原樣重跑並通過，見[摘要](appearance-review-v2/original-qa-rerun-summary.json)；未做實體試印或切片工具路徑。依 2024 年實照推估，非 2026 現況。本輪只在本機準備，尚未發布，最新 HEAD 未重查。
+原 STL、scene、四張 previews 與歷史 QA 不改。原四支數位 QA 已原樣重跑並通過，見[摘要](appearance-review-v2/original-qa-rerun-summary.json)；未做實體試印或切片工具路徑。依 2024 年實照推估，非 2026 現況。上文為前一版的補色及數位檢查紀錄；目前模型的材色範圍見下方局部材色修正。
 
 
 ## 保留特徵與範圍
@@ -61,6 +62,6 @@ STL SHA-256：069ecdedf410d0e7a8586c9ca5d17ffdda38708503fc936ba874c3b28564691b
 
 本次僅中央兩上層原窗16個完整水平窗凹口域，原96米黃面保留，40個未知面延續既有米黃族。原5材值及其餘3250面不變。窗切口穿入原巨柱的接合屬既有代理幾何，短回折採同構件延續推估，不稱逐點照片實證；人工後截面、翼端、屋頂與後平台不擴色。
 
-本段更新上述原版本的局部材色範圍；原APPEARANCE與歷史審核的數量、範圍依其原版本解讀。幾何、原STL／scene、鎖定預覽與七張原生視圖的相機和照明不改。不是全館復色、測繪、校準材質或2026現況認證；照片日期不確定，不由文件日期推定拍攝日。原工程、薄件與支撐限制仍有效，未實體試印或完成切片工具路徑驗證。
+本段更新上述原版本的局部材色範圍；原APPEARANCE與歷史審核的數量、範圍依其原版本解讀。幾何、原 STL／scene 與七張原生視圖的相機、照明不變；目前共 273 面維持中性。不是全館復色、測繪、校準材質或2026現況認證；照片日期不確定，不由文件日期推定拍攝日。原工程、薄件與支撐限制仍有效，未實體試印或完成切片工具路徑驗證。
 
 本次公開交付只包含模型、材質、必要重建腳本、預覽與必要說明／校驗；來源原照片、比較圖和完整研究審核紀錄不隨包發布。當前產物範圍見[校驗說明](CHECKSUM-SCOPE.md)。
