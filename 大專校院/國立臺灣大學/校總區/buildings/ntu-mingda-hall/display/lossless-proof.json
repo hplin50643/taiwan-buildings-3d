@@ -1,0 +1,225 @@
+{
+  "archive_commit": "61a427ca4a83cfb21aef3d9adf330b493546b0b6",
+  "format": "VP8L exact decoded RGBA; encoding metadata deliberately not equated",
+  "scope": "Current color renders only; monochrome previews remain as separate documented history. Original authored QA untouched.",
+  "core": {
+    "model.stl": "e3c99e1ac086fd37cb1db00633400f25867b2692a8ae9ce3bafa034e1daec642",
+    "model.obj": "9f643dfcb120979a1d064324ad04dc1cd97025aa2d82766c3cf28334e577e76f",
+    "color-mesh.npz": "8b351d61dd19bfc6d5101f730e996d991528750f49c56b4bb73cffc2da511953",
+    "palette.json": "0a50f849c5738c8f334c9d699779f142f463ba83413494be9d025747750508fb",
+    "appearance-materials.json": "0c3568643602ecd9577bf19fcb3ee0cf642cea2abd1946d1c1a46366bbcb831f",
+    "appearance.3mf": "a1b329ec3b59ca76eb43c1ee9892a39696b082bbcd0b2ee19c9ff224f45902ac",
+    "scene.blend": "314ea9349775a101c6b31e793f3dd79b63e7c43f5b335df6011a494a54d38931",
+    "build_model.py": "a3939436a52852400581bee417315fa981a6095387610c1dc8b0a77ecfb216b1",
+    "colorize_model.py": "30c760bf88042d1b96c41868064383a67ed6b3717e03768d3187d7d61b1ec83d",
+    "export_appearance.py": "81ce8b1f64eec1eee81669dbdd1976b67aac747510fb58073bcb13b4a64fb1b1",
+    "validate_color.py": "62c635d5b59e360b4d304d7e67f874814ab11cab8bd781c3d36f13e1356847fe",
+    "verify_color_scene.py": "90ae905340bafade879685f0c5784bcc8856ba67974469d9e6a2c9d0e39e6654",
+    "render_color.py": "491b9a8707939fc019f85bda5b42e069b4cd55ba08b058248e6df9b0b31f54ac",
+    "NO-TEXT-QA.json": "7d3d8129cf550ec93778be92936103218d1f1ae4ea95c4be5c5f8f2f900e25d3",
+    "DELIVERY-QA.json": "439f2b60b75dbdd2ce0c15907bbaebaa5efd681bc1c1a32afbc9b05f50f12c9d",
+    "SOURCE-VISUAL-QA.json": "19cb8770da326b722bf96d3f48925ed33839a63a3a0a7cab16a3cdbe80f21ad8",
+    "FRAMING-QA.json": "f6d6114c4c09e44edd3281728990e65305b249d3beb4e4b2463eaca4edca2918",
+    "SCENE-QA.json": "d77706820d07763cd2341af945ca5462992bf25268d31a64733fda592c03d91e",
+    "COLOR-FORMAT-GEOMETRY-QA.json": "59c4dec2ecdcc22778476a1e05299fc61b78526c99e50a553d3c99fc209f08ce"
+  },
+  "historical": {
+    "SHA256SUMS": {
+      "sha256": "6153635ad29743c0721f932efcf5822fcc64e05b8dc71555076cfd2b15c87f18",
+      "blob": "bfcf24ca65bbec807bf386c44c2a3bb7c4294088",
+      "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/61a427ca4a83cfb21aef3d9adf330b493546b0b6/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-mingda-hall/SHA256SUMS"
+    },
+    "README.md": {
+      "sha256": "a57e3288a71acc2611ad3a7a8469cb46dd7995effe505ce356f648dd11abadd1",
+      "blob": "fdec508278369c84e8c0ae358aa126a6c56db8ca",
+      "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/61a427ca4a83cfb21aef3d9adf330b493546b0b6/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-mingda-hall/README.md"
+    },
+    "NO-TEXT-QA.json": {
+      "sha256": "7d3d8129cf550ec93778be92936103218d1f1ae4ea95c4be5c5f8f2f900e25d3",
+      "blob": "d6b85679abfc33c597ddf65506bfb2aa39d3addd",
+      "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/61a427ca4a83cfb21aef3d9adf330b493546b0b6/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-mingda-hall/NO-TEXT-QA.json"
+    },
+    "DELIVERY-QA.json": {
+      "sha256": "439f2b60b75dbdd2ce0c15907bbaebaa5efd681bc1c1a32afbc9b05f50f12c9d",
+      "blob": "68a6d1dd3ed7027b6ccb684efabb9cb8d316f456",
+      "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/61a427ca4a83cfb21aef3d9adf330b493546b0b6/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-mingda-hall/DELIVERY-QA.json"
+    },
+    "SOURCE-VISUAL-QA.json": {
+      "sha256": "19cb8770da326b722bf96d3f48925ed33839a63a3a0a7cab16a3cdbe80f21ad8",
+      "blob": "6b127898f1c79f5c5f8f998e152651b67267d98c",
+      "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/61a427ca4a83cfb21aef3d9adf330b493546b0b6/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-mingda-hall/SOURCE-VISUAL-QA.json"
+    },
+    "FREEZE-MANIFEST.json": {
+      "sha256": "657f785d42c0885bac6ccaf7b76414f44d9d30acd18237088eecf9acaa154c25",
+      "blob": "4b0a28b99e109b402859fcca656df98ba759698d",
+      "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/61a427ca4a83cfb21aef3d9adf330b493546b0b6/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-mingda-hall/FREEZE-MANIFEST.json"
+    },
+    "SCENE-QA.json": {
+      "sha256": "d77706820d07763cd2341af945ca5462992bf25268d31a64733fda592c03d91e",
+      "blob": "565fb42a3f6eaaafed56bbd5203b816538a5e02a",
+      "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/61a427ca4a83cfb21aef3d9adf330b493546b0b6/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-mingda-hall/SCENE-QA.json"
+    }
+  },
+  "views": [
+    {
+      "png": "preview.png",
+      "archive_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/61a427ca4a83cfb21aef3d9adf330b493546b0b6/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-mingda-hall/preview.png",
+      "archive_png_sha256": "9282add473fbe6690f37d5a5abbad0bf250b457ec42f91c475379c47aa32f4f7",
+      "archive_png_bytes": 918567,
+      "webp": "previews/preview.webp",
+      "webp_sha256": "bdb200a5a3d3d807f46d0e34efe5251f43a93ae8b520d5274fed95ed740bdf57",
+      "webp_bytes": 341690,
+      "size": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "fef95d814fd588b468ef5409d4fbfe3cdf94fc70c817c56e74f0151bf8d71b75",
+      "thumbnail": "display/preview-640.webp",
+      "thumbnail_sha256": "f3e095c74b59bcf8a9d17ca2232606d2a9042c89fbe52ecd9377db2879d10857"
+    },
+    {
+      "png": "rear.png",
+      "archive_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/61a427ca4a83cfb21aef3d9adf330b493546b0b6/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-mingda-hall/rear.png",
+      "archive_png_sha256": "11fc5f3b141b452b4c3a870d2b24c96a4a0b3cd1c672cb354cc26d315d4292b3",
+      "archive_png_bytes": 864239,
+      "webp": "previews/rear.webp",
+      "webp_sha256": "c851bd8d5df5f402f81e74a41efdca4a845a80de37982670e8af0993c2ecfa55",
+      "webp_bytes": 314214,
+      "size": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "91848b3a5976efe82847444ca63f6ffd5f9602bf8f633d6430ea272690a23fa7",
+      "thumbnail": "display/rear-640.webp",
+      "thumbnail_sha256": "671d56cdbe518f624a9f8a9c438f8d1567af091c2bfb09e2878c40217ec53cad"
+    },
+    {
+      "png": "front.png",
+      "archive_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/61a427ca4a83cfb21aef3d9adf330b493546b0b6/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-mingda-hall/front.png",
+      "archive_png_sha256": "c3111f0b93b2084e987b689882c92ae75cbe8656b8e2c019fc28c120c648a47f",
+      "archive_png_bytes": 892274,
+      "webp": "previews/front.webp",
+      "webp_sha256": "bbce8a6ec02206c1d9c8746fccaeae323788d53e0acdf501756568b76c30ba71",
+      "webp_bytes": 345052,
+      "size": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "7dcc0f62ae7ad4b37c47115c530c8b2b18844c86f0146673b52c344b93db2637",
+      "thumbnail": "display/front-640.webp",
+      "thumbnail_sha256": "005b14955584d8c8a0a160bf48ab723949007673d83f34294a8b79314dba57e2"
+    },
+    {
+      "png": "back.png",
+      "archive_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/61a427ca4a83cfb21aef3d9adf330b493546b0b6/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-mingda-hall/back.png",
+      "archive_png_sha256": "1f020bdd67f4ad07c1fbfe879be136a92057aeadf6fd2f4e4961451a35bb585c",
+      "archive_png_bytes": 800272,
+      "webp": "previews/back.webp",
+      "webp_sha256": "9ebe7f05b1fba58075b03151f2807f14ab4b6b29eaf83418fc596e6276c894d4",
+      "webp_bytes": 269122,
+      "size": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "ba78cb4c3bbd43960415f716423871395584350c16593a56a15de9fee7bc1857",
+      "thumbnail": "display/back-640.webp",
+      "thumbnail_sha256": "3d0fd839f047e2277be89e33663b6ec40615b7e7b1a329e2163d68219c4641ef"
+    },
+    {
+      "png": "west.png",
+      "archive_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/61a427ca4a83cfb21aef3d9adf330b493546b0b6/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-mingda-hall/west.png",
+      "archive_png_sha256": "ba03125501c5ebc04c669ac51c7b9f659ef751043589e29b8b99ae2bfe509f37",
+      "archive_png_bytes": 1050442,
+      "webp": "previews/west.webp",
+      "webp_sha256": "71b029bb7f1c6a5bce6eb960e578d30172559faad6860b1b23f207531db6e9fb",
+      "webp_bytes": 496196,
+      "size": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "aec3cd00262239ffa310f76ddf53462e39511dcb8cb8a7201ca46d3b784165f7",
+      "thumbnail": "display/west-640.webp",
+      "thumbnail_sha256": "2d7c510fc65181fe30ea2f8efc2a04ee38fb63ddb52a5301f1e6b359ec4c1579"
+    },
+    {
+      "png": "east.png",
+      "archive_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/61a427ca4a83cfb21aef3d9adf330b493546b0b6/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-mingda-hall/east.png",
+      "archive_png_sha256": "ebe3835e451fc827aab46b5dcba6c907b977ca4310335d1fdbe9448a7d3b6be2",
+      "archive_png_bytes": 1043173,
+      "webp": "previews/east.webp",
+      "webp_sha256": "4ad83beec2b42048928be3e70986014ee375a27fab0c4241e2c2700c7ee4f3ec",
+      "webp_bytes": 492098,
+      "size": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "01245df3d2c6783041012c9b16a60b9686d581a29a2d99d9c8edb39674ffae46",
+      "thumbnail": "display/east-640.webp",
+      "thumbnail_sha256": "86bca52c945c700e6af69466550ef0f302bf370906c80bb56b85345739c70c2d"
+    },
+    {
+      "png": "top.png",
+      "archive_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/61a427ca4a83cfb21aef3d9adf330b493546b0b6/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-mingda-hall/top.png",
+      "archive_png_sha256": "c55505f2334b39da5a0c2547bdef4efdd27a7ad67ce53f57ad73d41faeca822a",
+      "archive_png_bytes": 896157,
+      "webp": "previews/top.webp",
+      "webp_sha256": "20bd6eaa9b7f159e5bfabc84d1717367e83dbee0bf50fbc427a229d547e351e2",
+      "webp_bytes": 336036,
+      "size": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "37a2d99388d6eb396ae3315f5a68a9942ce835261384de449169516b571648dd",
+      "thumbnail": "display/top-640.webp",
+      "thumbnail_sha256": "f6c53c3d0b5bc9219768965ea0f08291c77bbbbf2b7d4e91dad018a9f54a90ce"
+    },
+    {
+      "png": "entry-detail.png",
+      "archive_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/61a427ca4a83cfb21aef3d9adf330b493546b0b6/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-mingda-hall/entry-detail.png",
+      "archive_png_sha256": "8f1486d4b66495af4ad6ecbecfd4908115b6ac952046a88499e5c8d0f08c7d2b",
+      "archive_png_bytes": 1535436,
+      "webp": "previews/entry-detail.webp",
+      "webp_sha256": "6d86094b19836894a16ae614bb1db47887f0d8d88645314d9b2b0f1ecd3a2008",
+      "webp_bytes": 844158,
+      "size": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "e98b9d658c9205f93ad9df360270e50a518f384db8e22c77f686715c6652cf3a",
+      "thumbnail": "display/entry-detail-640.webp",
+      "thumbnail_sha256": "6ffa912cc62f5d7ef0b2c7413917325982be4f35facf0fa0b9b072e76dd13745"
+    },
+    {
+      "png": "corridor-detail.png",
+      "archive_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/61a427ca4a83cfb21aef3d9adf330b493546b0b6/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-mingda-hall/corridor-detail.png",
+      "archive_png_sha256": "73f454b22f8d0d6cf56738673f62c658d7f07e4bd10a6e31faa479f08894415b",
+      "archive_png_bytes": 1819843,
+      "webp": "previews/corridor-detail.webp",
+      "webp_sha256": "8e99dd86323d0df7df2b8cd0b67081e4ecfb95c1859ba835db1ffb2e9a8ee7f9",
+      "webp_bytes": 1045960,
+      "size": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "0cd0806c61d046cc0620e12832ddf604af3f3c080c01e145b90027b393074b57",
+      "thumbnail": "display/corridor-detail-640.webp",
+      "thumbnail_sha256": "30581382b3dbee66f8da5d402515603611313de4d28b647da4aa7b9ad07a3c2d"
+    },
+    {
+      "png": "roof-detail.png",
+      "archive_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/61a427ca4a83cfb21aef3d9adf330b493546b0b6/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-mingda-hall/roof-detail.png",
+      "archive_png_sha256": "edb1695e1488655b75075faa2e62a25d8337abc5ac327e3a0dca21089c4a6692",
+      "archive_png_bytes": 1150212,
+      "webp": "previews/roof-detail.webp",
+      "webp_sha256": "fa2b97f7858a479bc97077f1b42d202987b166fc66658e0df3d24176cab2142d",
+      "webp_bytes": 537868,
+      "size": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "8ed8fabf03abbf248a27aa3779060ff513ea2fa54eff78754bffcf8c856c9edd",
+      "thumbnail": "display/roof-detail-640.webp",
+      "thumbnail_sha256": "b2f8427e5dc9fe897e8e4ce27ed461859f466bd253b55d5ffeab05de678a313a"
+    }
+  ]
+}

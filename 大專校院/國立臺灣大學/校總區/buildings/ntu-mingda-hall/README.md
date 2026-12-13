@@ -4,14 +4,14 @@
 
 **同一項目材色更新（count_delta = 0）。前低基座與兩長側低層暖黃褐、原凸格柵灰；上層混合材色後退牆整面中性。不是全館精準材質重建，未證背面及水平屋面中性。**
 
-以下為現行模型的十張 WebP 縮圖。點圖可開啟同次模型渲染的原尺寸 PNG；既有 QA 所用的原檔不移除。[檔案校驗碼](SHA256SUMS) · [縮圖核對](display/preview-proof.json)。
+以下為現行模型的十張 WebP 縮圖。點圖可開啟同次模型渲染的原尺寸無損 WebP。[現行校驗碼](SHA256SUMS) · [縮圖核對](display/preview-proof.json) · [原尺寸像素與歷史 PNG 來源](display/lossless-proof.json)。
 
 | 正面斜視 | 背面斜視 | 正面 |
 |---|---|---|
-| [![預覽](display/preview-640.webp)](preview.png) | [![背斜](display/rear-640.webp)](rear.png) | [![正面](display/front-640.webp)](front.png) |
-| [![背面](display/back-640.webp)](back.png) | [![西側](display/west-640.webp)](west.png) | [![東側](display/east-640.webp)](east.png) |
-| [![頂面](display/top-640.webp)](top.png) | [![入口拱圈](display/entry-detail-640.webp)](entry-detail.png) | [![側格柵](display/corridor-detail-640.webp)](corridor-detail.png) |
-| [![屋面](display/roof-detail-640.webp)](roof-detail.png) |  |  |
+| [![預覽](display/preview-640.webp)](previews/preview.webp) | [![背斜](display/rear-640.webp)](previews/rear.webp) | [![正面](display/front-640.webp)](previews/front.webp) |
+| [![背面](display/back-640.webp)](previews/back.webp) | [![西側](display/west-640.webp)](previews/west.webp) | [![東側](display/east-640.webp)](previews/east.webp) |
+| [![頂面](display/top-640.webp)](previews/top.webp) | [![入口拱圈](display/entry-detail-640.webp)](previews/entry-detail.webp) | [![側格柵](display/corridor-detail-640.webp)](previews/corridor-detail.webp) |
+| [![屋面](display/roof-detail-640.webp)](previews/roof-detail.webp) |  |  |
 
 ## 材質範圍與限制
 
@@ -29,15 +29,11 @@
 原 `model.stl` 與 `model.obj` 不變；STL本身不含材色。`appearance.3mf` 五種基本材質逐三角指定，`scene.blend` 實際shader，`color-mesh.npz` 原幾何與面材質。五材質外觀不是已驗證四色／多耗材切片專案；未實際列印、未作切片器列印驗證。
 
 ```sh
-python build_model.py
-python colorize_model.py
-python export_appearance.py
-python validate_color.py
-blender -b -t 3 --python render_color.py
-blender -b --python-exit-code 1 --python verify_color_scene.py
+python verify_lossless_previews.py
+python rebuild_lossless_previews.py --output ../mingda-native-new --blender blender --threads 4
 ```
 
-使用原 requirements 與 Blender 4.3.2。隔離重建保留，不自動刪除。新QA見 COLOR-FORMAT-GEOMETRY-QA、SCENE-QA、DELIVERY-QA、SOURCE-VISUAL-QA。七全景檢模型完整框界；三細景刻意裁切。原 validation、layer-check、source-model-comparison、previews、render_preview.py 及 README.zh-TW.md 保留為舊單色歷程，不當本次彩色重建入口，當前限制以此README優先。
+使用 `requirements.txt`、`requirements-preview.txt` 與 Blender 4.3.2。隔離重建會在新輸出目錄執行原有建模與渲染程式；暫存 PNG 與原尺寸 WebP 比對 RGBA，並重開交付場景核對預覽。現行套件不保留已替換的彩色 PNG；原位元組與 QA 可沿用[固定原版紀錄](display/lossless-proof.json)。新QA見 COLOR-FORMAT-GEOMETRY-QA、SCENE-QA、DELIVERY-QA、SOURCE-VISUAL-QA。七全景檢模型完整框界；三細景刻意裁切。原 validation、layer-check、source-model-comparison、previews、render_preview.py 及 README.zh-TW.md 保留為舊單色歷程，不當本次彩色重建入口，當前限制以此README優先。
 
 ## 官方來源與權利
 
