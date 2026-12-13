@@ -1,0 +1,120 @@
+{
+  "source_main": "fd5c5b08c250decb1a10b9ebbfcbd1a0b01c57f8",
+  "canonical_model": "大專校院/弘光科技大學/校本部/buildings/hku-gate-guardhouse/README.md",
+  "source_ledger": "大專校院/弘光科技大學/校本部/buildings/hku-gate-guardhouse/CONTINUOUS-RIBBON-SHA256SUMS",
+  "source_ledger_sha256": "176a86e7f4f02ca012c7435beaa8d17a13230afbb4f5f6b30c356840d07f5f65",
+  "author_renderer": "Blender 4.3.2 Cycles 48 CPU, unmodified. Ten raw PNGs identical on independent rerender.",
+  "author_renderer_sha256": "66d6e5a9c869a6dc32c30d9f08d0b0a568483f29435b9ed642c099300f5c1725",
+  "render_manifest_sha256": "d30a55f6c9b2743d9e29e3d6a087cd8c47e663e6181f0374d9e9a9c5b0a0fc58",
+  "framing_sha256": "f61e006c55b9d9ddc80aaaabe27223df1a0e976ec488858e79df7367f1741f61",
+  "saved_scene_author_qa_sha256": "443f0e3419a4b3f89423dbcfc407ad2c609406693003310ebc8c0e9c4b2e4d5a",
+  "isolated_rebuild_sha256": {
+    "appearance.3mf": "d4d0a910dbdd9f7c038a0f1afa13654b41edcc3060116adc452b0a1e310f52e1",
+    "model.stl": "24dd885b3cf13ca73a5903d9e57195ebc3bd9b3a2819315da19f83c5a3a6d65d",
+    "color-mesh.npz": "b145d607d71d0c844a142934c3eb925560a192343b9c4f6340dcaeae3085a9b9",
+    "palette.json": "cad159516bd44044cf5c42a4aab4c522033be56225c74016c3ee77df8df1794f"
+  },
+  "scope": "Published original historic partial facade color only. No changes to shape or material, no photographic pixels.",
+  "images": [
+    {
+      "view": "preview",
+      "original": "大專校院/弘光科技大學/校本部/buildings/hku-gate-guardhouse/preview.png",
+      "original_bytes": 727985,
+      "original_sha256": "530aa5368dc82e96495929139bc06a74157a1f5e4ffd9a79ac93eb84df1ccc2a",
+      "webp": "docs/display/catalog/a1ca1eeece9f9ae09a98a035-640.webp",
+      "webp_bytes": 4492,
+      "webp_sha256": "d96c650f18f8f171d92b56e90d49d8dcc0e32a07657b2c10555ce54c60b7118a",
+      "full_res_test_lossless_bytes": 212512
+    },
+    {
+      "view": "rear",
+      "original": "大專校院/弘光科技大學/校本部/buildings/hku-gate-guardhouse/rear.png",
+      "original_bytes": 718666,
+      "original_sha256": "4a188802fcd947ca50968991a184a113f7aefc44f9a74ac98b808adcf3999826",
+      "webp": "docs/display/hku/hku-gate-guardhouse/rear-640.webp",
+      "webp_bytes": 3880,
+      "webp_sha256": "e4f00d68cbc5c6d5a23a01676bfb712eca7c6b6206050ad18297e1118e012418",
+      "full_res_test_lossless_bytes": 217704
+    },
+    {
+      "view": "front",
+      "original": "大專校院/弘光科技大學/校本部/buildings/hku-gate-guardhouse/front.png",
+      "original_bytes": 730330,
+      "original_sha256": "385fe0ce98ad3e9e2b61e73b619100c1579be33d0a62c3b4d0a6ad081afea6d0",
+      "webp": "docs/display/hku/hku-gate-guardhouse/front-640.webp",
+      "webp_bytes": 4006,
+      "webp_sha256": "6c1c9cb38860dd6f033158ba6e8f85424cd005042a32622925adfc6e38cf2b8f",
+      "full_res_test_lossless_bytes": 213092
+    },
+    {
+      "view": "back",
+      "original": "大專校院/弘光科技大學/校本部/buildings/hku-gate-guardhouse/back.png",
+      "original_bytes": 719594,
+      "original_sha256": "1125775ffa118f1917c72611aedc57ca2e6b6eab91b9500c163dd1b9864b094e",
+      "webp": "docs/display/hku/hku-gate-guardhouse/back-640.webp",
+      "webp_bytes": 3112,
+      "webp_sha256": "0798cf64fab392ba7794f5c733f52d3a5b21e8a264a7042934b771d93d3cb099",
+      "full_res_test_lossless_bytes": 204596
+    },
+    {
+      "view": "west",
+      "original": "大專校院/弘光科技大學/校本部/buildings/hku-gate-guardhouse/west.png",
+      "original_bytes": 676230,
+      "original_sha256": "6881567f9e923ca9c7bc0c783d5860e6b21056a71f944ab99b3b6b3e08250dd1",
+      "webp": "docs/display/hku/hku-gate-guardhouse/west-640.webp",
+      "webp_bytes": 2842,
+      "webp_sha256": "49c9d8e07d752227dba8f0147f28aa6fc04370ed6031a117cbfd77fd2e999d73",
+      "full_res_test_lossless_bytes": 152178
+    },
+    {
+      "view": "east",
+      "original": "大專校院/弘光科技大學/校本部/buildings/hku-gate-guardhouse/east.png",
+      "original_bytes": 668232,
+      "original_sha256": "ab1b50034c0e1985adb2b3d4cb1ad65f94ea28989a1f061718034fc3eeab2999",
+      "webp": "docs/display/hku/hku-gate-guardhouse/east-640.webp",
+      "webp_bytes": 2538,
+      "webp_sha256": "fc3991c0e3e4efc978060d3bb1a41a3641d95bf8186570bc4001f177472b00be",
+      "full_res_test_lossless_bytes": 161162
+    },
+    {
+      "view": "top",
+      "original": "大專校院/弘光科技大學/校本部/buildings/hku-gate-guardhouse/top.png",
+      "original_bytes": 1002169,
+      "original_sha256": "7edc1a5ba876db83f1252fe88c45f98c1ac3aeee2b6b57cfc09799d344d1d13e",
+      "webp": "docs/display/hku/hku-gate-guardhouse/top-640.webp",
+      "webp_bytes": 5340,
+      "webp_sha256": "cb025dfdc9f575e2a9206e3a1531c6eb379cea20d504fa75d9c1bfcd19019bf2",
+      "full_res_test_lossless_bytes": 406398
+    },
+    {
+      "view": "entry-detail",
+      "original": "大專校院/弘光科技大學/校本部/buildings/hku-gate-guardhouse/entry-detail.png",
+      "original_bytes": 1287265,
+      "original_sha256": "79b4531d77f877145ee05fc26313e87f724d67c21bec20922911fb086470ce73",
+      "webp": "docs/display/hku/hku-gate-guardhouse/entry-detail-640.webp",
+      "webp_bytes": 11690,
+      "webp_sha256": "a686b32f6b75e5e1bc069b5c4edf59f4ece87e1a2a782fb7cf0d3d7c6cb1d6a6",
+      "full_res_test_lossless_bytes": 608904
+    },
+    {
+      "view": "facade-detail",
+      "original": "大專校院/弘光科技大學/校本部/buildings/hku-gate-guardhouse/facade-detail.png",
+      "original_bytes": 1218190,
+      "original_sha256": "9f93f961b83b75d47c8af077470ddb9bedba7ce63fc17c992916e779a63f966d",
+      "webp": "docs/display/hku/hku-gate-guardhouse/facade-detail-640.webp",
+      "webp_bytes": 9278,
+      "webp_sha256": "08ea050d518d586318b59b27c69cafc44bd05cb3db6f8604043e60c02fa1b84a",
+      "full_res_test_lossless_bytes": 559648
+    },
+    {
+      "view": "roof-detail",
+      "original": "大專校院/弘光科技大學/校本部/buildings/hku-gate-guardhouse/roof-detail.png",
+      "original_bytes": 1158388,
+      "original_sha256": "139a349745c19f5fa88016595dc0045f6501b98efd44596aa2dcc236bba81471",
+      "webp": "docs/display/hku/hku-gate-guardhouse/roof-detail-640.webp",
+      "webp_bytes": 9432,
+      "webp_sha256": "3554412578b6505a139c0ee6e9879ff9bbdb8be4e89afb5074911d64b08ae2ac",
+      "full_res_test_lossless_bytes": 505716
+    }
+  ]
+}
