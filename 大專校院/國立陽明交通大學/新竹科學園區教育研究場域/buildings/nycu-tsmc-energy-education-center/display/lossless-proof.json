@@ -1,0 +1,143 @@
+{
+  "archive_commit": "d2c8933a82ffa5b177f72aa2e18f1dab048f6982",
+  "encoding": "VP8L lossless; exact decoded RGBA, not equivalence of encoding or metadata",
+  "native_expectation": "Four core files exact bytes; all five fresh previews match decoded RGBA and archived canonical PNG bytes; original saved-scene front view uses same normalized PNG bytes.",
+  "core": {
+    "model.stl": "d60cacf88eddaf73887e81a46c2cbffb6b0d16d7f753df64358b052ce0e8a7da",
+    "model.3mf": "fabbcec24c181d213aeb00a6061ba7774c78b19012d8f071f7fdcae6d9f8a7f4",
+    "mesh.json": "9fe6f45a6cd4a9b94cc8abc52ab4178efe65ddce03ea9511bdfa15feaee54292",
+    "palette.json": "52cb37eee8b2122f691e1bf02e2e695495736c1d171cfa6229afcd5ac83d78e0",
+    "scene.blend": "e4af4e8a8988e0fce08839f33560e1d06bff1cd3c2b5708f03f6abc432b54aed",
+    "build_model.py": "f3ae7373f86caeaa3530c96b58fad7e59d28a67847c0981b7334da54304a7ba0",
+    "render_model.py": "b9c9013a3fe354f3db8edf4add39f9b073d218e4b7249930c455411032e9db42"
+  },
+  "historical_files": {
+    "SHA256SUMS": {
+      "sha256": "1a66faa3195bccb76d9b44f2e84a3a45f4f39dd1918c50b970f68c04ee8e455c",
+      "blob": "df62af45766fa3e27145b3be614f99585ce128e9",
+      "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d2c8933a82ffa5b177f72aa2e18f1dab048f6982/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E6%96%B0%E7%AB%B9%E7%A7%91%E5%AD%B8%E5%9C%92%E5%8D%80%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E5%A0%B4%E5%9F%9F/buildings/nycu-tsmc-energy-education-center/SHA256SUMS"
+    },
+    "QA.md": {
+      "sha256": "862f78d1d13a8b0e12e98b323a064467509f6cfb06dbc2bbac1b75b498afc5ba",
+      "blob": "6e2fa5eb24f3a71ae3c8b23bd10263c6a6ff1b5f",
+      "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d2c8933a82ffa5b177f72aa2e18f1dab048f6982/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E6%96%B0%E7%AB%B9%E7%A7%91%E5%AD%B8%E5%9C%92%E5%8D%80%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E5%A0%B4%E5%9F%9F/buildings/nycu-tsmc-energy-education-center/QA.md"
+    },
+    "README.md": {
+      "sha256": "2a48838b32431e32f924ef2d13b0bbda38e7cf4e2f053203a222bfd21d5b3812",
+      "blob": "2904b25ecb3319c04f5e9bb80c6c4c446d13a134",
+      "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d2c8933a82ffa5b177f72aa2e18f1dab048f6982/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E6%96%B0%E7%AB%B9%E7%A7%91%E5%AD%B8%E5%9C%92%E5%8D%80%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E5%A0%B4%E5%9F%9F/buildings/nycu-tsmc-energy-education-center/README.md"
+    },
+    "qa/isolated-rebuild.json": {
+      "sha256": "6abbb158f6af69694fe684ebfd2bc173493c19b8e31656c4f0769bf3838b51e0",
+      "blob": "b21174342eaababb2ab12b33a21853fe4c5d7de7",
+      "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d2c8933a82ffa5b177f72aa2e18f1dab048f6982/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E6%96%B0%E7%AB%B9%E7%A7%91%E5%AD%B8%E5%9C%92%E5%8D%80%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E5%A0%B4%E5%9F%9F/buildings/nycu-tsmc-energy-education-center/qa/isolated-rebuild.json"
+    },
+    "qa/render-manifest.json": {
+      "sha256": "74144256688ed70fd663936c9c771c8f16b154a959752ec34571de1c864f425e",
+      "blob": "750eb961dcae904df208f128149fc7d1f813b54d",
+      "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d2c8933a82ffa5b177f72aa2e18f1dab048f6982/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E6%96%B0%E7%AB%B9%E7%A7%91%E5%AD%B8%E5%9C%92%E5%8D%80%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E5%A0%B4%E5%9F%9F/buildings/nycu-tsmc-energy-education-center/qa/render-manifest.json"
+    },
+    "qa/render-reopen-validation.json": {
+      "sha256": "c10d917a6ab5731936d5615fca3e3d3f38239dbf88bc0bd1d4ac5255ed8c9d28",
+      "blob": "d2b94f6b3999146f3b372f8096888e73a05bbd52",
+      "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d2c8933a82ffa5b177f72aa2e18f1dab048f6982/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E6%96%B0%E7%AB%B9%E7%A7%91%E5%AD%B8%E5%9C%92%E5%8D%80%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E5%A0%B4%E5%9F%9F/buildings/nycu-tsmc-energy-education-center/qa/render-reopen-validation.json"
+    },
+    "qa/source-visual-review.json": {
+      "sha256": "ba8c915d572388e0a106e76df865f76ad24e1eddf6adb3b6b137f35787bb7d57",
+      "blob": "f532bcfc12493d91f92c2bd7d810819249434307",
+      "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d2c8933a82ffa5b177f72aa2e18f1dab048f6982/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E6%96%B0%E7%AB%B9%E7%A7%91%E5%AD%B8%E5%9C%92%E5%8D%80%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E5%A0%B4%E5%9F%9F/buildings/nycu-tsmc-energy-education-center/qa/source-visual-review.json"
+    },
+    "rebuild.py": {
+      "sha256": "ae70a8ee49d4950b35796378100b14f707297552ab5c2a2eafd3e19481800236",
+      "blob": "25ce6629640f831c5d75141dc02204cfd66b0591",
+      "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d2c8933a82ffa5b177f72aa2e18f1dab048f6982/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E6%96%B0%E7%AB%B9%E7%A7%91%E5%AD%B8%E5%9C%92%E5%8D%80%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E5%A0%B4%E5%9F%9F/buildings/nycu-tsmc-energy-education-center/rebuild.py"
+    },
+    "verify_package.py": {
+      "sha256": "a9ff9cd6a6ba4880bc5eb0c4d0acf82ea6cbba985d948ad21894933cdf75a70d",
+      "blob": "887522cbe866f0093a272c65b9fb94bce8f6b7f6",
+      "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d2c8933a82ffa5b177f72aa2e18f1dab048f6982/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E6%96%B0%E7%AB%B9%E7%A7%91%E5%AD%B8%E5%9C%92%E5%8D%80%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E5%A0%B4%E5%9F%9F/buildings/nycu-tsmc-energy-education-center/verify_package.py"
+    },
+    "verify_render.py": {
+      "sha256": "b09a769eabe90c2e5849e090fdd496329b0ac8cdea7113a261fd0d738915ded8",
+      "blob": "d018109aee630123681206c819c77a9f92753e1d",
+      "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d2c8933a82ffa5b177f72aa2e18f1dab048f6982/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E6%96%B0%E7%AB%B9%E7%A7%91%E5%AD%B8%E5%9C%92%E5%8D%80%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E5%A0%B4%E5%9F%9F/buildings/nycu-tsmc-energy-education-center/verify_render.py"
+    }
+  },
+  "views": [
+    {
+      "png": "previews/front.png",
+      "png_sha256": "f2fa56b2d713ef567a83d5d32dae67fb408c92358cd5d102b1e73d0ea13b9e01",
+      "png_blob": "0c8eb45a3466d0fbc700fe74cbd6333723cd3b33",
+      "png_bytes": 1882907,
+      "original_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d2c8933a82ffa5b177f72aa2e18f1dab048f6982/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E6%96%B0%E7%AB%B9%E7%A7%91%E5%AD%B8%E5%9C%92%E5%8D%80%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E5%A0%B4%E5%9F%9F/buildings/nycu-tsmc-energy-education-center/previews/front.png",
+      "webp": "previews/front.webp",
+      "webp_sha256": "c545bcf6a1592c427de62fdb9b838378f5888714e1f402b65171e26f912ea1a2",
+      "webp_bytes": 589044,
+      "size": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "c71665e190437fb91f76ada6c3111c65f23277a6b3e5d267132fb2b3c9b3e30e"
+    },
+    {
+      "png": "previews/rear.png",
+      "png_sha256": "2cb91c959098d41421a79a973a153df2ef4537ed825e31831a1319b523df1914",
+      "png_blob": "daed67412eb66a0fbf9578ffae4d0119a13417a3",
+      "png_bytes": 1823458,
+      "original_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d2c8933a82ffa5b177f72aa2e18f1dab048f6982/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E6%96%B0%E7%AB%B9%E7%A7%91%E5%AD%B8%E5%9C%92%E5%8D%80%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E5%A0%B4%E5%9F%9F/buildings/nycu-tsmc-energy-education-center/previews/rear.png",
+      "webp": "previews/rear.webp",
+      "webp_sha256": "6bb540f895766ef819c3f677180f14dd86f2600f75a36a13e2617317879095dc",
+      "webp_bytes": 550402,
+      "size": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "7307043d7e9d0ab9b692b92b116c93cdb60034ceb2785ffb91250b70e82ce1d2"
+    },
+    {
+      "png": "previews/elevation.png",
+      "png_sha256": "b15f8cec72cfde09da590a263dbbd9f306c6e0b449f20d68f3a2155da0e9b304",
+      "png_blob": "287e425b42fdf0cec5953518ba16d52e400f6c30",
+      "png_bytes": 1696517,
+      "original_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d2c8933a82ffa5b177f72aa2e18f1dab048f6982/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E6%96%B0%E7%AB%B9%E7%A7%91%E5%AD%B8%E5%9C%92%E5%8D%80%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E5%A0%B4%E5%9F%9F/buildings/nycu-tsmc-energy-education-center/previews/elevation.png",
+      "webp": "previews/elevation.webp",
+      "webp_sha256": "99418f4b1cb84b9c3f4e64e6555e60eb72530158d2e290ddecd8b4f2d1d1093e",
+      "webp_bytes": 404358,
+      "size": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "01607e3aa584e23f3d6abbb0cdbdfb14351962c6203093e18f050b53c79d17ad"
+    },
+    {
+      "png": "previews/top.png",
+      "png_sha256": "68fe4cb9058727d25c91852f6844f587497bd98578b2ac50020732014871f4bd",
+      "png_blob": "18bd94712fdf3c9a4b79beadbb73e7df0bf82f97",
+      "png_bytes": 1904873,
+      "original_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d2c8933a82ffa5b177f72aa2e18f1dab048f6982/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E6%96%B0%E7%AB%B9%E7%A7%91%E5%AD%B8%E5%9C%92%E5%8D%80%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E5%A0%B4%E5%9F%9F/buildings/nycu-tsmc-energy-education-center/previews/top.png",
+      "webp": "previews/top.webp",
+      "webp_sha256": "abb74b20357dbcf7b9fe83e3df7fcf22f1c099c36f0f9a469dc14ac196990ebd",
+      "webp_bytes": 830366,
+      "size": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "4ace05c49e0d98ea55607a0938480cdbec966c09c351307fd10692135392bbfe"
+    },
+    {
+      "png": "previews/left_oblique.png",
+      "png_sha256": "1e24b2c10321cba30281da6bd1b14ed73f562a66dc8a737a0950ebe1a84c506c",
+      "png_blob": "b45874d20d0719d40e7de750fa7445897e3e5b4e",
+      "png_bytes": 1894847,
+      "original_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d2c8933a82ffa5b177f72aa2e18f1dab048f6982/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E6%96%B0%E7%AB%B9%E7%A7%91%E5%AD%B8%E5%9C%92%E5%8D%80%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E5%A0%B4%E5%9F%9F/buildings/nycu-tsmc-energy-education-center/previews/left_oblique.png",
+      "webp": "previews/left_oblique.webp",
+      "webp_sha256": "218953a2e67c0ea7c73e99f60246a6e1d303d144b76b0fed557504ebe59a7f57",
+      "webp_bytes": 610670,
+      "size": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "22bc86085e255ec54508bf47e4fd193c9aa99aa6d8600c0b3ee758f472fd5006"
+    }
+  ]
+}

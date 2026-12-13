@@ -2,12 +2,12 @@
 
 ## 模型預覽
 
-點擊展示圖可開啟原尺寸 PNG。[預覽來源與校驗](display/preview-proof.json)。
+點擊展示圖可開啟原尺寸無損 WebP。[預覽來源](display/preview-proof.json) · [原尺寸像素校驗與歷史 PNG](display/lossless-proof.json)。
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![同一交付網格的東北前斜視：偏脊雙坡、玻璃入口、北立面與木露臺](../../../../../docs/display/catalog/947a7e7a49a773905dd6c093-640.webp)](previews/front.png)<br>東北前斜視 | [![西南背斜視](display/rear-640.webp)](previews/rear.png)<br>西南背斜視 | [![東入口立面](display/elevation-640.webp)](previews/elevation.png)<br>東入口立面 |
-| [![俯視／屋面分區](display/top-640.webp)](previews/top.png)<br>俯視／屋面分區 | [![東南斜視／外傾百葉](display/left_oblique-640.webp)](previews/left_oblique.png)<br>東南斜視／外傾百葉 |  |
+| [![同一交付網格的東北前斜視：偏脊雙坡、玻璃入口、北立面與木露臺](../../../../../docs/display/catalog/947a7e7a49a773905dd6c093-640.webp)](previews/front.webp)<br>東北前斜視 | [![西南背斜視](display/rear-640.webp)](previews/rear.webp)<br>西南背斜視 | [![東入口立面](display/elevation-640.webp)](previews/elevation.webp)<br>東入口立面 |
+| [![俯視／屋面分區](display/top-640.webp)](previews/top.webp)<br>俯視／屋面分區 | [![東南斜視／外傾百葉](display/left_oblique-640.webp)](previews/left_oblique.webp)<br>東南斜視／外傾百葉 |  |
 
 **國立陽明交通大學｜新竹科學園區校外教育研究場域的完整單棟外觀近似。** 館址為新竹市園區二路101號、台積新竹廠區，**不是光復校區**。採館方提供的完成照片與建築研究團隊論文所示的臺灣永久版；不是2014年法國凡爾賽競賽暫設原型，也不是2026年現況測繪。
 
@@ -49,34 +49,28 @@ Blend與3MF保留10種逐面材質，包含玻璃／透光板的Alpha。**透明
 | `build_model.py`、`render_model.py` | 參數生成及實際交付mesh五視圖 |
 | `mesh.json`、`palette.json` | 幾何及材質對照 |
 | `qa_model.py`、`check_features.py`、`verify_*.py` | 原始拓樸、切層、局部薄件／空氣及交換格式驗證 |
-| `rebuild.py` | 隔離重建四個核心檔及五PNG，逐檔比較bytes |
+| `rebuild.py` | 隔離重建四核心檔並逐位元組比較；五視圖核對無損像素及歷史 PNG 雜湊 |
 | `QA.md`、`qa/`、`qa-*.json` | 數值證據、警告及最終來源終審 |
 | `SOURCES.md`、`sources.json` | 來源、日期、用途及私有原圖hash，不含原圖 |
 | `SHA256SUMS` | 包內檔案SHA256清單 |
 
 ## 五個最終網格實渲圖
 
-[東北前斜視](previews/front.png) · [西南背斜視](previews/rear.png) · [東入口立面](previews/elevation.png) · [俯視／屋面分區](previews/top.png) · [東南斜視／外傾百葉](previews/left_oblique.png)
+[東北前斜視](previews/front.webp) · [西南背斜視](previews/rear.webp) · [東入口立面](previews/elevation.webp) · [俯視／屋面分區](previews/top.webp) · [東南斜視／外傾百葉](previews/left_oblique.webp)
 
 
 五圖來自同一交付網格，不是來源照片拼貼、AI概念圖或實印成品照。
 
 ## 重建與驗證
 
-環境與版本見`requirements.txt`，Blender為另行安裝的可執行程式。使用相同依賴、Blender版本與CPU渲染設定，從模型目錄執行：
+環境與版本見`requirements.txt`；Blender 另行安裝。以下驗證不在模型包內生成 PNG，也不改寫歷史 QA。保存場景的原鏡頭重開驗證由重建程式執行：
 
 ```bash
-python build_model.py
-python qa_model.py
-python check_features.py
-blender -b -t 8 --python-exit-code 1 --python render_model.py
-python verify_exchange.py
-blender -b -t 8 --python-exit-code 1 --python verify_scene.py
-blender -b -t 8 --python-exit-code 1 --python verify_render.py
+sha256sum -c SHA256SUMS
 python rebuild.py --output ../independent-rebuild-new --blender blender --threads 8
 python verify_package.py
 ```
 
-`rebuild.py`要求不存在的新輸出目錄，並比較`model.stl`、`model.3mf`、`mesh.json`、`palette.json`與全部五個PNG的bytes。最終來源審查另以STL及五PNG的hash綁定，不是建築實測證書；數值結果以交付的QA檔為準。
+`rebuild.py`要求不存在的新輸出目錄，並逐位元組比較`model.stl`、`model.3mf`、`mesh.json`、`palette.json`。暫存 PNG 與現行原尺寸 WebP 逐像素比對，另比對歷史 PNG 雜湊；最終來源審查仍綁定原 STL 及歷史 PNG 雜湊，不是建築實測證書；數值結果以交付的QA檔為準。
 
 原設計、攝影及論文之權利仍屬原權利人；本包不附來源影像、PDF、裁圖或HTML。模型授權見`LICENSE`，不移轉第三方素材權利。
