@@ -8,8 +8,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>![正面](previews/front.png) | 背面<br>![背面](previews/rear.png) | 正立面<br>![正立面](previews/elevation.png) |
-| 左斜視<br>![左斜視](previews/left_oblique.png) | 俯視<br>![俯視](previews/top.png) |  |
+| [![正面](../../../../../docs/display/catalog/a15539ffda00578437b9f3de-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BB%BA%E5%9C%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ctu-lugang-pavilion/previews/front.png)<br>正面 | [![背面](previews/display/rear-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BB%BA%E5%9C%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ctu-lugang-pavilion/previews/rear.png)<br>背面 | [![正立面](previews/display/elevation-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BB%BA%E5%9C%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ctu-lugang-pavilion/previews/elevation.png)<br>正立面 |
+| [![左斜視](previews/display/left_oblique-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BB%BA%E5%9C%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ctu-lugang-pavilion/previews/left_oblique.png)<br>左斜視 | [![俯視](previews/display/top-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BB%BA%E5%9C%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ctu-lugang-pavilion/previews/top.png)<br>俯視 |  |
+
+點擊縮圖可開啟同一視角的原尺寸渲染。[展示與原始渲染校驗](previews/display/proof.json)；[轉換前的公開 README](https://github.com/hplin50643/taiwan-buildings-3d/blob/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BB%BA%E5%9C%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ctu-lugang-pavilion/README.md)。
 
 ## 檔案
 - `scene.blend`：可編輯三角網格、7材質、相機與燈光。
