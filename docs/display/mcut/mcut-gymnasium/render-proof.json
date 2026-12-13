@@ -1,0 +1,289 @@
+{
+  "base": "05ad9c7486d2026741754e937cf7ff2f8c1fec29",
+  "package_relative": "../../../../大專校院/明志科技大學/泰山校本部/buildings/mcut-gymnasium",
+  "renderer": "Original Blender 4.3.2 saved scene and independent original unmodified public renderer reproduced all 10 approved decoded RGBA. External paging only, no change to current or older signed files.",
+  "native": {
+    "scene_sha256": "c7331009cc831c6524534010004423e2ec221815d25c8be35d6cba2196892925",
+    "stl_sha256": "a1811eb3ebc0fa47f8f2a0db1386fbb280d186fd9d8b1da614a2c40c6ef1b36e",
+    "mesh_sha256": "21b0802b643b25c4510c38bd4ea28071388cafabadcdec1818b5c67b24faedcd",
+    "faces": 5992,
+    "material_counts": [
+      91,
+      5901
+    ],
+    "blend_version": "4.3.2",
+    "hidden_caption_and_backing": true,
+    "exact_scene_npz": true,
+    "exact_stl_triangle_coordinates": true,
+    "unpacked_external_image_count": 0,
+    "camera": {
+      "preview": {
+        "location": [
+          -240,
+          -330,
+          210
+        ],
+        "target": [
+          0,
+          0,
+          56
+        ],
+        "ortho": 351.6767578125,
+        "sha256": "9c79d8cd1fce9a52046d4c622ac2cba6b7cf06912ec890edb9b63afe23f643ee"
+      },
+      "rear": {
+        "location": [
+          220,
+          330,
+          230
+        ],
+        "target": [
+          0,
+          0,
+          56
+        ],
+        "ortho": 351.6767578125,
+        "sha256": "a6f97698552235fb4cacd3350f071ca8c752a530182f82f9a30f88c98f29f9d4"
+      },
+      "front": {
+        "location": [
+          0,
+          -550,
+          75
+        ],
+        "target": [
+          0,
+          0,
+          56
+        ],
+        "ortho": 221.61599731445312,
+        "sha256": "40972d4a805e27fd9e9f9ed6d656f069981f7df407223cd913eb12e4182c982f"
+      },
+      "back": {
+        "location": [
+          0,
+          550,
+          75
+        ],
+        "target": [
+          0,
+          0,
+          56
+        ],
+        "ortho": 221.61599731445312,
+        "sha256": "41c090c2986940572ae7708f3ed24b1d4a10306758fb5c234c029bc05eac9a73"
+      },
+      "west": {
+        "location": [
+          -550,
+          0,
+          75
+        ],
+        "target": [
+          0,
+          0,
+          56
+        ],
+        "ortho": 221.61599731445312,
+        "sha256": "e15d536d92917762c4b841f4eac1c1c48430329bf9a7dc7e5cccb024323b25e4"
+      },
+      "east": {
+        "location": [
+          550,
+          0,
+          75
+        ],
+        "target": [
+          0,
+          0,
+          56
+        ],
+        "ortho": 221.61599731445312,
+        "sha256": "b8d54574f8146e4c6866e6827af9e7d33a1cc872b9167b83e9c8460a1cf79f65"
+      },
+      "top": {
+        "location": [
+          0,
+          0,
+          550
+        ],
+        "target": [
+          0,
+          0,
+          56
+        ],
+        "ortho": 279.1723327636719,
+        "sha256": "e200e5fc02de2b1dd140499b6e36703fa222d65fdca36c1a0732691852d901c7"
+      },
+      "entry-detail": {
+        "location": [
+          80,
+          -240,
+          125
+        ],
+        "target": [
+          -12,
+          -52,
+          79
+        ],
+        "ortho": 130.0,
+        "sha256": "25e587420f0d265607a2aebfb76bdd6cbfced7f025da996085fa9a98419b221d"
+      },
+      "facade-detail": {
+        "location": [
+          -110,
+          -230,
+          115
+        ],
+        "target": [
+          -35,
+          -52,
+          72
+        ],
+        "ortho": 80.0,
+        "sha256": "01a419b86c3ed2f48e5a2d570b1b388ffccda59e04c634e546b49e4e59b478ac"
+      },
+      "roof-detail": {
+        "location": [
+          100,
+          -220,
+          150
+        ],
+        "target": [
+          12,
+          -52,
+          86
+        ],
+        "ortho": 90.0,
+        "sha256": "df5ad6fdd130d40599807d6d7f45b29861b67d68112cf4739612a686340dd5d5"
+      }
+    }
+  },
+  "encoder": {
+    "pillow": "13.0.0",
+    "libwebp": "1.6.0",
+    "quality": 92,
+    "method": 6,
+    "width": 640,
+    "height": 480
+  },
+  "locks": {
+    "SHA256SUMS": "b9f29faf8a286e007e5cd6ba82398fb43eeb8d819a6948a95ce9d9aba730b403",
+    "FREEZE-MANIFEST.json": "b1bcca192b2355c87443cb43810209d2fe6d4ac5f7433b06145c958a11c9bb24",
+    "SOFFIT-FREEZE-MANIFEST.json": "e0b43eea1500aca1b46a02c0e7e622ca3e0b50f9d25cfb9f3e21bda974f354f4",
+    "CHECKSUM-SCOPE.md": "99bac1da355dc347472ab9b4ba040cc342e89c6345101736863ba63e4ab09252",
+    "README.md": "d992ebb76959d92db892f907f3ab30d22a2eb9fa381b7063c6e9fe9ee4638d14",
+    "README.zh-TW.md": "d992ebb76959d92db892f907f3ab30d22a2eb9fa381b7063c6e9fe9ee4638d14",
+    "COLOR-SOURCE-REGISTER.json": "714720ea106959e05ade8d2e7a0eee05abdff055c3e5af15af5f13752d64aa44",
+    "scene.blend": "c7331009cc831c6524534010004423e2ec221815d25c8be35d6cba2196892925",
+    "model.stl": "a1811eb3ebc0fa47f8f2a0db1386fbb280d186fd9d8b1da614a2c40c6ef1b36e",
+    "appearance.3mf": "077b0ac92bc476b6806e501f12b042cb4aa603381962a4a3f4b031eabff099e3",
+    "color-mesh.npz": "21b0802b643b25c4510c38bd4ea28071388cafabadcdec1818b5c67b24faedcd",
+    "NO-TEXT-QA.json": "c88c64a3fb5068888d20cb81d7aa340b324a48e742e7aa833939dc89562be270",
+    "DELIVERY-QA.json": "a37a11cf5ea22fd14b27fc25b01be41ff89d33e3d1a140526eb76aee5856843c",
+    "SOFFIT-DELIVERY-QA.json": "a37a11cf5ea22fd14b27fc25b01be41ff89d33e3d1a140526eb76aee5856843c",
+    "SOFFIT-INDEPENDENT-QA.json": "b7519f2dd35c714adb3928038a1bf97518bd49c188842376b7f8eb4cf5626c40"
+  },
+  "views": {
+    "preview.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/05ad9c7486d2026741754e937cf7ff2f8c1fec29/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E5%BF%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B3%B0%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mcut-gymnasium/preview.png",
+      "thumb": "../../catalog/b57bb83d01cf56f343f4a4df-640.webp",
+      "source_sha256": "219edeb3b7eaa5b8562e2016375e38c03424f1116cb9fd83757572b55a17d2b4",
+      "webp_sha256": "018e17ac3b83a0a0a4c30900501b11576d56b838b5627917126bf6b70ce28ce4",
+      "rgba_sha256": "824679583f926971a7feb20ac2c250636202266811825326b7936281839a0639",
+      "existing_bytes": 885773,
+      "webp_bytes": 11410,
+      "webp_mean_RGB_error": 0.4752376302083333
+    },
+    "rear.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/05ad9c7486d2026741754e937cf7ff2f8c1fec29/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E5%BF%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B3%B0%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mcut-gymnasium/rear.png",
+      "thumb": "rear-640.webp",
+      "source_sha256": "1623bc0f3bd68f62f07d4369b7d40320782c0a43760c96878057a5dd2f3b041c",
+      "webp_sha256": "10f041311309959b747ac51345b079087bf80e710339b02b251eaf6bd79e657b",
+      "rgba_sha256": "723451ce6d4faffea9d42ef150984d441cf79ac864c560300cdbcb8eb31a96b8",
+      "existing_bytes": 842631,
+      "webp_bytes": 5284,
+      "webp_mean_RGB_error": 0.3897243923611111
+    },
+    "front.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/05ad9c7486d2026741754e937cf7ff2f8c1fec29/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E5%BF%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B3%B0%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mcut-gymnasium/front.png",
+      "thumb": "front-640.webp",
+      "source_sha256": "ca684f232c5f02d9138248be5e34c6c5217cbefd333a7c7f1b54ef7390059e99",
+      "webp_sha256": "a6cefe4d55518c90897d0db359c9b5b8f4c60c1b42d8d1e422c2e7831566021c",
+      "rgba_sha256": "1ac20fe61fdcf3d26ea15a1f85f222c4deec1f9623ad50631bb0229bcf657a26",
+      "existing_bytes": 1067938,
+      "webp_bytes": 12886,
+      "webp_mean_RGB_error": 0.7187055121527778
+    },
+    "back.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/05ad9c7486d2026741754e937cf7ff2f8c1fec29/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E5%BF%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B3%B0%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mcut-gymnasium/back.png",
+      "thumb": "back-640.webp",
+      "source_sha256": "68ad0be39323269675f403f9eb3b9a1239e59adb20a90ad44d323a15aeb772db",
+      "webp_sha256": "47521f000d656d387bf9f405823002e2fc916f52d2c298b2cb89f41c592fa42c",
+      "rgba_sha256": "cbe5902e7a3f10bfc97dacc0195d8ce7c5fdaa22c37ec8c27ad3dbdbc772c687",
+      "existing_bytes": 1007132,
+      "webp_bytes": 3628,
+      "webp_mean_RGB_error": 0.5209613715277778
+    },
+    "west.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/05ad9c7486d2026741754e937cf7ff2f8c1fec29/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E5%BF%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B3%B0%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mcut-gymnasium/west.png",
+      "thumb": "west-640.webp",
+      "source_sha256": "a2e4ccc0ce61b3b13bd5e557ac4c61466aeab610899b86f7f118e069b833183e",
+      "webp_sha256": "cbae84ea209457a2decf1fd8bc93fc33a6d7116f63c18174a37f87e3d9f51197",
+      "rgba_sha256": "b5fbbcc2e8162f2fb5df9aac47f77d9d30a4bd886065e82702e8eaab37d8f0f2",
+      "existing_bytes": 1012435,
+      "webp_bytes": 7454,
+      "webp_mean_RGB_error": 0.5679644097222222
+    },
+    "east.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/05ad9c7486d2026741754e937cf7ff2f8c1fec29/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E5%BF%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B3%B0%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mcut-gymnasium/east.png",
+      "thumb": "east-640.webp",
+      "source_sha256": "15ece87f671bdcc03b2d23251875dac908a6b3072844fa8b3a8175cedb151139",
+      "webp_sha256": "9450a20fbb03ead13312bedc85bcbdc3bbcdf23a45a98f2f78f7f531278c964a",
+      "rgba_sha256": "59a86e9c8263ba68734d2c4e1fe28d411bdb1bdf4908404c707b5641819312e4",
+      "existing_bytes": 964410,
+      "webp_bytes": 4662,
+      "webp_mean_RGB_error": 0.49244683159722225
+    },
+    "top.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/05ad9c7486d2026741754e937cf7ff2f8c1fec29/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E5%BF%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B3%B0%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mcut-gymnasium/top.png",
+      "thumb": "top-640.webp",
+      "source_sha256": "fb303dd40125cb4c22aa1492e26587fc886ea3c98a3d706642dc8db90f66c03f",
+      "webp_sha256": "7d68ecbfab4411aa127968b690d8b04d40aaf9edc982147d02a983cdc683caf0",
+      "rgba_sha256": "806bcf64deceeb9586ff49e40d6a00958624e79a751f4074abedbeac4531ce13",
+      "existing_bytes": 965464,
+      "webp_bytes": 3268,
+      "webp_mean_RGB_error": 0.4621809895833333
+    },
+    "entry-detail.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/05ad9c7486d2026741754e937cf7ff2f8c1fec29/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E5%BF%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B3%B0%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mcut-gymnasium/entry-detail.png",
+      "thumb": "entry-detail-640.webp",
+      "source_sha256": "7027793218df58b15e3fa17790164b633b927c4eab02d0b32e9abb98463c0749",
+      "webp_sha256": "7a58dd4f019e3c47e55b83d4e9059a2c84c1a72c37b8bf61bacdec879414aa24",
+      "rgba_sha256": "cabc40af49887925f6936fb08f7cd1500e6867d0fc6a40a827d6e7820395f12a",
+      "existing_bytes": 1505858,
+      "webp_bytes": 25678,
+      "webp_mean_RGB_error": 1.127511935763889
+    },
+    "facade-detail.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/05ad9c7486d2026741754e937cf7ff2f8c1fec29/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E5%BF%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B3%B0%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mcut-gymnasium/facade-detail.png",
+      "thumb": "facade-detail-640.webp",
+      "source_sha256": "84867041105b76663b852fc64dfbde27ea903a27d9b57ce914ee313ce66acfe9",
+      "webp_sha256": "fc21d1c9aea059c74144f94332a901aa2b3eae8904db39effcc8454f59126069",
+      "rgba_sha256": "2df30be48f72564d92c9264ea8e544e6f2d158f47ee57c461980a8c8c8b9c55b",
+      "existing_bytes": 1656465,
+      "webp_bytes": 31094,
+      "webp_mean_RGB_error": 1.2770692274305555
+    },
+    "roof-detail.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/05ad9c7486d2026741754e937cf7ff2f8c1fec29/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E5%BF%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B3%B0%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mcut-gymnasium/roof-detail.png",
+      "thumb": "roof-detail-640.webp",
+      "source_sha256": "c8b5d29595b38513da9b687e0b42cbea817e646056d0b14d7eae098450d6bb64",
+      "webp_sha256": "4191876ee02d1d65ec06486c92b6042ce470c772af4255f99c431fd17c5ce46c",
+      "rgba_sha256": "38dad9930263df7288669664eead32d6f604a0b831083cb2b46ba5e1dc6ca5c1",
+      "existing_bytes": 1624345,
+      "webp_bytes": 27682,
+      "webp_mean_RGB_error": 1.2291720920138889
+    }
+  }
+}
