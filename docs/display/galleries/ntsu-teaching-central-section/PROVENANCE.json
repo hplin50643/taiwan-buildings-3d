@@ -1,0 +1,246 @@
+{
+  "source_commit": "7584a95c114c243b22f8d842d443bc29466fc2b1",
+  "source_scope": "大專校院/國立體育大學/桃園校區/buildings/ntsu-teaching-central-section",
+  "comparison": {
+    "published_png_identity": "full PNG bytes use current author SHA and no-text receipt; archived originals unchanged",
+    "fresh_renderer": "exact all non-tEXt PNG bytes (incl. IDAT) and RGBA, runtime textual fields listed per view",
+    "saved_scene": {
+      "rgba_sha256": "1971c378b4cd24aec7b6541cafa3652281a2505c29ec8a566fdbf23117c3cd0b",
+      "native_png_sha256": "2fb2f5e03a64ca5f9bffd4987fa3d858aaea77ef974648ee4b11f3f33c5ee562",
+      "runtime_text_keys": [
+        "Date",
+        "File",
+        "RenderTime",
+        "cycles.ViewLayer.render_time",
+        "cycles.ViewLayer.total_time"
+      ]
+    },
+    "native_format_report_core_and_all_15_checks_exact": true,
+    "metadata_v2_receipt": "Historical v2 metadata explanation is retained verbatim; fresh validator reproduces all other report content and asserts current 3MF object identity.",
+    "frozen_payload_changes_in_this_update": 0
+  },
+  "source_limits": "Current public artifact and authenticated no-text/metadata-only lineage, no original photographs, texture, new source, geometry or rights statement published. Unknown side/rear is neutral.",
+  "evidence": {
+    "VERSION-2-OBJECT-NAME-ERRATUM.json": "f17d83cc924ae5c6df0a8f8551c9947f862f21487af77210c2b7d09e926cc117",
+    "NO-TEXT-QA.json": "eb93dcf63359e344355150a1afc914858e69bab80ee4784b1cff7851bac1df49",
+    "SHA256SUMS": "58a8f28eb272353d8917b1b29f596d324f8797d597688b058f33e6384bcb8893",
+    "FREEZE-MANIFEST.json": "e31e3b72b4cbea1e7ec6d8e937fc899d86eebd860eeb80dd96448f61dacd68b5",
+    "PUBLICATION-SUPPLEMENT-MANIFEST.json": "9bff21dc7c3a5ba5c51414a39b4303dfe6ab313595b1259046132f3ee21aaf54",
+    "COLOR-SOURCE-REGISTER.json": "d6691bb88e51d47abef70b63f12304837c7c8991e59fd1cf2065103808263a4c",
+    "COLOR-FORMAT-GEOMETRY-QA.json": "165b32b67fa5396fe193b1027f3bf2924ac61b16b17ef6773667dc3ea608470b",
+    "FRAMING-QA.json": "f208f6f257a28b1706f5752298ee3230b5fc4af611efd031a2f71f2e27f41960",
+    "scene.blend": "596908ff7b7ddcfb622a7cf0cf428a7164dd9a2e3b50544f3708d04e1b00f7ec",
+    "render_color.py": "10677933520471561fe3d95c70c7973811458beba4d8da99ad9d4097f0474063",
+    "model.stl": "1e0b7b5bc0b55fb9e89d1561b3ed813517ae4663095fb2e7b74c5a9e5784f173",
+    "color-mesh.npz": "65b9694d490bc83dbfeb74b3d0ed0d37bf34efe0d5a6b194cc58c6f622f47bc4",
+    "palette.json": "34e33a5b8f5c339947db855c14e564881872ac5017b1d953db4cfb621f84149f",
+    "appearance.3mf": "7ffafa9f3770c47293cc3c5ed0cd3d20c41eacd60f73b30c467dcceb3473f370"
+  },
+  "encoder": "Pillow 13.0.0 / RGB Lanczos / max 640px / WebP q92, method 6",
+  "before_bytes": 10212726,
+  "after_bytes": 92394,
+  "views": {
+    "preview": {
+      "caption": "總覽",
+      "source": "大專校院/國立體育大學/桃園校區/buildings/ntsu-teaching-central-section/preview.png",
+      "source_oid": "012750e4458a62f592328b2133e73d3c5fe36027",
+      "source_sha256": "f667ee45d8a5b2ea98f7f4c224642e4eb533b45410f4024abb66c2c7f68e3e7e",
+      "source_bytes": 845996,
+      "thumbnail": "docs/display/catalog/41d8c212457508ba1e7cd075-640.webp",
+      "thumbnail_sha256": "52fd33a97dfaf43b987dfde8dd37311d2faf3c20e93496e887278527b41c396e",
+      "thumbnail_bytes": 9712,
+      "fresh": {
+        "rgba_sha256": "1971c378b4cd24aec7b6541cafa3652281a2505c29ec8a566fdbf23117c3cd0b",
+        "native_png_sha256": "573cbeff0f8d761869e6479f782097c80912c0f99647ca42a68463691b2628d4",
+        "runtime_text_keys": [
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.render_time",
+          "cycles.ViewLayer.total_time"
+        ]
+      }
+    },
+    "rear": {
+      "caption": "背側",
+      "source": "大專校院/國立體育大學/桃園校區/buildings/ntsu-teaching-central-section/rear.png",
+      "source_oid": "a605d70d449a742fc783a8405f8c028a41ad877e",
+      "source_sha256": "275f15988fce8eb49137b585845b7b742558a28418e6c4e5c981b1b2e876b129",
+      "source_bytes": 778586,
+      "thumbnail": "docs/display/galleries/ntsu-teaching-central-section/rear-640.webp",
+      "thumbnail_sha256": "f00eedb1167d80958107dbaa5a7918ee360376b9a0b8507a7fc00f341e2315c9",
+      "thumbnail_bytes": 3876,
+      "fresh": {
+        "rgba_sha256": "3692910d1068795edad068a49d2b1e226e0d2ac10ce061bbac23370fd6bfe103",
+        "native_png_sha256": "ce09f058042b47748032ad3b247b85cfa31dc4f9965e20e770e29a7f4b3028e4",
+        "runtime_text_keys": [
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.render_time",
+          "cycles.ViewLayer.total_time"
+        ]
+      }
+    },
+    "front": {
+      "caption": "正面",
+      "source": "大專校院/國立體育大學/桃園校區/buildings/ntsu-teaching-central-section/front.png",
+      "source_oid": "3e70f1973578c3da86b837dab5d046e4d0828d38",
+      "source_sha256": "670f9367063107116f85acd9ff1c1ee0644dc1aee0b110b5455558ebbc433131",
+      "source_bytes": 1040979,
+      "thumbnail": "docs/display/galleries/ntsu-teaching-central-section/front-640.webp",
+      "thumbnail_sha256": "0aba8f831486da0eb8c5ffae54aed8367c2a68bd04ffb76f7f60008ff0a519cc",
+      "thumbnail_bytes": 10768,
+      "fresh": {
+        "rgba_sha256": "16acb9e70416625214e42003208759c082c5a5ad6c92277cc11f591cca553234",
+        "native_png_sha256": "c37e07084905d609831b1e239a65e0417c2d7306c4f8b72715ce2a2ec49e4734",
+        "runtime_text_keys": [
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.render_time",
+          "cycles.ViewLayer.total_time"
+        ]
+      }
+    },
+    "back": {
+      "caption": "背面",
+      "source": "大專校院/國立體育大學/桃園校區/buildings/ntsu-teaching-central-section/back.png",
+      "source_oid": "ea04513dbf793cc6b7f67695dc84be9e08459a71",
+      "source_sha256": "3ff26922597196d58a5958984db7499615f19e74c419c154f244e67138f77ef0",
+      "source_bytes": 932797,
+      "thumbnail": "docs/display/galleries/ntsu-teaching-central-section/back-640.webp",
+      "thumbnail_sha256": "fcd87bd5e4cfa0f17bb7a187d7e9460813ee20981a828cd151243ab77b0bab7a",
+      "thumbnail_bytes": 2842,
+      "fresh": {
+        "rgba_sha256": "e9f75dfc1a5ea1a74cb0a2714596ae4d2381113ff6b5a26ba282fad738b55b42",
+        "native_png_sha256": "7dfbfcb579975d639cc9e736c18da7b0616d7fd46034ec25ada873a325e104da",
+        "runtime_text_keys": [
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.render_time",
+          "cycles.ViewLayer.total_time"
+        ]
+      }
+    },
+    "west": {
+      "caption": "西側",
+      "source": "大專校院/國立體育大學/桃園校區/buildings/ntsu-teaching-central-section/west.png",
+      "source_oid": "3c1cefea4e535d4e82cd9e7b340383990b3c12ab",
+      "source_sha256": "33ea208e503b7aaa04b9a109b50e2518aec90dbf884b30b6b0cd174cad52c63f",
+      "source_bytes": 716717,
+      "thumbnail": "docs/display/galleries/ntsu-teaching-central-section/west-640.webp",
+      "thumbnail_sha256": "c07c4a8be6bda1bc63a77f0b98911b08885d055b0b6fec8086a9e9c5d434b012",
+      "thumbnail_bytes": 2318,
+      "fresh": {
+        "rgba_sha256": "de5ce1049a38231ba530bd03b520edb1285ff0f8a29df2d0ce247d2200ad7cf1",
+        "native_png_sha256": "bd933b4376d2e96c0a09634b5547128ed8c3ad6de421460c141136e94a084506",
+        "runtime_text_keys": [
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.render_time",
+          "cycles.ViewLayer.total_time"
+        ]
+      }
+    },
+    "east": {
+      "caption": "東側",
+      "source": "大專校院/國立體育大學/桃園校區/buildings/ntsu-teaching-central-section/east.png",
+      "source_oid": "a8f2b641a907c36e0d0d63c0d88256afc496f86b",
+      "source_sha256": "a4fc17bdec76c90df6677d704714536fd106d500b157eea825c24fa4010ddc0b",
+      "source_bytes": 708503,
+      "thumbnail": "docs/display/galleries/ntsu-teaching-central-section/east-640.webp",
+      "thumbnail_sha256": "803637746b99a0c3fa3dbfc0ee1db7b0df8de5fd130261949f2e1a13d4ede6bb",
+      "thumbnail_bytes": 2260,
+      "fresh": {
+        "rgba_sha256": "0c968f5e0ef1f1fed5f6887d7c10e632a31c8f58b938e13c652dcc78e9c95674",
+        "native_png_sha256": "da0b7c26318353d0d308b07909874ddb1d47200bb2eb78a679517062d0f12f80",
+        "runtime_text_keys": [
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.render_time",
+          "cycles.ViewLayer.synchronization_time",
+          "cycles.ViewLayer.total_time"
+        ]
+      }
+    },
+    "top": {
+      "caption": "頂面",
+      "source": "大專校院/國立體育大學/桃園校區/buildings/ntsu-teaching-central-section/top.png",
+      "source_oid": "38a030aeb8d7978804445a47c9a57f7aab1b50c4",
+      "source_sha256": "4f5b8a2d01c1d60ac24d0b1f8d7e830ecafb809e6fcae23275614aa28499c15c",
+      "source_bytes": 925132,
+      "thumbnail": "docs/display/galleries/ntsu-teaching-central-section/top-640.webp",
+      "thumbnail_sha256": "cc22c8cc2973551447169c71595a4e8c7ffdcefb85d31f6e82704b766798c435",
+      "thumbnail_bytes": 3256,
+      "fresh": {
+        "rgba_sha256": "a05c174679fa8c2eea2f4004e8f1cc216f0c7732964a0c5cb99d6e35a5d1b528",
+        "native_png_sha256": "ddf70ec7b275c1a7b31e2d4ca6c629f1928d544a0d1e4d96f0386dd376af72d6",
+        "runtime_text_keys": [
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.render_time",
+          "cycles.ViewLayer.total_time"
+        ]
+      }
+    },
+    "entry-detail": {
+      "caption": "入口與豎構件",
+      "source": "大專校院/國立體育大學/桃園校區/buildings/ntsu-teaching-central-section/entry-detail.png",
+      "source_oid": "4a60c83dfb54d5db0f8d39ec9a15029bc82a83e1",
+      "source_sha256": "b4b4f0dbe467f7780521093ab71ca59b41c80cf3dfe1ff10794259544089830b",
+      "source_bytes": 1594644,
+      "thumbnail": "docs/display/galleries/ntsu-teaching-central-section/entry-detail-640.webp",
+      "thumbnail_sha256": "aa3c530b2ea01517e0760fa99ee283e1bfe8cc7cab469dd6686364b14323d6d2",
+      "thumbnail_bytes": 23576,
+      "fresh": {
+        "rgba_sha256": "15d14738155ffa427cdebe9505fae686ce61bd1eb2992a50399de2da1af2bd0d",
+        "native_png_sha256": "3ed5de845b9ab839d0ca5321613feba9276edccbfa9beaaf14b9b7c93a328db4",
+        "runtime_text_keys": [
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.render_time",
+          "cycles.ViewLayer.total_time"
+        ]
+      }
+    },
+    "facade-detail": {
+      "caption": "中央豎構件",
+      "source": "大專校院/國立體育大學/桃園校區/buildings/ntsu-teaching-central-section/facade-detail.png",
+      "source_oid": "b5b3461951a59d5884ea4dbaebaf14ad1160474b",
+      "source_sha256": "12c1e566062c0d76fda73cab5daea8c681e4b87cd219aa5683ddf5fa00b9cedd",
+      "source_bytes": 1396620,
+      "thumbnail": "docs/display/galleries/ntsu-teaching-central-section/facade-detail-640.webp",
+      "thumbnail_sha256": "1055ac6067a9d6d559800b3fc7f4a33bada7b8412e76fd17cb2df936be213f07",
+      "thumbnail_bytes": 19684,
+      "fresh": {
+        "rgba_sha256": "3bbf74ea04e5c6df5081a47456c1a04ff5d22ae5a2e7e24cd3973ce5803cc5b5",
+        "native_png_sha256": "d26dbf7095e09f9d9ea7366ecbf678e9d29b765df2dbce5829600cd380267c45",
+        "runtime_text_keys": [
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.render_time",
+          "cycles.ViewLayer.synchronization_time",
+          "cycles.ViewLayer.total_time"
+        ]
+      }
+    },
+    "roof-detail": {
+      "caption": "上部豎構件",
+      "source": "大專校院/國立體育大學/桃園校區/buildings/ntsu-teaching-central-section/roof-detail.png",
+      "source_oid": "dca48fe908e0887003719c376f94c73ab69c603b",
+      "source_sha256": "649df324ecca616da93a167ddbe49fb4df43fe7e20eae3e8ea6109f624bc8b14",
+      "source_bytes": 1272752,
+      "thumbnail": "docs/display/galleries/ntsu-teaching-central-section/roof-detail-640.webp",
+      "thumbnail_sha256": "ba2de977a7488fc0df2ef41c448268aab00cf09c2dc6bea0770a29a935c4390d",
+      "thumbnail_bytes": 14102,
+      "fresh": {
+        "rgba_sha256": "d8757fbaa60c92334a0e87d0199acc51f2b09183fae68dbdc74672545df4bcb0",
+        "native_png_sha256": "c157b5191e4e58ad75ab8d2aee249fb8a142d74b58a7d4abc6bd4f2099198725",
+        "runtime_text_keys": [
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.render_time",
+          "cycles.ViewLayer.total_time"
+        ]
+      }
+    }
+  }
+}
