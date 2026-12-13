@@ -1,0 +1,143 @@
+{
+  "immutable_source_main": "05ad9c7486d2026741754e937cf7ff2f8c1fec29",
+  "model_doc": "大專校院/弘光科技大學/校本部/buildings/hku-d-food-science/README.md",
+  "source_hash_ledger": "大專校院/弘光科技大學/校本部/buildings/hku-d-food-science/CONTINUOUS-ROOFCAPENDS-SHA256SUMS",
+  "source_hash_ledger_sha256": "4d9ce190ff0c062bf85468d54239304957fa917c407f9f74f0165d04ec8e63ea",
+  "stl_sha256": "fbc389a257bb4a6d7b3cefe58e965f32886172ad52410655af4a472d8245ac81",
+  "scope": "Published D historical model with unchanged partial material assignment, side/rear neutral where unverified. No research photographs, no new material inferences.",
+  "native_renderer": "Blender 4.3.2 Cycles CPU 48, unchanged authored renderer from latest fixed NPZ/palette",
+  "native_renderer_sha256": "a496eb42e0b3a04337a8ab21c96019b2c3f55d14f38614356c7f7b1df4e6dccc",
+  "native_render_manifest_sha256": "7cf11741120b68cd58baac2044515cb432e02384467ac58aefb4fefdac0df424",
+  "fresh_framing_qa_sha256": "f1b2d0e8bed79b4ebd94aee84e041a3bc052b0e375e55f6bdb5de943b8b44b25",
+  "saved_scene_reopen_author_qa_sha256": "a3d6eb6d34a427226b4d0cfd8dc7f6bc96f3a9ac48f026c42078a649c4d2e9d1",
+  "isolated_archive_rebuild_exact": {
+    "appearance.3mf": "cc470d1adfed74a630edf6630599ba402e4a7c3896d6d9601f13a42411ae8df1",
+    "model.stl": "fbc389a257bb4a6d7b3cefe58e965f32886172ad52410655af4a472d8245ac81",
+    "palette.json": "0e7dbd6eec6d7f3cc520d6d38c274b720cefdef0c94b38c9ba495a544f9119f7",
+    "color-mesh.npz": "6672c116acd6818b4c7742ae9fde9e28e76fed38ebd96a9279c01d54f063156e"
+  },
+  "source_bytes": 9645027,
+  "webp_bytes": 97662,
+  "images": [
+    {
+      "view": "preview",
+      "original": "大專校院/弘光科技大學/校本部/buildings/hku-d-food-science/preview.png",
+      "original_bytes": 964375,
+      "original_png_sha256": "c5596a652e15a6940c3ab9a97a2fbfabfd4120000587a1a9f709978629606079",
+      "fresh_author_renderer_png_sha256": "c5596a652e15a6940c3ab9a97a2fbfabfd4120000587a1a9f709978629606079",
+      "metadata_stripped_png_sha256": "c5596a652e15a6940c3ab9a97a2fbfabfd4120000587a1a9f709978629606079",
+      "decoded_rgba_byte_exact": true,
+      "webp": "docs/display/catalog/8ba0e09a4f6e1623714eb84f-640.webp",
+      "webp_bytes": 15854,
+      "webp_sha256": "db0dcd9912f8c46d99c3451a11e0206e64024bf1f11184694820b665033e44ff"
+    },
+    {
+      "view": "rear",
+      "original": "大專校院/弘光科技大學/校本部/buildings/hku-d-food-science/rear.png",
+      "original_bytes": 844919,
+      "original_png_sha256": "a8666928dc0846609120a6c4ca423ed975b2b7c1224025d7cb9b467d45804e82",
+      "fresh_author_renderer_png_sha256": "a8666928dc0846609120a6c4ca423ed975b2b7c1224025d7cb9b467d45804e82",
+      "metadata_stripped_png_sha256": "a8666928dc0846609120a6c4ca423ed975b2b7c1224025d7cb9b467d45804e82",
+      "decoded_rgba_byte_exact": true,
+      "webp": "docs/display/hku/hku-d-food-science/rear-640.webp",
+      "webp_bytes": 5452,
+      "webp_sha256": "c34c3c0b5d0b070d58bb7152bdb14bd715496d68c10cdb66e7d2c225efcfc215"
+    },
+    {
+      "view": "front",
+      "original": "大專校院/弘光科技大學/校本部/buildings/hku-d-food-science/front.png",
+      "original_bytes": 980615,
+      "original_png_sha256": "b143a564e96b598351d1edeced6b627b01fe17a9d483d79c87ca0bd93fd8ff14",
+      "fresh_author_renderer_png_sha256": "b143a564e96b598351d1edeced6b627b01fe17a9d483d79c87ca0bd93fd8ff14",
+      "metadata_stripped_png_sha256": "b143a564e96b598351d1edeced6b627b01fe17a9d483d79c87ca0bd93fd8ff14",
+      "decoded_rgba_byte_exact": true,
+      "webp": "docs/display/hku/hku-d-food-science/front-640.webp",
+      "webp_bytes": 12620,
+      "webp_sha256": "721847ac4e2ab302fc6b3b19713c384f209ca2dc79c21d97724828a3e030028a"
+    },
+    {
+      "view": "back",
+      "original": "大專校院/弘光科技大學/校本部/buildings/hku-d-food-science/back.png",
+      "original_bytes": 892565,
+      "original_png_sha256": "78b8d6de0e59f473c99347be85cc613d8c647792b6dd9c8e15b9f5d0e4eb6d53",
+      "fresh_author_renderer_png_sha256": "78b8d6de0e59f473c99347be85cc613d8c647792b6dd9c8e15b9f5d0e4eb6d53",
+      "metadata_stripped_png_sha256": "78b8d6de0e59f473c99347be85cc613d8c647792b6dd9c8e15b9f5d0e4eb6d53",
+      "decoded_rgba_byte_exact": true,
+      "webp": "docs/display/hku/hku-d-food-science/back-640.webp",
+      "webp_bytes": 2750,
+      "webp_sha256": "3e1a8e271c38b11aa6da8f321cf09cdcccfb734ca552f83f40cf11950101ce63"
+    },
+    {
+      "view": "west",
+      "original": "大專校院/弘光科技大學/校本部/buildings/hku-d-food-science/west.png",
+      "original_bytes": 727705,
+      "original_png_sha256": "7b3d52e94e1d1cd9f524ae3b3dc5ffcce68ea1dab158157caa6e8c21379757db",
+      "fresh_author_renderer_png_sha256": "7b3d52e94e1d1cd9f524ae3b3dc5ffcce68ea1dab158157caa6e8c21379757db",
+      "metadata_stripped_png_sha256": "7b3d52e94e1d1cd9f524ae3b3dc5ffcce68ea1dab158157caa6e8c21379757db",
+      "decoded_rgba_byte_exact": true,
+      "webp": "docs/display/hku/hku-d-food-science/west-640.webp",
+      "webp_bytes": 2530,
+      "webp_sha256": "f226365e865063d8fb2ac3d47a09363a4a80a6e27d5ab9f7bc7e23c6b9888c49"
+    },
+    {
+      "view": "east",
+      "original": "大專校院/弘光科技大學/校本部/buildings/hku-d-food-science/east.png",
+      "original_bytes": 732474,
+      "original_png_sha256": "b5bae7396681114e061af35a871a3eaf1cfcb7802480af757f6227514009877c",
+      "fresh_author_renderer_png_sha256": "b5bae7396681114e061af35a871a3eaf1cfcb7802480af757f6227514009877c",
+      "metadata_stripped_png_sha256": "b5bae7396681114e061af35a871a3eaf1cfcb7802480af757f6227514009877c",
+      "decoded_rgba_byte_exact": true,
+      "webp": "docs/display/hku/hku-d-food-science/east-640.webp",
+      "webp_bytes": 2978,
+      "webp_sha256": "4d5ef82030db9b37065d02095dd88b1ba428dbf1e31bc5f7c4a89195321276a5"
+    },
+    {
+      "view": "top",
+      "original": "大專校院/弘光科技大學/校本部/buildings/hku-d-food-science/top.png",
+      "original_bytes": 1038825,
+      "original_png_sha256": "c433fc734dd434933c21f93b427f8fa37bd2535df8afa5c148226008e7ce9485",
+      "fresh_author_renderer_png_sha256": "c433fc734dd434933c21f93b427f8fa37bd2535df8afa5c148226008e7ce9485",
+      "metadata_stripped_png_sha256": "c433fc734dd434933c21f93b427f8fa37bd2535df8afa5c148226008e7ce9485",
+      "decoded_rgba_byte_exact": true,
+      "webp": "docs/display/hku/hku-d-food-science/top-640.webp",
+      "webp_bytes": 3872,
+      "webp_sha256": "bf3edcbce3e9191dbdd3bca4fe5fd48346439b682fc92cc5b2d07687bce7f523"
+    },
+    {
+      "view": "entry-detail",
+      "original": "大專校院/弘光科技大學/校本部/buildings/hku-d-food-science/entry-detail.png",
+      "original_bytes": 1236833,
+      "original_png_sha256": "5a032f9724932e2b4450d14806831abad1e09b80e7ab08a2876be7ebeee8b606",
+      "fresh_author_renderer_png_sha256": "5a032f9724932e2b4450d14806831abad1e09b80e7ab08a2876be7ebeee8b606",
+      "metadata_stripped_png_sha256": "5a032f9724932e2b4450d14806831abad1e09b80e7ab08a2876be7ebeee8b606",
+      "decoded_rgba_byte_exact": true,
+      "webp": "docs/display/hku/hku-d-food-science/entry-detail-640.webp",
+      "webp_bytes": 19194,
+      "webp_sha256": "d142c1ac57d02a1b470890fecfbd93b5561282e8d8fa7e6f6b145d658ec8a9e1"
+    },
+    {
+      "view": "facade-detail",
+      "original": "大專校院/弘光科技大學/校本部/buildings/hku-d-food-science/facade-detail.png",
+      "original_bytes": 1070643,
+      "original_png_sha256": "f4e428b6ad9fc48381c082f03f320f78cf91ef484952739ee9cb03cf96cfa5dd",
+      "fresh_author_renderer_png_sha256": "f4e428b6ad9fc48381c082f03f320f78cf91ef484952739ee9cb03cf96cfa5dd",
+      "metadata_stripped_png_sha256": "f4e428b6ad9fc48381c082f03f320f78cf91ef484952739ee9cb03cf96cfa5dd",
+      "decoded_rgba_byte_exact": true,
+      "webp": "docs/display/hku/hku-d-food-science/facade-detail-640.webp",
+      "webp_bytes": 14990,
+      "webp_sha256": "7fdbc07b70561681546acb352a5ee4942bdedc449332b70d3fc7a115f74b90b6"
+    },
+    {
+      "view": "roof-detail",
+      "original": "大專校院/弘光科技大學/校本部/buildings/hku-d-food-science/roof-detail.png",
+      "original_bytes": 1156073,
+      "original_png_sha256": "8cf11370c7c778e7e24e5a7c29eb2edad2ab3ed3f1b07a136cd6796d1992a479",
+      "fresh_author_renderer_png_sha256": "8cf11370c7c778e7e24e5a7c29eb2edad2ab3ed3f1b07a136cd6796d1992a479",
+      "metadata_stripped_png_sha256": "8cf11370c7c778e7e24e5a7c29eb2edad2ab3ed3f1b07a136cd6796d1992a479",
+      "decoded_rgba_byte_exact": true,
+      "webp": "docs/display/hku/hku-d-food-science/roof-detail-640.webp",
+      "webp_bytes": 17422,
+      "webp_sha256": "d68d1ed14b901e7ebd7fbd6625e97a712a4291568394d9bec3801a64b3d46da3"
+    }
+  ]
+}
