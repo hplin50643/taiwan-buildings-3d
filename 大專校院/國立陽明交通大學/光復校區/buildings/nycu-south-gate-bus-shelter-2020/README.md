@@ -4,9 +4,9 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![最終交付網格前斜視](display/front-640.webp)](previews/front.png) |  |  |
+| [![最終交付網格前斜視](display/front-640.webp)](previews/front.webp) |  |  |
 
-頁面使用現行模型的 WebP 縮圖；點圖可查看同一視角的原尺寸 PNG。[縮圖來源與校驗](display/preview-proof.json)。縮圖由原創模型渲染縮放與轉檔，依 CC BY-SA 4.0 與[原授權](LICENSE)提供。
+頁面使用現行模型的 WebP 縮圖；點圖可查看同一視角的原尺寸無損 WebP。[縮圖來源與校驗](display/preview-proof.json) · [原尺寸圖校驗及歷史原圖](display/lossless-proof.json)。縮圖由原創模型渲染縮放與轉檔，依 CC BY-SA 4.0 與[原授權](LICENSE)提供。
 
 這是竹工凡木設計研究室 CHU STUDIO／邵唯晏團隊的**完整地景式候車亭外觀近似**：可登上的兩片不對稱植草坡、共用前端高屋簷、中央長槽、樹孔與吊網孔，以及下層錯落平台和候車空間。不是站牌小變體，也不是2007北門竹湖旁「竹棧」或2024「蜷蜷亭」。
 
@@ -16,7 +16,7 @@
 - `model.stl`：246×196×60mm，毫米、單一閉合連通網格，無色。
 - `model.3mf`：同一組三角座標和面順序；9組可編輯逐面材質，不是已設定耗材或已切片的列印檔。
 - `scene.blend`：同一可編輯真實網格、9組材質、相機與燈光；無外部貼圖、照片或內嵌執行腳本。
-- `previews/`：前斜、後斜、正立面、頂視、左斜，共5張1200×1200，由最終網格渲染，不是AI概念圖。
+- `previews/`：[前斜](previews/front.webp)、[後斜](previews/rear.webp)、[正立面](previews/elevation.webp)、[頂視](previews/top.webp)、[左斜](previews/left_oblique.webp)，共5張1200×1200無損WebP，由最終網格渲染，不是AI概念圖。
 - `build_model.py`、`render_model.py`、`rebuild.py`：參數生成、渲染、隔離重建。
 - [來源與推估界線](SOURCES.md)、[實際QA與保留警告](QA.md)、`sources.json`、`qa/`、`SHA256SUMS`。
 
@@ -39,16 +39,10 @@
 已驗證Python3.12.14、`requirements.txt`及Blender4.3.2。常規重建不需要網路、字型或原始照片。
 ```sh
 python -m pip install -r requirements.txt
-python build_model.py
-blender -b -t 8 --python-exit-code 1 --python render_model.py
-python qa_model.py
-python check_features.py
-python verify_exchange.py
-blender -b -t 8 --python-exit-code 1 --python verify_scene.py
-blender -b -t 8 --python-exit-code 1 --python verify_render.py
-python rebuild.py --output ../rebuilt-nycu-shelter
 python verify_package.py
+python rebuild.py --output ../rebuilt-nycu-shelter
+blender -b -t 8 --python-exit-code 1 --python verify_render.py
 ```
-`rebuild.py`必須使用不存在的新目錄，核對STL、3MF、mesh、palette及5張PNG bytes一致。Blend容器本身不要求逐次bytes相同；已另外驗證其幾何、材質、單色編輯後儲存重開及確定性重渲染。改幾何或材質後需重作QA與來源hash終審，不能沿用本版證據。
+`rebuild.py`必須使用不存在的新目錄；該目錄重建 STL、3MF、mesh、palette 與五張暫存 PNG，並對照現行 WebP 的完整 RGBA 像素。主分支不再存放五張原 PNG；[原先的 PNG 與驗證清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/ecf14e7616019306d5ed3bf5ffb47d50a89cb9c3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/nycu-south-gate-bus-shelter-2020/SHA256SUMS) 固定保留在舊提交。原生建模、渲染及 QA 工具仍可在隔離副本使用；不要在交付目錄重建或覆寫已簽 QA。Blend 容器不要求逐次 bytes 相同；已另外驗證其幾何、材質、單色編輯後儲存重開及確定性重渲染。改幾何或材質後需重作QA與來源hash終審，不能沿用本版證據。
 
 本包於臺灣建築物3D模型庫的分類：`國立陽明交通大學/光復校區/buildings/nycu-south-gate-bus-shelter-2020`。未包含第三方原照片、設計圖或PDF。
