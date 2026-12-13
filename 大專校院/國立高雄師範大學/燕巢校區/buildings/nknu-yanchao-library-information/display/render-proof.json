@@ -1,0 +1,246 @@
+{
+  "base": "20ffd380182f97b27c2bab655c5842bf1ddc08d0",
+  "renderer": "Original saved Blender 4.3.2 scene plus replay of public renderers from original inputs (execution-only cap of two threads) reproduced all ten approved decoded RGBA images independently. Render scripts in original package unchanged. No new geometry, material, or photography.",
+  "native": {
+    "scene_sha256": "5507d75b4b1fa4c55aedf2cc1c2f553dc157996c9fc1aa131874cfa4f79bdaed",
+    "mesh_sha256": "710950f8d124997a86f2d8c3d4a7281bf644263ea0e254b3d0b4fec37ea2f021",
+    "stl_sha256": "502b73ce82266b4263dbace114f55d6b68a56684c22425655528a134b3373b19",
+    "triangles": 55742,
+    "vertices": 27357,
+    "hidden_components": 467,
+    "material_counts": [
+      15407,
+      9258,
+      21845,
+      3852,
+      4464,
+      238,
+      678
+    ],
+    "blender": "4.3.2",
+    "stl_exact": true,
+    "scene_npz_exact": true,
+    "external_images": 0,
+    "views": {
+      "front": "09de392f4ae380679209b816d68e605df7fde72cebad23baced55804535887bb",
+      "oblique": "ef049a64ffec5f0314b7dc4a7b7e584dc005184c3e886b945610645a0785ee1a",
+      "east": "55d279ceba45fccff8096d45bd23091745eb11229eedc05ca211dca7b6137b57",
+      "west": "540080b98b22401bcd9771a151250e7819d07efe7e619f7ae2941ce450a842ff",
+      "south": "9936ab4260dcf0e1633f1c0c0458bb9493b268f02d4c66de06aa541c738b74d1",
+      "top": "5f7b4a0bd16bf7ae3c6022ea3dcede04066de30edcca1bfbd2e28fb81b8517fa",
+      "front-detail": "1cde89e751acc283d63cbc4230cce1c39a331bc4e62599a2e448b6c383b30312",
+      "rear-detail": "9605b0e8012f138501da4368dad07703745675f5938928add13c15f981a9bc87",
+      "roof-oblique": "dd64b7e091768515071c283e593ab2f64c7586619cb18858cc33b8f45ceaf2f7"
+    }
+  },
+  "homepage_saved_render_signature": {
+    "all_meshes_including_hidden_and_material_indices": "a30e601868036a5828e2934eb8514b370d031237eaf00db34f93cd595416a058",
+    "materials_and_shader_nodes": "3c44f91ed72baa0000d7bf4ca9e921fc6cd2fc0b9f3ffb6733b2157854d39f95",
+    "lighting_world_color_management": "ddc728ccf18dec1f7c1e50b51243b0f121d0ce63c57a1219ad530de6ef1d10e1"
+  },
+  "homepage_rebuilt_render_signature": {
+    "all_meshes_including_hidden_and_material_indices": "a30e601868036a5828e2934eb8514b370d031237eaf00db34f93cd595416a058",
+    "materials_and_shader_nodes": "3c44f91ed72baa0000d7bf4ca9e921fc6cd2fc0b9f3ffb6733b2157854d39f95",
+    "lighting_world_color_management": "ddc728ccf18dec1f7c1e50b51243b0f121d0ce63c57a1219ad530de6ef1d10e1"
+  },
+  "encoder": {
+    "pillow": "13.0.0",
+    "libwebp": "1.6.0",
+    "quality": 92,
+    "method": 6,
+    "max_width": 640
+  },
+  "locks": {
+    "SHA256SUMS": "f195c56d82b682ef17461075a3670c68ad049f42c02f54377acb176545c7148f",
+    "README.md": "acbb1235383c587161ac533daa6a8836144fd5c56e08f6c9e022c87a7313b36c",
+    "sources.json": "719ae9f329eb5a0aa3497ce2ce83f3da194e33aa3b0cd78c263b191f6a05626d",
+    "evidence-map.json": "8739fbc9d4b8d9a6834e0f82ae308ab045a4e8b68f5d03bee642593346a2f685",
+    "qa/homepage-cover-verification.json": "9e43f9ca93f7310c20f067607379df7ce597da1b61d55fd2c2a8c4d688fa2f59",
+    "nknu-yanchao-library-information.blend": "5507d75b4b1fa4c55aedf2cc1c2f553dc157996c9fc1aa131874cfa4f79bdaed",
+    "nknu-yanchao-library-information.stl": "502b73ce82266b4263dbace114f55d6b68a56684c22425655528a134b3373b19",
+    "nknu-yanchao-library-information.3mf": "763a4e1b659c42592cdfd6d4fe726ba037b3eec6673d057078b0c0df61bdb4f9",
+    "mesh-data.npz": "710950f8d124997a86f2d8c3d4a7281bf644263ea0e254b3d0b4fec37ea2f021"
+  },
+  "views": {
+    "previews/homepage-three-quarter.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E7%87%95%E5%B7%A2%E6%A0%A1%E5%8D%80/buildings/nknu-yanchao-library-information/previews/homepage-three-quarter.png",
+      "thumb": "../../../../../../docs/display/catalog/b3613766030339193dda66b3-640.webp",
+      "source_sha256": "64b3e3263973d4d5469b7450d402b131779f4d6b9acfbbf690062b98f6744d98",
+      "webp_sha256": "421d904af0d332b3cba51df00d6cd4e9ef2da0889ff6782fcf03586bbd41f593",
+      "rgba_sha256": "c2474b0b8699529c32c1bd27280a4fe9470beb621982ed5e29467948afe6c92a",
+      "existing_bytes": 1608724,
+      "webp_bytes": 17062,
+      "source_size": [
+        1200,
+        1200
+      ],
+      "webp_size": [
+        640,
+        640
+      ],
+      "webp_mean_RGB_error": 0.92102294921875
+    },
+    "previews/front.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E7%87%95%E5%B7%A2%E6%A0%A1%E5%8D%80/buildings/nknu-yanchao-library-information/previews/front.png",
+      "thumb": "front-640.webp",
+      "source_sha256": "8b857072b98a9287c6ea386cf276ba8cde673d8d3da31c3185c273a4fd1825e8",
+      "webp_sha256": "5fb723a03964a179005874d8f253ab86b6ccce0ee7aba34213dbdda33fd5ace5",
+      "rgba_sha256": "7371067261cc88a6cdd43481d5a6d991cfef5d8d005bdb99f89ff06ac69aa815",
+      "existing_bytes": 1326214,
+      "webp_bytes": 20658,
+      "source_size": [
+        1100,
+        1000
+      ],
+      "webp_size": [
+        640,
+        582
+      ],
+      "webp_mean_RGB_error": 1.0326558920389461
+    },
+    "previews/oblique.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E7%87%95%E5%B7%A2%E6%A0%A1%E5%8D%80/buildings/nknu-yanchao-library-information/previews/oblique.png",
+      "thumb": "oblique-640.webp",
+      "source_sha256": "094358c36106c26e45c2577095a641f7f5b313d21eec90702bba8eba349a619c",
+      "webp_sha256": "a650a266a7b6b53d95e4c957c2fd981d50b461d1b02fe60a3648a63c478e8eb0",
+      "rgba_sha256": "6bbe3c0e3f7582bb7bb6e5fe6bdacdde1d57ee094fe62a8ae816dd7458abacbb",
+      "existing_bytes": 1395383,
+      "webp_bytes": 25194,
+      "source_size": [
+        1100,
+        1000
+      ],
+      "webp_size": [
+        640,
+        582
+      ],
+      "webp_mean_RGB_error": 1.0665261669530355
+    },
+    "previews/east.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E7%87%95%E5%B7%A2%E6%A0%A1%E5%8D%80/buildings/nknu-yanchao-library-information/previews/east.png",
+      "thumb": "east-640.webp",
+      "source_sha256": "b4d1a69b6ccf2b88a75557a1ebbe1b23340f335b2033d4731198123704649b66",
+      "webp_sha256": "49b57450ed8031a5d93326d121b1a3bb1d226fdc8cd0df8e07e74e8f35136e89",
+      "rgba_sha256": "c5c6ccfaf52717a6ad43f9f0f50465d88d01dfea9dd28878bead25068e3d28fd",
+      "existing_bytes": 1277402,
+      "webp_bytes": 18704,
+      "source_size": [
+        1100,
+        1000
+      ],
+      "webp_size": [
+        640,
+        582
+      ],
+      "webp_mean_RGB_error": 0.9875295317869416
+    },
+    "previews/west.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E7%87%95%E5%B7%A2%E6%A0%A1%E5%8D%80/buildings/nknu-yanchao-library-information/previews/west.png",
+      "thumb": "west-640.webp",
+      "source_sha256": "82276ad39a63e5fb75782bbee9389e0cba4a764037274d1da17e854c80e93d8f",
+      "webp_sha256": "b030c7919393e16b039d832388805e32861dfa4e0512c4b9b426364c1c80b564",
+      "rgba_sha256": "3a3ad9b3a25925f27d1a9c6884542d8eff8815ef337626c87f5f919939fdb4ee",
+      "existing_bytes": 1285411,
+      "webp_bytes": 18550,
+      "source_size": [
+        1100,
+        1000
+      ],
+      "webp_size": [
+        640,
+        582
+      ],
+      "webp_mean_RGB_error": 0.9978853450744559
+    },
+    "previews/south.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E7%87%95%E5%B7%A2%E6%A0%A1%E5%8D%80/buildings/nknu-yanchao-library-information/previews/south.png",
+      "thumb": "south-640.webp",
+      "source_sha256": "a74bb24bf39f5179609b3ccad5a9de8b2d3234a3161fc2ef637c27db065dd96a",
+      "webp_sha256": "e79c33587a2a248f8d66761d8630e875f3ece743953f64803fce1e1254aad760",
+      "rgba_sha256": "97afc88640899ff4f209af467a3a4e0cee187c7d1584b80128bbcbe1c2d8ac70",
+      "existing_bytes": 1280524,
+      "webp_bytes": 21580,
+      "source_size": [
+        1100,
+        1000
+      ],
+      "webp_size": [
+        640,
+        582
+      ],
+      "webp_mean_RGB_error": 1.01221363115693
+    },
+    "previews/top.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E7%87%95%E5%B7%A2%E6%A0%A1%E5%8D%80/buildings/nknu-yanchao-library-information/previews/top.png",
+      "thumb": "top-640.webp",
+      "source_sha256": "1644642942f3815884a18e4ea153bd7fff2584211f03e7019548a2a1492b8688",
+      "webp_sha256": "966e69269582607eb4684627af01711ea575b6d90ae93a884f78e625389d7b68",
+      "rgba_sha256": "415ce1345a4b8aa4b835bf6287bccda74c652eaf9b80c6989b04167fe1003a16",
+      "existing_bytes": 1544852,
+      "webp_bytes": 15790,
+      "source_size": [
+        1100,
+        1000
+      ],
+      "webp_size": [
+        640,
+        582
+      ],
+      "webp_mean_RGB_error": 1.0146907216494845
+    },
+    "previews/front-detail.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E7%87%95%E5%B7%A2%E6%A0%A1%E5%8D%80/buildings/nknu-yanchao-library-information/previews/front-detail.png",
+      "thumb": "front-detail-640.webp",
+      "source_sha256": "411d7b0fad6d7f8fbb3c9590c248559183e73c5fe2a3d3193ca5e6a42060d21e",
+      "webp_sha256": "f979eaef93f95a109a7aa20102a83562e8862ab875242ecc9f148bdbdb296b4d",
+      "rgba_sha256": "cdbe8160086068c59e22dd185a3f3171bb8b89e389d25665d6e98b0426fd0b09",
+      "existing_bytes": 1631918,
+      "webp_bytes": 33308,
+      "source_size": [
+        1100,
+        1000
+      ],
+      "webp_size": [
+        640,
+        582
+      ],
+      "webp_mean_RGB_error": 1.214106350229095
+    },
+    "previews/rear-detail.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E7%87%95%E5%B7%A2%E6%A0%A1%E5%8D%80/buildings/nknu-yanchao-library-information/previews/rear-detail.png",
+      "thumb": "rear-detail-640.webp",
+      "source_sha256": "a84e88b515d2dcc073b4f0c0f4630b39fcc54c1f231cfdd41cb8b0bda3ce9cbe",
+      "webp_sha256": "98136cc2d1234ce6b36d283538503452710b6d654b91a5fd46d237dd92dc100f",
+      "rgba_sha256": "12e7a7fdfc622b4b5bcb0ea0adf20b2fc122dec24eb341189aca4658083147b1",
+      "existing_bytes": 1588494,
+      "webp_bytes": 38484,
+      "source_size": [
+        1100,
+        1000
+      ],
+      "webp_size": [
+        640,
+        582
+      ],
+      "webp_mean_RGB_error": 1.2086850300687286
+    },
+    "previews/roof-oblique.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E7%87%95%E5%B7%A2%E6%A0%A1%E5%8D%80/buildings/nknu-yanchao-library-information/previews/roof-oblique.png",
+      "thumb": "roof-oblique-640.webp",
+      "source_sha256": "5dd0e2f948fca1b47f1eb4094bffe68be3aed34d33a393162cee8034a8956ed3",
+      "webp_sha256": "3e6be9a374d87eb57b6efe7a2402bb5e1f7a5e4e0f1ea3e1b2db6367c6ef64a9",
+      "rgba_sha256": "1df464e7c57db3093cef2aad4ab3c943bfa060106585aa5723b1767e83c45680",
+      "existing_bytes": 1440629,
+      "webp_bytes": 25938,
+      "source_size": [
+        1100,
+        1000
+      ],
+      "webp_size": [
+        640,
+        582
+      ],
+      "webp_mean_RGB_error": 1.0650800042955326
+    }
+  }
+}
