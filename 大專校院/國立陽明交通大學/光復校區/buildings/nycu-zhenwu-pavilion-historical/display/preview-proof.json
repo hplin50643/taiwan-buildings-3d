@@ -1,0 +1,57 @@
+{
+  "baseline": "b2873cda8179f1178a79eaa2ed4903129f51e57d",
+  "archive_readme": "https://github.com/hplin50643/taiwan-buildings-3d/blob/b2873cda8179f1178a79eaa2ed4903129f51e57d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/nycu-zhenwu-pavilion-historical/README.md",
+  "archive_ledger": "https://github.com/hplin50643/taiwan-buildings-3d/blob/b2873cda8179f1178a79eaa2ed4903129f51e57d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/nycu-zhenwu-pavilion-historical/SHA256SUMS",
+  "archive_ledger_sha256": "b11fe954e7876020a43c811e22df18984ad37cbd02992e5d90a2c1d1d1d48ae9",
+  "mesh_sha256": "8fa709cd977ad8c36d7465af724dc61f5ee7efad327dad79196f9eff17cdd2db",
+  "model_stl_sha256": "7964e20f1eb3b16b50df6fcb986a545939e5da48e707124f5e413ddfd6cde1d1",
+  "scene_sha256": "14e282bf3bbe905fb25b0998ff271cd831b4ea8fddd7065ae12773e07815ac0f",
+  "views": {
+    "front": {
+      "source": "previews/front.png",
+      "source_bytes": 1267019,
+      "png_sha256": "a62278fd437908802b140d0195becb5e1d53fcb4d1f090f557d156f6b0a260b7",
+      "view_binding_sha256": "77f601677624f60c511909e81860587ba7693ff3d490e4bc4f7d25e7adbca30e",
+      "webp": "display/front-640.webp",
+      "webp_bytes": 14000,
+      "webp_sha256": "a257334745389ec7f9ee7219c2727db7f6499a50153d1c1dd89ba37c56089cfb",
+      "webp_size": [
+        640,
+        480
+      ],
+      "size": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "8ceda463becf878834fc9a0f77420b9e56b5c0d2c24041ed8689e798016cb01c",
+      "alpha_range": [
+        255,
+        255
+      ],
+      "reopened_original_blend_rgba_exact": true
+    },
+    "front_elevation": {
+      "source": "previews/front_elevation.png",
+      "source_bytes": 1150123,
+      "png_sha256": "71bd554f690ac001d3391aa3825d679808eb3d3f456558b9457b1c2f1b289eac",
+      "view_binding_sha256": "b47efe7383dd768e82c3ec67160af47c56564786b5da0b055f27155df3411541",
+      "webp": "display/front_elevation-640.webp",
+      "webp_bytes": 8258,
+      "webp_sha256": "dadf8c16a851123d47eaa64829230ef812f79676345a2913ad76e4c55c35dac8",
+      "webp_size": [
+        640,
+        480
+      ],
+      "size": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "4a9be837750349f9d88526fc22b3b07f9d7cb9f034a06eb02619ccb49497c8fb",
+      "alpha_range": [
+        255,
+        255
+      ]
+    }
+  },
+  "reason": "Only existing inline model preview views are converted. All six signed full-size PNGs and their bindings are unchanged."
+}
