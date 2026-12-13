@@ -4,22 +4,21 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| NE 格柵／廣場側<br>![NE格柵面、紅磚端區與中央石拱](previews/v3/front.png) | SW 通廊／球場側<br>![SW開放通廊、端部紅磚與側凸電梯](previews/v3/rear.png) |  |
+| [![NE格柵面、紅磚端區與中央石拱](previews/v3/display/front-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/267ee88fea422b2ea39e2f18e8cadd18033f2615/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E9%86%AB%E5%AD%B8%E5%A4%A7%E5%AD%B8/%E4%BF%A1%E7%BE%A9%E6%A0%A1%E5%8D%80/buildings/tmu-teaching-building-restored/previews/v3/front.png)<br>NE 格柵／廣場側 | [![SW開放通廊、端部紅磚與側凸電梯](previews/v3/display/rear-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/267ee88fea422b2ea39e2f18e8cadd18033f2615/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E9%86%AB%E5%AD%B8%E5%A4%A7%E5%AD%B8/%E4%BF%A1%E7%BE%A9%E6%A0%A1%E5%8D%80/buildings/tmu-teaching-building-restored/previews/v3/rear.png)<br>SW 通廊／球場側 | [![SE 端](previews/v3/display/west-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/267ee88fea422b2ea39e2f18e8cadd18033f2615/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E9%86%AB%E5%AD%B8%E5%A4%A7%E5%AD%B8/%E4%BF%A1%E7%BE%A9%E6%A0%A1%E5%8D%80/buildings/tmu-teaching-building-restored/previews/v3/west.png)<br>SE 端 |
+| [![NW 端](previews/v3/display/east-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/267ee88fea422b2ea39e2f18e8cadd18033f2615/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E9%86%AB%E5%AD%B8%E5%A4%A7%E5%AD%B8/%E4%BF%A1%E7%BE%A9%E6%A0%A1%E5%8D%80/buildings/tmu-teaching-building-restored/previews/v3/east.png)<br>NW 端 | [![NE 正立面](previews/v3/display/south-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/267ee88fea422b2ea39e2f18e8cadd18033f2615/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E9%86%AB%E5%AD%B8%E5%A4%A7%E5%AD%B8/%E4%BF%A1%E7%BE%A9%E6%A0%A1%E5%8D%80/buildings/tmu-teaching-building-restored/previews/v3/south.png)<br>NE 正立面 | [![SW 正立面](previews/v3/display/north-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/267ee88fea422b2ea39e2f18e8cadd18033f2615/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E9%86%AB%E5%AD%B8%E5%A4%A7%E5%AD%B8/%E4%BF%A1%E7%BE%A9%E6%A0%A1%E5%8D%80/buildings/tmu-teaching-building-restored/previews/v3/north.png)<br>SW 正立面 |
+| [![頂視](previews/v3/display/top-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/267ee88fea422b2ea39e2f18e8cadd18033f2615/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E9%86%AB%E5%AD%B8%E5%A4%A7%E5%AD%B8/%E4%BF%A1%E7%BE%A9%E6%A0%A1%E5%8D%80/buildings/tmu-teaching-building-restored/previews/v3/top.png)<br>頂視 | [![中央穿堂](previews/v3/display/entry-detail-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/267ee88fea422b2ea39e2f18e8cadd18033f2615/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E9%86%AB%E5%AD%B8%E5%A4%A7%E5%AD%B8/%E4%BF%A1%E7%BE%A9%E6%A0%A1%E5%8D%80/buildings/tmu-teaching-building-restored/previews/v3/entry-detail.png)<br>中央穿堂 | [![NW 電梯與屋頂](previews/v3/display/roof-detail-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/267ee88fea422b2ea39e2f18e8cadd18033f2615/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E9%86%AB%E5%AD%B8%E5%A4%A7%E5%AD%B8/%E4%BF%A1%E7%BE%A9%E6%A0%A1%E5%8D%80/buildings/tmu-teaching-building-restored/previews/v3/roof-detail.png)<br>NW 電梯與屋頂 |
+
+點擊縮圖可開啟同視角的原尺寸 PNG。[縮圖與原始 v3 渲染校驗](previews/v3/display/proof.json)。
 
 2021–2022 修復後的有限細節外觀模型，以 2023–2024 公開完成照片為依據。校名：臺北醫學大學；MOE115 代碼：1028。原作：吳明修，1963 年；修復設計：曾泊銘建築師事務所。本件只含教學大樓主體與側凸電梯，未含廣場鐘樓。
 
 這不是教研大樓、醫檢大樓、形態學大樓、雙和教學研究大樓或附設醫院，也不是實測、竣工或施工模型。
 
-## 正反面
+## 原尺寸圖
 
 
 其餘主圖： [SE 端](previews/v3/west.png) · [NW 端](previews/v3/east.png) · [NE 正立面](previews/v3/south.png) · [SW 正立面](previews/v3/north.png) · [頂視](previews/v3/top.png)。局部：[中央穿堂](previews/v3/entry-detail.png) · [NW 電梯與屋頂](previews/v3/roof-detail.png)。檔名中的 west/east/south/north 是模型局部座標相機名，並非真地理方位。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| SE 端<br>![SE 端](previews/v3/west.png) | NW 端<br>![NW 端](previews/v3/east.png) | NE 正立面<br>![NE 正立面](previews/v3/south.png) |
-| SW 正立面<br>![SW 正立面](previews/v3/north.png) | 頂視<br>![頂視](previews/v3/top.png) | 中央穿堂<br>![中央穿堂](previews/v3/entry-detail.png) |
-| NW 電梯與屋頂<br>![NW 電梯與屋頂](previews/v3/roof-detail.png) |  |  |
 
 ## 檔案與重建
 
