@@ -1,0 +1,151 @@
+{
+  "source_commit": "267ee88fea422b2ea39e2f18e8cadd18033f2615",
+  "model_path": "../../buildings/ntu-electrical-engineering-two",
+  "model_package_fully_unchanged": true,
+  "active_original_ledger_sha256": "cbf8ce7b101fa34b8c452cb5dee50848b72547d4e5da96a11916146b1b2a370e",
+  "active_original_freeze_sha256": "9289ee443657822ee81f7656d596079d02eb54e4e566a90045f24dde08008b9b",
+  "source_scene_sha256": "8c700746fcd8c3e24e3944f615e28e148c5f5e5c69d882524e584565e21a67bc",
+  "geometry_exact": [
+    "model.stl",
+    "model.obj",
+    "color-mesh.npz",
+    "palette.json",
+    "appearance-materials.json",
+    "all three appearance.3mf ZIP payloads"
+  ],
+  "native_original_scene_front_rgba_exact": true,
+  "native_fresh_author_10_views_rgba_exact": true,
+  "renderer": "Blender 4.3.2 Cycles 48",
+  "view_data": {
+    "preview": {
+      "original": "../../buildings/ntu-electrical-engineering-two/preview.png",
+      "native_render_rgba_sha256": "b2e3495effcffc3078e6f9155660aa52efe6660e60532a1f54b74011f7c88367",
+      "original_png_sha256": "bcd9a35c66d2d67eac10963a9a5f9e1d90b2a92a39e7e875f3e747a5b31b0c3f",
+      "png_bytes": 954977,
+      "webp": "preview-640.webp",
+      "webp_sha256": "7a710e5a06db22a6cf871759c7744660c645489b500336b4792d3d4075e89a75",
+      "webp_bytes": 14440,
+      "size": [
+        640,
+        480
+      ]
+    },
+    "rear": {
+      "original": "../../buildings/ntu-electrical-engineering-two/rear.png",
+      "native_render_rgba_sha256": "f26af483de8dbbafb8f682f93a113e59d0391b684fd1ec1574e44011cd0e652d",
+      "original_png_sha256": "cb433e9d5f1bc2a5b57830be09cd3aaba1ee0e298d4d19bb26474fd41ace0bc8",
+      "png_bytes": 845614,
+      "webp": "rear-640.webp",
+      "webp_sha256": "f5a0a7da0814cdeae94d7bf262fafae6621d9f0d65ab311e0911a6d725a50803",
+      "webp_bytes": 4878,
+      "size": [
+        640,
+        480
+      ]
+    },
+    "front": {
+      "original": "../../buildings/ntu-electrical-engineering-two/front.png",
+      "native_render_rgba_sha256": "fdca6e0ad151bd6134788d44e1f360cc9980c36d127261c938697ae64593860c",
+      "original_png_sha256": "66e1dd7cb8f57d3fad1b8e86037e2786d6cc6dfd8d525efcf94668de277129ba",
+      "png_bytes": 969059,
+      "webp": "front-640.webp",
+      "webp_sha256": "49e7270eb413cbf35a4ff4932acb6529908e0d2a10162c5d12baaca5c570208f",
+      "webp_bytes": 12216,
+      "size": [
+        640,
+        480
+      ]
+    },
+    "back": {
+      "original": "../../buildings/ntu-electrical-engineering-two/back.png",
+      "native_render_rgba_sha256": "898d30b40f913f3322ad3fe8037b2a4f3b1d90ff2e15026502c75c82241aaac6",
+      "original_png_sha256": "73a25c876be7d2a8d82d7ca39befa683d42fe61738b816f69a03be403d5746a0",
+      "png_bytes": 890023,
+      "webp": "back-640.webp",
+      "webp_sha256": "e1a3f27557656da9a0e6f4a1a038755983cd68f2e56294c921eb017d7bffbf8f",
+      "webp_bytes": 3070,
+      "size": [
+        640,
+        480
+      ]
+    },
+    "west": {
+      "original": "../../buildings/ntu-electrical-engineering-two/west.png",
+      "native_render_rgba_sha256": "fc9d6ad54437c7164542360991f8a827cb7169a6494b66ea4c72a16a1517a15b",
+      "original_png_sha256": "a4f11f123444541c38c8384fc5331707e32ed2e4b9bd141b7a55a05dc78199ff",
+      "png_bytes": 765445,
+      "webp": "west-640.webp",
+      "webp_sha256": "db2beca88737a3d7946241fac5305f7c0e1baa982ceeb2aa4fb712c9bfd772f5",
+      "webp_bytes": 4774,
+      "size": [
+        640,
+        480
+      ]
+    },
+    "east": {
+      "original": "../../buildings/ntu-electrical-engineering-two/east.png",
+      "native_render_rgba_sha256": "684dd8324662e55d58b2ee36ba3b1f9bba09f77305961a1243b8d0855b67af44",
+      "original_png_sha256": "8185e551e4dc24e7a632f4dd930c0b6ffa8c4fb4db62654f8c8467700c4d2cd2",
+      "png_bytes": 741013,
+      "webp": "east-640.webp",
+      "webp_sha256": "b74bc0f8a10da3b1e187bca34fcdfe25745e726e5b652db526b6f8e069026143",
+      "webp_bytes": 1972,
+      "size": [
+        640,
+        480
+      ]
+    },
+    "top": {
+      "original": "../../buildings/ntu-electrical-engineering-two/top.png",
+      "native_render_rgba_sha256": "5f8aee378dd79f423c8544bc599663b5e9b1e2790b3a880422440ce669b85fa0",
+      "original_png_sha256": "4ea4716727c6948165c40f8466a28303cd41dc9e385ea6f4b1b299ef5c950803",
+      "png_bytes": 989067,
+      "webp": "top-640.webp",
+      "webp_sha256": "cc5179da56323676a188a391b81bb05aa7aaf9927af6ddaf4f79065735b89ae3",
+      "webp_bytes": 3018,
+      "size": [
+        640,
+        480
+      ]
+    },
+    "entry-detail": {
+      "original": "../../buildings/ntu-electrical-engineering-two/entry-detail.png",
+      "native_render_rgba_sha256": "45ae8a497bccacc6fc911cd3b4cb902dc345e2d7c1eae3a3c861caacb8a7e22f",
+      "original_png_sha256": "602a42f192f23af7963cea43debaf3f6f02e101c6ce5a5e3ff3fa011db84a77a",
+      "png_bytes": 1539757,
+      "webp": "entry-detail-640.webp",
+      "webp_sha256": "ad0695ee770d718151e02caf2ee4c1bba507bc45018b5de1117d3cb7cb02840d",
+      "webp_bytes": 16340,
+      "size": [
+        640,
+        480
+      ]
+    },
+    "facade-detail": {
+      "original": "../../buildings/ntu-electrical-engineering-two/facade-detail.png",
+      "native_render_rgba_sha256": "ddaf0b04107691d88d216a581ed2c7cbb4b3f3efa3dd03fd4ba6661ae793a114",
+      "original_png_sha256": "249b2d42344753c09abed67b139e7daf10b420bc34bdbfc60fa5411cf13397b4",
+      "png_bytes": 1666257,
+      "webp": "facade-detail-640.webp",
+      "webp_sha256": "920e780d203c7c71dffbe7f8b07b76cdf1a249b7f10eef40c39a669c888ec08c",
+      "webp_bytes": 16476,
+      "size": [
+        640,
+        480
+      ]
+    },
+    "roof-detail": {
+      "original": "../../buildings/ntu-electrical-engineering-two/roof-detail.png",
+      "native_render_rgba_sha256": "ac84cc73fb8b5b35222219c6877a0de2604a1771e3810a022d4d380c88a1a863",
+      "original_png_sha256": "9d83433cf248cf2ada3d90da0476841047c2d4d5aa304d2941c28a07237b6206",
+      "png_bytes": 1544805,
+      "webp": "roof-detail-640.webp",
+      "webp_sha256": "f3c0a17adff18fb39993ab9aa178cb7c12dacc4ee91f1bfb54eae13528b466b2",
+      "webp_bytes": 14454,
+      "size": [
+        640,
+        480
+      ]
+    }
+  }
+}
