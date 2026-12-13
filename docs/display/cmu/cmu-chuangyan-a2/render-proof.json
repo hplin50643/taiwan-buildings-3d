@@ -1,0 +1,150 @@
+{
+  "base": "e53b6ddb0bfe7535a34c80652d3d0f4c92220c96",
+  "package_relative": "../../../../大專校院/中國醫藥大學/水湳校區/buildings/cmu-chuangyan-a2",
+  "renderer": "Original Blender 4.3.2 saved scene and independent original unmodified public renderer reproduced all 9 approved decoded RGBA. Gallery is external to original explicit-allowlist package.",
+  "native": {
+    "scene_sha256": "394d56db205330f985ebf5d872efe03642f449953503b6e09820b74e8280c9bf",
+    "mesh_sha256": "b19411507e64ab16527034e2ccb47057f4c4905b53fb7c37b8f3e78b2eec30eb",
+    "stl_sha256": "20cdab2a356d49982559e8663deef37354ed76527fccce60d89c0ae174143cbe",
+    "triangles": 162736,
+    "vertices": 76776,
+    "hidden_components": 0,
+    "material_counts": [
+      299,
+      128300,
+      9726,
+      14306,
+      6654,
+      441,
+      2633,
+      377
+    ],
+    "blender": "4.3.2",
+    "stl_exact": true,
+    "scene_npz_exact": true,
+    "evidence_rule_indices_exact": true,
+    "external_images": 0,
+    "views": {
+      "front": "3141e7480016ca68aaa2b05f7b6377d09ae63900f55c4f6e39ccd4dc6e06e591",
+      "rear": "ba66f56842a3309302589b41196562dae8e9b1c96457f61d27073060a35dd7ee",
+      "oblique": "bf36160dbf939d93c53ad3a96d47b2640b040a0aa6447a158554334e583720c2",
+      "left": "009109a5e38a9108be9a492e36e66cced15d52e20f75c75a99a0c2c9bb66a8d6",
+      "right": "bad8a21ae18ea93e5be85f270315d967127e51732e77c68d11b8592befe0bcf9",
+      "top": "0cd6c06f9b238375c442dc3779aa4ab2dd43d8808e23f9eeadbc5821afed35f4",
+      "rear-oblique": "ef908c39257950bb84c4f6635613be20d62f4b78688351c09db7d72fb2377e33",
+      "underside": "53ae8fb2c013279ce177832caef010e9487416afbe15a449f8c96e90346c9d36",
+      "low-front": "9eae41e9c1cea3fba74d0514eccea7f5262b1693d2e59d11ad4cd28e7405c8ac"
+    }
+  },
+  "encoder": {
+    "pillow": "13.0.0",
+    "libwebp": "1.6.0",
+    "quality": 92,
+    "method": 6,
+    "width": 640,
+    "height": 480
+  },
+  "locks": {
+    "SHA256SUMS": "8b39f3d8e7e42a08202dbf66d32c57986244fc0462e8a08ea13580885c23721a",
+    "MANIFEST.json": "fb1aa665ddd4cc9b0345de7a4436522db1e13c80521df4dce44fb7292ce7ae5f",
+    "README.md": "4f77f872b7b0d8d80570f4a0dafd96a6b61546e36b0dae2f477fb4aa223617bb",
+    "sources.json": "63505322915dde6bd7cafbe156e3aa7b07d73cc8b6b3f169ac53c2083a5f9aa4",
+    "qa/package-verification.json": "358e62611fbf08be9c711d28721592ab91deb0b3043eb03fe81271b0120000df",
+    "cmu-chuangyan-a2.blend": "394d56db205330f985ebf5d872efe03642f449953503b6e09820b74e8280c9bf",
+    "model.stl": "20cdab2a356d49982559e8663deef37354ed76527fccce60d89c0ae174143cbe",
+    "cmu-chuangyan-a2.3mf": "80ecf976b08f4e10e4184e18f6e76b98dfa1594b55f465e35d26c538ef2ca0c8",
+    "mesh-data.npz": "b19411507e64ab16527034e2ccb47057f4c4905b53fb7c37b8f3e78b2eec30eb"
+  },
+  "views": {
+    "previews/front.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/e53b6ddb0bfe7535a34c80652d3d0f4c92220c96/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E5%9C%8B%E9%86%AB%E8%97%A5%E5%A4%A7%E5%AD%B8/%E6%B0%B4%E6%B9%B3%E6%A0%A1%E5%8D%80/buildings/cmu-chuangyan-a2/previews/front.png",
+      "thumb": "../../catalog/a757d36b74857ab514e301d5-640.webp",
+      "source_sha256": "bc76db4f56bdfcf46285770470fe596c07a600dcc525792e92af62b1fefe44fc",
+      "webp_sha256": "fca48899a9da35a7196757f08b4301cd8f2776a1611e605bc30d542d725e0b82",
+      "rgba_sha256": "a31399291d442b47596367d9bf323b31dd56fbef8b4adce43b515945b16bdd89",
+      "existing_bytes": 1716583,
+      "webp_bytes": 57272,
+      "webp_mean_RGB_error": 1.972511935763889
+    },
+    "previews/rear.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/e53b6ddb0bfe7535a34c80652d3d0f4c92220c96/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E5%9C%8B%E9%86%AB%E8%97%A5%E5%A4%A7%E5%AD%B8/%E6%B0%B4%E6%B9%B3%E6%A0%A1%E5%8D%80/buildings/cmu-chuangyan-a2/previews/rear.png",
+      "thumb": "rear-640.webp",
+      "source_sha256": "5566b88febcfaacfbaf21d2c07657b5e3d756285faa3c2ca65ac0d8df6f9b6d7",
+      "webp_sha256": "97356fd96ff8be8cfd9f51876e4cf51d122dc563021d810ece9493fa045d258e",
+      "rgba_sha256": "4dc67ce6fe85fb9288320d3bfaa58be07f2659b4b5ff82210064f182d7626cda",
+      "existing_bytes": 1621357,
+      "webp_bytes": 57852,
+      "webp_mean_RGB_error": 1.4488237847222223
+    },
+    "previews/oblique.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/e53b6ddb0bfe7535a34c80652d3d0f4c92220c96/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E5%9C%8B%E9%86%AB%E8%97%A5%E5%A4%A7%E5%AD%B8/%E6%B0%B4%E6%B9%B3%E6%A0%A1%E5%8D%80/buildings/cmu-chuangyan-a2/previews/oblique.png",
+      "thumb": "oblique-640.webp",
+      "source_sha256": "517a8be07ac001e32d92cc5e31869296e5532de9bce2e4edf69a93afe5571af1",
+      "webp_sha256": "49014a33c106bea64cb26f5beb0b3717ccdbef09f2357cab48fbf57eca7da2e0",
+      "rgba_sha256": "b3ec97c58f9e556238b77241e0aa32363c04919d34b939360bd3b7ab739aa023",
+      "existing_bytes": 1632629,
+      "webp_bytes": 48120,
+      "webp_mean_RGB_error": 1.5313096788194445
+    },
+    "previews/left.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/e53b6ddb0bfe7535a34c80652d3d0f4c92220c96/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E5%9C%8B%E9%86%AB%E8%97%A5%E5%A4%A7%E5%AD%B8/%E6%B0%B4%E6%B9%B3%E6%A0%A1%E5%8D%80/buildings/cmu-chuangyan-a2/previews/left.png",
+      "thumb": "left-640.webp",
+      "source_sha256": "f05bcd9f7dcd0d87d94639ddb8f0858ff05fb375f290ff0087e87805473dd478",
+      "webp_sha256": "ea7892e3b55c4c2b1c902da3c1c9c54108cf58f3eafccc2fc4cba9fe56ad40d9",
+      "rgba_sha256": "db5ca124b15bbedf21b4c40522f9650160bd2e4818d400008ef8d90c1a89aad4",
+      "existing_bytes": 1276766,
+      "webp_bytes": 13490,
+      "webp_mean_RGB_error": 1.0475846354166667
+    },
+    "previews/right.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/e53b6ddb0bfe7535a34c80652d3d0f4c92220c96/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E5%9C%8B%E9%86%AB%E8%97%A5%E5%A4%A7%E5%AD%B8/%E6%B0%B4%E6%B9%B3%E6%A0%A1%E5%8D%80/buildings/cmu-chuangyan-a2/previews/right.png",
+      "thumb": "right-640.webp",
+      "source_sha256": "f34be26a1191365701a81b9da2e1a94e8af497f3897b1c4f5a8eabf97f5892bd",
+      "webp_sha256": "01238e6a7cb75933434be4eee7629ef353e51a622d15f7a6a7e9130d11272a99",
+      "rgba_sha256": "0bc2035d0420746dbc028057e0bd3de240d58799dbb674825fd081b7b5a8ba52",
+      "existing_bytes": 1276405,
+      "webp_bytes": 13604,
+      "webp_mean_RGB_error": 1.1033723958333332
+    },
+    "previews/top.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/e53b6ddb0bfe7535a34c80652d3d0f4c92220c96/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E5%9C%8B%E9%86%AB%E8%97%A5%E5%A4%A7%E5%AD%B8/%E6%B0%B4%E6%B9%B3%E6%A0%A1%E5%8D%80/buildings/cmu-chuangyan-a2/previews/top.png",
+      "thumb": "top-640.webp",
+      "source_sha256": "fbdf3143c36529c8b9c150abe8ed859312271724ca7f882ccaf70667d235cd31",
+      "webp_sha256": "cfe30b7ff14325fca9e5609ddb73746c82d60030490c46686161b5cd967f3ba6",
+      "rgba_sha256": "b0b3f4d83cf0c549912622f9d9a4ff99a4beddb139e4c5c3fa7ab786866fdcd6",
+      "existing_bytes": 1256016,
+      "webp_bytes": 11174,
+      "webp_mean_RGB_error": 0.9757628038194445
+    },
+    "previews/rear-oblique.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/e53b6ddb0bfe7535a34c80652d3d0f4c92220c96/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E5%9C%8B%E9%86%AB%E8%97%A5%E5%A4%A7%E5%AD%B8/%E6%B0%B4%E6%B9%B3%E6%A0%A1%E5%8D%80/buildings/cmu-chuangyan-a2/previews/rear-oblique.png",
+      "thumb": "rear-oblique-640.webp",
+      "source_sha256": "5d7fb078e772940207c94c18212681b51420d70af8e056dce5838128c090faa2",
+      "webp_sha256": "3a66b7bcb8d6ed7f3027ec6705f02e591c40109d5c28f9ba55dd26f7867ae6ab",
+      "rgba_sha256": "f3928d8803e60c6d284be8b6d872c9d66ee3c8a09670bcc051be5658ab51d5a6",
+      "existing_bytes": 1533222,
+      "webp_bytes": 42492,
+      "webp_mean_RGB_error": 1.2228081597222222
+    },
+    "previews/underside.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/e53b6ddb0bfe7535a34c80652d3d0f4c92220c96/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E5%9C%8B%E9%86%AB%E8%97%A5%E5%A4%A7%E5%AD%B8/%E6%B0%B4%E6%B9%B3%E6%A0%A1%E5%8D%80/buildings/cmu-chuangyan-a2/previews/underside.png",
+      "thumb": "underside-640.webp",
+      "source_sha256": "6206bf4d597d91ffb484d2308de9d9978eb402a98d926e1c17f3938f3e9a6b57",
+      "webp_sha256": "fe86df747f0fa32aed1848eb3a3f783b7df44b02cd32edd6bc3f73c691986814",
+      "rgba_sha256": "b5595de9760d3e429586e0c277a051caa3240f004bc174bc8eebf101369ac0c4",
+      "existing_bytes": 1483430,
+      "webp_bytes": 34470,
+      "webp_mean_RGB_error": 1.2523817274305555
+    },
+    "previews/low-front.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/e53b6ddb0bfe7535a34c80652d3d0f4c92220c96/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E5%9C%8B%E9%86%AB%E8%97%A5%E5%A4%A7%E5%AD%B8/%E6%B0%B4%E6%B9%B3%E6%A0%A1%E5%8D%80/buildings/cmu-chuangyan-a2/previews/low-front.png",
+      "thumb": "low-front-640.webp",
+      "source_sha256": "da28d83c7d1388e6d6784ffefe212811c03fc6e18287150fb46e5003c9302d12",
+      "webp_sha256": "548b5a99b290bca517ab884b104e89ee192bbc01fb943446a1c6c4e9644d2d3c",
+      "rgba_sha256": "57db98996f388e1675d3af2a109a1941cc0bb070dc38614839a004ead9456ffc",
+      "existing_bytes": 1760053,
+      "webp_bytes": 59706,
+      "webp_mean_RGB_error": 1.9811436631944443
+    }
+  }
+}
