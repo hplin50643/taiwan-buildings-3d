@@ -4,10 +4,10 @@
 
 | <a name="五張實際網格預覽"></a>五張實際網格預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![蜷蜷亭實際交付網格](display/front-640.webp)](previews/front.png)<br>正斜視 | [![反側](display/rear-640.webp)](previews/rear.png)<br>反側 | [![正投影](display/elevation-640.webp)](previews/elevation.png)<br>正投影 |
-| [![俯視](display/top-640.webp)](previews/top.png)<br>俯視 | [![左斜視](display/left_oblique-640.webp)](previews/left_oblique.png)<br>左斜視 |  |
+| [![蜷蜷亭實際交付網格](display/front-640.webp)](previews/front.webp)<br>正斜視 | [![反側](display/rear-640.webp)](previews/rear.webp)<br>反側 | [![正投影](display/elevation-640.webp)](previews/elevation.webp)<br>正投影 |
+| [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 | [![左斜視](display/left_oblique-640.webp)](previews/left_oblique.webp)<br>左斜視 |  |
 
-頁面使用現行模型的 WebP 縮圖；點圖可查看同一視角的原尺寸 PNG。[縮圖來源與校驗](display/preview-proof.json)。原創模型渲染及其縮圖依[原授權](LICENSE)提供。
+頁面使用現行模型的 WebP 縮圖；點圖可查看同一視角的原尺寸無損 WebP。[縮圖來源與校驗](display/preview-proof.json)；[原尺寸像素校驗與歷史 PNG](qa/preview-webp.json)。原創模型渲染及其縮圖依[原授權](LICENSE)提供。
 
 > **完整可見外觀的觀察近似，不是精確 NURBS、測繪或施工模型。** 藍色薄底板是展示底座，不是現場基礎。
 

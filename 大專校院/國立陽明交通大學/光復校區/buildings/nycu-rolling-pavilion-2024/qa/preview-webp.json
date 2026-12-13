@@ -1,0 +1,82 @@
+{
+  "schema": "rolling-pavilion-full-webp-v1",
+  "archive_commit": "14eca09fad49848b231970c1aa0810a7cad134fb",
+  "archive_ledger": "https://github.com/hplin50643/taiwan-buildings-3d/blob/14eca09fad49848b231970c1aa0810a7cad134fb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/nycu-rolling-pavilion-2024/SHA256SUMS",
+  "archive_ledger_sha256": "3ba6f060c9829a75438c4340b983d7184bd4fe760faa04e59c537cfeeacf5213",
+  "locked_sources_sha256": {
+    "model.stl": "b1efc56d16c1d1b340de641ff625a1d17459c4295dfd941008db2ac14e8d808e",
+    "model.3mf": "fc545db8438985b4b7b66178c8d61659c1d28751f058e2f9b2567646482d15d4",
+    "mesh.json": "ab3e257e0f406a8fd81e9531a16bcbd9ef443523c65550065f346ee04c19d8dc",
+    "palette.json": "5d9b27d5e07496d7b422fec19f2665543224818c16915c8b491cce53250af582",
+    "scene.blend": "4b725f2ef30142d33aaba0713881c84ccb08fd64cf42854935c16d034f42ef7a",
+    "render_model.py": "d6aebebc7c7d6d8c440fec13bcf9b67eda831efd5fe8f130676bd6547b66d906",
+    "qa/render-manifest.json": "7871e780599e8f5dc005ab6745e3ae9f1dfdf5705b8466638824eb14d7654814",
+    "qa/render-reopen-validation.json": "c535eb1fdfc20a51b7fedbccf1b9d201f41cc4f068dc16c5fc4ef66c0a24f322",
+    "qa/isolated-rebuild.json": "2a5a51c8f3428adf50f2cfe6eb762ccd12a67f8235994d54ec675ae7493294c3",
+    "qa/source-visual-review.json": "6a8854891971477cc48969322626b2262a42598f0e87e2c9184b6a91b5026e23",
+    "qa/scene-validation.json": "7c061c4fd9612ccee2ddb507baf37790e700840d25f944deb338583ae3c27956",
+    "display/preview-proof.json": "27fb152d90ce3a14a6ea3e53520d859882ffd6b4adf62c2a45ac4b30ef2831c9"
+  },
+  "views": {
+    "elevation": {
+      "archive_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/14eca09fad49848b231970c1aa0810a7cad134fb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/nycu-rolling-pavilion-2024/previews/elevation.png",
+      "archive_png_sha256": "3f2257b77d99c1ebc32de988a682d060f06296ab2574ed8cbb99065382b9ddaf",
+      "old_png_bytes": 1605237,
+      "webp_bytes": 302266,
+      "webp_sha256": "3e8b38cf8420cc4e144e3249ea450c9cc0abe70cdc3da9749fa3ea6f94afddae",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "334779beeb3883da34c1ab0d46c455c3e8ebabc693e819ad91eecf35ad5953b2"
+    },
+    "front": {
+      "archive_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/14eca09fad49848b231970c1aa0810a7cad134fb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/nycu-rolling-pavilion-2024/previews/front.png",
+      "archive_png_sha256": "e197def7f516f27f3da0b8efedd61c87196405393f9b81e8afb6f5e8deee7368",
+      "old_png_bytes": 1669420,
+      "webp_bytes": 373268,
+      "webp_sha256": "99e3b0beeb51ccd4ff896151bfa5147892b70eb4d5b8821249ae8bca21677482",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "cb7434c89bbfd9dbc92e9c4c44628786806b5ce4b73a3d4664d19d1f49808c56"
+    },
+    "left_oblique": {
+      "archive_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/14eca09fad49848b231970c1aa0810a7cad134fb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/nycu-rolling-pavilion-2024/previews/left_oblique.png",
+      "archive_png_sha256": "98b46fa066ac3edc33243164089904a7bdbeda1c6d4cf718a5198cdd5820d3e1",
+      "old_png_bytes": 1719073,
+      "webp_bytes": 423638,
+      "webp_sha256": "464310012287b341f062fa18a8e2483d9efdaa55eadd5720046426f0f8fe65d6",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "a0ac0113f53a5800ca229d3e3b843f70afb80a5cfac5e38499b784651684b3f9"
+    },
+    "rear": {
+      "archive_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/14eca09fad49848b231970c1aa0810a7cad134fb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/nycu-rolling-pavilion-2024/previews/rear.png",
+      "archive_png_sha256": "a65b71b3bc0b7a60df3b32ef1ae97a175268d2c8881581add2fce962beeea987",
+      "old_png_bytes": 1720243,
+      "webp_bytes": 436886,
+      "webp_sha256": "a6a08539ba14bafb1d300e2341fa4a452c6aa3582dc313e96575a655aad2bb28",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "96b5c523db49333085ada34894d259c60c834c80baefbdcacd1f729ac2bcbad0"
+    },
+    "top": {
+      "archive_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/14eca09fad49848b231970c1aa0810a7cad134fb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/nycu-rolling-pavilion-2024/previews/top.png",
+      "archive_png_sha256": "ea2abe34896ad1088be52611b8ef32cf4ecd30d06d98d24fe8adfe23f011c497",
+      "old_png_bytes": 1959012,
+      "webp_bytes": 829244,
+      "webp_sha256": "411d10fdd2893ff375d54e9eac51356bcca8d02e81780b83eeb50b0fa518a755",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "114ede9a7559ad269c5b900c00e17f384357201f21a5d52b8183c730cfc54983"
+    }
+  }
+}
