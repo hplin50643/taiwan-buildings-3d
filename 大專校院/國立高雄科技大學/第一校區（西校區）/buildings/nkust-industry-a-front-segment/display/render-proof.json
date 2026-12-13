@@ -1,0 +1,307 @@
+{
+  "basis": "267ee88fea422b2ea39e2f18e8cadd18033f2615",
+  "renderer": "Blender 4.3.2 actual colored model, no visible captions",
+  "original_scene_front_rgba_exact": true,
+  "historical_frozen_contract": {
+    "commit": "18b1d2f072f02770d3008be2b45f95abf78253be",
+    "manifest_entries": {
+      "FREEZE-MANIFEST.json": 53,
+      "PUBLICATION-SUPPLEMENT-MANIFEST.json": 55
+    },
+    "pinned": {
+      "DELIVERY-QA.json": {
+        "path": "國立高雄科技大學/第一校區（西校區）/buildings/nkust-industry-a-front-segment/DELIVERY-QA.json",
+        "sha256": "3b8f20b679e6f34e3e432c5c6ff447aaa3590b2f124007db9a8989ba5ece3b80",
+        "size": 2556,
+        "git_blob": "fa91f94dc634e799755bcdac6f70d225141b1586"
+      },
+      "SHA256SUMS": {
+        "path": "國立高雄科技大學/第一校區（西校區）/buildings/nkust-industry-a-front-segment/SHA256SUMS",
+        "sha256": "a53d4230a56746a0f34647ba2afc21ee548257c47d5f9fdbaa54a31c50c4e948",
+        "size": 4369,
+        "git_blob": "97614b97c959b1c5f96133e6cc7f73a0512c1f38"
+      },
+      "SHA256SUMS.txt": {
+        "path": "國立高雄科技大學/第一校區（西校區）/buildings/nkust-industry-a-front-segment/SHA256SUMS.txt",
+        "sha256": "d00acad75f0493d1e0d3e5dc0e9d04aded3dbe9e579072a1012a23bb836534b7",
+        "size": 1951,
+        "git_blob": "0f3c0db87d810cfc7135a2d2e62126d6255797c0"
+      },
+      "back.png": {
+        "path": "國立高雄科技大學/第一校區（西校區）/buildings/nkust-industry-a-front-segment/back.png",
+        "sha256": "0ecf7f8c42e042ccfa86a71b2aa7cdf805dac6081d63af5c5cc20b89dc7c055b",
+        "size": 951452,
+        "git_blob": "7820226ff7a85a5a62a1cc8e6479eb714bd10083"
+      },
+      "east.png": {
+        "path": "國立高雄科技大學/第一校區（西校區）/buildings/nkust-industry-a-front-segment/east.png",
+        "sha256": "dfff75f2eee1fb90a96c14e72390050199748e327701f8b28a615260996937b5",
+        "size": 772107,
+        "git_blob": "3e5cafd016f8094c2814e0e0a9f60f13042a1508"
+      },
+      "entry-detail.png": {
+        "path": "國立高雄科技大學/第一校區（西校區）/buildings/nkust-industry-a-front-segment/entry-detail.png",
+        "sha256": "38b913c31cac91debc15e9dacf42bbdf5af3ebe14f96ad85d43903af85807ed2",
+        "size": 1547811,
+        "git_blob": "44da74a5df9dcbb3fba8948e77c93e017022fcbd"
+      },
+      "facade-detail.png": {
+        "path": "國立高雄科技大學/第一校區（西校區）/buildings/nkust-industry-a-front-segment/facade-detail.png",
+        "sha256": "9338dd074bcbe82214de6d1f541373b85e9db2d7676162720847f0afbbbe037e",
+        "size": 1136824,
+        "git_blob": "56bd89f1790f168e8ca4a92d459f270cdf4733d1"
+      },
+      "front.png": {
+        "path": "國立高雄科技大學/第一校區（西校區）/buildings/nkust-industry-a-front-segment/front.png",
+        "sha256": "2291deac2e121c78d451ec292a6cc5088744a7ed9930409bc08cb5b3ac3b0f24",
+        "size": 1046378,
+        "git_blob": "f65a5eaec144d9380b4a812449957dfb13eb48a2"
+      },
+      "preview.png": {
+        "path": "國立高雄科技大學/第一校區（西校區）/buildings/nkust-industry-a-front-segment/preview.png",
+        "sha256": "f4aa3f4e23169153647f501ec2a3513673eba8a266ef1cf4290b9014f722af28",
+        "size": 960847,
+        "git_blob": "3b012a5d179a580314da355d7f2d9db0c86917a3"
+      },
+      "rear.png": {
+        "path": "國立高雄科技大學/第一校區（西校區）/buildings/nkust-industry-a-front-segment/rear.png",
+        "sha256": "3280e6eb41aecdff7c76d4802479d21fee12e21a78141d41ef039a8a0bc3498b",
+        "size": 891224,
+        "git_blob": "62840fd7bd5d349e9064f80a834298d3318b9dcd"
+      },
+      "render_color.py": {
+        "path": "國立高雄科技大學/第一校區（西校區）/buildings/nkust-industry-a-front-segment/render_color.py",
+        "sha256": "0a0130f73c531a7e1dc1226582f6b6a496eb3c84d79815d8a7a884cc0d947974",
+        "size": 6665,
+        "git_blob": "3d301dd455f28085172fa6cabda5e938bfb03cdd"
+      },
+      "roof-detail.png": {
+        "path": "國立高雄科技大學/第一校區（西校區）/buildings/nkust-industry-a-front-segment/roof-detail.png",
+        "sha256": "c8015edd1da00266ec9c1eca2a0a934ada2fb86b8b04ebff8a901509d8ffb4d1",
+        "size": 1279701,
+        "git_blob": "c3ab40b87e75f73f9dc6ab7365080c4056b6c616"
+      },
+      "scene.blend": {
+        "path": "國立高雄科技大學/第一校區（西校區）/buildings/nkust-industry-a-front-segment/scene.blend",
+        "sha256": "379b59ff7786d25e94a3b8722c04ae6d376c62d45058be2e15d9e54e9c6f616f",
+        "size": 147346,
+        "git_blob": "8cca7099ce61358576d3ef1dc64a7e8a6e81e2de"
+      },
+      "top.png": {
+        "path": "國立高雄科技大學/第一校區（西校區）/buildings/nkust-industry-a-front-segment/top.png",
+        "sha256": "7532fec74c86475db0e5d65338f46f0e0a04bad919112ccc96005e020c810293",
+        "size": 967036,
+        "git_blob": "8bbeb36a9afb83e998502d6c7fa3be6d84d0a288"
+      },
+      "west.png": {
+        "path": "國立高雄科技大學/第一校區（西校區）/buildings/nkust-industry-a-front-segment/west.png",
+        "sha256": "29bc0b4c0f5ed98d1ade100dcd33db754e6e0390d18f7280a545abf2b97f0a06",
+        "size": 762734,
+        "git_blob": "2227269d2359b654b1edc0acac0db17a00d47689"
+      }
+    }
+  },
+  "encoding": {
+    "quality": 92,
+    "method": 6,
+    "exact": true,
+    "pillow": "13.0.0",
+    "libwebp": "1.6.0"
+  },
+  "contract": {
+    "README.md": "cec0134d6cfd8b022719d2bb6adc3ac08d9556376c95dba7c7806494a0fcc184",
+    "README.zh-TW.md": "cec0134d6cfd8b022719d2bb6adc3ac08d9556376c95dba7c7806494a0fcc184",
+    "FREEZE-MANIFEST.json": "ac1941db3a801f685e13d4bf86366ed82e03c7bf51c345e219bd58285ec23a67",
+    "PUBLICATION-SUPPLEMENT-MANIFEST.json": "cc7f59756a70bef9be92b6e7691587b6ff9a0721e579f1296039aa23cea3daf8",
+    "SHA256SUMS": "55a3090cf3ea2d823ac49a17e9a95e73dc4df5d7985a63e25bdd8c7c70e0de3f",
+    "SHA256SUMS.txt": "3095c6663a9e3473e7a93aef256e1761b86dddcc853379faddc2ca397d496434",
+    "NO-TEXT-QA.json": "3ad1a8b6a60fd2208dc70919ec9464c3ec1ca01c86cb44b6a30e619ecaf7b4e9",
+    "SCENE-QA.json": "4378fda67ebbc4569445065f24d80066eb5526e082e66815fae3a7aa17a33209",
+    "render_color.py": "7a4c5edeafbebb08bbe681b4422feba4d67f4261fb6a56c2534b31b92fe4da06",
+    "scene.blend": "b29963c1888cb3af5f2a6569aa7590a5a2291867b9efbe21640573d52f98801f",
+    "color-mesh.npz": "71a13ee2dfd064265ef014e82954a9e430d74822a57890c1bdf9a017cff8d557",
+    "appearance.3mf": "f7449d1b5378e1dec9a03d93a69d78f8fa424cd979c61169d69ecf17afc5df49"
+  },
+  "views": {
+    "preview": {
+      "source": "preview.png",
+      "source_bytes": 936447,
+      "source_sha256": "685ce41feaefe7271463dba55baabb2c5a4f8abea7139f9c16c4e0098454126e",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "2d84303d04bdf7a53c9e9c9fd18e9fb676ad1e29191bfe078ef14800fc571c38",
+      "fresh_png_byte_exact": false,
+      "preview": "preview-640.webp",
+      "preview_bytes": 13314,
+      "preview_sha256": "6e3781b889c0f7d8d64ed3fb38b234ac57de497e0b9aac293742e75fa07bf793",
+      "preview_dimensions": [
+        640,
+        480
+      ]
+    },
+    "rear": {
+      "source": "rear.png",
+      "source_bytes": 880208,
+      "source_sha256": "d245910c587c649373c9ac7a77ccd2cf7573976328f2a6732195d1393a1065b9",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "74761a8deb21d3e6ec77f08d3daf98bb665ce4df361fb05f428391a1bce84eee",
+      "fresh_png_byte_exact": false,
+      "preview": "rear-640.webp",
+      "preview_bytes": 6018,
+      "preview_sha256": "38ec5b06aa3b3f365a60f6932970bad1cefe53e1b1a78978b884ed2274fae3e8",
+      "preview_dimensions": [
+        640,
+        480
+      ]
+    },
+    "front": {
+      "source": "front.png",
+      "source_bytes": 1028567,
+      "source_sha256": "8eed6f8a77901834c966430d03567d2634a601fcc39245bd2f66747d86e97557",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "c1951d8ea9f8afeb63ec2f3ef4f0676a65dc8f87bcbf90e6e0c8cc7ee8843089",
+      "fresh_png_byte_exact": false,
+      "preview": "front-640.webp",
+      "preview_bytes": 12456,
+      "preview_sha256": "850d3b9ef6ee82cb82e120f706c52a1153cf0112b3b0b41d01785566315d002a",
+      "preview_dimensions": [
+        640,
+        480
+      ]
+    },
+    "back": {
+      "source": "back.png",
+      "source_bytes": 945429,
+      "source_sha256": "bbd9d3015db32188ab0fa5172cf73149a92865921021d267980c5fc642c0b8ed",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "bf30036dfb03c8513c3ac4c9c903f9d288fde0033e6990534471e15e05a993c7",
+      "fresh_png_byte_exact": false,
+      "preview": "back-640.webp",
+      "preview_bytes": 3214,
+      "preview_sha256": "b1d385d55ccf1a9cba0da8970102dfc743c83a19923824ed12f535bd63913807",
+      "preview_dimensions": [
+        640,
+        480
+      ]
+    },
+    "west": {
+      "source": "west.png",
+      "source_bytes": 752260,
+      "source_sha256": "7b60b197e6e19d7c2467be135432605ca123d6fa78f2c86e8ae11a4031d4da8f",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "e7fec23baa5d11632993931686638de0f0480f15cfb8ff7ab144d820e2348ff7",
+      "fresh_png_byte_exact": false,
+      "preview": "west-640.webp",
+      "preview_bytes": 2978,
+      "preview_sha256": "aa93b253a594c89ab342e525ced4c42502b22766b3f761a343713ba20834aa16",
+      "preview_dimensions": [
+        640,
+        480
+      ]
+    },
+    "east": {
+      "source": "east.png",
+      "source_bytes": 751106,
+      "source_sha256": "dbc9481da07406c744881eeeb46a70c77066a3e69ae18f9adbf75c0c2a7dcc7c",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "a3e167007c58bbba4ccdd8a9bb49fc52a693bc09d35b7cc7dcc55a382f6be84d",
+      "fresh_png_byte_exact": false,
+      "preview": "east-640.webp",
+      "preview_bytes": 3374,
+      "preview_sha256": "c43b5b6a80241bbfd65fd969a40fa7551a45d091076b06d657a54a5430b1251e",
+      "preview_dimensions": [
+        640,
+        480
+      ]
+    },
+    "top": {
+      "source": "top.png",
+      "source_bytes": 937395,
+      "source_sha256": "1cf3f2dc2f6983fbdca00e6095b6e5bc440bd87edd77695a2b6bb14a99fd2552",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "8cac47ea648523b6eea116aaa1b8ae2898802f84fb390663fed68ad2213857a6",
+      "fresh_png_byte_exact": false,
+      "preview": "top-640.webp",
+      "preview_bytes": 2612,
+      "preview_sha256": "69a2527c6163ddabb3df48687ab1e1174fcce17039276b36515cd31653704021",
+      "preview_dimensions": [
+        640,
+        480
+      ]
+    },
+    "entry-detail": {
+      "source": "entry-detail.png",
+      "source_bytes": 1526125,
+      "source_sha256": "06d3cdb8e22675cfd7b92ba372db04ad254e7c9f2f318c95998b21eacbae63d3",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "a02acdf3672d94ee30b7d6e4965dba754b95be45e5b542cde7943c280589c20f",
+      "fresh_png_byte_exact": false,
+      "preview": "entry-detail-640.webp",
+      "preview_bytes": 24810,
+      "preview_sha256": "48182d27bfa0d7f2d3e6d9f6c3baba1635c77f3c06388c52d2fdc89a642f9f6b",
+      "preview_dimensions": [
+        640,
+        480
+      ]
+    },
+    "facade-detail": {
+      "source": "facade-detail.png",
+      "source_bytes": 1134944,
+      "source_sha256": "a61e9cdf2f565801f1d3648c7963ef8bc402ebc9d025e374565f58b0197e5831",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "02f8a449baa1a1ed5d6880412e17f64eecd3e8189142957f79bb9e202407aa27",
+      "fresh_png_byte_exact": false,
+      "preview": "facade-detail-640.webp",
+      "preview_bytes": 15402,
+      "preview_sha256": "4a90e1d2050fa8c9bc276350d4fa5ba4f12e338e668a235dd7b8ffb2c66170cd",
+      "preview_dimensions": [
+        640,
+        480
+      ]
+    },
+    "roof-detail": {
+      "source": "roof-detail.png",
+      "source_bytes": 1244702,
+      "source_sha256": "0a5712075c1e6741f1e2ebcaeb77912396d697c68d811f599b95f26b09335ac4",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "6ab3e2a94d94874b9c3785044167339b929df0bf0fe4b165970b7a0d58109ee1",
+      "fresh_png_byte_exact": false,
+      "preview": "roof-detail-640.webp",
+      "preview_bytes": 7110,
+      "preview_sha256": "4fce33d2688961a18a9406c142e303c82f42a4a6eb3c7e18626118912d3b3198",
+      "preview_dimensions": [
+        640,
+        480
+      ]
+    }
+  }
+}
