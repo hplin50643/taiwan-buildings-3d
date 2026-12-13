@@ -1,0 +1,122 @@
+{
+  "source_main": "7584a95c114c243b22f8d842d443bc29466fc2b1",
+  "canonical_model": "大專校院/弘光科技大學/校本部/buildings/hku-p-comprehensive-teaching/README.md",
+  "signed_ledger": "大專校院/弘光科技大學/校本部/buildings/hku-p-comprehensive-teaching/CONTINUOUS-ROOFEDGE-SHA256SUMS",
+  "signed_ledger_sha256": "4b12a838edd6a3aa0fbf9ad04929168d7edb7067e276e1e7f70ea9eba64d24a2",
+  "renderer": "Unmodified Blender 4.3.2 Cycles CPU 48: 10 PNG raw byte identical",
+  "renderer_sha256": "7a6c8e09f5ec4d5453665fb297efe030571efb39ead3237c41cf1e36377348f6",
+  "native_manifest_sha256": "7e3b77f8b495fe64f0e91849eebdb56271a7b00c7801eeb02a2939e8d3722f9e",
+  "framing_sha256": "00a1569c405b07974f8d8b84e85c3fe7b26b15b5453a1cd1fdb08b1186373000",
+  "original_scene_reopen_qa_sha256": "86bf43dc6aa022513c17836d1b1fd91ad361bf8e0dc91130953216ca93318e6b",
+  "rebuilt_exact_sha256": {
+    "appearance.3mf": "745ef12d5084c00f9d62a8726b5858d9e5ccfe586dd253e7cc5f4b990613e7f3",
+    "model.stl": "369cd63ba611be6fe51cca721c0b1b8cb198c8cee8a5ef451eed584d6c47a6d4",
+    "palette.json": "132db18476fd06fe7ed893c3532480d960befe05d8ecac0bf06bda9fdac96f8a",
+    "color-mesh.npz": "50b2e18b156203e216b4e83dfaa692af1506f26f24969ec60ab0c7455c527e15"
+  },
+  "scope": "Prior partial material only; no photographic pixels, no inferred side/rear recolor.",
+  "original_bytes": 9679970,
+  "webp_bytes": 87944,
+  "images": [
+    {
+      "name": "preview",
+      "original": "大專校院/弘光科技大學/校本部/buildings/hku-p-comprehensive-teaching/preview.png",
+      "original_bytes": 777707,
+      "original_sha256": "e4ca5452d04b9a7e57fb3067d18b2f43c9b1a87d67d5853003e10a6eda0238f5",
+      "webp": "docs/display/catalog/51209bdd43d76f375cc957aa-640.webp",
+      "webp_bytes": 8240,
+      "webp_sha256": "4b2f4ee4ba16c02413d702faf293496287ae8f61aaef74246549377c289c44e8",
+      "full_resolution_test_lossless_bytes": 264472
+    },
+    {
+      "name": "rear",
+      "original": "大專校院/弘光科技大學/校本部/buildings/hku-p-comprehensive-teaching/rear.png",
+      "original_bytes": 744947,
+      "original_sha256": "8ae16829ebd8105ebe5b3198edfe14c00e4cef67e865a1221883fbea956f3b95",
+      "webp": "docs/display/hku/hku-p-comprehensive-teaching/rear-640.webp",
+      "webp_bytes": 4802,
+      "webp_sha256": "84ed484418f73ed8de55e23947a68d42231476d6263e1f965c5eac64c0e9e868",
+      "full_resolution_test_lossless_bytes": 222230
+    },
+    {
+      "name": "front",
+      "original": "大專校院/弘光科技大學/校本部/buildings/hku-p-comprehensive-teaching/front.png",
+      "original_bytes": 949912,
+      "original_sha256": "e24446af283cefd61d56428dac8016dc7ff301ce1adf3d852da3e149c4a03143",
+      "webp": "docs/display/hku/hku-p-comprehensive-teaching/front-640.webp",
+      "webp_bytes": 10988,
+      "webp_sha256": "20a655bacd9aad0725866b631cdbac67ddb337cd6f09fe4aa10345d4029e77c4",
+      "full_resolution_test_lossless_bytes": 414558
+    },
+    {
+      "name": "back",
+      "original": "大專校院/弘光科技大學/校本部/buildings/hku-p-comprehensive-teaching/back.png",
+      "original_bytes": 888915,
+      "original_sha256": "0ad1536516d314460c74681f15d2724458a4af2d63bfe63595aec87413525339",
+      "webp": "docs/display/hku/hku-p-comprehensive-teaching/back-640.webp",
+      "webp_bytes": 3466,
+      "webp_sha256": "63d9206570f30b28d2a66e455cf3b446dbe66909c2c7ff10257592ef96d9edc8",
+      "full_resolution_test_lossless_bytes": 318760
+    },
+    {
+      "name": "west",
+      "original": "大專校院/弘光科技大學/校本部/buildings/hku-p-comprehensive-teaching/west.png",
+      "original_bytes": 704764,
+      "original_sha256": "a49e9094eb534a0f393a667181ccfcd21a5c2ab7c8dfd8e8eee4061ec2aa7c1d",
+      "webp": "docs/display/hku/hku-p-comprehensive-teaching/west-640.webp",
+      "webp_bytes": 2412,
+      "webp_sha256": "1ba09ffaabce5c0bcff794e664a95e2c092865cb1b5ce673c9b34dca65629607",
+      "full_resolution_test_lossless_bytes": 208420
+    },
+    {
+      "name": "east",
+      "original": "大專校院/弘光科技大學/校本部/buildings/hku-p-comprehensive-teaching/east.png",
+      "original_bytes": 720727,
+      "original_sha256": "ef8c04ac68808b5c821c6174dfd7de8b5793ffd1e09fddc19f6a3b5730af952f",
+      "webp": "docs/display/hku/hku-p-comprehensive-teaching/east-640.webp",
+      "webp_bytes": 3864,
+      "webp_sha256": "43f56eb7eb34e38a1111cf0dc0df93a58a22f3d5dbb888505674e714d5140a5a",
+      "full_resolution_test_lossless_bytes": 226004
+    },
+    {
+      "name": "top",
+      "original": "大專校院/弘光科技大學/校本部/buildings/hku-p-comprehensive-teaching/top.png",
+      "original_bytes": 1138191,
+      "original_sha256": "d978dca668020c59e10ee4c4ab27175c35bde6389f2ffd987410d59ca091de76",
+      "webp": "docs/display/hku/hku-p-comprehensive-teaching/top-640.webp",
+      "webp_bytes": 4550,
+      "webp_sha256": "30598f68d2f1e2e269f1621baef58a95b67b5dfbc76c08fc689e83840e949bd0",
+      "full_resolution_test_lossless_bytes": 500606
+    },
+    {
+      "name": "entry-detail",
+      "original": "大專校院/弘光科技大學/校本部/buildings/hku-p-comprehensive-teaching/entry-detail.png",
+      "original_bytes": 1224127,
+      "original_sha256": "0480109bc5b18c41e5421029f2edb5ae753b8065b06ff4a21fa4ac79c05fa403",
+      "webp": "docs/display/hku/hku-p-comprehensive-teaching/entry-detail-640.webp",
+      "webp_bytes": 14816,
+      "webp_sha256": "9b56d7149609a427f8e93e8b8d7e6a9ebde3f2316a0f5fccd7819b8a28ee1a35",
+      "full_resolution_test_lossless_bytes": 635180
+    },
+    {
+      "name": "facade-detail",
+      "original": "大專校院/弘光科技大學/校本部/buildings/hku-p-comprehensive-teaching/facade-detail.png",
+      "original_bytes": 1182574,
+      "original_sha256": "fe38b589cf19a409a61c8445081a468d53fc3e29b2e9a1a3736c762c26909b33",
+      "webp": "docs/display/hku/hku-p-comprehensive-teaching/facade-detail-640.webp",
+      "webp_bytes": 14412,
+      "webp_sha256": "8c787653fb92017e4abcd326c6421416e15c308ec0f7e97e9ec430f1dc4a8a46",
+      "full_resolution_test_lossless_bytes": 598788
+    },
+    {
+      "name": "roof-detail",
+      "original": "大專校院/弘光科技大學/校本部/buildings/hku-p-comprehensive-teaching/roof-detail.png",
+      "original_bytes": 1348106,
+      "original_sha256": "446ae63a139cb7552264dea192c775e69be8270bcb013eec51d1e3481a909723",
+      "webp": "docs/display/hku/hku-p-comprehensive-teaching/roof-detail-640.webp",
+      "webp_bytes": 20394,
+      "webp_sha256": "3c599e65f13d45c1ffe147a8445b55b4ba9d46b54761f72176c53c1fc634624e",
+      "full_resolution_test_lossless_bytes": 670024
+    }
+  ]
+}
