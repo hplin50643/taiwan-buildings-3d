@@ -1,0 +1,83 @@
+{
+  "source_commit": "7d2e2b19894284f558e1a3370ed97070592a19eb",
+  "scope": "Current model display only. Original model, original PNGs, checksums and canonical README unchanged.",
+  "method": "Blender 4.3.2 unmodified published render script, exact published mesh and construction parts, independently renders all 6 with pixel equality; preserved current catalog cover.",
+  "scene_sha256": "de39a4b5886d0a80d5fd7c0eb9643a2d10e691a873480a854223e9dc069ff371",
+  "published_renderer_sha256": "3fbd7a096ab70564612621b4f751853e60fd74b069d05bf72b8ddc96ed1476c1",
+  "mesh_sha256": "34daa8210044524d221456c554f6b11679294b740c96b7659e5f0a6cd30822b4",
+  "checksummed_originals": 36,
+  "views": {
+    "front": {
+      "png": "大專校院/華梵學校財團法人華梵大學/校本部/buildings/hfu-yunshan-pavilion/previews/front.png",
+      "png_git_blob": "3576a17cc6d001dcda72386e40ba64e39f16a26d",
+      "png_sha256": "a2fcc7abaf28a7d78073d96d0569be9c2ee10e05db9d7fa9992f483186a1e84e",
+      "png_bytes": 1223180,
+      "source_rgba_sha256": "37bc6e236d8f0d3d6a96f7baa1e07e362261cfabc8a8c975ffe8a73c6c15fde8",
+      "rerender_png_sha256": "9016577e479cba9a109256b9ae105fd51be1be792fdb2c9c16309056b12f8444",
+      "rerender_pixels_equal": true,
+      "webp": "docs/display/catalog/8a35ee79d3b9a60cad43cc99-640.webp",
+      "webp_sha256": "36c998da78f35b79e46adee3d1680bddf95609837f10b1e02950d2326f9bb8cc",
+      "webp_bytes": 9710
+    },
+    "front_elevation": {
+      "png": "大專校院/華梵學校財團法人華梵大學/校本部/buildings/hfu-yunshan-pavilion/previews/front_elevation.png",
+      "png_git_blob": "6424f436845e08f7467bc2d94d6ee2c5c20bfa3a",
+      "png_sha256": "356c00de812907b2ef9a1794fa1f166d8baa0669ff85b826ae3c05db47fc0c82",
+      "png_bytes": 1076276,
+      "source_rgba_sha256": "c0d70c4f407bfd8fbd42319417b9c67c9cebb3f0b2fcac70f53b36c74a733200",
+      "rerender_png_sha256": "52b4e66f2e31b222604ada8164a3a8715da27acc7a3a37acc4be6d4388a1f59b",
+      "rerender_pixels_equal": true,
+      "webp": "大專校院/華梵學校財團法人華梵大學/校本部/buildings/hfu-yunshan-pavilion/display/front_elevation-640.webp",
+      "webp_sha256": "8f475a76b17654551f724d110e6d4894b85748a72bebf5ef8cd0b4e1c956975a",
+      "webp_bytes": 3014
+    },
+    "rear": {
+      "png": "大專校院/華梵學校財團法人華梵大學/校本部/buildings/hfu-yunshan-pavilion/previews/rear.png",
+      "png_git_blob": "bca35001c5518eee851d6ed3f61f0170fd15ca8f",
+      "png_sha256": "ec05a79e3a901d15e8508330cb1f2895a92a728fb07e3d5eaae07390431f78e2",
+      "png_bytes": 1222321,
+      "source_rgba_sha256": "89c7ff541c502542d755b1dff00924cbee65ad0be68376d71dc474d3f4836dfd",
+      "rerender_png_sha256": "b92168fbc1d7c3e3ac267636f981277e14dba4b7161445f4a10523ef1fc3fc8e",
+      "rerender_pixels_equal": true,
+      "webp": "大專校院/華梵學校財團法人華梵大學/校本部/buildings/hfu-yunshan-pavilion/display/rear-640.webp",
+      "webp_sha256": "3961173640204d2828c6f8910755ce8c894da5250bcba1de572d6a8e94fcefd5",
+      "webp_bytes": 9762
+    },
+    "left_end": {
+      "png": "大專校院/華梵學校財團法人華梵大學/校本部/buildings/hfu-yunshan-pavilion/previews/left_end.png",
+      "png_git_blob": "9dfeb9c1bc0a01e47d852cd598bf9f578f904e91",
+      "png_sha256": "2c2819936941909118524ea07d6c911f7f1cae441d5d6b0b861637aff616cc36",
+      "png_bytes": 1221399,
+      "source_rgba_sha256": "73ca9a3be658af9e0efa7c6afa5b090624e904e6cfa761a4dad82e47666f5fcc",
+      "rerender_png_sha256": "3df6b254730c9c7de9232673800bd1c502870f35012d0e44a65f95fb492162e5",
+      "rerender_pixels_equal": true,
+      "webp": "大專校院/華梵學校財團法人華梵大學/校本部/buildings/hfu-yunshan-pavilion/display/left_end-640.webp",
+      "webp_sha256": "c47dc4625b81625621bafd8ac22cc121d55406b4a900a430173d6b76bab9be78",
+      "webp_bytes": 10094
+    },
+    "top": {
+      "png": "大專校院/華梵學校財團法人華梵大學/校本部/buildings/hfu-yunshan-pavilion/previews/top.png",
+      "png_git_blob": "65ad013c65c5cb385c3189dab8d2be2ba9aa3c06",
+      "png_sha256": "415edebb3fc61a2d09a4ea5f39d322472d413d11139de95856a2dc835e179c1e",
+      "png_bytes": 1208505,
+      "source_rgba_sha256": "847d390d5c1a7a6c1a7330fd25e90d845de62f4cd5147f1fbbf0b3cbba1c80bc",
+      "rerender_png_sha256": "1d885e794a5d9f8f2f24213ba41c3111cbe25d0881f5a3320a838848f8ec44cd",
+      "rerender_pixels_equal": true,
+      "webp": "大專校院/華梵學校財團法人華梵大學/校本部/buildings/hfu-yunshan-pavilion/display/top-640.webp",
+      "webp_sha256": "2a2cf3ec3e12394e26014fb96c19e34e78753d090a55a23684d4ac881cd43cfe",
+      "webp_bytes": 2828
+    },
+    "entry_detail": {
+      "png": "大專校院/華梵學校財團法人華梵大學/校本部/buildings/hfu-yunshan-pavilion/previews/entry_detail.png",
+      "png_git_blob": "ce6d741d3c47ab92338d7aa3c07c882c4a4bb6be",
+      "png_sha256": "c1e16a746b3805ec4e31c67c4ed368b7375a873fcad00e46b54134f459005d3c",
+      "png_bytes": 1244637,
+      "source_rgba_sha256": "fd0639c6c49aa66bb1b9505e1320e0a54750205e1bbd9ed1852ccdf155fead18",
+      "rerender_png_sha256": "b0efe182e4bc8955a077d34cd69e2a5b45057aa17b618001f2e647a87f753f76",
+      "rerender_pixels_equal": true,
+      "webp": "大專校院/華梵學校財團法人華梵大學/校本部/buildings/hfu-yunshan-pavilion/display/entry_detail-640.webp",
+      "webp_sha256": "055086bdc6440cad30c924acb90f3ac9c326807dc8568713b91da551eb77a15e",
+      "webp_bytes": 7598
+    }
+  }
+}
