@@ -2,9 +2,13 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+| 視角 1 | 視角 2 | 視角 3 |
 | :---: | :---: | :---: |
-| ![候選實際 STL 斜視圖](previews/v1/oblique.png) |  |  |
+| [![正面](display-latest/front-640.webp)](display-latest/front.webp)<br>正面 | [![整棟斜視](display-latest/oblique-640.webp)](display-latest/oblique.webp)<br>整棟斜視 | [![背面](display-latest/rear-640.webp)](display-latest/rear.webp)<br>背面 |
+| [![頂視](display-latest/top-640.webp)](display-latest/top.webp)<br>頂視 | [![左端](display-latest/left-640.webp)](display-latest/left.webp)<br>左端 | [![入口細節](display-latest/entry-detail-640.webp)](display-latest/entry-detail.webp)<br>入口細節 |
+| [![左端總覽](display-latest/left-overview-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/d56f7718ae26d5a86ca849debc1831ab66b71282/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%AE%9C%E8%98%AD%E5%A4%A7%E5%AD%B8/%E7%A5%9E%E8%BE%B2%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/niu-cultivation-hall-restored/side-color-20261120/after-left-overview.png)<br>左端總覽 | [![左端簷底細節](display-latest/left-eave-detail-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/d56f7718ae26d5a86ca849debc1831ab66b71282/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%AE%9C%E8%98%AD%E5%A4%A7%E5%AD%B8/%E7%A5%9E%E8%BE%B2%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/niu-cultivation-hall-restored/side-color-20261120/after-left-eave-detail.png)<br>左端簷底細節 |   |
+
+點圖可看原尺寸：六個全景角度是無失真 WebP，兩張補色檢核圖連到固定版的原始 PNG。[最新展示圖來源與像素校驗](display-latest/render-identity.json) · [展示圖 SHA256SUMS](display-latest/SHA256SUMS)。
 
 本件是 **2016 修復後一層主體的低細節外觀近似**。固定 STL 已獨立有條件 GO，毫米場景增量亦獨立 GO；尚未實體試印或拆支撐。Library 身分寫回／官方回驗未完成，依使用者取消額外備份門檻，已不再作為本次 GitHub 發布阻擋；未宣稱 Library 已驗證。它不是 1934 原狀復原或 2026 測繪復刻；沒有官方米制尺寸或可靠比例尺。發布範圍與歷史判定見 [發布說明](PUBLICATION.md)。
 
@@ -13,16 +17,11 @@
 
 ## 本次補色：模型左端主屋簷底
 
-本次只把模型 **左端主屋簷底的兩個既有三角**（297、322，約 330.926 mm²）從原灰牆材質改用**同一個既有木色材質**。不新增材質，也不改 1,832 個原三角的幾何或原 STL／OBJ。前後簷下既有木色、瓦、窗、牆、入口、底座及其他檐底均保持原樣；原代表圖及原 Blender 場景保留。
+本次只把模型 **左端主屋簷底的兩個既有三角**（297、322，約 330.926 mm²）從原灰牆材質改用**同一個既有木色材質**。不新增材質，也不改 1,832 個原三角的幾何或原 STL／OBJ。前後簷下既有木色、瓦、窗、牆、入口、底座及其他檐底均保持原樣；原代表圖及原 Blender 場景作歷史核對保留。
 
 [新版 Blender](side-color-20261120/models/v1/scene.blend) · [新版六材 3MF](side-color-20261120/model-colored.3mf) · [色域與官方來源](side-color-20261120/domain.json)
 
-| 補色前 | 補色後 |
-| :---: | :---: |
-| ![補色前左端總覽](side-color-20261120/before-left-overview.png) | ![補色後左端總覽](side-color-20261120/after-left-overview.png) |
-| 同角度，含整棟與原底座。 | 僅左端檐底使用既有木色。 |
-| ![補色前左簷底細節](side-color-20261120/before-left-eave-detail.png) | ![補色後左簷底細節](side-color-20261120/after-left-eave-detail.png) |
-| 局部裁切，原淺色檐底。 | 棕色檐底接到既有前簷，瓦面、灰牆、窗及牆下原斜灰分界未動。 |
+上方左端總覽與簷底細節均為補色後。舊版的補色前後對照保存在[固定版本的原發布文件](https://github.com/hplin50643/taiwan-buildings-3d/blob/d56f7718ae26d5a86ca849debc1831ab66b71282/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%AE%9C%E8%98%AD%E5%A4%A7%E5%AD%B8/%E7%A5%9E%E8%BE%B2%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/niu-cultivation-hall-restored/README.md)，保留原工程證據，不列作現行展示。
 
 [宜大校友服務中心外部景觀](https://minute.niu.edu.tw/p/405-1023-17227,c2403.php)的修復後照片可分辨瓦下暖暗棕的檐板及短托、上方灰瓦與下方灰牆。原網格的 45° 倒角只代表低細節簷底，不是實測木板、樑或排水槽剖面。入口左短簷不足以分辨下緣與簷溝，右端證據也不完整，兩處皆不染。左外牆底的斜灰界是原牆裙分類近似，本輪未校正，並非真實牆裙邊界。僅反映 2016 修復後的外觀線索；相簿未標拍攝日期，不稱 1934 原貌、2026 現況或校準色票。來源照片與 PDF 頁面不隨包。
 
@@ -48,13 +47,8 @@
 - [參數與估計](parameters.json)、[來源與採用特徵](SOURCE-CREDITS.md)、[幾何估計／簡化](ESTIMATES-AND-SIMPLIFICATIONS.md)。
 - [原創生成程式](source/build_model.py)、[OBJ](models/v1/model.obj)、[可編輯 Blender 場景](models/v1/scene.blend)。
 - 場景明設 `METRIC`、`scale_length=0.001`、`MILLIMETERS`；網格與物件未縮放。166 × 111 × 54.4 的座標按 mm 解讀，已檢查實際物理尺寸及 evaluated 世界三角形與 STL 相同。
-- [正面](previews/v1/front.png)、[左端](previews/v1/left.png)、[背面](previews/v1/rear.png)、[頂視](previews/v1/top.png)、[入口細節](previews/v1/entry-detail.png)。預覽重新載入實際 STL；色彩只供辨識，STL 不含色彩。
+- [固定版本的原 STL 預覽](https://github.com/hplin50643/taiwan-buildings-3d/tree/d56f7718ae26d5a86ca849debc1831ab66b71282/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%AE%9C%E8%98%AD%E5%A4%A7%E5%AD%B8/%E7%A5%9E%E8%BE%B2%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/niu-cultivation-hall-restored/previews/v1)是補色前的幾何與渲染紀錄；現行展示用的是上方補色後場景。STL 不含色彩。
 - [最初尖屋脊及真實失敗記錄](qa/initial-tip-check/README.md) 僅供追溯，不是建議列印檔。
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 正面<br>![正面](previews/v1/front.png) | 左端<br>![左端](previews/v1/left.png) | 背面<br>![背面](previews/v1/rear.png) |
-| 頂視<br>![頂視](previews/v1/top.png) | 入口細節<br>![入口細節](previews/v1/entry-detail.png) |  |
 
 在安裝 [依賴版本](requirements.txt) 的 Python 環境，從本模型包目錄執行：
 
