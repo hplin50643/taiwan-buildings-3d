@@ -18,17 +18,17 @@
 
 |  |  |  |
 | :---: | :---: | :---: |
-| [![模型正面立體預覽](display/front-640.webp)](previews/front.png) | [![模型正立面預覽](display/front_elevation-640.webp)](previews/front_elevation.png) |  |
+| [![模型正面立體預覽](display/front-640.webp)](previews/front.webp) | [![模型正立面預覽](display/front_elevation-640.webp)](previews/front_elevation.webp) |  |
 | 模型正面立體預覽 | 模型正立面預覽 |  |
 
 
-點擊可開啟同視角的原尺寸渲染。 [展示圖來源與校驗](display/preview-proof.json)。
+點擊可開啟同視角的原尺寸渲染。 [現行原尺寸圖的無損校驗](display/lossless-proof.json)；[縮圖初次發布的來源紀錄](display/preview-proof.json)。
 
 ## 檔案
 - `model.stl`：單色單連通封閉網格。
 - `model.3mf`：同幾何附四色基本材質。
 - `scene.blend`：同網格、燈光相機與隱藏可編輯建構零件。
-- `previews/`：6張 Blender 實際網格渲染，並非來源照片。
+- `previews/`：6 張原尺寸無損 WebP，來自 Blender 實際網格渲染，並非來源照片。
 - `build_model.py`：P 參數可修改；`parameters.json`記錄本次參數，修改應在腳本P中進行。
 
 尺寸123×123×62.2 mm；6708三角。無實體試印；懸挑屋面、細肋與柱的列印方向和支撐仍需切片驗證。QA僅證明幾何、格式與重建一致，不證明考據精度。

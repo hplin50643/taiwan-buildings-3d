@@ -1,0 +1,95 @@
+{
+  "schema": "lossless-webp-render-binding-v1",
+  "archive_commit": "d2c8933a82ffa5b177f72aa2e18f1dab048f6982",
+  "archive_ledger": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d2c8933a82ffa5b177f72aa2e18f1dab048f6982/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/nycu-zhenwu-pavilion-historical/SHA256SUMS",
+  "archive_ledger_sha256": "e3d996d1a52e6792b3005adf4ce9cf2b141b0bac3a98aff5751f792311e70434",
+  "archive_render_binding_qa": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d2c8933a82ffa5b177f72aa2e18f1dab048f6982/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/nycu-zhenwu-pavilion-historical/RENDER-BINDING-QA.json",
+  "archive_source_visual_qa": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d2c8933a82ffa5b177f72aa2e18f1dab048f6982/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/nycu-zhenwu-pavilion-historical/SOURCE-VISUAL-QA.json",
+  "render_manifest_sha256": "c87437442021af13679aff960e2b6440e56b75d19609039ecc9bd846a82fe314",
+  "views": {
+    "entry_detail": {
+      "webp_bytes": 579020,
+      "webp_sha256": "357ddd0447bd5d9e47be77ea81925d121bc96f29ef1a6acdb53e8017ce0af6f1",
+      "decoded_rgba_sha256": "48abd7fa6552ee6189f90bcb06a3c969814dffea90a510c542775447675bed0a",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "original_png_bytes": 1393691,
+      "original_png_sha256": "f7448a265f89eed1485b69cbf335a124d4b0ea2481c37e3811771e00743576e0",
+      "original_png_archive": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d2c8933a82ffa5b177f72aa2e18f1dab048f6982/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/nycu-zhenwu-pavilion-historical/previews/entry_detail.png",
+      "original_binding_sha256": "d2efb65fcddb7b8632cc3ce97aaa155e9614e6881ff3569adb981d9d84edf1a4",
+      "fresh_native_png_encoded_identical": false
+    },
+    "front": {
+      "webp_bytes": 400794,
+      "webp_sha256": "dcfa2f83f2e7ed40fc1b1182422dbd4c8bd1bcbbd15c234176eadfc7eea9c7b8",
+      "decoded_rgba_sha256": "8ceda463becf878834fc9a0f77420b9e56b5c0d2c24041ed8689e798016cb01c",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "original_png_bytes": 1267019,
+      "original_png_sha256": "a62278fd437908802b140d0195becb5e1d53fcb4d1f090f557d156f6b0a260b7",
+      "original_png_archive": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d2c8933a82ffa5b177f72aa2e18f1dab048f6982/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/nycu-zhenwu-pavilion-historical/previews/front.png",
+      "original_binding_sha256": "77f601677624f60c511909e81860587ba7693ff3d490e4bc4f7d25e7adbca30e",
+      "fresh_native_png_encoded_identical": false
+    },
+    "front_elevation": {
+      "webp_bytes": 260516,
+      "webp_sha256": "20e1bff1a07f762ea0bd3fd6414b9e3d3d69a5c589ed0125d7fc8f2cd2c3fbbe",
+      "decoded_rgba_sha256": "4a9be837750349f9d88526fc22b3b07f9d7cb9f034a06eb02619ccb49497c8fb",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "original_png_bytes": 1150123,
+      "original_png_sha256": "71bd554f690ac001d3391aa3825d679808eb3d3f456558b9457b1c2f1b289eac",
+      "original_png_archive": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d2c8933a82ffa5b177f72aa2e18f1dab048f6982/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/nycu-zhenwu-pavilion-historical/previews/front_elevation.png",
+      "original_binding_sha256": "b47efe7383dd768e82c3ec67160af47c56564786b5da0b055f27155df3411541",
+      "fresh_native_png_encoded_identical": false
+    },
+    "left_end": {
+      "webp_bytes": 343334,
+      "webp_sha256": "72cbf34ad72e79c1c4f9ade553cf7eefda6441e06422ead487916a84e11fff52",
+      "decoded_rgba_sha256": "d2726d4ea0d25a075c17fd7afd1fa46937c2f68c31db69e29991539f15bf83e4",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "original_png_bytes": 1221733,
+      "original_png_sha256": "5ce75368a1b0e8f8b91c210ba819319aefbfd149a013da604ca174a45c918a06",
+      "original_png_archive": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d2c8933a82ffa5b177f72aa2e18f1dab048f6982/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/nycu-zhenwu-pavilion-historical/previews/left_end.png",
+      "original_binding_sha256": "ea4ecacfe4a4e1f4ba7a1a55bba8da4acdbfe4b8cf505a6f24c13eb8e8e72bc1",
+      "fresh_native_png_encoded_identical": false
+    },
+    "rear": {
+      "webp_bytes": 403362,
+      "webp_sha256": "65f57fa407a2d20ed21542339c1c16ca9e9d7eadd536ae1d53de50f58a104ffc",
+      "decoded_rgba_sha256": "e29cc2fe31cd60eb81620780d14a26285594973c43c92780e52b32384c3a940d",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "original_png_bytes": 1270512,
+      "original_png_sha256": "5000f667684f756e3849846919664a0755686196d77893910e220ad9b7efb82d",
+      "original_png_archive": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d2c8933a82ffa5b177f72aa2e18f1dab048f6982/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/nycu-zhenwu-pavilion-historical/previews/rear.png",
+      "original_binding_sha256": "bea58d34d00b9a70617b9dabbded8de5427cb3301e26b828293099892801b900",
+      "fresh_native_png_encoded_identical": false
+    },
+    "top": {
+      "webp_bytes": 549030,
+      "webp_sha256": "42d1648a3e9962d550e11cdc72441580cd42c14a3b5ae5583eef20042e08490c",
+      "decoded_rgba_sha256": "f011252210bd30b9d0e8e3cab1d70b6c7f94e7dd6ad7148214c581ee1fc9921b",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "original_png_bytes": 1371345,
+      "original_png_sha256": "0153585a65177d595deecf0e55723604bdc2b8d89424864a348e2aa9f32b8796",
+      "original_png_archive": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d2c8933a82ffa5b177f72aa2e18f1dab048f6982/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/nycu-zhenwu-pavilion-historical/previews/top.png",
+      "original_binding_sha256": "afd331ffa7f33931cdaa952f7ba69fa0502e1edbf3c80426e68bbfd50eca9a09",
+      "fresh_native_png_encoded_identical": false
+    }
+  }
+}
