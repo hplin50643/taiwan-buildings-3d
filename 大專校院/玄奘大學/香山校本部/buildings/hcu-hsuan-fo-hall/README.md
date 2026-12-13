@@ -4,9 +4,9 @@
 
 | 東南整體 | 西北／北通廊截斷 | 東立面 |
 |---|---|---|
-| ![東南實mesh](previews/front.png) | ![西北、北共享通廊外緣為鄰棟省略邊界，沒有新增柱](previews/rear.png) | ![東立面](previews/elevation.png) |
+| [![東南實mesh](display/front-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/267ee88fea422b2ea39e2f18e8cadd18033f2615/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%8E%84%E5%A5%98%E5%A4%A7%E5%AD%B8/%E9%A6%99%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hcu-hsuan-fo-hall/previews/front.png) | [![西北、北共享通廊外緣為鄰棟省略邊界，沒有新增柱](display/rear-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/267ee88fea422b2ea39e2f18e8cadd18033f2615/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%8E%84%E5%A5%98%E5%A4%A7%E5%AD%B8/%E9%A6%99%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hcu-hsuan-fo-hall/previews/rear.png) | [![東立面](display/elevation-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/267ee88fea422b2ea39e2f18e8cadd18033f2615/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%8E%84%E5%A5%98%E5%A4%A7%E5%AD%B8/%E9%A6%99%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hcu-hsuan-fo-hall/previews/elevation.png) |
 | 鳥瞰 | 西南整體 | |
-| ![鳥瞰；北外緣截斷](previews/top.png) | ![西端兩小百葉與南側](previews/left_oblique.png) | |
+| [![鳥瞰；北外緣截斷](display/top-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/267ee88fea422b2ea39e2f18e8cadd18033f2615/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%8E%84%E5%A5%98%E5%A4%A7%E5%AD%B8/%E9%A6%99%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hcu-hsuan-fo-hall/previews/top.png) | [![西端兩小百葉與南側](display/left_oblique-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/267ee88fea422b2ea39e2f18e8cadd18033f2615/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%8E%84%E5%A5%98%E5%A4%A7%E5%AD%B8/%E9%A6%99%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hcu-hsuan-fo-hall/previews/left_oblique.png) | |
 
 **2025論文所示整修完工單棟外觀近似；非測繪、非2026現況認證。** 場域：玄奘大學香山校本部旁慈恩精舍／玄奘文教園區；2025-05-07啟用，照片原拍日期未知。
 
