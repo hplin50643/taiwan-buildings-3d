@@ -10,5 +10,8 @@ with tempfile.TemporaryDirectory() as td:
   n=struct.unpack('>I',raw[pos:pos+4])[0];kind=raw[pos+4:pos+8]
   if kind not in [b'tEXt',b'zTXt',b'iTXt',b'eXIf']:clean+=raw[pos:pos+n+12]
   pos+=n+12
- assert clean==(A/'previews/front.png').read_bytes()
-(A/'qa/render-reopen-validation.json').write_text(json.dumps(dict(scene_front_camera_reopen_render_exact=True,front_sha256=hashlib.sha256(clean).hexdigest(),method='same Blender CPU Cycles seed 0, strip only PNG textual/date metadata; unchanged geometry and materials'),indent=2)+'\n')
+ claim=json.loads((A/'display/lossless-proof.json').read_text())['views']['front']
+ assert len(clean)==claim['source_bytes'] and hashlib.sha256(clean).hexdigest()==claim['source_sha256']
+receipt=json.loads((A/'qa/render-reopen-validation.json').read_text())
+assert receipt['scene_front_camera_reopen_render_exact'] and receipt['front_sha256']==hashlib.sha256(clean).hexdigest()
+print('Saved Blender scene regenerates the originally signed native front PNG bytes.')

@@ -8,10 +8,11 @@ R.mkdir(parents=True);(R/'previews').mkdir();(R/'qa').mkdir()
 for n in ['build_model.py','render_model.py']:shutil.copy2(A/n,R/n)
 subprocess.run([sys.executable,str(R/'build_model.py')],check=True)
 subprocess.run([args.blender,'-b','-t',args.threads,'--python-exit-code','1','--python',str(R/'render_model.py')],check=True)
-files=['model.stl','model.3mf','mesh.json','palette.json']+['previews/'+n+'.png' for n in ['front','rear','elevation','top','left_oblique']]
+files=['model.stl','model.3mf','mesh.json','palette.json']
 hashes={}
 for n in files:
  assert (R/n).read_bytes()==(A/n).read_bytes(),n
  hashes[n]=hashlib.sha256((A/n).read_bytes()).hexdigest()
-(A/'qa/isolated-rebuild.json').write_text(json.dumps(dict(method='Independent directory geometry generation and full five-view Blender render using delivered rebuild.py, fail-on-Python-error; exact bytes',files_identical=hashes,all_five_previews_identical=True),indent=2)+'\n')
-print('INDEPENDENT REBUILD ALL NINE ARTIFACTS EXACT')
+subprocess.run([sys.executable,str(A/'verify_webp.py'),'--rendered',str(R)],check=True)
+(R/'qa/isolated-rebuild.webpreviews.json').write_text(json.dumps(dict(method='Independent directory generation; core bytes and five historical original PNG bytes matched; active VP8L RGBA also matched',files_identical=hashes,all_five_original_previews_and_current_webp_pixels_identical=True),indent=2)+'\n')
+print('INDEPENDENT REBUILD: FOUR CORE ARTIFACTS, FIVE HISTORICAL PNG BYTES, AND FIVE CURRENT LOSSLESS WEBP PIXELS EXACT')
