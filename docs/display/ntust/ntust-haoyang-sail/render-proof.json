@@ -1,0 +1,305 @@
+{
+  "base": "042416426de0f7fae7304ad4d179254d3d8f0498",
+  "package_relative": "../../../../大專校院/國立臺灣科技大學/校本部/buildings/ntust-haoyang-sail",
+  "renderer": "Original Blender 4.3.2 saved scene and independent original unmodified public renderer reproduced all 10 approved decoded RGBA. Gallery is external to the signed original model package.",
+  "native": {
+    "scene_sha256": "f838df63693f48acf08b4604e2b5e34d5ac9930681ed37c4002741f975b3bdc3",
+    "stl_sha256": "7519576d2584246bb55c3b159c2226ff2081553c22b70ae74d8f6243feac0103",
+    "mesh_sha256": "b6823140fdff384e93b7532b45f0ad363bf2839e6bea0cd731615ad9a080e52a",
+    "faces": 5600,
+    "material_counts": [
+      1300,
+      4300
+    ],
+    "blend_version": "4.3.2",
+    "hidden_caption_and_backing": true,
+    "exact_scene_npz": true,
+    "exact_stl_triangle_coordinates": true,
+    "unpacked_external_image_count": 0,
+    "camera": {
+      "preview": {
+        "location": [
+          220,
+          -330,
+          230
+        ],
+        "target": [
+          0,
+          0,
+          75
+        ],
+        "ortho": 351.6767578125,
+        "sha256": "7786be326e5f12e901d9dbc4fb7c67ebeb2dde7bf5e1608189b452fdb6eddf1f"
+      },
+      "rear": {
+        "location": [
+          220,
+          330,
+          230
+        ],
+        "target": [
+          0,
+          0,
+          75
+        ],
+        "ortho": 351.6767578125,
+        "sha256": "aeb3ce0591c4e6e7eaff6b363bc6319337e2efff740abbfdd9928d732ac553f4"
+      },
+      "front": {
+        "location": [
+          0,
+          -550,
+          75
+        ],
+        "target": [
+          0,
+          0,
+          75
+        ],
+        "ortho": 279.1723327636719,
+        "sha256": "e0d69cd69959aa0887ddbb2a6884ebc24f3efb6c35b2a35476cc74349d81f549"
+      },
+      "back": {
+        "location": [
+          0,
+          550,
+          75
+        ],
+        "target": [
+          0,
+          0,
+          75
+        ],
+        "ortho": 279.1723327636719,
+        "sha256": "9673c3f5d32f0cce286983804324463cacf826de5084cc27331ea2c6fffd8df5"
+      },
+      "west": {
+        "location": [
+          -550,
+          0,
+          75
+        ],
+        "target": [
+          0,
+          0,
+          75
+        ],
+        "ortho": 279.1723327636719,
+        "sha256": "7d6245e637d4f3a48dd5acc064c908ea49c712eed9155ac91a318189229923bc"
+      },
+      "east": {
+        "location": [
+          550,
+          0,
+          75
+        ],
+        "target": [
+          0,
+          0,
+          75
+        ],
+        "ortho": 279.1723327636719,
+        "sha256": "22ea2f0b2933847c12600c2ca70797282823d2e0f49effe30b34b3df40d09858"
+      },
+      "top": {
+        "location": [
+          0,
+          0,
+          550
+        ],
+        "target": [
+          0,
+          0,
+          75
+        ],
+        "ortho": 190.0,
+        "sha256": "c51c99865cfa35ed15858efc82d6764970d762da1bb7c84c1bb8c38ddc07fe8e"
+      },
+      "entry-detail": {
+        "location": [
+          95,
+          -155,
+          70
+        ],
+        "target": [
+          15,
+          -20,
+          16
+        ],
+        "ortho": 85.0,
+        "sha256": "d997819fe8daa2f8afd62687e202b64d1867eac67c7e75ce74edbed140e042ed"
+      },
+      "facade-detail": {
+        "location": [
+          70,
+          -180,
+          130
+        ],
+        "target": [
+          0,
+          -33,
+          85
+        ],
+        "ortho": 105.0,
+        "sha256": "3eb17abb04828b6d0e98f5d6903b88c222c6a1db585a67a6e949c086f565c6d0"
+      },
+      "roof-detail": {
+        "location": [
+          125,
+          -170,
+          95
+        ],
+        "target": [
+          23,
+          -23,
+          23
+        ],
+        "ortho": 65.0,
+        "sha256": "00f96d2c8989a2ea64dd9315818bea03eff847ce6428ee54ba5c8600dd7aee31"
+      }
+    }
+  },
+  "encoder": {
+    "pillow": "13.0.0",
+    "libwebp": "1.6.0",
+    "quality": 92,
+    "method": 6,
+    "width": 640,
+    "height": 480
+  },
+  "historical_freeze_mismatches_preserved": [
+    "DELIVERY-QA.json",
+    "SHA256SUMS",
+    "SHA256SUMS.txt",
+    "back.png",
+    "east.png",
+    "entry-detail.png",
+    "facade-detail.png",
+    "front.png",
+    "preview.png",
+    "rear.png",
+    "render_color.py",
+    "roof-detail.png",
+    "scene.blend",
+    "top.png",
+    "west.png"
+  ],
+  "locks": {
+    "SHA256SUMS": "6304cd2f6c76b63a2f693244d63846a5894704ad864dc83ca257d8efaab4752e",
+    "SHA256SUMS.txt": "cc3f0589202478f90562b2b2bd5d1a2731e8ca494a99fc0da5d1f37482d17e57",
+    "FREEZE-MANIFEST.json": "3ab8d30a8a6b2e2fe2b432bbc8b886f2dfdadefaa54b321f306fd9016d302e1c",
+    "PUBLICATION-SUPPLEMENT-MANIFEST.json": "83d5338524766345b68e3de4f30767bb0f28ede429e9b5bbe5a6e38cc2816bb5",
+    "CHECKSUM-SCOPE.md": "17c4552c087a1697375128097c5bee8cb68482f5f1661234ff7ce8bfdebdb815",
+    "README.md": "8afe299d67598b29e577ab37387f09639ab021004465950d7bffbedafcef322f",
+    "README.zh-TW.md": "8afe299d67598b29e577ab37387f09639ab021004465950d7bffbedafcef322f",
+    "COLOR-SOURCE-REGISTER.json": "6842c18a271fad4fbbb60e9ad3f0a8b32125a8653addda7551026d49061c2685",
+    "scene.blend": "f838df63693f48acf08b4604e2b5e34d5ac9930681ed37c4002741f975b3bdc3",
+    "model.stl": "7519576d2584246bb55c3b159c2226ff2081553c22b70ae74d8f6243feac0103",
+    "appearance.3mf": "d7483f8b5c2c5b61d2a0c114d67a14b92e85cab958eae492a628d9ddb8847dec",
+    "color-mesh.npz": "b6823140fdff384e93b7532b45f0ad363bf2839e6bea0cd731615ad9a080e52a",
+    "NO-TEXT-QA.json": "ec4186c8b636e94cfb345111770d4d730cd3a53638b47e297b28489f9e394b0a",
+    "DELIVERY-QA.json": "b1570475e66791a92fdaceceba4e8e6426938bcedf70d07e5135ca6353779609"
+  },
+  "views": {
+    "preview.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/042416426de0f7fae7304ad4d179254d3d8f0498/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ntust-haoyang-sail/preview.png",
+      "thumb": "../../catalog/ab589844790bb4e50a14380c-640.webp",
+      "source_sha256": "4c18cca9e7f5d5a803fd719e4ca67135c1b3659739c96c484326b5ee30e58ad9",
+      "webp_sha256": "adeac8bd30dcc4fd127b15de655a30c7484a08551cf84c6085009f5b1c4dc343",
+      "rgba_sha256": "8f18c068a0a00acda50bc80cb4e0f8fa119828f51acd9c2119bb9c0a1b3627eb",
+      "existing_bytes": 741431,
+      "webp_bytes": 6062,
+      "webp_mean_RGB_error": 0.30327473958333334
+    },
+    "rear.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/042416426de0f7fae7304ad4d179254d3d8f0498/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ntust-haoyang-sail/rear.png",
+      "thumb": "rear-640.webp",
+      "source_sha256": "d7f926a277a2ef72eb835e35f066c69fc6926e591b49cb36bae334eef9f00b80",
+      "webp_sha256": "7af222fc7fb81cc436769b09a97dfe3125f4b92a0149e43f6b0256ee32541808",
+      "rgba_sha256": "f53d39c79e1b1389b9ededa67033638424d7473e36ef2bc1860a2fe0c6ae56fe",
+      "existing_bytes": 734937,
+      "webp_bytes": 5684,
+      "webp_mean_RGB_error": 0.29728515625
+    },
+    "front.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/042416426de0f7fae7304ad4d179254d3d8f0498/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ntust-haoyang-sail/front.png",
+      "thumb": "front-640.webp",
+      "source_sha256": "c8a7c7176ad5a81f190a51401bc89124377c81681bb4c344efc51e93a5a9071c",
+      "webp_sha256": "7ea56f1944e7711e12c9655b1b630b516ef75be42e744dcc67c0c0e480eca64b",
+      "rgba_sha256": "8db08f6c365eb90e4f69a2c2dd7c51277797b3a4feefcf55052a4b39df22cbfa",
+      "existing_bytes": 753739,
+      "webp_bytes": 3268,
+      "webp_mean_RGB_error": 0.2858083767361111
+    },
+    "back.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/042416426de0f7fae7304ad4d179254d3d8f0498/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ntust-haoyang-sail/back.png",
+      "thumb": "back-640.webp",
+      "source_sha256": "9fddbd16033d4f10f40713a4d5eaf650bc1dc5a0346dd421389bb85251a448ff",
+      "webp_sha256": "bbf59d4ce19942407e4c1f2d994cff4cfb45fe2397f9c4cf62c6d78181b15016",
+      "rgba_sha256": "85ae153595f7e7e61e872767fe09c93405d01d29c3831e623d119289c5530d8e",
+      "existing_bytes": 731147,
+      "webp_bytes": 2732,
+      "webp_mean_RGB_error": 0.2687673611111111
+    },
+    "west.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/042416426de0f7fae7304ad4d179254d3d8f0498/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ntust-haoyang-sail/west.png",
+      "thumb": "west-640.webp",
+      "source_sha256": "03d16eaa6e94f617b479abb6e2594272170a932728da5f01b1e78396709d22bc",
+      "webp_sha256": "cdef105dc3fd820bed2dcfe5790f4492327356d244da0113ae6723ad6a210205",
+      "rgba_sha256": "b47133a3c1974307d9696279fbd12f7e3e6fa4f5b5d9665bac1458f4a5014728",
+      "existing_bytes": 723283,
+      "webp_bytes": 4916,
+      "webp_mean_RGB_error": 0.30127061631944446
+    },
+    "east.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/042416426de0f7fae7304ad4d179254d3d8f0498/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ntust-haoyang-sail/east.png",
+      "thumb": "east-640.webp",
+      "source_sha256": "eef278390604af0b92cb30112788ad5f22d76e78664d6a73d63c0d8adc2d43a6",
+      "webp_sha256": "e731418711266f5f78a9d4f171e92a3039c59c5c72b81098e1ee2070f23c5f72",
+      "rgba_sha256": "3a687a2ae2236b657c753adeb15cba4098bb1224cca2123c9458595f02fe0ae8",
+      "existing_bytes": 714636,
+      "webp_bytes": 5040,
+      "webp_mean_RGB_error": 0.2935384114583333
+    },
+    "top.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/042416426de0f7fae7304ad4d179254d3d8f0498/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ntust-haoyang-sail/top.png",
+      "thumb": "top-640.webp",
+      "source_sha256": "3a58c3e228aee7947bede79b81e9e97e26013c8a56ae602426a956770bf1b863",
+      "webp_sha256": "b584132d3d6a956dc82078b4a61182a3e22b65b441fd1bce63469a0fdca6685e",
+      "rgba_sha256": "2bd449c7b8726425425945f7ef55ddfd7d58fe3248936026d213add96c5a4253",
+      "existing_bytes": 970508,
+      "webp_bytes": 3840,
+      "webp_mean_RGB_error": 0.49583984375
+    },
+    "entry-detail.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/042416426de0f7fae7304ad4d179254d3d8f0498/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ntust-haoyang-sail/entry-detail.png",
+      "thumb": "entry-detail-640.webp",
+      "source_sha256": "c12fc42c9ac848ca5f177d42ff4533d4414cc6b86f9d2124d34f3034097044c0",
+      "webp_sha256": "b55ddccf7ea7a25164a6ecf035bcebff19e27b71270d806bd3a1476dda07d9c4",
+      "rgba_sha256": "bdd1d706bcbd51daa0d99ad176a1e3ac386fb4b502b02daff0573bb1721770d0",
+      "existing_bytes": 1476176,
+      "webp_bytes": 20466,
+      "webp_mean_RGB_error": 1.1204047309027778
+    },
+    "facade-detail.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/042416426de0f7fae7304ad4d179254d3d8f0498/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ntust-haoyang-sail/facade-detail.png",
+      "thumb": "facade-detail-640.webp",
+      "source_sha256": "57cbb6622b22a6dca51ef1713b7ef17154c4e5564001a3b5673820c2a831f3c9",
+      "webp_sha256": "2f4661f2eea365f5639856c6d8c8cd7b417b47a11d0a052fab7b521bda1f63e8",
+      "rgba_sha256": "7adf774a89a6f36a9a5ee91438ce6ecf3d2cd2190cc744e0f0f351e7bc8ab4e3",
+      "existing_bytes": 1381049,
+      "webp_bytes": 10148,
+      "webp_mean_RGB_error": 0.841259765625
+    },
+    "roof-detail.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/042416426de0f7fae7304ad4d179254d3d8f0498/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ntust-haoyang-sail/roof-detail.png",
+      "thumb": "roof-detail-640.webp",
+      "source_sha256": "8c728379662c34c26540f7b20d2b5fa05c2154c42c5064c55c278be6d49f9fcc",
+      "webp_sha256": "0f924cf500dd07a81ab64476d03c8757d5630f2f612d175f020c4617f6a23451",
+      "rgba_sha256": "f9e66b3cb27126ade42500026c04ee2a3e7330e7d51f16204db7d912f38ca7c4",
+      "existing_bytes": 1658431,
+      "webp_bytes": 19836,
+      "webp_mean_RGB_error": 1.3560362413194444
+    }
+  }
+}
