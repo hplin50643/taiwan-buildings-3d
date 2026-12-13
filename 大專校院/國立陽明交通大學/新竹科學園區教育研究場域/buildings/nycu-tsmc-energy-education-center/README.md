@@ -2,10 +2,12 @@
 
 ## 模型預覽
 
+點擊展示圖可開啟原尺寸 PNG。[預覽來源與校驗](display/preview-proof.json)。
+
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![同一交付網格的東北前斜視：偏脊雙坡、玻璃入口、北立面與木露臺](previews/front.png)<br>東北前斜視 | ![西南背斜視](previews/rear.png)<br>西南背斜視 | ![東入口立面](previews/elevation.png)<br>東入口立面 |
-| ![俯視／屋面分區](previews/top.png)<br>俯視／屋面分區 | ![東南斜視／外傾百葉](previews/left_oblique.png)<br>東南斜視／外傾百葉 |  |
+| [![同一交付網格的東北前斜視：偏脊雙坡、玻璃入口、北立面與木露臺](../../../../../docs/display/catalog/947a7e7a49a773905dd6c093-640.webp)](previews/front.png)<br>東北前斜視 | [![西南背斜視](display/rear-640.webp)](previews/rear.png)<br>西南背斜視 | [![東入口立面](display/elevation-640.webp)](previews/elevation.png)<br>東入口立面 |
+| [![俯視／屋面分區](display/top-640.webp)](previews/top.png)<br>俯視／屋面分區 | [![東南斜視／外傾百葉](display/left_oblique-640.webp)](previews/left_oblique.png)<br>東南斜視／外傾百葉 |  |
 
 **國立陽明交通大學｜新竹科學園區校外教育研究場域的完整單棟外觀近似。** 館址為新竹市園區二路101號、台積新竹廠區，**不是光復校區**。採館方提供的完成照片與建築研究團隊論文所示的臺灣永久版；不是2014年法國凡爾賽競賽暫設原型，也不是2026年現況測繪。
 

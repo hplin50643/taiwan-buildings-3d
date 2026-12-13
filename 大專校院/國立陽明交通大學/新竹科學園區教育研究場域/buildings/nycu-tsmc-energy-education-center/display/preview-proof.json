@@ -1,0 +1,120 @@
+{
+  "package_base": "b2873cda8179f1178a79eaa2ed4903129f51e57d",
+  "original_readme": "https://github.com/hplin50643/taiwan-buildings-3d/blob/b2873cda8179f1178a79eaa2ed4903129f51e57d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E6%96%B0%E7%AB%B9%E7%A7%91%E5%AD%B8%E5%9C%92%E5%8D%80%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E5%A0%B4%E5%9F%9F/buildings/nycu-tsmc-energy-education-center/README.md",
+  "original_ledger": "https://github.com/hplin50643/taiwan-buildings-3d/blob/b2873cda8179f1178a79eaa2ed4903129f51e57d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E6%96%B0%E7%AB%B9%E7%A7%91%E5%AD%B8%E5%9C%92%E5%8D%80%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E5%A0%B4%E5%9F%9F/buildings/nycu-tsmc-energy-education-center/SHA256SUMS",
+  "format": "WebP 640px Q92 method6, retained originals as separate downloads",
+  "scope": "One model, five native render views; 2017 permanent museum not 2014 prototype or 2026 survey. Models and signed originals preserved.",
+  "core": {
+    "model.stl": "d60cacf88eddaf73887e81a46c2cbffb6b0d16d7f753df64358b052ce0e8a7da",
+    "model.3mf": "fabbcec24c181d213aeb00a6061ba7774c78b19012d8f071f7fdcae6d9f8a7f4",
+    "mesh.json": "9fe6f45a6cd4a9b94cc8abc52ab4178efe65ddce03ea9511bdfa15feaee54292",
+    "palette.json": "52cb37eee8b2122f691e1bf02e2e695495736c1d171cfa6229afcd5ac83d78e0",
+    "scene.blend": "e4af4e8a8988e0fce08839f33560e1d06bff1cd3c2b5708f03f6abc432b54aed",
+    "qa/scene-validation.json": "441e377cf86c49787f2e11b97735d254d68fd51b4200ebe9b9933ae74a971a5c",
+    "qa/render-reopen-validation.json": "c10d917a6ab5731936d5615fca3e3d3f38239dbf88bc0bd1d4ac5255ed8c9d28",
+    "qa/isolated-rebuild.json": "6abbb158f6af69694fe684ebfd2bc173493c19b8e31656c4f0769bf3838b51e0"
+  },
+  "native_exact": true,
+  "views": [
+    {
+      "view": "front",
+      "src": "大專校院/國立陽明交通大學/新竹科學園區教育研究場域/buildings/nycu-tsmc-energy-education-center/previews/front.png",
+      "preview": "docs/display/catalog/947a7e7a49a773905dd6c093-640.webp",
+      "source_png_sha256": "f2fa56b2d713ef567a83d5d32dae67fb408c92358cd5d102b1e73d0ea13b9e01",
+      "source_rgba_sha256": "c71665e190437fb91f76ada6c3111c65f23277a6b3e5d267132fb2b3c9b3e30e",
+      "source_bytes": 1882907,
+      "source_mode": "RGBA",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "thumb_sha256": "db10b24e18cadf1e3eb4d9dec061f5d6454ada53ce56a4cf7f8f1c0da5be4151",
+      "thumb_bytes": 26284,
+      "thumb_size": [
+        640,
+        640
+      ],
+      "alpha_preserved": true
+    },
+    {
+      "view": "rear",
+      "src": "大專校院/國立陽明交通大學/新竹科學園區教育研究場域/buildings/nycu-tsmc-energy-education-center/previews/rear.png",
+      "preview": "大專校院/國立陽明交通大學/新竹科學園區教育研究場域/buildings/nycu-tsmc-energy-education-center/display/rear-640.webp",
+      "source_png_sha256": "2cb91c959098d41421a79a973a153df2ef4537ed825e31831a1319b523df1914",
+      "source_rgba_sha256": "7307043d7e9d0ab9b692b92b116c93cdb60034ceb2785ffb91250b70e82ce1d2",
+      "source_bytes": 1823458,
+      "source_mode": "RGBA",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "thumb_sha256": "164657d30f06611ab3f53d7200a0803a98a8b446cb793a20a4c5835cca0d5a41",
+      "thumb_bytes": 25452,
+      "thumb_size": [
+        640,
+        640
+      ],
+      "alpha_preserved": true
+    },
+    {
+      "view": "elevation",
+      "src": "大專校院/國立陽明交通大學/新竹科學園區教育研究場域/buildings/nycu-tsmc-energy-education-center/previews/elevation.png",
+      "preview": "大專校院/國立陽明交通大學/新竹科學園區教育研究場域/buildings/nycu-tsmc-energy-education-center/display/elevation-640.webp",
+      "source_png_sha256": "b15f8cec72cfde09da590a263dbbd9f306c6e0b449f20d68f3a2155da0e9b304",
+      "source_rgba_sha256": "01607e3aa584e23f3d6abbb0cdbdfb14351962c6203093e18f050b53c79d17ad",
+      "source_bytes": 1696517,
+      "source_mode": "RGBA",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "thumb_sha256": "d454338752efa502f17d0dda7d7cc52ee3ca1ea912c544cb4e53cbcd8196efbd",
+      "thumb_bytes": 10076,
+      "thumb_size": [
+        640,
+        640
+      ],
+      "alpha_preserved": true
+    },
+    {
+      "view": "top",
+      "src": "大專校院/國立陽明交通大學/新竹科學園區教育研究場域/buildings/nycu-tsmc-energy-education-center/previews/top.png",
+      "preview": "大專校院/國立陽明交通大學/新竹科學園區教育研究場域/buildings/nycu-tsmc-energy-education-center/display/top-640.webp",
+      "source_png_sha256": "68fe4cb9058727d25c91852f6844f587497bd98578b2ac50020732014871f4bd",
+      "source_rgba_sha256": "4ace05c49e0d98ea55607a0938480cdbec966c09c351307fd10692135392bbfe",
+      "source_bytes": 1904873,
+      "source_mode": "RGBA",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "thumb_sha256": "faaf60e7d2724152cc569ab13b718380302001c4c551a8575341e4ae7e45b723",
+      "thumb_bytes": 13442,
+      "thumb_size": [
+        640,
+        640
+      ],
+      "alpha_preserved": true
+    },
+    {
+      "view": "left_oblique",
+      "src": "大專校院/國立陽明交通大學/新竹科學園區教育研究場域/buildings/nycu-tsmc-energy-education-center/previews/left_oblique.png",
+      "preview": "大專校院/國立陽明交通大學/新竹科學園區教育研究場域/buildings/nycu-tsmc-energy-education-center/display/left_oblique-640.webp",
+      "source_png_sha256": "1e24b2c10321cba30281da6bd1b14ed73f562a66dc8a737a0950ebe1a84c506c",
+      "source_rgba_sha256": "22bc86085e255ec54508bf47e4fd193c9aa99aa6d8600c0b3ee758f472fd5006",
+      "source_bytes": 1894847,
+      "source_mode": "RGBA",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "thumb_sha256": "e23e433e8b386b74ba208076a68cc9c46bb3874d28e504c6a53d3069324686a0",
+      "thumb_bytes": 27054,
+      "thumb_size": [
+        640,
+        640
+      ],
+      "alpha_preserved": true
+    }
+  ]
+}
