@@ -4,7 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>![原R2 00f6 正面](previews/front.png) | 屋面高視角<br>![原R2 00f6 屋面](previews/roof.png) |  |
+| [![原R2 00f6 正面](previews/front.png)](previews/front.png)<br>正面 | [![原R2 00f6 屋面](previews/roof.png)](previews/roof.png)<br>屋面高視角 | [![原R2 00f6 背面](previews/rear.png)](previews/rear.png)<br>背面 |
+| [![原R2 00f6 立面](previews/elevation.png)](previews/elevation.png)<br>正投影 |  |  |
 
 2026-10-18 改版。依公開來源改善前棟屋頂、退縮頂層與露台；涵蓋前後主要量體、入口翼與外梯，屬外觀近似的建築代表模型，非測繪模型。這是同一既有套件的改版，建築套數不增加；後棟尚未全面深化。
 
@@ -12,7 +13,7 @@
 
 | 選擇與下載 | STL 身分／預覽／檢查 |
 |---|---|
-| [R2 外觀對照 STL](model.stl) · [場景](scene.blend) | SHA-256 `00f6bbdd09196fba873d843bb9d50a1c3aad4e19e760978333dce6f49740627c`；下方四張根目錄預覽均對應此檔。原 R2 的幾何 QA 保留；未對此檔執行本次參考切片。 |
+| [R2 外觀對照 STL](model.stl) · [場景](scene.blend) | SHA-256 `00f6bbdd09196fba873d843bb9d50a1c3aad4e19e760978333dce6f49740627c`；上方四張根目錄預覽均對應此檔。原 R2 的幾何 QA 保留；未對此檔執行本次參考切片。 |
 | [填縫版 STL](manufacturing/fill-hidden-gaps/model.stl) · [場景](manufacturing/fill-hidden-gaps/scene.blend) · [實際預覽](manufacturing/fill-hidden-gaps/previews/front.png) | SHA-256 `6801f9c41c9fd986df4167523ec36195e715d6a38a680c09aff002cba1351b2a`；本次唯一參考切片輸入。請配讀[製造入口](manufacturing/README.md)、[實際切片設定與支撐限制](manufacturing/slice-reference-2.9.6/README.md)。 |
 
 完整版本角色、原始失敗與補證及備份回條見[公開證據說明](publication/PUBLIC-EVIDENCE.zh-TW.md)。兩版均為 150 × 124 × 68 mm；填縫版改變格柵背／側凹槽及窗台背微縫，不能稱所有可見表面不變。
@@ -35,7 +36,9 @@
 
 ## 來源及不確定性
 
-實際查看建築師 R-03、B-02 照片及官方 1F／6F 像素。兩側照片均支持後高前低屋面、前端低屋段、退縮頂層及弧形露台。[建築師項目頁](https://www.archasia.asia/projects/nthu-learningcenter)列 2005–2011，正文另記 2013 啟用；照片 EXIF/XMP 自述 R-03 為 2012-02-13、B-02 為 2012-04-11，未驗相機原檔。2025 修訂日期不等於拍攝日期。
+實際查看建築師 R-03、B-02 照片及官方 1F／6F 像素。兩側照片均支持後高前低屋面、前端低屋段、退縮頂層及弧形露台。[建築師項目頁](https://www.archasia.asia/projects/nthu-learningcenter)列設計至完成區間為 2005–2011。照片 EXIF/XMP 自述 R-03 為 2012-02-13、B-02 為 2012-04-11，未驗相機原檔；2025 修訂日期不等於拍攝日期。
+
+**建築沿革**：依[清華數位校史館](https://archives.lib.nthu.edu.tw/history/timeline/timeline03.html)，旺宏館於 2008 年 12 月 18 日動土，2011 年 4 月 24 日落成，2013 年 4 月 11 日正式啟用。這些是建築事件，與模型版本及來源照片年代分開。
 
 [官方 6F 圖](https://www.lib.nthu.edu.tw/library/image/6F.jpg)只約束該樓層。[導覽頁](https://www.lib.nthu.edu.tw/library/libtour.html)的 2026-07-23 更新日不是製圖日期。本件不宣稱 2026 全棟現況、逐層精確輪廓或實測尺寸。原校方照片來源保留於 `sources.json`。
 
@@ -70,14 +73,7 @@ python check_layers.py
 
 額外檢查的實際命令及初報／補證關係請見 [EXTENDED-QA.md](qa/EXTENDED-QA.md)。安裝 Blender 應用程式的使用者也可用 `blender -b -t 4 -P render_preview.py`，並將驗證改為 `python validate_model.py --blender <path>`。來源程式不依賴製作機器的絕對路徑。
 
-## 原 R2 實際模型預覽
-
-以下四圖均來自根目錄 STL／SHA-256 `00f6bbdd09196fba873d843bb9d50a1c3aad4e19e760978333dce6f49740627c`。
-
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 背面<br>![原R2 00f6 背面](previews/rear.png) | 正投影<br>![原R2 00f6 立面](previews/elevation.png) |  |
+## 填縫版製造檢查預覽
 
 填縫製造檢查選項的實際預覽（僅對應 `6801f9c41c9fd986df4167523ec36195e715d6a38a680c09aff002cba1351b2a`）：
 
