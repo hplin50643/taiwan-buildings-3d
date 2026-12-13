@@ -1,0 +1,110 @@
+{
+  "schema": "native model preview display, original package unmodified",
+  "pinned_source_commit": "e9ea91e52d4923bd02727e7b1618beec22357e72",
+  "locked_package": "大專校院/玄奘大學/香山校本部/buildings/hcu-library-information-building",
+  "width_limit": 640,
+  "encoder_settings": {
+    "webp_quality": 83,
+    "webp_method": 6,
+    "thumbnail_filter": "Pillow LANCZOS"
+  },
+  "guard_sha256": {
+    "SHA256SUMS.txt": "cbad4f91fa9ccd80c08673e6648fc36d2007fcbaa5c4f1c45f953932d8a93ee4",
+    "NO-TEXT-QA.json": "3c7f9992a29713f0794cb814be3a5dcd1fe7d2eb7d54308fb6ab6152c6618212",
+    "model.stl": "8ae3f5c554f88fe7cdcf4cfe240e81ddc40b00daecdd2796d787434f0f81f966",
+    "scene.blend": "0a2ba39d024652a00815807bdbf65bbc5e4f2aa243037a43375469e1fa17e0a0",
+    "render_preview.py": "2d957797fe5776ca03bc02098aaa719a44237378e29f6c2719e99c163029ff8a"
+  },
+  "views": {
+    "front": {
+      "source_path": "大專校院/玄奘大學/香山校本部/buildings/hcu-library-information-building/previews/front.png",
+      "source_bytes": 1286746,
+      "source_sha256": "ae6eee57e724549defc4164fc435b9d4f31eed27e2c95bc21b31b1e4d8066637",
+      "source_rgba_sha256": "eea836a616f0ac9e5a555b5f075d632b2fa1550f8a35055e9f2b2ace07f66585",
+      "source_dimensions": [
+        1200,
+        900
+      ],
+      "witness": "NO-TEXT-QA.json and SHA256SUMS.txt",
+      "webp_file": "front-640.webp",
+      "webp_sha256": "ed83926e39ee1c3946bd78b6f39cbf3454edb84aba29414dc95a57b60327280c",
+      "webp_bytes": 7036,
+      "webp_dimensions": [
+        640,
+        480
+      ]
+    },
+    "rear": {
+      "source_path": "大專校院/玄奘大學/香山校本部/buildings/hcu-library-information-building/previews/rear.png",
+      "source_bytes": 1220061,
+      "source_sha256": "afc5ce51dbcf25485ec11b488c87f8f0edca5093f64a10393fcc6a993d451f83",
+      "source_rgba_sha256": "fad99027a2603f3a8c1cd13758558f7ab1acbb502aee7e64406792794501604f",
+      "source_dimensions": [
+        1200,
+        900
+      ],
+      "witness": "NO-TEXT-QA.json and SHA256SUMS.txt",
+      "webp_file": "rear-640.webp",
+      "webp_sha256": "3c81c71cbc77f3c927906f2d39a7285fb6ef8ecca00937e09ad48fa77699d72d",
+      "webp_bytes": 5954,
+      "webp_dimensions": [
+        640,
+        480
+      ]
+    },
+    "left": {
+      "source_path": "大專校院/玄奘大學/香山校本部/buildings/hcu-library-information-building/previews/left.png",
+      "source_bytes": 1260923,
+      "source_sha256": "00fe47222df1be67e1b2952ba7f2b0dd004c3c8359ae22ad4bed0eaa82f80b80",
+      "source_rgba_sha256": "a57f71b9607292b5792cda2566ba0391d5abddd9a8aaabaf77e1ee82cef7b41f",
+      "source_dimensions": [
+        1200,
+        900
+      ],
+      "witness": "NO-TEXT-QA.json and SHA256SUMS.txt",
+      "webp_file": "left-640.webp",
+      "webp_sha256": "6ab07761a480bfc8ea7251f649d3fa1a33f62c1461b981de9a31657746506751",
+      "webp_bytes": 5060,
+      "webp_dimensions": [
+        640,
+        480
+      ]
+    },
+    "right": {
+      "source_path": "大專校院/玄奘大學/香山校本部/buildings/hcu-library-information-building/previews/right.png",
+      "source_bytes": 1181367,
+      "source_sha256": "8c5099af42a266a7af74990314b2b59c0604c53ce1e55306d67c35bb00163b73",
+      "source_rgba_sha256": "5e9aa69bddaf14ad307dae3f1a0e2c9ac9923a2f45448f9c775e343c42f7a9ca",
+      "source_dimensions": [
+        1200,
+        900
+      ],
+      "witness": "NO-TEXT-QA.json and SHA256SUMS.txt",
+      "webp_file": "right-640.webp",
+      "webp_sha256": "709e3987c03277e4fc95324edb078bf5f587f22540869f74ef6692c6d694206f",
+      "webp_bytes": 4886,
+      "webp_dimensions": [
+        640,
+        480
+      ]
+    },
+    "top": {
+      "source_path": "大專校院/玄奘大學/香山校本部/buildings/hcu-library-information-building/previews/top.png",
+      "source_bytes": 1423753,
+      "source_sha256": "18586c4e481f20912a2f1524a9e7f01642305e6f504fa2fc946bac5d78df3bc1",
+      "source_rgba_sha256": "b81df31ea66ace38df81d99527478cce66cac958765a070e625633cefb1b8ceb",
+      "source_dimensions": [
+        1200,
+        900
+      ],
+      "witness": "NO-TEXT-QA.json and SHA256SUMS.txt",
+      "webp_file": "top-640.webp",
+      "webp_sha256": "39bbc2524599563493ed9ae1d42155db44c18877dd77d3cdaa704c911aabc9a1",
+      "webp_bytes": 3382,
+      "webp_dimensions": [
+        640,
+        480
+      ]
+    }
+  }
+}
