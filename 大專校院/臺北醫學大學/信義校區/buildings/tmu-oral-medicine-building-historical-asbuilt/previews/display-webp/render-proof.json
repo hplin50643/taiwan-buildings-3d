@@ -1,0 +1,177 @@
+{
+  "source_commit": "e9ea91e52d4923bd02727e7b1618beec22357e72",
+  "author_render_script_sha256": "3d2bb3a330f3c1d46ca6f085bec6a5145bfa9b6204259442fa4d51a0243347f5",
+  "native_existing_preview_pixel_exact": true,
+  "native_base_preview_encoded_exact": false,
+  "original_preview_rgba_sha256": "acbc893b08256eb5f5a6bc3d19ea9df7e94f1106fdb006d0eb2b4e8b1016596f",
+  "actual_delivered_scene_probe_exact": true,
+  "mesh_sha256": "9df38e1e95294a4396928966d89c30c0d90317c2b6cf17db4a957f3cb9f40ff2",
+  "palette_sha256": "33e2891bb81833a527e0ecaae6d05162674a92d2c6180c35e41f6407e35f6d7a",
+  "signed_freeze_sha256": "bb6959d1446000dfb976229457a6640733d1734869983cc639889325b4f1469a",
+  "original_sha256sum_sha256": "2bd6cd9e4ca5a6a0cdef69c6bf003234cff62f3a736b29cc9e1501898d773698",
+  "camera_frame_bounds_sha256": "c0f95736f404f486ff03cd2cf1d764b58f309a2fcc4d761561aafec8f54fe2db",
+  "derivative_rule": "Blender 4.3.2 / Cycles 64: 1200×900 becomes 640×480; only hide the non-model historical caption at render time. No geometry, material/color, camera or lighting changes. 1973 drawing and 1975 completion notice is next to the images, not over it.",
+  "sources": "Existing original public render code, source mesh, camera and materials only. No reference scans, crops or photos included. Same frozen originals and source attribution retained.",
+  "views": [
+    {
+      "label": "總覽",
+      "png": "大專校院/臺北醫學大學/信義校區/buildings/tmu-oral-medicine-building-historical-asbuilt/preview.png",
+      "png_sha256": "6cfe981c2b111f250df224709e3a904e067c2b9439c53327bcdcc5daac094573",
+      "png_bytes": 864464,
+      "derived_render_sha256": "651b5404a1435a89b0949e050d5e8d4f74e4df5e3d717830ccaef9962478027e",
+      "decoded_render_rgba_sha256": "520465dc28f71f6851313d986e2923cf822f677ed3a05cbab000e21a14aa431d",
+      "webp": "大專校院/臺北醫學大學/信義校區/buildings/tmu-oral-medicine-building-historical-asbuilt/previews/display-webp/preview-640.webp",
+      "webp_sha256": "5cd31136581889a7ca9761cb811bc205fba7d03548a70315120426a600d087f9",
+      "webp_blob": "ac633b679b7a4d00cc42a6457c3c92e5d049d183",
+      "bytes": 18132,
+      "size": [
+        640,
+        480
+      ]
+    },
+    {
+      "label": "背側",
+      "png": "大專校院/臺北醫學大學/信義校區/buildings/tmu-oral-medicine-building-historical-asbuilt/rear.png",
+      "png_sha256": "1b8daeb6f656aa4c1a83c3a621a843e0fb9b11e3c11d291e068c459a4a6cd64b",
+      "png_bytes": 850677,
+      "derived_render_sha256": "361bf76c455c2e3cdfe4476e067a07124f01b5479d8c74db6addd762ad6fa73d",
+      "decoded_render_rgba_sha256": "75eac67eb4d0867a27ed54b88eb27a10482a7b955ceb8eabbe322ef62d33d2c8",
+      "webp": "大專校院/臺北醫學大學/信義校區/buildings/tmu-oral-medicine-building-historical-asbuilt/previews/display-webp/rear-640.webp",
+      "webp_sha256": "2c1dcf1c0546bcdf5da1c327c4fa3f000198d71c078c3d9f4be0a7c104c69fe5",
+      "webp_blob": "a4bcc23348eb6ee4d497bb4ce895fd7aa1e6439a",
+      "bytes": 15448,
+      "size": [
+        640,
+        480
+      ]
+    },
+    {
+      "label": "正面",
+      "png": "大專校院/臺北醫學大學/信義校區/buildings/tmu-oral-medicine-building-historical-asbuilt/front.png",
+      "png_sha256": "c4e002e1c0b61d2de9d027cf9d176fb50e4df35b6302e21634a147cd6795c104",
+      "png_bytes": 781577,
+      "derived_render_sha256": "b0491eb7a26e377ea4101b0fe0c8f59baf97225e822ce6b31718d9e7debdbd81",
+      "decoded_render_rgba_sha256": "164e87f1ac68d4ba981321287263875939c315d924c5d008c68125e84e6ffb13",
+      "webp": "大專校院/臺北醫學大學/信義校區/buildings/tmu-oral-medicine-building-historical-asbuilt/previews/display-webp/front-640.webp",
+      "webp_sha256": "3369403d593e6d9014a407f31c5ecf61def384507af698ee5c02dcfcad19f734",
+      "webp_blob": "f11a6dc767c98106ec5ac1f0fbed7a85288f1e65",
+      "bytes": 12720,
+      "size": [
+        640,
+        480
+      ]
+    },
+    {
+      "label": "背面",
+      "png": "大專校院/臺北醫學大學/信義校區/buildings/tmu-oral-medicine-building-historical-asbuilt/back.png",
+      "png_sha256": "6123a7f62bc274764c03c152020cb3456ebfbe92e2791df157b447abff619cb7",
+      "png_bytes": 796930,
+      "derived_render_sha256": "6aa69a73e7ec88805f60b37960d7a4eca56ddc53d51aecc514570e4585b2aa0d",
+      "decoded_render_rgba_sha256": "9349c22587eb7386b23c2d42487084759c25939a2081afc35680dac55f98b4f1",
+      "webp": "大專校院/臺北醫學大學/信義校區/buildings/tmu-oral-medicine-building-historical-asbuilt/previews/display-webp/back-640.webp",
+      "webp_sha256": "0a3323f82d435b3b0360c20021fba30a2d573cfa6ea3fa35af6ac63f6a77ee95",
+      "webp_blob": "47b714bb2180255621d8b738829c353b018afd68",
+      "bytes": 11622,
+      "size": [
+        640,
+        480
+      ]
+    },
+    {
+      "label": "圖示左端",
+      "png": "大專校院/臺北醫學大學/信義校區/buildings/tmu-oral-medicine-building-historical-asbuilt/west.png",
+      "png_sha256": "b4d99f981093832ee6d482d20e524448a7d3741e1bc4139fa346be883fc2d601",
+      "png_bytes": 659324,
+      "derived_render_sha256": "0c4796df582cf19b05ae829b0150f7926cf131f417c8f5b509a3994de11be311",
+      "decoded_render_rgba_sha256": "60208b4e95ded1e6facaa18b1bae6e078997b9e53256d971933179428a5df98d",
+      "webp": "大專校院/臺北醫學大學/信義校區/buildings/tmu-oral-medicine-building-historical-asbuilt/previews/display-webp/west-640.webp",
+      "webp_sha256": "a72489784488dd0664ba759c747ccacc4f9f98b45d97d53baa203916486eaff4",
+      "webp_blob": "7c3ff00af74640e56952c214dc38ded7f7869ac2",
+      "bytes": 6378,
+      "size": [
+        640,
+        480
+      ]
+    },
+    {
+      "label": "圖示右端",
+      "png": "大專校院/臺北醫學大學/信義校區/buildings/tmu-oral-medicine-building-historical-asbuilt/east.png",
+      "png_sha256": "57c1c541d0371f77a2543a24d233d7a17168983acf1f9664528d5f4e4af8e208",
+      "png_bytes": 655871,
+      "derived_render_sha256": "6094170db39abb3f563ebc9703b701160c9b99ad260e4a9d478327e126911e8e",
+      "decoded_render_rgba_sha256": "2d41cc6bf1965d6344ad8d9fb3bb4d24ffb3a1c089b6793b6577684d51b87405",
+      "webp": "大專校院/臺北醫學大學/信義校區/buildings/tmu-oral-medicine-building-historical-asbuilt/previews/display-webp/east-640.webp",
+      "webp_sha256": "04bf09a768a399024ebc48fbe989f3e3c2d165a1898ce0ab560b08066f9a9e32",
+      "webp_blob": "a3740b78b5d65810470c49af4a7f4d62790df246",
+      "bytes": 6184,
+      "size": [
+        640,
+        480
+      ]
+    },
+    {
+      "label": "屋頂",
+      "png": "大專校院/臺北醫學大學/信義校區/buildings/tmu-oral-medicine-building-historical-asbuilt/top.png",
+      "png_sha256": "24559f89572e9c7d66cc3fecedcacddf60837ef8a991a508af9d3106468fcb97",
+      "png_bytes": 764516,
+      "derived_render_sha256": "2b72a75c803de6cfb95e72ec73c1dab9ec879443e38bcd4d6abe293aba16eade",
+      "decoded_render_rgba_sha256": "1b35df393777d27acf1c672fdcbc5b84177b5dba53e4353dd154b1ffb9052ef5",
+      "webp": "大專校院/臺北醫學大學/信義校區/buildings/tmu-oral-medicine-building-historical-asbuilt/previews/display-webp/top-640.webp",
+      "webp_sha256": "cec69327e184f250eb9fc571421e6a5ca430963567b9248966dfb7497c33e62f",
+      "webp_blob": "20cc1da73cce1462775f16647f9df160788e070e",
+      "bytes": 11040,
+      "size": [
+        640,
+        480
+      ]
+    },
+    {
+      "label": "圓洞層次",
+      "png": "大專校院/臺北醫學大學/信義校區/buildings/tmu-oral-medicine-building-historical-asbuilt/circles-detail.png",
+      "png_sha256": "3a85c3da847af59daa38b0fdb2a951314da0162d686353eccccbdb64af3e8cdc",
+      "png_bytes": 1766580,
+      "derived_render_sha256": "5cc9966f9a0101700811fd11d531cfc365945ad0865d1fb4001a67c82a105937",
+      "decoded_render_rgba_sha256": "7b59a9971997fe14d51c4723c37f1baa7ffe9c7157042b0b76fa7373479f775a",
+      "webp": "大專校院/臺北醫學大學/信義校區/buildings/tmu-oral-medicine-building-historical-asbuilt/previews/display-webp/circles-detail-640.webp",
+      "webp_sha256": "1454c0927773afcd33d204373570fc28710ffcdcf7fe74133065c97f4474a362",
+      "webp_blob": "fed0795ac7d3f3744ca62e3dfadaed2bd62cff72",
+      "bytes": 62000,
+      "size": [
+        640,
+        480
+      ]
+    },
+    {
+      "label": "折牆與窗",
+      "png": "大專校院/臺北醫學大學/信義校區/buildings/tmu-oral-medicine-building-historical-asbuilt/folds-detail.png",
+      "png_sha256": "a7182f442a5c74238f95e9cd5b2df68b92a96c5911446ccb799634f092764552",
+      "png_bytes": 1819940,
+      "derived_render_sha256": "60a4d25167b3d3a559c18a9c730762ee3cd3fa70f6c85b0fd26652e48b2874f6",
+      "decoded_render_rgba_sha256": "2e698a310a5061933b6946229ef723bbd6f29f102a00c5aa1adb92529cb584a2",
+      "webp": "大專校院/臺北醫學大學/信義校區/buildings/tmu-oral-medicine-building-historical-asbuilt/previews/display-webp/folds-detail-640.webp",
+      "webp_sha256": "da459d1d8a6f95ad7730b2aef3449c841714fcdbb7ce1772ee61a70e8ac835c4",
+      "webp_blob": "ba61c6cda9da6c3146da7d6117f7b07ca8811ba4",
+      "bytes": 73766,
+      "size": [
+        640,
+        480
+      ]
+    },
+    {
+      "label": "開放走廊",
+      "png": "大專校院/臺北醫學大學/信義校區/buildings/tmu-oral-medicine-building-historical-asbuilt/corridor-detail.png",
+      "png_sha256": "772a2d1de22a88e05aae2476ede18d273553cae3c436f095fc5a4c0a9015051f",
+      "png_bytes": 1586148,
+      "derived_render_sha256": "198ca64c8dde945432e40e93b3f9e7e08cd6b44523f5a2832cf6b02c6e9b327c",
+      "decoded_render_rgba_sha256": "a467c1245a9ae8c29b49360e0e5507b013b2a3837a6de770290a76b43a540ff1",
+      "webp": "大專校院/臺北醫學大學/信義校區/buildings/tmu-oral-medicine-building-historical-asbuilt/previews/display-webp/corridor-detail-640.webp",
+      "webp_sha256": "9e7639ee4ef02fd4c46e26d21de2fcda4584e389c5532b28f7b6d0596470bd3f",
+      "webp_blob": "e8eacff724cf395caf72904f0ce900043e848960",
+      "bytes": 63192,
+      "size": [
+        640,
+        480
+      ]
+    }
+  ]
+}
