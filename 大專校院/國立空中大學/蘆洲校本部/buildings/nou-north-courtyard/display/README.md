@@ -1,0 +1,13 @@
+# 國立空中大學蘆洲校本部｜北院模型預覽
+
+採現行紅色防漏坡屋蓋版。點縮圖可開啟固定版本的原尺寸 PNG。
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![北院正面](../../../../../../docs/display/catalog/260c4e4f23dcb9c4bc934554-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E7%A9%BA%E4%B8%AD%E5%A4%A7%E5%AD%B8/%E8%98%86%E6%B4%B2%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nou-north-courtyard/previews/front.png)<br>北院正面 | [![北院背面](rear-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E7%A9%BA%E4%B8%AD%E5%A4%A7%E5%AD%B8/%E8%98%86%E6%B4%B2%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nou-north-courtyard/previews/rear.png)<br>北院背面 | [![頂視](top-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E7%A9%BA%E4%B8%AD%E5%A4%A7%E5%AD%B8/%E8%98%86%E6%B4%B2%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nou-north-courtyard/previews/top.png)<br>頂視 |
+| [![側向](side-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E7%A9%BA%E4%B8%AD%E5%A4%A7%E5%AD%B8/%E8%98%86%E6%B4%B2%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nou-north-courtyard/previews/side.png)<br>側向 | [![正立面](front_elevation-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E7%A9%BA%E4%B8%AD%E5%A4%A7%E5%AD%B8/%E8%98%86%E6%B4%B2%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nou-north-courtyard/previews/front_elevation.png)<br>正立面 | [![正門近圖](gate_detail-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E7%A9%BA%E4%B8%AD%E5%A4%A7%E5%AD%B8/%E8%98%86%E6%B4%B2%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nou-north-courtyard/previews/gate_detail.png)<br>正門近圖 |
+| [![柱廊視角](courtyard_detail-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E7%A9%BA%E4%B8%AD%E5%A4%A7%E5%AD%B8/%E8%98%86%E6%B4%B2%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nou-north-courtyard/previews/courtyard_detail.png)<br>柱廊視角 |  |  |
+
+[模型說明、STL 與 Blender 下載](../README.md) · [來源與限制](../sources.json) · [展示與原圖核對](render-proof.json)
+
+完整外環四翼與雙庭院是低細節外觀近似，並非歷史原貌或 2026 年測繪。背窗證據不足處保留中性外牆；STL 無色，未做實體試印。
