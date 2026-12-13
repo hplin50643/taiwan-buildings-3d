@@ -2,21 +2,16 @@
 
 ## 模型預覽
 
-| 正面斜視 | 反面斜視 | 立面 |
-|---|---|---|
-| ![正面](previews/front.png) | ![反面](previews/rear.png) | ![立面](previews/elevation.png) |
+圖片直接使用交付3MF內與STL逐三角相同的幾何，不是概念圖、照片或AI影像。 展示圖使用 WebP，點圖可開啟原尺寸 PNG；原圖供重建與校驗。
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![正面](../../../../../docs/display/catalog/25071289dbb9f5784c8cbc99-640.webp)](previews/front.png)<br>正面斜視 | [![反面](../../display/tku-scroll-square-monument/rear-640.webp)](previews/rear.png)<br>反面斜視 | [![立面](../../display/tku-scroll-square-monument/elevation-640.webp)](previews/elevation.png)<br>立面 |
+| [![俯視](../../display/tku-scroll-square-monument/top-640.webp)](previews/top.png)<br>俯視四片分離曲線 | [![側高斜](../../display/tku-scroll-square-monument/left_oblique-640.webp)](previews/left_oblique.png)<br>側高斜視 |  |
 
 **完整單一地標外觀近似；不是整座廣場、不是測繪、不是2026現況。** 林貴榮設計、1986年竣工；依原拍日期未知的官方照片，選擇完整舊圈階版本，**不混入2025景觀改造新步道**。
 
 [可編輯Blender](scene.blend) · [五材質3MF](model.3mf) · [單色STL](model.stl) · [來源](SOURCES.md) · [QA與警告](QA.md)
-
-## 最終mesh實渲五圖
-圖片直接使用交付3MF內與STL逐三角相同的幾何，不是概念圖、照片或AI影像。
-
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 俯視四片分離曲線<br>![俯視](previews/top.png) | 側高斜視<br>![側高斜](previews/left_oblique.png) |  |
 
 ## 保留的主體
 - **四片分離白色曲板**，各有斜升自由頂緣；最高片、次高片、兩片較低，非等高複製。
