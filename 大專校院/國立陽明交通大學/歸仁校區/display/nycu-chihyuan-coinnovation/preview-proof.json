@@ -1,0 +1,213 @@
+{
+  "source_commit": "7615944fec7d1e4a537cd9baae03081cd66fb93a",
+  "active_signed_ledger_sha256": "107613db2c845f34007aca25b4cdb7a46300cb197c8ad9796177ddc56fc4130d",
+  "original_freeze_and_publication_supplement_untouched": true,
+  "historical_freeze_manifest_not_claimed_current": true,
+  "current_native_author_blender": "4.3.2 Cycles CPU 48, original author ten views and saved scene front reopened, exact published RGBA",
+  "current_authored_scene_QA_sha256": "633d496ceaad37126355aa47e9a856fe28bfbe155452ee972a152f5c49156bf5",
+  "current_authored_FRAMING_QA_sha256": "63db1aa37ee7861d418ecee5a838775bcdc60269f4bc0e5c74de45c7f52751fc",
+  "native_geometry_and_palette": "rebuilt STL, NPZ, palette, and appearance-materials byte identical; all three 3MF ZIP members exact; release binary unchanged",
+  "scope": "same partial approximation, display only, no release files or PNGs changed",
+  "views": {
+    "preview": {
+      "published_png_path": "大專校院/國立陽明交通大學/歸仁校區/buildings/nycu-chihyuan-coinnovation/preview.png",
+      "published_png_sha256": "bea402687c8f5bf0ffbed675e730010ca0e91489eb9d41330433f13e9a742d01",
+      "published_png_git": "cf54b0bfd3022399ea24dd79466125c458a4b27f",
+      "png_bytes": 915663,
+      "pinned_raw_original": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7615944fec7d1e4a537cd9baae03081cd66fb93a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E6%AD%B8%E4%BB%81%E6%A0%A1%E5%8D%80/buildings/nycu-chihyuan-coinnovation/preview.png",
+      "png_rgba_sha256": "5b41175d515165ed6dbd374ceff9d339e89853571c747965694012cf71543a94",
+      "fresh_native_rgba_exact": true,
+      "width_and_height": [
+        1200,
+        900
+      ],
+      "webp_path": "docs/display/catalog/9c8777785a576c17b267bf8f-640.webp",
+      "webp_sha256": "1e928b4d4e20fe02735f699050739c887efe9eb6634d43304c103b9c37e6bb51",
+      "webp_bytes": 15990,
+      "webp_size": [
+        640,
+        480
+      ]
+    },
+    "rear": {
+      "published_png_path": "大專校院/國立陽明交通大學/歸仁校區/buildings/nycu-chihyuan-coinnovation/rear.png",
+      "published_png_sha256": "74603ce39ad59b92349e31027d88727a7286c9fe47167a9db90b83be9dd8624c",
+      "published_png_git": "35bfb3ead9165de029e4865396b59943011eeb83",
+      "png_bytes": 897079,
+      "pinned_raw_original": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7615944fec7d1e4a537cd9baae03081cd66fb93a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E6%AD%B8%E4%BB%81%E6%A0%A1%E5%8D%80/buildings/nycu-chihyuan-coinnovation/rear.png",
+      "png_rgba_sha256": "4e13397b26b10ad05ccdf7de9679b1df0493e68db56f6c3fbb7b7d87b65b70c0",
+      "fresh_native_rgba_exact": true,
+      "width_and_height": [
+        1200,
+        900
+      ],
+      "webp_path": "大專校院/國立陽明交通大學/歸仁校區/display/nycu-chihyuan-coinnovation/rear-640.webp",
+      "webp_sha256": "f6a7d3ca4133d17896f204ba7f5f933d7a0257adff837d721d1e83afb098bd58",
+      "webp_bytes": 15492,
+      "webp_size": [
+        640,
+        480
+      ]
+    },
+    "front": {
+      "published_png_path": "大專校院/國立陽明交通大學/歸仁校區/buildings/nycu-chihyuan-coinnovation/front.png",
+      "published_png_sha256": "49d88acef360c2bc741771a29a9845165dce50d82ebe8638664cf1a1748e5b17",
+      "published_png_git": "d2cdcc9cac0079f1f00efb64306fb5959021dff6",
+      "png_bytes": 929399,
+      "pinned_raw_original": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7615944fec7d1e4a537cd9baae03081cd66fb93a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E6%AD%B8%E4%BB%81%E6%A0%A1%E5%8D%80/buildings/nycu-chihyuan-coinnovation/front.png",
+      "png_rgba_sha256": "ea45f33e5b02c05b530de247a1e2dd91e765282614595d65b21915303e4d38d7",
+      "fresh_native_rgba_exact": true,
+      "width_and_height": [
+        1200,
+        900
+      ],
+      "webp_path": "大專校院/國立陽明交通大學/歸仁校區/display/nycu-chihyuan-coinnovation/front-640.webp",
+      "webp_sha256": "1817f04ac8875c840805fa25cb7aaf71e9947b586c7003282c9e765c7dc6a871",
+      "webp_bytes": 12006,
+      "webp_size": [
+        640,
+        480
+      ]
+    },
+    "back": {
+      "published_png_path": "大專校院/國立陽明交通大學/歸仁校區/buildings/nycu-chihyuan-coinnovation/back.png",
+      "published_png_sha256": "8a614d614621b7a2f75b9256f0b6858973485eaf664505eb8e8915e48fcd8255",
+      "published_png_git": "95cf139a477d7c796c5ffa399c00c6bc555e7dde",
+      "png_bytes": 943168,
+      "pinned_raw_original": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7615944fec7d1e4a537cd9baae03081cd66fb93a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E6%AD%B8%E4%BB%81%E6%A0%A1%E5%8D%80/buildings/nycu-chihyuan-coinnovation/back.png",
+      "png_rgba_sha256": "94a134eb1b64dc7534c08857de8256b6e83041e256cfe9e7c64dd269eb294745",
+      "fresh_native_rgba_exact": true,
+      "width_and_height": [
+        1200,
+        900
+      ],
+      "webp_path": "大專校院/國立陽明交通大學/歸仁校區/display/nycu-chihyuan-coinnovation/back-640.webp",
+      "webp_sha256": "b8a56df0eef0c443f036b7b050babc750e046195568c99f7dd7f15eee10aa728",
+      "webp_bytes": 17040,
+      "webp_size": [
+        640,
+        480
+      ]
+    },
+    "west": {
+      "published_png_path": "大專校院/國立陽明交通大學/歸仁校區/buildings/nycu-chihyuan-coinnovation/west.png",
+      "published_png_sha256": "994144ff593b6338eac6f5028f651eed9a1197b6b701eda000158fa667c97a92",
+      "published_png_git": "9c937f1e0e16eb79408f10ec437546d2e60cd538",
+      "png_bytes": 859360,
+      "pinned_raw_original": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7615944fec7d1e4a537cd9baae03081cd66fb93a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E6%AD%B8%E4%BB%81%E6%A0%A1%E5%8D%80/buildings/nycu-chihyuan-coinnovation/west.png",
+      "png_rgba_sha256": "c1b60957e7d674934433f28cff1201b0ed9300aa40b4c10b9e889cdbe0efb31a",
+      "fresh_native_rgba_exact": true,
+      "width_and_height": [
+        1200,
+        900
+      ],
+      "webp_path": "大專校院/國立陽明交通大學/歸仁校區/display/nycu-chihyuan-coinnovation/west-640.webp",
+      "webp_sha256": "e63bbd4fb80d667e1ebf672da7c161de9892da410f58e20e5d473069a88a54a0",
+      "webp_bytes": 6540,
+      "webp_size": [
+        640,
+        480
+      ]
+    },
+    "east": {
+      "published_png_path": "大專校院/國立陽明交通大學/歸仁校區/buildings/nycu-chihyuan-coinnovation/east.png",
+      "published_png_sha256": "8585e3a155d19f0b3d224e24befe105a4d5c8409e0327e16ad196674c893a053",
+      "published_png_git": "be92cdd0502a5179629b2f2e2979c2965344b906",
+      "png_bytes": 865074,
+      "pinned_raw_original": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7615944fec7d1e4a537cd9baae03081cd66fb93a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E6%AD%B8%E4%BB%81%E6%A0%A1%E5%8D%80/buildings/nycu-chihyuan-coinnovation/east.png",
+      "png_rgba_sha256": "c4861d68c218b12e2077baa5b69ac8c501ec99b09bb65a732b13e78ac7ff8bb5",
+      "fresh_native_rgba_exact": true,
+      "width_and_height": [
+        1200,
+        900
+      ],
+      "webp_path": "大專校院/國立陽明交通大學/歸仁校區/display/nycu-chihyuan-coinnovation/east-640.webp",
+      "webp_sha256": "163664f61c71f69b1581d8afbddf6a618243a540564223bd41854ab8b1c5debc",
+      "webp_bytes": 7106,
+      "webp_size": [
+        640,
+        480
+      ]
+    },
+    "top": {
+      "published_png_path": "大專校院/國立陽明交通大學/歸仁校區/buildings/nycu-chihyuan-coinnovation/top.png",
+      "published_png_sha256": "924f43fdbfec3e34cbd866e2a3b9ad448b600d86c1a4701c5ebe21ccbdbb7f87",
+      "published_png_git": "217f2765a86725d11c6998304d9f582464cbdae2",
+      "png_bytes": 984694,
+      "pinned_raw_original": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7615944fec7d1e4a537cd9baae03081cd66fb93a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E6%AD%B8%E4%BB%81%E6%A0%A1%E5%8D%80/buildings/nycu-chihyuan-coinnovation/top.png",
+      "png_rgba_sha256": "27621487850794ab8629c530b24374a4c045fc96ec2e69eb7c685daa556619c3",
+      "fresh_native_rgba_exact": true,
+      "width_and_height": [
+        1200,
+        900
+      ],
+      "webp_path": "大專校院/國立陽明交通大學/歸仁校區/display/nycu-chihyuan-coinnovation/top-640.webp",
+      "webp_sha256": "4c43792a541edf7576a48ca03d7879c413c531cf92dd08c85bf0c719eebd4ffa",
+      "webp_bytes": 6198,
+      "webp_size": [
+        640,
+        480
+      ]
+    },
+    "entry-detail": {
+      "published_png_path": "大專校院/國立陽明交通大學/歸仁校區/buildings/nycu-chihyuan-coinnovation/entry-detail.png",
+      "published_png_sha256": "7fcf04772be7047e99fdb95b14875f618db42b76b89befb268af7061946d95ca",
+      "published_png_git": "1f782757e8fcf147579fc8644a2c292598876435",
+      "png_bytes": 1171199,
+      "pinned_raw_original": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7615944fec7d1e4a537cd9baae03081cd66fb93a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E6%AD%B8%E4%BB%81%E6%A0%A1%E5%8D%80/buildings/nycu-chihyuan-coinnovation/entry-detail.png",
+      "png_rgba_sha256": "57c31d04c2255098f5b28e08bf977acc87e7e6f1cab17eda490b31dd97f42596",
+      "fresh_native_rgba_exact": true,
+      "width_and_height": [
+        1200,
+        900
+      ],
+      "webp_path": "大專校院/國立陽明交通大學/歸仁校區/display/nycu-chihyuan-coinnovation/entry-detail-640.webp",
+      "webp_sha256": "0e16991660ee20c95e566ab38c024d36d12b61788ccb19cb6e1e9afd0570c999",
+      "webp_bytes": 17826,
+      "webp_size": [
+        640,
+        480
+      ]
+    },
+    "facade-detail": {
+      "published_png_path": "大專校院/國立陽明交通大學/歸仁校區/buildings/nycu-chihyuan-coinnovation/facade-detail.png",
+      "published_png_sha256": "0e7abfa413410b96d221443b8075adc8f1013875a225fc865b09841788ae55d0",
+      "published_png_git": "0a17629afcee71d0ba061a374d8ea6b1a0262116",
+      "png_bytes": 1295084,
+      "pinned_raw_original": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7615944fec7d1e4a537cd9baae03081cd66fb93a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E6%AD%B8%E4%BB%81%E6%A0%A1%E5%8D%80/buildings/nycu-chihyuan-coinnovation/facade-detail.png",
+      "png_rgba_sha256": "846ad62fc8aa504df0b97edf56d02a5ed4286c157db749c94de4f35d8a1bd596",
+      "fresh_native_rgba_exact": true,
+      "width_and_height": [
+        1200,
+        900
+      ],
+      "webp_path": "大專校院/國立陽明交通大學/歸仁校區/display/nycu-chihyuan-coinnovation/facade-detail-640.webp",
+      "webp_sha256": "35c3cf335251b56f07d2adfe05a4093301b4d7995a6c2e6b05528201459e568a",
+      "webp_bytes": 19264,
+      "webp_size": [
+        640,
+        480
+      ]
+    },
+    "roof-detail": {
+      "published_png_path": "大專校院/國立陽明交通大學/歸仁校區/buildings/nycu-chihyuan-coinnovation/roof-detail.png",
+      "published_png_sha256": "c71a62c70d80b819eafb5333f8e7f8cefe3484768aa691c27ecca352119d68af",
+      "published_png_git": "4f4732c2cdee9d1e1957abf0f6bd2effaad1e337",
+      "png_bytes": 1282551,
+      "pinned_raw_original": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7615944fec7d1e4a537cd9baae03081cd66fb93a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E6%AD%B8%E4%BB%81%E6%A0%A1%E5%8D%80/buildings/nycu-chihyuan-coinnovation/roof-detail.png",
+      "png_rgba_sha256": "50812b2b06f28d714e97c811d59cd0cc9096c3d6e2801e697fcd75d558dae9f3",
+      "fresh_native_rgba_exact": true,
+      "width_and_height": [
+        1200,
+        900
+      ],
+      "webp_path": "大專校院/國立陽明交通大學/歸仁校區/display/nycu-chihyuan-coinnovation/roof-detail-640.webp",
+      "webp_sha256": "f012deebb96d66f115c5a0f2b086042e4bf9d6e6ef0b7220b5d02e46f8da296e",
+      "webp_bytes": 17282,
+      "webp_size": [
+        640,
+        480
+      ]
+    }
+  }
+}
