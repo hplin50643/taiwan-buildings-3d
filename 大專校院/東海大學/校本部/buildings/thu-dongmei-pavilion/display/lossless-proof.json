@@ -1,0 +1,94 @@
+{
+  "schema": "THU Dongmei five original displays lossless retirement; historical native PNG receipts untouched",
+  "archive_commit": "20ffd380182f97b27c2bab655c5842bf1ddc08d0",
+  "archive_root": "大專校院/東海大學/校本部/buildings/thu-dongmei-pavilion",
+  "views": {
+    "front": {
+      "source": "previews/front.png",
+      "source_sha256": "0ad1edac0936b02c9d61e12e1aa630c8e001fed782e9482dd091a2cc9a974249",
+      "source_bytes": 1782555,
+      "rgba_sha256": "7d244f3bc3259234e5c1f7e71ac1e633a7141908fb03d6fd4252c704243366c0",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "current": "previews/front.webp",
+      "sha256": "c8c8ba0c2ff05ecc57f72783ab51eb410183cd51a33e8c42170f4e5a5767d86c",
+      "bytes": 500616,
+      "thumb": "docs/display/catalog/6f4a091941e7804733707fa7-640.webp",
+      "thumb_sha256": "1f93aeecd2949fa3cc5432051263ba485d1575a9af478f9b69fe167797a69a0c",
+      "thumb_bytes": 18432
+    },
+    "rear": {
+      "source": "previews/rear.png",
+      "source_sha256": "5b648ce4965c00d676632cff36497f42326ff357d934ef967bcd8ac44cfbf367",
+      "source_bytes": 1796869,
+      "rgba_sha256": "3646f3a1eb8be5f5f158b3bc9ff5a39e64f4fd7cd810b51f849ed0702ecc46f0",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "current": "previews/rear.webp",
+      "sha256": "7ee839da440db499826d45efba42cd8fc32047482f491b21acf896f6e25138de",
+      "bytes": 508710,
+      "thumb": "display/rear-640.webp",
+      "thumb_sha256": "3d3d4caf0253fb1e9279d53b90462398b3411ca396ae820648dcdc2e946a9a48",
+      "thumb_bytes": 20202
+    },
+    "elevation": {
+      "source": "previews/elevation.png",
+      "source_sha256": "3b1bc56d575b6d66c4ef1dea1c19157d9482219f9cb3b3f7b458c3e1e4f71220",
+      "source_bytes": 1579820,
+      "rgba_sha256": "618fb16831d2e49a5b5ef269f251bbcbcd84de5e398aa851d3c9bfc6c66947bb",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "current": "previews/elevation.webp",
+      "sha256": "ad67f19f68f3223c3ff10b787c6282ee64d201789d0c14e58dc170cf0a1f1ba1",
+      "bytes": 312326,
+      "thumb": "display/elevation-640.webp",
+      "thumb_sha256": "ee5d9f77f940c51291cf556a52138e0e966921771a58c84d772a4e787a00eb95",
+      "thumb_bytes": 6696
+    },
+    "top": {
+      "source": "previews/top.png",
+      "source_sha256": "810bc2c0b859ea61b86a79c11af626ac25fd8f906571d2a55402b493686d7b1a",
+      "source_bytes": 1908816,
+      "rgba_sha256": "496a948279ed103e08a4262325e2cb02c19838a06d225827d2e0b086917849fc",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "current": "previews/top.webp",
+      "sha256": "d6b1385cbbaeb99ace5c58405b6f97bc2646ce50572a846018d38d8995bd62d1",
+      "bytes": 813472,
+      "thumb": "display/top-640.webp",
+      "thumb_sha256": "69cddf401ea15b7e43150bb26461c0144ccbd169abbb28d1cdf5408df8a66ee8",
+      "thumb_bytes": 15756
+    },
+    "left_oblique": {
+      "source": "previews/left_oblique.png",
+      "source_sha256": "eda1d202ef4f465c765eed527ca61b4c5da16b0480d03042ca462904d260c256",
+      "source_bytes": 1688095,
+      "rgba_sha256": "a18c730a725721895448a444a07266e8f52ce0e95e02cbb29812be6f15382ea2",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "current": "previews/left_oblique.webp",
+      "sha256": "78ce5c38d924db66c634dde015d228c889f7c286ebfa744a05f680a26fbeeabb",
+      "bytes": 419778,
+      "thumb": "display/left_oblique-640.webp",
+      "thumb_sha256": "99564c910a0188d756cd9ecc83bcca211d96a8e1a0c74cec7e380109b2a6bd42",
+      "thumb_bytes": 9096
+    }
+  },
+  "historical_receipts": {
+    "qa/render-manifest.json": "70a1286c6c2376008b5ff7a3a5442584d7cbd861e3559c91ec7da08e480d471d",
+    "qa/render-reopen-validation.json": "4a303b22d3a35e425a76d569953fb79128f783cd679f3d8389d76809b795c684",
+    "qa/isolated-rebuild.json": "f2d0e5d0275abdeb58b00e78517e1d1243bf084a127004e29895ec280c291917",
+    "qa/source-visual-review.json": "1ae71e80b39dfebfcfaa67bc689d53331d880a32ae442def43566b86517df1de",
+    "display/preview-proof.json": "e6b549d16efb726a51ceca82218e7da6eb45c46f64b8f023caff8af136f81f94"
+  }
+}
