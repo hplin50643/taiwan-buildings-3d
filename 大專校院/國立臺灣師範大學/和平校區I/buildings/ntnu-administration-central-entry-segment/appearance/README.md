@@ -4,7 +4,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面](display/front-640.webp)](previews/front.webp)<br>正面 | [![背面保持中性](display/rear-640.webp)](previews/rear.webp)<br>背面保持中性 | [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |
+| [![正面](display/front-640.webp)](previews/front.webp)<br>正面 | [![背視：頂冠補色，人工裁切面維持中性](display/rear-640.webp)](previews/rear.webp)<br>背視：頂冠補色，人工裁切面維持中性 | [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |
 | [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 |  |  |
 
 現行 WebP 大圖與本版模型重新渲染的 RGBA 像素及尺寸一致；可點縮圖放大。[校驗資料](display/preview-proof.json)包含原 PNG 與固定歷史檔案。 [原版渲染記錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/d3c82c510d61b15901c90654a3d2731b1caff6c4/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E5%92%8C%E5%B9%B3%E6%A0%A1%E5%8D%80I/buildings/ntnu-administration-central-entry-segment/appearance/qa/continuous-crest-render-manifest.json)仍以原 PNG 核對。若需重建畫面，先複製整套至暫存，在暫存的模型根目錄執行原渲染命令，再從現行發布的 appearance 目錄執行 `python verify_display.py --replay <暫存的appearance目錄>`（需 Pillow）。中間 PNG 不必加入儲存庫。
@@ -26,7 +26,7 @@
 - 範圍僅原「中央入口＋兩側成對窗段」，不是整棟行政大樓。正面原牆平面紅棕磚色；既有立柱與層間帶灰褐石材代理。照片交錯磚石塊未在原網格逐塊分離，因此不捏造交錯白石紋。
 - 中央凸窗正面與斜側面、既有菱形／簡化四瓣花裝飾、窗間石條、拱門飾緣灰褐色；菱形裝飾不是玻璃。原都鐸拱仍為穿透開口，不補成黑色門板。
 - 只將可分離的原窗外框、中梃與橫梃設為淡奶白；正面窗凹背低彩度玻璃。斜側小窗凹背未可靠單獨登錄，保留石色近似，不宣稱完整玻璃面已復原。
-- 中央頂冠只配可見前側立面石色；屋頂水平面、後方低山牆、背面及裁切短端保持中性。原簡化窗框及立面比例不更動，不增添細百葉、冷氣、字樣、欄杆或設備。
+- 歷史初版中央頂冠只配可見前側立面石色；屋頂水平面、後方低山牆、背面及裁切短端保持中性。原簡化窗框及立面比例不更動，不增添細百葉、冷氣、字樣、欄杆或設備。
 - 石色是觀察材質分類，不是石種鑑定。照片受光與老化影響，色值未校準；不將樹影、雨痕烘焙成材質。展示底板不是現地地坪。
 
 [原幾何與來源界線](../README.md) · [本次來源覆核](qa/source-review.json)
