@@ -1,0 +1,192 @@
+{
+  "basis": "61a427ca4a83cfb21aef3d9adf330b493546b0b6",
+  "renderer": "Blender 4.3.2",
+  "released_scene_front_rgba_exact": true,
+  "vertices": 13878,
+  "triangles": 28172,
+  "materials": 7,
+  "encoding": {
+    "resample": "LANCZOS",
+    "quality": 92,
+    "method": 6,
+    "exact": true,
+    "pillow": "13.0.0",
+    "libwebp": "1.6.0"
+  },
+  "upstream_contract": {
+    "README.md": "dc90a16acce93708df1f4bc38e3f02ca5508dccf63c0905529d309994766a687",
+    "MANIFEST.json": "c8d62f541cdcd5ad9ad4b04bf9a0ceabf8cb27dabf1d20a70d85b55f7a620feb",
+    "SHA256SUMS": "aafc9620287b1ad70777737e1894f89e2401700bf8c342a89d8164f07f1d1aa7",
+    "source/verify_package.py": "f31c6883dac636b30bf9363f3e68c60cd2c1510bc2b8bd76253a66c58ca5521a",
+    "mesh-data.npz": "f6712a2bcd0bed45123f9fb1d2e20b18ca181835d6003234ec0a02bc42840cd7",
+    "model.stl": "48ae213d2648081e4aed356941d89e3bd41807042795d3779d6f047e594d7a14",
+    "yzu-building6.blend": "8b76e50da853286a7f0d584523b8c509d789878a0abe2677a2c9d4ccd585b8bf",
+    "yzu-building6.3mf": "1ee66f7ae9c181222457fb98093604fda3c93c5dd46eb7c9c80eaafd485fe3fd",
+    "source/render_model.py": "2df2de277e134009d5900a20a40432faf23227ae57ca6d0b03ff9b368f560b89",
+    "qa/render-manifest.json": "9bc9c76c8f9cb15013119f4046facfc828a9e2e2a1b4767d81aa914546acd25b"
+  },
+  "views": {
+    "front": {
+      "source": "大專校院/元智大學/校本部/buildings/yzu-building6/previews/front.png",
+      "source_bytes": 1349264,
+      "source_sha256": "abef9091b26a430c14b403ec8c6f192e25613e933deebaea9a8dc3682279b71b",
+      "fresh_png_byte_exact": true,
+      "source_dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "98093ac6216c2370720705dbf1e1e2084a9e05e8d919e6b46b8db7bc8574de5c",
+      "preview": "docs/display/catalog/cc552021815c57bbc56c234f-640.webp",
+      "preview_bytes": 21156,
+      "preview_sha256": "9c72c838a8f901d1d13665f0dc4b8d30b75177d577a6214eec5c58e056c94a88",
+      "preview_dimensions": [
+        640,
+        480
+      ]
+    },
+    "rear": {
+      "source": "大專校院/元智大學/校本部/buildings/yzu-building6/previews/rear.png",
+      "source_bytes": 1219329,
+      "source_sha256": "0b479f88491061b5228b1f2f96ff2205df1f95dd3c6fff5ea9bfd4c6fd752d8e",
+      "fresh_png_byte_exact": true,
+      "source_dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "2062fcfd712e4785e793fda7ad93791b83b594b0ff61788c5e50ac40f5d78c24",
+      "preview": "大專校院/元智大學/校本部/display/yzu-building6/rear-640.webp",
+      "preview_bytes": 4022,
+      "preview_sha256": "37e22d4913afe8d7f86d475fd7c2b228b21367979dc7cda978c9ea72f362a2e4",
+      "preview_dimensions": [
+        640,
+        480
+      ]
+    },
+    "oblique": {
+      "source": "大專校院/元智大學/校本部/buildings/yzu-building6/previews/oblique.png",
+      "source_bytes": 1343852,
+      "source_sha256": "af853d713431dd83a96235878399d1ba8a269a32f94eb98dbf033b2f2f09c6ed",
+      "fresh_png_byte_exact": true,
+      "source_dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "a4e11ca13810cf7085a268173ee4b1c0db9486daaf9aa5aa0a2c08ec87df6a6e",
+      "preview": "大專校院/元智大學/校本部/display/yzu-building6/oblique-640.webp",
+      "preview_bytes": 20142,
+      "preview_sha256": "e673ed20f00a65450ad1a1063f5bc379e1796ffa24c20f5064bfe0ccee145840",
+      "preview_dimensions": [
+        640,
+        480
+      ]
+    },
+    "left": {
+      "source": "大專校院/元智大學/校本部/buildings/yzu-building6/previews/left.png",
+      "source_bytes": 1161253,
+      "source_sha256": "1c000f69748bbcbb6a25f1bc8a8b5bce064464126fd32f747aa5a38fe7af8e8f",
+      "fresh_png_byte_exact": true,
+      "source_dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "c6845d359f121660b99639bb023608f6a4e2c056fd23f776b25111b5ddcdb522",
+      "preview": "大專校院/元智大學/校本部/display/yzu-building6/left-640.webp",
+      "preview_bytes": 4948,
+      "preview_sha256": "ca84818f5d2acd53e15a27fbe9d73c4fdd88ee1d740155b512e48fe12a419d18",
+      "preview_dimensions": [
+        640,
+        480
+      ]
+    },
+    "right": {
+      "source": "大專校院/元智大學/校本部/buildings/yzu-building6/previews/right.png",
+      "source_bytes": 1188003,
+      "source_sha256": "2f74b8ae537b8c19cff717d570b22f8590c908b6bc2088ae506e4092e0205900",
+      "fresh_png_byte_exact": true,
+      "source_dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "1201535f5f14fb58abf10270884101e1102ddb9f15e98349406293d5f807de3f",
+      "preview": "大專校院/元智大學/校本部/display/yzu-building6/right-640.webp",
+      "preview_bytes": 6952,
+      "preview_sha256": "b548cc4c5400a35bbd779d34fc382dffb97f693c30338291688b66fc63d8483d",
+      "preview_dimensions": [
+        640,
+        480
+      ]
+    },
+    "top": {
+      "source": "大專校院/元智大學/校本部/buildings/yzu-building6/previews/top.png",
+      "source_bytes": 1184313,
+      "source_sha256": "c2f425bf8d3bd0f47534e7bd36aaae86d4be8f4afbfc696ff3911cf6a294057e",
+      "fresh_png_byte_exact": true,
+      "source_dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "41066c0b033d878f875cbe68e5875020900d5d47b1ec01f800c4aae872108359",
+      "preview": "大專校院/元智大學/校本部/display/yzu-building6/top-640.webp",
+      "preview_bytes": 4992,
+      "preview_sha256": "fb8da8fd654b4fa4fba5780423d85650c81a6c35f2997f87bbdcc7da16b7cc97",
+      "preview_dimensions": [
+        640,
+        480
+      ]
+    },
+    "rear-oblique": {
+      "source": "大專校院/元智大學/校本部/buildings/yzu-building6/previews/rear-oblique.png",
+      "source_bytes": 1207587,
+      "source_sha256": "15546daf44aa262a3ad87a610affa9bcee1fc12b82aad88145e363a1f6c5b37c",
+      "fresh_png_byte_exact": true,
+      "source_dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "c9e34e35b91a6ffc0c57d708712731f95ace3ad7e65b68bd190f7528aee5b5fd",
+      "preview": "大專校院/元智大學/校本部/display/yzu-building6/rear-oblique-640.webp",
+      "preview_bytes": 5572,
+      "preview_sha256": "3bfdc966f2ffcc90b8aca1da27efcf8008e317fe854c580b93cbe92c03638277",
+      "preview_dimensions": [
+        640,
+        480
+      ]
+    },
+    "underside": {
+      "source": "大專校院/元智大學/校本部/buildings/yzu-building6/previews/underside.png",
+      "source_bytes": 1234977,
+      "source_sha256": "26af43f53fbd0121900ee452340400bc30d36e5151b0b04016983513c977c90b",
+      "fresh_png_byte_exact": true,
+      "source_dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "6401cdfc27abd749b4bf1867354b18d9bf0ca7bca1cbd233513c64cc3a3c85a6",
+      "preview": "大專校院/元智大學/校本部/display/yzu-building6/underside-640.webp",
+      "preview_bytes": 13048,
+      "preview_sha256": "7ac387fa94859466d3aca00e9bcc83ba4ae672f9ef37e655773f019b2f5932e4",
+      "preview_dimensions": [
+        640,
+        480
+      ]
+    },
+    "low-front": {
+      "source": "大專校院/元智大學/校本部/buildings/yzu-building6/previews/low-front.png",
+      "source_bytes": 1322098,
+      "source_sha256": "9ad6d890a49cc46e391b01432d0367d3c07076d94f31b5a9d8b22d6e56f686d9",
+      "fresh_png_byte_exact": true,
+      "source_dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "7fb2bd9cdfd1aa143914b9b56fce31325272312598677cf6312acecb6f3855b5",
+      "preview": "大專校院/元智大學/校本部/display/yzu-building6/low-front-640.webp",
+      "preview_bytes": 18948,
+      "preview_sha256": "be033a40b349bd5c91c0d8a6c2b57ed5f097c3c9445ce45fd1b47c42d322b22a",
+      "preview_dimensions": [
+        640,
+        480
+      ]
+    }
+  }
+}
