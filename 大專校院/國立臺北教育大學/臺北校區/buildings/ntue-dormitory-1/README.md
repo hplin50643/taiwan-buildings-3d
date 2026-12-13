@@ -6,10 +6,12 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![前斜視](../../../../../docs/display/catalog/ab7c178a5744eed5fe179ef7-640.webp)](preview.png)<br>**前斜視** | [![後斜視](display/rear-640.webp)](rear.png)<br>**後斜視** | [![正面](display/front-640.webp)](front.png)<br>**正面** |
-| [![背面](display/back-640.webp)](back.png)<br>**背面** | [![西側](display/west-640.webp)](west.png)<br>**西側** | [![東側](display/east-640.webp)](east.png)<br>**東側** |
-| [![頂視](display/top-640.webp)](top.png)<br>**頂視** | [![入口雙柱原外皮](display/entry-detail-640.webp)](entry-detail.png)<br>**入口雙柱原外皮** | [![原扇體埋柱界線](display/facade-detail-640.webp)](facade-detail.png)<br>**原扇體埋柱界線** |
-| [![中性鋸齒帽及屋頂](display/roof-detail-640.webp)](roof-detail.png)<br>**中性鋸齒帽及屋頂** | &nbsp; | &nbsp; |
+| [![前斜視](../../../../../docs/display/catalog/ab7c178a5744eed5fe179ef7-640.webp)](display/full/preview.webp)<br>**前斜視** | [![後斜視](display/rear-640.webp)](display/full/rear.webp)<br>**後斜視** | [![正面](display/front-640.webp)](display/full/front.webp)<br>**正面** |
+| [![背面](display/back-640.webp)](display/full/back.webp)<br>**背面** | [![西側](display/west-640.webp)](display/full/west.webp)<br>**西側** | [![東側](display/east-640.webp)](display/full/east.webp)<br>**東側** |
+| [![頂視](display/top-640.webp)](display/full/top.webp)<br>**頂視** | [![入口雙柱原外皮](display/entry-detail-640.webp)](display/full/entry-detail.webp)<br>**入口雙柱原外皮** | [![原扇體埋柱界線](display/facade-detail-640.webp)](display/full/facade-detail.webp)<br>**原扇體埋柱界線** |
+| [![中性鋸齒帽及屋頂](display/roof-detail-640.webp)](display/full/roof-detail.webp)<br>**中性鋸齒帽及屋頂** | &nbsp; | &nbsp; |
+
+原尺寸圖改用無損 WebP。原 PNG、檔案校驗與重繪方式見[查核說明](CHECKSUM-SCOPE.md)。
 
 ## 材色範圍
 
