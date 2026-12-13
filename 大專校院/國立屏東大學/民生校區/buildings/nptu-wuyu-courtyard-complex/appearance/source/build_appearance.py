@@ -41,6 +41,13 @@ def classify(tri):
  paint(roof&xx(-18,18)&yy(-61.5,-26.5)&(norm[:,2]>.0001),3,'source_aerial_entry_metal_roof_exact_slopes_only_not_gables')
  assert not color[[3980,3981,4018,4019,4058]].any()
  color[[3980,3981,4018,4019,4058]]=4;why[[3980,3981,4018,4019,4058]]='whole_gatehouse_front_gable_gray_stone_background_approximation'
+ ids=np.array([4061])
+ assert np.all(color[ids]==0) and np.all(norm[ids,1]>.0001)
+ assert np.allclose(lo[ids],[[-17.37391281,-26.5,42.20000076]],rtol=0,atol=.0001)
+ assert np.allclose(hi[ids],[[17.37391281,-26.5,53.29999924]],rtol=0,atol=.0001)
+ color[ids]=4
+ why[ids]='official_high_courtyard_view_visible_rear_gable_triangle_gray_stone_proxy_only'
+
  return color,why
 
 def writezip(path,files):
@@ -66,7 +73,7 @@ def main():
  ('[Content_Types].xml',b'<?xml version="1.0" encoding="UTF-8"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="model" ContentType="application/vnd.ms-package.3dmanufacturing-3dmodel+xml"/></Types>'),
  ('_rels/.rels',b'<?xml version="1.0" encoding="UTF-8"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Target="/3D/3dmodel.model" Id="rel0" Type="http://schemas.microsoft.com/3dmanufacturing/2013/01/3dmodel"/></Relationships>'),
  ('3D/3dmodel.model',E.tostring(model,encoding='utf-8',xml_declaration=True))])
- (A/'palette.json').write_text(json.dumps({'materials':[{'id':n,'srgb':c} for n,c in PALETTE],'colors':'Eight complete NPTU official photographs, Original2002 and2016 plus other metadata as documented, mixed-era evidence not2026. Muted bluegreen curtain assemblies, graygreen discrete upper windows, silvergray entry roof','scope':'Glazing and entry roof limited appearance: exact whole-triangle backs and curved vertical facets only. Only complete gatehouse front cap/gable5faces add gray stone background approximation; other masonry, mixed balcony backs, opaque shoulder louvers, low ranges, vent panels and unregistered roofs remain neutral. Original geometry unchanged, no fine curtain grids or facade bands invented.'},ensure_ascii=False,indent=2)+'\n')
+ (A/'palette.json').write_text(json.dumps({'materials':[{'id':n,'srgb':c} for n,c in PALETTE],'colors':'Eight complete NPTU official photographs, Original2002 and2016 plus other metadata as documented, mixed-era evidence not2026. Muted bluegreen curtain assemblies, graygreen discrete upper windows, silvergray entry roof','scope':'Glazing and entry roof limited appearance: exact whole-triangle backs and curved vertical facets only. The existing gatehouse outer cap/gable five faces and exactly one court-facing gable triangle use the same approximate gray stone background proxy; other masonry, mixed balcony backs, opaque shoulder louvers, low ranges, vent panels and unregistered roofs remain neutral. Original geometry unchanged, no fine curtain grids or facade bands invented.'},ensure_ascii=False,indent=2)+'\n')
  (A/'face-materials.json').write_text(json.dumps({'source_stl_sha256':SOURCE_SHA,'vertices':len(v),'triangles':len(f),'original_triangle_order_unchanged':True,'face_material_indices':colors.tolist(),'face_reasons':why.tolist()},indent=2)+'\n')
  print(json.dumps({'faces':len(f),'vertices':len(v),'materials':dict(zip([x[0] for x in PALETTE],np.bincount(colors).tolist()))}))
 if __name__=='__main__':main()

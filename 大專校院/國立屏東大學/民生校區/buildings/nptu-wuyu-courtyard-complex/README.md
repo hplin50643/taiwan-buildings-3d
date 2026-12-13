@@ -4,15 +4,15 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面 | [![來源支持後幕牆／其餘中性](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>來源支持後幕牆／其餘中性 |  |
+| [![正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面 | [![背向：來源支持後幕牆](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背向：來源支持後幕牆 | [![中庭側入口山牆細部](appearance/display/courtyard-gable-640.webp)](appearance/previews/courtyard-gable.webp)<br>中庭側入口山牆細部 |
 
-現行 WebP 大圖與本版模型重新渲染的 RGBA 像素及尺寸一致；可點縮圖放大。[校驗資料](appearance/display/preview-proof.json)包含原 PNG 與固定歷史檔案。
+現行 WebP 大圖與本版模型重新渲染的 RGBA 像素及尺寸一致；可點縮圖放大。[校驗資料](appearance/display/preview-proof.json)區分前版歷史 PNG 與本版五視角。
 
-## 4 材質外觀版（2026-10-21）
+## 現行五材質外觀版
 
-[來源界線與四視角](appearance/README.md) · [表面色 3MF](appearance/nptuwuyu-appearance.3mf) · [可編輯場景](appearance/scene.blend)
+[來源界線與五視角](appearance/README.md) · [表面色 3MF](appearance/nptuwuyu-appearance.3mf) · [可編輯場景](appearance/scene.blend)
 
-僅來源支持中央前後幕牆、後弧窗、塔內側與上部離散窗凹，以及入口銀灰屋坡；主石牆、混合陽台、肩部通風百葉、低翼與未知區域中性。跨年來源研究，不宣稱完整現況還原。 原 STL 與歷史 QA 不變；這是外觀改善，不是新增幾何。
+僅為中央前後幕牆、後弧窗、塔內側與上部離散窗凹、入口銀灰屋坡及有來源支持的入口山牆局部補色。除原正向五面之外，中庭方向的入口山牆只補屋頂下那一個原三角面；周圍牆面、陽台、通風百葉、低翼及不明區域仍為中性。這不是完整現況還原；原 STL、建築幾何與歷史 QA 不變。
 
 依官方完成照片自建的外觀近似模型。實體建物為**五育樓**；不代表精確測繪、全校完成或所有附屬設施皆已收錄。
 
@@ -29,7 +29,7 @@
 - 樹木遮擋的背面低層保持簡化；不擅自補成正面的門窗排列
 - 前翼與主樓同屬五育樓，圖書館民生總館、行政及系所是同棟用途，不另計建物
 - 公共藝術雕塑、植栽及輕型景觀遮棚未重製；相鄰人文館、禮堂與體育館不在此模型
-- 攝影日期未標，來源照片不能代表2026年所有屋頂設備與整修現況
+- 校方照片的 EXIF 原始時間屬檔案資訊，不等於已獨立驗證的拍攝日；修改欄也不是拍攝日。來源照片不能代表 2026 年屋頂設備與整修現況。
 
 ## 檔案與重建
 

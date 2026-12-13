@@ -21,17 +21,20 @@ for i,(loc,power,size) in enumerate([((-140,-180,240),650000,160),((160,90,190),
  d=bpy.data.lights.new('Softbox '+str(i),'AREA');d.energy=power;d.shape='DISK';d.size=size;o=bpy.data.objects.new(d.name,d);scene.collection.objects.link(o);o.location=loc;aim(o,(0,0,75))
 camd=bpy.data.cameras.new('Camera');cam=bpy.data.objects.new('Camera',camd);scene.collection.objects.link(cam);scene.camera=cam;camd.type='ORTHO';camd.clip_end=2000
 scene.render.engine='CYCLES';scene.cycles.device='CPU';scene.cycles.samples=48;scene.cycles.use_denoising=False;scene.cycles.seed=0;scene.render.resolution_x=1200;scene.render.resolution_y=1200;scene.render.resolution_percentage=100;scene.render.image_settings.file_format='PNG';scene.view_settings.view_transform='AgX'
-views={'front':((-195,-240,175),(0,0,66),250),'rear':((195,240,175),(0,0,66),250),'elevation':((0,-290,66),(0,0,66),190),'top':((0,0,350),(0,0,0),190)}
+views={'front':((-195,-240,175),(0,0,66),250),'rear':((195,240,175),(0,0,66),250),'elevation':((0,-290,66),(0,0,66),190),'top':((0,0,350),(0,0,0),190),'courtyard-gable':((9,-2,57),(0,-27,43),50)}
 records=[]
 for name,(loc,target,scale) in views.items():
- cam.location=loc;aim(cam,target);camd.ortho_scale=scale;bpy.context.view_layer.update();q=[world_to_camera_view(scene,cam,Vector(v)) for v in vs];assert all(.035<p.x<.965 and .035<p.y<.965 and p.z>0 for p in q),name
+ cam.location=loc;aim(cam,target);camd.ortho_scale=scale;bpy.context.view_layer.update()
+ detail=name=='courtyard-gable'
+ visibility_v=[vs[i] for i in fs[4061]] if detail else vs
+ q=[world_to_camera_view(scene,cam,Vector(v)) for v in visibility_v];assert all(.035<p.x<.965 and .035<p.y<.965 and p.z>0 for p in q),name
  scene.render.filepath=str(A/'previews'/(name+'.png'));bpy.ops.render.render(write_still=True)
  p=A/'previews'/(name+'.png');raw=p.read_bytes();clean=raw[:8];pos=8
  while pos<len(raw):
   n=struct.unpack('>I',raw[pos:pos+4])[0];kind=raw[pos+4:pos+8]
   if kind not in [b'tEXt',b'zTXt',b'iTXt',b'eXIf']:clean+=raw[pos:pos+n+12]
   pos+=n+12
- p.write_bytes(clean);records.append({'path':'previews/'+name+'.png','bytes':len(clean),'sha256':hashlib.sha256(clean).hexdigest(),'camera':loc,'target':target,'ortho_scale':scale,'all_vertices_in_frame':True})
+ p.write_bytes(clean);records.append({'path':'previews/'+name+'.png','bytes':len(clean),'sha256':hashlib.sha256(clean).hexdigest(),'camera':loc,'target':target,'ortho_scale':scale,'all_vertices_in_frame':not detail,'framing':'intentional courtyard detail; selected triangle fully in-frame' if detail else 'whole model'})
 cam.location=views['front'][0];aim(cam,views['front'][1]);camd.ortho_scale=views['front'][2];scene.render.filepath='//previews/front.png'
 for screen in bpy.data.screens:
  for area in screen.areas:

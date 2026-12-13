@@ -2,21 +2,23 @@
   "renderer": "Blender Cycles 4.3.2",
   "archive_commit": "acc21893a6982dea74c680deab9904ff1dffa3b8",
   "model_sha256": {
-    "nptuwuyu-appearance.3mf": "f880432eab1e597696f9334c2e35c685032e1b6b103d5bfd593e0957f496756f",
-    "scene.blend": "7db3c439b86d216a1f6594d82c4b54ef2d32a26c69c6c2ef54947eb598031ff7",
-    "face-materials.json": "12836d45fb76672efcd03e7603ecdff73a31056e5a3e4b2b9f56d484764bbd89",
-    "palette.json": "26cb9fca308fb2f7cda12e2a7b4aa9aff2d211ea50d6a5be8c913055cbdfeebd",
+    "nptuwuyu-appearance.3mf": "bfe6ec87c45327afe78ffc5b753666a13410fe1020fe749d297205ba9101dae5",
+    "scene.blend": "7d3bca071a8adc8722c26904f78d60085202ddf249dca62afcbf55eeb18562d1",
+    "face-materials.json": "21c275294c510bba89e4125991c12a37b30427a6ffb1315e91407237b805e775",
+    "palette.json": "fae1a90d9057da520bde03d2d50f4831f953d4366f21e9aeae66bf37e833e3ef",
     "../model.stl": "aa716930ffe333cd99e2adb6dc4f58ecb3bd3b1852a2ae96892a48b82b19aa6d",
-    "display/render-replay.json": "0371ab3bd74fcd3d752e473f95230fb170ab770543c206fc5e3b963ccdec5cad",
-    "display/scene-replay.json": "fc9b3f14318de7d307a91d8d5c639096d3f8e2ab9bbf74c6652e09330cbf5215",
-    "source/render_appearance.py": "1feb1eac623b9ad326f6f71633733ad956803b0a951ae5ae225f944514310db0"
+    "display/render-replay.json": "223f97ab1ff8a4a7fabcb2472a6b4274f57fe74af007a58455b5e9a7bea1082e",
+    "display/scene-replay.json": "9cfde4350acb47d670b6514b6463862a1f4af86b37a7b9d2cedde4bd82cb7b51",
+    "source/render_appearance.py": "3f2db284efde5edab0292fa34e3faea0bb2f77bb3ae7e773ede815cbd2ddc3e2",
+    "display/rear-gable-evidence.json": "f1fe03f36968272b69157214a8374dc6a3bd32bbdfe9906b121a1621311a0a4c",
+    "display/exchange-replay.json": "0a75c3b36bb15dacbcc0ec0746217559477e5f82d7b42347b94024711f7d1ac6"
   },
   "views": {
     "elevation": {
       "source_path": "previews/elevation.png",
-      "source_bytes": 1806194,
-      "source_sha256": "8abaa7b0d41397e1f568e7ffad8deeb0a1434caf591b03cafc863602e91ee01b",
-      "source_rgba_sha256": "c680c41d2ad8ccb5e2703822ea1e3eee343db1b0e73995246e1d1cf0b545bd10",
+      "source_bytes": 1806437,
+      "source_sha256": "29d41d84cbfb4a8946e3cc017e0391ee06fdd9301b43fb7a7e193412483cb53e",
+      "source_rgba_sha256": "2a91bf01f5de949028175659cb98c2320146a3f68ee41bb2fe3b5d01d3c6adca",
       "source_size": [
         1200,
         1200
@@ -24,30 +26,30 @@
       "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/acc21893a6982dea74c680deab9904ff1dffa3b8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%B1%8F%E6%9D%B1%E5%A4%A7%E5%AD%B8/%E6%B0%91%E7%94%9F%E6%A0%A1%E5%8D%80/buildings/nptu-wuyu-courtyard-complex/appearance/previews/elevation.png",
       "files": {
         "previews/elevation.webp": {
-          "bytes": 689374,
+          "bytes": 693416,
           "size": [
             1200,
             1200
           ],
-          "sha256": "575dd4092e925fc87a2ae62aac4e8edaec4abf44f2741ad1e34f0e8112b5a65c",
+          "sha256": "bdc399b6fe6f511b234aeb54934685610312d3089cacb49b59f4d1e47cee8585",
           "lossless": true
         },
         "display/elevation-640.webp": {
-          "bytes": 17068,
+          "bytes": 10532,
           "size": [
             640,
             640
           ],
-          "sha256": "1b4ef93f7d0df49fb6f9d81bb1e3724cec8b7f7337c9c35a13a6fc6a05f7461e",
+          "sha256": "297a424572ae6b5f4874a2d31805b0d3d38e84549c3c5263e4effbac12588ed9",
           "lossless": false
         }
       }
     },
     "front": {
       "source_path": "previews/front.png",
-      "source_bytes": 1767145,
-      "source_sha256": "1b416e2d35aaa5dbc2fe31ac75cbcedf958dbaaf6982b81882438c6db28ef9a7",
-      "source_rgba_sha256": "0f070a78482fa2f096d03b883cda85a7dc51422a17836961290b772fffa44247",
+      "source_bytes": 1767019,
+      "source_sha256": "1019b59dcf5284be7d1dc4f4f442179b3d105708935c7fd1014443a46bc98a32",
+      "source_rgba_sha256": "4258b21d822f0ab5f418fd9ffca3497122eea0da201386c2bba6fca2ac766303",
       "source_size": [
         1200,
         1200
@@ -55,30 +57,30 @@
       "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/acc21893a6982dea74c680deab9904ff1dffa3b8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%B1%8F%E6%9D%B1%E5%A4%A7%E5%AD%B8/%E6%B0%91%E7%94%9F%E6%A0%A1%E5%8D%80/buildings/nptu-wuyu-courtyard-complex/appearance/previews/front.png",
       "files": {
         "previews/front.webp": {
-          "bytes": 558224,
+          "bytes": 567606,
           "size": [
             1200,
             1200
           ],
-          "sha256": "7bbc390558db75c38873688f7a74a4f6864713406696246acc104523dc024677",
+          "sha256": "d2264bbf29b62c9ce1e707cda1cc73997e9c6e7e735411c5424b7b49ad155047",
           "lossless": true
         },
         "display/front-640.webp": {
-          "bytes": 17212,
+          "bytes": 9746,
           "size": [
             640,
             640
           ],
-          "sha256": "517f7aa044ff3b9fc803a9d97eafd03171f1134d49ba811bd078dd28e4becb54",
+          "sha256": "2390ab30fb218c03a8674d4c3b0eb41e2ab9ff44eaf387db3f7f898e3d61d78d",
           "lossless": false
         }
       }
     },
     "rear": {
       "source_path": "previews/rear.png",
-      "source_bytes": 1685108,
-      "source_sha256": "6a7a965ced4f3f01587eeed29d3737219ff02975f2cd916033f38e47977fb52b",
-      "source_rgba_sha256": "cea227934051dfde7f0b0d51c63256e4c41a6d77f363d44e463aaca23ae26ad1",
+      "source_bytes": 1685144,
+      "source_sha256": "931b4d1917c8cc61766712316f926e5068623f976e0e4fde1f16131243428fb5",
+      "source_rgba_sha256": "c9638736425adc38d7adb81c02cf45dfc376d537c7293bc4af5bf94c68461e8a",
       "source_size": [
         1200,
         1200
@@ -86,30 +88,30 @@
       "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/acc21893a6982dea74c680deab9904ff1dffa3b8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%B1%8F%E6%9D%B1%E5%A4%A7%E5%AD%B8/%E6%B0%91%E7%94%9F%E6%A0%A1%E5%8D%80/buildings/nptu-wuyu-courtyard-complex/appearance/previews/rear.png",
       "files": {
         "previews/rear.webp": {
-          "bytes": 489672,
+          "bytes": 508134,
           "size": [
             1200,
             1200
           ],
-          "sha256": "5a8bcd9fcd638ab112b8051cb902aaea840dbeea995862a4fcf26c8c6d75a2d2",
+          "sha256": "9df2254e1b9a4d20e15d60bbc6a3a7e0bcec7a8e2373a5d1ced26a3f1f027978",
           "lossless": true
         },
         "display/rear-640.webp": {
-          "bytes": 10770,
+          "bytes": 6350,
           "size": [
             640,
             640
           ],
-          "sha256": "7d0394a30a5c5952882b9a2d3ac2daf8d8a1efa550277a88163192170c054628",
+          "sha256": "908b43ffd4cf23ea7012fda2a397a7c620cc413579da8e657b84732abad6b60d",
           "lossless": false
         }
       }
     },
     "top": {
       "source_path": "previews/top.png",
-      "source_bytes": 1821103,
-      "source_sha256": "f61bca74dc3d34e648013affb673da264d26afeac4afe83e5bc5c9a3235c0bda",
-      "source_rgba_sha256": "83fe931225ca86f61748787039824af4231f535cd155a017b92780608c5a5756",
+      "source_bytes": 1820606,
+      "source_sha256": "aeb86f38c23dcc59990840b0ba8ceffe3dc437b3e783d46b40086b9b53aaa306",
+      "source_rgba_sha256": "5b326c7d05078519ae60418814455e996ae83f8183f0085ef41664b741902d98",
       "source_size": [
         1200,
         1200
@@ -117,24 +119,55 @@
       "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/acc21893a6982dea74c680deab9904ff1dffa3b8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%B1%8F%E6%9D%B1%E5%A4%A7%E5%AD%B8/%E6%B0%91%E7%94%9F%E6%A0%A1%E5%8D%80/buildings/nptu-wuyu-courtyard-complex/appearance/previews/top.png",
       "files": {
         "previews/top.webp": {
-          "bytes": 697788,
+          "bytes": 793168,
           "size": [
             1200,
             1200
           ],
-          "sha256": "f23a3ee6bb7ddf444942a9041416551443e109491098e0410d2efe81574d268c",
+          "sha256": "8430e66d814679124573ac4e4a04cb0305b89e8b033435b7084bab33542aa1b5",
           "lossless": true
         },
         "display/top-640.webp": {
-          "bytes": 7340,
+          "bytes": 3494,
           "size": [
             640,
             640
           ],
-          "sha256": "f9bb2a700da772ddffbb14b370fd06c0fb902b26cf1ab6bb9f16fcf21e0d6762",
+          "sha256": "db1b230cbafd4ee88a654940c73d5c12849e5c59b5460537966ffd6eeb5a3257",
+          "lossless": false
+        }
+      }
+    },
+    "courtyard-gable": {
+      "source_path": "previews/courtyard-gable.png",
+      "source_bytes": 2258526,
+      "source_sha256": "8f2ee4aaf21399903c9ea2bd2a117004f481590250eb7e2d31dfa60e143cb2f4",
+      "source_rgba_sha256": "ae575a50cea11107ff5b4ef9c35e31bb5cf4cc2e0adbb4c55f84c257e1e4e80d",
+      "source_size": [
+        1200,
+        1200
+      ],
+      "files": {
+        "previews/courtyard-gable.webp": {
+          "bytes": 1325414,
+          "size": [
+            1200,
+            1200
+          ],
+          "sha256": "66482b3d90ed1fc1d3a88ac33d6d097460f281753d76cb5cbbc9fa7267063300",
+          "lossless": true
+        },
+        "display/courtyard-gable-640.webp": {
+          "bytes": 6080,
+          "size": [
+            640,
+            640
+          ],
+          "sha256": "6d61d484ae25fa79e3efc2009db15738f479aa399dab6262330567d2c830c2a5",
           "lossless": false
         }
       }
     }
-  }
+  },
+  "archive_note": "Old archive URLs refer to fixed historical PNGs; new current render digest is from independent source rebuild, whose decoded RGBA is exact to current saved-native render. No historical courtyard-gable detail existed."
 }
