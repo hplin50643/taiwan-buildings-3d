@@ -2,6 +2,8 @@
 
 依官方2024-07-31空拍封面建立的近似彩色模型。**僅中央正立面截段，不是整棟或測繪模型**。兩側斜翼、真實後側與完整屋頂平面不在範圍；棕紅塔只呈現前切片，背板及底座為人工封閉支撐。被樹遮蔽的左下部留空白支撐，不補猜窗門。來源年份不等於2026現況確認。
 
+**建築沿革**：依校方《興大實錄》[建築專章](https://archive.nchu.edu.tw/data/special/special6_5.pdf#page=98)，雲平樓原為基礎科學大樓，1981 年 10 月完工，1984 年為紀念羅雲平校長而定名。此模型仍僅呈現 2024 年的中央正立面截段。
+
 |  |  |  |
 | :---: | :---: | :---: |
 | [![正面透視](../../../../../docs/display/catalog/8f77786547f706ed3f225887-640.webp)](display/full/front.webp) | [![正立面](display/front_elevation-640.webp)](display/full/front_elevation.webp) | [![頂視](display/top-640.webp)](display/full/top.webp) |

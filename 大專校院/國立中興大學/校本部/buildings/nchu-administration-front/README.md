@@ -37,7 +37,10 @@
 ## 來源與年代
 [實拍 1](https://commons.wikimedia.org/wiki/File:NCHU_Administration_Bldg%2C_Taichung%2C_Aug_2024_%281%29.jpg) / [實拍 2](https://commons.wikimedia.org/wiki/File:NCHU_Administration_Bldg%2C_Taichung%2C_Oct_2024.jpg)。其他校方來源及每項支持特徵見 [sources.json](sources.json)。只依照片年代還原可見部分，不宣稱2026完整現況。原照片不随本模型重新散布。攝影日、相簿更新日、活動日期明確區分；未以效果圖代替已建實景。
 
+**建築沿革**：依校方《興大實錄》[建築專章](https://archive.nchu.edu.tw/data/special/special6_5.pdf#page=22)，新行政大樓兩期土木工程分別在 1979、1980 年完工，1981 年 6 月行政單位全數遷入。上方的 2024 年是模型外觀所依的實拍年代。
+
 ## 檔案與數位檢查
+- [現行彩色 3MF](appearance.3mf) · [現行彩色 Blender 場景](appearance.blend)
 - [model.stl](model.stl)：毫米制單一實體
 - [scene.blend](scene.blend)：由交付STL匯入的可編輯網格；[build_model.py](build_model.py) 是參數重建來源
 - [validation.json](validation.json)：原STL法向/繞序、正體積、水密、每邊兩面、vertex-link單環、單一連通表面、獨立重建SHA和Blend三角形幾何一致
