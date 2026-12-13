@@ -2,7 +2,7 @@
 
 |  |
 | :---: |
-| ![正面立面模型](previews/front.png) |
+| [![正面立面模型](display/front-640.webp)](previews/front.png) |
 | 正面立面模型 |
 
 
