@@ -10,7 +10,7 @@
 
 | 建築模型 | 建築模型 | 建築模型 |
 | :---: | :---: | :---: |
-| 圖書館主要前側<br>[<img src="buildings/dyu-library-1998/previews/front.png" alt="前側" width="220">](buildings/dyu-library-1998/README.md) | [<img src="../../../docs/display/catalog/4adcda32c287fca13a6528d0-640.webp" alt="大葉大學學思亭｜完整方亭外觀模型：實際模型預覽" width="220">](buildings/dyu-xuesi-pavilion/README.md)<br>**[大葉大學學思亭｜完整方亭外觀模型](buildings/dyu-xuesi-pavilion/README.md)** | [<img src="buildings/dyu-design-curved-bridge/display/front-640.webp" alt="大葉大學｜設計曲橋（彩虹橋）上部橋體：實際模型預覽" width="220">](buildings/dyu-design-curved-bridge/README.md)<br>**[大葉大學｜設計曲橋（彩虹橋）上部橋體](buildings/dyu-design-curved-bridge/README.md)** |
+| 圖書館主要前側<br>[<img src="../../../docs/display/catalog/87f68ec1a04ae416b3dd7fbf-640.webp" alt="前側" width="220">](buildings/dyu-library-1998/README.md) | [<img src="../../../docs/display/catalog/4adcda32c287fca13a6528d0-640.webp" alt="大葉大學學思亭｜完整方亭外觀模型：實際模型預覽" width="220">](buildings/dyu-xuesi-pavilion/README.md)<br>**[大葉大學學思亭｜完整方亭外觀模型](buildings/dyu-xuesi-pavilion/README.md)** | [<img src="buildings/dyu-design-curved-bridge/display/front-640.webp" alt="大葉大學｜設計曲橋（彩虹橋）上部橋體：實際模型預覽" width="220">](buildings/dyu-design-curved-bridge/README.md)<br>**[大葉大學｜設計曲橋（彩虹橋）上部橋體](buildings/dyu-design-curved-bridge/README.md)** |
 
 [完整說明](buildings/dyu-library-1998/README.md) · [STL](buildings/dyu-library-1998/model.stl) · [Blend](buildings/dyu-library-1998/scene.blend) · [原創源](buildings/dyu-library-1998/build_model.py) · [頂圖](buildings/dyu-library-1998/previews/top.png) · [來源](buildings/dyu-library-1998/sources.json) · [QA](buildings/dyu-library-1998/qa-summary.json)
 
