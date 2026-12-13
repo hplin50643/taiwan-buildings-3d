@@ -1,0 +1,82 @@
+{
+  "schema": "north-gate-shelter-full-webp-v1",
+  "archive_commit": "61a427ca4a83cfb21aef3d9adf330b493546b0b6",
+  "archive_ledger": "https://github.com/hplin50643/taiwan-buildings-3d/blob/61a427ca4a83cfb21aef3d9adf330b493546b0b6/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/nycu-north-gate-bus-shelter-2007/SHA256SUMS",
+  "archive_ledger_sha256": "0d4e559d76143fc2e48a78d70a5b269332370ebb1fd5401fa54df995e5baf0a7",
+  "locked_sources_sha256": {
+    "model.stl": "67a32e11cdda88b985c74b179945155a95c5c2463715195fcd5e232c820c1f8c",
+    "model.3mf": "76f4f6b29dc5dd8573a5dc70a9485229a321ef2f8a231a99616e9ec43373551a",
+    "mesh.json": "8262ca096e0b23ba007736b3970c4864349ca640834024a188eb763e3acc0fda",
+    "palette.json": "b15495ed3a2996e14f99a04bc7544449e1e223c51a2dbf83e34cc3de6a628451",
+    "scene.blend": "a48fd3ce5ef1f52e3d34826cefe2131e4e1be738744815bce776d2090e9b2635",
+    "render_model.py": "ead8f70553261a6fb14b61dbd0a81fc80c6d06eddb469e3b1c2679b67e2d34ec",
+    "qa/render-manifest.json": "a42f57a0c0efd517347c7e16f289a6dcbba7e7224d1d6817255635ea3e2f2d2d",
+    "qa/render-reopen-validation.json": "a1f1ba28f1be0d7dbc3ecf0b74ca9d368125e1805c82f3f3c2209f2faa93c552",
+    "qa/isolated-rebuild.json": "5df600bb8027aa41ecc02b56777ab040aaafbf0214e952218a6a49c3509950d7",
+    "qa/source-visual-review.json": "1b6bb94adc28e31fad06360075d97d97f4fd77d42a5bb1f4414ce62b63ac4b67",
+    "qa/scene-validation.json": "5b081dc955e7941a6ba52afcafad4ea8c7bb9373362f0239a681b73ca9a3b7e1",
+    "display/preview-proof.json": "2081ed9bc0596396a132147153aed3b5d8460c29a784f552da5799ce7b952005"
+  },
+  "views": {
+    "elevation": {
+      "archive_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/61a427ca4a83cfb21aef3d9adf330b493546b0b6/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/nycu-north-gate-bus-shelter-2007/previews/elevation.png",
+      "archive_png_sha256": "01b727ca5c724150d0fd824f6362a4743785c0a1f7d1df48df827f597bba2136",
+      "old_png_bytes": 1581468,
+      "webp_bytes": 350366,
+      "webp_sha256": "137362e63f9fe66fcc687e8528ee7582ec8bca5b26d0903df0b613adb27380ea",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "3966c1def191557e94198d382ba4c767863905904a4814be34be04d8a6df207c"
+    },
+    "front": {
+      "archive_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/61a427ca4a83cfb21aef3d9adf330b493546b0b6/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/nycu-north-gate-bus-shelter-2007/previews/front.png",
+      "archive_png_sha256": "bc15799212cc28c0d96552c1838d3f6254598e1acb8f54f5e0610d70ec6f8012",
+      "old_png_bytes": 1629069,
+      "webp_bytes": 377052,
+      "webp_sha256": "769366892148fc36277689971daf0c56c4433590991627f2b8c76c6f65e74267",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "96020afdc82ab3c9c0f8b62cc85c00f253f03b324093dc378f61ce1114185260"
+    },
+    "left_oblique": {
+      "archive_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/61a427ca4a83cfb21aef3d9adf330b493546b0b6/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/nycu-north-gate-bus-shelter-2007/previews/left_oblique.png",
+      "archive_png_sha256": "449bb447d3038e3d4b5616fb00f9fc56de6838689645ba022f36bbdeef15351b",
+      "old_png_bytes": 1597795,
+      "webp_bytes": 336568,
+      "webp_sha256": "5f0a4d8d130411b2c1ebbe3263a0265cf1900b562ecd5d8138e3b00b5a2bbb2b",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "b0b4e31484c59a11b43b2653b606723e8ab3bd16d6f1955c1122e66ecefb4d9c"
+    },
+    "rear": {
+      "archive_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/61a427ca4a83cfb21aef3d9adf330b493546b0b6/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/nycu-north-gate-bus-shelter-2007/previews/rear.png",
+      "archive_png_sha256": "abc42eee8496b1920c35456542be572fcba2bf9169a48426a5a2113c2926f5c2",
+      "old_png_bytes": 1591024,
+      "webp_bytes": 355320,
+      "webp_sha256": "51bff0a885219a3bc2284eb43837c1f331a70ce724c9ed41180edbf3edfc0514",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "66aa79d78ae5c9ac8a92514f4bed030c252f27b0fb89caef5daa6d52b689a530"
+    },
+    "top": {
+      "archive_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/61a427ca4a83cfb21aef3d9adf330b493546b0b6/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/nycu-north-gate-bus-shelter-2007/previews/top.png",
+      "archive_png_sha256": "5247e095d8649ab3390724f5f87015e72d8dde234e39bef62674c89a66200e5b",
+      "old_png_bytes": 1586490,
+      "webp_bytes": 432816,
+      "webp_sha256": "aef56e3d75fff6c775cc07c7d95b7a12b1ea31a6694325b8075632ace2f690da",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "ed13d9c98ddfa670e1de9b36a97719124e8743a02958ad4b4c185a70e9254093"
+    }
+  }
+}
