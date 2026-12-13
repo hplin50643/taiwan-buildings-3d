@@ -17,7 +17,7 @@
 
 | 建築模型 | 建築模型 | 建築模型 |
 | :---: | :---: | :---: |
-| [<img src="buildings/ccu-gao-gazebo/previews/front.png" alt="國立中正大學 高師亭｜六邊原木茅草亭簡化模型：實際模型預覽" width="220">](buildings/ccu-gao-gazebo/README.md)<br>**[國立中正大學 高師亭｜六邊原木茅草亭簡化模型](buildings/ccu-gao-gazebo/README.md)** |  |  |
+| [<img src="buildings/ccu-gao-gazebo/display/front-640.webp" alt="國立中正大學 高師亭｜六邊原木茅草亭簡化模型：實際模型預覽" width="220">](buildings/ccu-gao-gazebo/README.md)<br>**[國立中正大學 高師亭｜六邊原木茅草亭簡化模型](buildings/ccu-gao-gazebo/README.md)** |  |  |
 
 ## 校區與完成範圍
 

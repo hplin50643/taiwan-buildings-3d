@@ -2,7 +2,7 @@
 
 |  |
 | :---: |
-| ![高師亭模型](previews/front.png) |
+| [![高師亭模型](display/front-640.webp)](previews/front.png) |
 | 高師亭模型 |
 
 
