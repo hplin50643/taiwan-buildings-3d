@@ -1,10 +1,13 @@
 # 大葉大學｜設計曲橋（彩虹橋）上部橋體
 
-|  |
-| :---: |
-| ![上部橋體](previews/front.png) |
-| 上部橋體 |
+## 六視圖
 
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![上部橋體](display/front-640.webp)](previews/front.png) | [![front_elevation](display/front_elevation-640.webp)](previews/front_elevation.png) | [![背面斜視](display/rear-640.webp)](previews/rear.png) |
+| 上部橋體 | 正立面 | 背面斜視 |
+| [![left_end](display/left_end-640.webp)](previews/left_end.png) | [![俯視](display/top-640.webp)](previews/top.png) | [![entry_detail](display/entry_detail-640.webp)](previews/entry_detail.png) |
+| 端部 | 俯視 | 入口細部 |
 
 官方公開外觀拼圖及校園 360 全景支持的來源約束展示模型。保留整跨雙黃側拱、多道上方橫桿、圓直桿、直線綠橋面及兩側灰白格柵；上方**沒有屋頂**。不擴張到相接校舍。
 
@@ -23,13 +26,3 @@
 [STL](model.stl)／[彩色 3MF](model.3mf)／[Blender](scene.blend)／[來源](SOURCES.md)／[重建](REBUILD.md)／[QA](QA.json)。STL 無色；3MF/Blender 同一逐面材色網格。Blender 附隱藏的製作元件，非另套渲染幾何；不含原照片。
 
 未試印。細格柵、長跨和薄桿應按列印機/材料另評估支撐，不能當工程零件。
-
-## 六視圖
-
-|  |  |  |
-| :---: | :---: | :---: |
-| ![front_elevation](previews/front_elevation.png) | ![背面斜視](previews/rear.png) | ![left_end](previews/left_end.png) |
-| front_elevation | 背面斜視 | left_end |
-| ![俯視](previews/top.png) | ![entry_detail](previews/entry_detail.png) |  |
-| 俯視 | entry_detail |  |
-
