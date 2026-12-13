@@ -1,0 +1,83 @@
+{
+  "historical_note": "The historical source review binds the six original PNGs and released model. Its documentation digest is not the current README; the pre-migration README is independently bound by the base package ledger.",
+  "schema": "nthu-renxu-additional-full-webp-v1",
+  "base": "6a32396f1d60b8cd8aed596cc224a3369a9ff931",
+  "original_qa_archive": "38bb90fa2393d84e665f1f9f97c05bb5bbf8063b",
+  "base_ledger_sha256": "f31c3683f3530c53b3074fb5b8714c0aef38125006d5633d92dcfea6eb6fa601",
+  "frozen_sha256": {
+    "BLEND-QA.json": "3e8a33d542fb03f80588ccd7a75265a7ab19af4bf23cc8019ac8f01b9290ab10",
+    "FRAMING-QA.json": "3bb41239966074ed103342faaa281c331e6768ed08e682480cbe871a41e5636a",
+    "SOURCE-VISUAL-QA.json": "729620c1c8d3e222c1a06c02972d75c7df13f5729410c43cb66514c978f3dc59",
+    "REBUILD-QA.json": "d337f5f750f2cf73483947bc26071d69e48fd7a29d10b8e8f479e0437cd90db6",
+    "model.stl": "a6edfa0eaafd927869e325ebc0ddfb8e4a83094376374fbdb9671a1e2afe436b",
+    "model.3mf": "0a546229e306f2ef2f1345cb6929516db0ae0bda99c939c36cf0c7efe4bb7859",
+    "mesh-data.npz": "46e7f4cb6c22a21cdab66f08e20f1439caf2d3a72b8c636b0f70cbc220923235",
+    "scene.blend": "2c08a7449a141c40f48fc7b3577682d140d6e9d6c24f5fb1d488e417114350ba",
+    "render-manifest.json": "95a453c24e9d0189340c111c892c299f2d2627a7705881cf68fa5944ce66f1ef",
+    "render_model.py": "e90b7dc136aad16bebbf20d852cfae1d8d98f397a2ee9538874bd5129781b055",
+    "display/preview-proof.json": "3c084fc9dfe0e3cb13c9c385c3bef54a61c6f7cb1f26e14897d2aed53a78399a",
+    "verify_display.py": "50bf53ff5cf0327c48fe4489b4aa305e5ebcf269b28d078218246d5544aadcf5"
+  },
+  "views": {
+    "previews/front_elevation.png": {
+      "png_sha256": "92219fe5f876ac9621b066c6fb9f3e947912fd06a2fa1bdce7748b8003639984",
+      "png_bytes": 1125810,
+      "rgba_sha256": "b96ef77b5a65c0874c7f33cdf15585b9658360715cb54478820823a64f530b18",
+      "size": [
+        1200,
+        900
+      ],
+      "webp": "previews/front_elevation.webp",
+      "webp_sha256": "0ee10eac3a63ad1a5e65809fde933bf53aa1a8e1adac9503120a44e7185f4f62",
+      "webp_bytes": 235370
+    },
+    "previews/rear.png": {
+      "png_sha256": "2d065943731cc77743006335736825cff4b0062a6e063b225705bcd616e268e8",
+      "png_bytes": 1159587,
+      "rgba_sha256": "3998890bc4923305b3c196ad640a0b83fc9f6123bbbf329210490079668a96bc",
+      "size": [
+        1200,
+        900
+      ],
+      "webp": "previews/rear.webp",
+      "webp_sha256": "fefd6c1b2b0096de83c7e19aadbf0df17f5e35f74aef5f69790ea8df25280aa4",
+      "webp_bytes": 282726
+    },
+    "previews/left_end.png": {
+      "png_sha256": "770fe0c32ed7fcecb2f0470e4125bb10fb8d101610d69a340ff102820babba1e",
+      "png_bytes": 1199672,
+      "rgba_sha256": "6a1af6790a09835b9a85da10aa397802bc59cf4834f81249b379ddab7f67a6f3",
+      "size": [
+        1200,
+        900
+      ],
+      "webp": "previews/left_end.webp",
+      "webp_sha256": "365549d74ba8547e23b1094acb87941b678603350972cfaf718edd09cfd8b9e8",
+      "webp_bytes": 348630
+    },
+    "previews/top.png": {
+      "png_sha256": "73b0e483d516a20e93f0cb52299956b296c2b2db75631d9f310c6a7e089bc104",
+      "png_bytes": 1251839,
+      "rgba_sha256": "3c06aa8e73bf3ef49d5659a1ba590f5851b3989dab40ab29b481d9163bb024f7",
+      "size": [
+        1200,
+        900
+      ],
+      "webp": "previews/top.webp",
+      "webp_sha256": "961fc42b4f8a44cc2b8a93b6532630b87a10f8e3014c812db6b2e544f29ab81e",
+      "webp_bytes": 407798
+    },
+    "previews/entry_detail.png": {
+      "png_sha256": "ac6547886aedebf5589c641ddfc29ce180024133df3ecca4703ee56660188242",
+      "png_bytes": 1355079,
+      "rgba_sha256": "e892c98cb1ecdbf210279505398557ac85f34a896eab2faf471a2786d9fd787f",
+      "size": [
+        1200,
+        900
+      ],
+      "webp": "previews/entry_detail.webp",
+      "webp_sha256": "adfd2c701164825b6bd0517df25b3ce1b6906ef27b6a22e59dde73ba65d765d3",
+      "webp_bytes": 515680
+    }
+  }
+}
