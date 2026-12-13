@@ -1,0 +1,290 @@
+{
+  "base": "56c826d1ca574f0b43e2d46e547eadb662004242",
+  "renderer": "Original saved Blender 4.3.2 scene and unmodified portable renderer independently reproduced all ten approved decoded RGBA; no new geometry, material, or photography.",
+  "native": {
+    "scene_sha256": "05f2f6c0e16cdc6015e108aed02152f6357b6f526d31b17c98b1124d85059c47",
+    "stl_sha256": "23c39f3022dbfe62fd0731e22b4974995073c15e8040179acf5d4ebfe0f61f1c",
+    "mesh_sha256": "52db67da14e7c75f7fccc096c738b81e3e85e1453741046ebe823a9427effe40",
+    "faces": 21356,
+    "material_counts": [
+      2796,
+      18560
+    ],
+    "blend_version": "4.3.2",
+    "hidden_caption_and_backing": true,
+    "exact_scene_npz": true,
+    "exact_stl_triangle_coordinates": true,
+    "unpacked_external_image_count": 0,
+    "camera": {
+      "preview": {
+        "location": [
+          220,
+          -330,
+          230
+        ],
+        "target": [
+          0,
+          0,
+          14
+        ],
+        "ortho": 190.0,
+        "sha256": "b808d8d8e2120560de9607ffdbf81005a9ce09766bd1e2f34d584777815fad13"
+      },
+      "rear": {
+        "location": [
+          220,
+          330,
+          230
+        ],
+        "target": [
+          0,
+          0,
+          14
+        ],
+        "ortho": 190.0,
+        "sha256": "1eb3de151baee6f64985a6567c93e3c9c4afca3b4a9de7a9eb97248d8ee56bf0"
+      },
+      "front": {
+        "location": [
+          0,
+          -550,
+          75
+        ],
+        "target": [
+          0,
+          0,
+          14
+        ],
+        "ortho": 190.0,
+        "sha256": "ca415f96cc0411b0b021081ec0e05c7c3baeb8b349f8a5f6e068e0cc99549b27"
+      },
+      "back": {
+        "location": [
+          0,
+          550,
+          75
+        ],
+        "target": [
+          0,
+          0,
+          14
+        ],
+        "ortho": 190.0,
+        "sha256": "c61a5f386eac60885d85a373219adc4acbe54ddff7426b5348b17996c772b001"
+      },
+      "west": {
+        "location": [
+          -550,
+          0,
+          75
+        ],
+        "target": [
+          0,
+          0,
+          14
+        ],
+        "ortho": 190.0,
+        "sha256": "069b9c316a3bd075e3d183d5e4923fdfa752af5eb1f347250b702b7cc777a0eb"
+      },
+      "east": {
+        "location": [
+          550,
+          0,
+          75
+        ],
+        "target": [
+          0,
+          0,
+          14
+        ],
+        "ortho": 190.0,
+        "sha256": "bc2d85508fdca8dcbb22a3f23901a50b0d4746d94f4de9e81d2bbb74f742a1cf"
+      },
+      "top": {
+        "location": [
+          0,
+          0,
+          550
+        ],
+        "target": [
+          0,
+          0,
+          14
+        ],
+        "ortho": 190.0,
+        "sha256": "7e78f4055a81362cc8107d57cccd24e7f2f7ec7e70ddb5d795388cf30a26cf9b"
+      },
+      "entry-detail": {
+        "location": [
+          60,
+          -130,
+          50
+        ],
+        "target": [
+          0,
+          -5,
+          14
+        ],
+        "ortho": 85.0,
+        "sha256": "074b1b25cc69941166a3c1d4afec3cae9d4090c8f2ba4fb0dbbc63fcd28767dd"
+      },
+      "facade-detail": {
+        "location": [
+          -90,
+          -190,
+          85
+        ],
+        "target": [
+          0,
+          -8,
+          20
+        ],
+        "ortho": 110.0,
+        "sha256": "bc0cf9bb247ef432deb417efe4177401b0db6f5b1d9dae428350d5c7cf4f4068"
+      },
+      "roof-detail": {
+        "location": [
+          110,
+          150,
+          140
+        ],
+        "target": [
+          0,
+          0,
+          22
+        ],
+        "ortho": 160.0,
+        "sha256": "2bb97cdd75209318283e9f76d07fdc9211dcce90157f3c87557fcd603987e796"
+      }
+    }
+  },
+  "historical_freeze_differences_already_in_baseline": [
+    "DELIVERY-QA.json",
+    "SHA256SUMS",
+    "back.png",
+    "east.png",
+    "entry-detail.png",
+    "facade-detail.png",
+    "front.png",
+    "preview.png",
+    "rear.png",
+    "render_color.py",
+    "roof-detail.png",
+    "scene.blend",
+    "top.png",
+    "west.png"
+  ],
+  "locks": {
+    "SHA256SUMS": "ef86f4551597b94543372cb7ea0d9d803c5862bfbe2c25d8c528d48293439016",
+    "FREEZE-MANIFEST.json": "0f839b4f3324402bf22da73f114b2583bc1f70fc1661a824c0d969e69379af77",
+    "NO-TEXT-QA.json": "889ca0bb232ba901ac8aa1769bf016a5efefda89ff5ae367fbe46b9806d88a4f",
+    "DELIVERY-QA.json": "1bde698617195665285888a6d57176f4efe5e6692f8472c435fd6a77113f5657",
+    "scene.blend": "05f2f6c0e16cdc6015e108aed02152f6357b6f526d31b17c98b1124d85059c47",
+    "model.stl": "23c39f3022dbfe62fd0731e22b4974995073c15e8040179acf5d4ebfe0f61f1c",
+    "appearance.3mf": "347f32a5ed48f0218515b8aaf90e265a3c27aad159ead2e08935ef98f099ffc4",
+    "README.md": "3d5c235e47d63af4ab55c5c40913fb6fee8fa5df972c489fe7748b07c9d36594",
+    "README.zh-TW.md": "3d5c235e47d63af4ab55c5c40913fb6fee8fa5df972c489fe7748b07c9d36594"
+  },
+  "views": {
+    "preview.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/56c826d1ca574f0b43e2d46e547eadb662004242/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-social-sciences-main/preview.png",
+      "thumb": "preview-640.webp",
+      "source_sha256": "b503360e2298ec61fa5a30192bf30b03279f60be1a675425c4d09715182368ae",
+      "webp_sha256": "3b4b16186b5f9a2aa9b7c4d2595ed7abf9b4743fa8e3d75c1225143d00cb9d44",
+      "rgba_sha256": "bc9c83123d50c9377cf884ce96ed8c64c150c9f7b2fccc9969445333394b343c",
+      "existing_bytes": 808185,
+      "webp_bytes": 8682,
+      "webp_mean_RGB_error": 0.5638878038194445
+    },
+    "rear.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/56c826d1ca574f0b43e2d46e547eadb662004242/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-social-sciences-main/rear.png",
+      "thumb": "rear-640.webp",
+      "source_sha256": "72279a3e871feceadab1d5ae608693dad1436eaf82a77a472fd31e41a67258d9",
+      "webp_sha256": "d085f232af5b866fbbf6a804409eabb1540a607837c5b74244190ccff601b06b",
+      "rgba_sha256": "e883a77e5980f2bf72c583bae1bd97ae2d12c845346f6c26c4ead94af5973efa",
+      "existing_bytes": 826898,
+      "webp_bytes": 8346,
+      "webp_mean_RGB_error": 0.5547938368055556
+    },
+    "front.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/56c826d1ca574f0b43e2d46e547eadb662004242/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-social-sciences-main/front.png",
+      "thumb": "front-640.webp",
+      "source_sha256": "bc9805c613ee214f0e2de4d30b20d50f8a82964c88d88ef943050d23f2aac925",
+      "webp_sha256": "f9621dd60bdd6fa0f855fbac1cceb95d0a08eb840c1b3d684c643600b77653d7",
+      "rgba_sha256": "207611598d3d25e23e54290121364313ff7b0bbb5c121fc18c7eda5ce7fbf125",
+      "existing_bytes": 725680,
+      "webp_bytes": 7606,
+      "webp_mean_RGB_error": 0.5320768229166667
+    },
+    "back.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/56c826d1ca574f0b43e2d46e547eadb662004242/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-social-sciences-main/back.png",
+      "thumb": "back-640.webp",
+      "source_sha256": "2eb6d8ede151baa4058620d76c44b25493db70480a6fffe68da4ccf1b78a3ccd",
+      "webp_sha256": "c73b1b31cb759aa5447ddf69f6f5662c2359a9db6ae25ec5166b78b0116191d6",
+      "rgba_sha256": "83c1d8f349dd9e2e1feb20b1d7af38d34392c6f95b53e5fc8e8a307e8c137f83",
+      "existing_bytes": 732621,
+      "webp_bytes": 6978,
+      "webp_mean_RGB_error": 0.5035622829861112
+    },
+    "west.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/56c826d1ca574f0b43e2d46e547eadb662004242/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-social-sciences-main/west.png",
+      "thumb": "west-640.webp",
+      "source_sha256": "85927fcdd9499e66c0aaf6652dee3611bd96aa4c8c91773eb6a8603631b94e33",
+      "webp_sha256": "95aee76d638cf6a1a6da9c178d3d4a873980e088049c17f1701e2d88059380b7",
+      "rgba_sha256": "0673492e670c4dfc6dcd98ad8a99a041da24dff277ba19981e03e7beaed88d9b",
+      "existing_bytes": 592479,
+      "webp_bytes": 1548,
+      "webp_mean_RGB_error": 0.19208984375
+    },
+    "east.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/56c826d1ca574f0b43e2d46e547eadb662004242/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-social-sciences-main/east.png",
+      "thumb": "east-640.webp",
+      "source_sha256": "39aa1d5f099ca017c2ffcdebf694dbdee46f4341a8bb98ba99908e258e850cd1",
+      "webp_sha256": "e3f5eba16e49468582895527d5330adbe490e078efd54601960ce5ccb324bb2c",
+      "rgba_sha256": "29efbb676a8a3a9e635cf45c9585f771291f52dde9752c248c9cc611b1434dc0",
+      "existing_bytes": 590538,
+      "webp_bytes": 1476,
+      "webp_mean_RGB_error": 0.18568793402777778
+    },
+    "top.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/56c826d1ca574f0b43e2d46e547eadb662004242/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-social-sciences-main/top.png",
+      "thumb": "top-640.webp",
+      "source_sha256": "f52a48cf77a7ef3fbcfdb8a95bc5f21f18e61b4e54f445b417d6977ed9d82912",
+      "webp_sha256": "8e36524bd4390a7f51da69e513bddf674f4f6eb810bc4246a6f614b310416352",
+      "rgba_sha256": "fa92db2c887f0a42237192aa1c148015f4da91e9819ebf1ba3087b0a2ad8e9e2",
+      "existing_bytes": 748218,
+      "webp_bytes": 1406,
+      "webp_mean_RGB_error": 0.3412087673611111
+    },
+    "entry-detail.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/56c826d1ca574f0b43e2d46e547eadb662004242/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-social-sciences-main/entry-detail.png",
+      "thumb": "entry-detail-640.webp",
+      "source_sha256": "56c0490468273c4abcba24abcc08866b80ccd367b16687856bcd6d792c277232",
+      "webp_sha256": "a1b7237b8264febe0bb0354fef613f96a59b52d91d9b770335e9535e81d7fcb2",
+      "rgba_sha256": "ffc2f000a4e830bcb95f43734b51f192809fbf5f0405a2a69ec60c57d4d0322d",
+      "existing_bytes": 1199731,
+      "webp_bytes": 13886,
+      "webp_mean_RGB_error": 1.1923958333333333
+    },
+    "facade-detail.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/56c826d1ca574f0b43e2d46e547eadb662004242/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-social-sciences-main/facade-detail.png",
+      "thumb": "facade-detail-640.webp",
+      "source_sha256": "a64dac0012bbdcd437d9daaf4a427345d307b58127a5b868075c4b0d6cff3e94",
+      "webp_sha256": "6ef4e85c8ec822bbd893f420a5d477fe41e7b8b787863611879c85dd719df542",
+      "rgba_sha256": "4bb85de07ee312633fe18bef9c6ec1c105e1715ad5026826f5e2809b0c3865ca",
+      "existing_bytes": 1101731,
+      "webp_bytes": 12976,
+      "webp_mean_RGB_error": 1.0329112413194443
+    },
+    "roof-detail.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/56c826d1ca574f0b43e2d46e547eadb662004242/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-social-sciences-main/roof-detail.png",
+      "thumb": "roof-detail-640.webp",
+      "source_sha256": "858ac42ce845087d970721260f0c9f8563572860a14a649bf9084a6dc0c7a5b4",
+      "webp_sha256": "2c3de323173dca6fd7042b9802a1bd6b55059aaf03ac0ed3d82ac913738af973",
+      "rgba_sha256": "f25da25bd50a91fbf7064be5cdf9d2fe19a0530aba3fd39a18e9c980a033680c",
+      "existing_bytes": 940173,
+      "webp_bytes": 10146,
+      "webp_mean_RGB_error": 0.7019596354166666
+    }
+  }
+}
