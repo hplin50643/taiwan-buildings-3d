@@ -1,0 +1,309 @@
+{
+  "original_source_commit": "ce8fe402b601596cf0074ab913e093f3c7d2c511",
+  "renderer": "Blender 4.3.2 regenerated both from saved scene and published renderer; previews exactly decoded",
+  "scope": "Approved existing no-text model pixels only; no geometry, colors, or photography modified",
+  "historical_pre_no_text_freeze_different_paths": [
+    "DELIVERY-QA.json",
+    "SHA256SUMS",
+    "back.png",
+    "east.png",
+    "entry-detail.png",
+    "facade-detail.png",
+    "front.png",
+    "preview.png",
+    "rear.png",
+    "render_color.py",
+    "roof-detail.png",
+    "scene.blend",
+    "top.png",
+    "west.png"
+  ],
+  "published_model_locks": {
+    "FREEZE-MANIFEST.json": "2789d51d01e1292100c560e0072be0d325c4b29bf70390d3998747f87043b967",
+    "SHA256SUMS": "6fbabaa8084578f521a5ee57bddb9af27d8c3e4b60cec1e3f3212f8d53f55157",
+    "NO-TEXT-QA.json": "6cc8d8eb7c0f29a679129f9477397ff1c85e7ed8cd4255f8db6529aa85ee232c",
+    "DELIVERY-QA.json": "7db6ebdcdf7872155d960fcedddd491a12a6f9a45aba5e544fc48b0dc45e6d28",
+    "model.stl": "2b79321536cdecd979ecae1d67a6b656992089400802ab55cc502cd19eec9aa3",
+    "scene.blend": "b768b2a85d2fb7a6f5d2bd0c9a79c5be122a763ba8e4631b96162f9bb2f47d70",
+    "color-mesh.npz": "5afa1749a7b7462a94de6d59026bca8a6cf4aa4e6573f54aaa412ba28a892410",
+    "appearance.3mf": "d41045c3a251e80b4715c9de1876415030ebd31e1debbd85b592ef402c6fd3d0",
+    "README.md": "12ea074e7390b41b79c0f01225ec3e342e82065cae81bd4bf6be83bd8c7d89a4"
+  },
+  "native": {
+    "original_scene_sha256": "b768b2a85d2fb7a6f5d2bd0c9a79c5be122a763ba8e4631b96162f9bb2f47d70",
+    "original_STL_sha256": "2b79321536cdecd979ecae1d67a6b656992089400802ab55cc502cd19eec9aa3",
+    "native_version": "4.3.2",
+    "exact_STL_triangle_values": true,
+    "face_count": 3662,
+    "material_counts": [
+      203,
+      3459
+    ],
+    "captions_hidden": true,
+    "unpacked_external_image_count": 0,
+    "views": {
+      "preview": {
+        "sha256": "047b4f2960d8d5790314d11d7727548483b780dba27fc8f1d1901b661fff4096",
+        "camera": [
+          220,
+          -330,
+          180
+        ],
+        "target": [
+          0,
+          0,
+          33
+        ],
+        "ortho_scale": 239.34527587890625
+      },
+      "rear": {
+        "sha256": "1d11e907298cbcf6049323df07d8d49fae5886971b9d2ec82e722ac4f0b51dbb",
+        "camera": [
+          220,
+          330,
+          230
+        ],
+        "target": [
+          0,
+          0,
+          33
+        ],
+        "ortho_scale": 258.4928894042969
+      },
+      "front": {
+        "sha256": "9549aba7bb06665ed187196d1f7c68b5709eb2042772409d00c27c157271b373",
+        "camera": [
+          0,
+          -550,
+          75
+        ],
+        "target": [
+          0,
+          0,
+          33
+        ],
+        "ortho_scale": 190.0
+      },
+      "back": {
+        "sha256": "24d9f90b5c5ee3a4a91a4b2535b65f0f6d938c44d1c3a2d75d01b524d5503dd2",
+        "camera": [
+          0,
+          550,
+          75
+        ],
+        "target": [
+          0,
+          0,
+          33
+        ],
+        "ortho_scale": 190.0
+      },
+      "west": {
+        "sha256": "11dec567b46d69f154f011b86b826a2bc24eace967f2fff87de3287ad260e677",
+        "camera": [
+          -550,
+          0,
+          75
+        ],
+        "target": [
+          0,
+          0,
+          33
+        ],
+        "ortho_scale": 190.0
+      },
+      "east": {
+        "sha256": "52a514ae1137d22c0acbda6382a42f99610875f995a089a9f90b9d7473bd8303",
+        "camera": [
+          550,
+          0,
+          75
+        ],
+        "target": [
+          0,
+          0,
+          33
+        ],
+        "ortho_scale": 190.0
+      },
+      "top": {
+        "sha256": "122bc55fd2ae8be770d5ef3ea00338b22eed4f6a7f08ecc159f79837deb475cc",
+        "camera": [
+          0,
+          0,
+          550
+        ],
+        "target": [
+          0,
+          0,
+          33
+        ],
+        "ortho_scale": 190.0
+      },
+      "entry-detail": {
+        "sha256": "a7d520e9d8b0b6870d9c7e6bad7a74ab6a44d3592d299e766a5a8464447b5999",
+        "camera": [
+          -100,
+          -160,
+          75
+        ],
+        "target": [
+          -27,
+          -25,
+          31
+        ],
+        "ortho_scale": 85.0
+      },
+      "facade-detail": {
+        "sha256": "90e1970a56ccb9e812cb3f8f71b75a0d09c9d599484621a1351f1ec190c4e2dd",
+        "camera": [
+          -27,
+          -150,
+          32
+        ],
+        "target": [
+          -27,
+          -25,
+          32
+        ],
+        "ortho_scale": 75.0
+      },
+      "roof-detail": {
+        "sha256": "b3c6d1c256a531497accecccc2f56054a64d1a8d9733f6556109dbddb191f99f",
+        "camera": [
+          100,
+          150,
+          160
+        ],
+        "target": [
+          -20,
+          5,
+          25
+        ],
+        "ortho_scale": 150.0
+      }
+    }
+  },
+  "views": {
+    "preview.png": {
+      "source_sha256": "196c33b115a9ede9f470308393d25f6a318af4ec8a8b33244847669f58153aa0",
+      "source_bytes": 732000,
+      "source_rgba_sha256": "5f7bcd250ffa9e7315812b3bd47c6d049651aec78647d861531fdcaf874203a8",
+      "native_rgba_sha256": "5f7bcd250ffa9e7315812b3bd47c6d049651aec78647d861531fdcaf874203a8",
+      "source_rebuilt_rgba_sha256": "5f7bcd250ffa9e7315812b3bd47c6d049651aec78647d861531fdcaf874203a8",
+      "canonical_png": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/ce8fe402b601596cf0074ab913e093f3c7d2c511/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E6%9D%B1%E5%A4%A7%E5%AD%B8/%E7%9F%A5%E6%9C%AC%E6%A0%A1%E5%8D%80/buildings/zhiben-library-information/preview.png",
+      "path": "../../../../../../docs/display/catalog/6c2a290ef657043c315e0a47-640.webp",
+      "webp_sha256": "2bee9e427b3602b9f242ba4b4a2b39a007940e27de5df394b69dd50c10519dfd",
+      "webp_bytes": 7914,
+      "mean_abs_rgb_error": 0.338779296875
+    },
+    "rear.png": {
+      "source_sha256": "01b1812d991abd70717fd1107ab5530c0470a0df607e8be5413e7c9743fedc29",
+      "source_bytes": 743187,
+      "source_rgba_sha256": "80e659761850cae3f1961a3edc601cdd0a0164373cc6b6a893e33679e406abec",
+      "native_rgba_sha256": "80e659761850cae3f1961a3edc601cdd0a0164373cc6b6a893e33679e406abec",
+      "source_rebuilt_rgba_sha256": "80e659761850cae3f1961a3edc601cdd0a0164373cc6b6a893e33679e406abec",
+      "canonical_png": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/ce8fe402b601596cf0074ab913e093f3c7d2c511/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E6%9D%B1%E5%A4%A7%E5%AD%B8/%E7%9F%A5%E6%9C%AC%E6%A0%A1%E5%8D%80/buildings/zhiben-library-information/rear.png",
+      "path": "rear-640.webp",
+      "webp_sha256": "c2319c753d4948ed783869143bb6c4e1f4e883f4eecb08e7e304ef438361a0e6",
+      "webp_bytes": 3788,
+      "mean_abs_rgb_error": 0.38291015625
+    },
+    "front.png": {
+      "source_sha256": "6c1f92d2db17fe6297e5b90b0585e4889ca34cd0ac00fd8eba103744c5c26562",
+      "source_bytes": 749694,
+      "source_rgba_sha256": "d004e7bf832dd62d8098c5b947fe7dc3324d0f9d2569a8f662293bed55f71654",
+      "native_rgba_sha256": "d004e7bf832dd62d8098c5b947fe7dc3324d0f9d2569a8f662293bed55f71654",
+      "source_rebuilt_rgba_sha256": "d004e7bf832dd62d8098c5b947fe7dc3324d0f9d2569a8f662293bed55f71654",
+      "canonical_png": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/ce8fe402b601596cf0074ab913e093f3c7d2c511/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E6%9D%B1%E5%A4%A7%E5%AD%B8/%E7%9F%A5%E6%9C%AC%E6%A0%A1%E5%8D%80/buildings/zhiben-library-information/front.png",
+      "path": "front-640.webp",
+      "webp_sha256": "50bd591e3f97d0a4c7ed2229c156dcba1f35035b8b9193ea7c3e9f970e839f92",
+      "webp_bytes": 4720,
+      "mean_abs_rgb_error": 0.44480794270833335
+    },
+    "back.png": {
+      "source_sha256": "2c200b4d361689d5ac8bb96b88cd20fc6fceb87863674e0481a637fae1c0604e",
+      "source_bytes": 755558,
+      "source_rgba_sha256": "fdb3296d8b0e274962020e9e3ceb667302c14180ff5c2916c44dbcd34f58dae8",
+      "native_rgba_sha256": "fdb3296d8b0e274962020e9e3ceb667302c14180ff5c2916c44dbcd34f58dae8",
+      "source_rebuilt_rgba_sha256": "fdb3296d8b0e274962020e9e3ceb667302c14180ff5c2916c44dbcd34f58dae8",
+      "canonical_png": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/ce8fe402b601596cf0074ab913e093f3c7d2c511/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E6%9D%B1%E5%A4%A7%E5%AD%B8/%E7%9F%A5%E6%9C%AC%E6%A0%A1%E5%8D%80/buildings/zhiben-library-information/back.png",
+      "path": "back-640.webp",
+      "webp_sha256": "04ee7a87079d0667ec304efbcbb7e697f6349373ddc67001fe3dc58961a957ef",
+      "webp_bytes": 2498,
+      "mean_abs_rgb_error": 0.37904947916666665
+    },
+    "west.png": {
+      "source_sha256": "5a55747c7a8a98178e76a0953b9f5238bd59843ce6927b3a6b77c252681a994c",
+      "source_bytes": 662824,
+      "source_rgba_sha256": "e98a0943d4cb4fc9a2f0b67681d38b38355adb84a81bef8bd5f666c2d5378916",
+      "native_rgba_sha256": "e98a0943d4cb4fc9a2f0b67681d38b38355adb84a81bef8bd5f666c2d5378916",
+      "source_rebuilt_rgba_sha256": "e98a0943d4cb4fc9a2f0b67681d38b38355adb84a81bef8bd5f666c2d5378916",
+      "canonical_png": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/ce8fe402b601596cf0074ab913e093f3c7d2c511/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E6%9D%B1%E5%A4%A7%E5%AD%B8/%E7%9F%A5%E6%9C%AC%E6%A0%A1%E5%8D%80/buildings/zhiben-library-information/west.png",
+      "path": "west-640.webp",
+      "webp_sha256": "3a8f72788c8de71792f712706230476fad150a897f93257d8e8d19c7b1982f07",
+      "webp_bytes": 2352,
+      "mean_abs_rgb_error": 0.268974609375
+    },
+    "east.png": {
+      "source_sha256": "5eebd28f42dfc4ac289b649e173e541eca601f31c90381123cef67eb5f1706c3",
+      "source_bytes": 677618,
+      "source_rgba_sha256": "dc88f6a932d4acd7f9f8e121221bc33d0fd0f7f28af2bc26ca628a4be9ac26ba",
+      "native_rgba_sha256": "dc88f6a932d4acd7f9f8e121221bc33d0fd0f7f28af2bc26ca628a4be9ac26ba",
+      "source_rebuilt_rgba_sha256": "dc88f6a932d4acd7f9f8e121221bc33d0fd0f7f28af2bc26ca628a4be9ac26ba",
+      "canonical_png": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/ce8fe402b601596cf0074ab913e093f3c7d2c511/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E6%9D%B1%E5%A4%A7%E5%AD%B8/%E7%9F%A5%E6%9C%AC%E6%A0%A1%E5%8D%80/buildings/zhiben-library-information/east.png",
+      "path": "east-640.webp",
+      "webp_sha256": "bc09a4ab34ecfa86b9d31bdc3925c166e7d91eb1a478abc79831584c38b065bc",
+      "webp_bytes": 2562,
+      "mean_abs_rgb_error": 0.2977484809027778
+    },
+    "top.png": {
+      "source_sha256": "7b68b17d64e27157561509cb39327f5da1b18d6b98245ff8d86734fc0ab9ed24",
+      "source_bytes": 1134946,
+      "source_rgba_sha256": "29cf33ba1c201b315f0b4aad860bcab91368f175c17c8884203c14e878a106c8",
+      "native_rgba_sha256": "29cf33ba1c201b315f0b4aad860bcab91368f175c17c8884203c14e878a106c8",
+      "source_rebuilt_rgba_sha256": "29cf33ba1c201b315f0b4aad860bcab91368f175c17c8884203c14e878a106c8",
+      "canonical_png": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/ce8fe402b601596cf0074ab913e093f3c7d2c511/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E6%9D%B1%E5%A4%A7%E5%AD%B8/%E7%9F%A5%E6%9C%AC%E6%A0%A1%E5%8D%80/buildings/zhiben-library-information/top.png",
+      "path": "top-640.webp",
+      "webp_sha256": "be5aa6c56c3b774dad878d3712f83483a36e4c553294fe5ef5c09550333ba5e4",
+      "webp_bytes": 3374,
+      "mean_abs_rgb_error": 0.7509765625
+    },
+    "entry-detail.png": {
+      "source_sha256": "c52a1c73eafdcdd6d53ae5df3914238a2da4464cb7024f6d5686387f52e700e1",
+      "source_bytes": 1327213,
+      "source_rgba_sha256": "0d6473b26195190cb3234126dd00699612a9d6cbdb446ec6a56ba8f02aa9bb2c",
+      "native_rgba_sha256": "0d6473b26195190cb3234126dd00699612a9d6cbdb446ec6a56ba8f02aa9bb2c",
+      "source_rebuilt_rgba_sha256": "0d6473b26195190cb3234126dd00699612a9d6cbdb446ec6a56ba8f02aa9bb2c",
+      "canonical_png": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/ce8fe402b601596cf0074ab913e093f3c7d2c511/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E6%9D%B1%E5%A4%A7%E5%AD%B8/%E7%9F%A5%E6%9C%AC%E6%A0%A1%E5%8D%80/buildings/zhiben-library-information/entry-detail.png",
+      "path": "entry-detail-640.webp",
+      "webp_sha256": "39e0331eea993555635bdd414305617269bd68095c77d7dcca047ae3fd7dadfc",
+      "webp_bytes": 9834,
+      "mean_abs_rgb_error": 1.0939518229166667
+    },
+    "facade-detail.png": {
+      "source_sha256": "7472131d757c95f0fd34b9ef97416554fbc8be2cf578b3e71d773cdb22dc4a79",
+      "source_bytes": 1321538,
+      "source_rgba_sha256": "fba1af4005fb47e2c4176dbfceb784d05cdb66499e14580136cefdc9eaba984a",
+      "native_rgba_sha256": "fba1af4005fb47e2c4176dbfceb784d05cdb66499e14580136cefdc9eaba984a",
+      "source_rebuilt_rgba_sha256": "fba1af4005fb47e2c4176dbfceb784d05cdb66499e14580136cefdc9eaba984a",
+      "canonical_png": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/ce8fe402b601596cf0074ab913e093f3c7d2c511/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E6%9D%B1%E5%A4%A7%E5%AD%B8/%E7%9F%A5%E6%9C%AC%E6%A0%A1%E5%8D%80/buildings/zhiben-library-information/facade-detail.png",
+      "path": "facade-detail-640.webp",
+      "webp_sha256": "ff6adf91e4d485678ecfdcca9d12c05bfcb9c1ddd945e65c32e5710e4d62217a",
+      "webp_bytes": 8054,
+      "mean_abs_rgb_error": 1.0867415364583333
+    },
+    "roof-detail.png": {
+      "source_sha256": "379730549f7ffbb85f1e88c8dcef0653cf651b7b90040f8bcd37ac3be9a7a68c",
+      "source_bytes": 1130675,
+      "source_rgba_sha256": "ab7e3be35b80f4f4899c97af6d9f1d2fd144bc525deb329b744ab6ca7ac5ab2a",
+      "native_rgba_sha256": "ab7e3be35b80f4f4899c97af6d9f1d2fd144bc525deb329b744ab6ca7ac5ab2a",
+      "source_rebuilt_rgba_sha256": "ab7e3be35b80f4f4899c97af6d9f1d2fd144bc525deb329b744ab6ca7ac5ab2a",
+      "canonical_png": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/ce8fe402b601596cf0074ab913e093f3c7d2c511/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E6%9D%B1%E5%A4%A7%E5%AD%B8/%E7%9F%A5%E6%9C%AC%E6%A0%A1%E5%8D%80/buildings/zhiben-library-information/roof-detail.png",
+      "path": "roof-detail-640.webp",
+      "webp_sha256": "0bda852aef9bc2c5d3209a6447ad33f1519f5a410e4edb97ec52cb069358bb02",
+      "webp_bytes": 5898,
+      "mean_abs_rgb_error": 0.7696126302083334
+    }
+  }
+}
