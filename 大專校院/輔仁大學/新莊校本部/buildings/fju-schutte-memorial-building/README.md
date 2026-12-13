@@ -6,6 +6,8 @@
 | :---: | :---: | :---: |
 | ![STL斜前方](previews/front.webp) | ![STL斜後方](previews/rear.webp) |  |
 
+其他原尺寸視角：[正立面](previews/elevation.webp) · [頂視](previews/top.webp)。
+
 新莊校本部，官方校圖3號；含底座最大150 mm，每件獨立估計比例。不是測绘或BIM，也不是整校完成。
 
 
