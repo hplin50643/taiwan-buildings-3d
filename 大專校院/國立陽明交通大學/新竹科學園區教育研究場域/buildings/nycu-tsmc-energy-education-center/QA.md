@@ -50,7 +50,7 @@ STL SHA256：`d60cacf88eddaf73887e81a46c2cbffb6b0d16d7f753df64358b052ce0e8a7da`
 
 - 五張PNG均為交付mesh的1200×1200 Cycles CPU、seed0、64 samples實渲；無來源影像貼圖、概念拼貼或實印照片。
 - `verify_render.py`以保存的Blend重新開啟前相機渲染，僅去除PNG文字／日期metadata後逐bytes比對。
-- `rebuild.py`在獨立新目錄執行交付生成／渲染腳本，比對STL、3MF、mesh、palette**四核心檔及五PNG bytes**。Blend的啟動／存檔時間等metadata不作byte-equality承諾，改以幾何、材質及再渲染驗證。
-- 所有Blender Python驗證均以`--python-exit-code 1`執行，非零即失敗。詳`qa/isolated-rebuild.json`及各驗證報告。
-- 五圖來源終審以最終STL及PNG bytes/SHA256綁定在`qa/source-visual-review.json`；接受的是來源限定外觀近似，不是竣工精度認證。
+- `rebuild.py`在獨立新目錄執行交付生成／渲染腳本，比對STL、3MF、mesh、palette**四核心檔 bytes、五視圖的無損 RGBA 像素及歷史 PNG 雜湊**。Blend的啟動／存檔時間等metadata不作byte-equality承諾，改以幾何、材質及再渲染驗證。
+- 所有Blender Python驗證均以`--python-exit-code 1`執行，非零即失敗。歷史報告見`qa/isolated-rebuild.json`，現行圖檔與原始證據對照見[無損校驗](display/lossless-proof.json)。
+- 五圖來源終審以最終 STL 及歷史 PNG bytes/SHA256 綁定在`qa/source-visual-review.json`，現行 WebP 的像素雜湊逐張對照同一批原始渲染；接受的是來源限定外觀近似，不是竣工精度認證。
 - `verify_package.py`將報告hash與交付檔再次對照。原圖、裁圖、論文及HTML僅私下研究，不含於此包。
