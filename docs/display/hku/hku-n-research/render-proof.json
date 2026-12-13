@@ -1,0 +1,122 @@
+{
+  "source_main": "af0556013df7b6cbe51296fcc30117756dab72e7",
+  "canonical_model": "大專校院/弘光科技大學/校本部/buildings/hku-n-research/README.md",
+  "signed_ledger": "大專校院/弘光科技大學/校本部/buildings/hku-n-research/CONTINUOUS-CAPEND-SHA256SUMS",
+  "signed_ledger_sha256": "9a34aea0af10f51a55f84b1f42b235e125593323aa7c520b8554a7080ea16bbe",
+  "renderer": "Unmodified Blender 4.3.2 Cycles CPU 48: all 10 PNG raw bytes identical",
+  "renderer_sha256": "da216365c97a4db93d2467a03cad3efe7eedd2e5f0b78d3f632ad4b76f36ae94",
+  "native_manifest_sha256": "5da394a180fa31e1ea063f66c57dc18bd37dc98e5855e7037bc869b84155d0a1",
+  "framing_sha256": "92dc12f51b66f05d4567e8db4854300f8a45023c5a57820a56ddb022ef204f7e",
+  "original_scene_reopen_qa_sha256": "47933f6922b7b518c843adc143febd4119ee93b2ee4e487fe4a2c3c3e5226b0e",
+  "rebuilt_exact_sha256": {
+    "appearance.3mf": "700632b644b55c3167313c0911e622e3026bd9ac8b23b78fcf4659f2b0e72960",
+    "model.stl": "b6f7a1f79f82f2c535ba629446a1482941f4f55900b20e7c182f683804c7daec",
+    "palette.json": "be86d29a9a023f0e6dbf39581f2f39e69f97854e439d885502e7da8cd62d2968",
+    "color-mesh.npz": "58fd4d7bc6fbfc00848e40b3ed0cdb380f232b278f7751f2e5aaa759f218708c"
+  },
+  "scope": "Existing partial material only; no photographic pixels, no further side/rear recolor.",
+  "original_bytes": 10171749,
+  "webp_bytes": 110792,
+  "images": [
+    {
+      "name": "preview",
+      "original": "大專校院/弘光科技大學/校本部/buildings/hku-n-research/preview.png",
+      "original_bytes": 805496,
+      "original_sha256": "e4cd9ca9ff28f2f76bb486e923a8163f56b4b35f37b5bcfff094949a49be2941",
+      "webp": "docs/display/catalog/571db5ba3573ee9ff37c09b3-640.webp",
+      "webp_bytes": 10006,
+      "webp_sha256": "43221f847874fd1cbca28019d12e2dc26d6925680d0123f1844dbd1c9d41ab43",
+      "full_resolution_test_lossless_bytes": 281888
+    },
+    {
+      "name": "rear",
+      "original": "大專校院/弘光科技大學/校本部/buildings/hku-n-research/rear.png",
+      "original_bytes": 737486,
+      "original_sha256": "3b3b5c9674962f5ac556bfe3405a0bbbf421b175d3c0a43ee0776ec3368338a1",
+      "webp": "docs/display/hku/hku-n-research/rear-640.webp",
+      "webp_bytes": 4154,
+      "webp_sha256": "dc8ab8dfcc6344b5d35282f55254c2a6ce3c4d4437af060481bfe34ebeb0d585",
+      "full_resolution_test_lossless_bytes": 220532
+    },
+    {
+      "name": "front",
+      "original": "大專校院/弘光科技大學/校本部/buildings/hku-n-research/front.png",
+      "original_bytes": 920849,
+      "original_sha256": "6ebd7f8aae7e2356cc6a6bccbfc5fe40f6480198248618f3229f6a3293fe2ab8",
+      "webp": "docs/display/hku/hku-n-research/front-640.webp",
+      "webp_bytes": 10830,
+      "webp_sha256": "00ba17bd2b5b8521e063822ef7c1a9fedb3c44d4c5a24c0e3aedd46106005211",
+      "full_resolution_test_lossless_bytes": 397670
+    },
+    {
+      "name": "back",
+      "original": "大專校院/弘光科技大學/校本部/buildings/hku-n-research/back.png",
+      "original_bytes": 855500,
+      "original_sha256": "ae458f3c1e09e423e37137b8f58c57270b6b71b791ee0b2feec224bd24c6dc70",
+      "webp": "docs/display/hku/hku-n-research/back-640.webp",
+      "webp_bytes": 3196,
+      "webp_sha256": "6aa473d511ad4ab005987927cc80232ff59ce51cbfcf86063343d77e49d6bcd4",
+      "full_resolution_test_lossless_bytes": 304198
+    },
+    {
+      "name": "west",
+      "original": "大專校院/弘光科技大學/校本部/buildings/hku-n-research/west.png",
+      "original_bytes": 771245,
+      "original_sha256": "34f09c9a680381ddc398913ea0d1c5c254910fdc14bfbbc4cda80000ce54edef",
+      "webp": "docs/display/hku/hku-n-research/west-640.webp",
+      "webp_bytes": 4802,
+      "webp_sha256": "cfeec67575a71290dd7bcc4d34277fd70bc5e227d728b2ea1977b9e61e7cd238",
+      "full_resolution_test_lossless_bytes": 263972
+    },
+    {
+      "name": "east",
+      "original": "大專校院/弘光科技大學/校本部/buildings/hku-n-research/east.png",
+      "original_bytes": 725218,
+      "original_sha256": "351862a4d0e08d44076d44b960ed5af267ccdf4d0045ecc82e2ba81ab96c3b08",
+      "webp": "docs/display/hku/hku-n-research/east-640.webp",
+      "webp_bytes": 2212,
+      "webp_sha256": "73c06d9882038b28d57ab027fea468cf9632a78d21262445b1d24b05604bac73",
+      "full_resolution_test_lossless_bytes": 226768
+    },
+    {
+      "name": "top",
+      "original": "大專校院/弘光科技大學/校本部/buildings/hku-n-research/top.png",
+      "original_bytes": 1060604,
+      "original_sha256": "11382e92f8b5d176de97c19f298e510154f890a53cf96a6400ee8ff9651e90df",
+      "webp": "docs/display/hku/hku-n-research/top-640.webp",
+      "webp_bytes": 4852,
+      "webp_sha256": "0faf033e13c1c4672a9443fc936dbf2e3cb34cad135d4abe3f1df18b08b03ef2",
+      "full_resolution_test_lossless_bytes": 445128
+    },
+    {
+      "name": "entry-detail",
+      "original": "大專校院/弘光科技大學/校本部/buildings/hku-n-research/entry-detail.png",
+      "original_bytes": 1595527,
+      "original_sha256": "f6fde8fe5dac7b425ae6f4e2ceac5708caa3673db5f36642793602a08f32c0e4",
+      "webp": "docs/display/hku/hku-n-research/entry-detail-640.webp",
+      "webp_bytes": 29466,
+      "webp_sha256": "8b66a2d53d47595bbcaf8866182f98ca219a0441e168cc6f6252387420aa936a",
+      "full_resolution_test_lossless_bytes": 944190
+    },
+    {
+      "name": "facade-detail",
+      "original": "大專校院/弘光科技大學/校本部/buildings/hku-n-research/facade-detail.png",
+      "original_bytes": 1388694,
+      "original_sha256": "2da77e8fa4befd6e4e3e669a6c163d96b16554aec48921f22a677699424049d6",
+      "webp": "docs/display/hku/hku-n-research/facade-detail-640.webp",
+      "webp_bytes": 24008,
+      "webp_sha256": "0ba0f842a1a905164bc104c3edf265a9156ca1e29a26dc28f6b1ed0a1e9b7fb2",
+      "full_resolution_test_lossless_bytes": 745200
+    },
+    {
+      "name": "roof-detail",
+      "original": "大專校院/弘光科技大學/校本部/buildings/hku-n-research/roof-detail.png",
+      "original_bytes": 1311130,
+      "original_sha256": "bb1bdc17f58d9b786c01e65a075557abe49e999dd90cd34f6c249d0ef1bcd210",
+      "webp": "docs/display/hku/hku-n-research/roof-detail-640.webp",
+      "webp_bytes": 17266,
+      "webp_sha256": "f2a8fe1151ee00ee5f1b303bcf51086f95c89d38623fc9d7d84d73498c1b5fb6",
+      "full_resolution_test_lossless_bytes": 652944
+    }
+  ]
+}
