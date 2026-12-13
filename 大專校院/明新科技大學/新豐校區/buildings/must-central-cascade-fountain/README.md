@@ -10,10 +10,12 @@
 
 ## 模型預覽
 
+展示圖採用 WebP；點選可開啟原尺寸 PNG。重建與校驗保留原 PNG，不受此展示變更影響。
+
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>![正面](previews/front.png) | 背面<br>![背面](previews/rear.png) | 正立面<br>![正立面](previews/elevation.png) |
-| 左斜視<br>![左斜視](previews/left_oblique.png) | 俯視<br>![俯視](previews/top.png) |  |
+| [![正面](../../../../../docs/display/catalog/c054d0b32bc564ec0b920a04-640.webp)](previews/front.png)<br>正面 | [![背面](display/rear-640.webp)](previews/rear.png)<br>背面 | [![正立面](display/elevation-640.webp)](previews/elevation.png)<br>正立面 |
+| [![左斜視](display/left_oblique-640.webp)](previews/left_oblique.png)<br>左斜視 | [![俯視](display/top-640.webp)](previews/top.png)<br>俯視 |  |
 
 ## 重要範圍
 中央四級石面使用簡化分條材質，無逐塊石數承諾。動態水全部省略；中央最上平面及水面下水平封底為模型封閉展示處理，**不是測繪池底/真實池深/基礎/噴嘴復原**。仍保留外圈至中央的開放環槽負空間，沒有把池面填成高臺。顏色受光線影響；未知水下設施、周圍校舍與環境人物均不造。
