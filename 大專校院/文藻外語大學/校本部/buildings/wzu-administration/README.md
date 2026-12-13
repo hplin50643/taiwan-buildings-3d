@@ -8,7 +8,7 @@
 | [![正面](appearance/display/front-640.webp)](appearance/display/full/front.webp) | [![左面](appearance/display/left-640.webp)](appearance/display/full/left.webp) | [![右面](appearance/display/right-640.webp)](appearance/display/full/right.webp) |
 | [![背面](appearance/display/rear-640.webp)](appearance/display/full/rear.webp) | [![頂面](appearance/display/top-640.webp)](appearance/display/full/top.webp) |  |
 
-五個角度為同一現行補色模型。點圖可開啟原尺寸無失真 WebP。正面 PNG 暫留給圖鑑重建與現行場景校驗。 [材色 3MF](appearance/wzu-administration-appearance.3mf) · [材色 Blender](appearance/scene.blend) · [現行校驗碼](PUBLIC-MODEL-SHA256SUMS) · [外觀檔案校驗碼](appearance/SHA256SUMS) · [縮圖核對](appearance/display/preview-proof.json) · [原尺寸校驗與保留範圍](appearance/PREVIEW-CHECKSUM-SCOPE.md)。
+五個角度為同一現行補色模型。點圖可開啟原尺寸無失真 WebP。五張已簽核 PNG 保留在固定歷史版本；目前使用同像素 WebP。 [材色 3MF](appearance/wzu-administration-appearance.3mf) · [材色 Blender](appearance/scene.blend) · [現行校驗碼](PUBLIC-MODEL-SHA256SUMS) · [外觀檔案校驗碼](appearance/SHA256SUMS) · [縮圖核對](appearance/display/preview-proof.json) · [原尺寸校驗與保留範圍](appearance/PREVIEW-CHECKSUM-SCOPE.md)。
 
 ## 本次主屋頂左坡同材質補色
 
@@ -18,7 +18,7 @@
 
 本輪親看官方 AAA 歷史正面照片，支持主屋頂紅瓦家族；左坡以同一屋頂材質延伸推論，並非側後照片直接確認。來源相機時間 2008-09-24 16:08:20，時區及相機日期未獨立核實；不是 2026 現況。後坡、右坡、門廊側後坡、屋脊、頂面、簷邊、混合磚灰牆、高塔及底座不擴色。代理色非校色測量，無實體試印聲稱。原照片只供私人研究，不入公開包。
 
-新版驗證在 `appearance/qa-continuous-walls/`，歷史 QA、根 `SHA256SUMS` 與 `SHA256SUMS.txt` 留存作歷史記錄，舊雜湊不代表本次產品；新校驗表用 `appearance/SHA256SUMS`、根 `PUBLIC-MODEL-SHA256SUMS`。歷史文件中的 51 面／側坡中性為原版本範圍，本節記錄新增 2 面。重建用 `python appearance/source/build_continuous_walls.py`，交換驗證用 `python appearance/source/verify_continuous_exchange.py`，Blender 背景執行 `render_continuous_walls.py` 與 `verify_continuous_scene.py`。ZIP 包含原 STL、建模腳本、既有 23 域和新增左坡有限域，無照片。原製造與未見立面限制仍適用。
+新版驗證在 `appearance/qa-continuous-walls/`，歷史 QA、根 `SHA256SUMS` 與 `SHA256SUMS.txt` 留存作歷史記錄，舊雜湊不代表本次產品；新校驗表用 `appearance/SHA256SUMS`、根 `PUBLIC-MODEL-SHA256SUMS`。歷史文件中的 51 面／側坡中性為原版本範圍，本節記錄新增 2 面。重建用 `python appearance/source/build_continuous_walls.py`，交換驗證用 `python appearance/source/verify_continuous_exchange.py`，原重建包可依序用 Blender 執行 `render_continuous_walls.py` 與 `verify_continuous_scene.py`。直接驗證已交付場景時，可用 `verify_front_webp_scene.py` 在暫存目錄重建原位元組，不需保留正式目錄的 PNG。ZIP 包含原 STL、建模腳本、既有 23 域和新增左坡有限域，無照片。原製造與未見立面限制仍適用。
 
 ## 前版說明與保留限制
 

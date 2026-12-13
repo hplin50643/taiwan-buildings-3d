@@ -354,7 +354,13 @@ def new_card(root,page):
     title=re.sub(r'\s*[｜|]?\s*3D\s*(?:列印|模型).*$', '',title).strip() or title
     title=html.escape(title.replace('|','｜'))
     # Preserve an explicitly chosen special preview from existing page/model docs when standard front is absent.
-    preview=next((p for p in [root+'/appearance/previews/front.png',root+'/previews/front.png'] if p in FILES),None)
+    front_options=[root+'/appearance/previews/front.png']
+    # WZU Administration retired its verified colour front PNG in favour of
+    # an exact-pixel full-size WebP. Keep that colour view before the old mono.
+    if root=='大專校院/文藻外語大學/校本部/buildings/wzu-administration':
+        front_options.append(root+'/appearance/display/full/front.webp')
+    front_options.append(root+'/previews/front.png')
+    preview=next((p for p in front_options if p in FILES),None)
     if not preview:
         for source,source_page in [(read(page),page),(text,rd)]:
             for u in urls(source):
