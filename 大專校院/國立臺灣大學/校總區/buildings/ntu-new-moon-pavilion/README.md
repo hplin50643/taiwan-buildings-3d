@@ -2,12 +2,14 @@
 
 **僅公共斜坡、平台及入口階梯少量補色；建築主體仍中性，主牆／窗框／欄杆／屋面未完成。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。同項目 `ntu-new-moon-pavilion`／`count_delta=0`，不新增套數。保留**改裝前後共同形體近似，非單日完整現況**限制。
 
-| 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![入口原階](entry-detail.png) | ![公共坡道](facade-detail.png) |
-| ![未完成主體](roof-detail.png) | | |
+點擊縮圖可開啟原尺寸 PNG。[縮圖來源與校驗](display/preview-proof.json)。
+
+| 模型視角 | 模型視角 | 模型視角 |
+| :---: | :---: | :---: |
+| [![前斜視](display/preview-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/970a092b9b101aecc49aae17b99fecbd17018957/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-new-moon-pavilion/preview.png)<br>前斜視 | [![後斜視](display/rear-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/970a092b9b101aecc49aae17b99fecbd17018957/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-new-moon-pavilion/rear.png)<br>後斜視 | [![正面](display/front-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/970a092b9b101aecc49aae17b99fecbd17018957/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-new-moon-pavilion/front.png)<br>正面 |
+| [![背面](display/back-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/970a092b9b101aecc49aae17b99fecbd17018957/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-new-moon-pavilion/back.png)<br>背面 | [![西側](display/west-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/970a092b9b101aecc49aae17b99fecbd17018957/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-new-moon-pavilion/west.png)<br>西側 | [![東側](display/east-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/970a092b9b101aecc49aae17b99fecbd17018957/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-new-moon-pavilion/east.png)<br>東側 |
+| [![頂視](display/top-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/970a092b9b101aecc49aae17b99fecbd17018957/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-new-moon-pavilion/top.png)<br>頂視 | [![入口原階](display/entry-detail-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/970a092b9b101aecc49aae17b99fecbd17018957/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-new-moon-pavilion/entry-detail.png)<br>入口原階 | [![公共坡道](display/facade-detail-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/970a092b9b101aecc49aae17b99fecbd17018957/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-new-moon-pavilion/facade-detail.png)<br>公共坡道 |
+| [![未完成主體](display/roof-detail-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/970a092b9b101aecc49aae17b99fecbd17018957/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-new-moon-pavilion/roof-detail.png)<br>未完成主體 |  |  |
 
 ## 材色範圍
 
