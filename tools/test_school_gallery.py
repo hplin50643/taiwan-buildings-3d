@@ -535,4 +535,21 @@ class CollegeSubdirectoryTests(unittest.TestCase):
             self.assertTrue(g.single_image_overview(campus))
             self.assertFalse(g.single_image_overview(root+'/README.md'))
 
-if __name__=='__main__':unittest.main()
+
+
+class WzuAdministrationLosslessFront(unittest.TestCase):
+    def test_only_missing_current_admin_png_selects_equivalent_webp(self):
+        root='大專校院/文藻外語大學/校本部/buildings/wzu-administration'
+        other=root+'-other'
+        pages={r+'/README.md' for r in (root,other)}
+        images={r+s for r in (root,other) for s in ('/appearance/display/full/front.webp','/previews/front.png')}
+        with patch.object(g,'FILES',pages|images), patch.object(g,'read',return_value='# 行政大樓'):
+            page=root.rsplit('/buildings/',1)[0]+'/README.md'
+            self.assertIn('wzu-administration/appearance/display/full/front.webp',g.new_card(root,page))
+            self.assertIn('wzu-administration-other/previews/front.png',g.new_card(other,page))
+            self.assertIn('wzu-administration/README.md',g.new_card(root,page))
+            g.FILES.add(root+'/appearance/previews/front.png')
+            self.assertIn('wzu-administration/appearance/previews/front.png',g.new_card(root,page))
+
+if __name__ == '__main__':
+    unittest.main()

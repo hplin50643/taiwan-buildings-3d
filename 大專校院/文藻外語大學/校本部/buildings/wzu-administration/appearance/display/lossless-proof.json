@@ -28,7 +28,7 @@
       "webp_bytes": 440752,
       "webp_sha256": "bb467507015b84a0bec4a4a8355fcd3c37d76fbf21e6c18d0cbc2ede91ccae31",
       "native_exact": true,
-      "retired": false
+      "retired": true
     },
     {
       "source": "previews/left.png",
@@ -75,5 +75,17 @@
       "retired": true
     }
   ],
-  "notes": "Front PNG remains as model-card generation and delivered native validator input; historical/QA PNGs are outside scope."
+  "notes": "All five full-size lossless WebPs are current. The front PNG is archived; the native adapter recreates its exact bytes transiently then runs the original signed scene verifier without changing the release model or its signed validation report. Historical/QA PNGs are outside this retirement.",
+  "front_retirement_adapter": {
+    "adapter": "source/verify_front_webp_scene.py",
+    "native_validator_remains_unchanged": true,
+    "exact_native_report_sha256": "522e6177a3e03f2663487ae60f48cfcb1e5f700ac26137da54aa19e439a26cc5",
+    "cold_archive_reference_checks_sha256": "4f42af26a87b6cf6ede0b443a94f2cc67024187d89cc0069a41caf080ee6b258",
+    "current_inbound_check_sha256": "1f0266077e3cdc362667d07827d3d21de42a84310f4f224dcf3917d844fa8b05",
+    "front_byte_equivalence_to_original_signed_png_required": true,
+    "missing_card_fallback_actual_inventory_sha256": "be63a8cb5226454abac4616791b779a9921c3739980f35648bd4998d47261d5d",
+    "archive_strict_exchange_report_sha256": "2e7ec1bdfeb732e5ea94e75cdc94827d461a8ef1f82e555b7611c802fbdd885c",
+    "adapter_positive_verified": true,
+    "altered_webp_rejected_before_native_operations": true
+  }
 }
