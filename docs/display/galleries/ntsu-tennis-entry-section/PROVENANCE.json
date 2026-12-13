@@ -1,0 +1,247 @@
+{
+  "source_commit": "05ad9c7486d2026741754e937cf7ff2f8c1fec29",
+  "source_scope": "大專校院/國立體育大學/桃園校區/buildings/ntsu-tennis-entry-section",
+  "delivery_geometry_and_materials_unchanged": true,
+  "secondary_author_editable_scene_pixels_and_non_metadata_png_chunks_exact": true,
+  "saved_scene_native": {
+    "decoded_rgba_sha256": "ef36ed2272b6b3e48d74e462ada8086970edad97b3c7cef16bed4b8e24880d80",
+    "renderer_png_sha256": "091653f2fcd545d88117fdc6860cb60d3a6b8692e4e7cab2f5896befa4b2f734",
+    "changed_bookkeeping_fields": [
+      "Date",
+      "File",
+      "RenderTime",
+      "cycles.ViewLayer.render_time",
+      "cycles.ViewLayer.synchronization_time",
+      "cycles.ViewLayer.total_time"
+    ]
+  },
+  "fresh_original_renderer_view_pixels_and_non_metadata_png_chunks_verified": true,
+  "frozen_ledger_scope": "The 15 already-superseded no-text release paths are not compared to earlier frozen image hashes; current SHA256SUMS and NO-TEXT-QA attest the present display lineage. Both older contracts and all current model bytes stay unchanged.",
+  "current_no_text_qa_sha256": "e4999599f14ee38539942382e887df22d9c4eff683ba85eeac2d29c211205769",
+  "current_source_file_hashes": {
+    "COLOR-SOURCE-REGISTER.json": "7449a1e6c0a694672684e932304a161093f808a6b1edb862fb4bc8f9906b185f",
+    "scene.blend": "ab5a0926c33831da0d70e684e5a8ffd4ff01220834e7d7d8a28dac78a1e1fe75",
+    "color-mesh.npz": "36833ea87aac72ec0ad0aa92606a9cecd0260599d4ee5c74dcbea22e8fac3a0b",
+    "FRAMING-QA.json": "6e44748360d2290acd23b38c93c476e3060b92369c2b676c25e702f5789f93f3",
+    "appearance.3mf": "dbd85d6114dffc5edabb4f8eb1d547e47851989779bbf6308c027915c212f63d",
+    "palette.json": "affb54163fb1ab196b1ccb153f44740ca6ba19d5784da41d32093265be3879cc",
+    "FREEZE-MANIFEST.json": "6adb5304affd7ffef91c3c5a24eea680e0a4799f11aee7d079d10511a11b68a5",
+    "model.stl": "d89f40d9b54331b72d9f6c1b4c0e2ad364c8fb3c10decedbb60cea4783437093",
+    "PUBLICATION-SUPPLEMENT-MANIFEST.json": "5807e0342660930e2977893382e4fe93d045afa51537a27900dcd6ebeb73d1b7"
+  },
+  "proof_type": "presentation-only native derived cover and gallery",
+  "thumbnail_encoder": "Pillow 13.0.0, RGB Lanczos max 640 px, WebP quality 92 method 6",
+  "native_original_format_and_geometry_exact": true,
+  "source_evidence_limit": "Public append-only descriptions cite the historical official front; no artwork, photo, remote source, new side/rear geometry or material is published. Unknown side/rear remains neutral.",
+  "before_total_bytes": 9161836,
+  "after_total_bytes": 66848,
+  "views": {
+    "preview": {
+      "caption": "前斜視",
+      "source": "大專校院/國立體育大學/桃園校區/buildings/ntsu-tennis-entry-section/preview.png",
+      "source_sha256": "9dc7f9d9b38cbc509261b5c830ab3aa9c51194e4c4781d699db59d4fb7a5c071",
+      "source_bytes": 906458,
+      "source_git_oid": "ce63aa956cc3a7a6dfa152a07fb6470aaecc3ec2",
+      "thumbnail": "docs/display/catalog/a6d3b033ae2bcc05bc318664-640.webp",
+      "thumbnail_sha256": "aa8dd6a982f97ad2d105a33a833dae347624fd6320916ab771f713be07487860",
+      "thumbnail_bytes": 8998,
+      "independent_native": {
+        "decoded_rgba_sha256": "ef36ed2272b6b3e48d74e462ada8086970edad97b3c7cef16bed4b8e24880d80",
+        "renderer_png_sha256": "7dee95ecd7378f8158c358c698012b078ff0024f4f2dbd8e2cdc1604921beff8",
+        "changed_bookkeeping_fields": [
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.render_time",
+          "cycles.ViewLayer.synchronization_time",
+          "cycles.ViewLayer.total_time"
+        ]
+      }
+    },
+    "rear": {
+      "caption": "後斜視",
+      "source": "大專校院/國立體育大學/桃園校區/buildings/ntsu-tennis-entry-section/rear.png",
+      "source_sha256": "18cfd51627e7762da588e69c148578eea70f1a6edcaacb59d8be76d26556cc83",
+      "source_bytes": 792716,
+      "source_git_oid": "40f999b56b289b2897050f3a3c79809aa4193c4a",
+      "thumbnail": "docs/display/galleries/ntsu-tennis-entry-section/rear-640.webp",
+      "thumbnail_sha256": "3e8823629fceb860a849a5f08822161a0631a1e027801845b47954cab0bcf4d0",
+      "thumbnail_bytes": 5506,
+      "independent_native": {
+        "decoded_rgba_sha256": "9af081803e82c1c747bf2239c3b65ac735a42fdf5969903c76c17b445cde3daa",
+        "renderer_png_sha256": "23ec424cfdea8ce02f091f50f2fce2ab4944f2092d19b67c86b4c54032f7720d",
+        "changed_bookkeeping_fields": [
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.render_time",
+          "cycles.ViewLayer.total_time"
+        ]
+      }
+    },
+    "front": {
+      "caption": "正面",
+      "source": "大專校院/國立體育大學/桃園校區/buildings/ntsu-tennis-entry-section/front.png",
+      "source_sha256": "07def36174506bcb85bd3b560dcaf62055925a17047832611823553ef90eeda6",
+      "source_bytes": 903308,
+      "source_git_oid": "cc852fb2b4f27491d3a326809192ce2ddd43b0ff",
+      "thumbnail": "docs/display/galleries/ntsu-tennis-entry-section/front-640.webp",
+      "thumbnail_sha256": "be978b1fe3c72820e080ea9dab3aabea3cefc73dac998f3630935b2c48430761",
+      "thumbnail_bytes": 7688,
+      "independent_native": {
+        "decoded_rgba_sha256": "8bbebe89fc98e4eb61023f32dd30827b8bfddcd6281508b0b5b978ca22bba7f8",
+        "renderer_png_sha256": "1cd7fde239b438e2430b3fec83fc7e53f13531bb699d8463170fd0e4012ff6b5",
+        "changed_bookkeeping_fields": [
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.render_time",
+          "cycles.ViewLayer.synchronization_time",
+          "cycles.ViewLayer.total_time"
+        ]
+      }
+    },
+    "back": {
+      "caption": "背面",
+      "source": "大專校院/國立體育大學/桃園校區/buildings/ntsu-tennis-entry-section/back.png",
+      "source_sha256": "5cb30486e9fe0e650666d351b1fc9be5f2d45c21b53fa580d4cf0170c2d72846",
+      "source_bytes": 857832,
+      "source_git_oid": "5bd157557d1cfad9c133c2982b57ff1af908be6b",
+      "thumbnail": "docs/display/galleries/ntsu-tennis-entry-section/back-640.webp",
+      "thumbnail_sha256": "8e43b5ef89ed2ca227b69ba452ee38eaddf3419faa3bcc690efe3791c0508b1b",
+      "thumbnail_bytes": 4094,
+      "independent_native": {
+        "decoded_rgba_sha256": "182f060f2f6af9b75aac8333fd24ddeaa0597b5400d7c5f6f649bd4efd60b902",
+        "renderer_png_sha256": "936b80711aa5991914fac9d302a1caca578f149f09b22c6168206c6b85672385",
+        "changed_bookkeeping_fields": [
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.render_time",
+          "cycles.ViewLayer.synchronization_time",
+          "cycles.ViewLayer.total_time"
+        ]
+      }
+    },
+    "west": {
+      "caption": "西側",
+      "source": "大專校院/國立體育大學/桃園校區/buildings/ntsu-tennis-entry-section/west.png",
+      "source_sha256": "6b1317d10139ad408eea087f33f9bd5677c0a3771cb45fa139c7318bb59a420b",
+      "source_bytes": 731241,
+      "source_git_oid": "b1c3b1e36019fe13143d12290d3e4c6e4f72ffd9",
+      "thumbnail": "docs/display/galleries/ntsu-tennis-entry-section/west-640.webp",
+      "thumbnail_sha256": "1162e2bfc8b4d03ad56c130cb09fdbfdeb60f8eee208524e8b36f61797277905",
+      "thumbnail_bytes": 2944,
+      "independent_native": {
+        "decoded_rgba_sha256": "a7f578877904c0820132fd8df6ad5d146533ba39d3ed475ff04d39c5dac2228f",
+        "renderer_png_sha256": "0a65dfded3184ea807c83b866eea9f47d07567056ff627e4788e73db75ea14a8",
+        "changed_bookkeeping_fields": [
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.render_time",
+          "cycles.ViewLayer.synchronization_time",
+          "cycles.ViewLayer.total_time"
+        ]
+      }
+    },
+    "east": {
+      "caption": "東側",
+      "source": "大專校院/國立體育大學/桃園校區/buildings/ntsu-tennis-entry-section/east.png",
+      "source_sha256": "00ac0854a5b532092a7656821c214dbb926463a695df755637ab7ae4d858f5c8",
+      "source_bytes": 722515,
+      "source_git_oid": "0e15742ad53b4abad2c4e028d7517952b60e202a",
+      "thumbnail": "docs/display/galleries/ntsu-tennis-entry-section/east-640.webp",
+      "thumbnail_sha256": "c22d180cb8e69c68c5e90524502f48639bc71ce6516e8cb0bc5f5ccfbe98fccf",
+      "thumbnail_bytes": 2590,
+      "independent_native": {
+        "decoded_rgba_sha256": "d5828fc0bfcbb6944e24b326b30d1d23007c6c69876ca6e25ff9abad1146d3a7",
+        "renderer_png_sha256": "376b994892c6b4eea370f38ea447cd6a03a019a2a26aedd1a4ca0b07eadedded",
+        "changed_bookkeeping_fields": [
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.render_time",
+          "cycles.ViewLayer.synchronization_time",
+          "cycles.ViewLayer.total_time"
+        ]
+      }
+    },
+    "top": {
+      "caption": "頂視",
+      "source": "大專校院/國立體育大學/桃園校區/buildings/ntsu-tennis-entry-section/top.png",
+      "source_sha256": "d00ef2b0c4e0196d3475be161f41931bff2b7c9f64bb1b489d17d4da3e83af4c",
+      "source_bytes": 1121773,
+      "source_git_oid": "3931755642d993b8fc534b0e9bd7223a11fc2c01",
+      "thumbnail": "docs/display/galleries/ntsu-tennis-entry-section/top-640.webp",
+      "thumbnail_sha256": "8cb593cb326167d69ebf93576be7099895ba5476ddf4acd4b96ccb8ea03a0a29",
+      "thumbnail_bytes": 4416,
+      "independent_native": {
+        "decoded_rgba_sha256": "4e0d95aa5462ab889a845a69dae9a6ffec9240845b5790d534be9dd3f09b3ded",
+        "renderer_png_sha256": "c2fe8b311a2c44288369bdb69b3f2df7cf81f67540f7ce8d5d4a6e22ab5417e7",
+        "changed_bookkeeping_fields": [
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.render_time",
+          "cycles.ViewLayer.synchronization_time",
+          "cycles.ViewLayer.total_time"
+        ]
+      }
+    },
+    "entry-detail": {
+      "caption": "開放山牆特寫",
+      "source": "大專校院/國立體育大學/桃園校區/buildings/ntsu-tennis-entry-section/entry-detail.png",
+      "source_sha256": "5130b667e847133316a436e3f8a73d5d988be24f0c8cb541920109bbecdc0c7e",
+      "source_bytes": 1257882,
+      "source_git_oid": "3d3c5f6e0cf3ab82263e54d6fc14e1d609dc5d8c",
+      "thumbnail": "docs/display/galleries/ntsu-tennis-entry-section/entry-detail-640.webp",
+      "thumbnail_sha256": "2c4db8af4eb4e64f7e9be6bb1ea144db8148933931f3b5f5e154b583d7ba10c9",
+      "thumbnail_bytes": 14198,
+      "independent_native": {
+        "decoded_rgba_sha256": "f174310d6ffea519b24b09019f83f410f373164fbd5253e0a895d6ddde8adfd4",
+        "renderer_png_sha256": "31e9744e8aa0846ab8bca41efa02e83d2f0488bcdc6be87a97f6bac13e1f1c1b",
+        "changed_bookkeeping_fields": [
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.render_time",
+          "cycles.ViewLayer.total_time"
+        ]
+      }
+    },
+    "facade-detail": {
+      "caption": "前緣尖端特寫",
+      "source": "大專校院/國立體育大學/桃園校區/buildings/ntsu-tennis-entry-section/facade-detail.png",
+      "source_sha256": "a12ab0b25672e89438a79dd9cb3acbdd0c1095301eead22a6c28a47952bbaa87",
+      "source_bytes": 803132,
+      "source_git_oid": "475157e7fa95e29b60d3b0c827ff06be8e64dbcd",
+      "thumbnail": "docs/display/galleries/ntsu-tennis-entry-section/facade-detail-640.webp",
+      "thumbnail_sha256": "ac75b5c916d635f28caea34961075ad22b1618b8db751ab51a217bc40ba909b6",
+      "thumbnail_bytes": 6168,
+      "independent_native": {
+        "decoded_rgba_sha256": "fca0e435c146f11884039431c034c6faab2187f9b879498839f91464cd507e6c",
+        "renderer_png_sha256": "b0543d30f0c53e15d47a39dc4bf04d210b6694643947495f5c5c9033277ba502",
+        "changed_bookkeeping_fields": [
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.render_time",
+          "cycles.ViewLayer.synchronization_time",
+          "cycles.ViewLayer.total_time"
+        ]
+      }
+    },
+    "roof-detail": {
+      "caption": "屋皮與前緣特寫",
+      "source": "大專校院/國立體育大學/桃園校區/buildings/ntsu-tennis-entry-section/roof-detail.png",
+      "source_sha256": "830e4a5da2d4f3b0edc49775566d7a7d1772c5a6a982df73baacb51270773521",
+      "source_bytes": 1064979,
+      "source_git_oid": "3cded6c38129b4cd4bec532b6a0ed376b87bf379",
+      "thumbnail": "docs/display/galleries/ntsu-tennis-entry-section/roof-detail-640.webp",
+      "thumbnail_sha256": "40757c22e73c81359827bf953fe67773311ce3792f1b89ba1b01b6cc94e3fd35",
+      "thumbnail_bytes": 10246,
+      "independent_native": {
+        "decoded_rgba_sha256": "d9b7fb5cbf4855aa426ce5eecc437b0bead2fdfceb5a8279cabf93d09d18d5f4",
+        "renderer_png_sha256": "a774ecfde017574c0338e435a9d9120280aaf8ff5dbe8f52948c113755a105d3",
+        "changed_bookkeeping_fields": [
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.render_time",
+          "cycles.ViewLayer.total_time"
+        ]
+      }
+    }
+  }
+}
