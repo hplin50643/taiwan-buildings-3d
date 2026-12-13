@@ -1,0 +1,289 @@
+{
+  "base": "7584a95c114c243b22f8d842d443bc29466fc2b1",
+  "package_relative": "../../../../大專校院/明志科技大學/泰山校本部/buildings/mcut-library-facade-segment",
+  "renderer": "Original Blender 4.3.2 saved scene and independent unmodified public renderer reproduced all 10 approved decoded RGBA. WebP paging only, no changes to the technical tree.",
+  "native": {
+    "scene_sha256": "0516a156e5e049d20ecde4b33a056630e924513d2ec6b97627b2fdcd8907d45c",
+    "stl_sha256": "4f7d9eabeeb9d4626bc679405bb4996604a119a516417b56370d0079b7358aae",
+    "mesh_sha256": "7470f701aa88f8d9550195fb78816345c3f9b18d00612d7387d8b32bf8b877e4",
+    "faces": 4662,
+    "material_counts": [
+      30,
+      4632
+    ],
+    "blend_version": "4.3.2",
+    "hidden_caption_and_backing": true,
+    "exact_scene_npz": true,
+    "exact_stl_triangle_coordinates": true,
+    "unpacked_external_image_count": 0,
+    "camera": {
+      "preview": {
+        "location": [
+          -240,
+          -330,
+          210
+        ],
+        "target": [
+          0,
+          0,
+          56
+        ],
+        "ortho": 301.5061340332031,
+        "sha256": "27da78a4908070b817e8f3326c4960338896f31b68c8ac6ffbc928ab942bd5fe"
+      },
+      "rear": {
+        "location": [
+          220,
+          330,
+          230
+        ],
+        "target": [
+          0,
+          0,
+          56
+        ],
+        "ortho": 301.5061340332031,
+        "sha256": "3b4e61cfbb7c932258ddc11b5a9bd0c2b5bfc604b7cd9b0e2c02377bfafe4e0c"
+      },
+      "front": {
+        "location": [
+          0,
+          -550,
+          75
+        ],
+        "target": [
+          0,
+          0,
+          56
+        ],
+        "ortho": 279.1723327636719,
+        "sha256": "d06f950a3a2c0af3bbb2d7b4a2cdd9f94d83282f6b90adb3de02f751b8763995"
+      },
+      "back": {
+        "location": [
+          0,
+          550,
+          75
+        ],
+        "target": [
+          0,
+          0,
+          56
+        ],
+        "ortho": 279.1723327636719,
+        "sha256": "35cf2f670d2f34580f1fe0d200edf2d101794468f83c9070e19447093cca93d1"
+      },
+      "west": {
+        "location": [
+          -550,
+          0,
+          75
+        ],
+        "target": [
+          0,
+          0,
+          56
+        ],
+        "ortho": 279.1723327636719,
+        "sha256": "ef43f70d507c91247a814951d0f41dd79e77acf0a949eb82055d8c0183916cd6"
+      },
+      "east": {
+        "location": [
+          550,
+          0,
+          75
+        ],
+        "target": [
+          0,
+          0,
+          56
+        ],
+        "ortho": 258.4928894042969,
+        "sha256": "7bc9123ce7ef95a8b61e475dacc46a446ee49bf49d01dedbfce343760e2d5afd"
+      },
+      "top": {
+        "location": [
+          0,
+          0,
+          550
+        ],
+        "target": [
+          0,
+          0,
+          56
+        ],
+        "ortho": 190.0,
+        "sha256": "05b7a5013042c1916003fac32f19d99a075a9be0ce3b8a4a16e8216192805def"
+      },
+      "entry-detail": {
+        "location": [
+          70,
+          -220,
+          160
+        ],
+        "target": [
+          -5,
+          -10.5,
+          117.5
+        ],
+        "ortho": 85.0,
+        "sha256": "1d085bac9c333fc2ea9acb99fd5b8e0a61a8f633ecf6df07b7ccbd479400a6fd"
+      },
+      "facade-detail": {
+        "location": [
+          -80,
+          -180,
+          145
+        ],
+        "target": [
+          -27,
+          -10.5,
+          117.5
+        ],
+        "ortho": 42.0,
+        "sha256": "8a183107de93ce270eb4f92a4c141af3a58283697ac73193fb719f3c2a704178"
+      },
+      "roof-detail": {
+        "location": [
+          90,
+          -190,
+          155
+        ],
+        "target": [
+          17,
+          -10.5,
+          117.5
+        ],
+        "ortho": 50.0,
+        "sha256": "4cc595dccdcce2fdc6eea1db4e3e56de328dbe6b07020124c174b626f730fee8"
+      }
+    }
+  },
+  "encoder": {
+    "pillow": "13.0.0",
+    "libwebp": "1.6.0",
+    "quality": 92,
+    "method": 6,
+    "width": 640,
+    "height": 480
+  },
+  "locks": {
+    "SHA256SUMS": "36fc2b2e08aaf7cfd76e4377fbc9ddd5c6fe4e234d06200713f6345fd3580d85",
+    "FREEZE-MANIFEST.json": "b0b8c799d0efd480f34d26bb6236de026e17096dba572a033c99d13b0a5b9fe8",
+    "WINDOW-RETURN-FREEZE-MANIFEST.json": "0f8f02bba9bb6c114afc746724f55f351a0b44ae76b83858261a8177b80d0611",
+    "CHECKSUM-SCOPE.md": "48bc3d5449a554fa413512e15c8620a338a83310c585b35e9be28d3b898bbb63",
+    "README.md": "2ce2034032e070a0a1640d4b96d1c4d46620b20a89c33119436251028fe14b4c",
+    "README.zh-TW.md": "b3fabb5d6b00d82b8da1e1b883d47271186fc4d8e52cf88999b5148b09ced7e9",
+    "COLOR-SOURCE-REGISTER.json": "39ee5bd08be951945a571ca11bb968dbd540d2ce63f72f63d70175963059735b",
+    "scene.blend": "0516a156e5e049d20ecde4b33a056630e924513d2ec6b97627b2fdcd8907d45c",
+    "model.stl": "4f7d9eabeeb9d4626bc679405bb4996604a119a516417b56370d0079b7358aae",
+    "appearance.3mf": "ec013fc8bcf20f42ddafda065f2420fe38062124f793adb2d37e52a111cd3fde",
+    "color-mesh.npz": "7470f701aa88f8d9550195fb78816345c3f9b18d00612d7387d8b32bf8b877e4",
+    "NO-TEXT-QA.json": "79082fd237fd69ee2f907916f2a1f1c8c50027a17365f8f81e1ce03ae35e2eb1",
+    "DELIVERY-QA.json": "92543b26800052031a3757a4ca2a8805f42d285373781dc5eca9206441b0cb48",
+    "WINDOW-RETURN-DELIVERY-QA.json": "92543b26800052031a3757a4ca2a8805f42d285373781dc5eca9206441b0cb48",
+    "WINDOW-RETURN-INDEPENDENT-QA.json": "fe3c8f85598bdf4087269c027f8884781826759f445577eddeef3e18ee1bdc91"
+  },
+  "views": {
+    "preview.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E5%BF%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B3%B0%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mcut-library-facade-segment/preview.png",
+      "thumb": "../../catalog/6656f8e84cbcdf069e20f1bd-640.webp",
+      "source_sha256": "92376c9bdac1fba316fb09fc3bb6a21facd4d0468da48fd00691c77987d23630",
+      "webp_sha256": "a73933c9ff22967b4ee570dd91bc4a8cf4f7c41123330a97270eaf464e049045",
+      "rgba_sha256": "b3c04f198c0dac8fb1f9c5f48b5fe18efc4598e14fd7e33d21a8a0da03839861",
+      "existing_bytes": 931625,
+      "webp_bytes": 11824,
+      "webp_mean_RGB_error": 0.513720703125
+    },
+    "rear.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E5%BF%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B3%B0%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mcut-library-facade-segment/rear.png",
+      "thumb": "rear-640.webp",
+      "source_sha256": "8e0dc9262f0fa3dd1d99c0ad9a44f2b837cc755155a2453511c50eef621a793b",
+      "webp_sha256": "8e3b8d83593e0ff751de91be70207d050f5765fe578242689a0e17921e5ae288",
+      "rgba_sha256": "9ec43420daae9261ab8a40d1724fc2bfd3cc8930e9b78769429bf02a7b131123",
+      "existing_bytes": 860538,
+      "webp_bytes": 4178,
+      "webp_mean_RGB_error": 0.3727517361111111
+    },
+    "front.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E5%BF%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B3%B0%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mcut-library-facade-segment/front.png",
+      "thumb": "front-640.webp",
+      "source_sha256": "b0e5cbf8baf9716822044aff84b6a2b4c30914c1c2a88de800793c5801259643",
+      "webp_sha256": "4788a33860708214e92ad93437b80083a9756352544f0340d183e4a9ee5f0df6",
+      "rgba_sha256": "d1c011d5969fc84119c7fc985fad7b4fc948c468589b563209a779e71c16d6ae",
+      "existing_bytes": 924724,
+      "webp_bytes": 10372,
+      "webp_mean_RGB_error": 0.5244205729166667
+    },
+    "back.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E5%BF%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B3%B0%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mcut-library-facade-segment/back.png",
+      "thumb": "back-640.webp",
+      "source_sha256": "82250a192eee10cfde880c89d2d9c969e3aae8877460b96e69f1eeec2a61130e",
+      "webp_sha256": "e0c0326982deecb356a6a92d2a314577cf3579237c4bdd5700580aada3c3b6a0",
+      "rgba_sha256": "0e18c1227a065ccb88dbe89daa637f52e352e46ab0d2da9038e12778e83dfb3c",
+      "existing_bytes": 850219,
+      "webp_bytes": 2540,
+      "webp_mean_RGB_error": 0.3571723090277778
+    },
+    "west.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E5%BF%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B3%B0%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mcut-library-facade-segment/west.png",
+      "thumb": "west-640.webp",
+      "source_sha256": "f34acf5b65e5c871bf337f6f82efd7b4a9279e326ad5010d56e3fafa5f1cf4bb",
+      "webp_sha256": "514661d3ff4589be8659c9d12c7b9e7bfd831a694ff6fa908eb6b417675508b8",
+      "rgba_sha256": "858057a0b01964b6f27ccae6b8f5b678b3dd03a451c225f480b4dae4267e8177",
+      "existing_bytes": 727594,
+      "webp_bytes": 2416,
+      "webp_mean_RGB_error": 0.26044270833333333
+    },
+    "east.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E5%BF%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B3%B0%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mcut-library-facade-segment/east.png",
+      "thumb": "east-640.webp",
+      "source_sha256": "28c447439a1b5e7996e8aee269b5f355b908c1fb7aa895a71a1114554f585d6c",
+      "webp_sha256": "61727db02e8a1a96fd2d7165945bc3296d41cf42b255ff4cb944543d127647bf",
+      "rgba_sha256": "38067c6297c9714b8b63d6db2d822a2dcf8350dfadcaf0d90e4c339cf52e3dc7",
+      "existing_bytes": 729180,
+      "webp_bytes": 1788,
+      "webp_mean_RGB_error": 0.244404296875
+    },
+    "top.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E5%BF%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B3%B0%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mcut-library-facade-segment/top.png",
+      "thumb": "top-640.webp",
+      "source_sha256": "4e8a160d4cf5e64a2ed7728e4a80b8493cf87b98c91e3cfaf136821677910440",
+      "webp_sha256": "8f5f9a76ae6870332292e65f388a68541346795166416816e18ed32c6a66e3a3",
+      "rgba_sha256": "8e5d481e3d6b5295a85e37feb6233d79c0c92685f4cfe161bbe8bbe27cca1382",
+      "existing_bytes": 954785,
+      "webp_bytes": 4628,
+      "webp_mean_RGB_error": 0.5199446614583333
+    },
+    "entry-detail.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E5%BF%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B3%B0%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mcut-library-facade-segment/entry-detail.png",
+      "thumb": "entry-detail-640.webp",
+      "source_sha256": "9f4f9749c306ee0b4340f5732d2433095bd0e0f3ae959f369a85fc2ceef65ab2",
+      "webp_sha256": "3b16b9873f73340be9b89864c69a781bd103771043bb11ddadf30c142b5d8002",
+      "rgba_sha256": "69e4b92e608e8b678555c6e25beeb0402c5fdd8a6e6694524b6d8c16050d9efa",
+      "existing_bytes": 1385028,
+      "webp_bytes": 17448,
+      "webp_mean_RGB_error": 1.0291102430555557
+    },
+    "facade-detail.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E5%BF%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B3%B0%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mcut-library-facade-segment/facade-detail.png",
+      "thumb": "facade-detail-640.webp",
+      "source_sha256": "5816c03eb5f7b58f08e33b1e68f63edac532ba4bf48d8116a9a926755c039c2a",
+      "webp_sha256": "58b46c6319e869be1269e13aafb748b5084bcbea574d0c33ecbb4ad220ecd843",
+      "rgba_sha256": "65a6b316a609bd2a9f8fc88f7e608cf7a86450bac678ba1ca18f708589d628b4",
+      "existing_bytes": 1502346,
+      "webp_bytes": 10940,
+      "webp_mean_RGB_error": 1.1017664930555555
+    },
+    "roof-detail.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E5%BF%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B3%B0%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mcut-library-facade-segment/roof-detail.png",
+      "thumb": "roof-detail-640.webp",
+      "source_sha256": "b8d2806f342f1d7a08db873d8b7eab4e5f69c4188d8a16ebe0c6cdc13f5f8c2b",
+      "webp_sha256": "790fe530343fa4b7d10fe7fb160a69b30374f7f6abcfee90de174736c2ce2253",
+      "rgba_sha256": "a3d63344df5c8c96c1d32970938d4ed92758f05e42d71a916550b4f1f0996846",
+      "existing_bytes": 1512136,
+      "webp_bytes": 15610,
+      "webp_mean_RGB_error": 1.1123350694444445
+    }
+  }
+}
