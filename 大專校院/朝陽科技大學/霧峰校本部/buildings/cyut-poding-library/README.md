@@ -5,12 +5,12 @@
 
 | 新版模型預覽 | 新版模型預覽 | 新版模型預覽 |
 | :---: | :---: | :---: |
-| [![正面](gallery-webp/front-current-640.webp)](gallery-webp/front-current.webp) | [![左側](gallery-webp/left-current-640.webp)](gallery-webp/left-current.webp) | [![右側](gallery-webp/right-current-640.webp)](gallery-webp/right-current.webp) |
-| [![背面](gallery-webp/rear-current-640.webp)](gallery-webp/rear-current.webp) | [![俯視](gallery-webp/top-current-640.webp)](gallery-webp/top-current.webp) |  |
+| [![正面](gallery-webp/front-current-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/267ee88fea422b2ea39e2f18e8cadd18033f2615/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%9C%9D%E9%99%BD%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E9%9C%A7%E5%B3%B0%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cyut-poding-library/gallery-webp/front-current.webp)<br>正面 | [![左側](gallery-webp/left-current-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/267ee88fea422b2ea39e2f18e8cadd18033f2615/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%9C%9D%E9%99%BD%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E9%9C%A7%E5%B3%B0%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cyut-poding-library/gallery-webp/left-current.webp)<br>左側 | [![右側](gallery-webp/right-current-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/267ee88fea422b2ea39e2f18e8cadd18033f2615/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%9C%9D%E9%99%BD%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E9%9C%A7%E5%B3%B0%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cyut-poding-library/gallery-webp/right-current.webp)<br>右側 |
+| [![背面](gallery-webp/rear-current-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/267ee88fea422b2ea39e2f18e8cadd18033f2615/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%9C%9D%E9%99%BD%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E9%9C%A7%E5%B3%B0%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cyut-poding-library/gallery-webp/rear-current.webp)<br>背面 | [![俯視](gallery-webp/top-current-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/267ee88fea422b2ea39e2f18e8cadd18033f2615/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%9C%9D%E9%99%BD%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E9%9C%A7%E5%B3%B0%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cyut-poding-library/gallery-webp/top-current.webp)<br>俯視 |  |
 
 [渲染來源檢核](gallery-webp/render-proof.json) · [展示圖 SHA256](gallery-webp/SHA256SUMS)
 
-## 側端高牆局部補色
+## 側端高牆局部補色（現行外觀）
 
 [本版範圍、視圖與驗證](side-setback-20261120/README.md) · [彩色 3MF](side-setback-20261120/appearance.3mf) · [Blender](side-setback-20261120/scene.blend)
 
@@ -44,6 +44,10 @@
 源碼座標不是交付毫米：XY乘150/166，Z另乘1.12。長窗帶竪框1.0源座標＝約0.904mm；凹刻深約0.226mm。玻璃折頂1.2源座標平頂＝約1.084mm。原STL射線量得上窗帶上下實體約0.911／0.810mm，中窗帶上下約0.860／0.860mm；詳驗證JSON而非僅信參數。
 
 入口大簷、拱邊、塔冠及水平挑簷可能需支撐。細淺刻效果取決於噴嘴、層高、材料及方向。0.2mm數位截面與0.8mm形態篩檢**不是Cura/Prusa工具路徑、全方向最小壁厚或實體試印保證**。
+
+## 建築沿革
+
+依[館方沿革](https://pmlis.cyut.edu.tw/history.php)，新館於 1997 年 6 月 28 日動工、1999 年 3 月完工；[朝陽校史](https://www.cyut.edu.tw/~public/chi/history.html)記載同月 27 日舉辦落成暨開幕典禮。[館名由來](https://pmlis.cyut.edu.tw/libx/logoname.php)說明，創辦人楊天生取父親楊阿波、母親張錠姓名各一字，命名為「波錠」。上述日期屬建築沿革，不是本模型使用的照片拍攝日期。
 
 ## 證據與限制
 
