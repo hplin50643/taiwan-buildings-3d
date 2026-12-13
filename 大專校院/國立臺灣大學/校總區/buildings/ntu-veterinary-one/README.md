@@ -1,11 +1,13 @@
 # 臺大獸醫一館 E1｜原模型有界材色更新
 
-| 材色預覽 | 材色預覽 | 材色預覽 |
-|---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![左側](west.png) | ![右側](east.png) |
-| ![頂視](top.png) | ![入口](entry-detail.png) | ![窗帶](facade-detail.png) |
-| ![頂帽](roof-detail.png) | | |
+點擊縮圖可開啟原尺寸 PNG。[縮圖來源與校驗](display/preview-proof.json)。
+
+| 模型視角 | 模型視角 | 模型視角 |
+| :---: | :---: | :---: |
+| [![前斜視](display/preview-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/970a092b9b101aecc49aae17b99fecbd17018957/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-veterinary-one/preview.png)<br>前斜視 | [![後斜視](display/rear-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/970a092b9b101aecc49aae17b99fecbd17018957/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-veterinary-one/rear.png)<br>後斜視 | [![正面](display/front-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/970a092b9b101aecc49aae17b99fecbd17018957/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-veterinary-one/front.png)<br>正面 |
+| [![背面](display/back-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/970a092b9b101aecc49aae17b99fecbd17018957/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-veterinary-one/back.png)<br>背面 | [![左側](display/west-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/970a092b9b101aecc49aae17b99fecbd17018957/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-veterinary-one/west.png)<br>左側 | [![右側](display/east-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/970a092b9b101aecc49aae17b99fecbd17018957/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-veterinary-one/east.png)<br>右側 |
+| [![頂視](display/top-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/970a092b9b101aecc49aae17b99fecbd17018957/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-veterinary-one/top.png)<br>頂視 | [![入口](display/entry-detail-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/970a092b9b101aecc49aae17b99fecbd17018957/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-veterinary-one/entry-detail.png)<br>入口 | [![窗帶](display/facade-detail-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/970a092b9b101aecc49aae17b99fecbd17018957/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-veterinary-one/facade-detail.png)<br>窗帶 |
+| [![頂帽](display/roof-detail-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/970a092b9b101aecc49aae17b99fecbd17018957/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-veterinary-one/roof-detail.png)<br>頂帽 |  |  |
 
 ## 材色範圍
 同一既有 E1 主立面近似模型補材（count_delta 0），原 2890 三角面、頂點、STL、OBJ 與 build_model.py 不變，不新增冷氣、金字、窗扇或修正原比例。採官方 **2010 建築影像**色族，不稱當前精確外觀或竣工測繪。
