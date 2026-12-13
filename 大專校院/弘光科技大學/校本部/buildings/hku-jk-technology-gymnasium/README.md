@@ -2,12 +2,14 @@
 
 ## 模型預覽
 
-| 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![右低廊簷（含側端推論）](entry-detail.png) | ![完整窄灰邊](facade-detail.png) |
-| ![中性雙翼與共享廳](roof-detail.png) | | |
+點擊縮圖可開啟原尺寸 PNG。[縮圖來源與校驗](display/preview-proof.json)。
+
+| 視角 | 視角 | 視角 |
+| :---: | :---: | :---: |
+| [![前斜視](../../../../../docs/display/catalog/a8c0a503ec833c5ee55c7206-640.webp)](preview.png)<br>前斜視 | [![後斜視](display/rear-640.webp)](rear.png)<br>後斜視 | [![正面](display/front-640.webp)](front.png)<br>正面 |
+| [![背面](display/back-640.webp)](back.png)<br>背面 | [![西側](display/west-640.webp)](west.png)<br>西側 | [![東側](display/east-640.webp)](east.png)<br>東側 |
+| [![頂視](display/top-640.webp)](top.png)<br>頂視 | [![右低廊簷（含側端推論）](display/entry-detail-640.webp)](entry-detail.png)<br>右低廊簷（含側端推論） | [![完整窄灰邊](display/facade-detail-640.webp)](facade-detail.png)<br>完整窄灰邊 |
+| [![中性雙翼與共享廳](display/roof-detail-640.webp)](roof-detail.png)<br>中性雙翼與共享廳 |  |  |
 
 ## 本次弘光 JK 右低柱廊簷側端補色
 
