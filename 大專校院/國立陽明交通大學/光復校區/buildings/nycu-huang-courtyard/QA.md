@@ -82,4 +82,6 @@
 
 研究者重新親看最終五圖，對照來源完成照片，**PASS_SOURCE_BOUND_VISUAL_APPROXIMATION**，獨立讀取STL與五PNG的bytes／SHA256，核合最終render-manifest。另位reviewer複核背殼對來源04，支持連續薄曲殼，無證據需補垂直落地裙。七排透空座臺、單側七半階、後半弧扶手、前舞臺無環欄，以及41個照片可辨座墊均保持；曲率、格柵密度、細小足點省略等限制已核。證據：`qa/source-visual-review.json`。
 
-來源限定外觀審查不是現場尺寸、2026現況或列印成功認證。`verify_package.py`逐項核QA記錄仍對應交付bytes。ZIP整包CRC／member bytes／SHA256及Library授權materialize回讀結果由發布者在**模型包外**留存，避免封裝驗證自參照。公開包只含自建幾何、自渲染五圖、腳本與來源文字／URL／hash；第三方原照片、裁圖、圈註與HTML不納入。
+來源限定外觀審查不是現場尺寸、2026現況或列印成功認證。現行五張無損 WebP 以檔案 SHA-256、尺寸與解碼 RGBA SHA-256 核對，重建仍驗證五張暫存 PNG 的原始位元組 SHA-256。原 QA 紀錄不重寫，詳見 [現行校驗與歷史 PNG](qa/preview-webp.json)。
+
+`verify_package.py`核對現行檔案及原 QA 紀錄的歷史綁定；ZIP整包CRC／member bytes／SHA256及Library授權materialize回讀結果由發布者在**模型包外**留存，避免封裝驗證自參照。公開包只含自建幾何、自渲染五圖、腳本與來源文字／URL／hash；第三方原照片、裁圖、圈註與HTML不納入。

@@ -4,10 +4,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![同一交付網格的前斜視：低圓盤舞臺、七排格柵座臺與左側半階](display/front-640.webp)](previews/front.png)<br>前斜視 | [![背殼斜視](display/rear-640.webp)](previews/rear.png)<br>背殼斜視 | [![前立面](display/elevation-640.webp)](previews/elevation.png)<br>前立面 |
-| [![俯視](display/top-640.webp)](previews/top.png)<br>俯視 | [![左側斜視](display/left_oblique-640.webp)](previews/left_oblique.png)<br>左側斜視 |  |
+| [![同一交付網格的前斜視：低圓盤舞臺、七排格柵座臺與左側半階](display/front-640.webp)](previews/front.webp)<br>前斜視 | [![背殼斜視](display/rear-640.webp)](previews/rear.webp)<br>背殼斜視 | [![前立面](display/elevation-640.webp)](previews/elevation.webp)<br>前立面 |
+| [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 | [![左側斜視](display/left_oblique-640.webp)](previews/left_oblique.webp)<br>左側斜視 |  |
 
-頁面使用現行模型的 WebP 縮圖；點圖可查看同一視角的原尺寸 PNG。[縮圖來源與校驗](display/preview-proof.json)。原創模型渲染及其縮圖依[原授權](LICENSE)提供。
+頁面使用現行模型的 WebP 縮圖；點圖可查看同一視角的原尺寸無損 WebP。[縮圖來源與校驗](display/preview-proof.json)；[原尺寸像素校驗與歷史 PNG](qa/preview-webp.json)。原創模型渲染及其縮圖依[原授權](LICENSE)提供。
 
 **科學三館中庭的完整獨立紀念看臺／舞臺外觀近似，不是科學三館整棟，也不是整座中庭模型。** 依2024專案刊載的完成照片製作，沒有現場測繪；個別照片拍攝日期未知，**不宣稱2026現況**。
 
@@ -47,14 +47,14 @@
 | `build_model.py`、`render_model.py` | 參數建模及實際交付mesh五視圖 |
 | `mesh.json`、`palette.json` | 精確幾何／材質對照 |
 | `qa_model.py`、`check_features.py`、`verify_*.py` | 原始拓樸、全局切層、局部薄件與空氣、交換格式驗證 |
-| `rebuild.py` | 隔離重建STL／3MF／mesh／palette四檔及五PNG，逐檔比較bytes |
+| `rebuild.py` | 在全新資料夾重建核心檔案及五圖，核對核心檔案、歷史 PNG SHA-256 及現行 WebP 整張像素 |
 | `QA.md`、`qa/`、`qa-*.json` | 數值證據、來源終審及所有警告 |
 | `SOURCES.md`、`sources.json` | 來源作者、日期、用途及私有原圖hash，不含原圖 |
 | `SHA256SUMS` | 全包檔案SHA256 |
 
 ## 五個真實最終網格視圖
 
-[前斜視](previews/front.png) · [背殼斜視](previews/rear.png) · [前立面](previews/elevation.png) · [俯視](previews/top.png) · [左側斜視](previews/left_oblique.png)
+[前斜視](previews/front.webp) · [背殼斜視](previews/rear.webp) · [前立面](previews/elevation.webp) · [俯視](previews/top.webp) · [左側斜視](previews/left_oblique.webp)
 
 
 五圖均由同一交付網格渲染，非來源照片拼貼、AI概念圖或實印成品照。
@@ -64,17 +64,11 @@
 使用Python3.12及Blender4.3.2；依賴見`requirements.txt`，Blender需另裝。從模型目錄執行：
 
 ```bash
-python build_model.py
-python qa_model.py
-python check_features.py
-python verify_exchange.py
-blender -b -t 8 --python-exit-code 1 --python render_model.py
-blender -b -t 8 --python-exit-code 1 --python verify_scene.py
+python verify_package.py
 blender -b -t 8 --python-exit-code 1 --python verify_render.py
 python rebuild.py --output ../independent-new --threads 8
-python verify_package.py
 ```
 
-`rebuild.py`要求新的輸出目錄。同環境CPU Cycles固定seed、無降噪；PNG只去除文字／日期metadata，不改像素。隔離重建比較核心四檔與五PNG bytes，Blend幾何／材質另驗，不宣稱跨路徑Blend檔bytes一致或跨軟硬體渲染一致。修改模型後須更新release，重跑QA與來源審查，不沿用舊hash。
+如需重新生成、做拓樸、交換或場景編輯驗證，請在套件副本執行 build_model.py、qa_model.py、check_features.py、verify_exchange.py 和 verify_scene.py，避免覆寫發布檔案。同環境CPU Cycles固定seed、無降噪；PNG只去除文字／日期metadata，不改像素。隔離重建比較核心四檔與五PNG bytes，Blend幾何／材質另驗，不宣稱跨路徑Blend檔bytes一致或跨軟硬體渲染一致。修改模型後須更新release，重跑QA與來源審查，不沿用舊hash。
 
 [來源](SOURCES.md) · [QA](QA.md) · [原創產生物授權](LICENSE)。本包不含第三方原始照片、裁圖或HTML。

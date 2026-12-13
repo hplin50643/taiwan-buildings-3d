@@ -1,0 +1,82 @@
+{
+  "schema": "huang-courtyard-full-webp-v1",
+  "archive_commit": "d402b006e74f0758866e93dff1c003e46e08a845",
+  "archive_ledger": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d402b006e74f0758866e93dff1c003e46e08a845/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/nycu-huang-courtyard/SHA256SUMS",
+  "archive_ledger_sha256": "bcacd02c804ef77bb7a579155ce0b1284c2f211a898e6f7601403412a82e39e7",
+  "locked_sources_sha256": {
+    "model.stl": "aba9539f329602c61872bfc35801040f1d432eb17ce821831f7e997980352daa",
+    "model.3mf": "7cbaf4183b77920d188190de51135e714c4af03a48da4cc1a8f46b13ee419303",
+    "mesh.json": "6f2a7745bd41ad2e4606daa97a985f21ce87b4d43f38fcaff6cf2bbd69186d2b",
+    "palette.json": "d9a51d9157cbb66593686b4e5e1241adbfb8b7122edb004085a4e0fb9ac3b026",
+    "scene.blend": "02d5f15c4a82c9fc3de0a84a3e7fca0ea0b762e29056cf2a2231dd7fb32732cf",
+    "render_model.py": "d53433954371c9e805e531ce64618ee7acb4263f46bfd4850023802741209cfa",
+    "qa/render-manifest.json": "cb24864e4067d18888ed7a27998310ed8d069219f873156e0d1a20dbd8087440",
+    "qa/render-reopen-validation.json": "8aac3da96b11070e072b8926f278f1fedac4c4d9bc12bc38a21f27c89657a913",
+    "qa/isolated-rebuild.json": "a879b653542592c5408051a1c124ad58cf13c727bf3e95c9e9f6385a2e6d8503",
+    "qa/source-visual-review.json": "f3bfe5700584740fa3f3899ccb263de9be7c4aa30edf99e7392cd7eba50fdec3",
+    "qa/scene-validation.json": "21a91dde2e3d7d9c4f036b93e6ff3e3e5744defab3fd8cff4e900c7431650747",
+    "display/preview-proof.json": "184d88dbf96fd71f603059e1b77c5c10101c2407e95e8160a03d117b45551eea"
+  },
+  "views": {
+    "elevation": {
+      "archive_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d402b006e74f0758866e93dff1c003e46e08a845/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/nycu-huang-courtyard/previews/elevation.png",
+      "archive_png_sha256": "827ca6de97685fec7063512cd8d76049a01351431a64feb53b23adfc77f9b89e",
+      "old_png_bytes": 1676870,
+      "webp_bytes": 494160,
+      "webp_sha256": "6d92273aad0b261de6eadbd2ec03d89059a9cd8bb0ece9c69e348de3dc09dce1",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "49737f01d61ec3f318d92c583b04addc8d3b249ce713988243da28443f560e07"
+    },
+    "front": {
+      "archive_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d402b006e74f0758866e93dff1c003e46e08a845/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/nycu-huang-courtyard/previews/front.png",
+      "archive_png_sha256": "5afdf8262910ff2d7de294ad24e927e76cf635f19969f2baa13b00e770e9e9a7",
+      "old_png_bytes": 1915547,
+      "webp_bytes": 686466,
+      "webp_sha256": "3d8001ee194c4fa0c291c25dcb7d2f3789b4a33b0006cec785a5d617b02fe1d2",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "c429f624215350284881c3ee1c0d5e5fa5b9ffd55622a4c94c8c2c4a3d3c6906"
+    },
+    "left_oblique": {
+      "archive_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d402b006e74f0758866e93dff1c003e46e08a845/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/nycu-huang-courtyard/previews/left_oblique.png",
+      "archive_png_sha256": "f826c7d4fac3961cd92c8270a0e7ebc26b983ac52e86e728ddcf5ad18023fdbe",
+      "old_png_bytes": 1708693,
+      "webp_bytes": 410192,
+      "webp_sha256": "610e440528cbdc5e6501eca0b7583a0a98554613af1c1cc50379cdfbb2c31eb4",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "0fab8ffa88ae77ff37391ccbb7800483bd950bd26155483d4f2966bb14c48da5"
+    },
+    "rear": {
+      "archive_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d402b006e74f0758866e93dff1c003e46e08a845/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/nycu-huang-courtyard/previews/rear.png",
+      "archive_png_sha256": "a16c2024c71ad0cd0c13c3277f46cff5b20fe055c86a2c91620bf785d803a065",
+      "old_png_bytes": 1499769,
+      "webp_bytes": 219802,
+      "webp_sha256": "a92493005511943c112026d9c05cde917e6ce4b0dba0d9610e133fad0928a2a8",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "7aa24f0823100d89690902068f059c3f46d76b2870236ff651a58b1dd280f5ce"
+    },
+    "top": {
+      "archive_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d402b006e74f0758866e93dff1c003e46e08a845/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/nycu-huang-courtyard/previews/top.png",
+      "archive_png_sha256": "66a25e0201a8e801253942672dd01e20bc5fff1e7aa558982cd2106419355a93",
+      "old_png_bytes": 1899461,
+      "webp_bytes": 824978,
+      "webp_sha256": "45c31456e6a8584224f305a525721c193ad58c31c371f918bd14dc20e831643a",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "df6501142a75e3b924d8e6bac6225d4f28a442541d724eb9f0d86a7901a524fb"
+    }
+  }
+}
