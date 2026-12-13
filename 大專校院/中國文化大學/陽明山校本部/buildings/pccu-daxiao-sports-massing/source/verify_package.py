@@ -7,7 +7,7 @@ import argparse,json,re,zipfile,struct,hashlib
 import numpy as np
 from PIL import Image
 p=argparse.ArgumentParser();p.add_argument('--out',type=Path,required=True);a=p.parse_args();r=a.out
-files=[x for x in r.rglob('*')if x.is_file()];assert not any(x.suffix in ['.jpg','.jpeg','.webp','.pdf','.log']for x in files)
+files=[x for x in r.rglob('*')if x.is_file()];assert not any(x.suffix in ['.jpg','.jpeg','.pdf','.log']for x in files)
 private_markers=[('/'+'workspace/').encode(),('/'+'home/agent/').encode(),('/'+'tmp/').encode()]
 scanned=[]
 for path in files:
@@ -19,12 +19,34 @@ for path in files:
    assert not any(n.lower().endswith(('.jpg','.jpeg','.png','.webp'))for n in z.namelist())
    for name in z.namelist():assert not any(marker in z.read(name) for marker in private_markers)
 previews=[]
-for path in sorted((r/'previews').glob('*.png')):
- raw=path.read_bytes();assert raw[:8]==b'\x89PNG\r\n\x1a\n';o=8;tags=[]
- while o<len(raw):
-  n=struct.unpack_from('>I',raw,o)[0];tag=raw[o+4:o+8];tags.append(tag.decode());assert tag not in [b'tEXt',b'zTXt',b'iTXt',b'eXIf',b'tIME'];o+=n+12
- im=Image.open(path);assert im.size==(1200,900);assert np.std(np.array(im)[:,:,:3])>15
- previews.append({'file':path.name,'size_px':list(im.size),'chunks':sorted(set(tags)),'sha256':hashlib.sha256(raw).hexdigest()})
+ledger=r/'qa'/'webp-migration.json'
+migration=json.loads(ledger.read_text())['views'] if ledger.exists() else None
+unexpected=[x for x in files if x.suffix=='.webp' and x.parent!=r/'previews']
+assert not unexpected,unexpected
+if migration is None:
+ for path in sorted((r/'previews').glob('*.png')):
+  raw=path.read_bytes();assert raw[:8]==b'\x89PNG\r\n\x1a\n';o=8;tags=[]
+  while o<len(raw):
+   n=struct.unpack_from('>I',raw,o)[0];tag=raw[o+4:o+8];tags.append(tag.decode());assert tag not in [b'tEXt',b'zTXt',b'iTXt',b'eXIf',b'tIME'];o+=n+12
+  with Image.open(path) as im:
+   assert im.size==(1200,900) and np.std(np.array(im.convert('RGB')))>15
+   previews.append({'file':path.name,'size_px':list(im.size),'chunks':sorted(set(tags)),'sha256':hashlib.sha256(raw).hexdigest()})
+ assert not list((r/'previews').glob('*.webp'))
+else:
+ assert not list((r/'previews').glob('*.png'))
+ assert {x.name for x in (r/'previews').glob('*.webp')}=={stem+kind+'.webp' for stem in migration for kind in ('','-640')}
+ for stem,meta in migration.items():
+  for kind,width,height in (('',1200,900),('-640',640,480)):
+   path=r/'previews'/(stem+kind+'.webp');raw=path.read_bytes()
+   field='full_webp_sha256' if not kind else 'thumb_sha256'
+   assert hashlib.sha256(raw).hexdigest()==meta[field],path
+   with Image.open(path) as im:
+    assert im.format=='WEBP' and im.size==(width,height) and np.std(np.array(im.convert('RGB')))>15
+    assert not {'exif','xmp','icc_profile'}.intersection(im.info)
+    if not kind:
+     px=hashlib.sha256(im.convert('RGBA').tobytes()).hexdigest()
+     assert px==meta['rgba_sha256']
+     previews.append({'file':path.name,'size_px':list(im.size),'rgba_sha256':px,'sha256':meta[field]})
 assert len(previews)==9
 links=[]
 for url in re.findall(r'\]\(([^)]+)\)',(r/'README.md').read_text()):
@@ -34,5 +56,5 @@ D=np.load(r/'mesh-data.npz');pal=json.loads((r/'palette.json').read_text());asse
 unknown=int((D['rule_indices']==0).sum());assert np.all(np.isin(D['materials'][D['rule_indices']==0],[0,8,9]))
 assert np.all(D['rule_indices'][np.isin(D['materials'],[0,8,9])]==0)
 assert all(json.loads((r/'qa'/name).read_text()) for name in ['geometry-validation.json','3mf-validation.json','blend-validation.json','path-buffer-audit.json','rebuild-validation.json'])
-report={'public_file_scope':'Independent geometry, colors, source URLs, scripts, numerical QA and model renders only. No source photograph/PDF/texture/raw log.','preview_count':len(previews),'previews':previews,'relative_readme_links_checked':len(links),'private_path_scanned_payloads':len(scanned),'private_paths_found':0,'png_text_exif_time_metadata_absent':True,'three_mf_embedded_source_pixels':False,'material_count':len(pal),'unknown_triangle_count':unknown,'unknown_material_ids':['N00','N01','N02'],'unknown_roof_hues':'Low contrast display-only colors; evidence remains unknown, not real two-tone roof.','all_checks_passed':True}
+report={'public_file_scope':'Independent geometry, colors, source URLs, scripts, numerical QA and model renders only. No source photograph/PDF/texture/raw log.','preview_count':len(previews),'previews':previews,'relative_readme_links_checked':len(links),'private_path_scanned_payloads':len(scanned),'private_paths_found':0,'preview_metadata_removed':True,'current_fullsize_format':'lossless WebP' if migration is not None else 'PNG','three_mf_embedded_source_pixels':False,'material_count':len(pal),'unknown_triangle_count':unknown,'unknown_material_ids':['N00','N01','N02'],'unknown_roof_hues':'Low contrast display-only colors; evidence remains unknown, not real two-tone roof.','all_checks_passed':True}
 (r/'qa'/'package-verification.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n');print(json.dumps(report,ensure_ascii=False,indent=2))

@@ -2,13 +2,11 @@
 
 ## 模型預覽
 
-| 體育館／入口斜視 | 體育館長面 | 教學棟入口側 |
+| 視角 1 | 視角 2 | 視角 3 |
 | :---: | :---: | :---: |
-| ![複合體斜視](previews/front.png) | ![兩個高挑體育空間](previews/sports.png) | ![教學棟入口側](previews/entrance.png) |
-| 校園側轉角 | 相反斜視 | 內側銜接與端部 |
-| ![L 型兩個正交立面](previews/campus.png) | ![相反斜視](previews/rear.png) | ![未知內側保持簡化](previews/junction.png) |
-| 頂視 | 底視 | 頂層露台斜視 |
-| ![旋轉橢圓與L型平面關係](previews/top.png) | ![封閉底面](previews/underside.png) | ![淺弧屋蓋和內縮頂層](previews/terrace.png) |
+| [![複合體斜視](previews/front-640.webp)](previews/front.webp)<br>體育館／入口斜視 | [![兩個高挑體育空間](previews/sports-640.webp)](previews/sports.webp)<br>體育館長面 | [![教學棟入口側](previews/entrance-640.webp)](previews/entrance.webp)<br>教學棟入口側 |
+| [![L 型兩個正交立面](previews/campus-640.webp)](previews/campus.webp)<br>校園側轉角 | [![相反斜視](previews/rear-640.webp)](previews/rear.webp)<br>相反斜視 | [![未知內側保持簡化](previews/junction-640.webp)](previews/junction.webp)<br>內側銜接與端部 |
+| [![旋轉橢圓與L型平面關係](previews/top-640.webp)](previews/top.webp)<br>頂視 | [![封閉底面](previews/underside-640.webp)](previews/underside.webp)<br>底視 | [![淺弧屋蓋和內縮頂層](previews/terrace-640.webp)](previews/terrace.webp)<br>頂層露台斜視 |
 
 **歷史照片支持的近似量體與可見外觀研究。** 本件是 2005 年新建的「L 型教學棟＋旋轉橢圓體育館」複合體，作為**一個模型包**，不是兩棟新增計數。不是被拆除的 1985 年舊館，也不是大成館。
 
@@ -16,8 +14,9 @@
 
 ## 九視角
 
-以下均由交付網格、逐面材料及相機實際渲染；沒有來源照片貼圖、補畫立面或 AI 示意圖。視角名稱只便於辨識，並非測量的羅盤方位。
+上方縮圖由交付網格、逐面材料及相機實際渲染；沒有來源照片貼圖、補畫立面或 AI 示意圖。點圖可開啟原尺寸無失真 WebP。視角名稱並非測量的羅盤方位。
 
+[現行 WebP 校驗及舊 PNG 固定連結](qa/webp-migration.json)記錄原尺寸影像的解碼像素；重建仍可在輸出目錄產生 PNG，用於像素比對。歷史 QA 以固定提交保留。
 
 ## 模型檔與編輯
 
@@ -68,6 +67,6 @@ python source/rebuild.py --out rebuilt \
 
 ## 數位檢查與列印限制
 
-本件重新載入 STL 檢查封閉性、法向、邊與頂點流形、連通性、退化／重複面；另檢查 0.2 mm 間距的 415 個截面。3MF 做 strict 讀取、材料編輯／儲存／重開及往返座標誤差檢查；Blender 做真正頂點及材料編輯／儲存／重開。詳見 [幾何驗證](qa/geometry-validation.json)、[3MF 驗證](qa/3mf-validation.json)、[Blender 驗證](qa/blend-validation.json)、[從零重建比對](qa/rebuild-validation.json)。
+本件重新載入 STL 檢查封閉性、法向、邊與頂點流形、連通性、退化／重複面；另檢查 0.2 mm 間距的 415 個截面。3MF 做 strict 讀取、材料編輯／儲存／重開及往返座標誤差檢查；Blender 做真正頂點及材料編輯／儲存／重開。詳見 [幾何驗證](qa/geometry-validation.json)、[3MF 驗證](qa/3mf-validation.json)、[Blender 驗證](qa/blend-validation.json)、[原版從零重建紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/679e6d7590a9ee1c661da2c2cbac1a38b6342924/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E5%9C%8B%E6%96%87%E5%8C%96%E5%A4%A7%E5%AD%B8/%E9%99%BD%E6%98%8E%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/pccu-daxiao-sports-massing/qa/rebuild-validation.json)。
 
 **尚未實體試印。** 閉合網格和有效截面不是無支撐列印保證。上層柱廊、簷口與入口凹口頂部可能需要支撐；請依材料、方向和切片器調整。選定展示尺寸下，獨立柱直徑 1.8 mm、簷緣厚度約 1.2–1.3 mm；細框線僅為逐面顏色，不是薄立體牆，有些 0.22 mm 色帶低於 0.4 mm 噴嘴寬。多色可列印性、色彩轉換、強度與黏著均未實測。模型為實心量體，沒有可用室內空間或結構分析用途。
