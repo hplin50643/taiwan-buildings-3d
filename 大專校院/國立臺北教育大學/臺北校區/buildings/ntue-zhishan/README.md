@@ -9,11 +9,16 @@
 
 官方正面／背側兩張實照支持前、後與窄窗側的磚色大面、原真窗背灰綠混合表觀及雨遮紅前緣／米灰底面。本輪以三面同族磚牆為依據，將原 −X 素面及背部窄翼兩側垂直回折延伸同色，明列推估；屋頂、雨遮寬頂及未證細部保持中性。只賦原完整面，不新增窗格、校名或設備；遮蔽區同牆材料延伸是近似，不是逐處實照。
 
-| 新彩色正斜視 | 新彩色來源角度 | 新彩色立面 |
+|   |   |   |
 | :---: | :---: | :---: |
-| ![正斜視](appearance/front.png) | ![來源角度](appearance/source-angle.png) | ![立面](appearance/elevation.png) |
-| 新彩色背向 | 新彩色上視 | 彩色下載 |
-| ![背向](appearance/rear.png) | ![上視](appearance/top.png) | [彩色3MF](appearance.3mf) · [Blender](appearance.blend) |
+| [![正斜視](../../../../../docs/display/catalog/321cfdde60725d180412ffb3-640.webp)](appearance/front.png) | [![來源角度](display/source-angle-640.webp)](appearance/source-angle.png) | [![立面](display/elevation-640.webp)](appearance/elevation.png) |
+| 正斜視 | 來源角度 | 立面 |
+| [![背向](display/rear-640.webp)](appearance/rear.png) | [![上視](display/top-640.webp)](appearance/top.png) | [![左側](display/left-640.webp)](appearance/left.png) |
+| 背向 | 上視 | 左側 |
+| [![右側](display/right-640.webp)](appearance/right.png) |  |  |
+| 右側 |  |  |
+
+點擊可看同一視角的原尺寸 PNG。[展示圖來源與校驗](display/preview-proof.json)。[彩色 3MF](appearance.3mf) · [Blender](appearance.blend)。
 
 [來源、逐面材料與限制](APPEARANCE.md)。原幾何／STL／scene、原圖與數位QA不改，未實體試印；未驗證特定AMS或多色切片器相容。
 
@@ -42,8 +47,6 @@
 - [render_preview.py](render_preview.py)：實際STL渲染；blender -b -t 2 -P render_preview.py
 
 
-[正立面](appearance/elevation.png) · [俯視](appearance/top.png)
-
 
 [原STL射線空隙檢核](portal-ray-proof.json) · [重跑射線程式](check_portal_geometry.py)。直接遍歷原STL三角形，不修補或封截面。
 
@@ -55,10 +58,12 @@
 
 重跑：python validate_model.py；python check_contour_validity.py；python check_thin_features.py。
 
-本輪為本機補色版本，尚未上傳或發布；原版本審核檔只適用原版本，不作本輪結果。
+本頁展示現行外牆連續補色版本；原版審核檔僅適用各自版本。
 
 ## 外牆連續補色 v2
 
-[左側](appearance/left.png) · [右側](appearance/right.png) · [修補前左側](appearance-review-v2/before-left.png) · [修補前背側](appearance-review-v2/before-rear.png) · [幾何、逐面與材質檢核](appearance-review-v2/model-verification.json) · [乾淨重建](appearance-review-v2/clean-rebuild-equality.json)
+[修補前左側](appearance-review-v2/before-left.png) · [修補前背側](appearance-review-v2/before-rear.png) · [幾何、逐面與材質檢核](appearance-review-v2/model-verification.json) · [乾淨重建](appearance-review-v2/clean-rebuild-equality.json)
 
 沿用原磚色 #A56C59、roughness 0.86。只改原中性面的材質索引，不改尺寸、幾何、transform 或任何原已著色面。補色面是合理連續推估，非新增實測證據。七角度圖為實網格渲染，無圖內文字或stamp。第三方照片不收入公開包。原六張 previews 及代表圖選擇不變。
+
+[現行校驗表](SHA256SUMS) · [原補色凍結清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/ecf14e7616019306d5ed3bf5ffb47d50a89cb9c3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-zhishan/appearance-freeze.json) · [轉換前 README](https://github.com/hplin50643/taiwan-buildings-3d/blob/ecf14e7616019306d5ed3bf5ffb47d50a89cb9c3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-zhishan/README.md)。
