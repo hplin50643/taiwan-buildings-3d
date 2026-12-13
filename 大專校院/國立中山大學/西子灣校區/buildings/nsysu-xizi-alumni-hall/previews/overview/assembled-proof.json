@@ -1,0 +1,36 @@
+{
+  "schema": "nsysu-xizi-v2-assembly-navigation-v1",
+  "base": "ce8fe402b601596cf0074ab913e093f3c7d2c511",
+  "scope": "Navigation derivative only; approved model, technical gallery, full PNG and QA unchanged.",
+  "source": "大專校院/國立中山大學/西子灣校區/buildings/nsysu-xizi-alumni-hall/manufacturing/v2/previews/assembled.png",
+  "source_sha256": "1206947b6d294b5f1f8d0a43d1fe4a1b96e9c41b6fecca8825bdacd714769f22",
+  "source_git_blob": "d195cf3b6044fe156422ad680899152d9f69b0fe",
+  "source_candidate_sha256": "98760fe6a8cffb3105700071ff9c7dfe906f1cd409a11877780de1a2ddaf4de5",
+  "source_bytes": 1095501,
+  "source_size": [
+    1200,
+    860
+  ],
+  "source_rgba_sha256": "e172f382ec5968ec33b340ba521375838af72f7a4ff8b34e59ac3d6ebd75c313",
+  "source_idat_sha256": "94fd50d936761f4c64bc539c823be5dd0c372c7ac9f48e24b339cf2ef33f4db2",
+  "frozen_package_ledger_sha256": "7ccb12dced55e9cc25958785dd1ca78059063b1e612120e4efb7c5aa4e62292a",
+  "published_files_ledger_sha256": "fded5649b2aa5492eedd5a437644863e8dd05407b780105cbd80c7f9dd896dc0",
+  "published_native_scene_sha256": "ffa0e0f86abd01edf4db72bb5ef264e2950d5c5789d4c94c80b081d04dfcbce9",
+  "build_report_sha256": "b7c78d7447493858b770362b40e3d06c55c4e10000733cbc4ccab7bfab2b3b49",
+  "assembly_camera": [
+    190.0,
+    250.0,
+    170.0
+  ],
+  "frozen_native_scene_qa_sha256": "722d42cfcb69459123f9168a884bb30f196c5f4e13b6a41b37fe99d979511d8e",
+  "published_render_recipe": "CPU Cycles / 20 samples / OpenImageDenoise",
+  "native_readback": "Not freshly reproduced; source is the approved public PNG whose digest is recorded in both public SHA ledgers and the candidate-to-public publication ledger.",
+  "webp": "大專校院/國立中山大學/西子灣校區/buildings/nsysu-xizi-alumni-hall/previews/overview/assembled-640.webp",
+  "webp_sha256": "24eb44d6fffbf33bcdbbb8f14f1b7395a4665e1175cb373554a9dcaa647e9dc1",
+  "webp_bytes": 10048,
+  "webp_size": [
+    640,
+    459
+  ],
+  "encoding": "Pillow LANCZOS max 640, WebP lossy quality 92 method 6"
+}
