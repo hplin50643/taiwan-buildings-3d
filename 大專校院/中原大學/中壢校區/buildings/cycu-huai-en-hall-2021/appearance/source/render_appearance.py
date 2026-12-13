@@ -7,7 +7,7 @@ A=Path(__file__).resolve().parents[1];NS={'m':'http://schemas.microsoft.com/3dma
 bpy.ops.wm.read_factory_settings(use_empty=True);bpy.context.preferences.filepaths.save_version=0
 with zipfile.ZipFile(A/'cycuhuaien-appearance.3mf') as z:root=E.fromstring(z.read('3D/3dmodel.model'))
 mesh=root.find('m:resources/m:object/m:mesh',NS);vs=[[float(v.get(k)) for k in 'xyz'] for v in mesh.findall('m:vertices/m:vertex',NS)];ts=mesh.findall('m:triangles/m:triangle',NS);fs=[[int(t.get(k)) for k in ['v1','v2','v3']] for t in ts]
-me=bpy.data.meshes.new('Unchanged source STL triangles');me.from_pydata(vs,[],fs);me.update();ob=bpy.data.objects.new('CYCU Huai En Hall Circa2021 Main Roof Color Study appearance',me);bpy.context.collection.objects.link(ob)
+me=bpy.data.meshes.new('Unchanged source STL triangles');me.from_pydata(vs,[],fs);me.update();ob=bpy.data.objects.new('CYCU Huai En Hall Circa2021 Roof and North Upper Window Recess Study appearance',me);bpy.context.collection.objects.link(ob)
 def lin(v):return v/12.92 if v<=.04045 else ((v+.055)/1.055)**2.4
 for p in json.loads((A/'palette.json').read_text())['materials']:
  m=bpy.data.materials.new(p['id']);m.use_nodes=True;rgba=[lin(int(p['srgb'][i:i+2],16)/255) for i in [1,3,5]]+[1];m.diffuse_color=rgba;m.node_tree.nodes['Principled BSDF'].inputs['Base Color'].default_value=rgba;m.node_tree.nodes['Principled BSDF'].inputs['Roughness'].default_value=.4 if 'glazing' in p['id'] else .78;me.materials.append(m)

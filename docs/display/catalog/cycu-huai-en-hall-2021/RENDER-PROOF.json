@@ -1,34 +1,39 @@
 {
-  "scope": "Display only of the archived-era model using its latest current appearance. No geometry, materials, source, or QA changes. Four live README display routes converted; old PNGs are render evidence.",
+  "scope": "Circa 2021 historical roof plus bounded north upper window recess proxy; native original mesh unchanged; freshly generated four current views with distinct archived prior proof. No embedded reference photos.",
+  "base_commit": "14eca09fad49848b231970c1aa0810a7cad134fb",
+  "prior_proof": "extra/docs/display/catalog/cycu-huai-en-hall-2021/top.webpdocs/display/catalog/cycu-huai-en-hall-2021/RENDER-PROOF.json",
   "model": {
-    "blender": "中原大學/中壢校區/buildings/cycu-huai-en-hall-2021/appearance/scene.blend",
-    "scene_SHA256": "88ec8b6a02be5aa8dc90a60cee9e93ebbb7ccc70ec501392ca4193eac9f7b699",
-    "scene_git_blob": "f74f64054cdc8b8c0b4d94a01c90abc255b562d8",
-    "color_3mf": "中原大學/中壢校區/buildings/cycu-huai-en-hall-2021/appearance/cycuhuaien-appearance.3mf",
-    "color_3mf_git_blob": "55a9bf7e6d0070133c28c70e2b3018986a4a0aa4",
+    "blender": "大專校院/中原大學/中壢校區/buildings/cycu-huai-en-hall-2021/appearance/scene.blend",
+    "scene_SHA256": "7d5d233d634cf63b9d50e5660186348535dcbd9f8da5af411106883e37b13160",
+    "scene_git_blob": "dd4cec59065830445db26119444b4bbf2ffc0e8c",
+    "color_3mf": "大專校院/中原大學/中壢校區/buildings/cycu-huai-en-hall-2021/appearance/cycuhuaien-appearance.3mf",
+    "color_3mf_git_blob": "33d0079b0e54b303061c3aab2d55f92aa0120b11",
     "engine": "Blender 4.3.2 Cycles 48 samples",
     "vertices": 3869,
     "triangles": 7906,
-    "materials": 2,
-    "roof_triangles": 8
+    "materials": 3,
+    "roof_triangles": 8,
+    "north_upper_recess_triangles": 34
   },
-  "render_manifest_git_blob": "05a31049b142527a63156b7c3f7221ad87980c69",
+  "render_manifest_git_blob": "891a54155c002115a6e7c4c3c88a2182451807da",
   "views": [
     {
       "name": "front",
-      "PNG_path": "中原大學/中壢校區/buildings/cycu-huai-en-hall-2021/appearance/previews/front.png",
-      "PNG_sha256": "074aa4a1a20a40f8442e945127e89a572d0e12310670f4acaa7e21ac72884cfc",
-      "PNG_bytes": 1516883,
+      "native_temporary_PNG": "previews/front.png",
+      "PNG_sha256": "e395d78b87b39b44df26a9c5d68a868a54d8f3e6a318a78cfa1f11a2f5cde054",
+      "PNG_bytes": 1516867,
       "WebP_file": "front.webp",
-      "WebP_sha256": "a1f1871eee4661aee5366df438241687d4838813f9629ecb930ca48c0607156a",
-      "WebP_bytes": 190340,
+      "WebP_sha256": "19b29db75555ef11f95f6bf881d6e8375ab73f52e6a9a1963201212ea483e98d",
+      "WebP_bytes": 190364,
       "resolution": [
         1200,
         1200
       ],
       "pixel_mode": "RGBA",
-      "decoded_pixel_sha256": "9a9d9fa5e238d116a6ba40856d0f90368ab18ab1b8e1033feba9555497abb70d",
-      "identical_to_independent_render": true,
+      "decoded_pixel_sha256": "22cbb0c2d647b79a29929956679d56861a1d2de77be94a9d3bb7dce79db34537",
+      "thumb": "front-640.webp",
+      "thumb_sha256": "f753eb6ed6add54aee1d9770d9829e2520f59fa22aa1bf9a83dcabb17c008db4",
+      "thumb_bytes": 7808,
       "camera": [
         65,
         -240,
@@ -39,23 +44,26 @@
         0,
         6
       ],
-      "ortho_scale": 180
+      "ortho_scale": 180,
+      "independent_zip_rebuild_verified": true
     },
     {
       "name": "rear",
-      "PNG_path": "中原大學/中壢校區/buildings/cycu-huai-en-hall-2021/appearance/previews/rear.png",
-      "PNG_sha256": "a63ec13886f7f0dde9f78bab7f1d694db67c8a13abab859e372f05ad122eacb3",
-      "PNG_bytes": 1501875,
+      "native_temporary_PNG": "previews/rear.png",
+      "PNG_sha256": "f939f881585af8ded6070132599458ee837f6dd896b86ac33b750fd8db1c9174",
+      "PNG_bytes": 1501240,
       "WebP_file": "rear.webp",
-      "WebP_sha256": "b4b40e91861ceaa465cc07db022e9d8a054231fa9281b98e3d2c09bf885e72a2",
-      "WebP_bytes": 179738,
+      "WebP_sha256": "eb1d94ab6ad72ae146a5bedea1040a2a1361abf1d5dc2972db94c5605c3b32cb",
+      "WebP_bytes": 182158,
       "resolution": [
         1200,
         1200
       ],
       "pixel_mode": "RGBA",
-      "decoded_pixel_sha256": "2a24464bb682f4ee70f0d2df2aadfeaa616796d146d56930dba3f8f732ca7cac",
-      "identical_to_independent_render": true,
+      "decoded_pixel_sha256": "3ebc297363f419d3939ced2b6ac9c0494161ad28e4f3ac7632cb0e91e29ff346",
+      "thumb": "rear-640.webp",
+      "thumb_sha256": "959dc9581234a29d4b3d24200dad5bfa949c5cf4bd7d95eae910ad970960681d",
+      "thumb_bytes": 6886,
       "camera": [
         -65,
         240,
@@ -66,11 +74,12 @@
         0,
         6
       ],
-      "ortho_scale": 180
+      "ortho_scale": 180,
+      "independent_zip_rebuild_verified": true
     },
     {
       "name": "elevation",
-      "PNG_path": "中原大學/中壢校區/buildings/cycu-huai-en-hall-2021/appearance/previews/elevation.png",
+      "native_temporary_PNG": "previews/elevation.png",
       "PNG_sha256": "8d78f30259e11bd683333b3c0062eb75d384ce768a2fbdebe81c88dd8cd9bf96",
       "PNG_bytes": 1465972,
       "WebP_file": "elevation.webp",
@@ -82,7 +91,9 @@
       ],
       "pixel_mode": "RGBA",
       "decoded_pixel_sha256": "04d079b71b3da0118a34e38996cc58e3c6b142e53181a98538bdd67949dcb21f",
-      "identical_to_independent_render": true,
+      "thumb": "elevation-640.webp",
+      "thumb_sha256": "9b9b10be66c99d1eaff9332462aaf2b25d26744a4880b05bbd4fd3711301df75",
+      "thumb_bytes": 4866,
       "camera": [
         0,
         -290,
@@ -93,23 +104,26 @@
         0,
         6
       ],
-      "ortho_scale": 175
+      "ortho_scale": 175,
+      "independent_zip_rebuild_verified": true
     },
     {
       "name": "top",
-      "PNG_path": "中原大學/中壢校區/buildings/cycu-huai-en-hall-2021/appearance/previews/top.png",
-      "PNG_sha256": "57ef45e51236d24d6dd0182c803236efa7eff79369db47bbf8c3d33352535e28",
-      "PNG_bytes": 1465198,
+      "native_temporary_PNG": "previews/top.png",
+      "PNG_sha256": "7396e84ab5770775e998f36971cd3165a6d2df10f6dec61dd5c0153e851fb4e7",
+      "PNG_bytes": 1465115,
       "WebP_file": "top.webp",
-      "WebP_sha256": "101bc79f6b692b51f31d795f45dbff658c9df148ccdc9a621aa315fea96ce98d",
-      "WebP_bytes": 162116,
+      "WebP_sha256": "f3e3774a361a23d0ab9e6e18676fea9fc64ba90d1e2b4bd970969d5de3c7a51c",
+      "WebP_bytes": 162214,
       "resolution": [
         1200,
         1200
       ],
       "pixel_mode": "RGBA",
-      "decoded_pixel_sha256": "979a39f64e06d694f0d5f996c90acaba6fed38464a3839261da475bb8ac60d18",
-      "identical_to_independent_render": true,
+      "decoded_pixel_sha256": "77679a77c5abd16b398a2b2ea5b69a9d60fd44a5852a04c843ad587842c64ca3",
+      "thumb": "top-640.webp",
+      "thumb_sha256": "e4ee122c47ca05ea51ccec9b4093093881eb2d241b72b416a0dc99f036db9562",
+      "thumb_bytes": 2688,
       "camera": [
         0,
         0,
@@ -120,21 +134,8 @@
         0,
         0
       ],
-      "ortho_scale": 175
+      "ortho_scale": 175,
+      "independent_zip_rebuild_verified": true
     }
-  ],
-  "thumbnail": {
-    "path": "front-640.webp",
-    "px": [
-      640,
-      640
-    ],
-    "algorithm": "Lanczos and WebP quality 92 from exact front view",
-    "bytes": 7808
-  },
-  "root_cover_unchanged": {
-    "git_blob": "3779a4d609817ed3443bb9c40ff6874bc00c5042",
-    "because": "Bitwise same as the Chang Ching-Yu Memorial Library",
-    "path": "docs/display/catalog/e9e89595c7890960477a4eda-640.webp"
-  }
+  ]
 }

@@ -15,7 +15,7 @@
 
 歷史發布註記：加入張靜愚紀念圖書館時累計 2 套；不增加學校數，也不表示全校完成。
 
-[懷恩樓約2021歷史主屋面暗色限定研究外觀與來源界線](中壢校區/buildings/cycu-huai-en-hall-2021/appearance/README.md)
+[懷恩樓約 2021 主屋面與北側二樓窗凹面配色及來源界線](中壢校區/buildings/cycu-huai-en-hall-2021/appearance/README.md)
 
 ## 體育館歷史外觀近似
 

@@ -45,7 +45,6 @@
     }
   ],
   "original_geometry_visually_registered": true,
-  "scope": "8_original_main_roof_faces_circa2021_historical_only",
   "source_scale": 1.3,
   "source_z_offset_mm": 1.78,
   "roof_face_counts": [
@@ -54,7 +53,35 @@
     2
   ],
   "tree_obscured_roof_end_same_material_bounded_extension": true,
-  "all_walls_windows_lower_roofs_unknown_neutral": true,
   "third_party_bytes_included": false,
-  "current_2026_condition_claim": false
+  "current_2026_condition_claim": false,
+  "current_material_review": {
+    "scope": "NORTH upper recess bottoms only, 17 existing modeled openings / 34 original triangles; no surveys or new geometry",
+    "matched_evidence": [
+      {
+        "publisher": "中原大學",
+        "url": "https://www.cycu.edu.tw/?p=14896",
+        "image_link": "https://www.cycu.edu.tw/wp-content/uploads/DSC5073.jpg",
+        "date_basis": "2020 project completion report, no exact camera timestamp claim",
+        "supports": "north upper façade approximately lit beige-gray surround and dark rectilinear window apertures; landscaped weathering-steel foreground is a separate object"
+      },
+      {
+        "publisher": "道地工作團隊",
+        "url": "https://daodi.com.tw/zh-TW/works/61",
+        "image_link": "https://daodi.com.tw/uploads/work_photo/image/286/thumb_Pic.78.jpg",
+        "date_basis": "project documentation, no individual EXIF date claim",
+        "supports": "same rear wall with contrasting dark upper openings, lower façade blocked by separate landscaped wall"
+      },
+      {
+        "publisher": "中原大學",
+        "url": "https://www.cycu.edu.tw/?p=14482",
+        "supports": "2021 official award report and H4 rear photo confirm view direction and upper band, not exact tint"
+      }
+    ],
+    "interpretation": "map only +Y planar bottoms at y=5.63 in source frame, upper z4.82/4.92–7.0. Same-facade repetitions within the band, including tree-obscured positions, are inferred. RGB #404649 is an opaque illustrative shadow proxy, not actual glazing properties. Front, lower north, gable ends, reveals, roof, coping, trims, landscaping unchanged. No photography published or copied."
+  },
+  "prior_report": "https://github.com/hplin50643/taiwan-buildings-3d/blob/14eca09fad49848b231970c1aa0810a7cad134fb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E5%8E%9F%E5%A4%A7%E5%AD%B8/%E4%B8%AD%E5%A3%A2%E6%A0%A1%E5%8D%80/buildings/cycu-huai-en-hall-2021/appearance/qa/source-review.json",
+  "prior_scope": "8_original_main_roof_faces_circa2021_historical_only",
+  "prior_all_walls_windows_lower_roofs_unknown_neutral": true,
+  "updated_scope": "8_original_dark_roof_faces_preserved; 34_upper_north_window_recess_bottom_triangles; 7864 other neutral"
 }
