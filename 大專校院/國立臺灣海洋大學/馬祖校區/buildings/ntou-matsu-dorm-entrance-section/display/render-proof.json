@@ -1,0 +1,283 @@
+{
+  "base": "7d2e2b19894284f558e1a3370ed97070592a19eb",
+  "renderer": "Original saved Blender 4.3.2 scene and unmodified portable renderer independently reproduced all ten approved decoded RGBA; no new geometry, material, or photography. Current shared catalogue front is byte-exact with the 640px Lanczos q92 reference.",
+  "native": {
+    "scene_sha256": "2370b63f4d3cb54a07fbd8fd12d5b996919cf37649e82af104f0a08d373e9a8c",
+    "stl_sha256": "85bfde8fc1fd94aba8d838a41cb7faf6e47199c387ac8649f277cc41c90b86c5",
+    "mesh_sha256": "3f0db2f33988e050c1deca02d13578c5d22b8ed369c0c42f1dc3733ec9a1a0bd",
+    "faces": 2860,
+    "material_counts": [
+      10,
+      2850
+    ],
+    "blend_version": "4.3.2",
+    "hidden_caption_and_backing": true,
+    "exact_scene_npz": true,
+    "exact_stl_triangle_coordinates": true,
+    "unpacked_external_image_count": 0,
+    "camera": {
+      "preview": {
+        "location": [
+          220,
+          -330,
+          180
+        ],
+        "target": [
+          0,
+          0,
+          33
+        ],
+        "ortho": 205.1999969482422,
+        "sha256": "df39b44f5bce53b741bc975d8f9e66d80c7dfa21f975f3d2d31d85357f890395"
+      },
+      "rear": {
+        "location": [
+          220,
+          330,
+          230
+        ],
+        "target": [
+          0,
+          0,
+          33
+        ],
+        "ortho": 221.61599731445312,
+        "sha256": "8d126ea57a6635e06a239f36eeb8df7c2c4fda4bf2a610e99b178ac5f0a1d52c"
+      },
+      "front": {
+        "location": [
+          0,
+          -550,
+          75
+        ],
+        "target": [
+          0,
+          0,
+          33
+        ],
+        "ortho": 190.0,
+        "sha256": "5098adde0cfc495723451f79aa91d9b8fd289808299ebf435ad3e2979c186bfd"
+      },
+      "back": {
+        "location": [
+          0,
+          550,
+          75
+        ],
+        "target": [
+          0,
+          0,
+          33
+        ],
+        "ortho": 190.0,
+        "sha256": "0d45e69dc521aa425432f65625c48e51e3370a2117a59bceb7062c1cbad170cc"
+      },
+      "west": {
+        "location": [
+          -550,
+          0,
+          75
+        ],
+        "target": [
+          0,
+          0,
+          33
+        ],
+        "ortho": 190.0,
+        "sha256": "afec6e710a7f54ff7324b34fd16d7e124356b0023fbb144d7fb642f8f9700811"
+      },
+      "east": {
+        "location": [
+          550,
+          0,
+          75
+        ],
+        "target": [
+          0,
+          0,
+          33
+        ],
+        "ortho": 190.0,
+        "sha256": "127e8cf97887594922f8ecf9411bbe3bbf94e2d4d1cefcfcc72a1b9b6e26a693"
+      },
+      "top": {
+        "location": [
+          0,
+          0,
+          550
+        ],
+        "target": [
+          0,
+          0,
+          33
+        ],
+        "ortho": 190.0,
+        "sha256": "fe3025b94faa5e65d062262f124ce1d8922580239449ad0837e43b164769c08c"
+      },
+      "entry-detail": {
+        "location": [
+          0,
+          -145,
+          68
+        ],
+        "target": [
+          0,
+          -14,
+          59
+        ],
+        "ortho": 153.0,
+        "sha256": "52cf184696de69940377d89e759929f9785dea1eab291242d9e3e4ef9cab7eb2"
+      },
+      "facade-detail": {
+        "location": [
+          -44,
+          -105,
+          64
+        ],
+        "target": [
+          -45,
+          -14,
+          62
+        ],
+        "ortho": 67.0,
+        "sha256": "d90a16e4faf523f3cf9ec817e23b40987c3751315becfe3b5f2f18609ae8c732"
+      },
+      "roof-detail": {
+        "location": [
+          36,
+          -125,
+          65
+        ],
+        "target": [
+          33,
+          -14,
+          62
+        ],
+        "ortho": 93.0,
+        "sha256": "d49a309f1790e8d3e0ddadad6db28d6ccb4ab1c537ee0f89d45f2d4a6ce762c2"
+      }
+    }
+  },
+  "encoder": {
+    "pillow": "13.0.0",
+    "libwebp": "1.6.0",
+    "catalogue_quality": 92,
+    "new_thumbnail_quality": 92,
+    "method": 6
+  },
+  "locks": {
+    "SHA256SUMS": "c7ac4ecf69f8ef458c7b01edb8804cc955d709d7303a5a0f528b9e3c5bd4bfe0",
+    "FREEZE-MANIFEST.json": "8eebae5cc1fd94de35f5845884708f3537b15c01a3ecc78aafd43a51fcac62c1",
+    "UPPER-FIN-FRONT-FREEZE-MANIFEST.json": "f7764f9b2c009293f30bbc460cdcc9d39a3dbb7e1e333e690f060e0e38f725de",
+    "NO-TEXT-QA.json": "3beb97b779e3996d92ed4b8679a27f3cbebf2bc478d1834a91a9ddd110cccc7b",
+    "DELIVERY-QA.json": "b24bf0f2abfd996f877749b78ea05b23acbf5ab88a689fa2d23a65012ff4fbd6",
+    "UPPER-FIN-FRONT-DELIVERY-QA.json": "b24bf0f2abfd996f877749b78ea05b23acbf5ab88a689fa2d23a65012ff4fbd6",
+    "scene.blend": "2370b63f4d3cb54a07fbd8fd12d5b996919cf37649e82af104f0a08d373e9a8c",
+    "model.stl": "85bfde8fc1fd94aba8d838a41cb7faf6e47199c387ac8649f277cc41c90b86c5",
+    "appearance.3mf": "4877af747f2c1809a0c57d25aedbfbeb8d589b338b800398d3157fd35bc4a9f1",
+    "README.md": "62f6b58b61376e4edde9b5942e2c792e5c58a194373c46556fc388770693d6ec",
+    "README.zh-TW.md": "62f6b58b61376e4edde9b5942e2c792e5c58a194373c46556fc388770693d6ec"
+  },
+  "views": {
+    "preview.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7d2e2b19894284f558e1a3370ed97070592a19eb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E7%A5%96%E6%A0%A1%E5%8D%80/buildings/ntou-matsu-dorm-entrance-section/preview.png",
+      "thumb": "../../../../../../docs/display/ntou/ntou-matsu-dorm-entrance-section/preview-640.webp",
+      "source_sha256": "51c64c8b42252fc22c17c2186476bc72ab6e6911ff2966b34724470874a72a56",
+      "webp_sha256": "2696e515543b745c019cc92306d996686c9d3334e5388a224870fecacd986dbf",
+      "rgba_sha256": "3c96e2914bb7cb7de1f2c64a109ac07dfca59e4894cbf37412b1598b8168286d",
+      "existing_bytes": 920916,
+      "webp_bytes": 12618,
+      "webp_mean_RGB_error": 0.5620735677083334
+    },
+    "rear.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7d2e2b19894284f558e1a3370ed97070592a19eb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E7%A5%96%E6%A0%A1%E5%8D%80/buildings/ntou-matsu-dorm-entrance-section/rear.png",
+      "thumb": "rear-640.webp",
+      "source_sha256": "d8973319e6650c6db5e09c2d289c4aea03d2e60b70ddb09b0cedb28c60784f90",
+      "webp_sha256": "bae2f9e65d2f44ebaab83ea06c8b35e085fe10a7bfcd7be78c84f5c100127c7b",
+      "rgba_sha256": "e4008b397717a13c3a9619efc0164057cf3250b49cc7876cc6e77dc28930bc2f",
+      "existing_bytes": 847977,
+      "webp_bytes": 5244,
+      "webp_mean_RGB_error": 0.40559136284722225
+    },
+    "front.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7d2e2b19894284f558e1a3370ed97070592a19eb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E7%A5%96%E6%A0%A1%E5%8D%80/buildings/ntou-matsu-dorm-entrance-section/front.png",
+      "thumb": "front-640.webp",
+      "source_sha256": "e3a5c80e4209a6b0d8a1245cb1f6a9961e695d0f6c33bced912d12733dfe9379",
+      "webp_sha256": "ae068dadba91fbd7bbd9c2dd32ce2baf77550fe93a21b82174c12a727bb98c24",
+      "rgba_sha256": "c575df0972d4a6ccd18ae82bac40af5b2cf51087ce7226270095a23633b144a3",
+      "existing_bytes": 929606,
+      "webp_bytes": 9716,
+      "webp_mean_RGB_error": 0.569140625
+    },
+    "back.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7d2e2b19894284f558e1a3370ed97070592a19eb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E7%A5%96%E6%A0%A1%E5%8D%80/buildings/ntou-matsu-dorm-entrance-section/back.png",
+      "thumb": "back-640.webp",
+      "source_sha256": "f4d1e6a9c0a14bfc16d9d0cc0720969c368cc7561f10f8c5c3b57c0c77790b91",
+      "webp_sha256": "1e3b878aa41873e88c8e2f4f39d23a7c26c651a571dcfadfaf14c07ded98d879",
+      "rgba_sha256": "a3a21e3feabcd21c2b7393e9ed66621d3f88a030c8c94ddd8d3b265ca7de85b7",
+      "existing_bytes": 902885,
+      "webp_bytes": 3240,
+      "webp_mean_RGB_error": 0.4644270833333333
+    },
+    "west.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7d2e2b19894284f558e1a3370ed97070592a19eb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E7%A5%96%E6%A0%A1%E5%8D%80/buildings/ntou-matsu-dorm-entrance-section/west.png",
+      "thumb": "west-640.webp",
+      "source_sha256": "dfd58c024debe4cccf1134f8f87bf2347784caa9b127ff65bd7949a6c45b8f9e",
+      "webp_sha256": "fdbf757cf5566d25fa43d851a049ce5456032fdfec5a7d03dcc5d9f066fe9b99",
+      "rgba_sha256": "95fcc0d80c49f918d52325928ce0c6b5b19677fe4aa2bf9b0b1f498f6e350b8f",
+      "existing_bytes": 656377,
+      "webp_bytes": 2444,
+      "webp_mean_RGB_error": 0.21212565104166667
+    },
+    "east.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7d2e2b19894284f558e1a3370ed97070592a19eb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E7%A5%96%E6%A0%A1%E5%8D%80/buildings/ntou-matsu-dorm-entrance-section/east.png",
+      "thumb": "east-640.webp",
+      "source_sha256": "9857ce0e07c0e66b5b0017fd2c280cd841c88e80b27a58d480fcdf425efe095f",
+      "webp_sha256": "78abe46fc75c2108f4016d3db2ac9f07d1e6ee6474a2b551279af21adb2be719",
+      "rgba_sha256": "f4bf6b22bdff72c67b5e3fdfa797856f1e221a2a75a0aaf8a46366025407a85b",
+      "existing_bytes": 650437,
+      "webp_bytes": 2258,
+      "webp_mean_RGB_error": 0.20464952256944444
+    },
+    "top.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7d2e2b19894284f558e1a3370ed97070592a19eb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E7%A5%96%E6%A0%A1%E5%8D%80/buildings/ntou-matsu-dorm-entrance-section/top.png",
+      "thumb": "top-640.webp",
+      "source_sha256": "d9b7ea698cda7695bdd31d737205780ede1cf39b38d23f60e4eea926fd7f1041",
+      "webp_sha256": "e8b0cd0e9775aabf8cae91605228c539564a3c3fa369b08f78ea76475f178a17",
+      "rgba_sha256": "0e9621afb788c1ac377cbfb95d2d2cdf68bed930e5ae2c51859050f551d83428",
+      "existing_bytes": 815713,
+      "webp_bytes": 3644,
+      "webp_mean_RGB_error": 0.3887575954861111
+    },
+    "entry-detail.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7d2e2b19894284f558e1a3370ed97070592a19eb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E7%A5%96%E6%A0%A1%E5%8D%80/buildings/ntou-matsu-dorm-entrance-section/entry-detail.png",
+      "thumb": "entry-detail-640.webp",
+      "source_sha256": "7e2485b8cceacbffb3cec1c4c195d1aa729e7e09043813a49311922308b9b615",
+      "webp_sha256": "25336e5a29113947bc2770d2c31ab315e74a152a0f308314bd2f56ea709930f5",
+      "rgba_sha256": "667303e8eeacfa590083cf15aefb14f9a89bd2bf317dff1c051bb4522a6e568c",
+      "existing_bytes": 1100382,
+      "webp_bytes": 12624,
+      "webp_mean_RGB_error": 0.75642578125
+    },
+    "facade-detail.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7d2e2b19894284f558e1a3370ed97070592a19eb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E7%A5%96%E6%A0%A1%E5%8D%80/buildings/ntou-matsu-dorm-entrance-section/facade-detail.png",
+      "thumb": "facade-detail-640.webp",
+      "source_sha256": "72cbace776d0dc2c2f8f3e66efd5cdb11f88ddd9205a3b05958a4e4c9f3b8f1b",
+      "webp_sha256": "c742e55cdb91484b260e0a7f84663a3ee18af78a234f7cfd189a2d5d456ae14d",
+      "rgba_sha256": "ba8b0dff3ccfe7be272b03b4cb9c56aca83c8c0a0af068ea227f2bb506e9835e",
+      "existing_bytes": 1030137,
+      "webp_bytes": 8328,
+      "webp_mean_RGB_error": 0.6272764756944444
+    },
+    "roof-detail.png": {
+      "approved_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7d2e2b19894284f558e1a3370ed97070592a19eb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E7%A5%96%E6%A0%A1%E5%8D%80/buildings/ntou-matsu-dorm-entrance-section/roof-detail.png",
+      "thumb": "roof-detail-640.webp",
+      "source_sha256": "3197f0b7c4cd73ec61a636507bf81a04943e601cacc83ee7c46435526324caf9",
+      "webp_sha256": "4462be8550fdcfcab743403f8d9f0f1abb13c1b3212d3669608523b22f9ec1bc",
+      "rgba_sha256": "adb1e3d86b5a36fade06d12ff81f00f0a050e55ea12f4443c7185d059014a93c",
+      "existing_bytes": 1049149,
+      "webp_bytes": 10478,
+      "webp_mean_RGB_error": 0.6797092013888889
+    }
+  }
+}
