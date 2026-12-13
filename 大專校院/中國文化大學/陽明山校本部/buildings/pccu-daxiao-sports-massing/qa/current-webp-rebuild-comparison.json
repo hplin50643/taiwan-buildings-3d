@@ -1,0 +1,78 @@
+{
+  "input_contract": "Only source/*.py, parameters.json and palette.json copied to a clean input folder; output directory was absent; no STL/NPZ/Blend/3MF or images supplied.",
+  "authoritative_arrays_exact": {
+    "vertices": true,
+    "faces": true,
+    "materials": true,
+    "rule_indices": true
+  },
+  "stl_bytes_exact": true,
+  "views": [
+    {
+      "view": "campus",
+      "pixel_exact": true,
+      "rgba_sha256": "9105069291f8dc1b957f6cd56b09ef6d1647424d58032446c15d6ee6c4718cfd",
+      "fresh_png_sha256": "755a2e2fbe81e697270f9d20d2a82d1f3df9284d8826a15e35517946f6cbb88b",
+      "png_byte_exact": null
+    },
+    {
+      "view": "entrance",
+      "pixel_exact": true,
+      "rgba_sha256": "9717ddda51beacb437d0525d1ea1b68b435c363b31fe973ba8e7edd28ddab34c",
+      "fresh_png_sha256": "452022c6c205178c7f83b61bffa197a72d8e39521097e7634a17fa9bcff7cbd1",
+      "png_byte_exact": null
+    },
+    {
+      "view": "front",
+      "pixel_exact": true,
+      "rgba_sha256": "d61d95bc5ae72ae5099f15045955e22855285cb73cc69c30b16a5656c95a2a95",
+      "fresh_png_sha256": "1e9ff4cd41f5f34ac145ea915b17022f390c0e487cc37d3afd46fbb8561e65fd",
+      "png_byte_exact": null
+    },
+    {
+      "view": "junction",
+      "pixel_exact": true,
+      "rgba_sha256": "5c8537fe08e50ddf598e972a7abc04e9860486a3cbb9423eaf9c2bf1563e935d",
+      "fresh_png_sha256": "2f1e2c094994b2f247e47e3c6bf9c600ba67bc18429e69fed66f3774f4b2fe10",
+      "png_byte_exact": null
+    },
+    {
+      "view": "rear",
+      "pixel_exact": true,
+      "rgba_sha256": "582b0b091189d414a7856058c10735e9186e2382d90f15fbd201fc3eaea0cd41",
+      "fresh_png_sha256": "f21b9ec0672c7fd01a0301d5c8eb80526da5a0ca61994ef7e93b5bc8cfc6dd98",
+      "png_byte_exact": null
+    },
+    {
+      "view": "sports",
+      "pixel_exact": true,
+      "rgba_sha256": "f94d1979ba29f9fda2123927e9fa33019261cec5f026b3e20354cd9341c25b64",
+      "fresh_png_sha256": "6695ea09c58e755428d5e4ca92f31baf56ab2d9190c409062f87f2b9c172adc8",
+      "png_byte_exact": null
+    },
+    {
+      "view": "terrace",
+      "pixel_exact": true,
+      "rgba_sha256": "b10f94cc9e1f6ab0f61170c633443d0209b6e7d1e88c45c96a2b96a6598b5efb",
+      "fresh_png_sha256": "2f7360d04729ac2d31c348967d5bb2aba9d314af439e65b2d53ba871c790e9fd",
+      "png_byte_exact": null
+    },
+    {
+      "view": "top",
+      "pixel_exact": true,
+      "rgba_sha256": "28c463794404a90d361634a9ce4d73a20071cda53ee537f17836e430593b1cad",
+      "fresh_png_sha256": "5e74e802326ead7df7023223ba87519881a8328a7615930f5bea1ef3afd8fe7c",
+      "png_byte_exact": null
+    },
+    {
+      "view": "underside",
+      "pixel_exact": true,
+      "rgba_sha256": "02fc8800f13b1d43b867f24efb73af3fb9729977234388d5a42f81b038fad748",
+      "fresh_png_sha256": "2b66ee5b6755862bdf1f09d713fbb4a837ea4de316d4fd73c05c2f8517fdf290",
+      "png_byte_exact": null
+    }
+  ],
+  "actual_model_reexport_render_and_edit_reopen_rerun": true,
+  "blend_binary_hash_not_used": "Saved-file bookkeeping differs; reopened vertex/face/material equality and full buffer audit used instead.",
+  "three_mf_binary_hash_not_used": "ZIP metadata may vary; strict geometry/material readback and roundtrip drift used instead."
+}
