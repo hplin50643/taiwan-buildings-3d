@@ -9,14 +9,18 @@
 
 國立東華大學壽豐校區圖書館。依官方A1–6F平面及多角度實拍自建的參數化外觀近似，完整排除B棟資訊中心長條量體。沒有擷取現成3D mesh；全校及全國仍未完成。
 
-重要年代限制：南正面以2020-01-07完成照為主，屋頂及北面參考2000年施工期影像，另以2001完成南照交叉比對；屋頂平面再核2026年公告附圖中的未註攝影日上空底圖。這不是同一年的全面竣工模型，更不是2026震後現況測繪。
+## 建物沿革
+
+由王博仲建築師設計，1998 年 5 月 12 日動土，2001 年 9 月 18 日正式啟用。啟用初期圖書館使用一至三樓，2006 年增用四樓，2011 年美崙校區館藏併入後，六層樓皆作為圖書館使用。見[東華大學校史：圖資大樓](https://rb001.ndhu.edu.tw/p/405-1001-182169,c19339.php)與[東華大學圖書館簡史](https://lib.ndhu.edu.tw/p/412-1175-20794.php?Lang=zh-tw)。
+
+## 模型的照片年代
+
+南正面以 2020 年 1 月 7 日的完成後照片為主，並與 2001 年的南面照片交叉比對；屋頂及北面主要依 2000 年施工期影像。屋頂平面另比對 2026 年公告附圖的空照底圖，該底圖沒有標示拍攝日期。以上是建模參考年代，不是同一年的竣工紀錄，也不代表 2026 年震後現況。
 
 ## 模型與附件
 
-
 - [STL模型](model.stl)，[可編輯Blender場景](scene.blend)
 - [參數化重建腳本](build_model.py)，[相依版本](requirements.txt)
-- [實際STL正立面](previews/front-elevation.webp)
 - [來源及各自支持範圍](sources.json)，[生成前逐立面觀察](facade-observations.md)
 - [模型資訊](model-info.json)
 
@@ -57,7 +61,7 @@ python check_thin_features.py
 - [0.2mm逐層輪廓](contour-validity-check.json)：z起點0.071mm，節點degree2、逐環及合成Polygon valid，遇invalid直接assert非零退出
 - [薄特徵篩檢](thin-feature-check.json)：1mm取樣、0.8mm參考寬度opening，最大面積損失門檻1%；屬輔助篩檢，非全面最小壁厚
 - [canonical v3原檔](thin_canonical_v3.py)保持已核SHA256 059f7378c74a1400dcf010365ebf35df3027fd853f1c960462a233dc68ce8915；[wrapper](check_thin_features.py)綁定原STL SHA、阻止舊報告沿用並執行1%門檻，未改原演算法
-- [包裝驗證](package-validation.json)，[逐檔SHA256](SHA256SUMS)
+- [原包裝驗證歷史報告](package-validation.json)，[現行逐檔 SHA256](SHA256SUMS)
 
 不使用buffer(0)、make_valid或其他repair來掩蓋原始輪廓錯誤。
 
