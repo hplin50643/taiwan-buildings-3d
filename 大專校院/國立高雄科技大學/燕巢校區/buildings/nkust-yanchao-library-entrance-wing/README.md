@@ -4,20 +4,14 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>![實際STL正面](previews/front.png) | 背面<br>![實際STL背面](previews/rear.png) |  |
+| [![實際STL正面](display/front-640.webp)](previews/front-full.webp) | [![實際STL背面](display/rear-640.webp)](previews/rear-full.webp) | [![正立面](display/elevation-640.webp)](previews/elevation-full.webp) |
+| 正面 | 背面 | 正立面 |
+| [![頂視圖](display/top-640.webp)](previews/top-full.webp) |  |  |
+| 頂視圖 |  |  |
 
 校區：燕巢校區。建築實體：燕巢圖書資訊大樓。
 
 **這是局部外觀模型，非全館／全棟測繪，全校亦尚未完成。** 只含長入口翼及其右端玻璃接點塔。照片右側轉折圖書館翼、完整後方服務區、室內與基地坡面不在本件範圍；不可稱為全館。
-
-## 實際 STL 外觀
-
-
-[正立面](previews/elevation.png)｜[頂視圖](previews/top.png)
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 正立面<br>![正立面](previews/elevation.png) | 頂視圖<br>![頂視圖](previews/top.png) |  |
 
 ## 下載與比例
 
@@ -49,7 +43,7 @@
 
 ## 重建與驗證
 
-Python 3.12環境安裝 requirements.txt 後執行 python build_model.py。使用 Blender 4.3.2 執行 blender -b -t 2 -P render_preview.py，從實際STL生成正背／正立面／頂視，並保存 scene.blend。執行 python run_checks.py 跑全部檢查；任一失敗會非零退出。
+Python 3.12環境安裝 requirements.txt 後執行 python build_model.py。從實際 STL 重繪四視角：以 Blender 4.3.2 及 Pillow 13.0.0／libwebp 1.6.0 執行 python verify_lossless_previews.py --reproduce。暫存目錄內沿用原 Workbench 渲染器，逐張核對 RGBA 和無損 WebP；不覆寫發佈的 scene.blend。執行 python run_checks.py 跑全部檢查；任一失敗會非零退出。
 
 - [原始STL、重建SHA及Blend一致驗證](validation.json)／[程式](validate_model.py)
 - [0.2mm逐層閉輪廓與個別及合成Polygon valid](contour-validity-check.json)／[程式](check_contour_validity.py)
@@ -57,6 +51,7 @@ Python 3.12環境安裝 requirements.txt 後執行 python build_model.py。使�
 - [canonical結果嚴格彙總](strict-thin-check.json)／[程式](check_thin_strict.py)
 - [額外0.2mm全層薄特徵篩檢](thin-all-layers-check.json)／[程式](check_thin_all_layers.py)
 - [完整QA摘要](QA-summary.json)
+- [現行四圖原尺寸無損 WebP 校驗](display/lossless-proof.json)；點上表可下載原尺寸。原 PNG SHA-256 可由[固定版本原模型校驗](https://github.com/hplin50643/taiwan-buildings-3d/blob/5a2dd7ad1175bedd329981978731d6aa4aa8c8a5/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E7%87%95%E5%B7%A2%E6%A0%A1%E5%8D%80/buildings/nkust-yanchao-library-entrance-wing/SHA256SUMS.txt)追溯。舊校級校驗見[固定紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/5a2dd7ad1175bedd329981978731d6aa4aa8c8a5/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/SHA256SUMS.txt)；本次校級檔只更新入口翼與兩份相關總覽的對應列。
 
 原網格水密、每邊2面、頂點link單環、原normal與winding相符、正體積、單一連通表面且無分離內腔殼；生成程式獨立重建SHA一致，Blender保存網格和STL一致。輪廓固定以z=0.071mm開始，避開層面共面退化；任何invalid polygon直接失敗，未以buffer(0)、make_valid等修補放行。
 
