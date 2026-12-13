@@ -1,0 +1,299 @@
+{
+  "basis": "d56f7718ae26d5a86ca849debc1831ab66b71282",
+  "renderer": "Blender 4.3.2 authored render_color.py",
+  "original_scene_front_rgba_exact": true,
+  "historical_frozen_contract": {
+    "commit": "18b1d2f072f02770d3008be2b45f95abf78253be",
+    "manifest_entries": {
+      "FREEZE-MANIFEST.json": 46
+    },
+    "pinned": {
+      "DELIVERY-QA.json": {
+        "path": "景文科技大學/校本部/buildings/just-electronics-e/DELIVERY-QA.json",
+        "sha256": "84b4bb6c995b5b5675f6c2bfd05311dddb699b615e44ef63091e5de7a49d44ed",
+        "size": 2473,
+        "git_blob": "9678d0cc7b12a2e80ff1f80f97ddd2025c5cb0d2"
+      },
+      "SHA256SUMS": {
+        "path": "景文科技大學/校本部/buildings/just-electronics-e/SHA256SUMS",
+        "sha256": "1020907527a211cc5e0579319f862a8f9d40d8c81e5c3a43afda05dc77ce010e",
+        "size": 3753,
+        "git_blob": "bb7631f39a098d420befc6ef1477615d7b0ec6db"
+      },
+      "back.png": {
+        "path": "景文科技大學/校本部/buildings/just-electronics-e/back.png",
+        "sha256": "1ce1aaf3c8d92a8896ca986e6aa492655de03c8555c7568cc97963841ad23097",
+        "size": 868294,
+        "git_blob": "605c5ad5b93e567374cf3d000247abe83a81a1eb"
+      },
+      "east.png": {
+        "path": "景文科技大學/校本部/buildings/just-electronics-e/east.png",
+        "sha256": "e5d6f8e53b94d1e7cf04349307038295757393f76631d8bed95e5e3fa44018a3",
+        "size": 771300,
+        "git_blob": "0815350ee7717a100386891b4c28f354d8f3c696"
+      },
+      "entry-detail.png": {
+        "path": "景文科技大學/校本部/buildings/just-electronics-e/entry-detail.png",
+        "sha256": "b563d1b3a911e2d05e257bbb2fe80dd68a8c59baf8652680ad85dfbc2b758a01",
+        "size": 1610271,
+        "git_blob": "cfa93d405ad0e098dc24983fef8f028403dd9935"
+      },
+      "facade-detail.png": {
+        "path": "景文科技大學/校本部/buildings/just-electronics-e/facade-detail.png",
+        "sha256": "8e28dde953bd493935ca3be1e5f9d0a14c6d1d11e90788d70bdd4297fa3f4216",
+        "size": 1652258,
+        "git_blob": "ca1dc99106e9d30977215244938c08778db17d8f"
+      },
+      "front.png": {
+        "path": "景文科技大學/校本部/buildings/just-electronics-e/front.png",
+        "sha256": "236e765e630e800581ea9d21f1f21c339f186189c67aaeb7237570bfbe7bdab3",
+        "size": 893623,
+        "git_blob": "10198a46d9d1f4e66411c4e390b66e8cad7ad08c"
+      },
+      "preview.png": {
+        "path": "景文科技大學/校本部/buildings/just-electronics-e/preview.png",
+        "sha256": "1c5a4eb53f2edf7ea75ecbd7a9b53045dbc09a89d1a5000ac45b43e1ef8b870d",
+        "size": 803626,
+        "git_blob": "8bda644422785adebdf071a482aeea939d8df751"
+      },
+      "rear.png": {
+        "path": "景文科技大學/校本部/buildings/just-electronics-e/rear.png",
+        "sha256": "43a5f19e5e0851db390fae80bcc60c65594ac36b121b7a4eaf198dc6e5980c61",
+        "size": 787861,
+        "git_blob": "3c8800804ec4239f07b209500c8fbcc0a40051b6"
+      },
+      "render_color.py": {
+        "path": "景文科技大學/校本部/buildings/just-electronics-e/render_color.py",
+        "sha256": "58960d6eb28a3d2779ef7215b33258996629311b5fe65adea00690c7235b6c6d",
+        "size": 6632,
+        "git_blob": "4bf8df2f6d7198d15235f233579f8cd26963d807"
+      },
+      "roof-detail.png": {
+        "path": "景文科技大學/校本部/buildings/just-electronics-e/roof-detail.png",
+        "sha256": "cc63b8397ed4abfb699daf2eecd861f0c3a9f0d90e15d15de27a9304b82a13d7",
+        "size": 1646294,
+        "git_blob": "bba0509b9f70440ccbe9367cec2ac839e9d8d020"
+      },
+      "scene.blend": {
+        "path": "景文科技大學/校本部/buildings/just-electronics-e/scene.blend",
+        "sha256": "9ed47ef2c7d9b71af28aae8180f22729f936b5f57d05133ad98046ac0ec9a2ff",
+        "size": 148215,
+        "git_blob": "24da605351f82b35c918c81bb0535ecad6706cf9"
+      },
+      "top.png": {
+        "path": "景文科技大學/校本部/buildings/just-electronics-e/top.png",
+        "sha256": "147bfb83bad9bdec805720357fc6352e58289f21ced8a58d0edbc8de8b7a0173",
+        "size": 1137563,
+        "git_blob": "36897a071cc9b4c5090cc2b07551dd08769a0d28"
+      },
+      "west.png": {
+        "path": "景文科技大學/校本部/buildings/just-electronics-e/west.png",
+        "sha256": "a166028a6c0368159a8a93e371ce1d8ae69f843750849b3bac9de2db7e43efcd",
+        "size": 802703,
+        "git_blob": "d0b19245dd23d6a27e712b0e231c43267741f4bd"
+      }
+    }
+  },
+  "encoding": {
+    "quality": 92,
+    "method": 6,
+    "exact": true,
+    "pillow": "13.0.0",
+    "libwebp": "1.6.0"
+  },
+  "contract": {
+    "README.md": "0cefaa87209c7b37f6ece0566cddf1beff525b4c14e1f6a60b8412343136dcf7",
+    "README.zh-TW.md": "0cefaa87209c7b37f6ece0566cddf1beff525b4c14e1f6a60b8412343136dcf7",
+    "FREEZE-MANIFEST.json": "99ed7b156fc0995e8fcebf42ae2bb66a8ddb29bd50cf06e39c548118bedbc60a",
+    "hash-manifest.json": "998eb7b9007b54ac5e6a7e5a18d609e68ffcfcb7982db823db272c8c8aaa80c2",
+    "SHA256SUMS": "a580cfef2bb39f3d48852b4bd470b11b639890625cfd5afa5673c0ea892846d7",
+    "NO-TEXT-QA.json": "d5c3557abe7bd5dc8d65d992ba98c6288de5b98ac90b4fcd21ee3eefa936e11d",
+    "SCENE-QA.json": "9480d1d5a9a86a517e2c021d5429ccf5764f5b62e6fc24ef6d97302460839a17",
+    "render_color.py": "054e1031d11fd3518f7619cfc58e3d1251af039b4d6c2b43c78dde7d49a0a4c9",
+    "scene.blend": "87d92788e6670b0e0e14ac938c48a9827a2ac7b389586196a429a27c7aaf3742",
+    "color-mesh.npz": "a48270298bc601ee9f87f5309464a7f0116a588eb40f26ddc9131f2a39e9d326",
+    "appearance.3mf": "1620e4d331944c3162db9d06229f7bf1a00eb528db56929a797cc061da519705"
+  },
+  "views": {
+    "preview": {
+      "source": "preview.png",
+      "source_bytes": 789573,
+      "source_sha256": "d1fc1acd537268ca22a947d7e6819ab948dba978fb6433e69e5b00c72e13e542",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "5d214317e4da25128ab110d6282de17cf9cf48f95a15636a538727149c124880",
+      "fresh_png_byte_exact": false,
+      "preview": "docs/display/catalog/827b7e09e1517a315c2a193e-640.webp",
+      "preview_bytes": 8588,
+      "preview_sha256": "f9fe4b1f4f2c0fcf5d2ca6167669c2114c428f8629957297584dc8f5e1f02b7d",
+      "preview_dimensions": [
+        640,
+        480
+      ]
+    },
+    "rear": {
+      "source": "rear.png",
+      "source_bytes": 776787,
+      "source_sha256": "9dbcb2dc5ae184d333ef8eb853e50387d44465ef00edbff0c1d7d7eedb9f9520",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "0cea671c4c858e162ffee23aa3ad2773849cbc67c97171ef10825663b6fc3f39",
+      "fresh_png_byte_exact": false,
+      "preview": "大專校院/景文科技大學/校本部/buildings/just-electronics-e/display/rear-640.webp",
+      "preview_bytes": 5216,
+      "preview_sha256": "fe07a24fffda237819a761255709e35ae8fd089b60ca5e8a808c4dcde3bc66bb",
+      "preview_dimensions": [
+        640,
+        480
+      ]
+    },
+    "front": {
+      "source": "front.png",
+      "source_bytes": 879077,
+      "source_sha256": "b4abd11878354efcd808c3e66dc4b7b92ce74075e63a5f5f375f0b05514837e5",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "28e906f8a2ce6de29e0ee6090a1975ec1c375ed125c07a0e3a5e632e6ab8f885",
+      "fresh_png_byte_exact": false,
+      "preview": "大專校院/景文科技大學/校本部/buildings/just-electronics-e/display/front-640.webp",
+      "preview_bytes": 6582,
+      "preview_sha256": "4328c057239bdb60e6cb0bd6f708914d77041662578d080f8bb0cfbb2f07fdd9",
+      "preview_dimensions": [
+        640,
+        480
+      ]
+    },
+    "back": {
+      "source": "back.png",
+      "source_bytes": 858701,
+      "source_sha256": "3542b7df458db52526cddd97cf3905a751bfd4055e966160e8db043339d28203",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "5af992bc4af1f5cec994ac62d65bc67771c40c0791e0f991dccb8fa5f63b952a",
+      "fresh_png_byte_exact": false,
+      "preview": "大專校院/景文科技大學/校本部/buildings/just-electronics-e/display/back-640.webp",
+      "preview_bytes": 3818,
+      "preview_sha256": "b6a7d9d8aa4bd57bd222470847e1b99e473547891258868895d367d630d31baa",
+      "preview_dimensions": [
+        640,
+        480
+      ]
+    },
+    "west": {
+      "source": "west.png",
+      "source_bytes": 789514,
+      "source_sha256": "9aa960f45b7e052aa73d2e737d26656635ebfa209987873309397db4bb07d71b",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "925fa15e124d0c4f80cdc701ad3cc9dd45232b34d9f6068c3694f9fb731604a5",
+      "fresh_png_byte_exact": false,
+      "preview": "大專校院/景文科技大學/校本部/buildings/just-electronics-e/display/west-640.webp",
+      "preview_bytes": 5508,
+      "preview_sha256": "d577c772f5af1c05bbc067b31cc6ca425a4038d4ec27c4bc9cb3435a61faec4d",
+      "preview_dimensions": [
+        640,
+        480
+      ]
+    },
+    "east": {
+      "source": "east.png",
+      "source_bytes": 753784,
+      "source_sha256": "33d9ee5e049d86d53254b36a35ed02c7ed0c110b4661f01205ccbfc7e8b2d9c3",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "c862c6dc41097c0f716f3f11412139efb47c0c2de5ecbbaad87557ab952b11ec",
+      "fresh_png_byte_exact": false,
+      "preview": "大專校院/景文科技大學/校本部/buildings/just-electronics-e/display/east-640.webp",
+      "preview_bytes": 2404,
+      "preview_sha256": "ad097eb3850054efa2ba186a8227a29e4afd8be03dc6829b88dce0980b87c380",
+      "preview_dimensions": [
+        640,
+        480
+      ]
+    },
+    "top": {
+      "source": "top.png",
+      "source_bytes": 1111799,
+      "source_sha256": "8281e1f693ee7f78289e1caa8d19124b40a940eef61f820643b12d2e67b152cd",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "71ae45879e3b817f4b17e88d7947e19aed0762b446da3d3852f9e8334e881a49",
+      "fresh_png_byte_exact": false,
+      "preview": "大專校院/景文科技大學/校本部/buildings/just-electronics-e/display/top-640.webp",
+      "preview_bytes": 8734,
+      "preview_sha256": "3e93a6c8a217013f9acdf935e90cbb98476ac65909e32957f995822a99e0e6ed",
+      "preview_dimensions": [
+        640,
+        480
+      ]
+    },
+    "entry-detail": {
+      "source": "entry-detail.png",
+      "source_bytes": 1611573,
+      "source_sha256": "52b59562e561ec0869cd52dde211ec276aab16328a5c4efa1db9b2cb9017ba31",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "ddbd84e944dff5501ed64a161e157b570dbef16c9f63a0ba7786e8748b88c487",
+      "fresh_png_byte_exact": false,
+      "preview": "大專校院/景文科技大學/校本部/buildings/just-electronics-e/display/entry-detail-640.webp",
+      "preview_bytes": 19944,
+      "preview_sha256": "ed2d0b7d002e7f3fcb5b5b16636d42286e85307c0a9127250c319a9d0407cbfb",
+      "preview_dimensions": [
+        640,
+        480
+      ]
+    },
+    "facade-detail": {
+      "source": "facade-detail.png",
+      "source_bytes": 1654537,
+      "source_sha256": "4c08e336c157231969c2595cfea60b82ffa1cb6e37990b6e0f9486fffb39e8ba",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "a6b509915dcade05474e62764c44a4cd27f6d0837ceb614228bb27b8bc937d1a",
+      "fresh_png_byte_exact": false,
+      "preview": "大專校院/景文科技大學/校本部/buildings/just-electronics-e/display/facade-detail-640.webp",
+      "preview_bytes": 16002,
+      "preview_sha256": "3bbb64c472c2d1a6326ed5d2311c77b13fa854d4b23f2eec1e77d017c5b6967a",
+      "preview_dimensions": [
+        640,
+        480
+      ]
+    },
+    "roof-detail": {
+      "source": "roof-detail.png",
+      "source_bytes": 1652849,
+      "source_sha256": "a8b6d6827c6e816be285e66bb5a19daaf7aa294c72c89bc8096c4862d18b2f30",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "e6f46c2ac9997c813f48ad54f1a45b48f3614e0d73c94ae8116a68d20ab8292d",
+      "fresh_png_byte_exact": false,
+      "preview": "大專校院/景文科技大學/校本部/buildings/just-electronics-e/display/roof-detail-640.webp",
+      "preview_bytes": 17020,
+      "preview_sha256": "68b8bcb42ad8c625856c4378f80e962a151863a591c561be7a5a33028add6091",
+      "preview_dimensions": [
+        640,
+        480
+      ]
+    }
+  }
+}
