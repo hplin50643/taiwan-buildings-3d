@@ -1,13 +1,13 @@
-# 雲旭樓主樓段：2023 修復後正面七材質外觀版
+# 雲旭樓主樓段：既有正面與三樓中央窗下背牆
 
 沿用原 **11,892 三角面／5,842 頂點**，不改原 STL 位元、座標、面序或幾何；這是既有模型外觀改版，不增加模型包數。
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面](display/front-640.webp)](previews/front.webp)<br>正面 | [![背面保持中性](display/rear-640.webp)](previews/rear.webp)<br>背面保持中性 | [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |
+| [![正面](display/front-640.webp)](previews/front.webp)<br>正面 | [![背面](display/rear-640.webp)](previews/rear.webp)<br>僅三樓中央窗下牆面補色 | [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |
 | [![頂視](display/top-640.webp)](previews/top.webp)<br>頂視 |  |  |
 
-現行 WebP 大圖與本版模型重新渲染的 RGBA 像素及尺寸一致；可點縮圖放大。[校驗資料](display/preview-proof.json)包含原 PNG 與固定歷史檔案。 [原版渲染紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/a04601281a886fc44aa8871dbc7504f38991e705/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%9B%B2%E6%9E%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%96%97%E5%85%AD%E6%A0%A1%E5%8D%80/buildings/yuntech-yunsyu-main-block/appearance/qa/render-manifest.json)記錄來源 PNG 的尺寸與檔案雜湊。若需重建畫面，先複製整套至暫存，在暫存的模型根目錄執行原渲染命令，再從現行發布的 appearance 目錄執行 `python verify_display.py --replay <暫存的appearance目錄>`（需 Pillow）。中間 PNG 不必加入儲存庫。
+現行 WebP 大圖與本版模型重新渲染的 RGBA 像素及尺寸一致；可點縮圖放大。[校驗資料](display/preview-proof.json)記錄本版 WebP 與模型；下方歷史連結仍指向原正面版。 [原版渲染紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/a04601281a886fc44aa8871dbc7504f38991e705/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%9B%B2%E6%9E%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%96%97%E5%85%AD%E6%A0%A1%E5%8D%80/buildings/yuntech-yunsyu-main-block/appearance/qa/render-manifest.json)記錄來源 PNG 的尺寸與檔案雜湊。若需重建畫面，先複製整套至暫存，在暫存的模型根目錄執行本版渲染命令，再從現行發布的 appearance 目錄執行 `python verify_display.py --replay <暫存的appearance目錄>`（需 Pillow）。中間 PNG 不必加入儲存庫。
 
 [表面色 3MF](yunsyu-appearance.3mf) · [可編輯 Blender](scene.blend) · [材質色表](palette.json) · [逐面指派與依據](face-materials.json) · [原 STL](../model.stl)
 
@@ -18,7 +18,7 @@
 - 僅登錄主樓正面：米白結構、淺灰石面上欄板與下層矮牆、紅褐色第二層透空欄杆、淡黃色上層窗梃、深色下層窗梃及原窗凹口背面。
 - 既有每段窗梃及欄杆採同一立面有限連續材質推定；照片棕櫚樹遮住的同類構件不是逐點實測。色值未校正，不代表建材標準色票。
 - 深色是原凹窗背面的不透明展示玻璃代理，不把柱廊陰影塗黑；不增造窗格、門扇、室內、照片人群或植栽。
-- 上層原空白凸牌仍空白，不補字、標誌或浮雕。背面、端梯深處及屋頂保持中性，不憑正面照片推測背窗或折板頂材質。
+- 上層原空白凸牌仍空白，不補字、標誌或浮雕。依 [Outlookxp 於 2024-02-13 拍攝的背面照片](https://commons.wikimedia.org/wiki/File:%E9%9B%B2%E6%97%AD%E6%A8%93%E5%BE%8C%E5%81%B4.jpg)（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)），以中央穿堂及五開間定位，只將三樓中央窗下淺色牆面對應的第 392、718 號三角面改為既有米白代理色；面號從 0 起算。色值不是實測，未重製照片或字樣。背窗、地面層與其餘背牆、端梯、屋頂持續保持中性。[背牆來源與限制](qa/rear-source-review.json)
 - 右方藍灰色附屬雨棚／電梯及斜接連廊不在既有主樓幾何範圍，未補入。兩端側欄板也不改造成照片未完整顯露的紅色欄杆。
 - 底板仍是展示底座，不代表草地或真實地坪。
 
@@ -39,7 +39,7 @@
 
 [交換／拓撲 QA](qa/exchange-validation.json)核對原座標與面序、全部面材質、單連通、有向水密邊、頂點 link 單環、正體積與零退化／重複面；lib3mf 嚴格讀取零警告，實際編輯單材質再存讀，其他材質及面指派不變。SDK 六位小數量化誤差另列。
 
-[Blender 存讀與編輯](qa/scene-validation.json) · [前版 PNG 渲染紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/a04601281a886fc44aa8871dbc7504f38991e705/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%9B%B2%E6%9E%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%96%97%E5%85%AD%E6%A0%A1%E5%8D%80/buildings/yuntech-yunsyu-main-block/appearance/qa/render-manifest.json) · [獨立重建](qa/rebuild-validation.json)
+[Blender 存讀與編輯](qa/scene-validation.json) · [前版 PNG 渲染紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/a04601281a886fc44aa8871dbc7504f38991e705/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%9B%B2%E6%9E%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%96%97%E5%85%AD%E6%A0%A1%E5%8D%80/buildings/yuntech-yunsyu-main-block/appearance/qa/render-manifest.json) · [獨立重建](qa/rebuild-validation.json) · [既有場景與本版像素核對](qa/rear-native-validation.json)
 
 ## 製造限制照舊
 

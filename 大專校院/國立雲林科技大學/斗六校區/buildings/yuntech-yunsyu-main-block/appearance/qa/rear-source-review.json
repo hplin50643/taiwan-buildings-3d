@@ -1,0 +1,25 @@
+{
+  "scope": "YunTech Yunsyu Main Block center third-floor rear wall immediately below central window",
+  "reference": {
+    "url": "https://commons.wikimedia.org/wiki/File:%E9%9B%B2%E6%97%AD%E6%A8%93%E5%BE%8C%E5%81%B4.jpg",
+    "author": "Outlookxp",
+    "capture_reported": "2024-02-13T12:25:30+08:00",
+    "bearing_degrees": 84.172668513389,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_jpeg_sha256": "503b178d85435e01aaac8d3ce32eba84ef800a3dbcdec498b7be5bfe5ce47a37",
+    "redistributed": false
+  },
+  "corroboration": [
+    {"url":"https://www-ws.gov.taipei/001/Upload/342/relfile/10173/9399631/942b8cec-1c25-48bb-8948-d2b4177f75f4.pdf#page=8","directly_inspected":true,"supports":"opposite front view and end stairs; contrast in wall/window layout; not a rear color source"},
+    {"url":"https://tcmb.culture.tw/zh-tw/detail?id=20100830000001&indexCode=BOCH_CountryCulture_11","supports":"heritage designation and 2021 completion of reuse restoration, not wall color"}
+  ],
+  "registration": "Three stacked levels, five central bays with saddle roof teeth, through-passage level centered on the selected third-floor bay. The photo contains an observable pale strip under this bay's third-floor sash, despite discontinuous tree occlusion across the sash and adjacent facades. Only the existing unbroken panel below the center third-floor sash is selected; window proportions and letters are not mediated into geometry.",
+  "limits": ["no albedo measurement", "no current conditions assumed", "no added words, windows, annex canopy, furniture, or landscaping", "roof, all ground and second floor, side/stair surfaces, headers, glass and neighboring panels unchanged"],
+  "stl_face_indices_zero_based": [392, 718],
+  "vertices_bounds_mm": [[-9.4,22,34.8],[9.4,22,38.1]],
+  "outward_normal": [0,1,0],
+  "area_mm2": 62.04,
+  "material_change": [0,1],
+  "sRGB_proxy": "#D5D3C1"
+}
