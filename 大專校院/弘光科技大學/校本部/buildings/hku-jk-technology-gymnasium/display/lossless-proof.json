@@ -1,0 +1,238 @@
+{
+  "format": "Current 1200×900 VP8L lossless; exact decoded RGBA and preserved archived canonical PNG bytes",
+  "archive_commit": "d402b006e74f0758866e93dff1c003e46e08a845",
+  "original_active_release": "c1fac7d3664f2d331c93ff509a705d9e94045dc7",
+  "original_predecessor_freeze_release": "674522dfcab9ee414f47d5679a5c12cebdc001c3",
+  "core": {
+    "scene.blend": "7d26f7ccf760605441312050fa81acfed3168cfddc8c1c0832e76266a48206c4",
+    "model.stl": "0ebcc5cec5e4c51b7138efdabf1feaf4bea0360b97bd7e5c34fdeb1e1cc1face",
+    "color-mesh.npz": "a8950bc52665c97ca137ba97b49b40c81765c34baa0a1d98589c58ffb0ae9d17",
+    "appearance.3mf": "9d9bf60fae17b1183235b4a29983b2cc6634b7ed46ca637d7ba984c1eccd037b",
+    "palette.json": "1347d3a0ee103e53369548d617ad86fa04aaf464b69450ab69d3ab54fa8ade71",
+    "qa-continuous-walls/render-manifest.json": "67c7d78f7fd0ba7abb00117a5a2c20f83e1d3a3d5917c5d966693fad2b97f0c5",
+    "qa-continuous-walls/scene-validation.json": "c95391fa9d5224c146aee84c22c21414b8a28c12cd2a2c26d8b80ebeb0f54f60",
+    "qa-continuous-walls/FRAMING-QA.json": "cc88010768c58cdf0f06302f8e57e96f2ba3ebcd080f9e87fbd19e5968b86988",
+    "qa-continuous-walls/exchange-validation.json": "76cf9c7b1b61755c5cf418e91663d832549cd0b7d37c3eb5e89633f47eef3a97",
+    "render_continuous_canopyends.py": "61e6aad1e2dd369599f2e9255615aa3cf596f95fc42590934924c0064614f9f9",
+    "verify_continuous_scene.py": "e08e84c0705458e0062fee8884d5dd6e17a16b4627812967f7500145f02c2a73",
+    "rebuild-continuous-canopyends.zip": "c66a978101f52dbb256f5515c498bc8fd8d0c2e39b40f8e7003118ec07e74160",
+    "build_continuous_canopyends.py": "00b29f95c36157beed2d22b5706f1a8858c648a9f1d0472a6c358f4024ab1dd3",
+    "verify_continuous_exchange.py": "b030b31162b36193dbd287ffcccc20a7159213404203692f26d1c2563a201e70",
+    "qa-continuous-walls/historical-preservation.json": "4ef85fd3c62ac3e99b329c4898f4eba9edbcd51f1fe66bd7b3a031e1dc3ce804",
+    "qa-continuous-walls/final-text-review.json": "7172ad8f92d90e1c5468f62f0ef3f0c86e19c81f346fc6c346a1cd72d56527f4"
+  },
+  "historical": {
+    "README.md": {
+      "sha256": "64faa9c0509950b9164d9e370729ca996ce9edebfa5aad09ae742978e300348c",
+      "blob": "9336764853957fed5a02872ead0857ca779cab85",
+      "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d402b006e74f0758866e93dff1c003e46e08a845/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/README.md"
+    },
+    "CONTINUOUS-CANOPYENDS-SHA256SUMS": {
+      "sha256": "b6fb5a4680b720a2c12596d1e5bdf323ba6298ebf1f5727dae6c40300db867f8",
+      "blob": "e8788a457b23ace7a2702b092f5dee0294ccad28",
+      "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d402b006e74f0758866e93dff1c003e46e08a845/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/CONTINUOUS-CANOPYENDS-SHA256SUMS"
+    },
+    "SHA256SUMS": {
+      "sha256": "cadb9d3ef4bf6da5c8d823164f3de9e9437f28d401528fb2ac0b801920c40593",
+      "blob": "ec298f356acbb0c519f06624d533473b51a7fcce",
+      "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d402b006e74f0758866e93dff1c003e46e08a845/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/SHA256SUMS"
+    },
+    "FREEZE-MANIFEST.json": {
+      "sha256": "9908d21c819375f96a9c9cdc61328cda3cbf77926d1b311e4133b64f40f2f91e",
+      "blob": "9078de7284d0b4d751120b2dc775df1948081369",
+      "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d402b006e74f0758866e93dff1c003e46e08a845/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/FREEZE-MANIFEST.json"
+    },
+    "qa-continuous-walls/historical-preservation.json": {
+      "sha256": "4ef85fd3c62ac3e99b329c4898f4eba9edbcd51f1fe66bd7b3a031e1dc3ce804",
+      "blob": "9d070796f92f33d6fc566bdcc51bbadf40bdc423",
+      "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d402b006e74f0758866e93dff1c003e46e08a845/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/qa-continuous-walls/historical-preservation.json"
+    },
+    "qa-continuous-walls/final-text-review.json": {
+      "sha256": "7172ad8f92d90e1c5468f62f0ef3f0c86e19c81f346fc6c346a1cd72d56527f4",
+      "blob": "def3feb889922b4159d8b18c51033672c88d7a24",
+      "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d402b006e74f0758866e93dff1c003e46e08a845/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/qa-continuous-walls/final-text-review.json"
+    },
+    "qa-continuous-walls/render-manifest.json": {
+      "sha256": "67c7d78f7fd0ba7abb00117a5a2c20f83e1d3a3d5917c5d966693fad2b97f0c5",
+      "blob": "76b39f2e4b1a45fa72d3573df73bb5bbb426dfe5",
+      "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d402b006e74f0758866e93dff1c003e46e08a845/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/qa-continuous-walls/render-manifest.json"
+    },
+    "qa-continuous-walls/FRAMING-QA.json": {
+      "sha256": "cc88010768c58cdf0f06302f8e57e96f2ba3ebcd080f9e87fbd19e5968b86988",
+      "blob": "e28ae547bcb0ff572f148cabf597da6c76d8c74d",
+      "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d402b006e74f0758866e93dff1c003e46e08a845/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/qa-continuous-walls/FRAMING-QA.json"
+    },
+    "qa-continuous-walls/scene-validation.json": {
+      "sha256": "c95391fa9d5224c146aee84c22c21414b8a28c12cd2a2c26d8b80ebeb0f54f60",
+      "blob": "edbd44d56376fea7e25fed879faef3067a94dd09",
+      "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d402b006e74f0758866e93dff1c003e46e08a845/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/qa-continuous-walls/scene-validation.json"
+    },
+    "qa-continuous-walls/exchange-validation.json": {
+      "sha256": "76cf9c7b1b61755c5cf418e91663d832549cd0b7d37c3eb5e89633f47eef3a97",
+      "blob": "df8186e2bff8cb88838385e4e8733474fd734155",
+      "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d402b006e74f0758866e93dff1c003e46e08a845/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/qa-continuous-walls/exchange-validation.json"
+    }
+  },
+  "views": [
+    {
+      "png": "preview.png",
+      "archive_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d402b006e74f0758866e93dff1c003e46e08a845/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/preview.png",
+      "archive_png_sha256": "741f30c50e7aa2d94cfa02f47830fef23010d885087c1a989cda8c0758dfd008",
+      "archive_png_bytes": 935519,
+      "webp": "preview.webp",
+      "webp_sha256": "3bcf8de35db3b1c606b1ea38c7807ef16ab5a10efe7d56600fdc69bcf4f090ee",
+      "webp_bytes": 404810,
+      "size": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "e3d8489ef5efa58d26ba8c0706ba9fd34e8ff7d373919940704fdf00e88dcfce",
+      "thumbnail": "docs/display/catalog/a8c0a503ec833c5ee55c7206-640.webp",
+      "thumbnail_sha256": "64ef10953d5706689ffa10b713ed30edcaffd680dc673d1e94383ea220dce317"
+    },
+    {
+      "png": "rear.png",
+      "archive_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d402b006e74f0758866e93dff1c003e46e08a845/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/rear.png",
+      "archive_png_sha256": "b8fedf43fdb87385e0f56c6d210819cd1c70463f0d8b735c87e1e92509046e22",
+      "archive_png_bytes": 843960,
+      "webp": "rear.webp",
+      "webp_sha256": "1a9bd000f5b38fdf3db7097f35b6be9e34dc0c398dc4fc2397f94f9835df72bb",
+      "webp_bytes": 303042,
+      "size": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "cf8bc5eee476f5d78b7fa952be346766d809eefff56f5cfa880f41e74f0ee7e6",
+      "thumbnail": "大專校院/弘光科技大學/校本部/buildings/hku-jk-technology-gymnasium/display/rear-640.webp",
+      "thumbnail_sha256": "170b4f59e4fc51219b1793494750590389a7d47027aa4cb3c7eabed6c1f8f197"
+    },
+    {
+      "png": "front.png",
+      "archive_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d402b006e74f0758866e93dff1c003e46e08a845/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/front.png",
+      "archive_png_sha256": "6dd202f88bb3b51874d44a243a2b099b94dcee42b42da681fa3283668ddf30ff",
+      "archive_png_bytes": 960046,
+      "webp": "front.webp",
+      "webp_sha256": "aa679e1ecd31d1ef01471d4f845e3e1decf12150e7407dd2e10aac1d01fd039d",
+      "webp_bytes": 437318,
+      "size": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "e68b0ddd13af5f078eebfaabd7419d349865058db518b93cd5c0311476156edc",
+      "thumbnail": "大專校院/弘光科技大學/校本部/buildings/hku-jk-technology-gymnasium/display/front-640.webp",
+      "thumbnail_sha256": "16a098e9d50c19e886f2212a2b145184d63f296bedb8aa287cbe2a6c433af597"
+    },
+    {
+      "png": "back.png",
+      "archive_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d402b006e74f0758866e93dff1c003e46e08a845/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/back.png",
+      "archive_png_sha256": "971dbef24ca96c41c2c619c885a4c63fceb58e0d1cac146ca030b323f9c340e7",
+      "archive_png_bytes": 894538,
+      "webp": "back.webp",
+      "webp_sha256": "ef3452b0fde6dd54a83a06e28d80f28b2f82577a582681809c1096d615cb4980",
+      "webp_bytes": 336796,
+      "size": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "a999cfcab87ad00d931d2125d3195ebd62f894aaf7eb0eaae3ec3a799a57f532",
+      "thumbnail": "大專校院/弘光科技大學/校本部/buildings/hku-jk-technology-gymnasium/display/back-640.webp",
+      "thumbnail_sha256": "dcc720b81695a803ee55c1518e811466091d212d97aa3cf26b6209ca03c90edd"
+    },
+    {
+      "png": "west.png",
+      "archive_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d402b006e74f0758866e93dff1c003e46e08a845/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/west.png",
+      "archive_png_sha256": "aeea56c81bfda372e66a9486297fdc427aa941567e075165ce35742d6eee700c",
+      "archive_png_bytes": 700793,
+      "webp": "west.webp",
+      "webp_sha256": "1d1a04e3faab1b9b938c5418a5471144371f2726a4891c19c2dd433f92929e07",
+      "webp_bytes": 209054,
+      "size": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "6c91c60e2e0e20763ceb70d4cdface5afe90e10fb1888c71386e4edae3db9c84",
+      "thumbnail": "大專校院/弘光科技大學/校本部/buildings/hku-jk-technology-gymnasium/display/west-640.webp",
+      "thumbnail_sha256": "8e8edc811f4ac566cfe188f3c326e9a1b1f5dc263e415a28518b6c676108c5a4"
+    },
+    {
+      "png": "east.png",
+      "archive_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d402b006e74f0758866e93dff1c003e46e08a845/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/east.png",
+      "archive_png_sha256": "14fcd92cf73fad5b4deb65c0679562c5776040ea94ec8f8229bb2b4a21f6cdd7",
+      "archive_png_bytes": 690345,
+      "webp": "east.webp",
+      "webp_sha256": "d77105715c5214bbdaf8b4c94ecb35cc4f35ef17200ac3336f983afb89f99ba5",
+      "webp_bytes": 201304,
+      "size": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "39ef6112be3483af72c0de081c7d4ab9ff129583c084bda6689b27b5a23d0249",
+      "thumbnail": "大專校院/弘光科技大學/校本部/buildings/hku-jk-technology-gymnasium/display/east-640.webp",
+      "thumbnail_sha256": "9aa3bf8b9a34193d35a77ec44f34f35c15b30b3875db2ffdf7da798069945b46"
+    },
+    {
+      "png": "top.png",
+      "archive_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d402b006e74f0758866e93dff1c003e46e08a845/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/top.png",
+      "archive_png_sha256": "84dbd2e72e5c043ae3fe3f9bf77f2afd9d0da390ff8f60dbceaecfdc00dec4fd",
+      "archive_png_bytes": 1032947,
+      "webp": "top.webp",
+      "webp_sha256": "fb9e2cba6dc6e56455d7863e3baa34d1c677efa52cb564f5a7217a8916ff0f8e",
+      "webp_bytes": 425798,
+      "size": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "4549e9c30b484db2075dfa7b75f6d238674a77fae5df3e80336581e45cc627a5",
+      "thumbnail": "大專校院/弘光科技大學/校本部/buildings/hku-jk-technology-gymnasium/display/top-640.webp",
+      "thumbnail_sha256": "a56a1062cd7a04bbafd06f18e53489d3251529dadd67593978a118f6526b3ffa"
+    },
+    {
+      "png": "entry-detail.png",
+      "archive_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d402b006e74f0758866e93dff1c003e46e08a845/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/entry-detail.png",
+      "archive_png_sha256": "f4100ba6f8ff93252d2f7456f8a9ce31c3099af087dbfbe72a548b9b5576bbde",
+      "archive_png_bytes": 1460169,
+      "webp": "entry-detail.webp",
+      "webp_sha256": "dbcfaf8f1b942f9f8dcbbf844ec5200508bdb63b7d8942f0b4cf65636b528b77",
+      "webp_bytes": 861422,
+      "size": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "1dd7ccf4155a259a3fb52204d72b5f648b1cdef09a82ad8bb8e7e78a2784b89d",
+      "thumbnail": "大專校院/弘光科技大學/校本部/buildings/hku-jk-technology-gymnasium/display/entry-detail-640.webp",
+      "thumbnail_sha256": "9baa033b85f3e52301f6deaa91bf38b20ac706fa7c2a64266a9178f58073bd68"
+    },
+    {
+      "png": "facade-detail.png",
+      "archive_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d402b006e74f0758866e93dff1c003e46e08a845/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/facade-detail.png",
+      "archive_png_sha256": "28d8a9188df833a39259dc2e4efd88de3173774c18aa846f325a66f6c76a8e38",
+      "archive_png_bytes": 1334347,
+      "webp": "facade-detail.webp",
+      "webp_sha256": "cf594965c373908a4eb9927dbadb9a2c1b802c0c0d35ba9fc77f5010ed7b98c7",
+      "webp_bytes": 774986,
+      "size": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "cb50b0b82ec193f5e911fedf2554370bdbf40cf5d29852a78e48cb2d43a2c89e",
+      "thumbnail": "大專校院/弘光科技大學/校本部/buildings/hku-jk-technology-gymnasium/display/facade-detail-640.webp",
+      "thumbnail_sha256": "b7dad3544e26e2bf1ccb28383029387605693d7be9f7102d57563dd3caa8d0f9"
+    },
+    {
+      "png": "roof-detail.png",
+      "archive_png": "https://github.com/hplin50643/taiwan-buildings-3d/blob/d402b006e74f0758866e93dff1c003e46e08a845/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/roof-detail.png",
+      "archive_png_sha256": "27bdaa50109ea727f9ee8acc046f76af74c5a6f9436b918f72480b1b0b2d49c8",
+      "archive_png_bytes": 1223703,
+      "webp": "roof-detail.webp",
+      "webp_sha256": "86be83feec5124c2eaff25364bbce2fd3eca6d0cf6616a29f5d8aa1a551ed1fd",
+      "webp_bytes": 638146,
+      "size": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "a0cd56fc94ebdda629e2e83902cfcda836c4de327d8f531d4f26a485ccf87a64",
+      "thumbnail": "大專校院/弘光科技大學/校本部/buildings/hku-jk-technology-gymnasium/display/roof-detail-640.webp",
+      "thumbnail_sha256": "e394ba0808a7d87c6a96fcb1ff576623cacf1670dd113611a5bdb9caa16f019a"
+    }
+  ]
+}

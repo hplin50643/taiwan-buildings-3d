@@ -2,14 +2,14 @@
 
 ## 模型預覽
 
-點擊縮圖可開啟原尺寸 PNG。[縮圖來源與校驗](display/preview-proof.json)。
+點擊縮圖可開啟原尺寸無損 WebP。[縮圖來源](display/preview-proof.json) · [原尺寸像素與歷史 PNG 校驗](display/lossless-proof.json)。
 
 | 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| [![前斜視](../../../../../docs/display/catalog/a8c0a503ec833c5ee55c7206-640.webp)](preview.png)<br>前斜視 | [![後斜視](display/rear-640.webp)](rear.png)<br>後斜視 | [![正面](display/front-640.webp)](front.png)<br>正面 |
-| [![背面](display/back-640.webp)](back.png)<br>背面 | [![西側](display/west-640.webp)](west.png)<br>西側 | [![東側](display/east-640.webp)](east.png)<br>東側 |
-| [![頂視](display/top-640.webp)](top.png)<br>頂視 | [![右低廊簷（含側端推論）](display/entry-detail-640.webp)](entry-detail.png)<br>右低廊簷（含側端推論） | [![完整窄灰邊](display/facade-detail-640.webp)](facade-detail.png)<br>完整窄灰邊 |
-| [![中性雙翼與共享廳](display/roof-detail-640.webp)](roof-detail.png)<br>中性雙翼與共享廳 |  |  |
+| [![前斜視](../../../../../docs/display/catalog/a8c0a503ec833c5ee55c7206-640.webp)](preview.webp)<br>前斜視 | [![後斜視](display/rear-640.webp)](rear.webp)<br>後斜視 | [![正面](display/front-640.webp)](front.webp)<br>正面 |
+| [![背面](display/back-640.webp)](back.webp)<br>背面 | [![西側](display/west-640.webp)](west.webp)<br>西側 | [![東側](display/east-640.webp)](east.webp)<br>東側 |
+| [![頂視](display/top-640.webp)](top.webp)<br>頂視 | [![右低廊簷（含側端推論）](display/entry-detail-640.webp)](entry-detail.webp)<br>右低廊簷（含側端推論） | [![完整窄灰邊](display/facade-detail-640.webp)](facade-detail.webp)<br>完整窄灰邊 |
+| [![中性雙翼與共享廳](display/roof-detail-640.webp)](roof-detail.webp)<br>中性雙翼與共享廳 |  |  |
 
 ## 本次弘光 JK 右低柱廊簷側端補色
 
@@ -25,7 +25,16 @@ photo65 拍攝時刻未獨立確認；不得把 photo77 頁記 2024-10-19 10:49:
 
 歷史來源、QA、原建模和舊補色程式與校驗表保留原 bytes；下方舊文件只前緣 2 灰面屬歷史版本範圍。新版 QA 是 `qa-continuous-walls/`，校驗表 `CONTINUOUS-CANOPYENDS-SHA256SUMS`；root scene 與十視角更新。3MF 原 float 座標 strict 讀回精確核對，隔離材色編輯往返、Blender 材質／頂點改存重開與 preview 逐 bytes 重渲染另有驗證。
 
-新版入口 `python build_continuous_canopyends.py`、`python verify_continuous_exchange.py`；Blender 使用 `render_continuous_canopyends.py`、`verify_continuous_scene.py`。`rebuild-continuous-canopyends.zip` 含固定 SHA 原公開 baseline、STL、面域及新腳本，隔離解壓精確重建 NPZ／3MF／palette，不含照片。舊 `colorize_model.py`、`export_appearance.py` 只留作歷史，不能用於新版重建。
+本版原尺寸圖與重建核對：依 `requirements.txt`、`requirements-preview.txt`（含 WebP 讀回與 3MF 校驗依賴）及 Blender 4.3.2，執行：
+
+```sh
+python verify_lossless_previews.py
+python rebuild_lossless_previews.py --output ../hku-jk-native-new --threads 4
+```
+
+重建仍使用原交付腳本 `build_continuous_canopyends.py`、`verify_continuous_exchange.py`、`render_continuous_canopyends.py` 與 `verify_continuous_scene.py`；十張暫存 PNG 僅在新輸出目錄生成，逐張核對歷史 PNG 位元組及現行 WebP 的 RGBA。交付場景重開、材質／頂點編輯及前斜視重繪檢驗保持原做法。
+
+`rebuild-continuous-canopyends.zip` 含固定 SHA 原公開 baseline、STL、面域及新腳本，隔離解壓精確重建 NPZ／3MF／palette，不含照片。舊 `colorize_model.py`、`export_appearance.py` 只留作歷史，不能用於新版重建。
 
 場景僅同步更新 source_mesh_sha256 以對應本次含四面材質指派變更的 color-mesh.npz；原 scope 與全部其他原屬性、全部材質定義及幾何不變。原粗化簷厚與進深、未知建築後側中性、photo65 拍攝時刻未確認及未實印等限制完整保留；新增側端明示同構件材料延續推論，非完整側面獨立照片證實。兩槽 palette.json 原 bytes 完全保留，既有槽名僅描述原前緣觀察，不代表新增端面逐面直接實證。
 
