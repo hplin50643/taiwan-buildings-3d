@@ -5,18 +5,18 @@
 
 | | | |
 | :---: | :---: | :---: |
-| [![正面](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/front-640.webp)](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/front.webp) | [![背面（牆面為中性代理）](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/rear-640.webp)](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/rear.webp) | [![正立面](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/elevation-640.webp)](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/elevation.webp) |
-| 正面 | 背面（牆面為中性代理） | 正立面 |
+| [![正面](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/front-640.webp)](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/front.webp) | [![背面（二樓窗凹面已補色，牆面仍中性）](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/rear-640.webp)](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/rear.webp) | [![正立面](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/elevation-640.webp)](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/elevation.webp) |
+| 正面 | 背面（二樓窗凹面已補色，牆面仍中性） | 正立面 |
 | [![頂視](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/top-640.webp)](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/top.webp) |  |  |
 | 頂視 |  |  |
 
 
-## 2 材質外觀版（2026-10-21）
+## 現行外觀：主屋面與北側二樓窗凹面
 
 
 [配色來源與重建方式](appearance/README.md) · [表面色 3MF](appearance/cycuhuaien-appearance.3mf) · [可編輯場景](appearance/scene.blend)
 
-僅8個原主屋坡與扁脊面採2021文章空照支持的暗灰屋面代理，遮樹端部明示同系統有界延伸；所有牆窗、低屋面、門廊及簷邊中性。維持原約2021歷史模型，不增2024光電、不宣稱2026現況。 原 STL 與歷史 QA 不變；這是外觀改善，不是新增幾何。原單色正面（歷史檔案留存，不作本頁預覽）／原單色背面（歷史檔案留存，不作本頁預覽）
+僅8個原主屋坡與扁脊面採2021文章空照支持的暗灰屋面代理，遮樹端部明示同系統有界延伸；北側二樓 17 處原窗凹底面（34 個原三角面）加入暗色不透明代理，遮樹處為同一窗帶的有界推估。牆體、框邊、低屋面、門廊及其餘窗均維持中性。維持原約2021歷史模型，不增2024光電、不宣稱2026現況。 原 STL 與歷史 QA 不變；這是外觀改善，不是新增幾何。
 
 
 中原大學・中壢校區。完整長條建築量體的歷史外觀近似；1983整修圖補形，與2023屋頂圖、2021屋面及背面實照交叉核對。不是2021精密復原，也不是2026現況。這是一棟模型，不代表全校完成。
@@ -82,4 +82,4 @@
 
 ## 版本
 
-v1，2026-10-14：四向來源／actual-STL外觀覆核通過，數位自測全部通過。供後續獨立驗收；任何修訂另立版本，不覆寫本包。本包未操作GitHub、未發布遠端。
+2026-10-14 的原幾何版已完成四向來源與數位自測。現行外觀版只更新材色，不改形體；[先前僅主屋面配色的版本](extra/docs/display/catalog/cycu-huai-en-hall-2021/top.webp%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E5%8E%9F%E5%A4%A7%E5%AD%B8/%E4%B8%AD%E5%A3%A2%E6%A0%A1%E5%8D%80/buildings/cycu-huai-en-hall-2021/appearance/README.md)可查原檔與歷史驗證。
