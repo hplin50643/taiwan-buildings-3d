@@ -11,16 +11,16 @@
 
 |   |   |   |
 | :---: | :---: | :---: |
-| [![正斜視](../../../../../docs/display/catalog/321cfdde60725d180412ffb3-640.webp)](appearance/front.png) | [![來源角度](display/source-angle-640.webp)](appearance/source-angle.png) | [![立面](display/elevation-640.webp)](appearance/elevation.png) |
+| [![正斜視](../../../../../docs/display/catalog/321cfdde60725d180412ffb3-640.webp)](appearance/front.webp) | [![來源角度](display/source-angle-640.webp)](appearance/source-angle.webp) | [![立面](display/elevation-640.webp)](appearance/elevation.webp) |
 | 正斜視 | 來源角度 | 立面 |
-| [![背向](display/rear-640.webp)](appearance/rear.png) | [![上視](display/top-640.webp)](appearance/top.png) | [![左側](display/left-640.webp)](appearance/left.png) |
+| [![背向](display/rear-640.webp)](appearance/rear.webp) | [![上視](display/top-640.webp)](appearance/top.webp) | [![左側](display/left-640.webp)](appearance/left.webp) |
 | 背向 | 上視 | 左側 |
-| [![右側](display/right-640.webp)](appearance/right.png) |  |  |
+| [![右側](display/right-640.webp)](appearance/right.webp) |  |  |
 | 右側 |  |  |
 
-點擊可看同一視角的原尺寸 PNG。[展示圖來源與校驗](display/preview-proof.json)。[彩色 3MF](appearance.3mf) · [Blender](appearance.blend)。
+點擊可看同一視角的原尺寸無損 WebP。[原圖與無損校驗](display/lossless-proof.json) · [縮圖來源紀錄](display/preview-proof.json)。[彩色 3MF](appearance.3mf) · [Blender](appearance.blend)。
 
-[來源、逐面材料與限制](APPEARANCE.md)。原幾何／STL／scene、原圖與數位QA不改，未實體試印；未驗證特定AMS或多色切片器相容。
+[來源、逐面材料與限制](APPEARANCE.md)。原幾何／STL／scene 與數位 QA 不改；原 PNG 可從[固定歷史版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/ecf14e7616019306d5ed3bf5ffb47d50a89cb9c3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-zhishan/appearance)取得，未實體試印；未驗證特定AMS或多色切片器相容。
 
 ## 證據與範圍
 
@@ -66,4 +66,6 @@
 
 沿用原磚色 #A56C59、roughness 0.86。只改原中性面的材質索引，不改尺寸、幾何、transform 或任何原已著色面。補色面是合理連續推估，非新增實測證據。七角度圖為實網格渲染，無圖內文字或stamp。第三方照片不收入公開包。原六張 previews 及代表圖選擇不變。
 
-[現行校驗表](SHA256SUMS) · [原補色凍結清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/ecf14e7616019306d5ed3bf5ffb47d50a89cb9c3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-zhishan/appearance-freeze.json) · [轉換前 README](https://github.com/hplin50643/taiwan-buildings-3d/blob/ecf14e7616019306d5ed3bf5ffb47d50a89cb9c3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-zhishan/README.md)。
+[現行校驗表](SHA256SUMS) · [無損驗證程式](verify_current_webp.py)（加入 `--rebuild` 可在暫存重繪） · [原補色凍結清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/ecf14e7616019306d5ed3bf5ffb47d50a89cb9c3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-zhishan/appearance-freeze.json) · [轉換前 README](https://github.com/hplin50643/taiwan-buildings-3d/blob/ecf14e7616019306d5ed3bf5ffb47d50a89cb9c3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-zhishan/README.md)。
+
+[更早的初版補色及原始 QA 快照](https://github.com/hplin50643/taiwan-buildings-3d/tree/3e0978354bb1e03956c8fb375c0ad7b89e9b227f/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-zhishan)。這個快照、上列 v2 凍結與現行驗證各自對應不同版本。
