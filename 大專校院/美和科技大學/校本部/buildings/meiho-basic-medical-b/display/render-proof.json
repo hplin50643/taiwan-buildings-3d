@@ -1,0 +1,246 @@
+{
+  "schema": "meiho-basic-medical-b-canopy-front-display-v1",
+  "base": "e53b6ddb0bfe7535a34c80652d3d0f4c92220c96",
+  "scope": "Only display. Existing current model, official approximate two-faces canopy-front phase and frozen README unchanged. Not a whole-building color or 2026 claim.",
+  "archive_readme_sha256": "14cd47cecf95ca77579280163adf21c477eaa2ea40f0130658e9e1389697a1c5",
+  "existing_shared_cover": "docs/display/catalog/fca9ee3c47ea2d12482c50c6-640.webp",
+  "frozen_sha256": {
+    "CANOPY-FRONT-FREEZE-MANIFEST.json": "a6cbf8c72e45426245e9188e67eb6f5140f08265528d7c0b0ac274f8b4e61456",
+    "CANOPY-FRONT-SCENE-QA.json": "2862c07aef404d4082fe7a905a10eb6cd69f36bb1114e688b747dfc8770b2911",
+    "CANOPY-FRONT-DELIVERY-QA.json": "f0616022fb9f3cec5b7d341efa1ea012d49a3d5ba33ae08b76f60022b0476fd3",
+    "CANOPY-FRONT-INDEPENDENT-QA.json": "125a52bf4f3f6aae1b5df35cd35a43e72c2f872d96bb97a56bda2b91d4f9fc71",
+    "README.md": "14cd47cecf95ca77579280163adf21c477eaa2ea40f0130658e9e1389697a1c5",
+    "README.zh-TW.md": "14cd47cecf95ca77579280163adf21c477eaa2ea40f0130658e9e1389697a1c5",
+    "SHA256SUMS": "0bff0a1051359aeff53c8acdcec16ac5c3623275cf47d1b220fb21a02645caac",
+    "scene.blend": "ff4ad319ffaa74b51e7a345fda536153dc4d6eb2d903f53e8bb727f5abe3cd9b",
+    "model.stl": "662a2e1b078e24446b4f6ab1d5758be8553d33824e5d82cead51aad301612439",
+    "appearance.3mf": "16f4898517490fe7f1c6aa5fdc41edd84414817dcc9debdf1963e1d77be3d3d5",
+    "color-mesh.npz": "b88d35cab2c190fa142122e764ed12c4194fc13e7ba69840202ee9f1fcfe672d",
+    "palette.json": "a005e99c185860610e480517242425245b586936af62b9735d3f4e7e8138b592",
+    "render_color.py": "35f43190e6a95238e353fb716123f9750608d53aed1409c5dd8e9b56f5408291",
+    "verify_color_scene.py": "f2c81987fe7b66c6900ec82626379afbf56abd7170a25313052f28d953009583",
+    "FRAMING-QA.json": "5dd406656fb75dc35debf88041cbeaf85e7e4d05d3fd88c06fe21c217abb20af"
+  },
+  "views": {
+    "preview": {
+      "source": "大專校院/美和科技大學/校本部/buildings/meiho-basic-medical-b/preview.png",
+      "source_sha256": "c9934a2db066d2b8e4dd3e3c0b72c631473fd2fb21379cc84013bc30e2e9a221",
+      "source_bytes": 1034237,
+      "source_rgba_sha256": "d35f60517096a1460cb3362ba120f7b672cdbfd845f80b06af4fdfb61962f1d4",
+      "source_size": [
+        1200,
+        900
+      ],
+      "alpha_range": [
+        255,
+        255
+      ],
+      "webp": "docs/display/catalog/fca9ee3c47ea2d12482c50c6-640.webp",
+      "webp_sha256": "a035d479560ce854890e30a7072cc423ecefa741c7b262454a1e7d6c1444a043",
+      "webp_size": [
+        640,
+        480
+      ],
+      "webp_bytes": 14152,
+      "full_click": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/e53b6ddb0bfe7535a34c80652d3d0f4c92220c96/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%BE%8E%E5%92%8C%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/meiho-basic-medical-b/preview.png"
+    },
+    "rear": {
+      "source": "大專校院/美和科技大學/校本部/buildings/meiho-basic-medical-b/rear.png",
+      "source_sha256": "89e9e0910bc72878c920b7f0e7cc863c40468c0e606e8e857c3dcad4ce0e1df6",
+      "source_bytes": 848735,
+      "source_rgba_sha256": "2c860221e62ff56e1cb0a545af15184678b6ec5a3d043d3e9561f03211afcbac",
+      "source_size": [
+        1200,
+        900
+      ],
+      "alpha_range": [
+        255,
+        255
+      ],
+      "webp": "大專校院/美和科技大學/校本部/buildings/meiho-basic-medical-b/display/rear-640.webp",
+      "webp_sha256": "fe428d28c07c251cb3367832f30d067bca4cc304ddf7bc1aae4ab863956f06ec",
+      "webp_size": [
+        640,
+        480
+      ],
+      "webp_bytes": 5506,
+      "full_click": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/e53b6ddb0bfe7535a34c80652d3d0f4c92220c96/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%BE%8E%E5%92%8C%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/meiho-basic-medical-b/rear.png"
+    },
+    "front": {
+      "source": "大專校院/美和科技大學/校本部/buildings/meiho-basic-medical-b/front.png",
+      "source_sha256": "b3072ca863bd73f9fb072e4bdcb0dcf068479d579186edfbe76822ba6f7af6dc",
+      "source_bytes": 1078939,
+      "source_rgba_sha256": "902dcf231bda0ac2d87d2ed0af0b4e6acabf37879e80fc4bffd958daa1cabb41",
+      "source_size": [
+        1200,
+        900
+      ],
+      "alpha_range": [
+        255,
+        255
+      ],
+      "webp": "大專校院/美和科技大學/校本部/buildings/meiho-basic-medical-b/display/front-640.webp",
+      "webp_sha256": "5045827458d3f32fdad3ba115c2aa2bf7afdfa96906632ef125e19025eeabadc",
+      "webp_size": [
+        640,
+        480
+      ],
+      "webp_bytes": 12566,
+      "full_click": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/e53b6ddb0bfe7535a34c80652d3d0f4c92220c96/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%BE%8E%E5%92%8C%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/meiho-basic-medical-b/front.png"
+    },
+    "back": {
+      "source": "大專校院/美和科技大學/校本部/buildings/meiho-basic-medical-b/back.png",
+      "source_sha256": "b6287f5f1cf89920c842add40ad98e3a2dd747626d94c05ff6a06c5160326b61",
+      "source_bytes": 985689,
+      "source_rgba_sha256": "c69363e446d9267ee00e6de64496a814801480dc567ee924458e5230bb9b4471",
+      "source_size": [
+        1200,
+        900
+      ],
+      "alpha_range": [
+        255,
+        255
+      ],
+      "webp": "大專校院/美和科技大學/校本部/buildings/meiho-basic-medical-b/display/back-640.webp",
+      "webp_sha256": "18744b85cdff2b05497fc39c35c9bf92ada1c6874f7d57e23e21ef431473adb2",
+      "webp_size": [
+        640,
+        480
+      ],
+      "webp_bytes": 3830,
+      "full_click": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/e53b6ddb0bfe7535a34c80652d3d0f4c92220c96/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%BE%8E%E5%92%8C%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/meiho-basic-medical-b/back.png"
+    },
+    "west": {
+      "source": "大專校院/美和科技大學/校本部/buildings/meiho-basic-medical-b/west.png",
+      "source_sha256": "1812ec0a9bc8e5849a251f63592a15b5bbc4a4e2c0ebb533fef7a6784dc3ebc1",
+      "source_bytes": 782414,
+      "source_rgba_sha256": "3a238898166d6e20d31389705a396420b741f1cf7791d6f7a12e8ff9ca5ce22d",
+      "source_size": [
+        1200,
+        900
+      ],
+      "alpha_range": [
+        255,
+        255
+      ],
+      "webp": "大專校院/美和科技大學/校本部/buildings/meiho-basic-medical-b/display/west-640.webp",
+      "webp_sha256": "967b38d31425cc7944c1be66ad8c444cf8d2a7004f7337bc46dfcdff01d13a1c",
+      "webp_size": [
+        640,
+        480
+      ],
+      "webp_bytes": 3314,
+      "full_click": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/e53b6ddb0bfe7535a34c80652d3d0f4c92220c96/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%BE%8E%E5%92%8C%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/meiho-basic-medical-b/west.png"
+    },
+    "east": {
+      "source": "大專校院/美和科技大學/校本部/buildings/meiho-basic-medical-b/east.png",
+      "source_sha256": "3587a52083734123bbe2eb82aad48be1bdc23e22759877e5a704de2a4337854a",
+      "source_bytes": 772017,
+      "source_rgba_sha256": "1b4df617dcc609d94cb0853fd8757f7981c4af779042c0c6125d47f35f513a77",
+      "source_size": [
+        1200,
+        900
+      ],
+      "alpha_range": [
+        255,
+        255
+      ],
+      "webp": "大專校院/美和科技大學/校本部/buildings/meiho-basic-medical-b/display/east-640.webp",
+      "webp_sha256": "aae232f531c74db7e3bdfaa55f7efca53df7dc6930097b03c1474ba1e2280ab9",
+      "webp_size": [
+        640,
+        480
+      ],
+      "webp_bytes": 3276,
+      "full_click": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/e53b6ddb0bfe7535a34c80652d3d0f4c92220c96/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%BE%8E%E5%92%8C%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/meiho-basic-medical-b/east.png"
+    },
+    "top": {
+      "source": "大專校院/美和科技大學/校本部/buildings/meiho-basic-medical-b/top.png",
+      "source_sha256": "ecb03eafc4458399806a12596bee270a4c51732d49c9caf710d31306ce7de700",
+      "source_bytes": 1094100,
+      "source_rgba_sha256": "66965ed09eb8fcc4398a494fa2aeea01c5d33e333ba2f3611cad0975a344cacf",
+      "source_size": [
+        1200,
+        900
+      ],
+      "alpha_range": [
+        255,
+        255
+      ],
+      "webp": "大專校院/美和科技大學/校本部/buildings/meiho-basic-medical-b/display/top-640.webp",
+      "webp_sha256": "0eef99901aed587f7dac66e8a371be79cc63a0dfd84b888a13123589776eb4cf",
+      "webp_size": [
+        640,
+        480
+      ],
+      "webp_bytes": 4492,
+      "full_click": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/e53b6ddb0bfe7535a34c80652d3d0f4c92220c96/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%BE%8E%E5%92%8C%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/meiho-basic-medical-b/top.png"
+    },
+    "entry-detail": {
+      "source": "大專校院/美和科技大學/校本部/buildings/meiho-basic-medical-b/entry-detail.png",
+      "source_sha256": "13a550675b6d94e14941dd8648020b3939cf17137231b497e4ea0d6c591180f1",
+      "source_bytes": 1125443,
+      "source_rgba_sha256": "94abbe17bee61909f0e28ea8b4f01ebbfa62e0ca7b9953e65f98aee21bb1da8f",
+      "source_size": [
+        1200,
+        900
+      ],
+      "alpha_range": [
+        255,
+        255
+      ],
+      "webp": "大專校院/美和科技大學/校本部/buildings/meiho-basic-medical-b/display/entry-detail-640.webp",
+      "webp_sha256": "1fbdf6de52b5828aaf579347f30a31a96b17c759676f09fa4b793dcd45f08393",
+      "webp_size": [
+        640,
+        480
+      ],
+      "webp_bytes": 14136,
+      "full_click": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/e53b6ddb0bfe7535a34c80652d3d0f4c92220c96/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%BE%8E%E5%92%8C%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/meiho-basic-medical-b/entry-detail.png"
+    },
+    "facade-detail": {
+      "source": "大專校院/美和科技大學/校本部/buildings/meiho-basic-medical-b/facade-detail.png",
+      "source_sha256": "ba148efac2f8cde3c012270196170ebd6e391c6db8377a80029fcdcc6a636a62",
+      "source_bytes": 1054576,
+      "source_rgba_sha256": "1ac702f85f06a4e1b68c526fdf5f6e6bddbe1314a1e1fe4fda67927614639fa1",
+      "source_size": [
+        1200,
+        900
+      ],
+      "alpha_range": [
+        255,
+        255
+      ],
+      "webp": "大專校院/美和科技大學/校本部/buildings/meiho-basic-medical-b/display/facade-detail-640.webp",
+      "webp_sha256": "0df7b30df2cf19f898a715a7c586307923cf7b1b71683b6677668e6a665014c6",
+      "webp_size": [
+        640,
+        480
+      ],
+      "webp_bytes": 11230,
+      "full_click": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/e53b6ddb0bfe7535a34c80652d3d0f4c92220c96/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%BE%8E%E5%92%8C%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/meiho-basic-medical-b/facade-detail.png"
+    },
+    "roof-detail": {
+      "source": "大專校院/美和科技大學/校本部/buildings/meiho-basic-medical-b/roof-detail.png",
+      "source_sha256": "0f70519c26536480171439c8912cdfb9115d76bbe1e3b3f690a6ab65954c415b",
+      "source_bytes": 1119214,
+      "source_rgba_sha256": "22e6ed7299086f2405543153ad9a237a6989783b92a757e4b0e556718d628599",
+      "source_size": [
+        1200,
+        900
+      ],
+      "alpha_range": [
+        255,
+        255
+      ],
+      "webp": "大專校院/美和科技大學/校本部/buildings/meiho-basic-medical-b/display/roof-detail-640.webp",
+      "webp_sha256": "96f9dcf41044ca16b6fde4724573cc9d4727b5698ad462806acbd564ec2984ec",
+      "webp_size": [
+        640,
+        480
+      ],
+      "webp_bytes": 14590,
+      "full_click": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/e53b6ddb0bfe7535a34c80652d3d0f4c92220c96/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%BE%8E%E5%92%8C%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/meiho-basic-medical-b/roof-detail.png"
+    }
+  }
+}
