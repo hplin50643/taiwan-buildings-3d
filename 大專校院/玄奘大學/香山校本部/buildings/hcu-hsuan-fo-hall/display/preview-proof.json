@@ -1,0 +1,112 @@
+{
+  "source_commit": "267ee88fea422b2ea39e2f18e8cadd18033f2615",
+  "pinned_reviewed_original_readme": {
+    "commit": "837425250e85900a2b3418e0d69ada4e219cbe41",
+    "path": "玄奘大學/香山校本部/buildings/hcu-hsuan-fo-hall/README.md",
+    "sha256": "60be4c9bd952582c45578c576aef24870f233d20705202a1de7ffe7cccbf8f2b",
+    "size": 3036
+  },
+  "original_scene_sha256": "89ef410d5d20cd6f5865641452b144e5da984340591e6d69a8df9085fe3dc5d5",
+  "original_scope": "2025 rebuilt appearance approximation, front/rear partial, original tested geometry and rendering assets unchanged",
+  "native_manifest_sha256": "476bdb1466fad63141e1d4c97724eecb2b589409e80fd65aada8e33fc015a10e",
+  "verified_geometry_core_sha256": {
+    "model.stl": "1af5529f868840f1e8c7e70b6b6d6215e913fabde13a221b50c5eb5fb7dac3bf",
+    "model.3mf": "5e3fd95dc2b36e453220b0b5bf5c19726e91306e32f2936b28298ff137aab673",
+    "mesh.json": "7fe0638a61736973d2dc62c4d9488027c127d1586ff839acd5059512df4f4f80",
+    "palette.json": "01190c7e33dbda0300643178502fe652d2e5266033fc9b5e189286e44e306d27"
+  },
+  "views": {
+    "front": {
+      "png": "previews/front.png",
+      "png_sha256": "88c23f4f0e3040193f0e99af85d9389c9396234d5bf95f3a2f688e31aa0c3fad",
+      "png_rgba_sha256": "3f73b3daea293ef0c86e61c769ec150f7729648f88a44fbdc35b2b1391926bf7",
+      "png_size": [
+        1200,
+        1200
+      ],
+      "png_bytes": 1683973,
+      "native_fresh_png_bytes_exact": true,
+      "webp": "display/front-640.webp",
+      "webp_sha256": "0a8f38a130f1f859b6f13cd47559bd4c542e7739cf9691275b803f38f75be748",
+      "webp_size": [
+        640,
+        640
+      ],
+      "webp_bytes": 15314
+    },
+    "rear": {
+      "png": "previews/rear.png",
+      "png_sha256": "9088dab6bb00c48d3c3e792c0e9be928e3b8b764670459ff917a8449c42b2992",
+      "png_rgba_sha256": "f4edf067c0cfc5cb3f2852ae8352ad77dd2950ee2d0bd9b5c7022ac4b408aff3",
+      "png_size": [
+        1200,
+        1200
+      ],
+      "png_bytes": 1680312,
+      "native_fresh_png_bytes_exact": true,
+      "webp": "display/rear-640.webp",
+      "webp_sha256": "9f96411da2c314bcf0450c4d187818e8f20f8a8567d776e96f6a906777f49943",
+      "webp_size": [
+        640,
+        640
+      ],
+      "webp_bytes": 12646
+    },
+    "elevation": {
+      "png": "previews/elevation.png",
+      "png_sha256": "35eb7b37918459695aa64b9abb93ba1bc4838971e9bc57fd23f24b457065b672",
+      "png_rgba_sha256": "9f5e7bba5efabe9da73ada33f7627b8b6890fb1511f338f9be86782dd4571ffb",
+      "png_size": [
+        1200,
+        1200
+      ],
+      "png_bytes": 1560722,
+      "native_fresh_png_bytes_exact": true,
+      "webp": "display/elevation-640.webp",
+      "webp_sha256": "47fd1c9e129255ba7ab6bd179be11deeff8e1d89aa2aa7727f4d0ae90e67591b",
+      "webp_size": [
+        640,
+        640
+      ],
+      "webp_bytes": 6208
+    },
+    "top": {
+      "png": "previews/top.png",
+      "png_sha256": "2c1b934ed9342359a3ecea6cfb60724880aca0f004a96ad725ae6e605642836c",
+      "png_rgba_sha256": "0b690eb1db4dbbcf0cfa6dcd983f02828dd23b50097294ff51abbeb63937332a",
+      "png_size": [
+        1200,
+        1200
+      ],
+      "png_bytes": 1698203,
+      "native_fresh_png_bytes_exact": true,
+      "webp": "display/top-640.webp",
+      "webp_sha256": "e6d53eb4bd39ff79b291680c6c2f8de9af956ffffb3173e9a709f2d93c719a8f",
+      "webp_size": [
+        640,
+        640
+      ],
+      "webp_bytes": 8508
+    },
+    "left_oblique": {
+      "png": "previews/left_oblique.png",
+      "png_sha256": "669c1447e477f7ab1c36edce6f078bbc5b8f6977cef7a7cd5875ac73fd0365aa",
+      "png_rgba_sha256": "ad61b87a89dd528e36e2e05799d847dbefbf0421e99b6568042ce5a2dfa150d3",
+      "png_size": [
+        1200,
+        1200
+      ],
+      "png_bytes": 1690505,
+      "native_fresh_png_bytes_exact": true,
+      "webp": "display/left_oblique-640.webp",
+      "webp_sha256": "d2b59c52e8653c6d364b3240e44ea74eabe02c6ed9d1c02b059c702be2988abb",
+      "webp_size": [
+        640,
+        640
+      ],
+      "webp_bytes": 13100
+    }
+  },
+  "renderer_ascii": "Blender 4.3.2 CPU Cycles 48; actual original opened and front byte-exact, clean capture removes only author-labeled PNG metadata",
+  "webp_quality": 92
+}
