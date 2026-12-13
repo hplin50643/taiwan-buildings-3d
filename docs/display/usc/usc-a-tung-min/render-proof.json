@@ -1,0 +1,163 @@
+{
+  "baseline_commit": "e53b6ddb0bfe7535a34c80652d3d0f4c92220c96",
+  "model_readme": "大專校院/實踐大學/臺北校區/buildings/usc-a-tung-min/README.md",
+  "model_readme_sha256": "d932898127eeb9cdff7654bfa5630dd157c726ed3bc526436f03114f9ad9ee31",
+  "source_ledger": "大專校院/實踐大學/臺北校區/buildings/usc-a-tung-min/SHA256SUMS",
+  "source_ledger_sha256": "b0ba270b3b42e1bfd8007a5f4733335f48d6d161f83e2bf90c705afb4b8dbef9",
+  "render_manifest_sha256": "fddfddf9a2b04a843f4089fe6070e7f1429da07804202f981859ce550bec738b",
+  "renderer_source_sha256": "7720fe75bc05f1fa4e3a748d835e129b906b167cd145087e4fde1a3f593f5327",
+  "renderer": "Blender 4.3.2 Cycles CPU, 32 samples, seed 0, exact PNG bytes",
+  "author_saved_scene_sha256": "e5e6ec1dd717c48832ab42684c9051c767d75e5af78d84cf8699cd6026dfcdfd",
+  "saved_scene_author_qa_exact": {
+    "blender_version": "4.3.2",
+    "mesh_objects": 1,
+    "vertices": 12625,
+    "triangles": 26002,
+    "materials": 7,
+    "coordinates_face_order_and_material_assignments_exact": true,
+    "original_stl_triangle_index_attribute_exact": true,
+    "modifiers": 0,
+    "hidden_geometry_objects": 0,
+    "external_images": [],
+    "real_material_and_vertex_edit_saved_reopened": true,
+    "edited_material": "C01 Light exposed concrete",
+    "original_blend_unchanged_after_edit_test": true,
+    "unit": "millimeters",
+    "scale_length": 0.001
+  },
+  "fresh_strict_3mf_validation_sha256": "0c897889eb9b1a767276314e8fd44b9a9d37346cb0c4fc441731b0d18d16ea96",
+  "fresh_strict_3mf_identical_except_three_generated_package_uuids_sha256": "6dd67dfcd850f326263fc1cc1b244881b7f5ff5c12f0f6110d40c931b93538d5",
+  "fresh_package_check_report_sha256": "697bc08ec3897e9d06b118bb1560ab0813f6019fa769ceb68161b1401b5f14cf",
+  "exact_current_stl_triangle_coordinates": true,
+  "fresh_script_only_rebuild_sha256": {
+    "mesh-data.npz": "00c8d7f71b5fc70b59a7345b2a8cbf97c656ec66402eafa3fb396b2027af87f1",
+    "model.stl": "cdbfa3a393399fc4f7ffeb203559918b97ed4855f217249c38e7f9e93d63b15f",
+    "face-materials.csv": "3b3c6838bdb37d928b0aa9abcf8ef830876e17bcd1b0e684ab83a8bba3bff458",
+    "mapping-rules.json": "4e33a079174425c52e491af79002f656217db3b829a8ccc393d9a4eac1d68a54",
+    "qa/build.json": "4db8c8967504a2ed3a82a40742a7f2f89b602b73fb39c6c54d796e09c0dd4512",
+    "qa/feature-validation.json": "c718c6605b781fd24c9ae83eb2428acf2323f0bd237112599f3d82bb64b1e509",
+    "qa/geometry-validation.json": "c7f109cb3436a53e63dd7e66b284f33a0e6fca8f0081af8887e3fa36d08f5750",
+    "qa/layer-sections.json": "20e49ce7aeed5cef451d2d44691ef81b219beb8da14927e7a2d82d7ff9220b06"
+  },
+  "fresh_geometry_build_toolchain": {
+    "numpy": "2.3.5",
+    "trimesh": "5.1.1",
+    "manifold3d": "3.5.4",
+    "shapely": "2.2.0",
+    "scipy": "1.17.0"
+  },
+  "material_triangle_counts": {
+    "N00": 763,
+    "C01": 3418,
+    "C02": 12278,
+    "C03": 4697,
+    "C04": 2327,
+    "C05": 87,
+    "C06": 2432
+  },
+  "uncertain_material_note": "N00 is unobserved closure or manufactured display base, not an interpretation of hidden west/roof finish; other swatches are uncalibrated.",
+  "source_png_bytes": 12131692,
+  "display_webp_bytes": 152780,
+  "reduction_pct": 98.74065,
+  "images": [
+    {
+      "view": "front",
+      "source": "大專校院/實踐大學/臺北校區/buildings/usc-a-tung-min/previews/front.png",
+      "source_sha256": "2e93eb156382081c1452f966c2ab0f9de780a587850a2876bc1d8649abab065b",
+      "native_output_sha256": "2e93eb156382081c1452f966c2ab0f9de780a587850a2876bc1d8649abab065b",
+      "source_bytes": 1452221,
+      "display": "docs/display/catalog/c89cf2ed81997288e16f9855-640.webp",
+      "display_bytes": 26276,
+      "display_sha256": "bc91ffa3e134efe1c2becc1f4bab7a973a44db60606da2b1a1cd467628f06c8a",
+      "lossless_full_resolution_test_bytes": 528802
+    },
+    {
+      "view": "rear",
+      "source": "大專校院/實踐大學/臺北校區/buildings/usc-a-tung-min/previews/rear.png",
+      "source_sha256": "941316dba1ab32bc5f37f6fa4895fb0578e43e62af5cd368c59635fe7830ae8a",
+      "native_output_sha256": "941316dba1ab32bc5f37f6fa4895fb0578e43e62af5cd368c59635fe7830ae8a",
+      "source_bytes": 1378307,
+      "display": "docs/display/usc/usc-a-tung-min/rear-640.webp",
+      "display_bytes": 22946,
+      "display_sha256": "00e0dd59b6c33ac9bc4e95dbe4b60e647ebdfb8f364411686339619b3340531a",
+      "lossless_full_resolution_test_bytes": 493234
+    },
+    {
+      "view": "oblique",
+      "source": "大專校院/實踐大學/臺北校區/buildings/usc-a-tung-min/previews/oblique.png",
+      "source_sha256": "4d71a5ac9f45bee4fa1f4cf61b07f41280a0ff758960106f05126c9f3a070c57",
+      "native_output_sha256": "4d71a5ac9f45bee4fa1f4cf61b07f41280a0ff758960106f05126c9f3a070c57",
+      "source_bytes": 1347251,
+      "display": "docs/display/usc/usc-a-tung-min/oblique-640.webp",
+      "display_bytes": 17652,
+      "display_sha256": "b66e9b0c337b4a9a0b975056fbf4516c4fd8671190e8b0b7edc82a4719192a7b",
+      "lossless_full_resolution_test_bytes": 397444
+    },
+    {
+      "view": "left",
+      "source": "大專校院/實踐大學/臺北校區/buildings/usc-a-tung-min/previews/left.png",
+      "source_sha256": "88c326c5e0d3eaf1cbde21396f1ce99c3384be08fc9476ce37fd44fdf928a316",
+      "native_output_sha256": "88c326c5e0d3eaf1cbde21396f1ce99c3384be08fc9476ce37fd44fdf928a316",
+      "source_bytes": 1249086,
+      "display": "docs/display/usc/usc-a-tung-min/left-640.webp",
+      "display_bytes": 12128,
+      "display_sha256": "3171909324f922d79dd484086c3148afc1e76e518bb26e5e7621648b8f005f44",
+      "lossless_full_resolution_test_bytes": 269796
+    },
+    {
+      "view": "right",
+      "source": "大專校院/實踐大學/臺北校區/buildings/usc-a-tung-min/previews/right.png",
+      "source_sha256": "cf38cc57e0eaac5d89c337701622961e78236cd16c869b1e7973bcf528184b83",
+      "native_output_sha256": "cf38cc57e0eaac5d89c337701622961e78236cd16c869b1e7973bcf528184b83",
+      "source_bytes": 1290597,
+      "display": "docs/display/usc/usc-a-tung-min/right-640.webp",
+      "display_bytes": 9702,
+      "display_sha256": "abc96fd6c9b82f1e6184ccffacacb8bc82f299ef9a0735dcbae3c3f74e214c0e",
+      "lossless_full_resolution_test_bytes": 305944
+    },
+    {
+      "view": "top",
+      "source": "大專校院/實踐大學/臺北校區/buildings/usc-a-tung-min/previews/top.png",
+      "source_sha256": "67763d52a781ee1c17b2873f3164c542b24b3785ac58eee72545308f016aa346",
+      "native_output_sha256": "67763d52a781ee1c17b2873f3164c542b24b3785ac58eee72545308f016aa346",
+      "source_bytes": 1400820,
+      "display": "docs/display/usc/usc-a-tung-min/top-640.webp",
+      "display_bytes": 9408,
+      "display_sha256": "af423af9d366b432ffbb02002ef3fa637f0a9cd0a99201405d360009b649390f",
+      "lossless_full_resolution_test_bytes": 614854
+    },
+    {
+      "view": "rear-oblique",
+      "source": "大專校院/實踐大學/臺北校區/buildings/usc-a-tung-min/previews/rear-oblique.png",
+      "source_sha256": "5da5476e8bb5a5d262366becf4d88457c6c09d605e0c2a238e4e158239c23b49",
+      "native_output_sha256": "5da5476e8bb5a5d262366becf4d88457c6c09d605e0c2a238e4e158239c23b49",
+      "source_bytes": 1331345,
+      "display": "docs/display/usc/usc-a-tung-min/rear-oblique-640.webp",
+      "display_bytes": 19246,
+      "display_sha256": "cc291d66b526002f0f722fd2cbe7795c4ad61b640a6d60bd4c9578bd1d63a6fc",
+      "lossless_full_resolution_test_bytes": 346934
+    },
+    {
+      "view": "underside",
+      "source": "大專校院/實踐大學/臺北校區/buildings/usc-a-tung-min/previews/underside.png",
+      "source_sha256": "962867e86a23ad6a1ff8661fe17aab0a432f143d3a1148c7be8b79f1342104bb",
+      "native_output_sha256": "962867e86a23ad6a1ff8661fe17aab0a432f143d3a1148c7be8b79f1342104bb",
+      "source_bytes": 1215491,
+      "display": "docs/display/usc/usc-a-tung-min/underside-640.webp",
+      "display_bytes": 9304,
+      "display_sha256": "a60f8379fb87b6ca923ec1d1171f69ed09ccff7158774af348dc85895f66dfd9",
+      "lossless_full_resolution_test_bytes": 259168
+    },
+    {
+      "view": "low-front",
+      "source": "大專校院/實踐大學/臺北校區/buildings/usc-a-tung-min/previews/low-front.png",
+      "source_sha256": "baa82a5e951f2b5b68bbc4bb08a82f37d4697177d20ed005fe364c1168aae1e2",
+      "native_output_sha256": "baa82a5e951f2b5b68bbc4bb08a82f37d4697177d20ed005fe364c1168aae1e2",
+      "source_bytes": 1466574,
+      "display": "docs/display/usc/usc-a-tung-min/low-front-640.webp",
+      "display_bytes": 26118,
+      "display_sha256": "f7606915a0dd8e0feb48b6fc27e27b75fcf86ed707a3e4beb7e1a6d4c0d541df",
+      "lossless_full_resolution_test_bytes": 557874
+    }
+  ]
+}
