@@ -1,0 +1,219 @@
+{
+  "archive_commit": "61a427ca4a83cfb21aef3d9adf330b493546b0b6",
+  "archive_ledger": "https://github.com/hplin50643/taiwan-buildings-3d/blob/61a427ca4a83cfb21aef3d9adf330b493546b0b6/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E6%AD%A3%E5%A4%A7%E5%AD%B8/%E6%B0%91%E9%9B%84%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ccu-gao-gazebo/SHA256SUMS",
+  "archive_ledger_sha256": "b0817d314670fb74d582c5395d11271be457e6561d1f304a9745113c1470e6dd",
+  "core": {
+    "mesh-data.npz": "c8dfcfb454c4525e74915f6cd966244898e79c4f31e1aaf5be721be8d02c133e",
+    "render_model.py": "92c9f73a87e692dd7a95fed0b79247fd7f79dcd0485fdf489be803ef6017d599",
+    "render-manifest.json": "32d528c15cc06bee52cc68e9d963030054315028df664a89c17c7d5b2ca4aff2",
+    "FRAMING-QA.json": "1e03e7c19069aeffb1c9a1a5594b3166c6fdbda150b5c0547de72821a97775b3",
+    "model.3mf": "92b7dca6cc7da140d9e866d34a73bdc63aa45256814beb7bdbb94c9ba1237de9",
+    "model.stl": "e376660d2d9aa6126eeb0e0c9ed1cd76c8a50a6c572b143e2af46919d37f08c8",
+    "construction-parts.json": "f8cfc49721a06b975db4ff7cce069487725bf067a267fe2bf92b7e4403b95a0e",
+    "editable-parts.json": "ec1034c047053bae3701747954b188d7c43f6916f9c0cb6cc18cad949d063c15",
+    "scene.blend": "a8cdf1ee40296d06a0a743718f253577f6fa26229c80d6e96fa6d2247c44e694",
+    "BLEND-QA.json": "1aa2815c2e5c022ddaf63b871e94de2c82e7be7df5d64cb64f8a3b6b6becaa56"
+  },
+  "views": [
+    {
+      "view": "front",
+      "historical_png": "previews/front.png",
+      "historical_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/61a427ca4a83cfb21aef3d9adf330b493546b0b6/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E6%AD%A3%E5%A4%A7%E5%AD%B8/%E6%B0%91%E9%9B%84%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ccu-gao-gazebo/previews/front.png",
+      "png_sha256": "ffc1d34e5d11615dd16f0b6088460a82417599fe2a521563bf47ecae4b2e1c10",
+      "png_bytes": 1270645,
+      "replacement": "previews/front.webp",
+      "sha256": "d9ea7a728065cd9dfb64b56a0bdb5fbbc8700912f16498628000f5e020a42cf5",
+      "bytes": 394508,
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "ea836a837cc21c18ba564119717ec39f8355f38dfbf4e5491de026f654f5f209",
+      "camera_record": {
+        "name": "front",
+        "camera": [
+          -210,
+          -300,
+          185
+        ],
+        "target": [
+          0,
+          -8,
+          50
+        ],
+        "ortho_scale": 270,
+        "elevation_degrees": 20.573217691760398,
+        "yaw_from_front_degrees": 35.722860662065294
+      },
+      "rerender_rgba_exact": true,
+      "rerender_encoded_png_exact": false
+    },
+    {
+      "view": "front_elevation",
+      "historical_png": "previews/front_elevation.png",
+      "historical_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/61a427ca4a83cfb21aef3d9adf330b493546b0b6/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E6%AD%A3%E5%A4%A7%E5%AD%B8/%E6%B0%91%E9%9B%84%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ccu-gao-gazebo/previews/front_elevation.png",
+      "png_sha256": "bbc82ef1536fe36f5c5b8de4ce3d7b3fe73da4c1f4476b522152dfd87122f995",
+      "png_bytes": 1180911,
+      "replacement": "previews/front_elevation.webp",
+      "sha256": "26f10284d348b96561faaca849b6be7fecc5f93d80f76b9a1b64c5ebccbcc206",
+      "bytes": 302996,
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "5449acb3cb3b59df338caaea27d16aeeef07854ff74beba585d8e284e68f987c",
+      "camera_record": {
+        "name": "front_elevation",
+        "camera": [
+          0,
+          -350,
+          52
+        ],
+        "target": [
+          0,
+          0,
+          52
+        ],
+        "ortho_scale": 210,
+        "elevation_degrees": 0.0,
+        "yaw_from_front_degrees": 0.0
+      },
+      "rerender_rgba_exact": true,
+      "rerender_encoded_png_exact": false
+    },
+    {
+      "view": "rear",
+      "historical_png": "previews/rear.png",
+      "historical_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/61a427ca4a83cfb21aef3d9adf330b493546b0b6/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E6%AD%A3%E5%A4%A7%E5%AD%B8/%E6%B0%91%E9%9B%84%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ccu-gao-gazebo/previews/rear.png",
+      "png_sha256": "3318dc486562a414482c67e075c61d7084a6612f54cf2137b1f0f9f9073b2b35",
+      "png_bytes": 1260163,
+      "replacement": "previews/rear.webp",
+      "sha256": "04d846407e80d14255ac76c223541dd49a8df0623f3e80b60fc787cfc63c620f",
+      "bytes": 380024,
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "3d8c2884f03a53859336ad28a4a744a22f251a73a6cbe80df6806ed269183628",
+      "camera_record": {
+        "name": "rear",
+        "camera": [
+          220,
+          300,
+          175
+        ],
+        "target": [
+          0,
+          -5,
+          50
+        ],
+        "ortho_scale": 270,
+        "elevation_degrees": 18.386250266427428,
+        "yaw_from_front_degrees": 35.8033441083711
+      },
+      "rerender_rgba_exact": true,
+      "rerender_encoded_png_exact": false
+    },
+    {
+      "view": "left_end",
+      "historical_png": "previews/left_end.png",
+      "historical_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/61a427ca4a83cfb21aef3d9adf330b493546b0b6/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E6%AD%A3%E5%A4%A7%E5%AD%B8/%E6%B0%91%E9%9B%84%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ccu-gao-gazebo/previews/left_end.png",
+      "png_sha256": "a29b7d1f21364ad5bffc5eca69c10c97b997b26f1ffdf8a086a1dad1bda73af3",
+      "png_bytes": 1163059,
+      "replacement": "previews/left_end.webp",
+      "sha256": "28166693b4c6702e9ce3958c7fe572aa65349b6246ef0701b8b2831398605df4",
+      "bytes": 250680,
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "ad52e0a3ab75431ca65dc7e4f220c48be8fde8d663e80983e8e8a2cc7fa32ae2",
+      "camera_record": {
+        "name": "left_end",
+        "camera": [
+          -350,
+          0,
+          70
+        ],
+        "target": [
+          0,
+          -8,
+          50
+        ],
+        "ortho_scale": 270,
+        "elevation_degrees": 3.269635779328817,
+        "yaw_from_front_degrees": 88.69061018058945
+      },
+      "rerender_rgba_exact": true,
+      "rerender_encoded_png_exact": false
+    },
+    {
+      "view": "top",
+      "historical_png": "previews/top.png",
+      "historical_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/61a427ca4a83cfb21aef3d9adf330b493546b0b6/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E6%AD%A3%E5%A4%A7%E5%AD%B8/%E6%B0%91%E9%9B%84%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ccu-gao-gazebo/previews/top.png",
+      "png_sha256": "0373ea07f585fdddb2e3b3a2e339b48b3f3e81731ce7197087ad4e5efa0df3d6",
+      "png_bytes": 1377821,
+      "replacement": "previews/top.webp",
+      "sha256": "fa3fbaf951de360f64db2cf075b4df1f99b74a79e375247ff898b72b79ac04db",
+      "bytes": 524434,
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "49b02a16aba84d8cf743608faef3c27c31f50b9e23e1ac190d893517aab5b064",
+      "camera_record": {
+        "name": "top",
+        "camera": [
+          0,
+          -8,
+          380
+        ],
+        "target": [
+          0,
+          -8,
+          0
+        ],
+        "ortho_scale": 240,
+        "elevation_degrees": 90.0,
+        "yaw_from_front_degrees": 0.0
+      },
+      "rerender_rgba_exact": true,
+      "rerender_encoded_png_exact": false
+    },
+    {
+      "view": "entry_detail",
+      "historical_png": "previews/entry_detail.png",
+      "historical_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/61a427ca4a83cfb21aef3d9adf330b493546b0b6/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E6%AD%A3%E5%A4%A7%E5%AD%B8/%E6%B0%91%E9%9B%84%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ccu-gao-gazebo/previews/entry_detail.png",
+      "png_sha256": "3e94b3dca582031e6ed08fd0e132022d1246eb9c7478f44d188d7293abe02770",
+      "png_bytes": 1681193,
+      "replacement": "previews/entry_detail.webp",
+      "sha256": "8ed837cc9a816489e7b330e5de8482be9fe48349be0085cb0e44c771201ff993",
+      "bytes": 909744,
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "f8a89955bb699c87da99b8f9554eaa916af64cc7074c78d0026f139c81db560d",
+      "camera_record": {
+        "name": "entry_detail",
+        "camera": [
+          -120,
+          -280,
+          100
+        ],
+        "target": [
+          -10,
+          -55,
+          28
+        ],
+        "ortho_scale": 130,
+        "elevation_degrees": 16.03904339823717,
+        "yaw_from_front_degrees": 26.05349531049095
+      },
+      "rerender_rgba_exact": true,
+      "rerender_encoded_png_exact": false
+    }
+  ],
+  "scope": "all six current native renders; no geometry or material edit; original Blender 4.3.2 / six fresh views proven decoded equality, independently reopened signed front matches; PNG output is temporary during rebuild",
+  "legacy_display_proof": "https://github.com/hplin50643/taiwan-buildings-3d/blob/61a427ca4a83cfb21aef3d9adf330b493546b0b6/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E6%AD%A3%E5%A4%A7%E5%AD%B8/%E6%B0%91%E9%9B%84%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ccu-gao-gazebo/display/preview-proof.json"
+}
