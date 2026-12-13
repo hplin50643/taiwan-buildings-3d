@@ -1,0 +1,42 @@
+{
+  "base_commit": "d2c8933a82ffa5b177f72aa2e18f1dab048f6982",
+  "source": {
+    "path": "previews/front.png",
+    "size": 1270645,
+    "sha256": "ffc1d34e5d11615dd16f0b6088460a82417599fe2a521563bf47ecae4b2e1c10",
+    "dimensions": [
+      1200,
+      900
+    ],
+    "rgba_sha256": "ea836a837cc21c18ba564119717ec39f8355f38dfbf4e5491de026f654f5f209"
+  },
+  "binding": {
+    "scene.blend": "a8cdf1ee40296d06a0a743718f253577f6fa26229c80d6e96fa6d2247c44e694",
+    "mesh-data.npz": "c8dfcfb454c4525e74915f6cd966244898e79c4f31e1aaf5be721be8d02c133e",
+    "render_model.py": "92c9f73a87e692dd7a95fed0b79247fd7f79dcd0485fdf489be803ef6017d599",
+    "render-manifest.json": "32d528c15cc06bee52cc68e9d963030054315028df664a89c17c7d5b2ca4aff2",
+    "BLEND-QA.json": "1aa2815c2e5c022ddaf63b871e94de2c82e7be7df5d64cb64f8a3b6b6becaa56",
+    "FRAMING-QA.json": "1e03e7c19069aeffb1c9a1a5594b3166c6fdbda150b5c0547de72821a97775b3"
+  },
+  "native_blender": "4.3.2",
+  "fresh_render_rgba_exact": true,
+  "original_scene_reopen_rgba_exact": true,
+  "display": {
+    "path": "大專校院/國立中正大學/民雄校本部/buildings/ccu-gao-gazebo/display/front-640.webp",
+    "sha256": "186c6ff4015d9b457eff03941a88ffa04bf392a1f988c1b8b42d68cc5692d64f",
+    "size": 11514,
+    "dimensions": [
+      640,
+      480
+    ],
+    "conversion": {
+      "resampling": "LANCZOS",
+      "format": "WebP",
+      "quality": 92,
+      "method": 6,
+      "exact": true
+    },
+    "pillow": "13.0.0",
+    "libwebp": "1.6.0"
+  }
+}
