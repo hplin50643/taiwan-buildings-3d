@@ -1,0 +1,123 @@
+{
+  "schema": "nthu-bamboo-display-webp-v1",
+  "base": "ef363c60a68695279d4cc7f35bdd0b6bc947a8a9",
+  "archive_package_ledger": "https://github.com/hplin50643/taiwan-buildings-3d/blob/ef363c60a68695279d4cc7f35bdd0b6bc947a8a9/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-north-gate-bamboo-slip-pillar/SHA256SUMS",
+  "archive_package_ledger_sha256": "26991bc000ca82e2844ec70db431a3b48e2e11fb0602704993a0a0f847e60a05",
+  "archive_readme": "https://github.com/hplin50643/taiwan-buildings-3d/blob/ef363c60a68695279d4cc7f35bdd0b6bc947a8a9/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-north-gate-bamboo-slip-pillar/README.md",
+  "archive_readme_sha256": "df0bd0c580ab61d36c2f66bd0ea75f569612a66a23cb8eef10e3b9367bd77ac9",
+  "render_manifest_sha256": "c81c17235f723d0bcbcf3dde9e3efeae1844109f0f9f406d28c61036bece3bd8",
+  "model_and_scene_sha256": {
+    "scene.blend": "016f3cae92b2944a275211ac37fb5292c4236e6ac9b773af17adb3949ddad5f3",
+    "model.stl": "21cab735fdf74acce02d7b3e2c42c44cec49009d6c446b44646c8e98badf7c56",
+    "model.3mf": "5a93fcb4edfcf84d43f12e85e65c83e0e19a9fdfd679df287972cd2acbbd60dc",
+    "mesh.json": "3fa21d58380e67e028079a1a1f153d4904519d8ee0c49a2b592579b6f27a8c5a",
+    "palette.json": "658841def76698da090b9b92e6d0f0fe7fe9c759ed09aade61d08f451e282d58"
+  },
+  "views": {
+    "front": {
+      "source": "previews/front.png",
+      "source_bytes": 1507818,
+      "png_sha256": "0909285aa6296d24bdea1b59c55ce0e13fd3acf6d752ff307e8d0625f2523782",
+      "rgba_sha256": "ef31083f466e2222eab0ccfa24a81def713c2993a6c2d455536961f56e03f395",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "alpha_range": [
+        255,
+        255
+      ],
+      "webp": "previews/display/front-640.webp",
+      "webp_sha256": "654c1183eb97ed2ce6df2dc42662fe4609230c7fcc950db1f4ccf90d4ec2a046",
+      "webp_bytes": 4246,
+      "webp_dimensions": [
+        640,
+        640
+      ]
+    },
+    "elevation": {
+      "source": "previews/elevation.png",
+      "source_bytes": 1463665,
+      "png_sha256": "0484cb7e3ef6344b44924f51b103818142e345968026c35968661a4086b1ee83",
+      "rgba_sha256": "68b3120814084d85345085cf772c6305b492d10ece6d68bd6449b4e97e272fd7",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "alpha_range": [
+        255,
+        255
+      ],
+      "webp": "previews/display/elevation-640.webp",
+      "webp_sha256": "21542d11b461af10960b10be18555a6fa3619c8d086203f07240346b242e6e49",
+      "webp_bytes": 2188,
+      "webp_dimensions": [
+        640,
+        640
+      ]
+    },
+    "rear": {
+      "source": "previews/rear.png",
+      "source_bytes": 1507139,
+      "png_sha256": "4b628dd82f2cd538aef6b7040fab363bed48c27509abdc4b72fcf974bbacf3b4",
+      "rgba_sha256": "eb29c4e82362f3b39ab27fb6aeb490ce8bb2cac82c5057970e54498758979c21",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "alpha_range": [
+        255,
+        255
+      ],
+      "webp": "previews/display/rear-640.webp",
+      "webp_sha256": "dec7b624db9e57ce29139f6adef4792a13b1cb1cd87621353a8acbf9ec219a3d",
+      "webp_bytes": 4298,
+      "webp_dimensions": [
+        640,
+        640
+      ]
+    },
+    "top": {
+      "source": "previews/top.png",
+      "source_bytes": 1602094,
+      "png_sha256": "8d74ce1c356de42b0e706f8091541f856dd3e42f89098097d00bde53e6aef5a3",
+      "rgba_sha256": "3c2771c80198a004792604f4d6e3c764cca14cbbc43a78deeec9801a9f60db87",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "alpha_range": [
+        255,
+        255
+      ],
+      "webp": "previews/display/top-640.webp",
+      "webp_sha256": "80151104ee735bc9091fb3672aa9599249ca42b3262fe2796843a1c1ad36bf5e",
+      "webp_bytes": 2708,
+      "webp_dimensions": [
+        640,
+        640
+      ]
+    },
+    "left_oblique": {
+      "source": "previews/left_oblique.png",
+      "source_bytes": 1507737,
+      "png_sha256": "4e4229568e03233b723d1b6f5e397d36b42bfcd8a9dafdd31b0350b9d439b134",
+      "rgba_sha256": "320b1a5c169ec9c50ab94441a6ee76a9311ae088f98c8916aa6324dcafb72ea4",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "alpha_range": [
+        255,
+        255
+      ],
+      "webp": "previews/display/left_oblique-640.webp",
+      "webp_sha256": "f0de396271cfadf39e5220f92fe5842ca5babdfbefad8c59e27eb73fafe8ebb8",
+      "webp_bytes": 4216,
+      "webp_dimensions": [
+        640,
+        640
+      ]
+    }
+  }
+}
