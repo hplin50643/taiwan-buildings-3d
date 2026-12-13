@@ -1,0 +1,55 @@
+{
+  "scope": "Institutional display cover only. Source bytes, geometry, colors/materials, release, reference slice, QA and manufacturing restrictions untouched.",
+  "source": {
+    "published_commit": "56c826d1ca574f0b43e2d46e547eadb662004242",
+    "path": "../../manufacturing/fill-hidden-gaps/previews/front.png",
+    "immutable_public_raw": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/56c826d1ca574f0b43e2d46e547eadb662004242/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-macronix-building/manufacturing/fill-hidden-gaps/previews/front.png",
+    "png_sha256": "752e1aee4a834f52890832f3df222b0a68ef8b151f341e090a2da9f0baf064a8",
+    "png_bytes": 956891,
+    "dimensions": [
+      1000,
+      780
+    ],
+    "variant_stl_sha256": "6801f9c41c9fd986df4167523ec36195e715d6a38a680c09aff002cba1351b2a",
+    "scene_sha256": "b5572dd606b209d9327d8ccc64efa5d5d583cc7d5509d0d8c413aed996d2d921",
+    "bindings": [
+      "../../hash-manifest.json",
+      "../../publication/geometry-preview-bindings.json",
+      "../../publication/independent-review-8758/identity.json",
+      "../../manufacturing/fill-hidden-gaps/qa/render-manifest.json"
+    ]
+  },
+  "webp": {
+    "file": "fill-hidden-gaps-6801-front-640.webp",
+    "bytes": 5822,
+    "sha256": "1815fddf848d3f22a6cb9d8df7813b152cd3f98f76781fb725fb97a1e97ffc4e",
+    "dimensions": [
+      640,
+      499
+    ],
+    "encoding": {
+      "resize": "Lanczos",
+      "max_size": [
+        640,
+        640
+      ],
+      "color": "RGB",
+      "quality": 83,
+      "method": 6
+    }
+  },
+  "native_context": {
+    "blender": "5.2.2 LTS",
+    "build": "d13f752e3b9c",
+    "geometry_triangles_exact": 3974,
+    "new_render_scope": "author renderer from released STL and reopened released Blender scene agree with each other, not exactly with the frozen published PNG",
+    "published_png_rgba_sha256": "2e9767aae8818d38832f6209c5025519793fa884a538ebd43cf141fb16c52310",
+    "fresh_rgba_sha256": "2606eccf77a0f4c910c257cd9433bae1fbd03fafdfbc094aba51d85db01d5e3a",
+    "different_pixels": 51,
+    "total_pixels": 780000,
+    "different_color_channels": 102,
+    "max_absolute_channel_difference_8bit": 3,
+    "new_renders_used_as_cover_source": false
+  },
+  "manufacturing_status": "Conditional reference-slice review only, NOT-MACHINE-READY; no physical print test. All original conditions and links remain."
+}
