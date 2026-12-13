@@ -2,19 +2,17 @@
 
 ## 模型預覽
 
-| 廣場側正面 | 背面／L 形內側 | 高翼自由端外梯 |
+| 視角 1 | 視角 2 | 視角 3 |
 | --- | --- | --- |
-| [![廣場側正面](previews/front.png)](previews/front.png) | [![背面](previews/rear.png)](previews/rear.png) | [![高翼端部](previews/left.png)](previews/left.png) |
-| 圖書館草地側 | 正交屋頂 | 雙翼整體斜視 |
-| [![圖書館草地側](previews/right.png)](previews/right.png) | [![屋頂](previews/top.png)](previews/top.png) | [![整體斜視](previews/oblique.png)](previews/oblique.png) |
-| 反向斜視／內側 | 圖書館端部外梯 | 一樓凸體／二樓退縮局部 |
-| [![反向斜視](previews/rear-oblique.png)](previews/rear-oblique.png) | [![圖書館端梯](previews/library-end.png)](previews/library-end.png) | [![教室凸體局部](previews/pods-detail.png)](previews/pods-detail.png) |
+| [![廣場側正面](previews/front-640.webp)](previews/front.webp)<br>廣場側正面 | [![背面](previews/rear-640.webp)](previews/rear.webp)<br>背面／L 形內側 | [![高翼端部](previews/left-640.webp)](previews/left.webp)<br>高翼自由端外梯 |
+| [![圖書館草地側](previews/right-640.webp)](previews/right.webp)<br>圖書館草地側 | [![屋頂](previews/top-640.webp)](previews/top.webp)<br>正交屋頂 | [![整體斜視](previews/oblique-640.webp)](previews/oblique.webp)<br>雙翼整體斜視 |
+| [![反向斜視](previews/rear-oblique-640.webp)](previews/rear-oblique.webp)<br>反向斜視／內側 | [![圖書館端梯](previews/library-end-640.webp)](previews/library-end.webp)<br>圖書館端部外梯 | [![教室凸體局部](previews/pods-detail-640.webp)](previews/pods-detail.webp)<br>一樓凸體／二樓退縮局部 |
 
 **一套完整相連的 A 棟主要外觀：五層教學／行政翼＋三層圖書館翼。** 本模型是依歷史照片與校方圖面建立的有界定近似，不是測繪、精確竣工復原或 2026 現況模型。
 
 ## 九個實際模型視角
 
-下列均由交付網格與面材質實際渲染，沒有來源照片貼圖。方位只採相對立面，不代表已驗證的正北。局部圖刻意裁切以看清一樓凸體與二樓退縮。
+上方九張圖均由交付網格與面材質實際渲染，沒有來源照片貼圖。方位只採相對立面，不代表已驗證的正北。局部圖刻意裁切以看清一樓凸體與二樓退縮。點圖可開啟原尺寸無失真 WebP；[現行像素校驗與舊 PNG 固定連結](qa/webp-migration.json)。
 
 
 ## 檔案
@@ -43,7 +41,7 @@
 
 ## 列印與實際驗證
 
-交付網格為單一連通、封閉且正體積的面材質實體；各格式的實際座標、三角面與顏色另做讀回比較。Blend 與 3MF 均測試了另存副本、修改真實頂點與材質、重開確認；原件未被編輯測試改動。數值報告見 [網格／切層](qa/geometry-validation.json)、[開口檢查](qa/feature-validation.json)、[相交檢查](qa/self-intersection-validation.json)、[檢查器正反例](qa/self-intersection-controls.json)、[3MF](qa/3mf-validation.json)、[Blend](qa/blend-validation.json)、[乾淨輸入重建比較](qa/rebuild-validation.json)。
+交付網格為單一連通、封閉且正體積的面材質實體；各格式的實際座標、三角面與顏色另做讀回比較。Blend 與 3MF 均測試了另存副本、修改真實頂點與材質、重開確認；原件未被編輯測試改動。數值報告見 [網格／切層](qa/geometry-validation.json)、[開口檢查](qa/feature-validation.json)、[相交檢查](qa/self-intersection-validation.json)、[檢查器正反例](qa/self-intersection-controls.json)、[3MF](qa/3mf-validation.json)、[Blend](qa/blend-validation.json)、[原版乾淨輸入重建紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/d56f7718ae26d5a86ca849debc1831ab66b71282/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E8%8F%AF%E7%A6%8F%E9%9F%B3%E7%A5%9E%E5%AD%B8%E7%A0%94%E7%A9%B6%E5%AD%B8%E9%99%A2/%E5%85%AB%E5%BE%B7%E6%A0%A1%E5%8D%80/buildings/ces-truth-teaching-building/qa/rebuild-validation.json)。[現行 WebP 重建比較](qa/current-webp-rebuild.json)。
 
 **這不是免支撐或已試印保證。** 已做 0.2 mm 層高情境的封閉剖面預檢，但未生成實際擠出路徑，也未實體試印。入口上方、上層懸挑、凹陽台、外梯與欄杆要評估支撐；約 0.48–0.52 mm 的薄框／細桿已為顯示與製作而增厚，仍可能需要放大、樹脂列印或另作製造調整。實心室內的約 1.47 L 幾何體積不是耗材估算。3MF 顏色可能需要在切片器重新指派耗材。
 
@@ -60,7 +58,7 @@ python source/compare_rebuild.py --original . --fresh rebuilt \
   --report rebuilt/qa/rebuild-comparison.json
 ```
 
-相同已驗證版本／CPU 渲染設定下，重建比較要求頂點／面／材質陣列及 STL bytes 一致，九張 PNG pixels 與 bytes 一致。Blend/3MF 容器時間資訊可不同，改以實際讀回的幾何及面材質驗證；不同軟體版本的渲染不保證 byte 相同。
+相同已驗證版本／CPU 渲染設定下，重建比較要求頂點／面／材質陣列及 STL bytes 一致，九張現行原尺寸 WebP 與新輸出 PNG 的解碼 RGBA 像素一致。Blend/3MF 容器時間資訊可不同，改以實際讀回的幾何及面材質驗證；不同軟體版本的渲染不保證 byte 相同。
 
 ## 主要來源與權利
 
