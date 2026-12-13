@@ -6,12 +6,12 @@
 
 | 總覽 | 背側 | 正面 |
 |---|---|---|
-|[![總覽](../../../../../docs/display/catalog/d1d227ebc522e6c306d169c9-640.webp)](preview.png)|[![背側](display/rear-640.webp)](rear.png)|[![正面](display/front-640.webp)](front.png)|
-|[![背面](display/back-640.webp)](back.png)|[![西側](display/west-640.webp)](west.png)|[![東側](display/east-640.webp)](east.png)|
-|[![頂面](display/top-640.webp)](top.png)|[![短端屋沿](display/entry-detail-640.webp)](entry-detail.png)|[![原短端與長面](display/facade-detail-640.webp)](facade-detail.png)|
-|[![原平屋頂](display/roof-detail-640.webp)](roof-detail.png)|||
+|[![總覽](../../../../../docs/display/catalog/d1d227ebc522e6c306d169c9-640.webp)](display/full/preview.webp)|[![背側](display/rear-640.webp)](display/full/rear.webp)|[![正面](display/front-640.webp)](display/full/front.webp)|
+|[![背面](display/back-640.webp)](display/full/back.webp)|[![西側](display/west-640.webp)](display/full/west.webp)|[![東側](display/east-640.webp)](display/full/east.webp)|
+|[![頂面](display/top-640.webp)](display/full/top.webp)|[![短端屋沿](display/entry-detail-640.webp)](display/full/entry-detail.webp)|[![原短端與長面](display/facade-detail-640.webp)](display/full/facade-detail.webp)|
+|[![原平屋頂](display/roof-detail-640.webp)](display/full/roof-detail.webp)|||
 
-縮圖為現行補色模型的 WebP；點圖可看同角度的原尺寸 PNG。[預覽來源與校驗](display/preview-proof.json)。
+縮圖為現行補色模型的 WebP；點圖可看同角度的原尺寸無損 WebP。[歷史 PNG、圖像與重繪查核](CHECKSUM-SCOPE.md)。
 
 ## 材色範圍
 同 `ntue-mingde` 原項目，same-item、count_delta=0。**2150原三角面、STL與build_model.py字節不變**，不切面或加隱蔽窗。原公開包沒有OBJ，不因code會輸出而假稱保留。
@@ -31,7 +31,7 @@
 ## 重建與 QA
 原 `build_model.py` → `colorize_model.py` → `export_appearance.py` → `validate_color.py`；Blender `render_color.py`／`verify_color_scene.py`。
 完整隔離原build＋color重建、原bytes／全三角multiset、閉合正體積、3MF面材、scene重開、十圖1200×900及圖文hash核對。程序不代替人工來源核對。
-原README／previews／validation／render保留歷程，不冒充新QA；沒有刪檔。
+原README／previews／validation／render保留歷程，不冒充新QA；舊原尺寸展示 PNG 固定封存，不再重複放在現行模型目錄。
 
 ## English scope
 Partial only:2 complete short end vertical roof fascia faces mediumgray;2148 otherfacesneutral. Original2150 triangles unchanged;no originalOBJ. Captureunknown;2023documentdate notcamera date.2022waterproofingnote does not establish roofshape/color changes. Original narrow three-storey approximation and staggered circularwindows retained. Not testprinted or validatedfilament slicing.
