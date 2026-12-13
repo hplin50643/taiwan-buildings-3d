@@ -4,7 +4,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![實際模型正面斜視](previews/front.png) |  |  |
+| [![實際模型正面斜視](previews/display/front-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/ef363c60a68695279d4cc7f35bdd0b6bc947a8a9/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-north-gate-bamboo-slip-pillar/previews/front.png)<br>正面斜視 | [![背面](previews/display/rear-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/ef363c60a68695279d4cc7f35bdd0b6bc947a8a9/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-north-gate-bamboo-slip-pillar/previews/rear.png)<br>背面 | [![正立面](previews/display/elevation-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/ef363c60a68695279d4cc7f35bdd0b6bc947a8a9/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-north-gate-bamboo-slip-pillar/previews/elevation.png)<br>正立面 |
+| [![俯視](previews/display/top-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/ef363c60a68695279d4cc7f35bdd0b6bc947a8a9/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-north-gate-bamboo-slip-pillar/previews/top.png)<br>俯視 | [![左斜視](previews/display/left_oblique-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/ef363c60a68695279d4cc7f35bdd0b6bc947a8a9/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-north-gate-bamboo-slip-pillar/previews/left_oblique.png)<br>左斜視 |  |
+
+點擊縮圖可開啟同一視角的原尺寸渲染。[縮圖與原始渲染的校驗](previews/display/proof.json)。
 
 1977 年楊英風設計北校門地標的獨立外觀近似，**不是整座北校門、清華門或新光廊重建**。
 
@@ -13,11 +16,6 @@
 - [生成器](build_model.py) · [渲染器](render_model.py) · [材質表](palette.json)
 - [正面斜視](previews/front.png) · [背面](previews/rear.png) · [正立面](previews/elevation.png) · [俯視](previews/top.png) · [左斜視](previews/left_oblique.png)
 - [來源與取捨](SOURCES.md) · [列印限制與 QA](QA.md)
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 背面<br>![背面](previews/rear.png) | 正立面<br>![正立面](previews/elevation.png) | 俯視<br>![俯視](previews/top.png) |
-| 左斜視<br>![左斜視](previews/left_oblique.png) |  |  |
 
 三種獨立命名展示材質可換色，3MF 顏色不是列印機料槽指派。保留三片**等高**平行牆體的外形、兩道側面淺凹縫，以及照片中三組雙橫飾。凹縫有實心背板，並非貫通孔；內部採加厚實體，不聲稱重建真實結構。正面校名字體刻意省略，以避免臆造書法與細碎凸字。背面平整簡化，沒有鏡像文字。
 
