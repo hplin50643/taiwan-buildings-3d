@@ -1,0 +1,338 @@
+{
+  "approved_release_fixed_commit": "d56f7718ae26d5a86ca849debc1831ab66b71282",
+  "webp_pixels_from": "immutable, checksum-locked public approved PNGs; Linux rerenders were diagnostics only",
+  "release_artifacts": {
+    "README.md": "11f09adfe40b5f4f586b96b79748a02b0692a66450862c6a0225efbcab7bd00a",
+    "SHA256SUMS.txt": "077da665b0449f19b95c9210ed69fbf1a0e0e471b327e6d8c4c89c7d1f6dea3b",
+    "model.stl": "42097fab9a62dccd4042ba18bc49d3c5b9a44e66ff71e91962e68b56d74bc8b1",
+    "scene.blend": "c5d42d7d383802efe0a4afb7001f8cd6ae21057d3e090a0ee51a2ad21d65ea19",
+    "source/render_preview.py": "b8f0acfaf8885cd3332a95ef73d982f4f4d1aa47d7c6119256c9926c3981ca5f",
+    "toolchain.json": "cd661dacfc5d3cdab42c18c4e4f7faf7a8e4598451c8575468f37091922d93b0",
+    "previews/render-manifest.json": "1d303ca2e7bf7ee7f735d23a8a235b972cbaa65a2b15e0d59410aae1e45f8f85",
+    "qa/public-review/PUBLIC-SHA256SUMS.txt": "cbb59d7d5c62d82640f2c8596c5328f61f09d54db56e3e0e544f4ebfacf54900",
+    "qa/publication/rebuild-scene-preview-binding.json": "2867675bfbdec18c152023183fb029a4c90e8aa9da06380fe46ae7ef2c1a88d8"
+  },
+  "native_linux_diagnostics": {
+    "Blender": "5.2.2 LTS",
+    "build": "d13f752e3b9c",
+    "exact_stl_scene_triangles": 1290,
+    "one_model_object": true,
+    "unpacked_external_images": 0,
+    "same_camera_specs": true,
+    "different_pixels_passed_as_exact": false,
+    "views": {
+      "front": {
+        "same_rgba": false,
+        "same_alpha": true,
+        "different_pixels": 740,
+        "gt4_pixels": 0,
+        "gt16_pixels": 0,
+        "max_rgb_delta": 2,
+        "mean_abs_rgb_delta": 0.0002111111111111111,
+        "linux_rgba_sha256": "42c0cb87d9bf3e8827674eb7d295db17139e3f6e11d0df5b6fc791a2567f23b7",
+        "scene_and_source_rgba_identical": true
+      },
+      "rear": {
+        "same_rgba": false,
+        "same_alpha": true,
+        "different_pixels": 437,
+        "gt4_pixels": 0,
+        "gt16_pixels": 0,
+        "max_rgb_delta": 1,
+        "mean_abs_rgb_delta": 0.00012361111111111112,
+        "linux_rgba_sha256": "28b0a01c8b8b0473f1b8fb3d20c4f262c06b1c6a07374b18044b49bbbdc472a5",
+        "scene_and_source_rgba_identical": true
+      },
+      "deck-end": {
+        "same_rgba": false,
+        "same_alpha": true,
+        "different_pixels": 503,
+        "gt4_pixels": 0,
+        "gt16_pixels": 0,
+        "max_rgb_delta": 1,
+        "mean_abs_rgb_delta": 0.00014111111111111111,
+        "linux_rgba_sha256": "330d9fbc5e39ba4a2cb75348e6dc75c7cc047b931c12a238aacb5b86a67d6f37",
+        "scene_and_source_rgba_identical": true
+      },
+      "back-end": {
+        "same_rgba": false,
+        "same_alpha": true,
+        "different_pixels": 435,
+        "gt4_pixels": 0,
+        "gt16_pixels": 0,
+        "max_rgb_delta": 1,
+        "mean_abs_rgb_delta": 0.00012277777777777778,
+        "linux_rgba_sha256": "169b14717c34c35ba0ca9bf5b2908bced45401b1f5b7688b6d0026bf157a223a",
+        "scene_and_source_rgba_identical": true
+      },
+      "left": {
+        "same_rgba": false,
+        "same_alpha": true,
+        "different_pixels": 580,
+        "gt4_pixels": 0,
+        "gt16_pixels": 0,
+        "max_rgb_delta": 1,
+        "mean_abs_rgb_delta": 0.00016555555555555556,
+        "linux_rgba_sha256": "8b6e7830b62600b1479e4718c9a902c30572fe6fda19241f0b3d7ae381e6400e",
+        "scene_and_source_rgba_identical": true
+      },
+      "right": {
+        "same_rgba": false,
+        "same_alpha": true,
+        "different_pixels": 324,
+        "gt4_pixels": 0,
+        "gt16_pixels": 0,
+        "max_rgb_delta": 2,
+        "mean_abs_rgb_delta": 9.222222222222222e-05,
+        "linux_rgba_sha256": "340b5dae9f4d822261bfa51a56f5304c0c783d7d09eeff7b0ebc6af32de352cb",
+        "scene_and_source_rgba_identical": true
+      },
+      "top": {
+        "same_rgba": false,
+        "same_alpha": true,
+        "different_pixels": 390,
+        "gt4_pixels": 0,
+        "gt16_pixels": 0,
+        "max_rgb_delta": 1,
+        "mean_abs_rgb_delta": 0.00010861111111111111,
+        "linux_rgba_sha256": "3e437ff15c781ac41bff5fffba669b26d27ad798a88cf7b17a6a5c973fefe2a4",
+        "scene_and_source_rgba_identical": true
+      },
+      "roof-detail": {
+        "same_rgba": false,
+        "same_alpha": true,
+        "different_pixels": 1047,
+        "gt4_pixels": 0,
+        "gt16_pixels": 0,
+        "max_rgb_delta": 2,
+        "mean_abs_rgb_delta": 0.00029916666666666666,
+        "linux_rgba_sha256": "ac59d2f0059d0a0a51ed080149f0be0855e334331aa20703ecbdec688bc62dd9",
+        "scene_and_source_rgba_identical": true
+      },
+      "bridge-detail": {
+        "same_rgba": false,
+        "same_alpha": true,
+        "different_pixels": 1528,
+        "gt4_pixels": 0,
+        "gt16_pixels": 0,
+        "max_rgb_delta": 2,
+        "mean_abs_rgb_delta": 0.00043777777777777776,
+        "linux_rgba_sha256": "66cd4708d942efc69f4701301ac55fd005bfe01587c90d4ce335c7362ab709ba",
+        "scene_and_source_rgba_identical": true
+      },
+      "underside": {
+        "same_rgba": false,
+        "same_alpha": true,
+        "different_pixels": 694,
+        "gt4_pixels": 0,
+        "gt16_pixels": 0,
+        "max_rgb_delta": 1,
+        "mean_abs_rgb_delta": 0.00019638888888888888,
+        "linux_rgba_sha256": "e80df0b05621f9d270f5d13ce59667fddb26bedd81e325642afbabc9bfce5b32",
+        "scene_and_source_rgba_identical": true
+      }
+    }
+  },
+  "views": {
+    "previews/front.png": {
+      "png_sha256": "7bf02dccdfa06bb6353367697faa01012f91d24027955ddb145f52e364df1c3c",
+      "png_bytes": 1203615,
+      "approved_rgba_sha256": "150932b5ae09eccacca639f8b547ad0f00b3587d310e140fefdbce6ccff7242f",
+      "dimensions": [
+        1200,
+        1000
+      ],
+      "thumbnail": {
+        "path": "front-640.webp",
+        "bytes": 4382,
+        "sha256": "a8c9afd39796caae3cba253762f4fb1ba22cdfa721c6a48a1e56311db5a81480",
+        "dimensions": [
+          640,
+          533
+        ],
+        "mean_abs_rgb_from_approved_downsample": 0.8971378595997499
+      },
+      "canonical_download": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/d56f7718ae26d5a86ca849debc1831ab66b71282/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%B7%A1%E6%B1%9F%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tku-maritime-museum/previews/front.png"
+    },
+    "previews/rear.png": {
+      "png_sha256": "8a54ec2e869d88ec5a637efb4cddfaf5ae6e12ca5272d6258f345715ab4930d3",
+      "png_bytes": 1196059,
+      "approved_rgba_sha256": "fadf79c9015e60ee3cf2361a265be6e022de74a79b49f79f714b57125d83d556",
+      "dimensions": [
+        1200,
+        1000
+      ],
+      "thumbnail": {
+        "path": "rear-640.webp",
+        "bytes": 4126,
+        "sha256": "2e1cfb0cb3272680278f2e7527859783e4f8769f469d4e6e6f892464c7edeafb",
+        "dimensions": [
+          640,
+          533
+        ],
+        "mean_abs_rgb_from_approved_downsample": 0.8412259615384615
+      },
+      "canonical_download": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/d56f7718ae26d5a86ca849debc1831ab66b71282/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%B7%A1%E6%B1%9F%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tku-maritime-museum/previews/rear.png"
+    },
+    "previews/deck-end.png": {
+      "png_sha256": "2e447e16658b10b40c228bbbfef233732ca7f065784eacf0a08619371a4da75f",
+      "png_bytes": 1136840,
+      "approved_rgba_sha256": "0e04d549d75fb23f0b1444454d1f4b9668fef2c0b2107935c2cdbce734bff032",
+      "dimensions": [
+        1200,
+        1000
+      ],
+      "thumbnail": {
+        "path": "deck-end-640.webp",
+        "bytes": 2314,
+        "sha256": "7fffa5b3204809834f70fddd9b4a2f3f69f7c9a43da69b0e5d1971b9dc73a063",
+        "dimensions": [
+          640,
+          533
+        ],
+        "mean_abs_rgb_from_approved_downsample": 0.8135817307692308
+      },
+      "canonical_download": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/d56f7718ae26d5a86ca849debc1831ab66b71282/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%B7%A1%E6%B1%9F%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tku-maritime-museum/previews/deck-end.png"
+    },
+    "previews/back-end.png": {
+      "png_sha256": "dce0bdb69cc95760755ed6a18ee62d4a16644e649810bd000a197f2dea37ccfb",
+      "png_bytes": 1143409,
+      "approved_rgba_sha256": "f4d228b47090a80bb3788eb7f5c3651d94431a49e2aef03074f4625694850817",
+      "dimensions": [
+        1200,
+        1000
+      ],
+      "thumbnail": {
+        "path": "back-end-640.webp",
+        "bytes": 1762,
+        "sha256": "a7f32b2346da117028bd02ae20bce57054e24b8f6e9b9beec8fb2f6c4c89d789",
+        "dimensions": [
+          640,
+          533
+        ],
+        "mean_abs_rgb_from_approved_downsample": 0.7518224280800501
+      },
+      "canonical_download": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/d56f7718ae26d5a86ca849debc1831ab66b71282/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%B7%A1%E6%B1%9F%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tku-maritime-museum/previews/back-end.png"
+    },
+    "previews/left.png": {
+      "png_sha256": "9b7a7dc0cb3adae4bff3a4db95a22485d3803c54b42a1d9b444cc8867a77dca3",
+      "png_bytes": 1144189,
+      "approved_rgba_sha256": "04a35064af546f445f3abed003957fb16fda0bd940fe6b04e635a280e78b5051",
+      "dimensions": [
+        1200,
+        1000
+      ],
+      "thumbnail": {
+        "path": "left-640.webp",
+        "bytes": 2652,
+        "sha256": "c76fce44f412b963e0504be739518038137d3456b0adefbf1a98ad24cf19a3f7",
+        "dimensions": [
+          640,
+          533
+        ],
+        "mean_abs_rgb_from_approved_downsample": 0.7950261882426517
+      },
+      "canonical_download": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/d56f7718ae26d5a86ca849debc1831ab66b71282/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%B7%A1%E6%B1%9F%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tku-maritime-museum/previews/left.png"
+    },
+    "previews/right.png": {
+      "png_sha256": "7024a10c658b6d95937e1169ac1dcbc8dd366474ad6467fe7aff7cb3c1399215",
+      "png_bytes": 1146917,
+      "approved_rgba_sha256": "061bb7d579974459af9de29a3fbe2ea915986500c268fee1a00d60e1461f5d67",
+      "dimensions": [
+        1200,
+        1000
+      ],
+      "thumbnail": {
+        "path": "right-640.webp",
+        "bytes": 2518,
+        "sha256": "cef3d141eee440ec36a4894b106d9198fc6bb94345e74fb0c7ed177531179540",
+        "dimensions": [
+          640,
+          533
+        ],
+        "mean_abs_rgb_from_approved_downsample": 0.8229860459662289
+      },
+      "canonical_download": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/d56f7718ae26d5a86ca849debc1831ab66b71282/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%B7%A1%E6%B1%9F%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tku-maritime-museum/previews/right.png"
+    },
+    "previews/top.png": {
+      "png_sha256": "ccd060fb85eda8461f6dc833ff78c66e818f28144a6fc2ffa7cb9d820a727f88",
+      "png_bytes": 1133721,
+      "approved_rgba_sha256": "3157b1d6d9afce384c9c88d18a9fd101ec5037cc421ca7c2bf3e0fcfa428867b",
+      "dimensions": [
+        1200,
+        1000
+      ],
+      "thumbnail": {
+        "path": "top-640.webp",
+        "bytes": 2258,
+        "sha256": "48f571a928a234b0630b37931359ed08fddd9f49fbb0ddbfd084090657dcaec7",
+        "dimensions": [
+          640,
+          533
+        ],
+        "mean_abs_rgb_from_approved_downsample": 0.7920135631644778
+      },
+      "canonical_download": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/d56f7718ae26d5a86ca849debc1831ab66b71282/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%B7%A1%E6%B1%9F%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tku-maritime-museum/previews/top.png"
+    },
+    "previews/roof-detail.png": {
+      "png_sha256": "a411aa9ef2b14dc12ab95f548020bae92125f1d23744e570bf522c52f3be20ae",
+      "png_bytes": 1232003,
+      "approved_rgba_sha256": "1260991d231b35d98b70a4b2156f81843e5c8c78bf73b4ea7413c93454503ad8",
+      "dimensions": [
+        1200,
+        1000
+      ],
+      "thumbnail": {
+        "path": "roof-detail-640.webp",
+        "bytes": 5422,
+        "sha256": "98708359cac6726a202c29142eb71d41f9c0c814f40265ad9c8940cd258b0f3b",
+        "dimensions": [
+          640,
+          533
+        ],
+        "mean_abs_rgb_from_approved_downsample": 0.9156631097560975
+      },
+      "canonical_download": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/d56f7718ae26d5a86ca849debc1831ab66b71282/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%B7%A1%E6%B1%9F%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tku-maritime-museum/previews/roof-detail.png"
+    },
+    "previews/bridge-detail.png": {
+      "png_sha256": "546221be81314fcc7859a853a867a2d8c0114b9ee1e8feb5150c086fb2621ddd",
+      "png_bytes": 1212663,
+      "approved_rgba_sha256": "06220481ed6959dccdd808a9f0f783f8c72bc41c73a3886ebe548258dbbbd835",
+      "dimensions": [
+        1200,
+        1000
+      ],
+      "thumbnail": {
+        "path": "bridge-detail-640.webp",
+        "bytes": 4698,
+        "sha256": "491020dddfca4f5d10b22d3fb5f6a9b353f3f63ba548912d7cdffaa207d8109d",
+        "dimensions": [
+          640,
+          533
+        ],
+        "mean_abs_rgb_from_approved_downsample": 0.8120837242026266
+      },
+      "canonical_download": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/d56f7718ae26d5a86ca849debc1831ab66b71282/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%B7%A1%E6%B1%9F%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tku-maritime-museum/previews/bridge-detail.png"
+    },
+    "previews/underside.png": {
+      "png_sha256": "d9f090a6fa7b6a4efcdcc3df3e4eaf1e8f12ce0c5c2bcbb52a146256248dcdd8",
+      "png_bytes": 1168355,
+      "approved_rgba_sha256": "edaa06b32e39c5280117c695115e594aaacab44ef2b8fe85d6a549d5766cf6b9",
+      "dimensions": [
+        1200,
+        1000
+      ],
+      "thumbnail": {
+        "path": "underside-640.webp",
+        "bytes": 2632,
+        "sha256": "7217d2f9a4074bbfedf2d29e12b84ee25d06dfcc8a4c6776a1547b6b7334268d",
+        "dimensions": [
+          640,
+          533
+        ],
+        "mean_abs_rgb_from_approved_downsample": 0.6826727642276422
+      },
+      "canonical_download": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/d56f7718ae26d5a86ca849debc1831ab66b71282/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%B7%A1%E6%B1%9F%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tku-maritime-museum/previews/underside.png"
+    }
+  }
+}
