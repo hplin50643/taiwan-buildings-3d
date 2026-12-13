@@ -1,0 +1,92 @@
+{
+  "source_commit": "5a2dd7ad1175bedd329981978731d6aa4aa8c8a5",
+  "source_sha256_ledger": {
+    "sha256": "444f661fccc93bd6592cc30b3f861ab278a4175921b89607d836b64388aa3230",
+    "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/5a2dd7ad1175bedd329981978731d6aa4aa8c8a5/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E7%87%95%E5%B7%A2%E6%A0%A1%E5%8D%80/buildings/nkust-yanchao-library-entrance-wing/SHA256SUMS.txt"
+  },
+  "source_school_ledger": {
+    "sha256": "1bec5458194460419eb363c82b14aeaad2a903d5a9ba7532cd3f70ae00a22dbf",
+    "url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/5a2dd7ad1175bedd329981978731d6aa4aa8c8a5/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/SHA256SUMS.txt"
+  },
+  "renderer": "Blender 4.3.2 actual STL Workbench",
+  "encoder": "Pillow 13.0.0/libwebp 1.6.0 VP8L lossless q75 method4 exact",
+  "original_scene_front_rgba_exact": true,
+  "upstream": {
+    "model.stl": "f48bb9f5476d072c0e403f7f63c055ad6ce9d68733de79c3a492e7368426378e",
+    "scene.blend": "8cf27cf91a9acf36ad65b15b1074ee48e316f1a1f348d795db897f84eaf9cb7b",
+    "render_preview.py": "f40864eb32c4748f3a6478f155f9108e02e3e171fb3c8ff0812e0f60b42ebb78",
+    "validate_model.py": "38d38e2f58f0030e765c7130bb9469028b9bb1b6462315bfe2b6b2a9cacd3e95",
+    "run_checks.py": "f8136b774107a81b50fcd3f1069beb8463b1e877357ec8a808f1f6c2342a1b45",
+    "validation.json": "baa67e0f38c8b5b33edcbba89a3c65e966a0299d07f44e1aad1556a6c7d0123c"
+  },
+  "views": {
+    "front": {
+      "old_png": "previews/front.png",
+      "old_png_size": 763265,
+      "old_png_sha256": "7162c0db7e7b6a937331daf43f2c643a67389e19865b115d24bb032dbcccf419",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/5a2dd7ad1175bedd329981978731d6aa4aa8c8a5/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E7%87%95%E5%B7%A2%E6%A0%A1%E5%8D%80/buildings/nkust-yanchao-library-entrance-wing/previews/front.png",
+      "dimensions": [
+        900,
+        720
+      ],
+      "rgba_sha256": "8bd0033757ab8514c79707eebf7afdeb5126efc79473b08176ea15522502fcad",
+      "webp_name": "previews/front-full.webp",
+      "webp_bytes": 238384,
+      "webp_sha256": "8ec4e701e054068929c1e3fa40db0fdb0d4b0f0dffd4caceac1b9be82179cfb5",
+      "thumbnail": "display/front-640.webp",
+      "thumbnail_bytes": 21470,
+      "thumbnail_sha256": "125d06a779ac791a62a28d9e7033486ef98872f445cd85b45bc993b70638d7c1"
+    },
+    "rear": {
+      "old_png": "previews/rear.png",
+      "old_png_size": 716831,
+      "old_png_sha256": "a18fd8aed6b491516624942633a4b122291593ca59e808c4a7247fc272a11eb2",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/5a2dd7ad1175bedd329981978731d6aa4aa8c8a5/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E7%87%95%E5%B7%A2%E6%A0%A1%E5%8D%80/buildings/nkust-yanchao-library-entrance-wing/previews/rear.png",
+      "dimensions": [
+        900,
+        720
+      ],
+      "rgba_sha256": "c8df55f612c6a380fdd99c3c7faa0d6024533a1c4568f05c27c323a2163eb706",
+      "webp_name": "previews/rear-full.webp",
+      "webp_bytes": 155428,
+      "webp_sha256": "94b85e555d609ef9ca50745354361a24e1e29fc53f2b45528d3826bc80bdcb84",
+      "thumbnail": "display/rear-640.webp",
+      "thumbnail_bytes": 9878,
+      "thumbnail_sha256": "bb62028bf9783e7ca3e6a975659623c89b8c79dedab3bfcf822abb4ba45cb838"
+    },
+    "elevation": {
+      "old_png": "previews/elevation.png",
+      "old_png_size": 623534,
+      "old_png_sha256": "5f29d5060a3c5d9d2201b2d8ad0cc80d2936793f1168dbc72e581b60199b60e1",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/5a2dd7ad1175bedd329981978731d6aa4aa8c8a5/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E7%87%95%E5%B7%A2%E6%A0%A1%E5%8D%80/buildings/nkust-yanchao-library-entrance-wing/previews/elevation.png",
+      "dimensions": [
+        900,
+        720
+      ],
+      "rgba_sha256": "86625080a7c0c4268df484908697169b07146991b9228ce53f00d6ac7f0b3950",
+      "webp_name": "previews/elevation-full.webp",
+      "webp_bytes": 183686,
+      "webp_sha256": "1a85f94e45a9229c6db26d7b03bedb615d8935af4652bb3b04b3b0372d9778b5",
+      "thumbnail": "display/elevation-640.webp",
+      "thumbnail_bytes": 8470,
+      "thumbnail_sha256": "0dac1e7904239b4d120f21af209e1c312e2a18c221ae6f976e7f3296590ba5df"
+    },
+    "top": {
+      "old_png": "previews/top.png",
+      "old_png_size": 601793,
+      "old_png_sha256": "5ceae35c251f0941c5012c7f8c96b8eb8a55eddfbee32f193cdc4f023a9709e7",
+      "archive_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/5a2dd7ad1175bedd329981978731d6aa4aa8c8a5/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E7%87%95%E5%B7%A2%E6%A0%A1%E5%8D%80/buildings/nkust-yanchao-library-entrance-wing/previews/top.png",
+      "dimensions": [
+        900,
+        720
+      ],
+      "rgba_sha256": "738393eeb58adce919ff54e5183d6c616bc96e075127c7a5fec964ab2efb13e5",
+      "webp_name": "previews/top-full.webp",
+      "webp_bytes": 94250,
+      "webp_sha256": "e53d651bf1052b8de80b63223cb938522d1af792956971658c7ab70efe292d9c",
+      "thumbnail": "display/top-640.webp",
+      "thumbnail_bytes": 2460,
+      "thumbnail_sha256": "89d3965412474993238e23a878266fc2d73b3dc8435082f3c53bc2cfa2065268"
+    }
+  }
+}
