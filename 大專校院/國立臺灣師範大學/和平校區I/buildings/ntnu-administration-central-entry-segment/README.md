@@ -12,7 +12,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面 | [![背面保持中性](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面保持中性 |  |
+| [![正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面 | [![背視：頂冠補色，人工裁切面維持中性](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背視：頂冠補色，人工裁切面維持中性 |  |
 
 現行 WebP 大圖與本版模型重新渲染的 RGBA 像素及尺寸一致；可點縮圖放大。[校驗資料](appearance/display/preview-proof.json)包含原 PNG 與固定歷史檔案。
 
@@ -23,7 +23,7 @@
 
 [來源界線與四視角](appearance/README.md) · [表面色 3MF](appearance/ntnuadmin-appearance.3mf) · [可編輯場景](appearance/scene.blend)
 
-依官方導覽照片登錄原中央入口段紅棕磚牆、灰褐凸窗與拱緣、淡窗框與低彩度窗凹背；原菱形裝飾是石色，不是玻璃。照片拍攝日期未知；不增添交錯石塊、設備或文字，背面、裁切端與頂面中性。原STL與歷史QA不變，不是新增幾何。
+依官方導覽照片登錄原中央入口段紅棕磚牆、灰褐凸窗與拱緣、淡窗框與低彩度窗凹背；原菱形裝飾是石色，不是玻璃。照片拍攝日期未知；不增添交錯石塊、設備或文字。上述頂冠側／背垂直面按同構件材質補色，後方低山牆、背面人工裁切面、兩端與水平頂面仍維持中性。原STL與歷史QA不變，不是新增幾何。
 
 ## 下載與重建
 
