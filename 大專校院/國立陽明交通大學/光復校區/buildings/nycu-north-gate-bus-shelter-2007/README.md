@@ -4,10 +4,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![2007北門候車亭，完整網格正面斜視](display/front-640.webp)](previews/front.png)<br>正面斜視 | [![後斜視](display/rear-640.webp)](previews/rear.png)<br>後斜視 | [![正立面](display/elevation-640.webp)](previews/elevation.png)<br>正立面 |
-| [![俯視](display/top-640.webp)](previews/top.png)<br>俯視 | [![左前斜視](display/left_oblique-640.webp)](previews/left_oblique.png)<br>左前斜視 |  |
+| [![2007北門候車亭，完整網格正面斜視](display/front-640.webp)](previews/front.webp)<br>正面斜視 | [![後斜視](display/rear-640.webp)](previews/rear.webp)<br>後斜視 | [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |
+| [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 | [![左前斜視](display/left_oblique-640.webp)](previews/left_oblique.webp)<br>左前斜視 |  |
 
-頁面使用現行模型的 WebP 縮圖；點圖可查看同一視角的原尺寸 PNG。[縮圖來源與校驗](display/preview-proof.json)。原創模型渲染及其縮圖依[原授權](LICENSE)提供。
+頁面使用現行模型的 WebP 縮圖；點圖可查看同一視角的原尺寸無損 WebP。[縮圖來源與校驗](display/preview-proof.json)；[原尺寸像素校驗與歷史 PNG](qa/preview-webp.json)。原創模型渲染及其縮圖依[原授權](LICENSE)提供。
 
 **光復校區，來源限定的完整外觀近似模型。不是2020南大門／工程六館旁的植草地景候車亭，也不是2024蜷蜷亭。** 本模型依2007專案公開照片與平面／爆炸圖重建；不是測繪、施工圖、結構分析，也不宣稱2026現況或實印成功。
 
@@ -42,14 +42,14 @@
 | `build_model.py`、`render_model.py` | 原始參數生成及正式五視圖渲染 |
 | `mesh.json`、`palette.json` | 精確幾何與逐面材質對照 |
 | `qa_model.py`、`check_features.py`、`verify_*.py` | 原始拓樸、切層、局部／空氣、格式與hash驗證 |
-| `rebuild.py` | 在全新資料夾重建核心檔案及五圖，逐檔bytes比較 |
+| `rebuild.py` | 在全新資料夾重建核心檔案及五圖，核對核心檔案、歷史 PNG SHA-256 及現行 WebP 整張像素 |
 | `QA.md`、`qa/`、`qa-*.json` | 真實數值與風險，不抹除薄件警告 |
 | `SOURCES.md`、`sources.json` | 來源、作者、日期界線與逐圖用途；不含原始圖紙／照片 |
 | `SHA256SUMS` | 全交付檔案hash清單 |
 
 ## 五個最終網格視圖
 
-[正面斜視](previews/front.png) · [後斜視](previews/rear.png) · [正立面](previews/elevation.png) · [俯視](previews/top.png) · [左前斜視](previews/left_oblique.png)
+[正面斜視](previews/front.webp) · [後斜視](previews/rear.webp) · [正立面](previews/elevation.webp) · [俯視](previews/top.webp) · [左前斜視](previews/left_oblique.webp)
 
 
 全部為同一最終網格與5材質，沒有用原照片合成或生成示意圖替代模型。透明為材質表現，不代表STL或單色列印透明。
@@ -59,17 +59,11 @@
 Python 3.12與Blender 4.3.2環境驗證；依`requirements.txt`準備Python套件，Blender另裝。請由此資料夾執行：
 
 ```bash
-python build_model.py
-python qa_model.py
-python check_features.py
-python verify_exchange.py
-blender -b -t 8 --python-exit-code 1 --python render_model.py
-blender -b -t 8 --python-exit-code 1 --python verify_scene.py
+python verify_package.py
 blender -b -t 8 --python-exit-code 1 --python verify_render.py
 python rebuild.py --output ../independent-new --threads 8
-python verify_package.py
 ```
 
-`verify_exchange.py`會重建核心檔案並核對bytes。`rebuild.py`要求全新目錄，不覆寫交付資料夾；CPU Cycles、seed0、128 samples、不降噪，PNG僅移除文字／日期metadata，未做像素後製。跨Blender版本／不同計算環境不承諾相同渲染bytes。更改任何模型或材質後，須重跑全部QA與獨立來源視覺審查，既有QA不能沿用。
+如需重新生成、做拓樸、交換或場景編輯驗證，請在套件副本執行 build_model.py、qa_model.py、check_features.py、verify_exchange.py 和 verify_scene.py，避免覆寫發布檔案。`rebuild.py`要求全新目錄，不覆寫交付資料夾；CPU Cycles、seed0、128 samples、不降噪，PNG僅移除文字／日期metadata，未做像素後製。跨Blender版本／不同計算環境不承諾相同渲染bytes。更改任何模型或材質後，須重跑全部QA與獨立來源視覺審查，既有QA不能沿用。
 
 原始產生物授權範圍見[LICENSE](LICENSE)；建築及第三方來源權利不因此轉移。

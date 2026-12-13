@@ -55,4 +55,6 @@
 
 來源研究代理另親看全部5張正式網格視圖對照來源，狀態 **PASS_SOURCE_BOUND_VISUAL_APPROXIMATION**。`qa/source-visual-review.json`綁定STL及5PNG的bytes／SHA256。此為來源外觀近似審核，不是實物測繪精度認證。必須保留：2007／2020身份分開、未知拍攝日、不宣稱2026現況、推估尺寸、模型強化厚度、玻璃材質與STL不透明差異、新增底板及未實印等界線。
 
-`verify_package.py`核對所有QA所引用的實際hash；`SHA256SUMS`列出全交付檔案，外部封裝檢查再驗ZIP全部member原bytes及CRC。不包含第三方原照片、圖紙或PDF。
+現行五張無損 WebP 以檔案 SHA-256、尺寸與解碼 RGBA SHA-256 核對，重建仍驗證五張暫存 PNG 的原始位元組 SHA-256。原 QA 紀錄不重寫，詳見 [現行校驗與歷史 PNG](qa/preview-webp.json)。
+
+`verify_package.py`核對現行檔案及原 QA 紀錄的歷史綁定；`SHA256SUMS`列出全交付檔案，外部封裝檢查再驗ZIP全部member原bytes及CRC。不包含第三方原照片、圖紙或PDF。
