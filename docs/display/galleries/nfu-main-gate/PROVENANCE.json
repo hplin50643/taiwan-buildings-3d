@@ -1,0 +1,242 @@
+{
+  "source_commit": "af0556013df7b6cbe51296fcc30117756dab72e7",
+  "scope": "大專校院/國立虎尾科技大學/校本部（第一教學區）/buildings/nfu-main-gate",
+  "published_originals": "Current PNG bytes as pinned to author SHA256SUMS and NO-TEXT-QA. Native rebuild attests all non-tEXt chunks and RGBA, with only runtime bookkeeping text allowed to differ. Older frozen receipt remains unchanged and is not asserted to sign the later no-text bytes.",
+  "native_reopened_scene": {
+    "rgba_sha256": "6ebce6c6882fe9296d9a55899b4b12c18e34fdb3248bf1b7472356b821098926",
+    "native_png_sha256": "b04e26383713d7dbdcff6ae055dbc0c65a4ede4b9efa306a0760db474622560f",
+    "native_bookkeeping_fields": [
+      "Date",
+      "File",
+      "RenderTime",
+      "cycles.ViewLayer.render_time",
+      "cycles.ViewLayer.total_time"
+    ]
+  },
+  "no_geometry_model_source_or_rights_change": true,
+  "protected_current_evidence": {
+    "FREEZE-MANIFEST.json": "e887a06f3adb59a456278810c148f3ea1e4fe1cb0562915c95479e3866a94db1",
+    "SHA256SUMS": "4ee301b450c2ce55ccc8c804c8152d09ca9397d6e5011ffd43c33357a401797f",
+    "NO-TEXT-QA.json": "459c15eed49d2b5726c146b662d676cb238526d55d6f279878cf0f77e38ccb4c",
+    "COLOR-SOURCE-REGISTER.json": "6555182f2cc65fef974939df303fbf06ccf45f2e94ee0facb9dac5c4c4b73985",
+    "COLOR-FORMAT-GEOMETRY-QA.json": "b4cef03382138f089afdc5d844dfb76b609bea6e96826c3484ed3b63e0ab4110",
+    "FRAMING-QA.json": "97de649eda7fc53ae0b28f5a33315fee34a2fc693b0536e5f36f961fbcfa97af",
+    "scene.blend": "9abf4e0432004cbf2219b745df04bb16ffb90b105db409b3dc57d5fba8d827e8",
+    "render_color.py": "f333aa1d0b87a2f1512642438e35bb30645d9e96f3752ba3749335d4ea95255b",
+    "model.stl": "a36f266bf25424ea993f3a9d0d92eaf4b17055bd604f6c046828a6f3df59634f",
+    "appearance.3mf": "9e57e4b546acbcd8d2625d7e26566053c68ab3f92f0170418e8957779a4ec688",
+    "color-mesh.npz": "b9b2625efdb1796b2efdaa9d2dfe893d8113f1fdd489e0c81b726e4720b8678f",
+    "palette.json": "a3c236e276b2e7ae6b49aeb54fa1eab15e600363394883871684a295e834db26"
+  },
+  "encoder": "Pillow 13.0.0 / RGB Lanczos / 640px / WebP q92, method 6",
+  "before": 9347402,
+  "after": 68506,
+  "views": {
+    "preview": {
+      "caption": "總覽",
+      "source": "大專校院/國立虎尾科技大學/校本部（第一教學區）/buildings/nfu-main-gate/preview.png",
+      "source_oid": "12a99f1ae548bec10de6cbee95ee243712bb4b3c",
+      "source_sha256": "3f3601ad18c70eeb188ab1040f9f20d20c53a17666fa8ee389b3c84ae1b42717",
+      "source_bytes": 635052,
+      "thumb": "docs/display/catalog/8e61f5ecf524a43b1b77827f-640.webp",
+      "thumb_sha256": "e54294d60da9074b989d38b5edcde8f10f9d326a25435387c2fc9573a499724d",
+      "thumb_bytes": 4256,
+      "native_proof": {
+        "rgba_sha256": "6ebce6c6882fe9296d9a55899b4b12c18e34fdb3248bf1b7472356b821098926",
+        "native_png_sha256": "29ae78b37af4039797adde2c4458120925ec31846e33a8e5709a4a81955ce713",
+        "native_bookkeeping_fields": [
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.render_time",
+          "cycles.ViewLayer.synchronization_time",
+          "cycles.ViewLayer.total_time"
+        ]
+      }
+    },
+    "rear": {
+      "caption": "背側",
+      "source": "大專校院/國立虎尾科技大學/校本部（第一教學區）/buildings/nfu-main-gate/rear.png",
+      "source_oid": "bfcff345f1880fa0bd86936cf9672f35a8764d25",
+      "source_sha256": "8be9c037580155b98c8aa8dfc793f8f182c7065507b705962c92e3f584547e8a",
+      "source_bytes": 637875,
+      "thumb": "docs/display/galleries/nfu-main-gate/rear-640.webp",
+      "thumb_sha256": "1628fc18dddf8f4c6ca83347bf0b21be64cfb970fcdbd9c4eefabeed2af1ca31",
+      "thumb_bytes": 4006,
+      "native_proof": {
+        "rgba_sha256": "4ff80483e324783af74f925298cab3570fa4050ee6088677c65035b7e8d5d198",
+        "native_png_sha256": "5771aa048ce06d89b399aebb3b772676c7c4702600d67dfa7240fd6fc3be0c52",
+        "native_bookkeeping_fields": [
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.render_time",
+          "cycles.ViewLayer.total_time"
+        ]
+      }
+    },
+    "front": {
+      "caption": "正面",
+      "source": "大專校院/國立虎尾科技大學/校本部（第一教學區）/buildings/nfu-main-gate/front.png",
+      "source_oid": "4d5dc3cbc17cb75ec72d9e81db3c411255a71234",
+      "source_sha256": "3ce239d6441d14914501cf4aca5e288b2605213bcdd81ea79b193ab19195b1a9",
+      "source_bytes": 643392,
+      "thumb": "docs/display/galleries/nfu-main-gate/front-640.webp",
+      "thumb_sha256": "8fd2c78252e14e2d5843d1edcc60d3d7c810b6c67bcdb6eb7e5f840fcf949ef9",
+      "thumb_bytes": 2866,
+      "native_proof": {
+        "rgba_sha256": "45063aaab2347363e0c5e7838dc152fc14d99678d37bd6a395a1f4f2ad6ee505",
+        "native_png_sha256": "b9425bdaeff5460db9049fbf603e7fb2fdd2868c3bc0bbad62ab42c1cd437be6",
+        "native_bookkeeping_fields": [
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.render_time",
+          "cycles.ViewLayer.synchronization_time",
+          "cycles.ViewLayer.total_time"
+        ]
+      }
+    },
+    "back": {
+      "caption": "背面",
+      "source": "大專校院/國立虎尾科技大學/校本部（第一教學區）/buildings/nfu-main-gate/back.png",
+      "source_oid": "3ed04a419ddce71b6e29c64b57545030cbd5c0bc",
+      "source_sha256": "86fcdb95056cca75c3a2415cd813340c53a9af82ab7bf110ad67e2163081e798",
+      "source_bytes": 640760,
+      "thumb": "docs/display/galleries/nfu-main-gate/back-640.webp",
+      "thumb_sha256": "a72a879ebfb68eb48d8b3954443be5320e121442b51b19de8792fe2ffc5cd2b4",
+      "thumb_bytes": 2182,
+      "native_proof": {
+        "rgba_sha256": "0a9dce4d65fbd8eeef69cff60584adaf3fc433ce2ae7429ad56f032d7ee4a908",
+        "native_png_sha256": "1c24e877ac56d877ece05da26ba45f13a0ed27eaa5eade0750f977b8be00c786",
+        "native_bookkeeping_fields": [
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.render_time",
+          "cycles.ViewLayer.synchronization_time",
+          "cycles.ViewLayer.total_time"
+        ]
+      }
+    },
+    "west": {
+      "caption": "西側",
+      "source": "大專校院/國立虎尾科技大學/校本部（第一教學區）/buildings/nfu-main-gate/west.png",
+      "source_oid": "8219780f8dc94c0e3ac27c69d555369bdd795963",
+      "source_sha256": "607dd0048020d164cda7b8c4b96692b35daf053bd81e4084b1fe8fd9f8d45c68",
+      "source_bytes": 592125,
+      "thumb": "docs/display/galleries/nfu-main-gate/west-640.webp",
+      "thumb_sha256": "ef201a2fb6fbc6c97f0a8606ad1162c459dc487496c06d572a47eb93810fb8d6",
+      "thumb_bytes": 1872,
+      "native_proof": {
+        "rgba_sha256": "523f0846128e399fd6282ada6a9e180f7161614f3afbced740d378c51c84fa55",
+        "native_png_sha256": "c57ba230956c47a2c1b7a8e19663fad68d91cc6eeefebfaf6408f16ac72cf512",
+        "native_bookkeeping_fields": [
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.render_time",
+          "cycles.ViewLayer.synchronization_time",
+          "cycles.ViewLayer.total_time"
+        ]
+      }
+    },
+    "east": {
+      "caption": "東側",
+      "source": "大專校院/國立虎尾科技大學/校本部（第一教學區）/buildings/nfu-main-gate/east.png",
+      "source_oid": "75760d5746a0b24dfad8009faeef1d3f5f06aa4b",
+      "source_sha256": "93eeaf63ea0461f95a2380350b2320b31230c6e9851b1cd297f96604efd8dcde",
+      "source_bytes": 589300,
+      "thumb": "docs/display/galleries/nfu-main-gate/east-640.webp",
+      "thumb_sha256": "e26c9ce519bf6bbc4838fd509b71d5d91f0e019ad34a9a80cde0445e46365fa4",
+      "thumb_bytes": 1802,
+      "native_proof": {
+        "rgba_sha256": "2f31dc0a05cfd267ecc3fcc0897048adbe2de1f05d0032e71dba51da1cafff80",
+        "native_png_sha256": "2cf1a73b42c694fbf659f8f5469de8a5f63db82bee2450d0a8b411ef1196dd0e",
+        "native_bookkeeping_fields": [
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.render_time",
+          "cycles.ViewLayer.total_time"
+        ]
+      }
+    },
+    "top": {
+      "caption": "頂面",
+      "source": "大專校院/國立虎尾科技大學/校本部（第一教學區）/buildings/nfu-main-gate/top.png",
+      "source_oid": "8a126b8890711d4880d6ffcef044b8087c49ce10",
+      "source_sha256": "19f796ef033d589a89537bef05d21f13866f324dfcbbc16cd9dc47d3cbe6c781",
+      "source_bytes": 989304,
+      "thumb": "docs/display/galleries/nfu-main-gate/top-640.webp",
+      "thumb_sha256": "5c660a5f7ae6e396fccc84a645cfea28f1e26c4be61e06cf2ffc94ce0296949c",
+      "thumb_bytes": 4460,
+      "native_proof": {
+        "rgba_sha256": "01404090db18efa4cd6d0098e4b20a30c8b246003a5b03b33607254f62544179",
+        "native_png_sha256": "fa0697dda3bec1ff3fa75a1f9fc7cdd25320ceef2a47abce5da3758cad9c32bc",
+        "native_bookkeeping_fields": [
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.render_time",
+          "cycles.ViewLayer.total_time"
+        ]
+      }
+    },
+    "entry-detail": {
+      "caption": "完整雨庇",
+      "source": "大專校院/國立虎尾科技大學/校本部（第一教學區）/buildings/nfu-main-gate/entry-detail.png",
+      "source_oid": "ea74d064ea55320b31e0eeee3ee11219190ad99e",
+      "source_sha256": "96fd4c5f8ca33fe6714d506043b7493e71c2f1bc8ce4844e0d42a2b8a9c00eb5",
+      "source_bytes": 1425428,
+      "thumb": "docs/display/galleries/nfu-main-gate/entry-detail-640.webp",
+      "thumb_sha256": "9d647366ae78c4fa9069ef12262e69c9b62a4c1b93a3e4f1bcaa1b1fde987e21",
+      "thumb_bytes": 14190,
+      "native_proof": {
+        "rgba_sha256": "27d81b8fdf3138fd2ac811dda329658c02ab1f9d1f54b6dc0acd274fbd103eb0",
+        "native_png_sha256": "febcbdd8de12a17fb7bc577cd9af9bd058478ac93159cc34d10280d5e8df486c",
+        "native_bookkeeping_fields": [
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.render_time",
+          "cycles.ViewLayer.synchronization_time",
+          "cycles.ViewLayer.total_time"
+        ]
+      }
+    },
+    "facade-detail": {
+      "caption": "左外緣",
+      "source": "大專校院/國立虎尾科技大學/校本部（第一教學區）/buildings/nfu-main-gate/facade-detail.png",
+      "source_oid": "347198d5b9bafd412b808956ee9de68b6fc2ec48",
+      "source_sha256": "11f57a53360ee7493ebda42c52e481ec635a6013680af79aa67f67048af83534",
+      "source_bytes": 1600645,
+      "thumb": "docs/display/galleries/nfu-main-gate/facade-detail-640.webp",
+      "thumb_sha256": "8341eb919eeaeda79481c480624c226d78d9be6afd8b2efb1eb3c389624def9d",
+      "thumb_bytes": 17100,
+      "native_proof": {
+        "rgba_sha256": "c1ead5d113d3c674be27268bf1e057a0fe6768a729c23eb969ba4989c4b784d4",
+        "native_png_sha256": "326e32278d0143239ebf10c014f6252cdece4858ec1799831f00ba96c2a599ed",
+        "native_bookkeeping_fields": [
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.render_time",
+          "cycles.ViewLayer.total_time"
+        ]
+      }
+    },
+    "roof-detail": {
+      "caption": "右外緣",
+      "source": "大專校院/國立虎尾科技大學/校本部（第一教學區）/buildings/nfu-main-gate/roof-detail.png",
+      "source_oid": "7f229462a5779bd15d47310aa951f08388391199",
+      "source_sha256": "a324731829132a3665078b9471392eef15de4919fe0e1c9ba29031b8e1408261",
+      "source_bytes": 1593521,
+      "thumb": "docs/display/galleries/nfu-main-gate/roof-detail-640.webp",
+      "thumb_sha256": "56561c1ca29820e6365cc4b1cc455a09aa7ab5f82ad21b9c520042df457b1b8e",
+      "thumb_bytes": 15772,
+      "native_proof": {
+        "rgba_sha256": "ddd4ad88f86b49d3b81149931689a4ce455798cab1d0d27722de3c5b7e634622",
+        "native_png_sha256": "8ac97b9144d9c42e72dba2125df0d67ff1c10d799fb0629d88f6b7d942c367f2",
+        "native_bookkeeping_fields": [
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.render_time",
+          "cycles.ViewLayer.synchronization_time",
+          "cycles.ViewLayer.total_time"
+        ]
+      }
+    }
+  }
+}
