@@ -1,0 +1,54 @@
+{
+  "source_commit": "d2c8933a82ffa5b177f72aa2e18f1dab048f6982",
+  "baseline_main": "34f774c1dd6389a0bc73e0987e605d292ba79fe3",
+  "scope": "Supplement to unchanged preview-proof.json: two existing current v3 published side-view PNGs, authenticated by active SHA256SUMS and by exact prior-commit remote readback. No model, historical QA, existing images or rights change.",
+  "encoder": "Lanczos 640 × 569 WebP q92 m6",
+  "current_model_sha256": {
+    "appearance.3mf": "32bf76bdebd2446c93248209fcdc510cc54ca41fee6bb59bb9c0cb4366db21ee",
+    "appearance.blend": "f34f062fa32b24c36461c360d31efca3f54a395f2ff656c510316a77593cd0d1",
+    "appearance-materials.json": "3bc6fa59a4861a863704f6f6035c0089036ee0dfb8420ee68924846d6903cb58",
+    "build_appearance.py": "29b12cc45d97fba8298987fe0f803a16068d7735103c123491375e0727b1518f"
+  },
+  "views": {
+    "left": {
+      "label": "左側",
+      "source_path": "appearance/left.png",
+      "source_sha256": "ad389631a8362b54721bafda2b661262d69631a5665f9a592903004b23fa9b40",
+      "source_rgba_sha256": "67b865b53c2723771dd48a411b1394e91b4c50cbcde8a8b13f053e7d9aa613fc",
+      "source_size_px": [
+        900,
+        800
+      ],
+      "source_bytes": 829480,
+      "display_path": "display/left-640.webp",
+      "display_sha256": "8eeed29d28baec0960ff57dba27f9c126109fee0bcb7962943793e1725254081",
+      "display_size_px": [
+        640,
+        569
+      ],
+      "display_bytes": 4830,
+      "same_resized_alpha": true,
+      "psnr_db_from_resized_source": 46.29735188367549
+    },
+    "right": {
+      "label": "右側",
+      "source_path": "appearance/right.png",
+      "source_sha256": "986454f38179b42467c61c2ad3251c733a0ba8e6e4d89766b7eea059d404f08c",
+      "source_rgba_sha256": "bd9c245f2c492093fd2f6fc344a4953c2efb94be35dfb85fc6951c2d069e994a",
+      "source_size_px": [
+        900,
+        800
+      ],
+      "source_bytes": 828354,
+      "display_path": "display/right-640.webp",
+      "display_sha256": "19c934c59a8dc33ddae0e5368f36a203cd57c26c0dc1508390f0fc2f34d02a8a",
+      "display_size_px": [
+        640,
+        569
+      ],
+      "display_bytes": 5066,
+      "same_resized_alpha": true,
+      "psnr_db_from_resized_source": 46.289407310636015
+    }
+  }
+}
