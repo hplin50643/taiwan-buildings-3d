@@ -1,10 +1,16 @@
 # 臺北醫學院學生活動中心｜未定年原設計圖版
 
-|  |
-| :---: |
-| ![原設計模型實際渲染](preview.png) |
-| 原設計模型實際渲染 |
+## 模型預覽
 
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![原設計模型實際渲染](display/preview-640.webp)](preview.png?raw=true)<br>原設計模型實際渲染 | [![背面透視](display/rear-640.webp)](rear.png?raw=true)<br>背面透視 | [![前立面](display/front-640.webp)](front.png?raw=true)<br>前立面 |
+| [![後立面](display/back-640.webp)](back.png?raw=true)<br>後立面 | [![y0側](display/south-640.webp)](south.png?raw=true)<br>y0側 | [![y24側](display/north-640.webp)](north.png?raw=true)<br>y24側 |
+| [![俯視](display/top-640.webp)](top.png?raw=true)<br>俯視 | [![外梯局部](display/stair-detail-640.webp)](stair-detail.png?raw=true)<br>外梯局部 | [![入口局部](display/entry-detail-640.webp)](entry-detail.png?raw=true)<br>入口局部 |
+
+點可看同一視角原尺寸 PNG。八張縮圖新轉 WebP，總覽沿用校方圖鑑原代表圖；模型、來源資料與工程檢核原檔不變。外梯與入口局部仍為刻意裁切。
+
+[現行校驗](SHA256SUMS) · [展示轉檔與來源核對](display/thumbnail-proof.json) · [原發布文件（歷史文件 QA 的對照）](MODEL.md) · [展示調整前留存驗證](https://github.com/hplin50643/taiwan-buildings-3d/blob/d71dd71b155a10f657d0c411033b75b68826221b/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E9%86%AB%E5%AD%B8%E5%A4%A7%E5%AD%B8/%E4%BF%A1%E7%BE%A9%E6%A0%A1%E5%8D%80/buildings/tmu-activity-center-undated-design/SHA256SUMS)
 
 依高而潘／高而潘建築師事務所「私立台北醫學院學生活動中心新建工程設計圖」CGEP234、工作號5716重建。**圖面年代未確認、是否實現未知；不是竣工測繪，不等同現今北醫體育館，也不是2026年校園現況。** 工作號不當作年代；圖號旁2/21、4/21為張次，不是日期。
 
@@ -32,18 +38,6 @@
 - [roof-truss](https://collections.culture.tw/docomomo_collectionsweb/Collection?GID=MLMWMSM8M2)
 
 完整來源頁URL、原圖查讀雜湊與採用版本見 `sources.json`，原控制值見 `SOURCE-CONTROLS.json`。查讀日期2026-11-01不是建築年代。
-
-## 其他實際渲染
-
-|  |  |  |
-| :---: | :---: | :---: |
-| ![背面透視](rear.png) | ![前立面](front.png) | ![後立面](back.png) |
-| 背面透視 | 前立面 | 後立面 |
-| ![y0側](south.png) | ![y24側](north.png) | ![俯視](top.png) |
-| y0側 | y24側 | 俯視 |
-| ![外梯局部](stair-detail.png) | ![入口局部](entry-detail.png) |  |
-| 外梯局部 | 入口局部 |  |
-
 
 比例1:200，STL／3MF單位mm，含底座257×155×71.75mm。縮尺窗框、欄板及懸空梯板需依設備設定支撐；數位水密不等於實體試印保證。可重現程式、網格與檢核檔隨包保存，無原始典藏圖像。
 

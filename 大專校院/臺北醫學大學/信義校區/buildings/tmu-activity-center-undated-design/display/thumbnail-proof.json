@@ -1,0 +1,123 @@
+{
+  "basis": "4d5e689127687d8dfef69a1b884295b89fab9379",
+  "scope": "Thumbnail conversion only. Existing model geometry, materials, camera roles, full-resolution source PNG and all technical QA are unchanged; chronology is undated design, implementation unknown.",
+  "mesh_sha256": "b100b0c39b41e8eed9cb036f108f82ec42e7ff278c8ee9453c27e74ce3b5c370",
+  "scene_sha256": "799dfab0e615782e7f3c2ba0696a659255d82e6649eccfa95583eb8b6caa900e",
+  "render_binding_sha256": "416f08b255a4a74a185112755d9f8612c2ba77a73f74fa0fafbf06d33e1485f1",
+  "existing_legacy_cover_proof_exact": true,
+  "documentation_history": {
+    "original_doc_sha256": "75531d969e6902f281c34e5a834bde34c12c8abb4b93475f2b9d0c03e24f19cc",
+    "matched_current_MODEL_file": true,
+    "prior_readme_sha256": "72c7de9898b2d131fa61e05b2e6434931f0f56842f03314fd975f5480a809cf3",
+    "prior_readme_snapshot": "d71dd71b155a10f657d0c411033b75b68826221b"
+  },
+  "encoder": {
+    "size": [
+      640,
+      480
+    ],
+    "quality": 92,
+    "method": 6,
+    "mode": "RGB",
+    "resample": "Lanczos"
+  },
+  "native_actual_reopen": {
+    "status": "PASS",
+    "opened_actual_blend": true,
+    "mesh_identity": "b100b0c39b41e8eed9cb036f108f82ec42e7ff278c8ee9453c27e74ce3b5c370",
+    "faces": 9784,
+    "materials_match": true
+  },
+  "views": {
+    "preview.png": {
+      "source_sha256": "76507c351432b3daf4575ee3acc4af958e5b4e218573bb9ee555294b8adef46c",
+      "source_git_blob": "fa5c115cae7e624183430a4697e0da22891f07bb",
+      "source_rgba_sha256": "6b713a18249876046b8c6280dcd37d63f8e11832ef9604b96bf9720df5af1277",
+      "bytes": 890705,
+      "thumbnail": "display/preview-640.webp",
+      "thumbnail_sha256": "0c0a520bec3603f2a3dac250bed58721a41883604fbeb6f1a34740138af58170",
+      "thumbnail_bytes": 11030,
+      "intentional_detail": false
+    },
+    "rear.png": {
+      "source_sha256": "56167a9c1975bc204a781fe805325f2ec5d4e8dd8e34d129f1748dac716f12cf",
+      "source_git_blob": "e085a99e226fffda36458a7875efc0054feb5d05",
+      "source_rgba_sha256": "2c3f395b029c7771d38cd1d3ddc04e55649b648e8ecafdc41684e8bd212b74f9",
+      "bytes": 878688,
+      "thumbnail": "display/rear-640.webp",
+      "thumbnail_sha256": "44d36b8a658a7cf7216f94e6370d8db98b6c6a5bd9cafe583f236fbebcf9908e",
+      "thumbnail_bytes": 11402,
+      "intentional_detail": false
+    },
+    "front.png": {
+      "source_sha256": "0ab75f2d8282aac0be52f6941c4cde0808580ce01943e74b5b9f1bbec4675963",
+      "source_git_blob": "1d22f27743134f04ab79a671a0a82720552247a4",
+      "source_rgba_sha256": "01d2111a17f7200fa91b4ae2e31ff157e40a793504f73fea7560ae0f395c3f83",
+      "bytes": 641205,
+      "thumbnail": "display/front-640.webp",
+      "thumbnail_sha256": "e032a9e7b569f1c212b10f19cc4ccf2d58ee8226d70f2f353329a9ab18110c3b",
+      "thumbnail_bytes": 4428,
+      "intentional_detail": false
+    },
+    "back.png": {
+      "source_sha256": "dc1ce203ba43f43269ed71a607614938f8c395295b63880becc6c352d9f764c3",
+      "source_git_blob": "5cb05feeb4ed1faf6d785a23024aeaa38c4c571b",
+      "source_rgba_sha256": "1186fb897fea5d69d55af052d621f83b3ab173783394c551ad44d2106f126c83",
+      "bytes": 622651,
+      "thumbnail": "display/back-640.webp",
+      "thumbnail_sha256": "2121851f8b4bb9f5c6d06dca579830f59f51f8ae59c83a2caa30b9dba64771ed",
+      "thumbnail_bytes": 3600,
+      "intentional_detail": false
+    },
+    "south.png": {
+      "source_sha256": "dd4e0cbe5a2d243e3ca25c3461359dab745922efad42908215d4ba06982247e9",
+      "source_git_blob": "b59879e67098107a62fce9e0ef74a40db928824a",
+      "source_rgba_sha256": "138062275a26bf0708069366b449cf4984af2c70f090c4f8f811f2003fc2e02f",
+      "bytes": 731814,
+      "thumbnail": "display/south-640.webp",
+      "thumbnail_sha256": "b3b833ea22c6b33d2c01e314bcc1c5eb44a3023ab4d3e575c8a178f987b24cec",
+      "thumbnail_bytes": 5158,
+      "intentional_detail": false
+    },
+    "north.png": {
+      "source_sha256": "0382ddac8114c5f842c2f63ebc50ef2758de87a47b3ea17c2013713f258cda74",
+      "source_git_blob": "4af3f9d5c65cc9ef9ffcd503f423f9c7be0d0495",
+      "source_rgba_sha256": "0458a857290e42ad08c290db3de1714ffc4ecee13ebd5640f4a5dc9f5d8da4f2",
+      "bytes": 743638,
+      "thumbnail": "display/north-640.webp",
+      "thumbnail_sha256": "bf2beceaeb211434a16aeea693661f8d273cbbe65ee5aaa06cf264dc5ba3870b",
+      "thumbnail_bytes": 6162,
+      "intentional_detail": false
+    },
+    "top.png": {
+      "source_sha256": "b04e30e216eb1bfd85e03685f5001e2e2b2343aface44c998f07bcbb45b0f1e3",
+      "source_git_blob": "0c64dffd57c6308d7e7f1237ae7af6b52f7e5f23",
+      "source_rgba_sha256": "c62c14ac5df1c4f7aaae7644bd8eb3fbd3a60424ae3740f5bb028fcf2fd5c958",
+      "bytes": 1000325,
+      "thumbnail": "display/top-640.webp",
+      "thumbnail_sha256": "c6e71fafd7db13267010d3a50e961ee241a429a6110598fe4e2059dd577bc964",
+      "thumbnail_bytes": 4818,
+      "intentional_detail": false
+    },
+    "stair-detail.png": {
+      "source_sha256": "e9bae141e9d62f2831448d13da0c7deab778581890b3dcd7023de9d3db31e219",
+      "source_git_blob": "f4eb7f5db05b017cb29cad63b43a6dfaf4f8258b",
+      "source_rgba_sha256": "8d5f328d8b70c42dbaa7c09dd78d5d921ee9475653595b91b0cecf813dbe5d8f",
+      "bytes": 1478544,
+      "thumbnail": "display/stair-detail-640.webp",
+      "thumbnail_sha256": "b7147f36753cb902ee1e9f3e699ee50f7762d64314d89cc896a0b176bdb39222",
+      "thumbnail_bytes": 23290,
+      "intentional_detail": true
+    },
+    "entry-detail.png": {
+      "source_sha256": "4dac109fca15c5a9a9456f6fed2002614404e304a26c9828cc8085a4c26ac59f",
+      "source_git_blob": "4c0911af830795c639a904ce6cd399979982a75a",
+      "source_rgba_sha256": "adb788e825e75333447425d33a5b7a5a62a7210e4c54bb53f025376dba69fb61",
+      "bytes": 1447817,
+      "thumbnail": "display/entry-detail-640.webp",
+      "thumbnail_sha256": "7530f444b8ec2902539abe1a211451a7659a64fb64988fb70205d49b33e81047",
+      "thumbnail_bytes": 29712,
+      "intentional_detail": true
+    }
+  }
+}
