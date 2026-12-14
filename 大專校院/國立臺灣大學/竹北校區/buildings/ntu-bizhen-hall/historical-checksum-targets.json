@@ -1,0 +1,43 @@
+{
+  "basis": "4462bbf23342c678548c01ddf207031537105e58",
+  "purpose": "These three historic school ledger rows point to differing past package revisions; these archives are documentary, not a present single-checkout school checksum.",
+  "school_current_ledger": {
+    "path": "大專校院/國立臺灣大學/SHA256SUMS",
+    "sha256": "12faace1e6f9a768924fafd20ce2e400f74ae0ca9ba33c98878bcc9b1ac0ee25",
+    "unchanged": true
+  },
+  "school_linked_archive": {
+    "path": "大專校院/國立臺灣大學/SHA256SUMS",
+    "commit": "706a26ba716c4bc548a94b8d9b14a6a09b80f9de",
+    "sha256": "b88d27aff40f261867e3e5a4c70441e38dbb3c4207f697dc28d4e5dde9a44e59"
+  },
+  "exact_historical_target_rows": {
+    "竹北校區/buildings/ntu-bizhen-hall/README.md": {
+      "fixed_commit": "6ecd8f1b5019a226b02d7dd8502d47af00889ae1",
+      "path": "國立臺灣大學/竹北校區/buildings/ntu-bizhen-hall/README.md",
+      "sha256": "d907ca8b06806e53d9a063192e93b508e7a8fb70d58b12ead2b4bc3143a104c9"
+    },
+    "竹北校區/buildings/ntu-bizhen-hall/README.zh-TW.md": {
+      "fixed_commit": "6ecd8f1b5019a226b02d7dd8502d47af00889ae1",
+      "path": "國立臺灣大學/竹北校區/buildings/ntu-bizhen-hall/README.zh-TW.md",
+      "sha256": "6667d0994437214c6609bc9a38e70a021821672e0893f72d4469dddb86a0d43d"
+    },
+    "竹北校區/buildings/ntu-bizhen-hall/SHA256SUMS": {
+      "fixed_commit": "706a26ba716c4bc548a94b8d9b14a6a09b80f9de",
+      "path": "大專校院/國立臺灣大學/竹北校區/buildings/ntu-bizhen-hall/SHA256SUMS",
+      "sha256": "4c797dbb2961e2c3cf92adcecb71bf9d8257d487a02ae1f7e3116719709b01e8"
+    }
+  },
+  "frozen_color_release": {
+    "commit": "b5e4f448188c9b58383d453ec8361d1dd439b414",
+    "model_path": "國立臺灣大學/竹北校區/buildings/ntu-bizhen-hall",
+    "checked_freeze_rows": 46,
+    "untouched": true
+  },
+  "pre_presentation_exact_release": {
+    "commit": "4462bbf23342c678548c01ddf207031537105e58",
+    "model_path": "大專校院/國立臺灣大學/竹北校區/buildings/ntu-bizhen-hall",
+    "current_model_ledger_sha256": "4c797dbb2961e2c3cf92adcecb71bf9d8257d487a02ae1f7e3116719709b01e8",
+    "view_proof_sha256": "acf438b38001d72027ec72a6caafe888278e10e3d7b7faea7eb5712232046236"
+  }
+}
