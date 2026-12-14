@@ -1,0 +1,90 @@
+{
+  "source_commit": "dd94d0922a32a4e3cea7c1bf1a350f8c2e1647da",
+  "scope": "Display-only; identical native and independent clean renders, unchanged geometry and five authored material domains. Historical color rendering and verification unchanged. Original PNGs remain available at the archived commit.",
+  "appearance_scene_sha256": "89638d9f5cfbe96f78fcc9d58d66a4e82a2f40ee7b1408338fdf784d7b5e9e79",
+  "color_3mf_sha256": "91640be6b092b6fa3a503896aaeb0681b738f1ef18cf54f1b75fb6dbd0eab91e",
+  "source_zip_sha256": "d224383e3f457fc9ff9d48fa761c04d45a427bb08b4d8d43756372ab828dfb99",
+  "exact_png_reproductions": {
+    "native_saved": true,
+    "isolated_original_rebuild_zip": true,
+    "Blender": "4.3.2"
+  },
+  "views": {
+    "front": {
+      "rgba_sha256": "985d2bfd622fef80be3a20671b081ff86d0e1482690c7fe205ec1f28d5fcdd58",
+      "archived_png": {
+        "path": "previews/front.png",
+        "sha256": "b886277db02e76e740c087be69e304e73ce3a8d996a45f9eeac2f14cfc3f2ee3",
+        "bytes": 1565567,
+        "github": "https://github.com/hplin50643/taiwan-buildings-3d/blob/dd94d0922a32a4e3cea7c1bf1a350f8c2e1647da/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%B7%A1%E6%B1%9F%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tku-palace-classrooms/appearance/previews/front.png"
+      },
+      "lossless_webp": {
+        "path": "display/front.webp",
+        "sha256": "0c95be5bdc6088f77079a942b1cd0acda346705b30257eb620f425b7698749a5",
+        "bytes": 267224
+      },
+      "readme_thumbnail": {
+        "path": "../../../display/tku-palace-classrooms/front-640.webp",
+        "sha256": "e27afe704163a1808b268fee3c9791f92d3bf18010a70935d98d50496c29a618",
+        "bytes": 10830
+      }
+    },
+    "rear": {
+      "rgba_sha256": "9e248777c3e4143932b15994a5a6240615b7cc614046177865f4a9b25ca4ab7a",
+      "archived_png": {
+        "path": "previews/rear.png",
+        "sha256": "22c4fb789062d4ce7c9df7ab1573d231bbbcff5ea9a876f3f3a2480892bf2265",
+        "bytes": 1560879,
+        "github": "https://github.com/hplin50643/taiwan-buildings-3d/blob/dd94d0922a32a4e3cea7c1bf1a350f8c2e1647da/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%B7%A1%E6%B1%9F%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tku-palace-classrooms/appearance/previews/rear.png"
+      },
+      "lossless_webp": {
+        "path": "display/rear.webp",
+        "sha256": "03e7022b9692025cfb7ce752b23fad4eab98f4cf129ed5bb644ce4c94a3f5e8d",
+        "bytes": 262842
+      },
+      "readme_thumbnail": {
+        "path": "display/rear-640.webp",
+        "sha256": "929c8cc3d7404eed2a823071f262a74a22b49b19ed15af71bcf0e56aecbd60b9",
+        "bytes": 10954
+      }
+    },
+    "elevation": {
+      "rgba_sha256": "8765a77f637b4e606814a7ebd79fd60c0ec35af598abbc5068b1ae738f96ee94",
+      "archived_png": {
+        "path": "previews/elevation.png",
+        "sha256": "79f942d0835c54ad8d84f9445be9a2cbe4df853fdfe56eba8efb3dab144aad3f",
+        "bytes": 1442947,
+        "github": "https://github.com/hplin50643/taiwan-buildings-3d/blob/dd94d0922a32a4e3cea7c1bf1a350f8c2e1647da/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%B7%A1%E6%B1%9F%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tku-palace-classrooms/appearance/previews/elevation.png"
+      },
+      "lossless_webp": {
+        "path": "display/elevation.webp",
+        "sha256": "41d6e50d3077191599486ca9aa72fd50561192841cee9d27da47439774463566",
+        "bytes": 98682
+      },
+      "readme_thumbnail": {
+        "path": "display/elevation-640.webp",
+        "sha256": "05e1f777ed3d246a7574345d49e1ca383c26d9f16122b28afc33eaaacf5f931c",
+        "bytes": 2794
+      }
+    },
+    "top": {
+      "rgba_sha256": "bd77855d4b1bb88652f496d2305d81805ab11742ac5611de0c0c1a6168f997aa",
+      "archived_png": {
+        "path": "previews/top.png",
+        "sha256": "72e836f4ef2e037b570d7dcc345a559b7b3e8ae5cc4a5893dd13bd44799d3409",
+        "bytes": 1548059,
+        "github": "https://github.com/hplin50643/taiwan-buildings-3d/blob/dd94d0922a32a4e3cea7c1bf1a350f8c2e1647da/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%B7%A1%E6%B1%9F%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tku-palace-classrooms/appearance/previews/top.png"
+      },
+      "lossless_webp": {
+        "path": "display/top.webp",
+        "sha256": "da4700b9e748c69194fd18929f1f686e772c9aaf5fe938e99d308ca70d9d96ca",
+        "bytes": 364344
+      },
+      "readme_thumbnail": {
+        "path": "display/top-640.webp",
+        "sha256": "ef8e6d5414b7e156a3c65d443069d6917ba91a329a051c79c332786530fe2432",
+        "bytes": 6568
+      }
+    }
+  }
+}

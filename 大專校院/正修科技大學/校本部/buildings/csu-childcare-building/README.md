@@ -4,15 +4,19 @@
 
 ## 模型預覽
 
+點擊 WebP 縮圖可開啟 1200 × 1200 原始 PNG，並保留原檔供重建與校驗。
+
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>![正面](previews/front.png) | 背面<br>![背面](previews/rear.png) | 正立面<br>![正立面](previews/elevation.png) |
-| 左斜視<br>![左斜視](previews/left_oblique.png) | 俯視<br>![俯視](previews/top.png) |  |
+| [![正面](../../../../../docs/display/catalog/f82cb719a5b85e9f4625598b-640.webp)](previews/front.png?raw=true) | [![背面](display/rear-640.webp)](previews/rear.png?raw=true) | [![正立面](display/elevation-640.webp)](previews/elevation.png?raw=true) |
+| 正面 | 背面 | 正立面 |
+| [![左斜視](display/left_oblique-640.webp)](previews/left_oblique.png?raw=true) | [![俯視](display/top-640.webp)](previews/top.png?raw=true) |  |
+| 左斜視 | 俯視 |  |
 
 ## 檔案
-- `scene.blend`：可編輯三角mesh，8組實材質；不是只有貼圖或不可編輯預覽。
-- `model.3mf`：同一幾何，8種基礎材質；多色能力仍依切片器與印表機。
-- `model.stl`：同一三角表面，STL格式本身不含顏色。
+- [`scene.blend`](scene.blend)：可編輯三角mesh，8組實材質；不是只有貼圖或不可編輯預覽。
+- [`model.3mf`](model.3mf)：同一幾何，8種基礎材質；多色能力仍依切片器與印表機。
+- [`model.stl`](model.stl)：同一三角表面，STL格式本身不含顏色。
 - `mesh.json`、`palette.json`：幾何／逐面材質及sRGB色票。
 - `previews/`五張：直接由交付3MF幾何生成，無AI重繪、無參考照片或鄰棟。
 - `build_model.py`、`render_model.py`、`rebuild.py`及驗證程式；QA結果見`QA.md`與`qa/`。
