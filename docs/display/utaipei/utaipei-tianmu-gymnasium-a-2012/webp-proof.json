@@ -1,0 +1,127 @@
+{
+  "base": "0134f5d2ab0a4ca6f344af364b50823ddac70a92",
+  "package_relative": "../../../../大專校院/臺北市立大學/天母校區/buildings/utaipei-tianmu-gymnasium-a-2012",
+  "encoder": {
+    "libwebp": "1.6.0",
+    "method": 6,
+    "quality": 92,
+    "size": [
+      640,
+      499
+    ]
+  },
+  "protected_hashes": {
+    "models/v6/model.stl": "f93ed0ab95e13707d390f480174f63e31086b48041fc7a7a873975cad8892a8c",
+    "models/v6/scene.blend": "8081a2ca965d9aa6a07efacba68464cb301acf5593c11c8b53e8985292745276",
+    "renders/render-manifest.json": "8ad229da7c08f7f6fa7f74ea9904d79da3b012725efea341ce902e936afcdeae",
+    "renders/replay-manifest.json": "c206fcb16d02f585211a61720f73b712f44074ecaefa3c10abcb92ceb9006612",
+    "renders/metadata-cleanup-binding.json": "d02874e18da87c1dac4851badf753b64d8428187ecc6937fc0d529efbd2b0b39",
+    "README.md": "c14028b8fe0bcb4b8b0004cca840a197ea3098f3c45bf0211a24dea0106a4b9a",
+    "PACKAGE-MANIFEST.json": "b38d2239ae29a6898edb17adb0ef18d2aa9e0152294a48c16ab3235ed3d17ed2",
+    "qa/PUBLICATION-BINDING.json": "4d9697629d739665aaab3f0734d8d154f3bd6dca40eadaefdc78e84a30481283",
+    "qa/author-freeze-v6.json": "fa073dd77b3673c02eaeba008962b5094940fcd7fb8a999be435faac27b0ff1b",
+    "qa/independent/QA-RESULT.json": "0665210c39f82f7d0d0b07c3cd433f66e554da8d862939c06c00f5f51c6c23f2",
+    "qa/independent/blend-rerender-audit.json": "e86abb9ed72ca5d1a2c546f64a461b3f9073885348bace27654ac22ad06bee62"
+  },
+  "fresh_saved_scene_check": {
+    "blender": "4.3.2",
+    "strict_passed": true,
+    "original_face_count": 24112,
+    "saved_world_face_count": 24112,
+    "original_blend_sha256": "8081a2ca965d9aa6a07efacba68464cb301acf5593c11c8b53e8985292745276",
+    "original_stl_sha256": "f93ed0ab95e13707d390f480174f63e31086b48041fc7a7a873975cad8892a8c",
+    "material_image_nodes": [],
+    "image_names": [],
+    "render_settings": {
+      "engine": "CYCLES",
+      "samples": 64,
+      "device": "CPU",
+      "use_denoising": false,
+      "denoiser": "",
+      "denoising_use_gpu": false,
+      "seed": 0,
+      "animated_seed": false,
+      "exposure": 0.0,
+      "resolution": [
+        1000,
+        780,
+        100
+      ]
+    }
+  },
+  "fresh_nine_saved_scene_rgba_identical_to_public_png": true,
+  "views": {
+    "front": {
+      "webp": "../../catalog/1492c8c3a1b18782bc4d6e38-640.webp",
+      "webp_sha256": "489b653b7a16966888f68183bfe63dc190efb45dd3e09179a9df449909848b7a",
+      "webp_bytes": 20122,
+      "png_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E5%B8%82%E7%AB%8B%E5%A4%A7%E5%AD%B8/%E5%A4%A9%E6%AF%8D%E6%A0%A1%E5%8D%80/buildings/utaipei-tianmu-gymnasium-a-2012/renders/front.png",
+      "png_bytes": 962234,
+      "rgba_sha256": "04bc86b1ad1e5c245b69c2e5bc8634c27d04b47481874002bd3aeac2239c87a8"
+    },
+    "rear": {
+      "webp": "rear-640.webp",
+      "webp_sha256": "22fa5564e55c15cce8b867a62ad248be26d90cc98a957a7e987a47e56ba62fac",
+      "webp_bytes": 21074,
+      "png_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E5%B8%82%E7%AB%8B%E5%A4%A7%E5%AD%B8/%E5%A4%A9%E6%AF%8D%E6%A0%A1%E5%8D%80/buildings/utaipei-tianmu-gymnasium-a-2012/renders/rear.png",
+      "png_bytes": 955697,
+      "rgba_sha256": "24198f52f6ff93066a858dfb14a2643c955477c4037e0ea4728e75f6eed50250"
+    },
+    "west": {
+      "webp": "west-640.webp",
+      "webp_sha256": "85144fa8af79e0edf7c3274f29bdd6beb1d6c3c27408b9a4d66452440a5dc329",
+      "webp_bytes": 12466,
+      "png_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E5%B8%82%E7%AB%8B%E5%A4%A7%E5%AD%B8/%E5%A4%A9%E6%AF%8D%E6%A0%A1%E5%8D%80/buildings/utaipei-tianmu-gymnasium-a-2012/renders/west.png",
+      "png_bytes": 847369,
+      "rgba_sha256": "7500f8ad41d4d68fa30bfdbd015b9853e28f001b757e4e9f830268623757e1d5"
+    },
+    "east": {
+      "webp": "east-640.webp",
+      "webp_sha256": "a78375482c47b2d1b8a182c34c094c115e664f960e2e2ae95bb0e05aed0e1b5f",
+      "webp_bytes": 10604,
+      "png_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E5%B8%82%E7%AB%8B%E5%A4%A7%E5%AD%B8/%E5%A4%A9%E6%AF%8D%E6%A0%A1%E5%8D%80/buildings/utaipei-tianmu-gymnasium-a-2012/renders/east.png",
+      "png_bytes": 843432,
+      "rgba_sha256": "6acad9c9df1f9cefc57541531b5c3aeb51748a2378e28b6cfc222d7d31962c4a"
+    },
+    "south": {
+      "webp": "south-640.webp",
+      "webp_sha256": "e351c5e1557a635f6f5fb17e9797f5f324b5dabb6d5311377e0f37060bddb31c",
+      "webp_bytes": 12838,
+      "png_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E5%B8%82%E7%AB%8B%E5%A4%A7%E5%AD%B8/%E5%A4%A9%E6%AF%8D%E6%A0%A1%E5%8D%80/buildings/utaipei-tianmu-gymnasium-a-2012/renders/south.png",
+      "png_bytes": 836544,
+      "rgba_sha256": "0da1e0b0ab387428e2e61326c4e6ab1009cd155a742857ef6f6cc79081b447c8"
+    },
+    "north": {
+      "webp": "north-640.webp",
+      "webp_sha256": "7fe9cb5912bd47abacaa1995dfe43e5ea548d4b12f69488a6c1ff559eddf375a",
+      "webp_bytes": 10850,
+      "png_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E5%B8%82%E7%AB%8B%E5%A4%A7%E5%AD%B8/%E5%A4%A9%E6%AF%8D%E6%A0%A1%E5%8D%80/buildings/utaipei-tianmu-gymnasium-a-2012/renders/north.png",
+      "png_bytes": 842093,
+      "rgba_sha256": "8dad65d2100a0152ed97072eda1a98893b4afa87797df11b494391d50554072d"
+    },
+    "top": {
+      "webp": "top-640.webp",
+      "webp_sha256": "afc4d43143c9cfed09a189cf6bd95b7b6de0353b1303cd16ac246af2587754b2",
+      "webp_bytes": 7770,
+      "png_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E5%B8%82%E7%AB%8B%E5%A4%A7%E5%AD%B8/%E5%A4%A9%E6%AF%8D%E6%A0%A1%E5%8D%80/buildings/utaipei-tianmu-gymnasium-a-2012/renders/top.png",
+      "png_bytes": 960870,
+      "rgba_sha256": "ef9800bde0c1198a2d4920f9991ff1f445b1cd6ba01c90bd9d9547844971a4a0"
+    },
+    "entry-detail": {
+      "webp": "entry-detail-640.webp",
+      "webp_sha256": "4e4ecc59801a9ae961297cb3bf32e9fc28426f96194923fbd33f6af777f0706b",
+      "webp_bytes": 25738,
+      "png_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E5%B8%82%E7%AB%8B%E5%A4%A7%E5%AD%B8/%E5%A4%A9%E6%AF%8D%E6%A0%A1%E5%8D%80/buildings/utaipei-tianmu-gymnasium-a-2012/renders/entry-detail.png",
+      "png_bytes": 1039639,
+      "rgba_sha256": "9388dd5f834ef2574e097910e653e47cd5cfbfd7f576ee50bcf78aea36e83e9b"
+    },
+    "roof-detail": {
+      "webp": "roof-detail-640.webp",
+      "webp_sha256": "37be88592394ffb6e6e16728c59d33616f1ddc2c622c7bd8b1d7c203b63483e5",
+      "webp_bytes": 22454,
+      "png_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E5%B8%82%E7%AB%8B%E5%A4%A7%E5%AD%B8/%E5%A4%A9%E6%AF%8D%E6%A0%A1%E5%8D%80/buildings/utaipei-tianmu-gymnasium-a-2012/renders/roof-detail.png",
+      "png_bytes": 1023212,
+      "rgba_sha256": "492a38e95111c934f51134b4ed62c55415568a8a164a6bcae55fd5976c0701e5"
+    }
+  }
+}
