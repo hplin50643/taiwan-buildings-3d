@@ -2,11 +2,12 @@
 
 ## 模型預覽
 
-| 新彩色正斜視 | 新彩色來源角度 | 新彩色立面 |
+| 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![正斜視](appearance/front.png) | ![來源角度](appearance/source-angle.png) | ![立面](appearance/elevation.png) |
-| 新彩色背向 | 新彩色上視 | 彩色下載 |
-| ![背向](appearance/rear.png) | ![上視](appearance/top.png) | [彩色3MF](appearance.3mf) · [Blender](appearance.blend) |
+| [![正斜視](../../../../../docs/display/catalog/942ce7468e5ec334c54625e8-640.webp)](appearance/front.png?raw=true)<br>正斜視 | [![來源角度](display/source-angle-640.webp)](appearance/source-angle.png?raw=true)<br>來源角度 | [![立面](display/elevation-640.webp)](appearance/elevation.png?raw=true)<br>立面 |
+| [![背向](display/rear-640.webp)](appearance/rear.png?raw=true)<br>背向 | [![上視](display/top-640.webp)](appearance/top.png?raw=true)<br>上視 |  |
+
+[彩色3MF](appearance.3mf) · [Blender](appearance.blend)
 
 
 這是校園附屬地標構造物的外觀近似模型，不是教學館，不增加教學館完成棟數。依官方斜角實拍自建幾何；四方塔身由可見相鄰兩面推估，其餘面保留簡化。
@@ -54,4 +55,4 @@ Python3.12安裝requirements.txt後，依序執行build_model.py、Blender背景
 
 [逐點逐面與材料](appearance-review-v2/model-verification.json) · [完整面域分類](appearance-review-v2/boundary-continuity-audit.json) · [來源判讀](appearance-review-v2/source-register.json) · [九張渲染審閱](appearance-review-v2/color-continuity-review.json) · [乾淨重建](appearance-review-v2/clean-rebuild-equality.json)。
 
-原appearance-review保留為前版歷史，現版由appearance-review-v2與appearance-freeze.json綁定。原幾何QA及未試印限制未變，校級校驗碼待授權發布時合併。
+原appearance-review保留為前版歷史。現版模型與原始 PNG 不變；點縮圖可開啟全解析度版本。[WebP 展示證據](display/render-proof.json) 綁定同一版模型。若要重跑包含舊版 README 的完整外觀發布校驗，請使用[固定版本的外觀凍結清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/1505b7c499b7af2df9eea86c556bfa2bb63cc610/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%98%89%E7%BE%A9%E5%A4%A7%E5%AD%B8/%E8%98%AD%E6%BD%AD%E6%A0%A1%E5%8D%80/buildings/ncyu-jianong-clock-tower/appearance-freeze.json)與[當時的檔案校驗](https://github.com/hplin50643/taiwan-buildings-3d/blob/1505b7c499b7af2df9eea86c556bfa2bb63cc610/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%98%89%E7%BE%A9%E5%A4%A7%E5%AD%B8/%E8%98%AD%E6%BD%AD%E6%A0%A1%E5%8D%80/buildings/ncyu-jianong-clock-tower/SHA256SUMS.txt)。原幾何 QA 及未試印限制未變。

@@ -1,0 +1,111 @@
+{
+  "source_commit": "1505b7c499b7af2df9eea86c556bfa2bb63cc610",
+  "scope": "five views of the unchanged current model; signed/rebuild PNGs are retained",
+  "encoding": {
+    "Pillow": "13.0.0",
+    "libwebp": "1.6.0",
+    "quality": 92,
+    "method": 6,
+    "exact": true,
+    "resize": "LANCZOS 640px maximum"
+  },
+  "inputs": {
+    "qa/render-manifest.json": "f8a706ed26c81de9bdff6469580d0c8cb557d002a60056fff0b5badcb7421abe",
+    "qa/isolated-rebuild.json": "78ce350c59d3b3ce76fe25da667cdaf663cf52a8b4ceefc25da9dd179ab73eb0",
+    "scene.blend": "c34e4a21acaead873a8c461469e2314e4b2b499a8a05d3e74753261af27bbcd4",
+    "model.3mf": "59defbc464d34308df9a2162ad297d125964a6811defe770ccf8df4489455007",
+    "render_model.py": "a3f7f24b1e53aba2b99cfab9f70f6daf9f269e2ef74c4be3f4448dea8ab49e13"
+  },
+  "views": [
+    {
+      "source": "previews/front.png",
+      "source_size": 1919418,
+      "source_sha256": "37a0ebfcb322b4ca5bc72e6176147144053a590f1297bec85381ffaa769655fc",
+      "source_dimensions": [
+        1200,
+        1200
+      ],
+      "source_decoded_rgba_sha256": "db2d7d016c92a501ed4e17a58bc3f54f62f941fec3b00d4ea96fdbb8d434d715",
+      "preview_repo_path": "docs/display/catalog/377e6d4a15ef0ed4f5e4138b-640.webp",
+      "preview_size": 28932,
+      "preview_sha256": "39d0b4bc0bded7f9eac070b1edbd819fc2a823cf4142e09e92d4167a53fb7341",
+      "preview_dimensions": [
+        640,
+        640
+      ],
+      "resized_alpha_exact": true
+    },
+    {
+      "source": "previews/rear.png",
+      "source_size": 1852377,
+      "source_sha256": "8bf6287206289c129b4f60e2199d975a7d1072c3df9f38f1fa87e68412055070",
+      "source_dimensions": [
+        1200,
+        1200
+      ],
+      "source_decoded_rgba_sha256": "712ea764a8feea24b4f53bf3cbbc4b05ae883de114f2fffcb5ad506b06eb31bd",
+      "preview_repo_path": "大專校院/國立臺北護理健康大學/石牌校區/buildings/ntunhs-erya-dorm/previews/display-webp/rear-640.webp",
+      "preview_size": 29116,
+      "preview_sha256": "f3308e43c64f1b197e19b1d85dbe3c83f4c993fe1e96eb0a32712ffc487a2213",
+      "preview_dimensions": [
+        640,
+        640
+      ],
+      "resized_alpha_exact": true
+    },
+    {
+      "source": "previews/elevation.png",
+      "source_size": 1773551,
+      "source_sha256": "c58cd5c3cc4fc92e52be9788dcf72b7df4a64c888916efeaf8d8d8999c41077d",
+      "source_dimensions": [
+        1200,
+        1200
+      ],
+      "source_decoded_rgba_sha256": "12a810d57684e7b64bc1f28f1b5bd53f428599f96400010516ada44e17f2560c",
+      "preview_repo_path": "大專校院/國立臺北護理健康大學/石牌校區/buildings/ntunhs-erya-dorm/previews/display-webp/elevation-640.webp",
+      "preview_size": 18004,
+      "preview_sha256": "e9c15e5617653a210f10d4857abb1be33cbe74fc295150461262687d2cc46317",
+      "preview_dimensions": [
+        640,
+        640
+      ],
+      "resized_alpha_exact": true
+    },
+    {
+      "source": "previews/top.png",
+      "source_size": 1803552,
+      "source_sha256": "c8b3523bf60eaac2c2d9b818424e07f70e58480e81223d14eeaece43121fdaeb",
+      "source_dimensions": [
+        1200,
+        1200
+      ],
+      "source_decoded_rgba_sha256": "3fa8de21aa2f11e136cc85094a3275f189c54b47ce603a4d1a2deb888000611c",
+      "preview_repo_path": "大專校院/國立臺北護理健康大學/石牌校區/buildings/ntunhs-erya-dorm/previews/display-webp/top-640.webp",
+      "preview_size": 11890,
+      "preview_sha256": "30d3bf4e02daf0ff00eede4cbe9ad6c82475ba7de9135f46cf862829e470cd9c",
+      "preview_dimensions": [
+        640,
+        640
+      ],
+      "resized_alpha_exact": true
+    },
+    {
+      "source": "previews/left_oblique.png",
+      "source_size": 1788980,
+      "source_sha256": "791688065c3c38f79542e0d7c7e1c1c499538542656e9770ade6b3d31c74ccc1",
+      "source_dimensions": [
+        1200,
+        1200
+      ],
+      "source_decoded_rgba_sha256": "2a625378494a08f80be2ef5565bdc846ac9b3c99ddcf4320d7ee52056b96a502",
+      "preview_repo_path": "大專校院/國立臺北護理健康大學/石牌校區/buildings/ntunhs-erya-dorm/previews/display-webp/left_oblique-640.webp",
+      "preview_size": 22998,
+      "preview_sha256": "a1b5263a6069b418bd7abca154f652aa57835fc92bb8a35da6db010672ed70d6",
+      "preview_dimensions": [
+        640,
+        640
+      ],
+      "resized_alpha_exact": true
+    }
+  ]
+}

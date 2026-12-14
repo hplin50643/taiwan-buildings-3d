@@ -4,8 +4,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![前側](previews/front.png)<br>前側 | ![後側](previews/rear.png)<br>後側 | ![正立面](previews/elevation.png)<br>正立面 |
-| ![俯視](previews/top.png)<br>俯視 | ![斜視](previews/left_oblique.png)<br>另一側斜視 |  |
+| [![前側](../../../../../docs/display/catalog/44cb6bc185f2843fd54397d5-640.webp)](previews/front.png?raw=true)<br>前側 | [![後側](previews/display-webp/rear-640.webp)](previews/rear.png?raw=true)<br>後側 | [![正立面](previews/display-webp/elevation-640.webp)](previews/elevation.png?raw=true)<br>正立面 |
+| [![俯視](previews/display-webp/top-640.webp)](previews/top.png?raw=true)<br>俯視 | [![斜視](previews/display-webp/left_oblique-640.webp)](previews/left_oblique.png?raw=true)<br>另一側斜視 |  |
+
+點選 WebP 預覽可開啟同一視角的原尺寸 PNG。
 
 [第三教學區](../../README.md) · [學校模型](../../../README.md) · [全部模型](../../../../../README.md)
 
@@ -48,7 +50,3 @@ python rebuild.py --output /new/empty/output --blender blender
 
 依賴／Blender／作業環境不同時，不保證渲染byte一致；隨包QA記錄本次乾淨重建及存讀驗證。
 
-## 實際模型預覽
-
-
-五張實際模型圖集中於上方的「模型預覽」。

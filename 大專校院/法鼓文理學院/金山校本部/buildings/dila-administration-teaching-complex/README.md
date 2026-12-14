@@ -2,9 +2,10 @@
 
 ## 模型預覽
 
-| 前側 | 後側 | 正立面 |
+| 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![前側](previews/front.png) | ![後側](previews/rear.png) | ![正立面](previews/elevation.png) |
+| [![前側](../../../../../docs/display/catalog/dila-jinshan/administration-front-640.webp)](previews/front.png?raw=true)<br>前側 | [![後側](previews/rear-640.webp)](previews/rear.png?raw=true)<br>後側 | [![正立面](previews/elevation-640.webp)](previews/elevation.png?raw=true)<br>正立面 |
+| [![俯視](previews/top-640.webp)](previews/top.png?raw=true)<br>俯視 | [![另一側斜視](previews/left_oblique-640.webp)](previews/left_oblique.png?raw=true)<br>另一側斜視 |   |
 
 [學校圖鑑](../../../README.md) · [金山校本部](../../README.md) · [全部模型](../../../../../README.md)
 
@@ -45,7 +46,4 @@ python rebuild.py --output /new/empty/output --blender blender
 
 `render_detail.py`另以不切割、不隱藏的實mesh產生院內QA圖，只補燈，不改寫交付Blend。依賴或作業環境不同不保證PNG byte一致；本次乾淨重建證據以JSON為準。
 
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 俯視<br>![俯視](previews/top.png) | 另一側斜視<br>![斜視](previews/left_oblique.png) |  |
+目前檔案請用[本模型 SHA-256](SHA256SUMS)校驗；較早發布的校驗清冊與當時文件保存在固定版本：[歷史學校校驗](https://github.com/hplin50643/taiwan-buildings-3d/blob/fa034d383dfc0ef296187662cf6b3361af3822e2/%E6%B3%95%E9%BC%93%E6%96%87%E7%90%86%E5%AD%B8%E9%99%A2/SHA256SUMS.txt)、[歷史校區校驗](https://github.com/hplin50643/taiwan-buildings-3d/blob/1b133159902678ded8b3e51693620747bb872714/%E6%B3%95%E9%BC%93%E6%96%87%E7%90%86%E5%AD%B8%E9%99%A2/%E9%87%91%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/SHA256SUMS.txt)。
