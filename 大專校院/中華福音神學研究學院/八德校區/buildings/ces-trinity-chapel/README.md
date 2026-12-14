@@ -5,7 +5,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面六材質外觀<br>![正面](appearance/previews/front.png) | 背面原幾何，未確認色區中性<br>![背面](appearance/previews/rear.png) |  |
+| [![正面](../../../../../docs/display/catalog/3e7c3204c8856dbfd60436fd-640.webp)](appearance/previews/front.png?raw=true)<br>正面六材質外觀 | [![背面](appearance/display/rear-640.webp)](appearance/previews/rear.png?raw=true)<br>背面原幾何，未確認色區中性 |  |
 
 來源限定外觀近似模型，含底座150×100×55.6 mm。範圍為平頂禮拜堂、分片開口鐘塔、東低翼露台、兩段外梯及一段短橋；不是全校完成或測繪復原。
 
@@ -24,7 +24,9 @@
 - sources.md/json、scale-review.md、scale-measurements.json：來源、原像素尺度與局部推定。
 - QA.md、驗證腳本、JSON/CSV及SHA256SUMS.txt：原始幾何與重現紀錄。
 
-Python 3安裝requirements.txt後，依序執行python build_model.py、blender -b -t 5 --python render_preview.py、python run_all_checks.py。渲染/核對使用Blender 4.3.2。禁止以修補後網格替代原始STL檢查。
+若重現原始單色版，請在[固定的初版提交](https://github.com/hplin50643/taiwan-buildings-3d/tree/d4d9cb977363cb7832c6ea2f26995ddc7dd29d9c/中華福音神學研究學院/八德校區/buildings/ces-trinity-chapel)的完整目錄依原說明執行建模、渲染和驗證，並使用該版 requirements.txt。舊 README 檢查針對當時三層頁面的單色 PNG，不適用於現在的彩色展示。原始渲染／核對使用 Blender 4.3.2，禁止以修補後網格替代原始 STL。點圖可開啟現行彩色原尺寸 PNG。
+
+[校區歷史校驗清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/9a66213d4dc3b63b999a545a3006e04dc6d29f7a/中華福音神學研究學院/八德校區/SHA256SUMS.txt)與[校級歷史校驗清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/fa034d383dfc0ef296187662cf6b3361af3822e2/中華福音神學研究學院/SHA256SUMS.txt)須在各自固定版本核對；現行模型與展示使用本資料夾的校驗清單。
 
 ## 年代與尺度
 
