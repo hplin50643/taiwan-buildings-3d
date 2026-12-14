@@ -1,12 +1,13 @@
 # 健行科技大學圖書館：有界外觀近似模型
 
-## 模型預覽
+## 目前模型預覽
 
+五個視角取自目前的局部配色模型。點圖可看原尺寸。
 
 | 新版模型預覽 | 新版模型預覽 | 新版模型預覽 |
 | :---: | :---: | :---: |
-| ![正面](appearance/previews/front.png) | ![左面](appearance/previews/left.png) | ![右面](appearance/previews/right.png) |
-| ![背面](appearance/previews/rear.png) | ![頂面](appearance/previews/top.png) |  |
+| [![正面](../../../../../docs/display/catalog/d27b780425f1f2dca6a6ed71-640.webp)](appearance/previews/front.png?raw=true)<br>正面 | [![左面](display/left-640.webp)](appearance/previews/left.png?raw=true)<br>左面 | [![右面](display/right-640.webp)](appearance/previews/right.png?raw=true)<br>右面 |
+| [![背面](display/rear-640.webp)](appearance/previews/rear.png?raw=true)<br>背面 | [![頂面](display/top-640.webp)](appearance/previews/top.png?raw=true)<br>頂面 |  |
 
 1990 年使用執照主體、2002 年整建；外觀參照官方 2020 年防災資料及 2024 年 8 月西南街景。地上 5 層、地下 2 層；沒有把地下層全部露出或把七層等高堆疊。本模型為原創參數化外觀近似，非測繪、施工圖、官方授權精準復原或實體試印成品。
 
@@ -36,5 +37,5 @@ Python 依賴 numpy、trimesh、manifold3d、shapely、Pillow、rtree，Blender 
 
 ## 限域外觀層
 
-[雙材質3MF、可編輯Blend與五視角預覽](appearance/README.md)：僅東面八組完整窗背104面，其餘7076面中性；原strict幾何QA仍false，693角損與作者76／獨審311短弦未修復；非整樓全彩復原。
+[雙材質3MF、可編輯Blend與五視角預覽](appearance/README.md)：東面八組窗背 104 面及南抬高翼背景 62 面已局部配色，其他 7,014 面保持中性；原strict幾何QA仍false，693角損與作者76／獨審311短弦未修復；非整樓全彩復原。
 
