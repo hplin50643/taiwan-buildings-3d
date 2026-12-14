@@ -4,14 +4,14 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![入口側](previews/front.png)<br>入口側 | ![背面](previews/rear.png)<br>背面 | ![入口低視角](previews/elevation.png)<br>入口低視角 |
-| ![左側](previews/left.png)<br>左側 | ![右側](previews/right.png)<br>右側 | ![頂視](previews/top.png)<br>頂視 |
-| ![同側航照視角](previews/aerial.png)<br>同側航照視角 |  |  |
+| [![入口側](display/front-640.webp)](previews/front.webp?raw=true)<br>入口側 | [![背面](display/rear-640.webp)](previews/rear.webp?raw=true)<br>背面 | [![入口低視角](display/elevation-640.webp)](previews/elevation.webp?raw=true)<br>入口低視角 |
+| [![左側](display/left-640.webp)](previews/left.webp?raw=true)<br>左側 | [![右側](display/right-640.webp)](previews/right.webp?raw=true)<br>右側 | [![頂視](display/top-640.webp)](previews/top.webp?raw=true)<br>頂視 |
+| [![同側航照視角](display/aerial-640.webp)](previews/aerial.webp?raw=true)<br>同側航照視角 |  |  |
 
-狀態：已在GitHub公開（[歷史提交](https://github.com/root50643/taiwan-buildings-3d/commit/897897849bca52f9e43f6b573f71600927d93221)）。既有作者數位QA報告通過，另有固定STL的44層十字架局部例外紀錄；完整總體獨立放行紀錄未確認，並非判定審查失敗。公開狀態不代表所有QA或列印驗證均已完成。不是現況實測或施工模型。
+狀態：已在GitHub公開（[歷史提交](https://github.com/hplin50643/taiwan-buildings-3d/commit/897897849bca52f9e43f6b573f71600927d93221)）。既有作者數位QA報告通過，另有固定STL的44層十字架局部例外紀錄；完整總體獨立放行紀錄未確認，並非判定審查失敗。公開狀態不代表所有QA或列印驗證均已完成。不是現況實測或施工模型。
 
 
-[入口低視角](previews/elevation.png) · [左側](previews/left.png) · [右側](previews/right.png) · [頂視](previews/top.png) · [同側航照視角](previews/aerial.png)
+點選預覽可開啟 1200×900 的無失真 WebP；七個視角均和原始 PNG 及重新渲染的 RGBA 像素一致。見[現行 WebP 檔案與像素校驗](render-proof-webp.json)及[原 PNG 渲染紀錄與原圖](https://github.com/hplin50643/taiwan-buildings-3d/tree/8343735ea88ef9cba9d244d0b50be6abae030f7f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%9D%9C%E5%AE%9C%E5%A4%A7%E5%AD%B8/%E6%B2%99%E9%B9%BF%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/pu-providence-chapel).
 
 
 ## 範圍與可辨識特徵
@@ -40,9 +40,9 @@
 - [requirements.txt](requirements.txt)：Python套件；Blender另需4.3.2或相容版本。
 - [sources.json](sources.json)：來源、年代、用途及限制。
 - [validation.json](validation.json)、[layer-component-check.json](layer-component-check.json)、[qa-summary.json](qa-summary.json)：數位驗證。
-- [SHA256SUMS](SHA256SUMS)：逐檔校驗，不含自身。
+- [SHA256SUMS](SHA256SUMS)：公開套件逐檔校驗，不含自身；現行圖片的放大版、展示縮圖與像素紀錄均納入。
 
-安裝requirements後執行 python build_model.py；再執行 blender -b -t 4 -P render_preview.py；最後 python run_all_checks.py。驗證不呼叫repair、buffer(0)或make_valid。獨立暫存目錄重建須產生同一STL SHA；saved Blend須與STL每個三角形一致。
+安裝 requirements 後，可在獨立工作目錄執行 `python build_model.py` 與 `blender -b -t 4 -P render_preview.py` 重建。套件內執行 `python check_render_rebuild.py` 時，驗證器會在暫存重渲染，直接對照現行無失真 WebP，不需要保留 PNG。完整數位 QA 可在工作副本執行 `python run_all_checks.py`；該步驟會重新產生檢查報告。驗證不呼叫repair、buffer(0)或make_valid。獨立暫存目錄重建須產生同一STL SHA；saved Blend須與STL每個三角形一致。
 
 ## 列印注意與QA界線
 
