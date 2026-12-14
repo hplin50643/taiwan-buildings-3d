@@ -2,12 +2,18 @@
 
 **窗背、混材橫帶與未知面未完成分色。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。只主棟有據前後直鰭與中央外柱正面補灰，並非全館完成；不含低層閱覽廳。
 
-| 總覽 | 背側 | 正面 |
-|---|---|---|
-|![總覽](preview.png)|![背側](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂面](top.png)|![中央開口](entry-detail.png)|![直鰭](facade-detail.png)|
-|![上部](roof-detail.png)|||
+## 模型預覽
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![總覽](display/preview-640.webp)](preview.png?raw=true)<br>總覽 | [![背側](display/rear-640.webp)](rear.png?raw=true)<br>背側 | [![正面](display/front-640.webp)](front.png?raw=true)<br>正面 |
+| [![背面](display/back-640.webp)](back.png?raw=true)<br>背面 | [![西側](display/west-640.webp)](west.png?raw=true)<br>西側 | [![東側](display/east-640.webp)](east.png?raw=true)<br>東側 |
+| [![頂面](display/top-640.webp)](top.png?raw=true)<br>頂面 | [![中央開口](display/entry-detail-640.webp)](entry-detail.png?raw=true)<br>中央開口 | [![直鰭](display/facade-detail-640.webp)](facade-detail.png?raw=true)<br>直鰭 |
+| [![上部](display/roof-detail-640.webp)](roof-detail.png?raw=true)<br>上部 |  |  |
+
+點圖可看同角度的全尺寸原圖。WebP 只用於展示，工程原圖、模型與材色範圍保持不變。
+
+[現行工程校驗](SHA256SUMS) · [原公開渲染證明](https://github.com/hplin50643/taiwan-buildings-3d/blob/4462bbf23342c678548c01ddf207031537105e58/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-social-sciences-main/display/render-proof.json) · [渲染證明引用的固定版本校驗](https://github.com/hplin50643/taiwan-buildings-3d/blob/56c826d1ca574f0b43e2d46e547eadb662004242/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-social-sciences-main/SHA256SUMS) · [原材色發布凍結清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/b5e4f448188c9b58383d453ec8361d1dd439b414/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-social-sciences-main/FREEZE-MANIFEST.json) · [校級歷史清單對照](historical-checksum-targets.json)
 
 ## 材色範圍
 同 `ntu-social-sciences-main` 原項目，same-item、count_delta=0。**21356原三角面及STL/build_model.py位元組不變**；不切面、新增幾何或重背書原外觀精度。原公開包含OBJ並保留字節。

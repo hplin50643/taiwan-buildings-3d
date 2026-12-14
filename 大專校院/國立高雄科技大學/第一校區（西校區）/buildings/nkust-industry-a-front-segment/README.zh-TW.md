@@ -2,12 +2,16 @@
 
 **局部補色未完成：僅入口雨遮前緣藍；頂帽、主牆、斜框與玻璃等未完成。非全色、非改善工程完工現況。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。同項`nkust-industry-a-front-segment`／`count_delta=0`，原第一校區（西校區）／卓越路身份，不因建築師頁文字誤概括為燕巢就改校區。
 
-| 前斜視 | 後斜視 | 正面 |
+| 模型預覽 | 模型預覽 | 模型預覽 |
 |---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![藍前緣](entry-detail.png) | ![未證混材頂帽](facade-detail.png) |
-| ![未證後頂](roof-detail.png) | | |
+| [![前斜視](display/preview-640.webp)](preview.png?raw=true)<br>**前斜視** | [![後斜視](display/rear-640.webp)](rear.png?raw=true)<br>**後斜視** | [![正面](display/front-640.webp)](front.png?raw=true)<br>**正面** |
+| [![背面](display/back-640.webp)](back.png?raw=true)<br>**背面** | [![西側](display/west-640.webp)](west.png?raw=true)<br>**西側** | [![東側](display/east-640.webp)](east.png?raw=true)<br>**東側** |
+| [![頂視](display/top-640.webp)](top.png?raw=true)<br>**頂視** | [![藍前緣](display/entry-detail-640.webp)](entry-detail.png?raw=true)<br>**藍前緣** | [![未證混材頂帽](display/facade-detail-640.webp)](facade-detail.png?raw=true)<br>**未證混材頂帽** |
+| [![未證後頂](display/roof-detail-640.webp)](roof-detail.png?raw=true)<br>**未證後頂** | | |
+
+WebP 使用同一版模型的十個視角，可點開原尺寸圖。原模型、原渲染圖與材色限制不變。
+
+[現行展示圖校驗](display/SHA256SUMS) · [現行模型檔案校驗](SHA256SUMS)。[原展示來源與校驗](https://github.com/hplin50643/taiwan-buildings-3d/blob/4462bbf23342c678548c01ddf207031537105e58/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E7%AC%AC%E4%B8%80%E6%A0%A1%E5%8D%80%EF%BC%88%E8%A5%BF%E6%A0%A1%E5%8D%80%EF%BC%89/buildings/nkust-industry-a-front-segment/display/render-proof.json)與[當時的本體校驗範圍](https://github.com/hplin50643/taiwan-buildings-3d/blob/4462bbf23342c678548c01ddf207031537105e58/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E7%AC%AC%E4%B8%80%E6%A0%A1%E5%8D%80%EF%BC%88%E8%A5%BF%E6%A0%A1%E5%8D%80%EF%BC%89/buildings/nkust-industry-a-front-segment/CHECKSUM-SCOPE.md)以固定提交保留；更早的[發布凍結整包與補充清單](https://github.com/hplin50643/taiwan-buildings-3d/tree/18b1d2f072f02770d3008be2b45f95abf78253be/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E7%AC%AC%E4%B8%80%E6%A0%A1%E5%8D%80%EF%BC%88%E8%A5%BF%E6%A0%A1%E5%8D%80%EF%BC%89/buildings/nkust-industry-a-front-segment)可依當時路徑核對。[校級歷史清冊](https://github.com/hplin50643/taiwan-buildings-3d/blob/4462bbf23342c678548c01ddf207031537105e58/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/SHA256SUMS.txt)涵蓋本案的 38 筆資料，其中 37 筆對應此清冊固定版本，README 那一筆則對應[更早發布的原說明](https://github.com/hplin50643/taiwan-buildings-3d/blob/6ecd8f1b5019a226b02d7dd8502d47af00889ae1/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E7%AC%AC%E4%B8%80%E6%A0%A1%E5%8D%80%EF%BC%88%E8%A5%BF%E6%A0%A1%E5%8D%80%EF%BC%89/buildings/nkust-industry-a-front-segment/README.md)，不以現行版本冒充舊校驗。
 
 ## 材色範圍
 

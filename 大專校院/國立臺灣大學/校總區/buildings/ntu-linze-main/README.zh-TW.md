@@ -1,11 +1,17 @@
 # 臺大霖澤館主棟｜2010 整修前色源補彩
 
-| 彩色預覽 | 彩色預覽 | 彩色預覽 |
-|---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![左側](west.png) | ![右側](east.png) |
-| ![頂視](top.png) | ![入口細部](entry-detail.png) | ![立面細部](facade-detail.png) |
-| ![屋頂細部](roof-detail.png) | | |
+## 模型預覽
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![前斜視](display/preview-640.webp)](preview.png?raw=true)<br>前斜視 | [![後斜視](display/rear-640.webp)](rear.png?raw=true)<br>後斜視 | [![正面](display/front-640.webp)](front.png?raw=true)<br>正面 |
+| [![背面](display/back-640.webp)](back.png?raw=true)<br>背面 | [![左側](display/west-640.webp)](west.png?raw=true)<br>左側 | [![右側](display/east-640.webp)](east.png?raw=true)<br>右側 |
+| [![頂視](display/top-640.webp)](top.png?raw=true)<br>頂視 | [![入口細部](display/entry-detail-640.webp)](entry-detail.png?raw=true)<br>入口細部 | [![立面細部](display/facade-detail-640.webp)](facade-detail.png?raw=true)<br>立面細部 |
+| [![屋頂細部](display/roof-detail-640.webp)](roof-detail.png?raw=true)<br>屋頂細部 |  |  |
+
+點圖可看同角度的全尺寸原圖。WebP 只用於展示，工程原圖、模型與材色範圍保持不變。
+
+[現行工程校驗](SHA256SUMS) · [原公開渲染證明](https://github.com/hplin50643/taiwan-buildings-3d/blob/4462bbf23342c678548c01ddf207031537105e58/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-linze-main/display/render-proof.json) · [渲染證明引用的固定版本校驗](https://github.com/hplin50643/taiwan-buildings-3d/blob/e9ea91e52d4923bd02727e7b1618beec22357e72/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-linze-main/SHA256SUMS) · [原材色發布凍結清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/b5e4f448188c9b58383d453ec8361d1dd439b414/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-linze-main/FREEZE-MANIFEST.json) · [校級歷史清單對照](historical-checksum-targets.json)
 
 ## 材色範圍
 本次為同一項目材色更新（count_delta 0），保留原 4150 三角面、頂點、STL、OBJ 與 build_model.py，不新增幾何。**2010 官網影像早於 2017–2018 外牆整修；不是今日現況色彩，也不是整修竣工復原。** 本次色彩不為原近似幾何精度背書。
