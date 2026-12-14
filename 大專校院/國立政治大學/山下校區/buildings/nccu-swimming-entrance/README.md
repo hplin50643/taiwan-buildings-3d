@@ -4,7 +4,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![入口側服務翼節段，近似外觀](previews/front-right.png) |  |  |
+| [![入口側服務翼節段，近似外觀](../../../../../docs/display/catalog/2924fab1296dba77b06dcd50-640.webp)](display/front-right.webp?raw=true)<br>入口側服務翼節段，近似外觀 | [![入口正面（非方位）](display/front-640.webp)](display/front.webp?raw=true)<br>入口正面（非方位） | [![池廳接合切面（非後立面）](display/rear-cut-640.webp)](display/rear-cut.webp?raw=true)<br>池廳接合切面（非後立面） |
+| [![頂視：中性簡化封閉蓋](display/top-640.webp)](display/top.webp?raw=true)<br>頂視：中性簡化封閉蓋 | [![照片可見短端／局部細節](display/right-end-640.webp)](display/right-end.webp?raw=true)<br>照片可見短端／局部細節 |  |
+
+點圖可開啟 1600 × 850 原尺寸無損 WebP。
 
 國立政治大學／山下校區／游泳館 60-22。**這是入口側狹長兩層服務翼的局部外觀近似模型，不是整棟游泳館，也不是已核實的 2021 或 2026 現況。** 高池廳、整座池廳屋頂與屋頂板列完全未建模。
 
@@ -40,15 +43,11 @@
 
 原照片／平面圖僅私下研究留存；未查得可重製其像素的開放授權。本模型為原創簡化網格；實際幾何、材質與數位驗證結果以本包所附檔案為準。
 
-## 其他視角
+## 展示與原始校驗
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 入口正面（非方位）<br>![](previews/front.png) | 池廳接合切面（非後立面）<br>![](previews/rear-cut.png) |  |
+[本版展示像素與檔案驗證](display/proof.json) ・ [現行 SHA-256](SHA256SUMS)。Blender 重建會在輸出目錄產生比較用 PNG；模型、材質與來源範圍未改。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 頂視：中性簡化封閉蓋<br>![](previews/top.png) | 照片可見短端／局部細節<br>![](previews/right-end.png) |  |
+歷史驗證報告的舊 PNG 路徑與 SHA-256 保持原記錄，請在[固定的 0.1.1 原圖與完整模型包](https://github.com/hplin50643/taiwan-buildings-3d/tree/dd94d0922a32a4e3cea7c1bf1a350f8c2e1647da/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%94%BF%E6%B2%BB%E5%A4%A7%E5%AD%B8/%E5%B1%B1%E4%B8%8B%E6%A0%A1%E5%8D%80/buildings/nccu-swimming-entrance)，配合[原五圖目視審查](https://github.com/hplin50643/taiwan-buildings-3d/blob/dd94d0922a32a4e3cea7c1bf1a350f8c2e1647da/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%94%BF%E6%B2%BB%E5%A4%A7%E5%AD%B8/%E5%B1%B1%E4%B8%8B%E6%A0%A1%E5%8D%80/buildings/nccu-swimming-entrance/qa/builder-visual-review.json)核對；現行預覽則是上方 WebP。
 
 ## 重建
 
