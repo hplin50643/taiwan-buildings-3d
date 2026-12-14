@@ -1,0 +1,12 @@
+# 景文科技大學圖資大樓（I）｜現行局部補色圖集
+
+此頁為現行模型的 WebP 縮圖。點圖可開啟同角度的原尺寸 PNG，原始模型與校驗紀錄保留不變。[模型文件及限制](../../../../大專校院/景文科技大學/校本部/buildings/just-library-i/README.md) · [局部材色 3MF](../../../../大專校院/景文科技大學/校本部/buildings/just-library-i/appearance.3mf) · [原模型檔案校驗](../../../../大專校院/景文科技大學/校本部/buildings/just-library-i/SHA256SUMS) · [十視圖渲染核對](render-proof.json)。
+
+補色只涵蓋退縮頂帽完整前緣的 **2 個原三角面**，以淺暖灰近似。窗牆、標語塔、屋面及其他面仍維持中性，不代表實景材色。未實體試印，不是現況測繪。最後三張是此局部的不同細節視角。
+
+| 現版模型預覽 | 現版模型預覽 | 現版模型預覽 |
+| :---: | :---: | :---: |
+| [![前斜視](../../catalog/ddbee8a51454bc3e4b5bda32-640.webp)](../../../../大專校院/景文科技大學/校本部/buildings/just-library-i/preview.png?raw=true)<br>**前斜視** | [![後斜視](rear-640.webp)](../../../../大專校院/景文科技大學/校本部/buildings/just-library-i/rear.png?raw=true)<br>**後斜視** | [![正面](front-640.webp)](../../../../大專校院/景文科技大學/校本部/buildings/just-library-i/front.png?raw=true)<br>**正面** |
+| [![背面](back-640.webp)](../../../../大專校院/景文科技大學/校本部/buildings/just-library-i/back.png?raw=true)<br>**背面** | [![西側](west-640.webp)](../../../../大專校院/景文科技大學/校本部/buildings/just-library-i/west.png?raw=true)<br>**西側** | [![東側](east-640.webp)](../../../../大專校院/景文科技大學/校本部/buildings/just-library-i/east.png?raw=true)<br>**東側** |
+| [![頂視](top-640.webp)](../../../../大專校院/景文科技大學/校本部/buildings/just-library-i/top.png?raw=true)<br>**頂視** | [![完整長帽前緣](entry-detail-640.webp)](../../../../大專校院/景文科技大學/校本部/buildings/just-library-i/entry-detail.png?raw=true)<br>**完整長帽前緣** | [![左端前緣](facade-detail-640.webp)](../../../../大專校院/景文科技大學/校本部/buildings/just-library-i/facade-detail.png?raw=true)<br>**左端前緣** |
+| [![右塔接點前緣](roof-detail-640.webp)](../../../../大專校院/景文科技大學/校本部/buildings/just-library-i/roof-detail.png?raw=true)<br>**右塔接點前緣** |  |  |
