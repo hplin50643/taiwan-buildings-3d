@@ -1,0 +1,68 @@
+{
+  "base": "6c129af57217e364454cdd4865e856104cecbf30",
+  "display_mode": "light",
+  "encoder": {
+    "libwebp": "1.6.0",
+    "method": 6,
+    "encoded": [
+      640,
+      499
+    ]
+  },
+  "protected_hashes": {
+    "models/v5/model.stl": "276fb42c47b0152feb14f9c7851413ea18fa6be20fd86ed73669ddabef69dd7d",
+    "models/v5/scene.blend": "133bd65f7bf38ad4f46311feb2463c4e4d23792b7b028e002282a8108c6fb555",
+    "previews/v5-public/render-manifest.json": "d0ad761dd692d834f3b784d939df56f6ee1073366a10c0a8ad3f9e77b47efea1",
+    "previews/v5-public/render-manifest-original.json": "abe48f0750081f7b599e533b53e0edbf655eabc6486b5a04838f1b55ef16a417",
+    "previews/v5-public/metadata-cleanup-binding.json": "82f71a8b426bc451c17283a90e2358eb45fcf95d8b099622e1b3167ea103a35a",
+    "qa/PUBLICATION-BINDING.json": "2ed121165ef300bb03ba07acfbf0dfa76b940bfaa2f2c8109cb555ac69fd1f19",
+    "qa/author-freeze-v5.json": "936a31f1f65ef3f2a1e8dc688f0f4b5ce4dc51d0aecb2380e0c7726d2364a04c",
+    "qa/independent/QA-RESULT.json": "fb765f88fbf5846e72f6a7b887ae79feb4d1c6f8157855d550bdd56606558ee3",
+    "qa/independent/blend-rerender-audit.json": "0cbe1fda367751fc04f4d48a197162a9059196d997d3c03332fca93e260f8a14"
+  },
+  "fresh_saved_scene_check": {
+    "blender": "4.3.2",
+    "strict_passed": true,
+    "original_face_count": 23920,
+    "saved_world_face_count": 23920,
+    "original_blend_sha256": "133bd65f7bf38ad4f46311feb2463c4e4d23792b7b028e002282a8108c6fb555",
+    "original_stl_sha256": "276fb42c47b0152feb14f9c7851413ea18fa6be20fd86ed73669ddabef69dd7d",
+    "material_image_nodes": [],
+    "image_names": [],
+    "render_settings": {
+      "engine": "CYCLES",
+      "samples": 64,
+      "device": "CPU",
+      "use_denoising": false,
+      "denoiser": "",
+      "denoising_use_gpu": false,
+      "seed": 0,
+      "animated_seed": false,
+      "exposure": 0.0,
+      "resolution": [
+        1000,
+        780,
+        100
+      ]
+    }
+  },
+  "fresh_two_saved_scene_rgba_identical_to_public_png": true,
+  "views": {
+    "front": {
+      "webp_path": "../../../../../docs/display/catalog/10d1d4a7a502a5b1b723924c-640.webp",
+      "webp_sha256": "355adf222ca20fe1a96eb2a1f2f230f8a63e75cb9e534a1b638a4ce6ecc2ad83",
+      "webp_bytes": 28796,
+      "pinned_public_png_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6c129af57217e364454cdd4865e856104cecbf30/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%AB%98%E9%9B%84%E9%86%AB%E5%AD%B8%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/kmu-library-two-early/previews/v5-public/front.png",
+      "original_rgba_sha256": "73947765885ff0d7b7d6ba25ca571b08f6e551e8467eb59c2e145e5a09b9731d",
+      "original_png_bytes": 965581
+    },
+    "rear": {
+      "webp_path": "display/rear-640.webp",
+      "webp_sha256": "583666932b93c9e3f4e46626995a87ae32b8cddd2e7221a1efd156e1d6da9467",
+      "webp_bytes": 17536,
+      "pinned_public_png_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6c129af57217e364454cdd4865e856104cecbf30/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%AB%98%E9%9B%84%E9%86%AB%E5%AD%B8%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/kmu-library-two-early/previews/v5-public/rear.png",
+      "original_rgba_sha256": "3b9f1a3865c075c3317ec63b51abf58fe693b96343f1df13606589f252adfb19",
+      "original_png_bytes": 880617
+    }
+  }
+}
