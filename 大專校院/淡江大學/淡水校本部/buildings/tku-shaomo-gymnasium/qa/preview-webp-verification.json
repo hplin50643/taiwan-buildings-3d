@@ -1,0 +1,163 @@
+{
+  "mode": "Current full-size static lossless WebP with matching RGBA dimensions and hashes",
+  "historical_png_commit": "cb53529f04a49782c49d4e9b255f2be7defc7814",
+  "historical_png_paths": "Same model path, previews/<view>.png",
+  "historical_qa_unchanged": true,
+  "scratch_render_encoding": "PNG; current authoritative comparison is exact decoded RGBA and dimensions",
+  "geometry_and_materials_changed": false,
+  "views": [
+    {
+      "view": "front",
+      "old_png": "front.png",
+      "old_png_bytes": 1433998,
+      "old_png_sha256": "8c212e39999992d5853e9e1daa627e71c819057178107e7642886cff7ac5480a",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "7e910144220180d23a00e364b47009d626ea01b754b7fc2f0c32ee5617d67d05",
+      "webp": "front.webp",
+      "webp_bytes": 516322,
+      "webp_sha256": "39e617a4e42641329b568bba3f2d345f2145deec7b296b23299745584c1ab46e",
+      "display": "../../display/tku-shaomo-gymnasium/front-640.webp",
+      "display_bytes": 23664,
+      "display_sha256": "99fcaca203cdc1ade038c74c550f8e1342bc468037275e76853cb62bf44d9037"
+    },
+    {
+      "view": "left",
+      "old_png": "left.png",
+      "old_png_bytes": 1461184,
+      "old_png_sha256": "2ac10c8d826c5fe4f286d56976dd03f3c2af558ddb9fe3f7026c5ebfa14a4dc2",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "94ffae0a042a7b62996c08b42b9ff83efa034e20766775a597a336abf4dc4088",
+      "webp": "left.webp",
+      "webp_bytes": 561930,
+      "webp_sha256": "ade2cae161a6bcdbb4e7725635deb5a33f03d3d5d0aa8e657b76ac04d11aae11",
+      "display": "display/left-640.webp",
+      "display_bytes": 18214,
+      "display_sha256": "fdf980edf424124a8c43e372e16faea91db337fd74194f8e1d75af242ca9dd1b"
+    },
+    {
+      "view": "low-front",
+      "old_png": "low-front.png",
+      "old_png_bytes": 1410891,
+      "old_png_sha256": "f227563e7995d66dba01de15adce78fccbe027551453de83035e44673c381dba",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "cc1a5685f291505b402f0bcbf17bd31d518b7089a32710420d6c7566279c1b52",
+      "webp": "low-front.webp",
+      "webp_bytes": 465708,
+      "webp_sha256": "9b63ca450e7d79f91fc8f43b67f5e41f080ff48e42123d6f903d4658a50612c2",
+      "display": "display/low-front-640.webp",
+      "display_bytes": 23324,
+      "display_sha256": "d428ef1ba44d40f93b93a8f360f45063561b48efd7e065258337070a7643222a"
+    },
+    {
+      "view": "oblique",
+      "old_png": "oblique.png",
+      "old_png_bytes": 1561288,
+      "old_png_sha256": "b5828c22bd16119ed59d7567bd6d3e0ab389ed5a505fa0b4f4c50230847ca176",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "2ff3f3131aa6f03ae70cb233dce00fe2dbfc30a4a73a8538e9694ce13d285be1",
+      "webp": "oblique.webp",
+      "webp_bytes": 597642,
+      "webp_sha256": "34544c5dbca41bfda5787ec584a383feea120c01c35f9d96e89213a6b0e69ff6",
+      "display": "display/oblique-640.webp",
+      "display_bytes": 41886,
+      "display_sha256": "881a734ce9a5aff7fb64ef2b3f1e2b6c284829126cb00f6490845a6fa9cf8c7f"
+    },
+    {
+      "view": "rear-oblique",
+      "old_png": "rear-oblique.png",
+      "old_png_bytes": 1401934,
+      "old_png_sha256": "78929adfc49d3222db89d36f90226694b23a34cf39f66ba81ad3d967dac50fe5",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "834656df4770edd01948a804fc983484f7d2bba6b9d091a674e06456ee564901",
+      "webp": "rear-oblique.webp",
+      "webp_bytes": 460118,
+      "webp_sha256": "0f0691055b481e7afa898bef5c8a1f05d8b2e3239de0115a73d252da63ee3d1b",
+      "display": "display/rear-oblique-640.webp",
+      "display_bytes": 22604,
+      "display_sha256": "ae9dcba8a3981a68e2c69f80a9c981935e6319fc9429c31d6dc99e3379b4cb4d"
+    },
+    {
+      "view": "rear",
+      "old_png": "rear.png",
+      "old_png_bytes": 1197231,
+      "old_png_sha256": "c5077faa137c6455587ef748ce594c7790f9a14d572b339f9d6b0d340692dfdb",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "2458cb37bae26e12c464c2868283bc0e7cd49d9f4a8d3ff44062f26b2342ad44",
+      "webp": "rear.webp",
+      "webp_bytes": 313902,
+      "webp_sha256": "5b0cc06fa052f70ea74c4f73d7fb4f0a6a88df920838274527d9857e0281d547",
+      "display": "display/rear-640.webp",
+      "display_bytes": 3246,
+      "display_sha256": "c9f14fb0be8e1f83427861676f951aaf4b9dd3d354145e19463f62aa9d5a106a"
+    },
+    {
+      "view": "right",
+      "old_png": "right.png",
+      "old_png_bytes": 1480553,
+      "old_png_sha256": "a074d26d0a20809bff1f02c577ed33c121e4a923d7b2c39f1859d24fdf5c48b3",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "510d429dbf665f065621e0e4672a5c097f45f35e9e466bb95cddab2728274a32",
+      "webp": "right.webp",
+      "webp_bytes": 570700,
+      "webp_sha256": "82da2feb10fc822f34143c267b00fe4e5f37cc91d56f994b05b58e359b988180",
+      "display": "display/right-640.webp",
+      "display_bytes": 19090,
+      "display_sha256": "4e0b012f4da955d4e5c1722effab1bc33362bf67d236dcd6ef1e551e40e9d54b"
+    },
+    {
+      "view": "top",
+      "old_png": "top.png",
+      "old_png_bytes": 1597781,
+      "old_png_sha256": "b30c22e885192d8e715464321d6b0da7ff761af4c0dda7164f37b5c39c1db5d4",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "4bda71bcffd76063cda0e8466daac2f0341a9ed99812f1b400c1f7a5c827e7f1",
+      "webp": "top.webp",
+      "webp_bytes": 773042,
+      "webp_sha256": "5582bf07b75573f8c60ad61a11d82c0bea69b85f0d2e687aa7eac2cd6d4943dc",
+      "display": "display/top-640.webp",
+      "display_bytes": 21924,
+      "display_sha256": "e97f05ffcba9a2190d715081e43c5049f762976c7ef0337cb46dc0deccb6aec1"
+    },
+    {
+      "view": "underside",
+      "old_png": "underside.png",
+      "old_png_bytes": 1341847,
+      "old_png_sha256": "c129717ad289cfd47f6f4cd6bd7707d8a8c107ec056012acb93616263138a512",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "rgba_sha256": "62185a3e59c77efb749030023fc16493cd3990e240a9a201256b65eedba3da28",
+      "webp": "underside.webp",
+      "webp_bytes": 428198,
+      "webp_sha256": "c59ea86a8434ff515a2fb706f2b764accda8a6928ef8a9cddce0bba0a5c051d6",
+      "display": "display/underside-640.webp",
+      "display_bytes": 16676,
+      "display_sha256": "5b598b01bc51486c7c0d283a748d8c581e9db5634e64cee08b0c8fe3986cfa9d"
+    }
+  ]
+}

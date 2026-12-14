@@ -2,20 +2,17 @@
 
 ## 模型預覽
 
-| 正面 | 主斜視 | 屋頂 |
+|  |  |  |
 |---|---|---|
-| ![正面](previews/front.png) | ![主斜視](previews/oblique.png) | ![屋頂](previews/top.png) |
-| 左側 | 右側 | 背面 |
-| ![左側](previews/left.png) | ![右側](previews/right.png) | ![背面](previews/rear.png) |
-| 背面斜視 | 底面 | 低角度正面 |
-| ![背面斜視](previews/rear-oblique.png) | ![底面](previews/underside.png) | ![低角度正面](previews/low-front.png) |
+| [![正面](../../display/tku-shaomo-gymnasium/front-640.webp)](previews/front.webp?raw=true)<br>**正面** | [![主斜視](display/oblique-640.webp)](previews/oblique.webp?raw=true)<br>**主斜視** | [![屋頂](display/top-640.webp)](previews/top.webp?raw=true)<br>**屋頂** |
+| [![左側](display/left-640.webp)](previews/left.webp?raw=true)<br>**左側** | [![右側](display/right-640.webp)](previews/right.webp?raw=true)<br>**右側** | [![背面](display/rear-640.webp)](previews/rear.webp?raw=true)<br>**背面** |
+| [![背面斜視](display/rear-oblique-640.webp)](previews/rear-oblique.webp?raw=true)<br>**背面斜視** | [![底面](display/underside-640.webp)](previews/underside.webp?raw=true)<br>**底面** | [![低角度正面](display/low-front-640.webp)](previews/low-front.webp?raw=true)<br>**低角度正面** |
 
 **2021–2022 年公開資料所記錄的已裝設太陽能板狀態。** 本件為可編輯、可重建的完整地上外觀代表模型，不是測繪、竣工圖、2026 現況或工程模型。主體、前方六道高柱及凹入玻璃、雙玻璃角、後側外凸梯塔、下部量體、3F 前凸空間、4F 露台、不對稱外梯與低矮光電區均保留。相鄰游泳館、雕塑、內部與地下層不在範圍內。
 
-## 模型與實際輸出預覽
+## 模型檔案
 
-
-九張圖均由本包的實際輸出網格與面材質渲染，不是來源照片或概念示意圖。
+九張圖均由本包的實際輸出網格與面材質渲染，不是來源照片或概念示意圖。點擊縮圖可開啟同視角的原尺寸無失真 WebP。
 
 - [可編輯 Blender 原生檔](tku-shaomo-gymnasium.blend)：單一連通網格，8 個可改材質、逐面來源分類。已實際改一個頂點與材質、儲存並重開驗證；不含外部貼圖。
 - [彩色 3MF](tku-shaomo-gymnasium.3mf)：真正逐三角形 base-material 顏色，已嚴格重讀、往返匯出及實際改色重開驗證。
@@ -41,10 +38,10 @@ python source/rebuild.py --out rebuilt \
 python source/compare_rebuild.py --original . --fresh rebuilt --report rebuilt-comparison.json
 ```
 
-只用 `source/*.py`、`parameters.json`、`palette.json` 在乾淨輸入／空輸出目錄重建，未提供任何網格或圖片。頂點、面、材質、STL 與九張 PNG 已比對。高階量體／高度／露台／階梯／屋頂區受參數控制；部分細部偏移仍在 `source/build_geometry.py`，參見參數契約，不宣稱每個描述欄位都會驅動幾何。
+只用 `source/*.py`、`parameters.json`、`palette.json` 在乾淨輸入／空輸出目錄重建，未提供任何網格或圖片。頂點、面、材質與 STL 逐項比對；重建暫時產生的九張 PNG 與本版原尺寸 WebP 逐張驗證 RGBA 像素及尺寸完全一致。[現行圖檔校驗資料](qa/preview-webp-verification.json)記錄兩種格式的 SHA-256 與解碼像素雜湊。舊 PNG 原始檔及當時的校驗記錄保留在[固定版本封存](https://github.com/hplin50643/taiwan-buildings-3d/blob/cb53529f04a49782c49d4e9b255f2be7defc7814/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%B7%A1%E6%B1%9F%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tku-shaomo-gymnasium/README.md)。高階量體／高度／露台／階梯／屋頂區受參數控制；部分細部偏移仍在 `source/build_geometry.py`，參見參數契約，不宣稱每個描述欄位都會驅動幾何。
 
 ## 數值 QA 與列印
 
-[網格／剖層](qa/geometry-validation.json)、[自交預檢](qa/self-intersection-validation.json)、[開口射線](qa/feature-validation.json)、[3MF](qa/3mf-validation.json)、[原生可編輯性](qa/blend-validation.json)、[重建比對](qa/rebuild-validation.json)、[視覺核對](qa/visual-review.json)。連通、水密、邊與頂點流形以及每 0.2 mm 的截面檢查不是實際擠出路徑或實體試印。
+[網格／剖層](qa/geometry-validation.json)、[自交預檢](qa/self-intersection-validation.json)、[開口射線](qa/feature-validation.json)、[3MF](qa/3mf-validation.json)、[原生可編輯性](qa/blend-validation.json)、[原始重建比對](https://github.com/hplin50643/taiwan-buildings-3d/blob/cb53529f04a49782c49d4e9b255f2be7defc7814/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%B7%A1%E6%B1%9F%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tku-shaomo-gymnasium/qa/rebuild-validation.json)、[現行圖檔校驗](qa/preview-webp-verification.json)、[視覺核對](qa/visual-review.json)。連通、水密、邊與頂點流形以及每 0.2 mm 的截面檢查不是實際擠出路徑或實體試印。
 
 前方大挑簷、雨棚、露台與欄杆仍需切片／支撐評估；主要 0.44 mm（局部最細 0.35 mm）框料與 0.26 mm 光電分格是受本體支撐的表面細節，小尺寸列印可能消失。玻璃不透明、室內填實、欄杆與踏步簡化，不能據此推論真實結構與安全性。**尚未實體試印，也不宣稱免支撐。**
