@@ -44,7 +44,7 @@
 
 建築師官方照片 200001038 可見後圓塔白色外牆，俯視圖 200001520 交證構件身分。本次僅選取原圓柱（中心 0,51、半徑 10.5、高度 2.8 至 36）的 80 段側面平面，全部頂點符合有限邊界才入選，共 276 面。保留原 Boolean 開口，不更改或切割三角形。同構件不可見部分延續名義 #E4E4DE 是推定，不是測色色票。端蓋、塔頂、玻璃、門框、雨庇、前教學圓塔及混色牆不改。共 536 面配色、9,126 面中性，仍未完成。
 
-[範圍與來源](REAR-TOWER-SOURCE-QA.json) · [獨立審核](REAR-TOWER-INDEPENDENT-QA.json) · [原配色說明](qa/rear-tower-previous/README.md)。舊 FREEZE-MANIFEST 及 INDEPENDENT-COLOR-VISUAL-QA 保留歷史用途，不代表此次檢核；本次使用 REAR-TOWER 開頭 QA 與清單。
+[範圍與來源](REAR-TOWER-SOURCE-QA.json) · [獨立審核](REAR-TOWER-INDEPENDENT-QA.json) · [原配色說明](https://github.com/hplin50643/taiwan-buildings-3d/blob/38caa43aef914829c7c7b59716926ab94d4c3f17/%E5%9C%8B%E7%AB%8B%E5%8B%A4%E7%9B%8A%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E5%A4%AA%E5%B9%B3%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ncut-machine-tool-complex/README.md)。舊 FREEZE-MANIFEST 及 INDEPENDENT-COLOR-VISUAL-QA 保留歷史用途，不代表此次檢核；本次使用 REAR-TOWER 開頭 QA 與清單。
 
 ## 材色範圍
 

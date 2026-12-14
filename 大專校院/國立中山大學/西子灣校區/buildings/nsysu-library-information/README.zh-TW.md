@@ -23,7 +23,7 @@
 
 官方未定年照片可見入口短面四根圓柱呈灰棕磚色。本次逐一使用原 params.json 的圓心、半徑、高度與 32 段側面平面，檢查每個三角形的全部頂點，選取 84、80、80、84 面。僅材料索引改變，沒有改動曲面或切割三角形；所有相鄰共面域保持一致。背向柱面沿用同構件名義色，屬推定，並非新照片證據。後側四柱、端蓋、其他牆面與玻璃不改。
 
-[來源與推定範圍](FRONT-COLUMN-SOURCE-QA.json) · [獨立審核](FRONT-COLUMN-INDEPENDENT-QA.json) · [原局部配色說明](qa/front-column-previous/README.md)
+[來源與推定範圍](FRONT-COLUMN-SOURCE-QA.json) · [獨立審核](FRONT-COLUMN-INDEPENDENT-QA.json) · [原局部配色說明](https://github.com/hplin50643/taiwan-buildings-3d/blob/38caa43aef914829c7c7b59716926ab94d4c3f17/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%B8/%E8%A5%BF%E5%AD%90%E7%81%A3%E6%A0%A1%E5%8D%80/buildings/nsysu-library-information/README.md)
 
 ## 原版本與QA作用域
 

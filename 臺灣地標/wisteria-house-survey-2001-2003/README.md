@@ -23,7 +23,7 @@
 
 - [臺北市調查報告](https://data.taipei/api/frontstage/tpeod/dataset/resource.download?rid=b533b43a-7d44-466b-a90c-8c22300f5e98) · [來源說明](SOURCES.md) · [重建說明](REBUILD.md)
 - [補色審核](NORTH-SURROUNDS-DELIVERY-QA.json) · [WebP 圖片校驗紀錄](DISPLAY-WEBP.json) · [校驗與原檔範圍](CHECKSUM-SCOPE.md)
-- [原十材分類版](original-classification-version/README.md) · [北側補色前的歷史審核](qa/north-surrounds-previous/README.md) · [轉檔前固定版本與原圖](https://github.com/hplin50643/taiwan-buildings-3d/tree/74d55c76e78dd65fabaf95a129fd8ede669d9985/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/wisteria-house-survey-2001-2003)
+- [原十材分類版](original-classification-version/README.md) · [北側補色前的歷史審核](https://github.com/hplin50643/taiwan-buildings-3d/blob/38caa43aef914829c7c7b59716926ab94d4c3f17/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/wisteria-house-survey-2001-2003/README.md) · [轉檔前固定版本與原圖](https://github.com/hplin50643/taiwan-buildings-3d/tree/74d55c76e78dd65fabaf95a129fd8ede669d9985/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/wisteria-house-survey-2001-2003)
 
 ## English scope
 
