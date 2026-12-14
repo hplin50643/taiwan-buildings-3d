@@ -1,0 +1,181 @@
+{
+  "baseline_commit": "758ddc666caf3262123640b66faf23e552ecfb6e",
+  "model_current_release": "2026-11-18",
+  "canonical_readme": "大專校院/國立政治大學/山下校區/buildings/nccu-zhixi/README.md",
+  "protected_public_model_ledger_sha256": "c871c17a3cc1c5f38b78dcf260f7304587c0380229bfb8a16c3e09b98c27c2e4",
+  "current_manifest_sha256": "42df079069848567afd9c115e86e602914db17baca58eaf15edb9e5bebdf29aa",
+  "published_scene_sha256": "fb7b2ffe44275459647b376b5dfeec02e3a83eaeb2ed897d4d388acf64cad94c",
+  "published_mesh_sha256": "5f796b5a2f03011c6490d945cf5a9fea5793072a1d5822708063218b74e189ce",
+  "published_stl_sha256": "8708e06528a5e6287650b16b1ca37473c3fe9941156243aab04bb27b1024f1b8",
+  "renderer_sha256": "ae74ea98f0599f142b6ab59b04ed0664978e771dd5dee983d617a4606266552f",
+  "renderer": "Blender 4.3.2 Cycles CPU (original 48 samples)",
+  "same_geometry_and_no_model_files_changed": true,
+  "actual_rerender_byte_exact_for_all_views": true,
+  "source_reconstruction_identical_npz_3mf_and_change_json": true,
+  "thumbnail_encoder": "WebP q92 method 6, Lanczos max 640px; alpha preserved",
+  "base_original_display_bytes": 8982218,
+  "gallery_display_bytes": 59228,
+  "display_reduction_percent": 99.3406082996427,
+  "images": [
+    {
+      "view": "preview",
+      "title": "整體斜視",
+      "original": "大專校院/國立政治大學/山下校區/buildings/nccu-zhixi/preview.png",
+      "original_sha256": "780c70a13c0c8579ee6b29ee2ab8b29f425aac84c15f6daa4277853b7904d43f",
+      "original_size": 793958,
+      "original_rgba_sha256": "da6652a4fa640297ef0019a7a61fa653913c43007cd957baabdf4e789bca81b6",
+      "display": "docs/display/catalog/95feda70a26654f15c7f876e-640.webp",
+      "display_size": 7486,
+      "display_sha256": "07c7d0052bcd80ac0db39f7e4ac11d739ff40211f5884661f56ce418568fa827",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native_replay_png_sha256": "780c70a13c0c8579ee6b29ee2ab8b29f425aac84c15f6daa4277853b7904d43f"
+    },
+    {
+      "view": "rear",
+      "title": "反向斜視",
+      "original": "大專校院/國立政治大學/山下校區/buildings/nccu-zhixi/rear.png",
+      "original_sha256": "ac6b4e2869acfb30df9ccd8d4f1459d379a1cffa1326b3f446669f8dae9cda50",
+      "original_size": 761231,
+      "original_rgba_sha256": "1cab7af9caf419da778cc4f9a732d80a821d2281b04c62c7b36b517b162bea70",
+      "display": "docs/display/nccu/nccu-zhixi/rear-640.webp",
+      "display_size": 5330,
+      "display_sha256": "96a5dd7972684012ec22d396c4ec62ef2e4b474e92c0e50e26b708a9af8e5879",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native_replay_png_sha256": "ac6b4e2869acfb30df9ccd8d4f1459d379a1cffa1326b3f446669f8dae9cda50"
+    },
+    {
+      "view": "front",
+      "title": "正面",
+      "original": "大專校院/國立政治大學/山下校區/buildings/nccu-zhixi/front.png",
+      "original_sha256": "91a9e286721fe21c2c8a38e6f228287b5c0f79c248f4e7416f3a29fcabbca145",
+      "original_size": 693813,
+      "original_rgba_sha256": "ab680f18ac8f5b1054c4b6c4798f25828ebffd8d210d020d5f75ddb53f071e61",
+      "display": "docs/display/nccu/nccu-zhixi/front-640.webp",
+      "display_size": 3682,
+      "display_sha256": "4873778a9d3e1f0f61baf45bf75cd5491c77be8026185551e35e62c08571fc21",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native_replay_png_sha256": "91a9e286721fe21c2c8a38e6f228287b5c0f79c248f4e7416f3a29fcabbca145"
+    },
+    {
+      "view": "back",
+      "title": "後面",
+      "original": "大專校院/國立政治大學/山下校區/buildings/nccu-zhixi/back.png",
+      "original_sha256": "1be55b791af5fa1a4814de51ddf7ac9e42f45305a3c2d7ffb3246f0e5ff8b77a",
+      "original_size": 672439,
+      "original_rgba_sha256": "49ed9bb84c61df2c96b0bfc35fc12925b3ec9aa563003a78a1949a38a2ee61fb",
+      "display": "docs/display/nccu/nccu-zhixi/back-640.webp",
+      "display_size": 1702,
+      "display_sha256": "e7023bd4b4df198998638d6d6d256b938c88da0def8a97a5418bedb9c91240fc",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native_replay_png_sha256": "1be55b791af5fa1a4814de51ddf7ac9e42f45305a3c2d7ffb3246f0e5ff8b77a"
+    },
+    {
+      "view": "west",
+      "title": "西面",
+      "original": "大專校院/國立政治大學/山下校區/buildings/nccu-zhixi/west.png",
+      "original_sha256": "3c9f9cefed96f3939897291d6d579f16f74379c9959906b2242292b0a358a96d",
+      "original_size": 588106,
+      "original_rgba_sha256": "297c89e82a948fb07b6cd59b1d8015e9802d43add36091e0b15cf5065ed847b6",
+      "display": "docs/display/nccu/nccu-zhixi/west-640.webp",
+      "display_size": 1276,
+      "display_sha256": "b1e48d665c70f78c393e39653945bffe46578604979eb7bc5d570894f151b746",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native_replay_png_sha256": "3c9f9cefed96f3939897291d6d579f16f74379c9959906b2242292b0a358a96d"
+    },
+    {
+      "view": "east",
+      "title": "東面",
+      "original": "大專校院/國立政治大學/山下校區/buildings/nccu-zhixi/east.png",
+      "original_sha256": "bb3461396bd83957693b567167ee19c4aeea4f4d857284edb4c15c09bc860bb5",
+      "original_size": 587069,
+      "original_rgba_sha256": "4816bdcdde1d5f8bfceff1b5f400fdcb57e185960c88d73fa7cbe6d041e1ac1a",
+      "display": "docs/display/nccu/nccu-zhixi/east-640.webp",
+      "display_size": 1284,
+      "display_sha256": "5c1b8e8fdfd67669acade9ec1f2d5203bbc23802b93d02231552918041cb1427",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native_replay_png_sha256": "bb3461396bd83957693b567167ee19c4aeea4f4d857284edb4c15c09bc860bb5"
+    },
+    {
+      "view": "top",
+      "title": "俯視",
+      "original": "大專校院/國立政治大學/山下校區/buildings/nccu-zhixi/top.png",
+      "original_sha256": "21138e8c7be46c99993be5ac7401370896ce5efab50c317e59211a66ef87e13e",
+      "original_size": 1019704,
+      "original_rgba_sha256": "48d065bf4681b56d5d4cdf25b5db872d21ad7cb23185845504b7dc539db56d83",
+      "display": "docs/display/nccu/nccu-zhixi/top-640.webp",
+      "display_size": 3628,
+      "display_sha256": "dcad2253399d9fe224a311a1258ea629ebeb3f7711c26a13070dbaac375480d3",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native_replay_png_sha256": "21138e8c7be46c99993be5ac7401370896ce5efab50c317e59211a66ef87e13e"
+    },
+    {
+      "view": "entry-detail",
+      "title": "入口細節",
+      "original": "大專校院/國立政治大學/山下校區/buildings/nccu-zhixi/entry-detail.png",
+      "original_sha256": "9b8f12a25c2bbfef5e47a648740931e9c0a69f0d83cf8bc6566f28bdefb6f186",
+      "original_size": 1539636,
+      "original_rgba_sha256": "401a031fdee2b96d02260b0db6714e318a6022ce5abfb828c9b7139599fc4096",
+      "display": "docs/display/nccu/nccu-zhixi/entry-detail-640.webp",
+      "display_size": 14822,
+      "display_sha256": "1eae9786ab835e81968c4f45bfd82724c85cc6a99032439d9fe1da62807ebc9a",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native_replay_png_sha256": "9b8f12a25c2bbfef5e47a648740931e9c0a69f0d83cf8bc6566f28bdefb6f186"
+    },
+    {
+      "view": "courtyard-detail",
+      "title": "內庭細節",
+      "original": "大專校院/國立政治大學/山下校區/buildings/nccu-zhixi/courtyard-detail.png",
+      "original_sha256": "585e2a6fc97380d54740b4459a1c665a01a0dd869abe3ef0c61c906f4139eaf7",
+      "original_size": 1301843,
+      "original_rgba_sha256": "fe4396bfff0e98e91018880eb644dd2c09e8466a051f6e9743e8eb7bcd097648",
+      "display": "docs/display/nccu/nccu-zhixi/courtyard-detail-640.webp",
+      "display_size": 13602,
+      "display_sha256": "23bda16346233a193913ec22c12712ab572e12fb681ac98d8d1510ba2eeefb74",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native_replay_png_sha256": "585e2a6fc97380d54740b4459a1c665a01a0dd869abe3ef0c61c906f4139eaf7"
+    },
+    {
+      "view": "roof-detail",
+      "title": "屋面細節",
+      "original": "大專校院/國立政治大學/山下校區/buildings/nccu-zhixi/roof-detail.png",
+      "original_sha256": "b493848da2d54dc11c020ddba52815dbc4319051ee510a95d5842b03bb2d9401",
+      "original_size": 1024419,
+      "original_rgba_sha256": "3f0ffcb89fc2ad8b2f9f43c5d18df6ad0b166afbe31292de95742bd2795b7726",
+      "display": "docs/display/nccu/nccu-zhixi/roof-detail-640.webp",
+      "display_size": 6416,
+      "display_sha256": "c598e0863678c650d4a1d49965e74e19a3272a52ddfa484a67f88309db1f2078",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native_replay_png_sha256": "b493848da2d54dc11c020ddba52815dbc4319051ee510a95d5842b03bb2d9401"
+    }
+  ]
+}
