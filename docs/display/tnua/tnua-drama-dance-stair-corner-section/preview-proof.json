@@ -1,0 +1,234 @@
+{
+  "source_main": "9a5a153a686b304723c664b51859029e90a65a98",
+  "source_slug": "大專校院/國立臺北藝術大學/關渡校本部/buildings/tnua-drama-dance-stair-corner-section",
+  "source_mesh_sha256": "bce5c8ff4ab81ecdc4f7ed3234107ed14273b44b463fb015d020af73f5f5771b",
+  "source_signed_scene_sha256": "9457d761b0310a48db1e59ad15c87b03cc2dc532e03ea470f47375ecc51d9c0a",
+  "current_color_scope": {
+    "triangles": 3196,
+    "previous_cap_faces": 4,
+    "upper_sill_outer_faces": 2,
+    "neutral_unverified_faces": 3190
+  },
+  "native_saved_scene_mesh_and_material_checks": {
+    "status": "PASS",
+    "checks": {
+      "mesh_vertices_match": true,
+      "mesh_faces_exact": true,
+      "mesh_sha_property_matches": true,
+      "scale_property": true,
+      "camera_exists": true,
+      "triangulated": true,
+      "historical_notice_exists": true,
+      "material_indices_match": true,
+      "two_material_slots": true,
+      "shader_0": true,
+      "shader_1": true,
+      "saved_camera_full_model_margin": true
+    },
+    "mesh_sha256": "bce5c8ff4ab81ecdc4f7ed3234107ed14273b44b463fb015d020af73f5f5771b"
+  },
+  "renderer": "Blender 4.3.2, exact original script; 4 threads; same current PNG decoded RGBA for all ten",
+  "thumbnail_encoder": "Pillow q92 method 6 Lanczos 640×480; preview reused exact signed current thumbnail bytes; original PNG clicks preserved",
+  "images": [
+    {
+      "camera": "preview",
+      "label": "總覽",
+      "current_source_path": "大專校院/國立臺北藝術大學/關渡校本部/buildings/tnua-drama-dance-stair-corner-section/preview.png",
+      "source_git_blob": "725d65538c5b06e8ebaf00ec32a98ae36b9c3e87",
+      "source_sha256": "e37dd266e5f45e3a3ee783fb355b0012ad66dc8279594250915bd744d6e204bc",
+      "source_bytes": 803528,
+      "source_rgba_sha256": "9478735d063b6d459a9555647e042c02af763a18143e7e2dafca063bd828420c",
+      "source_resolution": [
+        1200,
+        900
+      ],
+      "native_rerender_sha256": "f93a61e5126f29e2f5fe99018540ef06af9d9e96c3b026ea4e5b27235d3466a6",
+      "native_rgba_exact": true,
+      "native_full_bytes_exact": false,
+      "native_non_text_chunks_exact": true,
+      "thumb_path": "docs/display/catalog/2d7e3088614560046715b72f-640.webp",
+      "thumb_sha256": "0f07a940853c1774a5e932b8b4cf9320583535b840f61dc84305289abdc84eb5",
+      "thumb_bytes": 7924
+    },
+    {
+      "camera": "rear",
+      "label": "背側斜視",
+      "current_source_path": "大專校院/國立臺北藝術大學/關渡校本部/buildings/tnua-drama-dance-stair-corner-section/rear.png",
+      "source_git_blob": "dad7dc31873640a0840720b0cccbe65bb43ae225",
+      "source_sha256": "167ef17e05f1e0cf307d20c38552d4f17d5c7134434910e63067c37bab88f38f",
+      "source_bytes": 742212,
+      "source_rgba_sha256": "2c7b3afabad56a9c6a0126675c8d3619ee19ad0b5692d42c14a6a02dc1143a22",
+      "source_resolution": [
+        1200,
+        900
+      ],
+      "native_rerender_sha256": "a7907b69461e494cb451c59f7af0627036cec5c790c1ac3ac815449948b7f6c5",
+      "native_rgba_exact": true,
+      "native_full_bytes_exact": false,
+      "native_non_text_chunks_exact": true,
+      "thumb_path": "docs/display/tnua/tnua-drama-dance-stair-corner-section/rear-640.webp",
+      "thumb_sha256": "2b475f01c1fdc94747833a1764be0c8fd71868bce1a9cc4a30e1ce36ca25a32e",
+      "thumb_bytes": 5258
+    },
+    {
+      "camera": "front",
+      "label": "正面",
+      "current_source_path": "大專校院/國立臺北藝術大學/關渡校本部/buildings/tnua-drama-dance-stair-corner-section/front.png",
+      "source_git_blob": "a6ae7a31b50d472f78360d4449e8b3bf1959278c",
+      "source_sha256": "914bfc9ccb12e6a79a00d33d4bbfdfdf3ab00a0f35514d2d03a9ee97f3fc571f",
+      "source_bytes": 763648,
+      "source_rgba_sha256": "3bc09547ce02d8335e150ce3e1e19ea97e1c178234daeda54bb560ff4867494b",
+      "source_resolution": [
+        1200,
+        900
+      ],
+      "native_rerender_sha256": "47e0d41af1ed14b2628a8d3c2b182ff768f001d1ea429d82c1ea3f14fd869902",
+      "native_rgba_exact": true,
+      "native_full_bytes_exact": false,
+      "native_non_text_chunks_exact": true,
+      "thumb_path": "docs/display/tnua/tnua-drama-dance-stair-corner-section/front-640.webp",
+      "thumb_sha256": "74a806d7aa63035f6f19e3c07be4c78efe172ce9e5d9df9b1bf6a9396d111a6c",
+      "thumb_bytes": 6446
+    },
+    {
+      "camera": "back",
+      "label": "背面",
+      "current_source_path": "大專校院/國立臺北藝術大學/關渡校本部/buildings/tnua-drama-dance-stair-corner-section/back.png",
+      "source_git_blob": "256e3fb0266409f1a5198747cc0ac57e8e097d67",
+      "source_sha256": "6a2579cbddabc5383b02c848321e8661b20ce7813138f366f757acd9c92cb40a",
+      "source_bytes": 756566,
+      "source_rgba_sha256": "31539d3b7c067aa8441e8787399f3d899f9402d142135be2876edaa6dc9d7368",
+      "source_resolution": [
+        1200,
+        900
+      ],
+      "native_rerender_sha256": "c251754c1abe700170ec522c33437b13e15c78ed2a8ca12fc66b94919588c455",
+      "native_rgba_exact": true,
+      "native_full_bytes_exact": false,
+      "native_non_text_chunks_exact": true,
+      "thumb_path": "docs/display/tnua/tnua-drama-dance-stair-corner-section/back-640.webp",
+      "thumb_sha256": "e32470856e5ee9b078804b167976ec3d2f6220e28522fde3d6d3118f5aca89cd",
+      "thumb_bytes": 2988
+    },
+    {
+      "camera": "west",
+      "label": "西側",
+      "current_source_path": "大專校院/國立臺北藝術大學/關渡校本部/buildings/tnua-drama-dance-stair-corner-section/west.png",
+      "source_git_blob": "6b0887d88edec71e776b112288f270cca9b9a159",
+      "source_sha256": "5e7d6539f4d79aa66ef5d80365b9c79a1f808940ff66bb4bfb09aff39397b59a",
+      "source_bytes": 790679,
+      "source_rgba_sha256": "9e8c70b2a8315f0bcb7e50ab23308627978ab14df6e38c8cfa4e19c8d24ff8ba",
+      "source_resolution": [
+        1200,
+        900
+      ],
+      "native_rerender_sha256": "ef19c47676982c834e9c5a69373b40237b8db2d5308a57523dd101ad7625db85",
+      "native_rgba_exact": true,
+      "native_full_bytes_exact": false,
+      "native_non_text_chunks_exact": true,
+      "thumb_path": "docs/display/tnua/tnua-drama-dance-stair-corner-section/west-640.webp",
+      "thumb_sha256": "cb6963ebb7a32296ed2f6d07b5dcc9287f07b7b43850542f66199f1bb5fbee81",
+      "thumb_bytes": 3404
+    },
+    {
+      "camera": "east",
+      "label": "東側",
+      "current_source_path": "大專校院/國立臺北藝術大學/關渡校本部/buildings/tnua-drama-dance-stair-corner-section/east.png",
+      "source_git_blob": "703a62f3fcc47adefaa8fb18672360df72b09d26",
+      "source_sha256": "589625454fc836cd663c082238e60c42eaf5fe5172fd850ae8f1b8166e2085a6",
+      "source_bytes": 789348,
+      "source_rgba_sha256": "adab62b930cb4207f27de203364184afb8b3e7f51eb51f1b5c3101ac3fffd8a0",
+      "source_resolution": [
+        1200,
+        900
+      ],
+      "native_rerender_sha256": "0aed5116fafa4e07da726f0144ade5f07f350570dd8e0b1921918ddb7cc49ab3",
+      "native_rgba_exact": true,
+      "native_full_bytes_exact": false,
+      "native_non_text_chunks_exact": true,
+      "thumb_path": "docs/display/tnua/tnua-drama-dance-stair-corner-section/east-640.webp",
+      "thumb_sha256": "c5d983a823a59e56eed75f7f3fa5bce900eff3757ccc1d9a7900d6af6e4b03c4",
+      "thumb_bytes": 5044
+    },
+    {
+      "camera": "top",
+      "label": "頂視",
+      "current_source_path": "大專校院/國立臺北藝術大學/關渡校本部/buildings/tnua-drama-dance-stair-corner-section/top.png",
+      "source_git_blob": "4d87737ec76208634a24b69af93f0292dcdb8b01",
+      "source_sha256": "d6139c8d0496daeec251cdda4b3994019df7d41424f7f459fea42fac4be3c7ce",
+      "source_bytes": 941666,
+      "source_rgba_sha256": "44b66caa1e71cea77f7cab00092343a6cec514abf2646ebcbcf0ea8393a53f19",
+      "source_resolution": [
+        1200,
+        900
+      ],
+      "native_rerender_sha256": "d66351ec575963aa921269cd084ad906b9bb94983f3296c292912f92a8916a6d",
+      "native_rgba_exact": true,
+      "native_full_bytes_exact": false,
+      "native_non_text_chunks_exact": true,
+      "thumb_path": "docs/display/tnua/tnua-drama-dance-stair-corner-section/top-640.webp",
+      "thumb_sha256": "6e6294d69f334939f39b46f32c5758e700df41c4e82b9ec62c33b1aba9b2d59c",
+      "thumb_bytes": 4190
+    },
+    {
+      "camera": "entry-detail",
+      "label": "塔帽前緣近景",
+      "current_source_path": "大專校院/國立臺北藝術大學/關渡校本部/buildings/tnua-drama-dance-stair-corner-section/entry-detail.png",
+      "source_git_blob": "520e65d58ed9c1c8491a506641a6733912c27de7",
+      "source_sha256": "f316809249c7f924892b0e2a1fe4f8d4e2b5ebcc539f20e6d43d114f0285a4b7",
+      "source_bytes": 924330,
+      "source_rgba_sha256": "5ba7ff72d4701ce697adb20183ad20ecb80cca355b3b3c9032e1c1080bc40092",
+      "source_resolution": [
+        1200,
+        900
+      ],
+      "native_rerender_sha256": "be86990477b9edb8c6eb301dd2f159ed8ea1d6dee009028840d5d3a5e6d0130e",
+      "native_rgba_exact": true,
+      "native_full_bytes_exact": false,
+      "native_non_text_chunks_exact": true,
+      "thumb_path": "docs/display/tnua/tnua-drama-dance-stair-corner-section/entry-detail-640.webp",
+      "thumb_sha256": "7e0d75d70a9bc101dcd72eb248f1331afb37dd32532d29f98f20213ef9332d24",
+      "thumb_bytes": 6114
+    },
+    {
+      "camera": "facade-detail",
+      "label": "高窗小挑臺近景",
+      "current_source_path": "大專校院/國立臺北藝術大學/關渡校本部/buildings/tnua-drama-dance-stair-corner-section/facade-detail.png",
+      "source_git_blob": "c846195863c4a594d9740f4c221f96f03e874bbc",
+      "source_sha256": "7a5618069e4c66d1635d422c1d2d3386e86f46fad4a6ba87a862d63cd287124f",
+      "source_bytes": 1047390,
+      "source_rgba_sha256": "da0ff596cca2bfd7ce5b9a8510a786648d9591d73dc82eb70dafcf28bfa8a817",
+      "source_resolution": [
+        1200,
+        900
+      ],
+      "native_rerender_sha256": "f9c8984d60a181819a3b327a394939d0bccfc14697b82dd8ceab3fa1a8f71f1b",
+      "native_rgba_exact": true,
+      "native_full_bytes_exact": false,
+      "native_non_text_chunks_exact": true,
+      "thumb_path": "docs/display/tnua/tnua-drama-dance-stair-corner-section/facade-detail-640.webp",
+      "thumb_sha256": "e09e873671a5b9f2348d4cd2085013e297c0eacb5a35f5c3f1942273993e83c7",
+      "thumb_bytes": 8894
+    },
+    {
+      "camera": "roof-detail",
+      "label": "塔帽上皮與周邊",
+      "current_source_path": "大專校院/國立臺北藝術大學/關渡校本部/buildings/tnua-drama-dance-stair-corner-section/roof-detail.png",
+      "source_git_blob": "6f9651e482a0c1911e9935e7642c9c3442750172",
+      "source_sha256": "e8e8b36cbe8415bc793b104e019dcfe20dd2ee3dcbb8d57191e94c514ae5952c",
+      "source_bytes": 1010021,
+      "source_rgba_sha256": "0406753cd2ba6f8506a8d8455cffba3a3949cad90dece51cf82d11e34a4a4696",
+      "source_resolution": [
+        1200,
+        900
+      ],
+      "native_rerender_sha256": "b10f55ddbac9a865906ae01b4b26b964e9c46c5a11f5ca668719d2fa83e1c24e",
+      "native_rgba_exact": true,
+      "native_full_bytes_exact": false,
+      "native_non_text_chunks_exact": true,
+      "thumb_path": "docs/display/tnua/tnua-drama-dance-stair-corner-section/roof-detail-640.webp",
+      "thumb_sha256": "753a22f183e86b65d404e4b827d1115952d65cebf40e3a168bce9dcaa5b31f97",
+      "thumb_bytes": 10100
+    }
+  ]
+}
