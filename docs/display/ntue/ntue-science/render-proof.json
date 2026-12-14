@@ -1,0 +1,197 @@
+{
+  "signed_source_commit": "0134f5d2ab0a4ca6f344af364b50823ddac70a92",
+  "source_readme": "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-science/README.md",
+  "source_readme_sha256": "37efe9d05088d993c6d65417ff2a2a36c80c58f95ea9e749ef0f13539c791e71",
+  "signed_release_manifest_sha256": "1a37318befca75807e8610cb5f112b9a48a97829d6f2b6d9371c4cbd553f8f06",
+  "active_ledger_sha256": "85b1ccc283d5a2e490650aba649c984e4361916362a47faa7d4439a32bf7847a",
+  "exact_geometry_saved_scene": {
+    "cameralocation": [
+      -195.0,
+      -220.0,
+      155.0
+    ],
+    "camera_rotation": [
+      1.1898281574249268,
+      -1.5994849889011675e-10,
+      -0.7252298593521118
+    ],
+    "ortho": 226.38174438476562,
+    "engine": "BLENDER_WORKBENCH",
+    "res": [
+      1000,
+      800
+    ],
+    "materials": [
+      [
+        "Warm stone preview only",
+        [
+          0.6899999976158142,
+          0.6399999856948853,
+          0.5400000214576721,
+          1.0
+        ]
+      ],
+      [
+        "Shade-front dark brown proxy",
+        [
+          0.09530746936798096,
+          0.06480326503515244,
+          0.06847816705703735,
+          1.0
+        ]
+      ]
+    ],
+    "visible_geometry_triangle_count": 4244,
+    "material_triangle_counts": {
+      "0": 4204,
+      "1": 40
+    },
+    "signed_stl_geometry_and_face_assignments_exact": true
+  },
+  "strict_3mf": {
+    "strict_reader_warnings": 0,
+    "triangle_and_face_color_mapping_exact": true,
+    "triangles": 4244,
+    "materials": [
+      "#D8D1C2FF",
+      "#57484AFF"
+    ],
+    "counts": {
+      "0": 4204,
+      "1": 40
+    },
+    "sha256": "1d0c628e63430bef9bd157ee42ddbea7908b430f6b0e963f917110e2e3f82d04",
+    "independent_geometry_from_STL": true
+  },
+  "public_unmodified_builder_exact_STL_sha256": "1543aa4958069228dc7a5cc4278931481fa47c65aa0502d6d2fbf86880c8d40f",
+  "scope": "Companion assets only; same released historical colors, no geometric or appearance expansion.",
+  "method": "Derivatives from exact published release PNG files only. Independent public saved-scene Blender 4.3.2 Workbench corroboration with reconstructed orthographic cameras (private original render parameters not distributed); not a raw or pixel exact rerender.",
+  "images": [
+    {
+      "name": "color-front",
+      "label": "前斜視／正面",
+      "original": "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-science/previews/color-20261118/front.png",
+      "original_bytes": 886819,
+      "original_sha256": "3f5e3e4cdcbf05142464653b395b9eafb8ecf577291f86decef9b80084ec54b9",
+      "webp": "docs/display/ntue/ntue-science/color-front-640.webp",
+      "webp_bytes": 19214,
+      "webp_sha256": "a1aa4b64279592632dddb3f38e1e0a0bf3e4aa49f8aad8992b0c06f5420f086e",
+      "native_same_scene_reconstruction": {
+        "run": "fitted",
+        "metrics": {
+          "pixel_exact": false,
+          "changed": 126755,
+          "max": 64,
+          "mae": 0.60038125,
+          "roi_mae": 1.7716864360526425,
+          "silhouette_IoU": 0.9970660798826432
+        }
+      }
+    },
+    {
+      "name": "rear",
+      "label": "後斜視",
+      "original": "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-science/previews/rear.png",
+      "original_bytes": 900925,
+      "original_sha256": "b414dff02575fc12c92cb0bd593736d80ffab2a874fec238f7cafbfe40b19680",
+      "webp": "docs/display/ntue/ntue-science/rear-640.webp",
+      "webp_bytes": 16018,
+      "webp_sha256": "c7a16f7050ed144e37a5445962642942af45e648d19c30f37d91b12fa8655d5e",
+      "native_same_scene_reconstruction": {
+        "run": "fitted",
+        "metrics": {
+          "pixel_exact": false,
+          "changed": 110457,
+          "max": 99,
+          "mae": 0.5194254166666666,
+          "roi_mae": 1.421425861682824,
+          "silhouette_IoU": 0.9987864909706701
+        }
+      }
+    },
+    {
+      "name": "elevation",
+      "label": "立面",
+      "original": "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-science/previews/elevation.png",
+      "original_bytes": 754207,
+      "original_sha256": "9af803e64723d110958159616c2eb33cd5a855e952a5ca6e7ebf336ee94eec06",
+      "webp": "docs/display/ntue/ntue-science/elevation-640.webp",
+      "webp_bytes": 6658,
+      "webp_sha256": "8c43f06f2a1784c2634d94ff12efe4f9a3ef60f9c36c69975e226726c8d886f1",
+      "native_same_scene_reconstruction": {
+        "run": "guess38",
+        "metrics": {
+          "pixel_exact": false,
+          "changed": 47341,
+          "max": 55,
+          "mae": 0.34158458333333336,
+          "roi_mae": 0.8588295946081883,
+          "silhouette_IoU": 0.9969979126848406
+        }
+      }
+    },
+    {
+      "name": "top",
+      "label": "頂視",
+      "original": "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-science/previews/top.png",
+      "original_bytes": 769214,
+      "original_sha256": "3bb02ffc457240b9ab79ab7de818ca1215159b6a7bd95873657cf7d4c7b5876c",
+      "webp": "docs/display/ntue/ntue-science/top-640.webp",
+      "webp_bytes": 3220,
+      "webp_sha256": "2a90333a282f15d8d5ebf9d206acca0532211726a093acf0475080d919151a13",
+      "native_same_scene_reconstruction": {
+        "run": "refit",
+        "metrics": {
+          "pixel_exact": false,
+          "changed": 1898,
+          "max": 1,
+          "mae": 0.0007908333333333334,
+          "roi_mae": 0.0010981031974011172,
+          "silhouette_IoU": 1.0
+        }
+      }
+    },
+    {
+      "name": "left",
+      "label": "左側",
+      "original": "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-science/previews/left.png",
+      "original_bytes": 874885,
+      "original_sha256": "bc785bf930a8e412bcddad8ce9d54e1e03f77244fca01542ee96265a7e731130",
+      "webp": "docs/display/ntue/ntue-science/left-640.webp",
+      "webp_bytes": 15786,
+      "webp_sha256": "766b7aa0cfd88535934bf9f6915710921c37e54bd02a109d9a91f1eed42df320",
+      "native_same_scene_reconstruction": {
+        "run": "fitted",
+        "metrics": {
+          "pixel_exact": false,
+          "changed": 85926,
+          "max": 90,
+          "mae": 0.6414554166666666,
+          "roi_mae": 1.6868752292547198,
+          "silhouette_IoU": 0.9987079121380253
+        }
+      }
+    },
+    {
+      "name": "right",
+      "label": "右側",
+      "original": "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-science/previews/right.png",
+      "original_bytes": 895607,
+      "original_sha256": "7bafd0480ff7843034aadfbd1157400081cb7b2e5da0b670a9a0444c4ffa828c",
+      "webp": "docs/display/ntue/ntue-science/right-640.webp",
+      "webp_bytes": 19304,
+      "webp_sha256": "6d8f69d690345741ad69c9d153c76d8ba8d2c7d013aeedb1752b6edf90f8f93d",
+      "native_same_scene_reconstruction": {
+        "run": "fitted",
+        "metrics": {
+          "pixel_exact": false,
+          "changed": 100443,
+          "max": 82,
+          "mae": 0.7960225,
+          "roi_mae": 2.095802667880639,
+          "silhouette_IoU": 0.997565457202519
+        }
+      }
+    }
+  ]
+}
