@@ -1,0 +1,41 @@
+{
+  "purpose": "These three rows are documentary historical targets from three paths across revisions; neither school list is recast as a complete current checkout digest.",
+  "basis": "4462bbf23342c678548c01ddf207031537105e58",
+  "unchanged_school_file": {
+    "path": "大專校院/國立臺灣大學/SHA256SUMS",
+    "sha256": "12faace1e6f9a768924fafd20ce2e400f74ae0ca9ba33c98878bcc9b1ac0ee25"
+  },
+  "school_linked_ledger": {
+    "commit": "706a26ba716c4bc548a94b8d9b14a6a09b80f9de",
+    "path": "大專校院/國立臺灣大學/SHA256SUMS",
+    "sha256": "b88d27aff40f261867e3e5a4c70441e38dbb3c4207f697dc28d4e5dde9a44e59"
+  },
+  "exact_historical_target_rows": {
+    "校總區/buildings/ntu-social-sciences-main/README.md": {
+      "fixed_commit": "6ecd8f1b5019a226b02d7dd8502d47af00889ae1",
+      "path": "國立臺灣大學/校總區/buildings/ntu-social-sciences-main/README.md",
+      "sha256": "c55a6d9a09435f316b0b46ce3f1b59c4667f02b3ceb953402293f28d4651cbe6"
+    },
+    "校總區/buildings/ntu-social-sciences-main/README.zh-TW.md": {
+      "fixed_commit": "48588274dfb149bab982be14d5cb4d0107ed86fe",
+      "path": "國立臺灣大學/校總區/buildings/ntu-social-sciences-main/README.zh-TW.md",
+      "sha256": "d8bf190188a13533932c087b609093b13c4b97d50fb551579e5315d1d80453f6"
+    },
+    "校總區/buildings/ntu-social-sciences-main/SHA256SUMS": {
+      "fixed_commit": "706a26ba716c4bc548a94b8d9b14a6a09b80f9de",
+      "path": "大專校院/國立臺灣大學/校總區/buildings/ntu-social-sciences-main/SHA256SUMS",
+      "sha256": "ef86f4551597b94543372cb7ea0d9d803c5862bfbe2c25d8c528d48293439016"
+    }
+  },
+  "frozen_color_release": {
+    "commit": "b5e4f448188c9b58383d453ec8361d1dd439b414",
+    "model_path": "國立臺灣大學/校總區/buildings/ntu-social-sciences-main",
+    "verified_rows": 50
+  },
+  "previous_display_proof": {
+    "path": "大專校院/國立臺灣大學/校總區/buildings/ntu-social-sciences-main/display/render-proof.json",
+    "proof_container_commit": "4462bbf23342c678548c01ddf207031537105e58",
+    "source_pinned_commit": "56c826d1ca574f0b43e2d46e547eadb662004242",
+    "cold_source_or_lock_rows": 19
+  }
+}
