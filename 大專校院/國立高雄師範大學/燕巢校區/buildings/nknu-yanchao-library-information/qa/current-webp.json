@@ -1,0 +1,247 @@
+{
+  "schema": "nknu-yanchao-library-current-lossless-previews-v1",
+  "basis_commit": "69b57ffba00545fd64004ae2847844e90705323a",
+  "original_approved_snapshot": "https://github.com/hplin50643/taiwan-buildings-3d/tree/69b57ffba00545fd64004ae2847844e90705323a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E7%87%95%E5%B7%A2%E6%A0%A1%E5%8D%80/buildings/nknu-yanchao-library-information",
+  "archived_original_png_directory": "https://github.com/hplin50643/taiwan-buildings-3d/tree/69b57ffba00545fd64004ae2847844e90705323a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E7%87%95%E5%B7%A2%E6%A0%A1%E5%8D%80/buildings/nknu-yanchao-library-information/previews",
+  "checks": {
+    "original_native_renderer_and_independent_clean_source_rebuild_match_all_ten_png_full_bytes": true,
+    "geometry_and_model_arrays_unchanged": true,
+    "independent_rebuilt_3mf_member_uuid_difference_counts": {
+      "3D/3dmodel.model": 3
+    },
+    "original_renderers_and_scratch_png_metadata_qa_unchanged": true
+  },
+  "protected_historical_file_hashes": {
+    "README.md": "acbb1235383c587161ac533daa6a8836144fd5c56e08f6c9e022c87a7313b36c",
+    "SHA256SUMS": "f195c56d82b682ef17461075a3670c68ad049f42c02f54377acb176545c7148f",
+    "manifest.json": "7601fc1200ee0c7e0576aa142e44ad6166207bf0336d6012bf8f8bc5424b7cd9",
+    "display/render-proof.json": "46051adaca25373bd8862f005b3bff5ec701dd649ebb45a7ef6b3a2b73531cb4",
+    "qa/render-manifest.json": "c24453873fbd058a7a0dc2e1dec1753b6090699f8bd7b8e9a9a5a37538a642a0",
+    "qa/png-metadata-validation.json": "5a94d7bfdbd8f8050a9b4df26b8b594337e61aa75475e947457fdaf52e06ff50",
+    "qa/clean-public-rebuild-validation.json": "c6f0d4de588078f935e94580cc9eca337785a3b1157d08dcfcf6813c67b2e2bb",
+    "qa/homepage-cover-verification.json": "9e43f9ca93f7310c20f067607379df7ce597da1b61d55fd2c2a8c4d688fa2f59",
+    "qa/saved-scene-render-validation.json": "fcc91078d19df0e65fc24cc320ecde74180928b28ef1daa9b86805d643509f62"
+  },
+  "views": {
+    "front": {
+      "label": "入口正面",
+      "original": "大專校院/國立高雄師範大學/燕巢校區/buildings/nknu-yanchao-library-information/previews/front.png",
+      "original_oid": "0968b3843be8b5227cd6b25e54931e98ede82b7d",
+      "png_sha256": "8b857072b98a9287c6ea386cf276ba8cde673d8d3da31c3185c273a4fd1825e8",
+      "png_bytes": 1326214,
+      "webp": "大專校院/國立高雄師範大學/燕巢校區/buildings/nknu-yanchao-library-information/previews/front.webp",
+      "webp_sha256": "ffcccc9650b41757f17f39987bc147c14f7ee980a9e9dd8aa308f66d03c02014",
+      "webp_bytes": 389732,
+      "rgba_sha256": "7371067261cc88a6cdd43481d5a6d991cfef5d8d005bdb99f89ff06ac69aa815",
+      "size": [
+        1100,
+        1000
+      ],
+      "thumbnail": "大專校院/國立高雄師範大學/燕巢校區/buildings/nknu-yanchao-library-information/display/front-640.webp",
+      "thumbnail_sha256": "5fb723a03964a179005874d8f253ab86b6ccce0ee7aba34213dbdda33fd5ace5",
+      "thumbnail_bytes": 20658,
+      "thumbnail_size": [
+        640,
+        582
+      ]
+    },
+    "oblique": {
+      "label": "整體斜視",
+      "original": "大專校院/國立高雄師範大學/燕巢校區/buildings/nknu-yanchao-library-information/previews/oblique.png",
+      "original_oid": "0db90baefeb92364e510111fb0bf88b3c8371499",
+      "png_sha256": "094358c36106c26e45c2577095a641f7f5b313d21eec90702bba8eba349a619c",
+      "png_bytes": 1395383,
+      "webp": "大專校院/國立高雄師範大學/燕巢校區/buildings/nknu-yanchao-library-information/previews/oblique.webp",
+      "webp_sha256": "889fc6947c2fa103b9b9ed82c399707bbed64cbed4a20b8b906fcd2e6e3d6cb0",
+      "webp_bytes": 478360,
+      "rgba_sha256": "6bbe3c0e3f7582bb7bb6e5fe6bdacdde1d57ee094fe62a8ae816dd7458abacbb",
+      "size": [
+        1100,
+        1000
+      ],
+      "thumbnail": "大專校院/國立高雄師範大學/燕巢校區/buildings/nknu-yanchao-library-information/display/oblique-640.webp",
+      "thumbnail_sha256": "a650a266a7b6b53d95e4c957c2fd981d50b461d1b02fe60a3648a63c478e8eb0",
+      "thumbnail_bytes": 25194,
+      "thumbnail_size": [
+        640,
+        582
+      ]
+    },
+    "east": {
+      "label": "側視 A",
+      "original": "大專校院/國立高雄師範大學/燕巢校區/buildings/nknu-yanchao-library-information/previews/east.png",
+      "original_oid": "5b80326417eb1936b63cadaa32e8564fd6aecb5a",
+      "png_sha256": "b4d1a69b6ccf2b88a75557a1ebbe1b23340f335b2033d4731198123704649b66",
+      "png_bytes": 1277402,
+      "webp": "大專校院/國立高雄師範大學/燕巢校區/buildings/nknu-yanchao-library-information/previews/east.webp",
+      "webp_sha256": "900471dfb05dc8386c6e37858f8d632b37ca798705049a8ca6f51460c7b0ccd1",
+      "webp_bytes": 315696,
+      "rgba_sha256": "c5c6ccfaf52717a6ad43f9f0f50465d88d01dfea9dd28878bead25068e3d28fd",
+      "size": [
+        1100,
+        1000
+      ],
+      "thumbnail": "大專校院/國立高雄師範大學/燕巢校區/buildings/nknu-yanchao-library-information/display/east-640.webp",
+      "thumbnail_sha256": "49b57450ed8031a5d93326d121b1a3bb1d226fdc8cd0df8e07e74e8f35136e89",
+      "thumbnail_bytes": 18704,
+      "thumbnail_size": [
+        640,
+        582
+      ]
+    },
+    "west": {
+      "label": "側視 B",
+      "original": "大專校院/國立高雄師範大學/燕巢校區/buildings/nknu-yanchao-library-information/previews/west.png",
+      "original_oid": "60dea7ec2d7ca19920ed38cc6781cad67fe1aaa1",
+      "png_sha256": "82276ad39a63e5fb75782bbee9389e0cba4a764037274d1da17e854c80e93d8f",
+      "png_bytes": 1285411,
+      "webp": "大專校院/國立高雄師範大學/燕巢校區/buildings/nknu-yanchao-library-information/previews/west.webp",
+      "webp_sha256": "763ca90eda6578c024a10e9c8b175616ac12331c267d83e660abb0f3242babf6",
+      "webp_bytes": 323732,
+      "rgba_sha256": "3a3ad9b3a25925f27d1a9c6884542d8eff8815ef337626c87f5f919939fdb4ee",
+      "size": [
+        1100,
+        1000
+      ],
+      "thumbnail": "大專校院/國立高雄師範大學/燕巢校區/buildings/nknu-yanchao-library-information/display/west-640.webp",
+      "thumbnail_sha256": "b030c7919393e16b039d832388805e32861dfa4e0512c4b9b426364c1c80b564",
+      "thumbnail_bytes": 18550,
+      "thumbnail_size": [
+        640,
+        582
+      ]
+    },
+    "south": {
+      "label": "後側全景",
+      "original": "大專校院/國立高雄師範大學/燕巢校區/buildings/nknu-yanchao-library-information/previews/south.png",
+      "original_oid": "c12d1287db7bdf5b121b54e452eac2e0e29a76d0",
+      "png_sha256": "a74bb24bf39f5179609b3ccad5a9de8b2d3234a3161fc2ef637c27db065dd96a",
+      "png_bytes": 1280524,
+      "webp": "大專校院/國立高雄師範大學/燕巢校區/buildings/nknu-yanchao-library-information/previews/south.webp",
+      "webp_sha256": "3e77a33228781425647cdadd91923aa1c2e5b8c9b54278df34c22237223f5410",
+      "webp_bytes": 327882,
+      "rgba_sha256": "97afc88640899ff4f209af467a3a4e0cee187c7d1584b80128bbcbe1c2d8ac70",
+      "size": [
+        1100,
+        1000
+      ],
+      "thumbnail": "大專校院/國立高雄師範大學/燕巢校區/buildings/nknu-yanchao-library-information/display/south-640.webp",
+      "thumbnail_sha256": "e79c33587a2a248f8d66761d8630e875f3ece743953f64803fce1e1254aad760",
+      "thumbnail_bytes": 21580,
+      "thumbnail_size": [
+        640,
+        582
+      ]
+    },
+    "top": {
+      "label": "俯視",
+      "original": "大專校院/國立高雄師範大學/燕巢校區/buildings/nknu-yanchao-library-information/previews/top.png",
+      "original_oid": "aabec1975dade6c1e7b1ff89ab0803d38f141af9",
+      "png_sha256": "1644642942f3815884a18e4ea153bd7fff2584211f03e7019548a2a1492b8688",
+      "png_bytes": 1544852,
+      "webp": "大專校院/國立高雄師範大學/燕巢校區/buildings/nknu-yanchao-library-information/previews/top.webp",
+      "webp_sha256": "3c625d929826e5f28533338d4551da725f19d539d9844d07c166538b751b73b7",
+      "webp_bytes": 743390,
+      "rgba_sha256": "415ce1345a4b8aa4b835bf6287bccda74c652eaf9b80c6989b04167fe1003a16",
+      "size": [
+        1100,
+        1000
+      ],
+      "thumbnail": "大專校院/國立高雄師範大學/燕巢校區/buildings/nknu-yanchao-library-information/display/top-640.webp",
+      "thumbnail_sha256": "966e69269582607eb4684627af01711ea575b6d90ae93a884f78e625389d7b68",
+      "thumbnail_bytes": 15790,
+      "thumbnail_size": [
+        640,
+        582
+      ]
+    },
+    "front-detail": {
+      "label": "入口平台與通道",
+      "original": "大專校院/國立高雄師範大學/燕巢校區/buildings/nknu-yanchao-library-information/previews/front-detail.png",
+      "original_oid": "a5244f2d9096d17108b34a6efd863bef0c6b59b7",
+      "png_sha256": "411d7b0fad6d7f8fbb3c9590c248559183e73c5fe2a3d3193ca5e6a42060d21e",
+      "png_bytes": 1631918,
+      "webp": "大專校院/國立高雄師範大學/燕巢校區/buildings/nknu-yanchao-library-information/previews/front-detail.webp",
+      "webp_sha256": "57841697311e1b6bae416f985cf1a5e8fd29e14e1be8d6a2676c8ad8fa59b2fb",
+      "webp_bytes": 837550,
+      "rgba_sha256": "cdbe8160086068c59e22dd185a3f3171bb8b89e389d25665d6e98b0426fd0b09",
+      "size": [
+        1100,
+        1000
+      ],
+      "thumbnail": "大專校院/國立高雄師範大學/燕巢校區/buildings/nknu-yanchao-library-information/display/front-detail-640.webp",
+      "thumbnail_sha256": "f979eaef93f95a109a7aa20102a83562e8862ab875242ecc9f148bdbdb296b4d",
+      "thumbnail_bytes": 33308,
+      "thumbnail_size": [
+        640,
+        582
+      ]
+    },
+    "rear-detail": {
+      "label": "後側弧形大廳",
+      "original": "大專校院/國立高雄師範大學/燕巢校區/buildings/nknu-yanchao-library-information/previews/rear-detail.png",
+      "original_oid": "d60c14808af8948f99c8c6fcc68cd08a37a856f8",
+      "png_sha256": "a84e88b515d2dcc073b4f0c0f4630b39fcc54c1f231cfdd41cb8b0bda3ce9cbe",
+      "png_bytes": 1588494,
+      "webp": "大專校院/國立高雄師範大學/燕巢校區/buildings/nknu-yanchao-library-information/previews/rear-detail.webp",
+      "webp_sha256": "80651c461838c95c77ff72ee00dbf7b97424e905db830a2ba4d2ed8409679b45",
+      "webp_bytes": 707932,
+      "rgba_sha256": "12e7a7fdfc622b4b5bcb0ea0adf20b2fc122dec24eb341189aca4658083147b1",
+      "size": [
+        1100,
+        1000
+      ],
+      "thumbnail": "大專校院/國立高雄師範大學/燕巢校區/buildings/nknu-yanchao-library-information/display/rear-detail-640.webp",
+      "thumbnail_sha256": "98136cc2d1234ce6b36d283538503452710b6d654b91a5fd46d237dd92dc100f",
+      "thumbnail_bytes": 38484,
+      "thumbnail_size": [
+        640,
+        582
+      ]
+    },
+    "roof-oblique": {
+      "label": "屋頂斜視",
+      "original": "大專校院/國立高雄師範大學/燕巢校區/buildings/nknu-yanchao-library-information/previews/roof-oblique.png",
+      "original_oid": "612da880372f05cbf192b714fdd3aaf0978aa16a",
+      "png_sha256": "5dd0e2f948fca1b47f1eb4094bffe68be3aed34d33a393162cee8034a8956ed3",
+      "png_bytes": 1440629,
+      "webp": "大專校院/國立高雄師範大學/燕巢校區/buildings/nknu-yanchao-library-information/previews/roof-oblique.webp",
+      "webp_sha256": "18e9dd3c2a1bdeedf2eb0c24caa21ce6e84b70e9e751e92bb9421c585d1dc5f2",
+      "webp_bytes": 534362,
+      "rgba_sha256": "1df464e7c57db3093cef2aad4ab3c943bfa060106585aa5723b1767e83c45680",
+      "size": [
+        1100,
+        1000
+      ],
+      "thumbnail": "大專校院/國立高雄師範大學/燕巢校區/buildings/nknu-yanchao-library-information/display/roof-oblique-640.webp",
+      "thumbnail_sha256": "3e6be9a374d87eb57b6efe7a2402bb5e1f7a5e4e0f1ea3e1b2db6367c6ef64a9",
+      "thumbnail_bytes": 25938,
+      "thumbnail_size": [
+        640,
+        582
+      ]
+    },
+    "homepage-three-quarter": {
+      "label": "入口平台右前斜視・代表圖",
+      "original": "大專校院/國立高雄師範大學/燕巢校區/buildings/nknu-yanchao-library-information/previews/homepage-three-quarter.png",
+      "original_oid": "61942267bd300784057d92a60dc4b76fe1276e76",
+      "png_sha256": "64b3e3263973d4d5469b7450d402b131779f4d6b9acfbbf690062b98f6744d98",
+      "png_bytes": 1608724,
+      "webp": "大專校院/國立高雄師範大學/燕巢校區/buildings/nknu-yanchao-library-information/previews/homepage-three-quarter.webp",
+      "webp_sha256": "41707fe4c8dbf58bdbc34e472327152c8bcd7a736e1e2e14a5a853c3cdad4083",
+      "webp_bytes": 325040,
+      "rgba_sha256": "c2474b0b8699529c32c1bd27280a4fe9470beb621982ed5e29467948afe6c92a",
+      "size": [
+        1200,
+        1200
+      ],
+      "thumbnail": "docs/display/catalog/b3613766030339193dda66b3-640.webp",
+      "thumbnail_sha256": "421d904af0d332b3cba51df00d6cd4e9ef2da0889ff6782fcf03586bbd41f593",
+      "thumbnail_bytes": 17062,
+      "thumbnail_size": [
+        640,
+        640
+      ]
+    }
+  }
+}
