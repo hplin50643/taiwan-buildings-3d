@@ -1,0 +1,218 @@
+{
+  "baseline_commit": "0d39d3ff5b0d4d6c04c29531904c855d4e02469f",
+  "scope": "current entrance rib returns, 32 assigned and 3406 neutral; no mesh change",
+  "active_ledger_sha256": "7a165bdea484fa7695e9b7bdefdbd6a8848de606c71de008d95a4d5beeece6ca",
+  "delivery_qa_sha256": "601fce290dc686b64ff88472e14d3ce2522b1bcfaffcfaf9b6451277e485cdcf",
+  "scene_sha256": "4a1f166516130d63cb55db3e500ba4145293e1c01b5c4276f35556191e6f267b",
+  "mesh_sha256": "4eebf3cb555dc4e883be086025cb621daa11e23a5f19a29852ccf667a8eaa129",
+  "official_rebuild_camera_source_sha256": "d2d8d36937d0838634fd3d803b098a32d42b79059f0ca01893a0848275682af6",
+  "renderer": "Blender 4.3.2 Cycles CPU 48 samples, saved model and packaged framing inputs",
+  "native_rgba_and_idat_match_all_ten": true,
+  "png_note": "Fresh Blender filename, date and timing text fields can vary; published PNGs unchanged",
+  "webp_encoder": "640 × 480 q92 method 6 Lanczos, alpha preserved and original metadata not carried",
+  "original_display_bytes": 9752726,
+  "gallery_display_bytes": 88062,
+  "reduction_percent": 99.09705245487261,
+  "images": [
+    {
+      "view": "preview",
+      "title": "前斜視",
+      "original": "大專校院/國立虎尾科技大學/校本部（運動區）/buildings/nfu-chingkuo-entrance/preview.png",
+      "original_sha256": "d7b96bfd71bda7e5df070d105b45c1758c488959ba67701ebf0c7e1399573363",
+      "original_size": 990516,
+      "original_rgba_sha256": "9a35b71eede653222597a24c043b0558e7cd4b9d005d5f274a3a5124d514c313",
+      "display": "docs/display/catalog/08d46242c1c4e756a459d305-640.webp",
+      "display_size": 14084,
+      "display_sha256": "65b99d1cf5744123b6c056f2001de7aa5d76febecf3110782f91fbdea3ad484c",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native": {
+        "fresh_png_sha256": "24ab21ed73b4a44e925cb5f8eba8b7b3777c654d3cc1e79d8cdea55fc8114d9d",
+        "rgba_sha256": "9a35b71eede653222597a24c043b0558e7cd4b9d005d5f274a3a5124d514c313",
+        "all_IDAT_and_non_bookkeeping_chunks_equal": true
+      }
+    },
+    {
+      "view": "rear",
+      "title": "後斜視",
+      "original": "大專校院/國立虎尾科技大學/校本部（運動區）/buildings/nfu-chingkuo-entrance/rear.png",
+      "original_sha256": "46bfbce43df7d8c411bc17940cd1d3ef57379a24ff7ccf6649bdc78e3698a19b",
+      "original_size": 869232,
+      "original_rgba_sha256": "ee9e8cfb5962261c259eab5c0cd7c2e7e6e545d8e5ea9bf6ee7c982e286f5a40",
+      "display": "docs/display/nfu/nfu-chingkuo-entrance/rear-640.webp",
+      "display_size": 5200,
+      "display_sha256": "651e3522400583ec88ea894fed0882e0145b5e4b922c5a228cdf0979e29da93e",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native": {
+        "fresh_png_sha256": "9f1b160f827ee85b5d955f91927d4cefc625e9f591f224d7d6dd99e08cbee83d",
+        "rgba_sha256": "ee9e8cfb5962261c259eab5c0cd7c2e7e6e545d8e5ea9bf6ee7c982e286f5a40",
+        "all_IDAT_and_non_bookkeeping_chunks_equal": true
+      }
+    },
+    {
+      "view": "front",
+      "title": "正面",
+      "original": "大專校院/國立虎尾科技大學/校本部（運動區）/buildings/nfu-chingkuo-entrance/front.png",
+      "original_sha256": "88ee259305c4ecdbc32f9a092f6e4acd28195574a4436cbd6eb2aca795400a71",
+      "original_size": 994046,
+      "original_rgba_sha256": "4e873515fbcb3ebc33842814ea5ec661f371b744eb25dea6a4ab9a8a4d079171",
+      "display": "docs/display/nfu/nfu-chingkuo-entrance/front-640.webp",
+      "display_size": 11344,
+      "display_sha256": "ad8c551e1dd27fceece46d7ba345d3f650f41d0bfc601dd4a979e3226cf0fc92",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native": {
+        "fresh_png_sha256": "49d9cfa1bb9b0dba5e54e8fc86ede7848c137fa7fec005fd0ede502b32de8144",
+        "rgba_sha256": "4e873515fbcb3ebc33842814ea5ec661f371b744eb25dea6a4ab9a8a4d079171",
+        "all_IDAT_and_non_bookkeeping_chunks_equal": true
+      }
+    },
+    {
+      "view": "back",
+      "title": "背面",
+      "original": "大專校院/國立虎尾科技大學/校本部（運動區）/buildings/nfu-chingkuo-entrance/back.png",
+      "original_sha256": "118ac326e17346370ebea629aa991037e6f9ba4bd356943f38f8b54c75e5dd1b",
+      "original_size": 905744,
+      "original_rgba_sha256": "37d8fea2e08bbcb291d9e0e546177e6cc4921e5e22144dd4a5186fb7cac440f2",
+      "display": "docs/display/nfu/nfu-chingkuo-entrance/back-640.webp",
+      "display_size": 2730,
+      "display_sha256": "5fc5632d9d4fa5cd62bd43655666c06cf14ba41d0d1ce038e3466dd9e23ed6f6",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native": {
+        "fresh_png_sha256": "0f0f83cc420d9f8163345d22cc5f0d871806519cd8c84fedf39ad11da3333db0",
+        "rgba_sha256": "37d8fea2e08bbcb291d9e0e546177e6cc4921e5e22144dd4a5186fb7cac440f2",
+        "all_IDAT_and_non_bookkeeping_chunks_equal": true
+      }
+    },
+    {
+      "view": "west",
+      "title": "西側",
+      "original": "大專校院/國立虎尾科技大學/校本部（運動區）/buildings/nfu-chingkuo-entrance/west.png",
+      "original_sha256": "6864696673d2ca572c4e7290855f4cc82a682a7606e645fff21013fb2a90bbd5",
+      "original_size": 697219,
+      "original_rgba_sha256": "1372c7c1ba27c88544e548154f53a87d4755e0ef722c1f15cad393e8c633e3b5",
+      "display": "docs/display/nfu/nfu-chingkuo-entrance/west-640.webp",
+      "display_size": 2922,
+      "display_sha256": "de77d1624656774e09a77e066f0fd091e0a249bce5085a9ecf592bb79d674b9f",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native": {
+        "fresh_png_sha256": "7a50cafb7b4b50f392864a898a036d2475a8f6c5c8417534c99416f5f79a01d8",
+        "rgba_sha256": "1372c7c1ba27c88544e548154f53a87d4755e0ef722c1f15cad393e8c633e3b5",
+        "all_IDAT_and_non_bookkeeping_chunks_equal": true
+      }
+    },
+    {
+      "view": "east",
+      "title": "東側",
+      "original": "大專校院/國立虎尾科技大學/校本部（運動區）/buildings/nfu-chingkuo-entrance/east.png",
+      "original_sha256": "a015ebfa56baef7bf9ff8a413e131292febf18cd4a68eaa7231d0c2c3bf5a3b4",
+      "original_size": 687580,
+      "original_rgba_sha256": "ae9a81e33b6efaaadc34c8cdc65e0b663bfb85bf72dae58d195000d0b20db2a6",
+      "display": "docs/display/nfu/nfu-chingkuo-entrance/east-640.webp",
+      "display_size": 2618,
+      "display_sha256": "7e0346a7270f4798b809f1cef77ee2ff22ee9d72be14757682151e89ebf619b8",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native": {
+        "fresh_png_sha256": "fc6bb3e72431764d9fa8ba24cc54ae30e2d6b21258a3f00165100dffef5d4215",
+        "rgba_sha256": "ae9a81e33b6efaaadc34c8cdc65e0b663bfb85bf72dae58d195000d0b20db2a6",
+        "all_IDAT_and_non_bookkeeping_chunks_equal": true
+      }
+    },
+    {
+      "view": "top",
+      "title": "頂視",
+      "original": "大專校院/國立虎尾科技大學/校本部（運動區）/buildings/nfu-chingkuo-entrance/top.png",
+      "original_sha256": "781320d407dd7e81fd4152f5daa77c9734d0e71211792bda3b626655ee8ef848",
+      "original_size": 895014,
+      "original_rgba_sha256": "5617411ae99ba12f83a5e2646f6a3b995b752e5c350858783b6eb9444d77770f",
+      "display": "docs/display/nfu/nfu-chingkuo-entrance/top-640.webp",
+      "display_size": 3364,
+      "display_sha256": "1c199f1a31e895e47604bf2fe002d251e0e9f25d06c4c282c3a152d7d3c13c07",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native": {
+        "fresh_png_sha256": "bc48fd18a9ad7db6bf80dd4f19982440ab489d04c636a1034e335f41cb90270d",
+        "rgba_sha256": "5617411ae99ba12f83a5e2646f6a3b995b752e5c350858783b6eb9444d77770f",
+        "all_IDAT_and_non_bookkeeping_chunks_equal": true
+      }
+    },
+    {
+      "view": "entry-detail",
+      "title": "入口近景",
+      "original": "大專校院/國立虎尾科技大學/校本部（運動區）/buildings/nfu-chingkuo-entrance/entry-detail.png",
+      "original_sha256": "ae452c6e5eccec236c2f8671594dfbb4fcb6e7b43b9c76fa8077f4680ee56433",
+      "original_size": 1170914,
+      "original_rgba_sha256": "24dea9e8a80f9a1ff9aade3cd1426b0d8bb66dfee5936446dba5917acbe5d1fd",
+      "display": "docs/display/nfu/nfu-chingkuo-entrance/entry-detail-640.webp",
+      "display_size": 14280,
+      "display_sha256": "22e8ba27b85ff95cececbd853c9c1773d9ad1d561e1852b0e30df229c0a77d8b",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native": {
+        "fresh_png_sha256": "926f30b9023c255fbc3392ed6c553ce15ed7fa2cba2788e35e9476478f0358b4",
+        "rgba_sha256": "24dea9e8a80f9a1ff9aade3cd1426b0d8bb66dfee5936446dba5917acbe5d1fd",
+        "all_IDAT_and_non_bookkeeping_chunks_equal": true
+      }
+    },
+    {
+      "view": "facade-detail",
+      "title": "左側細節",
+      "original": "大專校院/國立虎尾科技大學/校本部（運動區）/buildings/nfu-chingkuo-entrance/facade-detail.png",
+      "original_sha256": "7d2c9fdd628340090419198b13afc294b76c5ebd4a94cdb6347274c7523b1b35",
+      "original_size": 1266608,
+      "original_rgba_sha256": "9267db9ef084b2e0585ea9dbfb96fc36ef8cb7fb09aa8d5c9892482158a4d21e",
+      "display": "docs/display/nfu/nfu-chingkuo-entrance/facade-detail-640.webp",
+      "display_size": 14090,
+      "display_sha256": "fbe3542e84f2ff8e37bc317ccd10831c06d523bcd46e625725354f2bfaea8e00",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native": {
+        "fresh_png_sha256": "de00406bce40c980a7e588a195b953b3e0891dc91e17c50f958bd3effdd977c1",
+        "rgba_sha256": "9267db9ef084b2e0585ea9dbfb96fc36ef8cb7fb09aa8d5c9892482158a4d21e",
+        "all_IDAT_and_non_bookkeeping_chunks_equal": true
+      }
+    },
+    {
+      "view": "roof-detail",
+      "title": "右側細節",
+      "original": "大專校院/國立虎尾科技大學/校本部（運動區）/buildings/nfu-chingkuo-entrance/roof-detail.png",
+      "original_sha256": "1528f5802d248a1b041f1becab9052d951448d4816dab4798b82c22a0121e781",
+      "original_size": 1275853,
+      "original_rgba_sha256": "7c783a82091f432b26f4ec9070ec7c4407ca7f782643d38ea0edd60e6682a784",
+      "display": "docs/display/nfu/nfu-chingkuo-entrance/roof-detail-640.webp",
+      "display_size": 17430,
+      "display_sha256": "81044a78601bd728709daddc7fdb182149cbb80a86fe445b356c8a10d6de4ef5",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native": {
+        "fresh_png_sha256": "8e3074d2204bd194e67e6f65be58ba12c699e65425b33d7412afe5ca0812f7e2",
+        "rgba_sha256": "7c783a82091f432b26f4ec9070ec7c4407ca7f782643d38ea0edd60e6682a784",
+        "all_IDAT_and_non_bookkeeping_chunks_equal": true
+      }
+    }
+  ]
+}
