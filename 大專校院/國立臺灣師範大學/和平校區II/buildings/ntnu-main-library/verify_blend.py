@@ -14,7 +14,8 @@ external_images=[x.name for x in bpy.data.images if x.source=='FILE' and x.filep
 assert not external_images
 parts=bpy.data.collections['EDITABLE authored components (hidden; overlaps pre-union)'];assert parts.hide_render and parts.hide_viewport
 report={'blender_version':bpy.app.version_string,'final_vertices':len(v),'final_triangles':len(f),'final_materials':len(obj.data.materials),'editable_construction_objects':len(parts.objects),'construction_hidden':True,'final_mesh_matches_generated_arrays':True,'external_image_textures':external_images,'relative_output_and_browser_paths':True,'scale_length':scene.unit_settings.scale_length,'unit_system':scene.unit_settings.system}
-(root/'qa'/'blend-validation.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report,indent=2))
+if not (root/'preview-migration.json').is_file():(root/'qa'/'blend-validation.json').write_text(json.dumps(report,indent=2)+'\n')
+print(json.dumps(report,indent=2))
 
 # Render the actual reopened native scene and compare with its corresponding preview.
 import tempfile,struct,hashlib
@@ -25,9 +26,13 @@ with tempfile.TemporaryDirectory(prefix='native-render-check-') as tmp:
   n=struct.unpack('>I',raw[at:at+4])[0];tag=raw[at+4:at+8]
   if tag not in (b'tEXt',b'zTXt',b'iTXt',b'eXIf',b'tIME'):clean+=raw[at:at+n+12]
   at+=n+12
- expected=(root/'previews/front.png').read_bytes();assert clean==expected
+ if (root/'previews/front.png').is_file():
+  expected=(root/'previews/front.png').read_bytes();assert clean==expected
+ else:
+  migration=json.loads((root/'preview-migration.json').read_text()); front,=[x for x in migration['views'] if x['png_file']=='previews/front.png']
+  assert hashlib.sha256(clean).hexdigest()==front['original_png_sha256']
  report={'actual_saved_blend_reopened_and_rendered':True,'reference_preview':'previews/front.png','png_bytes_identical_after_metadata_normalization':True,'sha256':hashlib.sha256(clean).hexdigest(),'deliverable_modified':False}
- (root/'qa/saved-scene-render-validation.json').write_text(json.dumps(report,indent=2)+'\n')
+ if not (root/'preview-migration.json').is_file():(root/'qa/saved-scene-render-validation.json').write_text(json.dumps(report,indent=2)+'\n')
 scene.render.filepath='//previews/front.png'
 
 # Exercise editable native geometry AND material persistence, without altering the deliverable.
@@ -46,4 +51,5 @@ with tempfile.TemporaryDirectory(prefix='ntnu-native-edit-') as tmp:
  assert all(abs(x-y)<1e-6 for x,y in zip(bpy.data.materials[material_name].node_tree.nodes['Principled BSDF'].inputs['Base Color'].default_value,color_after))
  assert tuple(bpy.data.objects[part_name].data.vertices[0].co)==part_after
  native={'native_vertex_changed_and_reopened':True,'native_material_diffuse_and_shader_changed_and_reopened':True,'construction_component_vertex_changed_and_reopened':True,'final_vertex_delta_mm':0.125,'construction_vertex_delta_mm':0.2,'deliverable_modified':False,'temporary_probe_removed':True}
-(root/'qa/native-edit-validation.json').write_text(json.dumps(native,indent=2)+'\n');print(json.dumps(native,indent=2))
+if not (root/'preview-migration.json').is_file():(root/'qa/native-edit-validation.json').write_text(json.dumps(native,indent=2)+'\n')
+print(json.dumps(native,indent=2))

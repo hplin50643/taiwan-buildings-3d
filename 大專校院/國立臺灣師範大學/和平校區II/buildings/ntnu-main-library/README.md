@@ -2,21 +2,17 @@
 
 ## 模型預覽
 
-| 北側正面 | 東北斜視 | 東側 |
-|---|---|---|
-| ![北側正面](previews/front.png) | ![東北斜視](previews/oblique.png) | ![東側](previews/east.png) |
-| 西側 | 南側背面 | 俯視 |
-| ![西側](previews/west.png) | ![南側背面](previews/south.png) | ![俯視](previews/top.png) |
-| 北入口近景 | 南側凹入近景 | 屋頂斜視 |
-| ![北入口近景](previews/front-detail.png) | ![南側凹入近景](previews/rear-detail.png) | ![屋頂斜視](previews/roof-oblique.png) |
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![北側正面](../../../../../docs/display/catalog/6450b9f45f56ba7bb8c09731-640.webp)](previews/front.webp)<br>北側正面 | [![東北斜視](previews/thumbs/oblique-640.webp)](previews/oblique.webp)<br>東北斜視 | [![東側](previews/thumbs/east-640.webp)](previews/east.webp)<br>東側 |
+| [![西側](previews/thumbs/west-640.webp)](previews/west.webp)<br>西側 | [![南側背面](previews/thumbs/south-640.webp)](previews/south.webp)<br>南側背面 | [![俯視](previews/thumbs/top-640.webp)](previews/top.webp)<br>俯視 |
+| [![北入口近景](previews/thumbs/front-detail-640.webp)](previews/front-detail.webp)<br>北入口近景 | [![南側凹入近景](previews/thumbs/rear-detail-640.webp)](previews/rear-detail.webp)<br>南側凹入近景 | [![屋頂斜視](previews/thumbs/roof-oblique-640.webp)](previews/roof-oblique.webp)<br>屋頂斜視 |
+
+九張皆為交付幾何與原創純色材質渲染，沒有參考照片貼圖。下表以輕量 WebP 開啟；點圖可查看同一角度的原尺寸無損 WebP。原 PNG 位元組保存在[固定交付版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/69b57ffba00545fd64004ae2847844e90705323a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E5%92%8C%E5%B9%B3%E6%A0%A1%E5%8D%80II/buildings/ntnu-main-library/previews)；[格式更新校驗](preview-migration.json)列出原檔與 WebP 雜湊。
 
 和平校區 II 的 H202 現代圖書館總館，**不是**博愛樓舊圖書館、公館分館或林口分館。保留八層 D 形主體、北側弧形橫窗、南側直線上部、兩端高量體、低層入口凹入及有採光罩的封閉中庭屋頂。
 
 **這是有限外觀的原創近似模型，不是測繪、施工圖、室內模型或經確認的 2026 年現況。** 模型採用跨年度參考：2020／2023 年形體、2025 年修繕報導照片，以及 2025 年 1／2／5 月南側街景。2025-04-11 官方文章表示外牆及屋頂修繕完成；文章日期不等於每張照片的拍攝日。航照上的 NLSC2024 字樣也不直接證明拍攝年份。
-
-## 九張實際模型預覽
-
-全部由交付幾何及原創純色材質渲染，沒有參考照片貼圖。
 
 
 ## 檔案
@@ -57,7 +53,7 @@ python reproduce.py --out ./rebuild --blender blender
 - 14,192 頂點、28,380 三角面，單一封閉正體積網格；非流形邊／頂點、退化面、重複面均為 0。
 - 742 個有效水平截面、11 組空隙／實體射線與自交檢查通過；正負控制組也得到預期結果。
 - 10 種 3MF 基礎材質逐面驗證及嚴格讀回通過。Blender 636 個原始分件可編輯，原生頂點、材質及分件頂點修改均實際儲存並重開確認。
-- 只複製公開程式及參數到乾淨目錄，重新產生的頂點／面／材質陣列、STL 位元組及 **9 張 PNG 的像素與位元組全部相同**。實際重開交付 Blender 場景再渲染亦與正面預覽一致。
+- 只複製公開程式及參數到乾淨目錄，重新產生的頂點／面／材質陣列、STL 位元組及 **9 張重建 PNG 的位元組均與原交付一致，解碼像素亦與現行無損 WebP 完全相同**。實際重開交付 Blender 場景再渲染亦與正面原交付圖一致。
 
 可再次執行 `python verify_reproducibility.py --out . --blender blender` 重做完整乾淨重建比對。這些檢查只證明檔案與幾何性質，不證明建築測量精度或實體列印成功。
 
