@@ -2,12 +2,14 @@
 
 ## 模型預覽
 
-| 總覽 | 背側 | 正面 |
-|---|---|---|
-|![總覽](preview.png)|![背側](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂面](top.png)|![六直框（含側返推論）](entry-detail.png)|![前面近景](facade-detail.png)|
-|![未知屋緣](roof-detail.png)|||
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![總覽](../../../../../docs/display/catalog/1afb22804ed08837b1e24b14-640.webp)](preview.png?raw=true)<br>**總覽** | [![背側](display/rear-640.webp)](rear.png?raw=true)<br>**背側** | [![正面](display/front-640.webp)](front.png?raw=true)<br>**正面** |
+| [![背面](display/back-640.webp)](back.png?raw=true)<br>**背面** | [![西側](display/west-640.webp)](west.png?raw=true)<br>**西側** | [![東側](display/east-640.webp)](east.png?raw=true)<br>**東側** |
+| [![頂面](display/top-640.webp)](top.png?raw=true)<br>**頂面** | [![六直框（含側返推論）](display/entry-detail-640.webp)](entry-detail.png?raw=true)<br>**六直框（含側返推論）** | [![前面近景](display/facade-detail-640.webp)](facade-detail.png?raw=true)<br>**前面近景** |
+| [![未知屋緣](display/roof-detail-640.webp)](roof-detail.png?raw=true)<br>**未知屋緣** |  |  |
+
+點圖可開同一角度的原尺寸渲染。原始模型、原大圖與現行局部材色範圍不變。[變更前 README](https://github.com/hplin50643/taiwan-buildings-3d/blob/4d5e689127687d8dfef69a1b884295b89fab9379/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-f-culinary-arts/README.md) 與 [原版校驗](https://github.com/hplin50643/taiwan-buildings-3d/blob/4d5e689127687d8dfef69a1b884295b89fab9379/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-f-culinary-arts/CONTINUOUS-FRAMES-SHA256SUMS) 保留作此前展示證據的對照。
 
 ## 本次弘光 F 食品技藝大樓豎框側返補色
 
