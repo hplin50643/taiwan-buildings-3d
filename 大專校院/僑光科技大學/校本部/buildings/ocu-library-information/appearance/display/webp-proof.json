@@ -1,0 +1,84 @@
+{
+  "base": "8343735ea88ef9cba9d244d0b50be6abae030f7f",
+  "scope": "大專校院/僑光科技大學/校本部/buildings/ocu-library-information",
+  "catalog": "docs/display/catalog/2c9fe751999c176127672f5c-640.webp",
+  "source_zip_sha256": "de20dd4849d2c02a2d970fd994e02fcd561d29339b2ebd78f873770551bfa91e",
+  "old_appearance_readme_sha": "27831358b9b84effd1e3e3d944c21a389b000275ae9630fade88adc6a52b4897",
+  "views": {
+    "front": {
+      "name": "front",
+      "label": "正面與來源支持區域",
+      "old_png": "appearance/previews/front.png",
+      "old_sha256": "3179bb70ea174d7428a4f786e2a09ae85fae070891b20726fe6efbf54b1811c7",
+      "old_bytes": 1750800,
+      "rgba_sha256": "9a59f6653e7316c36239d496ea157ad9b34f6ef9cc400bc083a502c6b0cd53fe",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "full_webp": "appearance/display/full/front.webp",
+      "full_sha256": "d57360b8c0b3914d360435db4b204efc50a76f2a31fc546c8eead11324d35995",
+      "full_bytes": 517854,
+      "thumb_webp": "../../../../../docs/display/catalog/2c9fe751999c176127672f5c-640.webp",
+      "thumb_sha256": "82c01e6d1e5fbca075cd2db1ed88376179530ecd197cde6995705e3de54bf07e",
+      "thumb_bytes": 18286
+    },
+    "rear": {
+      "name": "rear",
+      "label": "背面與未註冊中性牆面",
+      "old_png": "appearance/previews/rear.png",
+      "old_sha256": "68a478005d42712fd4fecbb718e4808c081b3a4bcfd207bfa2b9e812285337e3",
+      "old_bytes": 1671655,
+      "rgba_sha256": "44526c6256310fe38a4badf28da61917d1698ed1289a978939774881236d0003",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "full_webp": "appearance/display/full/rear.webp",
+      "full_sha256": "f9164af9973e2af214f890fe430164995c0c97f9354211a6a11d93e1391c58ab",
+      "full_bytes": 461010,
+      "thumb_webp": "appearance/display/rear-640.webp",
+      "thumb_sha256": "e2a6a390014a19d5521fb9b219621a6a184f539905d832a249e712405bc6da20",
+      "thumb_bytes": 14032
+    },
+    "elevation": {
+      "name": "elevation",
+      "label": "正立面",
+      "old_png": "appearance/previews/elevation.png",
+      "old_sha256": "71bc43e53112976535b8e96ca0da3d0e346c8fb6d7660a0bb9437c989cc1e325",
+      "old_bytes": 1763244,
+      "rgba_sha256": "c9f8871bd2d1e1edcee6e14d368faa036660339b6dcacffeb25f0b80d51f0892",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "full_webp": "appearance/display/full/elevation.webp",
+      "full_sha256": "7a86a9c6f3e2d819add27687f6b3c1a5c3fccb192486109e98114debcd55111e",
+      "full_bytes": 585152,
+      "thumb_webp": "appearance/display/elevation-640.webp",
+      "thumb_sha256": "289711287b7a11168246afca81fe6b4e11164d9d42b157c551a5f6ffa4db17cb",
+      "thumb_bytes": 16662
+    },
+    "top": {
+      "name": "top",
+      "label": "頂視",
+      "old_png": "appearance/previews/top.png",
+      "old_sha256": "f22986747966139e49f2856c17c13edceefc420aa397d17685000854e158a236",
+      "old_bytes": 1726308,
+      "rgba_sha256": "269f6fe009b5a7c341a0fa427b8a1220f5e88b01c81751333f5e3d573221e8e1",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "full_webp": "appearance/display/full/top.webp",
+      "full_sha256": "e73534b8de6be5d770c37f2517a45bd6db761debcf10d4743f975d565b2f1890",
+      "full_bytes": 634816,
+      "thumb_webp": "appearance/display/top-640.webp",
+      "thumb_sha256": "96a6f7f3e7ad0ddc671a181571367f053b91fc6f8fc8cd2fe50f1452aeebac53",
+      "thumb_bytes": 10780
+    }
+  },
+  "pinned_png_commit": "8343735ea88ef9cba9d244d0b50be6abae030f7f",
+  "pinned_png_readme": "https://github.com/hplin50643/taiwan-buildings-3d/blob/8343735ea88ef9cba9d244d0b50be6abae030f7f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%83%91%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ocu-library-information/appearance/README.md",
+  "provenance": "Both untouched current published 3MF source replay and separately extracted current rebuild ZIP 1200×1200 output matched all four originally published PNG file hashes. Rebuild retains original geometry and exactly matching 3MF and material records."
+}
