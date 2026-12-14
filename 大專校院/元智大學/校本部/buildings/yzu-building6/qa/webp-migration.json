@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "size_px": [
+    1200,
+    900
+  ],
+  "format": "WebP lossless VP8L, decoded RGBA SHA-256; original PNG metadata and encoded bytes are not claimed equal",
+  "source_commit": "6c129af57217e364454cdd4865e856104cecbf30",
+  "original_package": {
+    "README.md": {
+      "url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6c129af57217e364454cdd4865e856104cecbf30/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%85%83%E6%99%BA%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/yzu-building6/README.md",
+      "sha256": "dc90a16acce93708df1f4bc38e3f02ca5508dccf63c0905529d309994766a687",
+      "bytes": 8528
+    },
+    "source/compare_rebuild.py": {
+      "url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6c129af57217e364454cdd4865e856104cecbf30/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%85%83%E6%99%BA%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/yzu-building6/source/compare_rebuild.py",
+      "sha256": "e1582f87463fdc3bb547439f510b69787aa0a95761ef455bd0235dc6051c9aa3",
+      "bytes": 1924
+    },
+    "source/verify_package.py": {
+      "url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6c129af57217e364454cdd4865e856104cecbf30/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%85%83%E6%99%BA%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/yzu-building6/source/verify_package.py",
+      "sha256": "f31c6883dac636b30bf9363f3e68c60cd2c1510bc2b8bd76253a66c58ca5521a",
+      "bytes": 3230
+    },
+    "MANIFEST.json": {
+      "url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6c129af57217e364454cdd4865e856104cecbf30/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%85%83%E6%99%BA%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/yzu-building6/MANIFEST.json",
+      "sha256": "c8d62f541cdcd5ad9ad4b04bf9a0ceabf8cb27dabf1d20a70d85b55f7a620feb",
+      "bytes": 6934
+    },
+    "SHA256SUMS": {
+      "url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6c129af57217e364454cdd4865e856104cecbf30/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%85%83%E6%99%BA%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/yzu-building6/SHA256SUMS",
+      "sha256": "aafc9620287b1ad70777737e1894f89e2401700bf8c342a89d8164f07f1d1aa7",
+      "bytes": 3768
+    },
+    "qa/package-verification.json": {
+      "url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6c129af57217e364454cdd4865e856104cecbf30/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%85%83%E6%99%BA%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/yzu-building6/qa/package-verification.json",
+      "sha256": "b37ba8b0ff4c8b52aad2c0a876ee18dcd440ee66b0852bd0ac6b1f296ce9de8f",
+      "bytes": 3233
+    },
+    "qa/rebuild-validation.json": {
+      "url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6c129af57217e364454cdd4865e856104cecbf30/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%85%83%E6%99%BA%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/yzu-building6/qa/rebuild-validation.json",
+      "sha256": "1617156bba5e45ab3d556833cbecaf44646ddd363423c92071819f3be76e0dd6",
+      "bytes": 2446
+    },
+    "qa/readme-gallery-validation.json": {
+      "url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6c129af57217e364454cdd4865e856104cecbf30/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%85%83%E6%99%BA%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/yzu-building6/qa/readme-gallery-validation.json",
+      "sha256": "4926588cc70ef99d53aa248c1d42f8b905a5d3c69f371fef3bdc356df9ff00ef",
+      "bytes": 425
+    }
+  },
+  "geometry_preserved": {
+    "model.stl": "48ae213d2648081e4aed356941d89e3bd41807042795d3779d6f047e594d7a14",
+    "mesh-data.npz": "f6712a2bcd0bed45123f9fb1d2e20b18ca181835d6003234ec0a02bc42840cd7",
+    "yzu-building6.blend": "8b76e50da853286a7f0d584523b8c509d789878a0abe2677a2c9d4ccd585b8bf",
+    "yzu-building6.3mf": "1ee66f7ae9c181222457fb98093604fda3c93c5dd46eb7c9c80eaafd485fe3fd"
+  },
+  "views": {
+    "front": {
+      "original_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6c129af57217e364454cdd4865e856104cecbf30/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%85%83%E6%99%BA%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/yzu-building6/previews/front.png",
+      "original_png_sha256": "abef9091b26a430c14b403ec8c6f192e25613e933deebaea9a8dc3682279b71b",
+      "original_png_bytes": 1349264,
+      "webp_bytes": 417444,
+      "webp_sha256": "bbc16a64c726657cc242fb7823f39eb2cf37e13609f06dee0ead70b118881308",
+      "rgba_sha256": "98093ac6216c2370720705dbf1e1e2084a9e05e8d919e6b46b8db7bc8574de5c"
+    },
+    "left": {
+      "original_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6c129af57217e364454cdd4865e856104cecbf30/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%85%83%E6%99%BA%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/yzu-building6/previews/left.png",
+      "original_png_sha256": "1c000f69748bbcbb6a25f1bc8a8b5bce064464126fd32f747aa5a38fe7af8e8f",
+      "original_png_bytes": 1161253,
+      "webp_bytes": 175260,
+      "webp_sha256": "6d1d573097c0aed98e4111270b994b29af735756347029e5a55ee5dbedcc1a58",
+      "rgba_sha256": "c6845d359f121660b99639bb023608f6a4e2c056fd23f776b25111b5ddcdb522"
+    },
+    "low-front": {
+      "original_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6c129af57217e364454cdd4865e856104cecbf30/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%85%83%E6%99%BA%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/yzu-building6/previews/low-front.png",
+      "original_png_sha256": "9ad6d890a49cc46e391b01432d0367d3c07076d94f31b5a9d8b22d6e56f686d9",
+      "original_png_bytes": 1322098,
+      "webp_bytes": 379420,
+      "webp_sha256": "f0839b022f2c9250f064863525a7d41e4ef31bcb33ec9af14c7b7f639168a62a",
+      "rgba_sha256": "7fb2bd9cdfd1aa143914b9b56fce31325272312598677cf6312acecb6f3855b5"
+    },
+    "oblique": {
+      "original_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6c129af57217e364454cdd4865e856104cecbf30/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%85%83%E6%99%BA%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/yzu-building6/previews/oblique.png",
+      "original_png_sha256": "af853d713431dd83a96235878399d1ba8a269a32f94eb98dbf033b2f2f09c6ed",
+      "original_png_bytes": 1343852,
+      "webp_bytes": 362328,
+      "webp_sha256": "f65822655a321fd74d1009045c0745d59ca590062b8ccaad8aae5daca82ef05e",
+      "rgba_sha256": "a4e11ca13810cf7085a268173ee4b1c0db9486daaf9aa5aa0a2c08ec87df6a6e"
+    },
+    "rear-oblique": {
+      "original_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6c129af57217e364454cdd4865e856104cecbf30/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%85%83%E6%99%BA%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/yzu-building6/previews/rear-oblique.png",
+      "original_png_sha256": "15546daf44aa262a3ad87a610affa9bcee1fc12b82aad88145e363a1f6c5b37c",
+      "original_png_bytes": 1207587,
+      "webp_bytes": 252732,
+      "webp_sha256": "d534393ef97890bb57fad859592d22e5d19071542f492391e9bf79646567a4cf",
+      "rgba_sha256": "c9e34e35b91a6ffc0c57d708712731f95ace3ad7e65b68bd190f7528aee5b5fd"
+    },
+    "rear": {
+      "original_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6c129af57217e364454cdd4865e856104cecbf30/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%85%83%E6%99%BA%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/yzu-building6/previews/rear.png",
+      "original_png_sha256": "0b479f88491061b5228b1f2f96ff2205df1f95dd3c6fff5ea9bfd4c6fd752d8e",
+      "original_png_bytes": 1219329,
+      "webp_bytes": 289246,
+      "webp_sha256": "e45603558e85514dfd2efd3eddbebfbb3571cd81f427da570643e47a45e11242",
+      "rgba_sha256": "2062fcfd712e4785e793fda7ad93791b83b594b0ff61788c5e50ac40f5d78c24"
+    },
+    "right": {
+      "original_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6c129af57217e364454cdd4865e856104cecbf30/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%85%83%E6%99%BA%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/yzu-building6/previews/right.png",
+      "original_png_sha256": "2f74b8ae537b8c19cff717d570b22f8590c908b6bc2088ae506e4092e0205900",
+      "original_png_bytes": 1188003,
+      "webp_bytes": 195660,
+      "webp_sha256": "330fcfe9d2c53f68f13bb768f70c2acb833630f4608400387ee9318e7c798d39",
+      "rgba_sha256": "1201535f5f14fb58abf10270884101e1102ddb9f15e98349406293d5f807de3f"
+    },
+    "top": {
+      "original_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6c129af57217e364454cdd4865e856104cecbf30/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%85%83%E6%99%BA%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/yzu-building6/previews/top.png",
+      "original_png_sha256": "c2f425bf8d3bd0f47534e7bd36aaae86d4be8f4afbfc696ff3911cf6a294057e",
+      "original_png_bytes": 1184313,
+      "webp_bytes": 266602,
+      "webp_sha256": "c0eb8d1b35ccd27a78e622b622a832038adab68c4a811a0d34bed2aa71d64a34",
+      "rgba_sha256": "41066c0b033d878f875cbe68e5875020900d5d47b1ec01f800c4aae872108359"
+    },
+    "underside": {
+      "original_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6c129af57217e364454cdd4865e856104cecbf30/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%85%83%E6%99%BA%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/yzu-building6/previews/underside.png",
+      "original_png_sha256": "26af43f53fbd0121900ee452340400bc30d36e5151b0b04016983513c977c90b",
+      "original_png_bytes": 1234977,
+      "webp_bytes": 265026,
+      "webp_sha256": "80776219f09c34a5961689aeb44a0f6d180a034dfcc80e900b9b7d908fb44a8a",
+      "rgba_sha256": "6401cdfc27abd749b4bf1867354b18d9bf0ca7bca1cbd233513c64cc3a3c85a6"
+    }
+  }
+}

@@ -1,13 +1,13 @@
 {
-  "scope": "Original complete connected YZU Building 6 historical exterior approximation; public procedural sources, numeric parameters, genuine mesh/color formats, nine actual renders, attribution/rights and QA only. No source pixels.",
-  "payload_file_count": 42,
-  "payload_bytes": 15996734,
+  "scope": "Original complete connected YZU Building 6 historical exterior approximation; public procedural sources, numeric parameters, genuine mesh/color formats, nine original-size lossless WebPs from the same actual model renders, attribution/rights and QA only. No source pixels.",
+  "payload_file_count": 45,
+  "payload_bytes": 7405959,
   "explicit_allowlist_enforced": true,
   "files": [
     {
       "path": "README.md",
-      "bytes": 8528,
-      "sha256": "dc90a16acce93708df1f4bc38e3f02ca5508dccf63c0905529d309994766a687"
+      "bytes": 9719,
+      "sha256": "b667d11f04a002d8d88d38acdba790619be7dd8e242912fdb113ec38cce50eb2"
     },
     {
       "path": "face-materials.csv",
@@ -40,49 +40,49 @@
       "sha256": "2dc6a4efbe41ae36e83d13571023be146383b0bba977e871215b8bd936234015"
     },
     {
-      "path": "previews/front.png",
-      "bytes": 1349264,
-      "sha256": "abef9091b26a430c14b403ec8c6f192e25613e933deebaea9a8dc3682279b71b"
+      "path": "previews/front.webp",
+      "bytes": 417444,
+      "sha256": "bbc16a64c726657cc242fb7823f39eb2cf37e13609f06dee0ead70b118881308"
     },
     {
-      "path": "previews/left.png",
-      "bytes": 1161253,
-      "sha256": "1c000f69748bbcbb6a25f1bc8a8b5bce064464126fd32f747aa5a38fe7af8e8f"
+      "path": "previews/left.webp",
+      "bytes": 175260,
+      "sha256": "6d1d573097c0aed98e4111270b994b29af735756347029e5a55ee5dbedcc1a58"
     },
     {
-      "path": "previews/low-front.png",
-      "bytes": 1322098,
-      "sha256": "9ad6d890a49cc46e391b01432d0367d3c07076d94f31b5a9d8b22d6e56f686d9"
+      "path": "previews/low-front.webp",
+      "bytes": 379420,
+      "sha256": "f0839b022f2c9250f064863525a7d41e4ef31bcb33ec9af14c7b7f639168a62a"
     },
     {
-      "path": "previews/oblique.png",
-      "bytes": 1343852,
-      "sha256": "af853d713431dd83a96235878399d1ba8a269a32f94eb98dbf033b2f2f09c6ed"
+      "path": "previews/oblique.webp",
+      "bytes": 362328,
+      "sha256": "f65822655a321fd74d1009045c0745d59ca590062b8ccaad8aae5daca82ef05e"
     },
     {
-      "path": "previews/rear-oblique.png",
-      "bytes": 1207587,
-      "sha256": "15546daf44aa262a3ad87a610affa9bcee1fc12b82aad88145e363a1f6c5b37c"
+      "path": "previews/rear-oblique.webp",
+      "bytes": 252732,
+      "sha256": "d534393ef97890bb57fad859592d22e5d19071542f492391e9bf79646567a4cf"
     },
     {
-      "path": "previews/rear.png",
-      "bytes": 1219329,
-      "sha256": "0b479f88491061b5228b1f2f96ff2205df1f95dd3c6fff5ea9bfd4c6fd752d8e"
+      "path": "previews/rear.webp",
+      "bytes": 289246,
+      "sha256": "e45603558e85514dfd2efd3eddbebfbb3571cd81f427da570643e47a45e11242"
     },
     {
-      "path": "previews/right.png",
-      "bytes": 1188003,
-      "sha256": "2f74b8ae537b8c19cff717d570b22f8590c908b6bc2088ae506e4092e0205900"
+      "path": "previews/right.webp",
+      "bytes": 195660,
+      "sha256": "330fcfe9d2c53f68f13bb768f70c2acb833630f4608400387ee9318e7c798d39"
     },
     {
-      "path": "previews/top.png",
-      "bytes": 1184313,
-      "sha256": "c2f425bf8d3bd0f47534e7bd36aaae86d4be8f4afbfc696ff3911cf6a294057e"
+      "path": "previews/top.webp",
+      "bytes": 266602,
+      "sha256": "c0eb8d1b35ccd27a78e622b622a832038adab68c4a811a0d34bed2aa71d64a34"
     },
     {
-      "path": "previews/underside.png",
-      "bytes": 1234977,
-      "sha256": "26af43f53fbd0121900ee452340400bc30d36e5151b0b04016983513c977c90b"
+      "path": "previews/underside.webp",
+      "bytes": 265026,
+      "sha256": "80776219f09c34a5961689aeb44a0f6d180a034dfcc80e900b9b7d908fb44a8a"
     },
     {
       "path": "qa/3mf-validation.json",
@@ -121,8 +121,8 @@
     },
     {
       "path": "qa/package-verification.json",
-      "bytes": 3233,
-      "sha256": "b37ba8b0ff4c8b52aad2c0a876ee18dcd440ee66b0852bd0ac6b1f296ce9de8f"
+      "bytes": 3525,
+      "sha256": "075ba2cf4d12879554779f24aa8f6866277fd7978d1ea4ad55f5d829c38d4cf0"
     },
     {
       "path": "qa/path-buffer-audit.json",
@@ -150,14 +150,24 @@
       "sha256": "50cf55323d1a1b3baf38170377621c2b6bd22a80a1e141e56bdb1a9fc1e6c1ac"
     },
     {
+      "path": "qa/webp-migration.json",
+      "bytes": 9730,
+      "sha256": "7e13e4070b220586efbcacf257218cb64a9ba6ad3f65b1fb281189afe53a4eaa"
+    },
+    {
+      "path": "qa/webp-rebuild-validation.json",
+      "bytes": 3533,
+      "sha256": "af540e59fa0c21b7448e2e20d43f373784476564556e82a236218be7a2385176"
+    },
+    {
       "path": "source/build_geometry.py",
       "bytes": 11267,
       "sha256": "cb8c26abc0ec007501e5819d8e80c384ddb23e84536e2e64f328d463c30d04fe"
     },
     {
       "path": "source/compare_rebuild.py",
-      "bytes": 1924,
-      "sha256": "e1582f87463fdc3bb547439f510b69787aa0a95761ef455bd0235dc6051c9aa3"
+      "bytes": 1715,
+      "sha256": "1d3519168210d526e07637d1613007deb08aba195f8bab47f9aa09ccafd0b279"
     },
     {
       "path": "source/export_3mf.py",
@@ -190,9 +200,14 @@
       "sha256": "196ae3cf1a31f9ce8c0f83f554c7bc047682fe9256663dfbbf7a3b72d89b8b04"
     },
     {
+      "path": "source/verify_current_previews.py",
+      "bytes": 1591,
+      "sha256": "e801290c6b981be04442a3d22a0930215fccd4f314cf7faf14f497bc9f7ec5bc"
+    },
+    {
       "path": "source/verify_package.py",
-      "bytes": 3230,
-      "sha256": "f31c6883dac636b30bf9363f3e68c60cd2c1510bc2b8bd76253a66c58ca5521a"
+      "bytes": 3285,
+      "sha256": "7399d66b7aa861a800fb43788c56f6e5cd9a28a61acec0d84af226ed38cdd7aa"
     },
     {
       "path": "source/verify_path_buffers.py",
