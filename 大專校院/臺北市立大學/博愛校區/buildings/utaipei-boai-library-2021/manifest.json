@@ -22,7 +22,8 @@
     "parameters": "parameters.json",
     "rebuild_command": "reproduce.py",
     "sources": "sources.json",
-    "evidence_map": "evidence-map.json"
+    "evidence_map": "evidence-map.json",
+    "verify_previews": "verify_previews.py"
   },
   "geometry": {
     "vertices": 11596,
@@ -32,15 +33,15 @@
     "editable_construction_parts": 470
   },
   "previews": [
-    "previews/front-detail.png",
-    "previews/front.png",
-    "previews/north.png",
-    "previews/northeast.png",
-    "previews/oblique.png",
-    "previews/roof-oblique.png",
-    "previews/south.png",
-    "previews/top.png",
-    "previews/west.png"
+    "previews/front-detail.webp",
+    "previews/front.webp",
+    "previews/north.webp",
+    "previews/northeast.webp",
+    "previews/oblique.webp",
+    "previews/roof-oblique.webp",
+    "previews/south.webp",
+    "previews/top.webp",
+    "previews/west.webp"
   ],
   "rights": "Original geometry, procedural colors and own model renders only. No third-party source pixels or endorsement. See README and sources.json.",
   "limitations": [
@@ -59,11 +60,14 @@
     "3mf": "qa/3mf-validation.json",
     "native_edit": "qa/native-edit-validation.json",
     "clean_rebuild": "qa/clean-reproduction.json",
-    "visual_comparison": "qa/visual-source-match.md"
+    "visual_comparison": "qa/visual-source-match.md",
+    "current_webp": "qa/current-webp.json"
   },
   "documentation_revision": {
-    "revision": 2,
-    "change": "Usage-comment example now names utaipei-boai-library-2021.blend; no executable logic changed.",
-    "rebuild_evidence_note": "Recorded input-file hashes refer to the preceding comment text. Executable code, all numerical inputs and all generated artifacts are byte-identical; the documentation-only change does not alter those reproduction results."
+    "revision": 3,
+    "change": "Nine published current preview PNGs have been replaced by original-size lossless WebP plus 640px WebP thumbnails; geometry, native scene and original renderer unchanged.",
+    "original_evidence_commit": "0134f5d2ab0a4ca6f344af364b50823ddac70a92",
+    "previous_description": "https://github.com/hplin50643/taiwan-buildings-3d/blob/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E5%B8%82%E7%AB%8B%E5%A4%A7%E5%AD%B8/%E5%8D%9A%E6%84%9B%E6%A0%A1%E5%8D%80/buildings/utaipei-boai-library-2021/README.md",
+    "rebuild_evidence_note": "Historical QA reports retain their original PNG hashes and scope. Current decoded RGBA verification is qa/current-webp.json and verify_previews.py."
   }
 }

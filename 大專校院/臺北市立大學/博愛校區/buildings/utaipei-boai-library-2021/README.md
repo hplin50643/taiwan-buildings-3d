@@ -2,21 +2,18 @@
 
 ## 模型預覽
 
-| 東入口正面 | 東南斜視 | 北面 |
-|---|---|---|
-| ![東入口正面](previews/front.png) | ![東南斜視](previews/oblique.png) | ![北面](previews/north.png) |
-| 西面：未知細節中性化 | 南面 | 俯視 |
-| ![西面](previews/west.png) | ![南面](previews/south.png) | ![俯視](previews/top.png) |
-| 東入口細節 | 東北斜視 | 西南屋頂斜視 |
-| ![東入口細節](previews/front-detail.png) | ![東北斜視](previews/northeast.png) | ![屋頂斜視](previews/roof-oblique.png) |
-
 **2020 竣工／2021 啟用的新館：整棟地上外觀、有限細節與比例精度的彩色近似模型。**
 混合參考官方樓層導覽、實景與屋頂正射；不是精確 2021 年復原、已核實的 2026 年現況、測繪成果或全校模型。
 
-## 模型預覽
+以下九張都是此模型的實際渲染，不是來源照片或示意佔位圖。點圖可下載相同角度的原尺寸無失真 WebP。
 
-以下九張全部為本模型的實際渲染，不是來源照片或示意佔位圖。
+| 視角 | 視角 | 視角 |
+|---|---|---|
+| [![東入口正面](previews/front-640.webp)](previews/front.webp)<br>東入口正面 | [![東南斜視](previews/oblique-640.webp)](previews/oblique.webp)<br>東南斜視 | [![北面](previews/north-640.webp)](previews/north.webp)<br>北面 |
+| [![西面](previews/west-640.webp)](previews/west.webp)<br>西面：未知細節中性化 | [![南面](previews/south-640.webp)](previews/south.webp)<br>南面 | [![俯視](previews/top-640.webp)](previews/top.webp)<br>俯視 |
+| [![東入口細節](previews/front-detail-640.webp)](previews/front-detail.webp)<br>東入口細節 | [![東北斜視](previews/northeast-640.webp)](previews/northeast.webp)<br>東北斜視 | [![屋頂斜視](previews/roof-oblique-640.webp)](previews/roof-oblique.webp)<br>西南屋頂斜視 |
 
+[現行 WebP 像素校驗](qa/current-webp.json) · [原始 PNG 與原發布校驗封存](https://github.com/hplin50643/taiwan-buildings-3d/tree/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E5%B8%82%E7%AB%8B%E5%A4%A7%E5%AD%B8/%E5%8D%9A%E6%84%9B%E6%A0%A1%E5%8D%80/buildings/utaipei-boai-library-2021)
 
 ## 檔案與可編輯性
 
@@ -44,13 +41,14 @@
 ```bash
 python -m pip install -r requirements-model.txt
 python reproduce.py --out ./rebuilt --blender blender
+python verify_previews.py --rebuilt ./rebuilt
 ```
 
 若 3MF 套件放在不同 Python 環境，可加 `--export-python /path/to/python`。重建只需要公開的 Python、JSON 數值和依賴，不需要照片、網路、外部貼圖或 Blender 附加元件。`parameters.json` 的外緣、核心頂高與柵數可調；`levels`、`mullion_width`、`south_pergola_top` 同時記錄對照數值，對應細節座標仍在 `build_model.py` 明訂，調高度時需同步修改，並非全連動 BIM。任何尺寸／根數修改後都必須重新檢查厚度、支撐及渲染。
 
 ## 幾何與列印限制
 
-成品為單一封閉聯集。已檢查 STL 邊／頂點流形性、退化與重複三角形、繞序、正體積、0.2 mm 水平切片、指定開放間隙射線，以及含正反例的三角形自交檢測。3MF 經嚴格讀回及色彩驗證；Blend 已實際更改頂點與材質、儲存並重新開啟測試副本。乾淨輸入重建另核對陣列、STL 與九張 PNG。
+成品為單一封閉聯集。已檢查 STL 邊／頂點流形性、退化與重複三角形、繞序、正體積、0.2 mm 水平切片、指定開放間隙射線，以及含正反例的三角形自交檢測。3MF 經嚴格讀回及色彩驗證；Blend 已實際更改頂點與材質、儲存並重新開啟測試副本。本次無失真遷移重新從公開來源重建，陣列、STL 和九張暫存 PNG 位元組一致；3MF 內容除三個重新產生的 UUID 外一致。PNG 僅是重建時的中間輸出；上方原尺寸 WebP 以解碼 RGBA 像素及 SHA-256 校驗。原有幾何與列印證據未變；舊 PNG 編碼檢查見[原發布封存](https://github.com/hplin50643/taiwan-buildings-3d/blob/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E5%B8%82%E7%AB%8B%E5%A4%A7%E5%AD%B8/%E5%8D%9A%E6%84%9B%E6%A0%A1%E5%8D%80/buildings/utaipei-boai-library-2021/README.md)。
 
 **這些不是免支撐或實體列印成功保證。** 東簷、東北懸挑、南格柵及北突出部需要支撐／橋接評估。獨立棕柵寬約 0.85 mm，格柵梁寬 1.2 mm，附著式窗框浮雕寬約 0.65 mm；薄材質皮層與主體相交，不是獨立薄牆。底板接近 220 mm 平台尺寸，請保留邊距，勿未檢查就縮小。幾何體積不是實際耗材量；尚未實體試印。
 

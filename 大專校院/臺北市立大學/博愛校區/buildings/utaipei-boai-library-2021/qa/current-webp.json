@@ -1,0 +1,188 @@
+{
+  "schema": "utaipei-boai-library-current-lossless-previews-v1",
+  "basis_commit": "0134f5d2ab0a4ca6f344af364b50823ddac70a92",
+  "archived_original_gallery": "https://github.com/hplin50643/taiwan-buildings-3d/tree/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E5%B8%82%E7%AB%8B%E5%A4%A7%E5%AD%B8/%E5%8D%9A%E6%84%9B%E6%A0%A1%E5%8D%80/buildings/utaipei-boai-library-2021/previews",
+  "original_renderer": "Blender 4.3.2 Cycles; unchanged public render_model.py",
+  "checks": {
+    "original_renderer_same_mesh": {
+      "png_bytes_identical_views": 9
+    },
+    "independent_clean_source_rebuild": {
+      "png_bytes_identical_views": 9,
+      "geometry_and_color_artifacts": "STL and mesh arrays exact bytes; 3MF package contents exact apart from three regenerated UUID attributes"
+    }
+  },
+  "previews": [
+    {
+      "name": "front-detail",
+      "archived_png": "front-detail.png",
+      "webp": "front-detail.webp",
+      "thumbnail": "front-detail-640.webp",
+      "width": 1100,
+      "height": 1000,
+      "png_bytes": 1812757,
+      "png_sha256": "db7f17bd30ffc60b960415b63a9ece8d8782a600b6edd8cde6bf058b2dc52135",
+      "webp_bytes": 1060910,
+      "webp_sha256": "da7857a7a4717ce06d9b0f4aa81e0250410387c31d531a0776e6a414e70c0c07",
+      "decoded_rgba_sha256": "31d634f4e75299a66aad9e07698b9fa8ef4c46fa61d6541ccead30a889d153a7",
+      "thumbnail_bytes": 41262,
+      "thumbnail_sha256": "60fc8138d3c4e975e7da7cb6a67dcb3652055d361a7fa05481f7ce0513bf8eb6",
+      "thumbnail_size": [
+        640,
+        582
+      ]
+    },
+    {
+      "name": "front",
+      "archived_png": "front.png",
+      "webp": "front.webp",
+      "thumbnail": "front-640.webp",
+      "width": 1100,
+      "height": 1000,
+      "png_bytes": 1511977,
+      "png_sha256": "e3a4ad63ba8b8bc080db601be3b52c55af6649677e0c7cbb0898345af439b7a0",
+      "webp_bytes": 605462,
+      "webp_sha256": "3d19d56fc254e3491770eee481298c9da31b87de67fde85cf8ffd4bbdbb8eb65",
+      "decoded_rgba_sha256": "d2ac2e3f817577ce1434aac229711c28fae27bb8fa625853944a2c4e1e1c463f",
+      "thumbnail_bytes": 25628,
+      "thumbnail_sha256": "201fd686ab8c6a85b205f60489efb9017770ca8d161a6800289f4f7f553020aa",
+      "thumbnail_size": [
+        640,
+        582
+      ]
+    },
+    {
+      "name": "north",
+      "archived_png": "north.png",
+      "webp": "north.webp",
+      "thumbnail": "north-640.webp",
+      "width": 1100,
+      "height": 1000,
+      "png_bytes": 1422435,
+      "png_sha256": "2d76a0364cbfdd86b735ead13f2971c9e35ce97100fcf4aa76a407b1ed49f8c3",
+      "webp_bytes": 489252,
+      "webp_sha256": "12a44cf02e37fbc8a532762a52ece19508e280e6bd28cb8af1038db84e76c5a2",
+      "decoded_rgba_sha256": "791c5f0a170cb8f478b518ec79ba4ab9ac665644382047f1ad43048e128c1d58",
+      "thumbnail_bytes": 14638,
+      "thumbnail_sha256": "3af162696a5f1fb30a9d6948a61a7cdb312e22d3078fb9c0398d50a92502b96d",
+      "thumbnail_size": [
+        640,
+        582
+      ]
+    },
+    {
+      "name": "northeast",
+      "archived_png": "northeast.png",
+      "webp": "northeast.webp",
+      "thumbnail": "northeast-640.webp",
+      "width": 1100,
+      "height": 1000,
+      "png_bytes": 1554177,
+      "png_sha256": "e9f73ea91224a5987f1031cce0e8bf25ad1b3113448a8e9fa4ea15548af5a2a8",
+      "webp_bytes": 652376,
+      "webp_sha256": "c155e785d036d7669f13fd697c2e476573296b93e8fefaac31dc029dcc67a15f",
+      "decoded_rgba_sha256": "ddef786ae0d8ca75bb0c4799d885451a37b99376160f34c60724cbd586a7daa2",
+      "thumbnail_bytes": 27714,
+      "thumbnail_sha256": "cb904228635903fa4155185d00a343ddcace2c8ead97ef2554a2ac75740f125f",
+      "thumbnail_size": [
+        640,
+        582
+      ]
+    },
+    {
+      "name": "oblique",
+      "archived_png": "oblique.png",
+      "webp": "oblique.webp",
+      "thumbnail": "oblique-640.webp",
+      "width": 1100,
+      "height": 1000,
+      "png_bytes": 1582021,
+      "png_sha256": "4bdb309f838639e34b18dff71d60124bdcc8f2592696c781e5b235bacb022823",
+      "webp_bytes": 669220,
+      "webp_sha256": "fee8f2ec5dac21f68ec87b328f5565ee051c8447ef58539db25ba03a0a9e6080",
+      "decoded_rgba_sha256": "1b7d96058c2b52155a6cb301470afcacae0e04a0ba21acd1825d41b809a9fda5",
+      "thumbnail_bytes": 31228,
+      "thumbnail_sha256": "3810cdec4a9f9dd0b4d9022122644bff659cb07bfa604250c6587baa6b55e2cd",
+      "thumbnail_size": [
+        640,
+        582
+      ]
+    },
+    {
+      "name": "roof-oblique",
+      "archived_png": "roof-oblique.png",
+      "webp": "roof-oblique.webp",
+      "thumbnail": "roof-oblique-640.webp",
+      "width": 1100,
+      "height": 1000,
+      "png_bytes": 1548099,
+      "png_sha256": "02766434d9345bdfa52f846a615f92c976ec059c6e09c4091c16c4ad7940c09c",
+      "webp_bytes": 665804,
+      "webp_sha256": "71732d2ce7c38606f16ecc346fe425fc1247ea80f5ced4fc0aa3b77eb804f8f0",
+      "decoded_rgba_sha256": "2d9dd5285b10e47cd350494cb5ea28c5cf9b456de69494de87b1b6815255c31f",
+      "thumbnail_bytes": 27006,
+      "thumbnail_sha256": "3d9eb5be5099c7f16e084d24d901eeec2209cde0c84a2dd59e6c8c2259d52281",
+      "thumbnail_size": [
+        640,
+        582
+      ]
+    },
+    {
+      "name": "south",
+      "archived_png": "south.png",
+      "webp": "south.webp",
+      "thumbnail": "south-640.webp",
+      "width": 1100,
+      "height": 1000,
+      "png_bytes": 1462413,
+      "png_sha256": "2d73e46d4671f2df7002f318c90320d61c28cfb423de6a273cc0bfbad11507b4",
+      "webp_bytes": 525988,
+      "webp_sha256": "71998c1084dbfee909f30c0ffcc858ea7259a5fe7a0a970857a80bf0d994dcc7",
+      "decoded_rgba_sha256": "94ac598e90b8c4dc701166f6e7d8d74d669db8319807841bb0d55e84e0560105",
+      "thumbnail_bytes": 23014,
+      "thumbnail_sha256": "47128b1e2553a19da70d3ed4181aaaa23d20332fc36df28886b9b27481643619",
+      "thumbnail_size": [
+        640,
+        582
+      ]
+    },
+    {
+      "name": "top",
+      "archived_png": "top.png",
+      "webp": "top.webp",
+      "thumbnail": "top-640.webp",
+      "width": 1100,
+      "height": 1000,
+      "png_bytes": 1465156,
+      "png_sha256": "fec26b107bbc7c0455cdbd85c75c3b20e62034abcb6e6a6e12d262a389e3f81b",
+      "webp_bytes": 647290,
+      "webp_sha256": "7e7064361b66926c8a18736d341b5f0cacddcc1c1a52e87003929bf51a5e4e16",
+      "decoded_rgba_sha256": "5a28e70e565c9ba7ff0b2ae4f35315225323ee69e5169cb70bd89f5f1ac232e8",
+      "thumbnail_bytes": 9236,
+      "thumbnail_sha256": "1ee132a314c5507974361221ac6e6d26a716fecf93d7a9dd6040077b013b91d7",
+      "thumbnail_size": [
+        640,
+        582
+      ]
+    },
+    {
+      "name": "west",
+      "archived_png": "west.png",
+      "webp": "west.webp",
+      "thumbnail": "west-640.webp",
+      "width": 1100,
+      "height": 1000,
+      "png_bytes": 1332959,
+      "png_sha256": "09faec23e95689ef78b1747714a8c617fb33719f8c62ff943664ade21d678dda",
+      "webp_bytes": 430160,
+      "webp_sha256": "75537550d02ca29fa483ef218f75d9235fbdc62916c4fe068b88f1241741d63c",
+      "decoded_rgba_sha256": "bb8c0b205638bf6d034d858b101e012ec210b90c8460739ea23e44f176691fec",
+      "thumbnail_bytes": 6918,
+      "thumbnail_sha256": "730c3ea0efe1290a5e55d9635b6d17a7935b16a9f5bbb497edd590599a04283b",
+      "thumbnail_size": [
+        640,
+        582
+      ]
+    }
+  ]
+}
