@@ -2,21 +2,19 @@
 
 ## 模型預覽
 
-| D／E 花園側 | 全組斜視 | 圖面右側 |
+| 模型預覽 | 模型預覽 | 模型預覽 |
 |---|---|---|
-| ![D/E front](previews/front.png) | ![Whole complex oblique](previews/oblique.png) | ![Plan right](previews/right.png) |
-| 圖面左側 | 後側 | 正投影頂視 |
-| ![Plan left](previews/left.png) | ![Rear](previews/rear.png) | ![Top](previews/top.png) |
-| 路側連廊／外梯 | G 翼回轉側 | 空拍對照視角 |
-| ![Road side](previews/road-side.png) | ![G return](previews/rear-g.png) | ![Aerial](previews/aerial.png) |
+| [![D/E front](../../../../../docs/display/catalog/4ca3baf2388b6f50480b9273-640.webp)](previews/front.webp)<br>D／E 花園側 | [![Whole complex oblique](../../display/mmu-teaching-phase2/oblique-640.webp)](previews/oblique.webp)<br>全組斜視 | [![Plan right](../../display/mmu-teaching-phase2/right-640.webp)](previews/right.webp)<br>圖面右側 |
+| [![Plan left](../../display/mmu-teaching-phase2/left-640.webp)](previews/left.webp)<br>圖面左側 | [![Rear](../../display/mmu-teaching-phase2/rear-640.webp)](previews/rear.webp)<br>後側 | [![Top](../../display/mmu-teaching-phase2/top-640.webp)](previews/top.webp)<br>正投影頂視 |
+| [![Road side](../../display/mmu-teaching-phase2/road-side-640.webp)](previews/road-side.webp)<br>路側連廊／外梯 | [![G return](../../display/mmu-teaching-phase2/rear-g-640.webp)](previews/rear-g.webp)<br>G 翼回轉側 | [![Aerial](../../display/mmu-teaching-phase2/aerial-640.webp)](previews/aerial.webp)<br>空拍對照視角 |
 
 **一件相連的完整 D–E–F–G 教研組，彩色、有限細節外觀近似。** 保留偏轉 D、長 E/G 翼、內縮 F、連廊、主要中庭與小光井；不包含一期 A–C、藍色多角玻璃塔、宿舍或 K 活動中心。
 
 年代標示為 **2014／2016 早期作品出版所示外觀，並以較晚校方導覽圖交叉核對拓樸**。這不是精確 2013 原貌、2026 現況、室內／結構 BIM，也沒有經測量建立建築公尺或比例尺。所有 mm 都是本件模型的製造尺寸。
 
-## 實際模型預覽
+上方九圖均由同一個交付網格及面材質實際渲染，沒有來源照片貼圖或 AI 示意圖。方向依官方平面圖的上／下／左／右，**不宣稱方位角**。點圖可下載相同視角的原尺寸無失真 WebP。
 
-以下九圖均由同一個交付網格及面材質實際渲染，沒有來源照片貼圖或 AI 示意圖。方向依官方平面圖的上／下／左／右，**不宣稱方位角**。
+[現行 WebP 校驗](qa/current-webp.json) · [原 PNG 與原發布紀錄](https://github.com/hplin50643/taiwan-buildings-3d/tree/69b57ffba00545fd64004ae2847844e90705323a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%A6%AC%E5%81%95%E9%86%AB%E5%AD%B8%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mmu-teaching-phase2)
 
 
 ## 檔案與編輯
@@ -64,8 +62,8 @@
 
 ```bash
 python -m pip install -r source/requirements-model.txt -r source/requirements-export.txt
-python source/rebuild.py --out rebuilt --blender blender
-python source/compare_rebuild.py . rebuilt --report rebuilt/qa/rebuild-comparison.json
+python source/rebuild.py --out ../mmu-rebuilt --blender blender
+python source/verify_current_webp.py --rebuilt ../mmu-rebuilt
 ```
 
-預設讀取本包 `parameters.json`。可用 `--parameters custom-parameters.json` 改變相對尺寸／高度，再檢視幾何、材料及列印限制。重建不讀取照片、不連網、不依賴未提供的檔案。固定版本及相同 CPU 渲染環境下，已逐一檢查頂點／面／材質陣列、STL bytes、九張 PNG bytes 與像素重現性；其他版本或硬體不保證相同的渲染位元組。
+預設讀取本包 `parameters.json`。可用 `--parameters custom-parameters.json` 改變相對尺寸／高度，再檢視幾何、材料及列印限制。重建不讀取照片、不連網、不依賴未提供的檔案。本次遷移重建後，STL 與網格陣列檔的位元組及九張暫存 PNG 與發布原圖一致；3MF 內容除重新產生的 UUID 外相同。現行校驗讀取原尺寸 WebP 的 SHA-256 和解碼像素。建模程式仍在重建輸出目錄暫存 PNG，不需要在現行套件內保留。舊版原始 PNG 的比較與發布驗證程式，可在[原發布封存](https://github.com/hplin50643/taiwan-buildings-3d/tree/69b57ffba00545fd64004ae2847844e90705323a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%A6%AC%E5%81%95%E9%86%AB%E5%AD%B8%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mmu-teaching-phase2)搭配當時原檔使用。其他版本或硬體不保證產生相同像素。
