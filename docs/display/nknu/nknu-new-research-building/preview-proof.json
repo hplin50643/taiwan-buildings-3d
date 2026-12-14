@@ -1,0 +1,205 @@
+{
+  "source_commit": "758ddc666caf3262123640b66faf23e552ecfb6e",
+  "model": "大專校院/國立高雄師範大學/和平校區/buildings/nknu-new-research-building",
+  "renderer": "Blender 4.3.2",
+  "published_material_counts": [
+    6,
+    8768,
+    22
+  ],
+  "lock_scope": "Existing closed current package hash and frozen original PNGs are maintained; sidecar owns only derived display bytes. All source PNGs are from original approved 2026-11-18 outer-pier version, not baselines.",
+  "published_model_hashes": {
+    "MANIFEST.json": "490b940b04cbef13d4d4154f03cb536daa42eee5c656ae0355cee1fdbc085f2a",
+    "README.md": "9354754f492e5432060a53b220fe1c7515a2e0ab964f5e8a96a4c8edf5b35250",
+    "scene.blend": "000466f84694426bb4e9ce269b13715c309cee7bde142a0fae0d1021ddf201cd",
+    "color-mesh.npz": "2458c4e5a150bb91d6960d42d13f7a98fba8fd60c643ea56099e95fd177c66cc",
+    "appearance.3mf": "f4d3cc0b3460ca1182553cbba0f0db564f444c9e09c257e5cd71df6376a31cb5",
+    "model.stl": "6eec5d4549ee730f13ae66273ea4cbb4ee4d11a942d8dc7686fb931fe534a373",
+    "QA-SUMMARY.json": "6667bb29e08398767c09950454577ad340126201e8825a05365a1369131d8eb0"
+  },
+  "encoder": {
+    "Pillow": "13.0.0",
+    "WebP": "1.6.0",
+    "quality": 92,
+    "method": 6,
+    "dimensions": [
+      640,
+      480
+    ]
+  },
+  "views": {
+    "preview.png": {
+      "png_sha256": "c70cc44063363a8bc894d31ffac6d3e88c833e75d95b76942d9eefcd85494647",
+      "original_size_px": [
+        1200,
+        900
+      ],
+      "pixels_rgba_sha256": "71f72f99fcaea1aedcbd271cd291d79cfe7e9422eee93b0ab622bc2502e126bf",
+      "png_bytes": 858409,
+      "pinned_full_image": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/758ddc666caf3262123640b66faf23e552ecfb6e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E5%92%8C%E5%B9%B3%E6%A0%A1%E5%8D%80/buildings/nknu-new-research-building/preview.png",
+      "webp_relative": "../../catalog/b7b70ca506a8d752bccab062-640.webp",
+      "webp_sha256": "21213bcb9e34d13768211e40618ff891d00cd25b945fa8fc02da04f0e5da9e68",
+      "webp_bytes": 14260,
+      "webp_mean_rgb_error": 0.49839301,
+      "alpha_exact": true
+    },
+    "rear.png": {
+      "png_sha256": "12de46226000bd6766eff8e861a99b17fe8be40e67a8039ac80da1a8638bd073",
+      "original_size_px": [
+        1200,
+        900
+      ],
+      "pixels_rgba_sha256": "e682d86952280427c8f453b858ad40c221dad91b6086bf348981292b524be50b",
+      "png_bytes": 845892,
+      "pinned_full_image": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/758ddc666caf3262123640b66faf23e552ecfb6e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E5%92%8C%E5%B9%B3%E6%A0%A1%E5%8D%80/buildings/nknu-new-research-building/rear.png",
+      "webp_relative": "rear-640.webp",
+      "webp_sha256": "b4b2ed3e03d4a6a21bc21c5978f3408080f2296a6ba26794c8281b7a4febfa8e",
+      "webp_bytes": 10170,
+      "webp_mean_rgb_error": 0.43517687,
+      "alpha_exact": true
+    },
+    "front.png": {
+      "png_sha256": "5c9ce2e72beae998e48680c197ea6aef9a4f62e06f41a62b40a88076852e951c",
+      "original_size_px": [
+        1200,
+        900
+      ],
+      "pixels_rgba_sha256": "e922091c93ab5b07bc7717b4901e7dedc307f312ff9db6a5fb17f1e42c1f6c72",
+      "png_bytes": 996341,
+      "pinned_full_image": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/758ddc666caf3262123640b66faf23e552ecfb6e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E5%92%8C%E5%B9%B3%E6%A0%A1%E5%8D%80/buildings/nknu-new-research-building/front.png",
+      "webp_relative": "front-640.webp",
+      "webp_sha256": "4ee9dd540a04f0aee72d107fb03a010f130b29eee109d41339e8377858c6c1f0",
+      "webp_bytes": 11986,
+      "webp_mean_rgb_error": 0.63001628,
+      "alpha_exact": true
+    },
+    "back.png": {
+      "png_sha256": "a64a18c766453a5354da54416e825e84fcea8c1e600badc29038498f534d78b4",
+      "original_size_px": [
+        1200,
+        900
+      ],
+      "pixels_rgba_sha256": "d7e02b6a3b8e66d3081a2c6277ed5f1faf8b64a624a7b9e9bec3867256793b45",
+      "png_bytes": 959154,
+      "pinned_full_image": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/758ddc666caf3262123640b66faf23e552ecfb6e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E5%92%8C%E5%B9%B3%E6%A0%A1%E5%8D%80/buildings/nknu-new-research-building/back.png",
+      "webp_relative": "back-640.webp",
+      "webp_sha256": "40f01412ac5751fc0a17b0c2238638b2b5ec691222114b9cb8ed3ff4fbe23975",
+      "webp_bytes": 6046,
+      "webp_mean_rgb_error": 0.49704102,
+      "alpha_exact": true
+    },
+    "west.png": {
+      "png_sha256": "3d10849dfa795808752ae91a8d7981afffd6526a79c7fa57ae824c2446e9cff1",
+      "original_size_px": [
+        1200,
+        900
+      ],
+      "pixels_rgba_sha256": "f47dc04177cc9dbb384de310152fff06190e0da362bf1fd98c93f6b652261a00",
+      "png_bytes": 964555,
+      "pinned_full_image": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/758ddc666caf3262123640b66faf23e552ecfb6e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E5%92%8C%E5%B9%B3%E6%A0%A1%E5%8D%80/buildings/nknu-new-research-building/west.png",
+      "webp_relative": "west-640.webp",
+      "webp_sha256": "eefe2b94534cc9d78cce25ee57d2fc667d3d3b5ce6f801f91c5c0a33aff8bddf",
+      "webp_bytes": 7918,
+      "webp_mean_rgb_error": 0.54140734,
+      "alpha_exact": true
+    },
+    "east.png": {
+      "png_sha256": "edb03a10f8f74d18c9bb5cf4c3d18cbffcbd95cc41d80ccadc041f4108210b03",
+      "original_size_px": [
+        1200,
+        900
+      ],
+      "pixels_rgba_sha256": "d6ee8c11b94e6e5775ef3dc8ca23e33838dc7d74b476b723bca553364397f5c1",
+      "png_bytes": 973278,
+      "pinned_full_image": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/758ddc666caf3262123640b66faf23e552ecfb6e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E5%92%8C%E5%B9%B3%E6%A0%A1%E5%8D%80/buildings/nknu-new-research-building/east.png",
+      "webp_relative": "east-640.webp",
+      "webp_sha256": "cbbc3d3b6170b7fd778adb7e55a8a0cf6ee8ddd2b51c13e2910a1a6e08acb5fb",
+      "webp_bytes": 9406,
+      "webp_mean_rgb_error": 0.58096354,
+      "alpha_exact": true
+    },
+    "top.png": {
+      "png_sha256": "67a5ffd6083a5df9091752cb26dd231c107e636e91811fc680961366beffa282",
+      "original_size_px": [
+        1200,
+        900
+      ],
+      "pixels_rgba_sha256": "52434837872289ae05562a35207fbe090553b4030090cd8bcde7c000a5fb8b6a",
+      "png_bytes": 1016206,
+      "pinned_full_image": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/758ddc666caf3262123640b66faf23e552ecfb6e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E5%92%8C%E5%B9%B3%E6%A0%A1%E5%8D%80/buildings/nknu-new-research-building/top.png",
+      "webp_relative": "top-640.webp",
+      "webp_sha256": "f97618bd85c2ffd85c1b46f7ec78ca9fe141243221566d32140756bda93358dc",
+      "webp_bytes": 7462,
+      "webp_mean_rgb_error": 0.5601671,
+      "alpha_exact": true
+    },
+    "entry-detail.png": {
+      "png_sha256": "64b39618414c269771fceb50ccd8f78d3036d94f0b042900c159a551b939a226",
+      "original_size_px": [
+        1200,
+        900
+      ],
+      "pixels_rgba_sha256": "1b0b1300630840dbb8effdd429695ffa834c815a3aa9d50add111487fda96a88",
+      "png_bytes": 1511504,
+      "pinned_full_image": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/758ddc666caf3262123640b66faf23e552ecfb6e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E5%92%8C%E5%B9%B3%E6%A0%A1%E5%8D%80/buildings/nknu-new-research-building/entry-detail.png",
+      "webp_relative": "entry-detail-640.webp",
+      "webp_sha256": "53d5985eb8457289726fc708fdc670bd953f2cac4e1e20defded4e6bfc72a348",
+      "webp_bytes": 28752,
+      "webp_mean_rgb_error": 1.18479709,
+      "alpha_exact": true
+    },
+    "facade-detail.png": {
+      "png_sha256": "f697c96bd3dd4479469c9478707bbea75774f7fa3e15db29d1fb3d7e22ae2736",
+      "original_size_px": [
+        1200,
+        900
+      ],
+      "pixels_rgba_sha256": "c5fd837c320149dccbd537e5f31eac2ac64f4764fb22d06288dca31018b16981",
+      "png_bytes": 1636160,
+      "pinned_full_image": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/758ddc666caf3262123640b66faf23e552ecfb6e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E5%92%8C%E5%B9%B3%E6%A0%A1%E5%8D%80/buildings/nknu-new-research-building/facade-detail.png",
+      "webp_relative": "facade-detail-640.webp",
+      "webp_sha256": "0c0430848ca2f8e80c77913f52c39ae10833408d7ecf93be54d8682f3e69901c",
+      "webp_bytes": 35528,
+      "webp_mean_rgb_error": 1.32269857,
+      "alpha_exact": true
+    },
+    "roof-detail.png": {
+      "png_sha256": "b3e3ef1d04b79da7a8215c1fb236b65bf1acee873697203ceec5702bf9c41ed7",
+      "original_size_px": [
+        1200,
+        900
+      ],
+      "pixels_rgba_sha256": "a7bdc3b07e3aa599eca3159ef0c6750b17880b95144449e8eea1732fe13d09fc",
+      "png_bytes": 1276975,
+      "pinned_full_image": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/758ddc666caf3262123640b66faf23e552ecfb6e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E5%92%8C%E5%B9%B3%E6%A0%A1%E5%8D%80/buildings/nknu-new-research-building/roof-detail.png",
+      "webp_relative": "roof-detail-640.webp",
+      "webp_sha256": "5c2e36a47d6f03e957052958a7b74aa5bc5563e306be1af6345b1b87d0a029ec",
+      "webp_bytes": 22782,
+      "webp_mean_rgb_error": 0.93948351,
+      "alpha_exact": true
+    }
+  },
+  "reproduction": {
+    "all_approved_source_pngs": "All ten original current PNG files matched the signed public manifest and published source QA, without editing the signed source.",
+    "fresh_native_byte_exact_views": [
+      "back.png",
+      "east.png",
+      "entry-detail.png",
+      "front.png",
+      "preview.png",
+      "rear.png",
+      "top.png",
+      "west.png"
+    ],
+    "fresh_fixed_baseline_rebuild_byte_exact_views": [
+      "back.png",
+      "east.png",
+      "front.png",
+      "preview.png",
+      "rear.png",
+      "top.png",
+      "west.png"
+    ],
+    "clean_independent": "Fresh official fixed-baseline rebuild reproduced NPZ, 3MF, outer-pier-change JSON and retained STL bytes. Published and clean rebuilt scene agree on rendered geometry, assignment, palette, transforms, camera, lighting and shader semantics. Nonlisted fresh views were not yet verified when this optional gallery was frozen."
+  }
+}
