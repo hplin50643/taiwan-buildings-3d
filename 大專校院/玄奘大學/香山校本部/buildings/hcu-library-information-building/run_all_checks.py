@@ -2,7 +2,7 @@
 from pathlib import Path
 import subprocess,sys,json,hashlib
 R=Path(__file__).resolve().parent
-checks=[('check_raw_mesh.py','raw-mesh-check.json'),('check_thin_features.py','thin-feature-check.json'),('check_layer_components.py','layer-component-check.json'),('validate_model.py','validation.json'),('check_preview_rebuild.py','preview-rebuild-check.json'),('check_readme_views.py','readme-view-check.json'),('inspect-hcu-roots-verify.py','inspect-hcu-roots-summary.json')]
+checks=[('check_raw_mesh.py','raw-mesh-check.json'),('check_thin_features.py','thin-feature-check.json'),('check_layer_components.py','layer-component-check.json'),('validate_model.py','validation.json'),('check_preview_rebuild.py','full-size-rebuild-check.json'),('check_readme_views.py','readme-view-check.json'),('inspect-hcu-roots-verify.py','inspect-hcu-roots-summary.json')]
 rows=[]
 for script,report in checks:
  p=subprocess.run([sys.executable,str(R/script)],capture_output=True,text=True)

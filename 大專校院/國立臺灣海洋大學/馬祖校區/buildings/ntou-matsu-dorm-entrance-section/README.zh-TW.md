@@ -6,6 +6,19 @@
 
 來源原照私人不公開貼圖。兩材非已試印多材切片；SOURCE pending固定階段快照，終審另檔。下列原文為歷史4面版，數量由本段取代，其餘工程限制保持。
 
+## 現行模型預覽
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+|---|---|---|
+| [![前斜視](../../../../../docs/display/ntou/ntou-matsu-dorm-entrance-section/preview-640.webp)](preview.png?raw=true)<br>**前斜視** | [![後斜視](display/rear-640.webp)](rear.png?raw=true)<br>**後斜視** | [![正面](display/front-640.webp)](front.png?raw=true)<br>**正面** |
+| [![背面](display/back-640.webp)](back.png?raw=true)<br>**背面** | [![西側](display/west-640.webp)](west.png?raw=true)<br>**西側** | [![東側](display/east-640.webp)](east.png?raw=true)<br>**東側** |
+| [![頂視](display/top-640.webp)](top.png?raw=true)<br>**頂視** | [![兩簷全幅](display/entry-detail-640.webp)](entry-detail.png?raw=true)<br>**兩簷全幅** | [![左完整前緣](display/facade-detail-640.webp)](facade-detail.png?raw=true)<br>**左完整前緣** |
+| [![右完整前緣](display/roof-detail-640.webp)](roof-detail.png?raw=true)<br>**右完整前緣** | | |
+
+展示圖沿用同一版模型重繪的 WebP，點圖可開啟同視角全尺寸 PNG。模型、原圖與局部補色範圍不變。
+
+[現行檔案校驗](SHA256SUMS) · [展示來源原校驗](https://github.com/hplin50643/taiwan-buildings-3d/blob/d71dd71b155a10f657d0c411033b75b68826221b/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E7%A5%96%E6%A0%A1%E5%8D%80/buildings/ntou-matsu-dorm-entrance-section/display/render-proof.json)。如需核對更換展示圖前的文件，請使用[固定版本的原交付 SHA-256 清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/d71dd71b155a10f657d0c411033b75b68826221b/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E7%A5%96%E6%A0%A1%E5%8D%80/buildings/ntou-matsu-dorm-entrance-section/SHA256SUMS)。[原交付 89 項凍結清冊](https://github.com/hplin50643/taiwan-buildings-3d/blob/d71dd71b155a10f657d0c411033b75b68826221b/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E7%A5%96%E6%A0%A1%E5%8D%80/buildings/ntou-matsu-dorm-entrance-section/UPPER-FIN-FRONT-FREEZE-MANIFEST.json)與[代表圖原校驗](https://github.com/hplin50643/taiwan-buildings-3d/blob/d71dd71b155a10f657d0c411033b75b68826221b/docs/display/ntou/ntou-matsu-dorm-entrance-section/preview-proof.json)亦保留於固定版本。更早的四面版凍結紀錄與原限制維持歷史用途，不與現行 README 混用。
+
 ## 原版歷史說明
 
 # 海大馬祖學舍入口立面段｜兩最高簷前緣局部灰
@@ -13,13 +26,6 @@
 **局部補色未完成：僅兩最高簷完整前緣4原三角淺灰，其餘面尚未分色。** partial_color_incomplete=true、fully_colored_exterior=false。同項 ntou-matsu-dorm-entrance-section／count_delta=0，國立臺灣海洋大學馬祖校區。身份 NTOU Matsu Dorm Entrance Section partial color。
 
 **原24mm深是人工入口立面截段，平後面是截界，非全學舍/非真實後立面。** 原scene全2860面同一Warm stone展示材，確為單材；原預覽及scene別名照原字節保留，非因補色增加測繪精度。
-
-| 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![兩簷全幅](entry-detail.png) | ![左完整前緣](facade-detail.png) |
-| ![右完整前緣](roof-detail.png) | | |
 
 ## 完整原域
 

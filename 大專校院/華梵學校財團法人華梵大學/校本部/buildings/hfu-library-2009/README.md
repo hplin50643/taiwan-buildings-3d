@@ -2,12 +2,16 @@
 
 ## 模型預覽
 
-| 前斜視 | 後斜視 | 正面 |
+| 模型預覽 | 模型預覽 | 模型預覽 |
 |---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![兩長簷](entry-detail.png) | ![左簷端](facade-detail.png) |
-| ![右簷端](roof-detail.png) | | |
+| [![前斜視](../../../../../docs/display/catalog/c920cc169d23e4e76717c2ac-640.webp)](preview.png?raw=true)<br>**前斜視** | [![後斜視](display/rear-640.webp)](rear.png?raw=true)<br>**後斜視** | [![正面](display/front-640.webp)](front.png?raw=true)<br>**正面** |
+| [![背面](display/back-640.webp)](back.png?raw=true)<br>**背面** | [![西側](display/west-640.webp)](west.png?raw=true)<br>**西側** | [![東側](display/east-640.webp)](east.png?raw=true)<br>**東側** |
+| [![頂視](display/top-640.webp)](top.png?raw=true)<br>**頂視** | [![兩長簷](display/entry-detail-640.webp)](entry-detail.png?raw=true)<br>**兩長簷** | [![左簷端](display/facade-detail-640.webp)](facade-detail.png?raw=true)<br>**左簷端** |
+| [![右簷端](display/roof-detail-640.webp)](roof-detail.png?raw=true)<br>**右簷端** | | |
+
+展示圖沿用本版模型的同角度 WebP，點圖可開啟全尺寸 PNG。模型、原圖和局部補色限制不變。
+
+[展示圖來源與校驗](display/render-proof.json) · [現行檔案校驗](CONTINUOUS-FASCIA-SHA256SUMS)。如需核對更換展示圖前的文件，請使用[固定版本的校驗清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/d71dd71b155a10f657d0c411033b75b68826221b/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%8F%AF%E6%A2%B5%E5%AD%B8%E6%A0%A1%E8%B2%A1%E5%9C%98%E6%B3%95%E4%BA%BA%E8%8F%AF%E6%A2%B5%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hfu-library-2009/CONTINUOUS-FASCIA-SHA256SUMS)；[上一輪右返面交付的校驗範圍](https://github.com/hplin50643/taiwan-buildings-3d/blob/d71dd71b155a10f657d0c411033b75b68826221b/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%8F%AF%E6%A2%B5%E5%AD%B8%E6%A0%A1%E8%B2%A1%E5%9C%98%E6%B3%95%E4%BA%BA%E8%8F%AF%E6%A2%B5%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hfu-library-2009/CHECKSUM-SCOPE.md)與原歷史檔維持不變。
 
 ## 本次華梵圖資｜兩長簷左側薄簷端有限延灰
 

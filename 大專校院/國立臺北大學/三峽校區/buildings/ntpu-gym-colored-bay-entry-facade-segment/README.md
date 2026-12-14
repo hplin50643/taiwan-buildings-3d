@@ -7,7 +7,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![入口立面](previews/front.png) |  |  |
+| [![入口立面](display/front-current-640.webp)](display/front-current.webp?raw=true)<br>入口立面 | [![正立面](display/elevation-current-640.webp)](display/elevation-current.webp?raw=true)<br>正立面 | [![右斜視](display/right_oblique-current-640.webp)](display/right_oblique-current.webp?raw=true)<br>右斜視 |
+| [![俯視](display/top-current-640.webp)](display/top-current.webp?raw=true)<br>俯視 | [![任意展示背切面](display/rear-current-640.webp)](display/rear-current.webp?raw=true)<br>任意展示背切面 |  |
+
+點圖可開啟同角度全尺寸無失真 WebP；本頁展示不變更模型或材質。
 
 三峽校區的 **新建模立面薄切段**，不是完整體育館／四棟量體。依 2019 建築師作品攝影與校方低角度實景，保留藍色深凸窗、紅色低入口框、黃色窄凸窗、左三層凹陽台、右上穿空梁與底層凹入玻璃廊。
 
@@ -26,16 +29,11 @@
 ## 重建
 Python 3.12，見 `requirements.txt`；`python build_model.py`；`python qa_model.py --out .`；`python check_features.py`；`python verify_exchange.py`（需 lib3mf）；`blender -b -t 4 --python render_model.py`；`blender -b --python verify_scene.py`。
 
-五視圖： [正面斜視](previews/front.png) · [正立面](previews/elevation.png) · [右斜視](previews/right_oblique.png) · [俯視](previews/top.png) · [任意展示背切面](previews/rear.png)。
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 正立面<br>![正立面](previews/elevation.png) | 右斜視<br>![右斜視](previews/right_oblique.png) | 俯視<br>![俯視](previews/top.png) |
-| 任意展示背切面<br>![任意展示背切面](previews/rear.png) |  |  |
+[展示轉檔與來源核對](display/thumbnail-proof.json) · [展示檔 SHA-256](display/SHA256SUMS)。
 
 資料來源與限制見 [SOURCES.md](SOURCES.md)、[QA.md](QA.md)。參考照片不在套件內；此套件只授權自行產生的模型／程式，不授權原建築或第三方照片。
 
 
 ## 2026-11-18 藍框右側尾端有限補色
 
-本輪僅原3825/3827兩面0→1，補齊x79完整8面藍側框，其餘4758面與幾何不變。詳見 [BLUE-RETURN-CONTINUITY.md](BLUE-RETURN-CONTINUITY.md) 的來源、名義深度與歷史HOLD改判界線。新版可重建入口 `rebuild_blue_return.py` 及 `rebuild-baseline/`；原build_model.py保持歷史版，單獨重跑會回復本輪舊色。7材與原5張1200×1200構圖保持；新版雜湊見MANIFEST.json。
+本輪僅原3825/3827兩面0→1，補齊x79完整8面藍側框，其餘4758面與幾何不變。詳見 [BLUE-RETURN-CONTINUITY.md](BLUE-RETURN-CONTINUITY.md) 的來源、名義深度與歷史HOLD改判界線。新版可重建入口 `rebuild_blue_return.py` 及 `rebuild-baseline/`；原build_model.py保持歷史版，單獨重跑會回復本輪舊色。7材與原5張1200×1200構圖保持；模型發布當時的檔案雜湊見[原色版發布清冊](https://github.com/hplin50643/taiwan-buildings-3d/blob/d71dd71b155a10f657d0c411033b75b68826221b/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E5%A4%A7%E5%AD%B8/%E4%B8%89%E5%B3%BD%E6%A0%A1%E5%8D%80/buildings/ntpu-gym-colored-bay-entry-facade-segment/MANIFEST.json)及[發布時的色版校驗](https://github.com/hplin50643/taiwan-buildings-3d/blob/d71dd71b155a10f657d0c411033b75b68826221b/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E5%A4%A7%E5%AD%B8/%E4%B8%89%E5%B3%BD%E6%A0%A1%E5%8D%80/buildings/ntpu-gym-colored-bay-entry-facade-segment/PUBLIC-MODEL-SHA256SUMS)。更早的單色資料仍可於[固定歷史版本校驗](https://github.com/hplin50643/taiwan-buildings-3d/blob/48588274dfb149bab982be14d5cb4d0107ed86fe/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E5%A4%A7%E5%AD%B8/%E4%B8%89%E5%B3%BD%E6%A0%A1%E5%8D%80/buildings/ntpu-gym-colored-bay-entry-facade-segment/SHA256SUMS)追溯。

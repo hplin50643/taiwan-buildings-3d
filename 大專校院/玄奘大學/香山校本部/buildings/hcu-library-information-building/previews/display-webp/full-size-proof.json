@@ -1,0 +1,72 @@
+{
+  "archive_commit": "d71dd71b155a10f657d0c411033b75b68826221b",
+  "archive_directory": "https://github.com/hplin50643/taiwan-buildings-3d/tree/d71dd71b155a10f657d0c411033b75b68826221b/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%8E%84%E5%A5%98%E5%A4%A7%E5%AD%B8/%E9%A6%99%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hcu-library-information-building",
+  "stl_sha256": "8ae3f5c554f88fe7cdcf4cfe240e81ddc40b00daecdd2796d787434f0f81f966",
+  "renderer_sha256": "2d957797fe5776ca03bc02098aaa719a44237378e29f6c2719e99c163029ff8a",
+  "scene_sha256": "0a2ba39d024652a00815807bdbf65bbc5e4f2aa243037a43375469e1fa17e0a0",
+  "encoding": {
+    "pillow": "13.0.0",
+    "libwebp": "1.6.0",
+    "lossless": true,
+    "quality": 75,
+    "method": 4,
+    "exact": true
+  },
+  "dimensions": [
+    1200,
+    900
+  ],
+  "rgba_lock": "SHA-256 of row-major eight-bit RGBA bytes",
+  "views": {
+    "front": {
+      "archive_png": "previews/front.png",
+      "archive_png_sha256": "ae6eee57e724549defc4164fc435b9d4f31eed27e2c95bc21b31b1e4d8066637",
+      "archive_png_git_blob": "8b1aa28acee26ec5103069b443f5d9264c3e9fd1",
+      "archive_png_bytes": 1286746,
+      "rgba_sha256": "eea836a616f0ac9e5a555b5f075d632b2fa1550f8a35055e9f2b2ace07f66585",
+      "webp": "previews/front.webp",
+      "webp_sha256": "30a7a94635ff83d0151fc9f92f39186346bf8faf17341081ed51b0ea024d9a76",
+      "webp_bytes": 454586
+    },
+    "rear": {
+      "archive_png": "previews/rear.png",
+      "archive_png_sha256": "afc5ce51dbcf25485ec11b488c87f8f0edca5093f64a10393fcc6a993d451f83",
+      "archive_png_git_blob": "0ad54e86bd86892ccf93ffd91e9020da413ed7bd",
+      "archive_png_bytes": 1220061,
+      "rgba_sha256": "fad99027a2603f3a8c1cd13758558f7ab1acbb502aee7e64406792794501604f",
+      "webp": "previews/rear.webp",
+      "webp_sha256": "c47b51bfe9e8117b28e3ac1e3c6bc11dfac8a73585483b4ea5d0723d0f97dc8e",
+      "webp_bytes": 366232
+    },
+    "left": {
+      "archive_png": "previews/left.png",
+      "archive_png_sha256": "00fe47222df1be67e1b2952ba7f2b0dd004c3c8359ae22ad4bed0eaa82f80b80",
+      "archive_png_git_blob": "44b1b7c7cca3a152616aa7590e5c36048458e102",
+      "archive_png_bytes": 1260923,
+      "rgba_sha256": "a57f71b9607292b5792cda2566ba0391d5abddd9a8aaabaf77e1ee82cef7b41f",
+      "webp": "previews/left.webp",
+      "webp_sha256": "d8d300fab5b9a8cd9ac9e77c704b44d84aeae509ab66ef51f03f639a6f37b097",
+      "webp_bytes": 416242
+    },
+    "right": {
+      "archive_png": "previews/right.png",
+      "archive_png_sha256": "8c5099af42a266a7af74990314b2b59c0604c53ce1e55306d67c35bb00163b73",
+      "archive_png_git_blob": "48e99c814145f24fd5e4e0a430f97affac90cecc",
+      "archive_png_bytes": 1181367,
+      "rgba_sha256": "5e9aa69bddaf14ad307dae3f1a0e2c9ac9923a2f45448f9c775e343c42f7a9ca",
+      "webp": "previews/right.webp",
+      "webp_sha256": "ed9eca5e1870d39040535e8f40559d732d0a8eeab9689a82dfecc6e3d581baf4",
+      "webp_bytes": 303550
+    },
+    "top": {
+      "archive_png": "previews/top.png",
+      "archive_png_sha256": "18586c4e481f20912a2f1524a9e7f01642305e6f504fa2fc946bac5d78df3bc1",
+      "archive_png_git_blob": "17798b3635dfbcd86f18a507976cf757d5bac15e",
+      "archive_png_bytes": 1423753,
+      "rgba_sha256": "b81df31ea66ace38df81d99527478cce66cac958765a070e625633cefb1b8ceb",
+      "webp": "previews/top.webp",
+      "webp_sha256": "9e0bd04e05ad59a685ae0363692e4a543a14106d9bb9a7007cdbfa8fee7d9d63",
+      "webp_bytes": 621034
+    }
+  }
+}
