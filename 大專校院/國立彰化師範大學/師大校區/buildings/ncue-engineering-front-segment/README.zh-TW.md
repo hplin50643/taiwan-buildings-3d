@@ -2,11 +2,12 @@
 
 ## 模型預覽
 
-| 新彩色正斜視 | 新彩色來源角度 | 新彩色立面 |
+| 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![正斜視](appearance/front.png) | ![來源角度](appearance/source-angle.png) | ![立面](appearance/elevation.png) |
-| 新彩色背向 | 新彩色上視 | 彩色下載 |
-| ![背向](appearance/rear.png) | ![上視](appearance/top.png) | [彩色3MF](appearance.3mf) · [Blender](appearance.blend) |
+| [![正斜視](../../../../../docs/display/catalog/504a3d46368da7e030f357b2-640.webp)](appearance/front.png?raw=true)<br>正斜視 | [![來源角度](appearance/source-angle-640.webp)](appearance/source-angle.png?raw=true)<br>來源角度 | [![立面](appearance/elevation-640.webp)](appearance/elevation.png?raw=true)<br>立面 |
+| [![背向](appearance/rear-640.webp)](appearance/rear.png?raw=true)<br>背向 | [![上視](appearance/top-640.webp)](appearance/top.png?raw=true)<br>上視 |   |
+
+[彩色3MF](appearance.3mf) · [Blender](appearance.blend)
 
 
 國立彰化師範大學・師大校區。依公開實拍自建的局部外觀近似模型，非全館測繪；每館獨立比例，無法以本件直接推算現地尺寸。
@@ -21,9 +22,9 @@
 
 這是刻意截薄的主立面段，人工後封口不是實際背立面；它們、寬屋頂、未分區塔前灰米交界與其他未解面保持中性，共 1,649 面。原矩形真開槽保持通透。
 
-[左側](appearance/left.png) · [右側](appearance/right.png) · [本輪九圖審核](appearance-review-v2/color-continuity-review.json) · [材料來源與限制](APPEARANCE.md)
+[左側](appearance/left.png) · [右側](appearance/right.png) · [v2 九圖審核](appearance-review-v2/color-continuity-review.json) · [材料來源與限制](APPEARANCE.md)
 
-原四張 previews、STL、OBJ、scene 與歷史 QA 不改。兩個原數位 QA 腳本已獨立原樣重跑通過，495 個有效切片、約 0.1995% 最大 opening 損失；未做切片器工具路徑或實體試印。四張原公開實照本輪重新下載親看，日期未知，不將拼版下半另一棟的 2024 日期套用本棟。不含來源照片，不宣稱 2026 現況。本輪僅本機準備，尚未發布、未重查最新 HEAD。
+原四張 previews、STL、OBJ、scene 與歷史 QA 不改。兩個原數位 QA 腳本已獨立原樣重跑通過，495 個有效切片、約 0.1995% 最大 opening 損失；未做切片器工具路徑或實體試印。四張原公開實照本輪重新下載親看，日期未知，不將拼版下半另一棟的 2024 日期套用本棟。不含來源照片，不宣稱 2026 現況。v2 原始交付檔案與當時的 README 可查閱[固定版本校驗紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/1505b7c499b7af2df9eea86c556bfa2bb63cc610/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%BD%B0%E5%8C%96%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E5%B8%AB%E5%A4%A7%E6%A0%A1%E5%8D%80/buildings/ncue-engineering-front-segment/appearance-freeze.json)。
 
 
 ## 保留的外觀
