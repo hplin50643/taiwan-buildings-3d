@@ -4,16 +4,12 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面模型 PNG<br>![正面模型預覽](previews/front.png) | 背面模型 PNG<br>![背面模型預覽；未知窗列保守省略](previews/rear.png) |  |
+| [![正面模型預覽](previews/display-webp/front-640.webp)](previews/front.png?raw=true)<br>正面 | [![背面模型預覽；未知窗列保守省略](previews/display-webp/rear-640.webp)](previews/rear.png?raw=true)<br>背面 | [![左側預覽](previews/display-webp/left-640.webp)](previews/left.png?raw=true)<br>左側 |
+| [![右側預覽](previews/display-webp/right-640.webp)](previews/right.png?raw=true)<br>右側 | [![俯視預覽](previews/display-webp/top-640.webp)](previews/top.png?raw=true)<br>俯視 |  |
 
-狀態：有界近似版。數位審核紀錄見隨附報告；是否正式發布以統一發布清單為準。未做實體試印。
+狀態：有界近似版。數位審核紀錄見隨附報告；是否正式發布以統一發布清單為準。未做實體試印。點圖可開啟同角度原尺寸校驗 PNG。
 
-
-[左側預覽](previews/left.png) · [右側預覽](previews/right.png) · [俯視預覽](previews/top.png)
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 左側預覽<br>![左側預覽](previews/left.png) | 右側預覽<br>![右側預覽](previews/right.png) | 俯視預覽<br>![俯視預覽](previews/top.png) |
+[展示圖與原圖校驗](previews/display-webp/preview-proof.json) · [縮圖證據所用的舊版模型校驗](https://github.com/hplin50643/taiwan-buildings-3d/blob/1505b7c499b7af2df9eea86c556bfa2bb63cc610/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%8E%84%E5%A5%98%E5%A4%A7%E5%AD%B8/%E9%A6%99%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hcu-library-information-building/SHA256SUMS.txt) · [原校區校驗清冊](https://github.com/hplin50643/taiwan-buildings-3d/blob/fcb512c2d0bcde86e384e9cf899753555f62259f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%8E%84%E5%A5%98%E5%A4%A7%E5%AD%B8/%E9%A6%99%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/SHA256SUMS.txt) · [原學校校驗清冊](https://github.com/hplin50643/taiwan-buildings-3d/blob/fcb512c2d0bcde86e384e9cf899753555f62259f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%8E%84%E5%A5%98%E5%A4%A7%E5%AD%B8/SHA256SUMS.txt)。[歷史逐檔版本對照](historical-checksum-targets.json) 記載各列可重現的版本；原清冊不是單一提交的有效校驗。
 
 ## 建物與時間範圍
 
@@ -25,7 +21,7 @@
 - 2013 是參訪刊物的日期口徑，2018-06-25 是部落格文章日期；兩組照片的個別拍攝日期均未核定。
 - NLSC 影像可見的「2024」浮水印不直接等於拍攝日期。正射只支持屋頂投影與校園相對位置，不能當作牆基、全樓高度或地形測量。
 
-精確來源 URL、每項支持範圍與日期口徑見 [sources.json](sources.json)。第三方原始照片、PDF、正射瓦片及其裁切只供來源核對，不隨公開模型包重散布；本頁 PNG 是模型預覽。
+精確來源 URL、每項支持範圍與日期口徑見 [sources.json](sources.json)。第三方原始照片、PDF、正射瓦片及其裁切只供來源核對，不隨公開模型包重散布；本頁 WebP 與點圖開啟的 PNG 都是由模型產生的預覽。
 
 ## 保留的主形與有意省略
 

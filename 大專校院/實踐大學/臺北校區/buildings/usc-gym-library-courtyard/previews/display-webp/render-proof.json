@@ -1,0 +1,65 @@
+{
+  "source_commit": "1505b7c499b7af2df9eea86c556bfa2bb63cc610",
+  "frozen_manifest_sha256": "68d7d599d4a3477ce9aee46c4ac47ce1575654c8e583ace7b91dbb163105aeac",
+  "render_manifest_sha256": "5e0752de336789b8598b5fada76c072442003b6bec3e99aa46ebf11133953335",
+  "encoding": {
+    "quality": 92,
+    "max_side": 640,
+    "resample": "LANCZOS",
+    "method": 6,
+    "exact": true
+  },
+  "views": {
+    "front": {
+      "source": "previews/front.png",
+      "source_bytes": 852539,
+      "source_sha256": "6129d6d2f0a63bf6482b2d6b41383b72f9b7668a4e02eff75caa5d1183b04ace",
+      "rgba_sha256": "93355e1ffb06990fefa42e8bef06b522a0f6254779fcc1be41fb0a11cc859a8a",
+      "source_dimensions": [
+        1000,
+        750
+      ],
+      "thumbnail": "../../../../../docs/display/catalog/949a264c3dd88f54c8ee3a87-640.webp",
+      "thumbnail_bytes": 13964,
+      "thumbnail_sha256": "bb91117b440dca97c7bb6bdcd423002341dede4e23340e69295218e18d6b8912",
+      "thumbnail_dimensions": [
+        640,
+        480
+      ]
+    },
+    "rear": {
+      "source": "previews/rear.png",
+      "source_bytes": 902762,
+      "source_sha256": "fbc36a891c33bdaccc367b144277831f1cf096316574a82d8f3bbcb420909479",
+      "rgba_sha256": "dd749f852c54c7a79e53bfcfaabf0e5d820efb818dadbac2739113a06cc74c52",
+      "source_dimensions": [
+        1000,
+        750
+      ],
+      "thumbnail": "previews/display-webp/rear-640.webp",
+      "thumbnail_bytes": 19832,
+      "thumbnail_sha256": "a8797d55e7b88ebb628828fa9ecf7c221e007e937415aecf0f83cf080a51d902",
+      "thumbnail_dimensions": [
+        640,
+        480
+      ]
+    },
+    "top": {
+      "source": "previews/top.png",
+      "source_bytes": 951085,
+      "source_sha256": "46ac02327f7f146827648d5bab890f97226f9f4343336bac0e81b4446c7c4949",
+      "rgba_sha256": "d5282efc682aed89d1c27db68d860a652e3f6afbcf093f4ff3ebf34548eee88e",
+      "source_dimensions": [
+        1000,
+        750
+      ],
+      "thumbnail": "previews/display-webp/top-640.webp",
+      "thumbnail_bytes": 8546,
+      "thumbnail_sha256": "234dba670daa1e21daef33966e11fef37362c20050cb98e9e238ab3b07d4af3a",
+      "thumbnail_dimensions": [
+        640,
+        480
+      ]
+    }
+  }
+}

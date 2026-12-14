@@ -1,0 +1,39 @@
+{
+  "repository": "hplin50643/taiwan-buildings-3d",
+  "documentary_manifest_commit": "fcb512c2d0bcde86e384e9cf899753555f62259f",
+  "documentary_ledgers": {
+    "大專校院/玄奘大學/SHA256SUMS.txt": {
+      "rows": 79,
+      "manifest_sha256": "2f51e92d8fc38e2366261c494a38f0bfb5bc1e70a6ea084add3dbafb77474e42"
+    },
+    "大專校院/玄奘大學/香山校本部/SHA256SUMS.txt": {
+      "rows": 75,
+      "manifest_sha256": "9bc13fa252339819ff4c5ffcefc819a772f30cf9e36061dfcaee103c03201838"
+    }
+  },
+  "default_target_commit": "fcb512c2d0bcde86e384e9cf899753555f62259f",
+  "snapshot_limitation": "The documentary manifests are preserved byte-for-byte; they do not validate the grouping snapshot as a single checkout. For each row resolve its target against that manifest directory, use the exception when present, otherwise read the target at the default commit. Verify the manifest SHA-256 against the actual downloaded target bytes.",
+  "logical_ledger_rows": 154,
+  "verified_unique_targets": 79,
+  "verified_exact_default_targets": 76,
+  "historical_target_exceptions": {
+    "大專校院/玄奘大學/香山校本部/buildings/hcu-hsuan-fo-hall/README.md": {
+      "commit": "68a32149ef633c984e222ca61354c1149860f2f2",
+      "path": "玄奘大學/香山校本部/buildings/hcu-hsuan-fo-hall/README.md",
+      "sha256": "60be4c9bd952582c45578c576aef24870f233d20705202a1de7ffe7cccbf8f2b",
+      "bytes": 3036
+    },
+    "大專校院/玄奘大學/香山校本部/buildings/hcu-hsuan-fo-hall/SHA256SUMS": {
+      "commit": "68a32149ef633c984e222ca61354c1149860f2f2",
+      "path": "玄奘大學/香山校本部/buildings/hcu-hsuan-fo-hall/SHA256SUMS",
+      "sha256": "e5f51c0128f6ced9d575229520961685d553b3a79ddb1913bd04a7a7bb4ee866",
+      "bytes": 3010
+    },
+    "大專校院/玄奘大學/香山校本部/buildings/hcu-library-information-building/README.md": {
+      "commit": "68a32149ef633c984e222ca61354c1149860f2f2",
+      "path": "玄奘大學/香山校本部/buildings/hcu-library-information-building/README.md",
+      "sha256": "0763cd3dcb39a179eb226e1dcb23a8d855f058910b85c96b1cf8e7c71ef2971f",
+      "bytes": 6266
+    }
+  }
+}

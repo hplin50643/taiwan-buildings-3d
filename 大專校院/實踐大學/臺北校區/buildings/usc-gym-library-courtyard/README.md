@@ -4,18 +4,15 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面（同一份 STL）<br>![M 體育館、N 圖資大樓與中央庭院正面](previews/front.png) | 背面（同一份 STL）<br>![M 體育館、N 圖資大樓與中央庭院背面](previews/rear.png) |  |
+| [![M 體育館、N 圖資大樓與中央庭院正面](../../../../../docs/display/catalog/949a264c3dd88f54c8ee3a87-640.webp)](previews/front.png?raw=true)<br>正面 | [![M 體育館、N 圖資大樓與中央庭院背面](previews/display-webp/rear-640.webp)](previews/rear.png?raw=true)<br>背面 | [![俯視圖](previews/display-webp/top-640.webp)](previews/top.png?raw=true)<br>俯視圖 |
+
+點圖可開啟校驗用的全尺寸 PNG；[現行展示來源與校驗](previews/display-webp/render-proof.json) · [現行展示檔案 SHA-256](previews/display-webp/SHA256SUMS)。若要驗證原發布整包，請使用[固定版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/1505b7c499b7af2df9eea86c556bfa2bb63cc610/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%AF%A6%E8%B8%90%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/usc-gym-library-courtyard)內的[發布清冊](https://github.com/hplin50643/taiwan-buildings-3d/blob/1505b7c499b7af2df9eea86c556bfa2bb63cc610/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%AF%A6%E8%B8%90%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/usc-gym-library-courtyard/manifest.json)與[SHA-256 清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/1505b7c499b7af2df9eea86c556bfa2bb63cc610/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%AF%A6%E8%B8%90%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/usc-gym-library-courtyard/SHA256SUMS)。
 
 一套來源導向的簡化外觀模型。建模者自檢、獨立來源外觀與獨立幾何／重現檢查已通過。完整原始CSV僅採無損壓縮；這不等同實體試印或測繪精度保證。
 
-## 模型預覽與下載
+## 模型下載
 
-
-[下載 STL](model.stl) · [Blender 原始場景](scene.blend) · [俯視圖](previews/top.png) · [校級獨立 QA 摘要](../../../inventory/qa/usc-gym-library-courtyard-review.md)
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 俯視圖<br>![俯視圖](previews/top.png) |  |  |
+[下載 STL](model.stl) · [Blender 原始場景](scene.blend) · [原尺寸俯視圖](previews/top.png?raw=true) · [校級獨立 QA 摘要](../../../inventory/qa/usc-gym-library-courtyard-review.md)
 
 ## 模型範圍
 
@@ -90,7 +87,7 @@ build_model.py輸出原始CSG三角面；沒有修補、座標捨入、刪面或
 
 ## 完整原始證據與無損解壓
 
-qa/current/dense/dense-original.csv.xz包含全部108,120條原始射線與逐交點資料，未抽樣、刪欄或改CSV位元組。未壓縮CSV為70,115,594 bytes，SHA256為b488c118d73944f185eb6744f72b3a819bf9d6a398a0ba76700d195cf7414088。XZ使用LZMA2 preset6、CRC64、單執行緒；較原gzip小約44.2%。實際壓縮檔與解壓後CSV的雙SHA256及大小記錄在dense-check.json，最終manifest另綁定所有檔案。
+qa/current/dense/dense-original.csv.xz包含全部108,120條原始射線與逐交點資料，未抽樣、刪欄或改CSV位元組。未壓縮CSV為70,115,594 bytes，SHA256為b488c118d73944f185eb6744f72b3a819bf9d6a398a0ba76700d195cf7414088。XZ使用LZMA2 preset6、CRC64、單執行緒；較原gzip小約44.2%。實際壓縮檔與解壓後CSV的雙SHA256及大小記錄在dense-check.json，原發布版 manifest 另綁定當時的整套檔案。
 
 一般解壓與人工驗證（系統已有xz及sha256sum時）：
 
