@@ -1,0 +1,75 @@
+{
+  "repository": "hplin50643/taiwan-buildings-3d",
+  "documentary_manifest_commit": "fcb512c2d0bcde86e384e9cf899753555f62259f",
+  "documentary_ledgers": {
+    "大專校院/國立屏東科技大學/SHA256SUMS.txt": {
+      "rows": 134,
+      "manifest_sha256": "198d0bd25b52e7f620a0ddddb0d53890fb058c7be1f39aa80981b50a9c02c20e"
+    },
+    "大專校院/國立屏東科技大學/內埔校本部/SHA256SUMS.txt": {
+      "rows": 132,
+      "manifest_sha256": "cbfd1fac64914a21f2ae6bd1c573ab1efce15bcb91cbfa335d39f64a294fcc50"
+    }
+  },
+  "default_target_commit": "fcb512c2d0bcde86e384e9cf899753555f62259f",
+  "snapshot_limitation": "The documentary manifests are preserved byte-for-byte; they do not validate the grouping snapshot as a single checkout. For each row resolve its target against that manifest directory, use the exception when present, otherwise read the target at the default commit. Verify the manifest SHA-256 against the actual downloaded target bytes.",
+  "logical_ledger_rows": 266,
+  "verified_unique_targets": 134,
+  "verified_exact_default_targets": 125,
+  "historical_target_exceptions": {
+    "大專校院/國立屏東科技大學/README.md": {
+      "commit": "878f463ca9b099e559f6e767dca9b735fbebfa9c",
+      "path": "國立屏東科技大學/README.md",
+      "sha256": "1c07d50a7f3bfe0e08b8e2a0c5a5457ed9216f58dccaa897c9035a3c6f717dff",
+      "bytes": 2419
+    },
+    "大專校院/國立屏東科技大學/內埔校本部/README.md": {
+      "commit": "878f463ca9b099e559f6e767dca9b735fbebfa9c",
+      "path": "國立屏東科技大學/內埔校本部/README.md",
+      "sha256": "37c3499d56ae353605f294c2d542cecd4eeacc43442c419223bf95598ecaaba9",
+      "bytes": 2097
+    },
+    "大專校院/國立屏東科技大學/內埔校本部/SHA256SUMS.txt": {
+      "commit": "479eec33320d0a4fd7acdbe41dfb7af332b73d33",
+      "path": "國立屏東科技大學/內埔校本部/SHA256SUMS.txt",
+      "sha256": "2ac86479ebb1971a1f4b0d1fae2f8b131fcb32502a7ee2bba34c2a621a2faeeb",
+      "bytes": 15646
+    },
+    "大專校院/國立屏東科技大學/內埔校本部/buildings/npust-second-refectory/SHA256SUMS": {
+      "commit": "479eec33320d0a4fd7acdbe41dfb7af332b73d33",
+      "path": "國立屏東科技大學/內埔校本部/buildings/npust-second-refectory/SHA256SUMS",
+      "sha256": "73f251464fe5b42307ab3fc61368fc338a1465b633b7f8bfe26c5c0050ea4d3a",
+      "bytes": 3509
+    },
+    "大專校院/國立屏東科技大學/內埔校本部/buildings/npust-shuyun-hall/README.md": {
+      "commit": "68a32149ef633c984e222ca61354c1149860f2f2",
+      "path": "國立屏東科技大學/內埔校本部/buildings/npust-shuyun-hall/README.md",
+      "sha256": "78f359f8080602beee5921f5ff6ff53b36d927e4cb5428e9a12b538f1917068a",
+      "bytes": 4746
+    },
+    "大專校院/國立屏東科技大學/內埔校本部/buildings/npust-shuyun-hall/SHA256SUMS.txt": {
+      "commit": "68a32149ef633c984e222ca61354c1149860f2f2",
+      "path": "國立屏東科技大學/內埔校本部/buildings/npust-shuyun-hall/SHA256SUMS.txt",
+      "sha256": "db85f55668083fbe94126bdcc49b69ac696716aede208d07e801d9cc436d3478",
+      "bytes": 2460
+    },
+    "大專校院/國立屏東科技大學/內埔校本部/buildings/npust-shuyun-hall/sources.json": {
+      "commit": "4b83fdfc36d254cb90ba178e030c9fde7924196b",
+      "path": "國立屏東科技大學/內埔校本部/buildings/npust-shuyun-hall/sources.json",
+      "sha256": "5e04321c3572ef60cf7bf604743b981de48df7de64b6cc7839ec6a359d9ca64c",
+      "bytes": 6912
+    },
+    "大專校院/國立屏東科技大學/內埔校本部/buildings/npust-yukang-library/README.md": {
+      "commit": "68a32149ef633c984e222ca61354c1149860f2f2",
+      "path": "國立屏東科技大學/內埔校本部/buildings/npust-yukang-library/README.md",
+      "sha256": "113f5cac71b919aa2a4e2addb156d0f8fd74c94acbf5a58c09b3c5e61bf1c334",
+      "bytes": 4187
+    },
+    "大專校院/國立屏東科技大學/內埔校本部/buildings/npust-yukang-library/SHA256SUMS.txt": {
+      "commit": "68a32149ef633c984e222ca61354c1149860f2f2",
+      "path": "國立屏東科技大學/內埔校本部/buildings/npust-yukang-library/SHA256SUMS.txt",
+      "sha256": "540a55efc8f73711acecf9cb3bb58917322efb2b96add5a0fb61524187708f9a",
+      "bytes": 5034
+    }
+  }
+}

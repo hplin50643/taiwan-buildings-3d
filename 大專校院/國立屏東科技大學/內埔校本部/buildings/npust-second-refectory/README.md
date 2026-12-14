@@ -8,8 +8,12 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>![正面](previews/front.png) | 背面<br>![背面](previews/rear.png) | 正立面<br>![正立面](previews/elevation.png) |
-| 左斜視<br>![左斜視](previews/left_oblique.png) | 俯視<br>![俯視](previews/top.png) |  |
+| [![正面](previews/display-webp/front-640.webp)](previews/front.png?raw=true)<br>正面 | [![背面](previews/display-webp/rear-640.webp)](previews/rear.png?raw=true)<br>背面 | [![正立面](previews/display-webp/elevation-640.webp)](previews/elevation.png?raw=true)<br>正立面 |
+| [![左斜視](previews/display-webp/left_oblique-640.webp)](previews/left_oblique.png?raw=true)<br>左斜視 | [![俯視](previews/display-webp/top-640.webp)](previews/top.png?raw=true)<br>俯視 |  |
+
+點圖可開啟目前模型的原尺寸校驗 PNG。展示來源與雜湊見[既有縮圖證據](previews/display-webp/preview-proof.json)；其所記錄的展示頁更新前 [README](https://github.com/hplin50643/taiwan-buildings-3d/blob/1505b7c499b7af2df9eea86c556bfa2bb63cc610/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%B1%8F%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E5%85%A7%E5%9F%94%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npust-second-refectory/README.md) 保留原樣可供比對。
+
+[原校區校驗清冊](https://github.com/hplin50643/taiwan-buildings-3d/blob/fcb512c2d0bcde86e384e9cf899753555f62259f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%B1%8F%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E5%85%A7%E5%9F%94%E6%A0%A1%E6%9C%AC%E9%83%A8/SHA256SUMS.txt) · [原學校校驗清冊](https://github.com/hplin50643/taiwan-buildings-3d/blob/fcb512c2d0bcde86e384e9cf899753555f62259f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%B1%8F%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/SHA256SUMS.txt) · [歷史逐檔版本對照](qa/historical-checksum-targets.json) 記載各列可重現的版本。原清冊不是單一提交的有效校驗，現行檔案請用本資料夾的 SHA256SUMS。
 
 ## 檔案與比例
 - `model.stl`：單一封閉連通外表面，無材質。
