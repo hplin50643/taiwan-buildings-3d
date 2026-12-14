@@ -2,11 +2,12 @@
 
 ## 模型預覽
 
-| 主視角 | 正立面 | 已見短端 |
-|---|---|---|
-| ![](previews/front.png) | ![](previews/front_elevation.png) | ![](previews/observed_left.png) |
-| 未見背面中性處理 | 頂視圖 | 圓形屋突 |
-| ![](previews/neutral_rear.webp) | ![](previews/top.webp) | ![](previews/drum_detail.png) |
+| 實際模型 | 實際模型 | 實際模型 |
+| :---: | :---: | :---: |
+| [![主視角](../../../../../docs/display/catalog/3903252223e09c58c8c9bb89-640.webp)](previews/front.png?raw=true)<br>主視角 | [![正立面](previews/readme-front_elevation-640.webp)](previews/front_elevation.png?raw=true)<br>正立面 | [![已見短端](previews/readme-observed_left-640.webp)](previews/observed_left.png?raw=true)<br>已見短端 |
+| [![未見背面中性處理](previews/neutral_rear.webp)](previews/neutral_rear.webp?raw=true)<br>未見背面中性處理 | [![頂視圖](previews/top.webp)](previews/top.webp?raw=true)<br>頂視圖 | [![圓形屋突](previews/readme-drum_detail-640.webp)](previews/drum_detail.png?raw=true)<br>圓形屋突 |
+
+其中 4 張改用最長邊 640 像素的 WebP 縮圖。點圖可開啟對應的原尺寸檔；視角、原檔、模型與 QA 證據不變。
 
 僅呈現官方舊頁所見的地上主建物，非整座實驗廢水處理設施、現況測繪或精確全棟復原。不含地下池槽、機電、管路、旁側貨櫃屋及前方整片廣場／擋土牆。未見背面和另一短端以中性封閉處理，不能把空白牆當作已確認無窗。
 

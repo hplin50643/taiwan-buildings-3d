@@ -4,8 +4,10 @@
 
 | 實際模型 | 實際模型 | 實際模型 |
 | :---: | :---: | :---: |
-| ![總覽](previews/front.png) | ![正立面](previews/front_elevation.png) | ![模型背側非實拍證實](previews/campus_side.png) |
-| ![側面](previews/side.png) | ![模型頂視](previews/top.webp) | ![車阻近似](previews/barrier_detail.png) |
+| [![總覽](../../../../../docs/display/catalog/b8ef919f211c18a237c7a643-640.webp)](previews/front.png?raw=true)<br>總覽 | [![正立面](previews/readme-front_elevation-640.webp)](previews/front_elevation.png?raw=true)<br>正立面 | [![模型背側非實拍證實](previews/readme-campus_side-640.webp)](previews/campus_side.png?raw=true)<br>模型背側非實拍證實 |
+| [![側面](previews/readme-side-640.webp)](previews/side.png?raw=true)<br>側面 | [![模型頂視](previews/top.webp)](previews/top.webp?raw=true)<br>模型頂視 | [![車阻近似](previews/readme-barrier_detail-640.webp)](previews/barrier_detail.png?raw=true)<br>車阻近似 |
+
+其中 5 張改用最長邊 640 像素的 WebP 縮圖。點圖可開啟對應的原尺寸檔；視角、原檔、模型與 QA 證據不變。
 
 官方歷史照片支持的有界入口構造近似，不是獨立館舍，不含背景綜合第一大樓、整條道路或西門全景。四張照片未標攝影日期，不能當作2026現況。
 
