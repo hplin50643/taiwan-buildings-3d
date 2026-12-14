@@ -1,4 +1,4 @@
-"""Rebuild the lossless display WebPs without touching the delivered scene or front PNG."""
+"""Rebuild front and rear lossless WebPs without overwriting the delivered scene."""
 import argparse
 from hashlib import sha256
 from pathlib import Path
@@ -11,9 +11,13 @@ import zlib
 
 from PIL import Image, features
 
-ARCHIVAL_PNG = {'rear': 'ba1c85079d77f0c96f39dae5b960c9a4149762616114c5ed265655570211eb58'}
+ARCHIVAL_PNG = {
+    'front': '177e4250463c198a336882dc94f52bf0ab35d70d1ccc71f4de1045f2e3fe1984',
+    'rear': 'ba1c85079d77f0c96f39dae5b960c9a4149762616114c5ed265655570211eb58'}
 # Original Blender stamps are used only to reconstruct the historical bytes.
-ARCHIVAL_STAMPS = {'rear': {b'Date': b'2026/10/14 04:34:02', b'RenderTime': b'00:00.19'}}
+ARCHIVAL_STAMPS = {
+    'front': {b'Date': b'2026/10/14 04:34:02', b'RenderTime': b'00:02.27'},
+    'rear': {b'Date': b'2026/10/14 04:34:02', b'RenderTime': b'00:00.19'}}
 PNG_SIGNATURE = b'\x89PNG\r\n\x1a\n'
 NS = {
     'x': 'adobe:ns:meta/',

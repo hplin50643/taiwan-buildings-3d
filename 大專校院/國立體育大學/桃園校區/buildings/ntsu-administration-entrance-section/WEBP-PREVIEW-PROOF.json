@@ -1,0 +1,34 @@
+{
+  "current_source_commit": "c184969d22d755720737787d06add4a56f33086c",
+  "archive_commit": "333d902234271bff391ef5309bd89d8e6c784930",
+  "archive_manifest_path": "國立體育大學/桃園校區/buildings/ntsu-administration-entrance-section/SHA256SUMS.txt",
+  "archive_manifest_sha256": "110410fdfe4b7ade5f54d1b7ec2adc776c3b224651a2df5596c138e189d4753d",
+  "method": "Blender 4.3.2 render from both original and independently rebuilt, restore two changing diagnostic stamps for archive reconstruction only, Pillow 13.0.0/libwebp 1.6.0 full resolution lossless decoded RGBA equality",
+  "stl_sha256": "b611280d85e193c3f0f76d430609a50a0dbcada4bf6263f842e189df14255fdd",
+  "scene_sha256": "7e3ef1af01fdddf3aaf49f50107fa112f5275d80111c5161ebce682a7ab2292c",
+  "views": {
+    "front": {
+      "archive_png_sha256": "177e4250463c198a336882dc94f52bf0ab35d70d1ccc71f4de1045f2e3fe1984",
+      "webp_sha256": "d7a632b7ceeda0e79e9f8f7992162303ce7130f0bc816d948cf8edb4726167e2",
+      "rgba_sha256": "8c274cf76861049d2d68a3154cfaa88182fcf81dcfd1f8b88b622b107aac5e93",
+      "pixels": [
+        900,
+        800
+      ],
+      "png_bytes": 796355,
+      "lossless_webp_bytes": 210482
+    },
+    "rear": {
+      "archive_png_sha256": "ba1c85079d77f0c96f39dae5b960c9a4149762616114c5ed265655570211eb58",
+      "webp_sha256": "d22888ff94b8a6e157907d24d89751126dae25dae406975dad696e01abbd7c2b",
+      "rgba_sha256": "e67137eb76cc6c18e993a03bcac41fdeb5bde6e4967f454f02c6a195e8d7e62e",
+      "pixels": [
+        900,
+        800
+      ],
+      "png_bytes": 748959,
+      "lossless_webp_bytes": 138236
+    }
+  },
+  "current_shared_front_webp_sha256": "bafc8cb0efb1e599e07bc941db8ffccb9d2a994bc60b8fb6d8f0799c13f59f97"
+}
