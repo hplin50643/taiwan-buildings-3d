@@ -8,8 +8,10 @@
 
 |  |  |
 | :---: | :---: |
-| ![模型正面立體預覽](previews/front.png) | ![模型正立面預覽](previews/front_elevation.png) |
+| [![模型正面立體預覽](display/front-640.webp)](display/front.webp?raw=true) | [![模型正立面預覽](display/front-elevation-640.webp)](display/front-elevation.webp?raw=true) |
 | 模型正面立體預覽 | 模型正立面預覽 |
+
+點圖可開啟原尺寸無損 WebP；[六個角度與影像校驗](display/README.md)。
 
 
 - `model.stl`：封閉單連通幾何。

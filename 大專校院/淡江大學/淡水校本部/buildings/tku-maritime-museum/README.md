@@ -4,12 +4,12 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 前方甲板視角<br>![前方](previews/front.png) | 相反視角<br>![相反](previews/rear.png) |  |
+| [![前方](display/front-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/d56f7718ae26d5a86ca849debc1831ab66b71282/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%B7%A1%E6%B1%9F%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tku-maritime-museum/previews/front.png)<br>前方甲板視角 | [![相反](display/rear-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/d56f7718ae26d5a86ca849debc1831ab66b71282/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%B7%A1%E6%B1%9F%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tku-maritime-museum/previews/rear.png)<br>相反視角 |  |
 
 **本模型需要支撐，並須在自己的切片器完成支撐安排與拆除確認。** 獨立覆核為條件式GO；沒有實際生成支撐、切片或試印，不保證支撐可移除，也不宣稱免支撐。
 
 
-[下載STL](model.stl) · [列印前操作說明](PRINTING-LIMITS.md) · [獨立覆核與兩條排除路徑](qa/public-review/README.md) · [全部預覽與相機](previews/render-manifest.json)
+[下載STL](model.stl) · [列印前操作說明](PRINTING-LIMITS.md) · [獨立覆核與兩條排除路徑](qa/public-review/README.md) · [全部十視角](display/README.md) · [原渲染雜湊與相機](previews/render-manifest.json)
 
 依官方公開影像建立原創幾何，描述**未定年外觀**，不是測繪、BIM、精確2024或2026現況。照片檔名202403／202408不是拍攝日期。此件是宮燈教室群以外新增的海事博物館，不是文錙藝術中心；淡江其他校區與建物未完成。
 
