@@ -1,0 +1,74 @@
+{
+  "source_commit": "35ef484589929d1a78d35b207b41098ab8dbdd99",
+  "scope": "大專校院/佛光大學/礁溪校區/buildings/fgu-huaien-hall",
+  "geometry_changed": false,
+  "three_view_pixel_rebuild_exact": true,
+  "rebuild_engine": "Blender 4.3.2 Workbench; unchanged appearance/source/render_appearance.py, appearance/mesh-data.npz and appearance/face-materials.json",
+  "signed_inputs": {
+    "appearance/scene.blend": "f2922297670e521085aed3719d39979b8baed1236173798b9d5f81ca2e9b323f",
+    "appearance/mesh-data.npz": "aee6a4ae0281346ea8d45c7c953b5c8ebde74a0b0e23e417be3953c1cd2523e7",
+    "appearance/face-materials.json": "99742fd3d59ee02695f81a2063500762db33f74d68db18fe7eb417e4ff8b3a58",
+    "appearance/fgu-huaien-hall-materials.3mf": "bd542d635b569c67438578be91c4151162d1abd30263853d6323ce19ab9b9bd4",
+    "appearance/source/render_appearance.py": "7ac3e351c369c8417f58a1ed17cc16ae0f0084ea9350022af56a095ff543b883"
+  },
+  "full_dimensions": [
+    1400,
+    1050
+  ],
+  "thumbnail_dimensions": [
+    640,
+    480
+  ],
+  "cover_reuse": {
+    "path": "docs/display/catalog/d62869f2454d8744d685f02b-640.webp",
+    "sha256": "c4a7221d88239baf77c38cc1941980904a175212239efbf3b53ea30c4e925d27",
+    "same_native_view_and_thumbnail_bytes": true
+  },
+  "views": [
+    {
+      "view": "front",
+      "alt": "配色東南側",
+      "source": "appearance/previews/front.png",
+      "source_png_sha256": "04966b979b3f2a3551e6d8d6e3cc791285e70a03c2a55d42f9a71e2a1966f13a",
+      "source_bytes": 1572280,
+      "pixel_rgba_sha256": "9b9eb359f0faab894d5521e5ae07fe10abe936adadc201a8c8544402c82e8694",
+      "thumbnail": "../../../../../docs/display/catalog/d62869f2454d8744d685f02b-640.webp",
+      "thumbnail_sha256": "c4a7221d88239baf77c38cc1941980904a175212239efbf3b53ea30c4e925d27",
+      "thumbnail_bytes": 14138,
+      "psnr_db": 46.16,
+      "full": "appearance/display/front.webp",
+      "full_sha256": "1d565df043d724f0008eea6853b037e85ad6bc1a54d63923ea07fb55c8cf6003",
+      "full_bytes": 348082
+    },
+    {
+      "view": "rear",
+      "alt": "配色背面",
+      "source": "appearance/previews/rear.png",
+      "source_png_sha256": "c6a20bbfd74fc294fd0879b09b4ea845e5ef987bc48be48d9de5af7112477d25",
+      "source_bytes": 1555824,
+      "pixel_rgba_sha256": "05e4071552d3db19df7b8e7d33c8c4510d6ebdde607d8a679c989b52daea7a44",
+      "thumbnail": "appearance/display/rear-640.webp",
+      "thumbnail_sha256": "86a44399434dc4c5f213be30a68f9322af9e6816957b65d3fc9a44b710d22642",
+      "thumbnail_bytes": 13050,
+      "psnr_db": 46.31,
+      "full": "appearance/display/rear.webp",
+      "full_sha256": "d8662a5e900309a748c4053d4a2f0b4a6228681fe64cb2d42267b85e94d2163f",
+      "full_bytes": 335830
+    },
+    {
+      "view": "top",
+      "alt": "配色頂視",
+      "source": "appearance/previews/top.png",
+      "source_png_sha256": "641efe51b62cb33c49ccb187c08421213fc818b2417924ccef5128419f5cb9c2",
+      "source_bytes": 1598229,
+      "pixel_rgba_sha256": "6869b6efbc389656fc9ad0c3859f78333afaa4ecb6244e1da0f6db1e80ab5e6a",
+      "thumbnail": "appearance/display/top-640.webp",
+      "thumbnail_sha256": "bdd60db397708a4aa3fd862645d00c5227ae3ebac257f29e916342afeca3bae8",
+      "thumbnail_bytes": 14998,
+      "psnr_db": 45.73,
+      "full": "appearance/display/top.webp",
+      "full_sha256": "fc64b8360e521b335c21d32f78043cddd67b924493a12196731805f95c9e33da",
+      "full_bytes": 459710
+    }
+  ]
+}
