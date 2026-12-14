@@ -4,12 +4,12 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面模型預覽](previews/display-webp/front-640.webp)](previews/front.png?raw=true)<br>正面 | [![背面模型預覽；未知窗列保守省略](previews/display-webp/rear-640.webp)](previews/rear.png?raw=true)<br>背面 | [![左側預覽](previews/display-webp/left-640.webp)](previews/left.png?raw=true)<br>左側 |
-| [![右側預覽](previews/display-webp/right-640.webp)](previews/right.png?raw=true)<br>右側 | [![俯視預覽](previews/display-webp/top-640.webp)](previews/top.png?raw=true)<br>俯視 |  |
+| [![正面模型預覽](previews/display-webp/front-640.webp)](previews/front.webp?raw=true)<br>正面 | [![背面模型預覽；未知窗列保守省略](previews/display-webp/rear-640.webp)](previews/rear.webp?raw=true)<br>背面 | [![左側預覽](previews/display-webp/left-640.webp)](previews/left.webp?raw=true)<br>左側 |
+| [![右側預覽](previews/display-webp/right-640.webp)](previews/right.webp?raw=true)<br>右側 | [![俯視預覽](previews/display-webp/top-640.webp)](previews/top.webp?raw=true)<br>俯視 |  |
 
-狀態：有界近似版。數位審核紀錄見隨附報告；是否正式發布以統一發布清單為準。未做實體試印。點圖可開啟同角度原尺寸校驗 PNG。
+狀態：有界近似版。數位審核紀錄見隨附報告；是否正式發布以統一發布清單為準。未做實體試印。點圖可開啟同角度 1200 × 900 無失真 WebP；解碼後與原 PNG 的 RGBA 像素完全相同。
 
-[展示圖與原圖校驗](previews/display-webp/preview-proof.json) · [縮圖證據所用的舊版模型校驗](https://github.com/hplin50643/taiwan-buildings-3d/blob/1505b7c499b7af2df9eea86c556bfa2bb63cc610/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%8E%84%E5%A5%98%E5%A4%A7%E5%AD%B8/%E9%A6%99%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hcu-library-information-building/SHA256SUMS.txt) · [原校區校驗清冊](https://github.com/hplin50643/taiwan-buildings-3d/blob/fcb512c2d0bcde86e384e9cf899753555f62259f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%8E%84%E5%A5%98%E5%A4%A7%E5%AD%B8/%E9%A6%99%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/SHA256SUMS.txt) · [原學校校驗清冊](https://github.com/hplin50643/taiwan-buildings-3d/blob/fcb512c2d0bcde86e384e9cf899753555f62259f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%8E%84%E5%A5%98%E5%A4%A7%E5%AD%B8/SHA256SUMS.txt)。[歷史逐檔版本對照](historical-checksum-targets.json) 記載各列可重現的版本；原清冊不是單一提交的有效校驗。
+[縮圖校驗](previews/display-webp/preview-proof.json) · [全尺寸 WebP 與像素校驗](previews/display-webp/full-size-proof.json) · [原 PNG 與當時 QA 的固定版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/d71dd71b155a10f657d0c411033b75b68826221b/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%8E%84%E5%A5%98%E5%A4%A7%E5%AD%B8/%E9%A6%99%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hcu-library-information-building) · [縮圖證據所用的舊版模型校驗](https://github.com/hplin50643/taiwan-buildings-3d/blob/1505b7c499b7af2df9eea86c556bfa2bb63cc610/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%8E%84%E5%A5%98%E5%A4%A7%E5%AD%B8/%E9%A6%99%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hcu-library-information-building/SHA256SUMS.txt) · [原校區校驗清冊](https://github.com/hplin50643/taiwan-buildings-3d/blob/fcb512c2d0bcde86e384e9cf899753555f62259f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%8E%84%E5%A5%98%E5%A4%A7%E5%AD%B8/%E9%A6%99%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/SHA256SUMS.txt) · [原學校校驗清冊](https://github.com/hplin50643/taiwan-buildings-3d/blob/fcb512c2d0bcde86e384e9cf899753555f62259f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%8E%84%E5%A5%98%E5%A4%A7%E5%AD%B8/SHA256SUMS.txt)。[歷史逐檔版本對照](historical-checksum-targets.json) 記載各列可重現的版本；原清冊不是單一提交的有效校驗。
 
 ## 建物與時間範圍
 
@@ -21,7 +21,7 @@
 - 2013 是參訪刊物的日期口徑，2018-06-25 是部落格文章日期；兩組照片的個別拍攝日期均未核定。
 - NLSC 影像可見的「2024」浮水印不直接等於拍攝日期。正射只支持屋頂投影與校園相對位置，不能當作牆基、全樓高度或地形測量。
 
-精確來源 URL、每項支持範圍與日期口徑見 [sources.json](sources.json)。第三方原始照片、PDF、正射瓦片及其裁切只供來源核對，不隨公開模型包重散布；本頁 WebP 與點圖開啟的 PNG 都是由模型產生的預覽。
+精確來源 URL、每項支持範圍與日期口徑見 [sources.json](sources.json)。第三方原始照片、PDF、正射瓦片及其裁切只供來源核對，不隨公開模型包重散布；本頁縮圖與點圖開啟的全尺寸 WebP 都是由模型產生的預覽。
 
 ## 保留的主形與有意省略
 
@@ -65,4 +65,4 @@
 
 表面柱帶外凸與窗凹各名義0.12m，相對落差在模型約0.276mm；它們背接實牆，該數不是最薄壁。兩端細帶內縮進牆，入口在窗差集後融合，避免空背薄尾或小舌。
 
-重建：安裝requirements.txt後，執行 `python build_model.py`、`blender -b -t 4 -P render_preview.py`、`python run_all_checks.py`。PNG繁中註記另需python3的Pillow與Noto Sans CJK字型；此次環境為Blender4.3.2。
+重建與校驗：原模型依 `requirements.txt` 配置，使用 Blender 4.3.2；重建全尺寸 WebP 另需 Pillow 13.0.0 / libwebp 1.6.0。執行 `python check_preview_rebuild.py` 會在隔離的暫存資料夾渲染、驗證原 PNG 封存雜湊與 RGBA，並逐張核對現行 WebP；`python check_readme_views.py` 驗證兩頁十個放大連結及校級／校區入口。上述兩支程式會輸出現行校驗報告。需重新生成 STL 或執行整套歷史數位檢查時，請在獨立副本執行 `python build_model.py` 或 `python run_all_checks.py`，避免覆寫原證據。

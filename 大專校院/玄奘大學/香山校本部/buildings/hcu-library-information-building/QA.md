@@ -1,6 +1,6 @@
 # 玄奘圖書資訊綜合大樓：數位 QA
 
-下文是原始數位審核紀錄；原繁中圖內標註、舊 PNG 清冊及三層正背並排屬當時包裝，不代表目前展示。現行 PNG 已去圖中文字，見 [NO-TEXT-QA.json](NO-TEXT-QA.json)；現行頁面驗證見 [readme-view-check.json](readme-view-check.json)。原始三層版面證據可由[舊版檔案](https://github.com/hplin50643/taiwan-buildings-3d/blob/e9ea91e52d4923bd02727e7b1618beec22357e72/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%8E%84%E5%A5%98%E5%A4%A7%E5%AD%B8/%E9%A6%99%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hcu-library-information-building/readme-view-check.json)追溯。
+下文是原始數位審核紀錄；原繁中圖內標註、舊 PNG 清冊及三層正背並排屬當時包裝，不代表目前展示。換檔前的 PNG 已去圖中文字，見 [NO-TEXT-QA.json](NO-TEXT-QA.json)；[原 PNG 及原數位 QA](https://github.com/hplin50643/taiwan-buildings-3d/tree/d71dd71b155a10f657d0c411033b75b68826221b/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%8E%84%E5%A5%98%E5%A4%A7%E5%AD%B8/%E9%A6%99%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hcu-library-information-building) 保持可追溯。現行校驗見[頁面驗證](readme-view-check.json)與[原生重建與像素驗證](full-size-rebuild-check.json)。原始三層版面證據可由[舊版檔案](https://github.com/hplin50643/taiwan-buildings-3d/blob/e9ea91e52d4923bd02727e7b1618beec22357e72/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%8E%84%E5%A5%98%E5%A4%A7%E5%AD%B8/%E9%A6%99%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hcu-library-information-building/readme-view-check.json)追溯。
 
 日期：2026-10-14 UTC。外觀已核為跨年有界近似；已完成獨立原STL與完整數位重驗；是否已遠端發布仍以統一發布清單為準。
 

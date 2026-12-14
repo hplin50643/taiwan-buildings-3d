@@ -1,0 +1,78 @@
+{
+  "basis": "d71dd71b155a10f657d0c411033b75b68826221b",
+  "scope": "Display only; unchanged 2026-11-18 model, native colors and all original assets. Five full-size WebP decode equal current source PNG RGBA. Canonical paths and gallery share existing front cover.",
+  "existing_front_thumbnail": "Preserved exact published representative",
+  "encoder": {
+    "width": 640,
+    "height": 640,
+    "resample": "Lanczos",
+    "webp_quality": 92,
+    "webp_method": 6,
+    "exact_alpha": true
+  },
+  "scene_sha256": "e5b3779ae1afdf7c7ef795dc2bd31b1c0058e07bbc74e305c4211208e76b0f80",
+  "model_3mf_sha256": "f635765ac84fc77f6625a716fddac754581782fb1a8b25120fd75c7030df68e8",
+  "original_render_proof_sha256": "d8828035dc8fa903473392b15cbeb81529974aed73e76a2cb74553df57b2c7d8",
+  "views": {
+    "front": {
+      "original": "previews/front.png",
+      "source_sha256": "9385fc79d618815bcfbb20363e1ce7532a485cc925bd19965e734be46e35e78c",
+      "source_git_blob": "23fb9afd975966803b09a257b5e644045eabd158",
+      "source_rgba_sha256": "7e4ef13393d551a2c492136d8d372d1f22005bb18fcea847067e1a3e3b220288",
+      "fullsize_webp": "front-current.webp",
+      "fullsize_sha256": "5a94fe0bf9b50265d2ddbb80e5beba48eb0a1a91362d2c8556125cacdb2eca5d",
+      "thumbnail": "front-current-640.webp",
+      "thumbnail_sha256": "0843db62c56b78c0d90d85c7883f55428b869a34020c855df71c7160343fd9d7",
+      "thumbnail_bytes": 8984,
+      "source_bytes": 1660202
+    },
+    "elevation": {
+      "original": "previews/elevation.png",
+      "source_sha256": "a7d17d416924ffdd08a03ddfac29c20976bb8872c6560d2b08779363e02f8de7",
+      "source_git_blob": "4a69a9d8a0d96b7746be17b171a7f29ff6968b51",
+      "source_rgba_sha256": "1ec64b27eb1f3000cfc8e479897a7946614f56a55013074f7c9a4a034501e864",
+      "fullsize_webp": "elevation-current.webp",
+      "fullsize_sha256": "5b17e946a76796b7ba4708430482d269330d70f94dc55f011cbcd08fe0f23f9c",
+      "thumbnail": "elevation-current-640.webp",
+      "thumbnail_sha256": "405ad19fcc0f5032f5212a0e11eaed5812e7e34b6bdab47bbe95da504f4b148c",
+      "thumbnail_bytes": 12176,
+      "source_bytes": 1633228
+    },
+    "right_oblique": {
+      "original": "previews/right_oblique.png",
+      "source_sha256": "3a22d4f5fba556bb5689bf8a32b10f53a4cab059bdd4a2f0b3316054f1e997d1",
+      "source_git_blob": "f65f868dcaa71eae30c68e6f2506b520c63533a3",
+      "source_rgba_sha256": "ac71a4467b350aab8e5f17839be57f7a96c6e1f7d62d335b54e92cf372f6b124",
+      "fullsize_webp": "right_oblique-current.webp",
+      "fullsize_sha256": "b2c71d4e0cf96dc388840ca617f916d607f7d7d09cb92c6b968b98f174f72da0",
+      "thumbnail": "right_oblique-current-640.webp",
+      "thumbnail_sha256": "54e6b445679e02413bcebe80464995528fe56512b0839ba3f8fe71dc03fddf8f",
+      "thumbnail_bytes": 14168,
+      "source_bytes": 1676358
+    },
+    "top": {
+      "original": "previews/top.png",
+      "source_sha256": "794bb8ee6bfa02444d89372dd88b88b528e937f61bd6ddd95183da496a9f0964",
+      "source_git_blob": "969e54e68b0bb865c66590b9d55be28201f4f988",
+      "source_rgba_sha256": "971cc9b5ee88233fe4069ead78b30282ad8f77453fae86e7748b329739835c59",
+      "fullsize_webp": "top-current.webp",
+      "fullsize_sha256": "005f68c32b5486806a410968b7e73d6c4f96b5f734af76a91e4abc81654ff85c",
+      "thumbnail": "top-current-640.webp",
+      "thumbnail_sha256": "dfa6c4c7a96059b083923610168e7963dbe54e8c6b360951265f1a153a6c5e65",
+      "thumbnail_bytes": 2946,
+      "source_bytes": 1491655
+    },
+    "rear": {
+      "original": "previews/rear.png",
+      "source_sha256": "15bb3fb35c496ce26672e37f596b5c4b5f16ec038501165ddad4d2a0c66e2f2b",
+      "source_git_blob": "4714fab961774c0d54756f33ff4974cf4f2af70c",
+      "source_rgba_sha256": "f8f188d0fb269fa63726090c8874ec0734dc6ac2dc9cde5212d8485ae5d96597",
+      "fullsize_webp": "rear-current.webp",
+      "fullsize_sha256": "77d8da6ec1b7e46c7025bed96d13fc8788c325b30ee78f06c1ea72b1ea3b4ceb",
+      "thumbnail": "rear-current-640.webp",
+      "thumbnail_sha256": "55600b3b61815ac2f8fbf45fd215c1a9aa534f42e57b1848df9451cedbef2614",
+      "thumbnail_bytes": 5026,
+      "source_bytes": 1518974
+    }
+  }
+}

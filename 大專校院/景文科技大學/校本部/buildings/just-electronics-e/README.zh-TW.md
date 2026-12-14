@@ -2,12 +2,14 @@
 
 **陽台混磚、雨庇前緣與玻璃等尚未完成分色。** partial_color_incomplete=true、fully_colored_exterior=false。僅近側雨庇完整立邊2面名義淺灰，非全館完整補色。
 
-| 總覽 | 背側 | 正面 |
-|---|---|---|
-|![總覽](preview.png)|![背側](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂面](top.png)|![入口雨庇](entry-detail.png)|![近側完整立邊](facade-detail.png)|
-|![近側與前緣分界](roof-detail.png)|||
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![總覽](../../../../../docs/display/catalog/827b7e09e1517a315c2a193e-640.webp)](preview.png?raw=true)<br>**總覽** | [![背側](display/rear-640.webp)](rear.png?raw=true)<br>**背側** | [![正面](display/front-640.webp)](front.png?raw=true)<br>**正面** |
+| [![背面](display/back-640.webp)](back.png?raw=true)<br>**背面** | [![西側](display/west-640.webp)](west.png?raw=true)<br>**西側** | [![東側](display/east-640.webp)](east.png?raw=true)<br>**東側** |
+| [![頂面](display/top-640.webp)](top.png?raw=true)<br>**頂面** | [![入口雨庇](display/entry-detail-640.webp)](entry-detail.png?raw=true)<br>**入口雨庇** | [![近側完整立邊](display/facade-detail-640.webp)](facade-detail.png?raw=true)<br>**近側完整立邊** |
+| [![近側與前緣分界](display/roof-detail-640.webp)](roof-detail.png?raw=true)<br>**近側與前緣分界** |  |  |
+
+點圖可開啟同視角原尺寸渲染。
 
 ## 材色範圍
 同 just-electronics-e 原項目，same-item、count_delta=0。景文科技大學校本部電資館E，原2774三角及STL/build_model.py字節不變，17原件無OBJ；code可輸出重建OBJ不代表存在原件。
@@ -24,6 +26,8 @@
 
 ## 重建與 QA
 原build_model.py → colorize_model.py → export_appearance.py → validate_color.py；Blender render_color.py／verify_color_scene.py。完整隔離Shapely2.1.2精確原build＋color重建、原bytes/全三角multiset、共面均一、閉合正體積、3MF面材、scene重開、十圖1200×900與hash。原README/previews/validation保留歷史，不冒新QA，不刪檔。
+
+現行檔案見 [校驗清單](SHA256SUMS)；[此次展示調整前的原始校驗清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/d71dd71b155a10f657d0c411033b75b68826221b/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%99%AF%E6%96%87%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/just-electronics-e/SHA256SUMS) 保留。
 
 ## English scope
 Partial only:2 original complete near-side canopy vertical edge triangles pale gray;2772 neutral. Whole x=-21 plane19 triangles in2 components, canopy2 selected and unrelated stair17 neutral. Front extent tree-obscured, opposite edge/top/underside, mixed pink-white balcony bands, windows, columns and illustration-only front composition neutral. Original2774 triangles and17 immutable files unchanged;no originalOBJ. Capture date unknown,not2026 survey; sameitem/count0/no geometrychanges/no filament test.
