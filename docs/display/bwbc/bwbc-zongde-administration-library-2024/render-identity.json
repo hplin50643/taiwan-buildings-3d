@@ -1,0 +1,120 @@
+{
+  "approved_historical_commit": "6e2ee5f2ca87e2f32a24695090b420da8986acb8",
+  "model_root": "大專校院/福智佛教學院/校本部/buildings/bwbc-zongde-administration-library-2024",
+  "approved_original_readme_sha256": "c1a5ad3527a80a836626f1f1cfe3d90eecdc0f1054bc28c2d9848361ee497886",
+  "approved_original_readme_bytes": 5799,
+  "approved_original_manifest_sha256": "c1b6722a8158bc2aa459856fe5d3bc0d318beaa9888ca87ed39a7a15ab0f83ce",
+  "approved_historical_manifest_total_bytes": 83459945,
+  "archived_readme_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/6e2ee5f2ca87e2f32a24695090b420da8986acb8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%A6%8F%E6%99%BA%E4%BD%9B%E6%95%99%E5%AD%B8%E9%99%A2/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/bwbc-zongde-administration-library-2024/README.md",
+  "archived_manifest_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/6e2ee5f2ca87e2f32a24695090b420da8986acb8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%A6%8F%E6%99%BA%E4%BD%9B%E6%95%99%E5%AD%B8%E9%99%A2/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/bwbc-zongde-administration-library-2024/PACKAGE-SHA256.json",
+  "model_stl_sha256": "96481addb2b9ac4144cb5f012f19b57e047106021e93adb5c34df2c00770e1a3",
+  "saved_scene_sha256": "b23047a78d6f25653d8a097461ed78a36bf7890adcfa57bc17e63c7bd798c14a",
+  "source_build_and_procedural_regions_reproduced_exact": true,
+  "renderer": "Blender 4.3.2 CPU Cycles seed 0, 64 samples, one thread, no denoising. Two current display angles re-rendered; only previously approved named text keys removed.",
+  "limits": "Display-only. No physical print or new geometry verification is claimed; original numerical strict result false and all twelve flags retained. All eleven original PNGs and all technical evidence preserved.",
+  "views": {
+    "front": {
+      "png_path": "previews/v17/front.png",
+      "png_bytes": 1014403,
+      "png_sha256": "9c40823c78944bde0f5849ca38ce1c9afaab1bf8529d256d8db47c4720bf5316",
+      "approved_rgba_sha256": "1f512822fb51ac26ec4d1fc02feca89bcedfa813eb1ade2cf979bc1547a08af7",
+      "pinned_original_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6e2ee5f2ca87e2f32a24695090b420da8986acb8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%A6%8F%E6%99%BA%E4%BD%9B%E6%95%99%E5%AD%B8%E9%99%A2/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/bwbc-zongde-administration-library-2024/previews/v17/front.png",
+      "webp_path": "docs/display/catalog/70b63f6a79ced66a6876133b-640.webp",
+      "webp_sha256": "7372a2bd1db274d71c2108e78aabe1a9f6a7b91139b1b2ad7a1b5b22c0b7f079",
+      "webp_bytes": 30664,
+      "webp_decoded_rgba_sha256": "d431fcd705f12899e18c9ae80d36eaaf61c74c8bbece47dda275c25409766f2f",
+      "fresh_renders": {
+        "saved_scene": {
+          "cleaned_png_sha256": "9c40823c78944bde0f5849ca38ce1c9afaab1bf8529d256d8db47c4720bf5316",
+          "approved_cleaned_png_exact": true,
+          "approved_rgba_exact": true,
+          "rgb_mean_absolute_error": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "nonvisual_tEXt_whitelist_removed": [
+            "File",
+            "Date",
+            "Time",
+            "RenderTime",
+            "cycles.ViewLayer.total_time",
+            "cycles.ViewLayer.render_time",
+            "cycles.ViewLayer.synchronization_time"
+          ]
+        },
+        "independently_rendered_from_frozen_stl": {
+          "cleaned_png_sha256": "9c40823c78944bde0f5849ca38ce1c9afaab1bf8529d256d8db47c4720bf5316",
+          "approved_cleaned_png_exact": true,
+          "approved_rgba_exact": true,
+          "rgb_mean_absolute_error": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "nonvisual_tEXt_whitelist_removed": [
+            "File",
+            "Date",
+            "Time",
+            "RenderTime",
+            "cycles.ViewLayer.total_time",
+            "cycles.ViewLayer.render_time",
+            "cycles.ViewLayer.synchronization_time"
+          ]
+        }
+      }
+    },
+    "rear": {
+      "png_path": "previews/v17/rear.png",
+      "png_bytes": 1050723,
+      "png_sha256": "3cdeda9fb0af9c0a863df736d1b9d429575770f778c39a84835f2efb0eaf6f3b",
+      "approved_rgba_sha256": "843f439544099e94d075c5dff97d5b86a97b6122d6904794f6f10bfd75c844c8",
+      "pinned_original_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6e2ee5f2ca87e2f32a24695090b420da8986acb8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%A6%8F%E6%99%BA%E4%BD%9B%E6%95%99%E5%AD%B8%E9%99%A2/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/bwbc-zongde-administration-library-2024/previews/v17/rear.png",
+      "webp_path": "docs/display/bwbc/bwbc-zongde-administration-library-2024/rear-640.webp",
+      "webp_sha256": "c1df5637b4005de89d66a8d4c81593c37c3a938452ce4838ad774c3a5d117b25",
+      "webp_bytes": 34062,
+      "webp_decoded_rgba_sha256": "5d141e7520a1c59a5753c342a9e12af8aae52cc67af438848a214b34bb881606",
+      "fresh_renders": {
+        "saved_scene": {
+          "cleaned_png_sha256": "3cdeda9fb0af9c0a863df736d1b9d429575770f778c39a84835f2efb0eaf6f3b",
+          "approved_cleaned_png_exact": true,
+          "approved_rgba_exact": true,
+          "rgb_mean_absolute_error": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "nonvisual_tEXt_whitelist_removed": [
+            "File",
+            "Date",
+            "Time",
+            "RenderTime",
+            "cycles.ViewLayer.total_time",
+            "cycles.ViewLayer.render_time",
+            "cycles.ViewLayer.synchronization_time"
+          ]
+        },
+        "independently_rendered_from_frozen_stl": {
+          "cleaned_png_sha256": "3cdeda9fb0af9c0a863df736d1b9d429575770f778c39a84835f2efb0eaf6f3b",
+          "approved_cleaned_png_exact": true,
+          "approved_rgba_exact": true,
+          "rgb_mean_absolute_error": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "nonvisual_tEXt_whitelist_removed": [
+            "File",
+            "Date",
+            "Time",
+            "RenderTime",
+            "cycles.ViewLayer.total_time",
+            "cycles.ViewLayer.render_time",
+            "cycles.ViewLayer.synchronization_time"
+          ]
+        }
+      }
+    }
+  },
+  "current_canonical_readme_sha256": "ae2086b6b5aea6d72668df00d793f23a34d28a5fde23c5b9ce55f2d81b243e68"
+}

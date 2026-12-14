@@ -4,7 +4,9 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>![宗德樓正面模型預覽](previews/v17/front.png) | 背面<br>![宗德樓背面模型預覽](previews/v17/rear.png) |  |
+| [![宗德樓正面模型預覽](../../../../../docs/display/catalog/70b63f6a79ced66a6876133b-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6e2ee5f2ca87e2f32a24695090b420da8986acb8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%A6%8F%E6%99%BA%E4%BD%9B%E6%95%99%E5%AD%B8%E9%99%A2/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/bwbc-zongde-administration-library-2024/previews/v17/front.png)<br>正面 | [![宗德樓背面模型預覽](../../../../../docs/display/bwbc/bwbc-zongde-administration-library-2024/rear-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6e2ee5f2ca87e2f32a24695090b420da8986acb8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%A6%8F%E6%99%BA%E4%BD%9B%E6%95%99%E5%AD%B8%E9%99%A2/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/bwbc-zongde-administration-library-2024/previews/v17/rear.png)<br>背面 |  |
+
+點縮圖可開啟固定版本的原尺寸 PNG。[展示圖來源與校驗](../../../../../docs/display/bwbc/bwbc-zongde-administration-library-2024/render-identity.json) · [原發布說明](https://github.com/hplin50643/taiwan-buildings-3d/blob/6e2ee5f2ca87e2f32a24695090b420da8986acb8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%A6%8F%E6%99%BA%E4%BD%9B%E6%95%99%E5%AD%B8%E9%99%A2/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/bwbc-zongde-administration-library-2024/README.md)。
 
 單棟宗德樓的來源約束外觀模型，版本 v17。學校為福智佛教學院，教育部115學年度名錄代碼1R10；建築設計為大藏聯合建築師事務所。未宣稱原建築師或攝影師授權、認可此模型。
 

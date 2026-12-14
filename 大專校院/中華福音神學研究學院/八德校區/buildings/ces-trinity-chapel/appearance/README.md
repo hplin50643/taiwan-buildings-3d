@@ -4,11 +4,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 入口與南側可見表面近似色<br>![正面](previews/front.png) | 背面原幾何，未確認色區保持中性<br>![背面](previews/rear.png) |  |
+| [![正面](../../../../../../docs/display/catalog/3e7c3204c8856dbfd60436fd-640.webp)](previews/front.png?raw=true)<br>入口與南側可見表面近似色 | [![背面](display/rear-640.webp)](previews/rear.png?raw=true)<br>背面原幾何，未確認色區保持中性 | [![頂視](display/top-640.webp)](previews/top.png?raw=true)<br>頂視，屋面飾面未確認 |
+| [![入口局部](display/tower-detail-640.webp)](previews/tower-detail.png?raw=true)<br>入口分片塔與玻璃帷幕局部 |  |  |
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 頂視，屋面飾面未確認<br>![頂視](previews/top.png) | 入口分片塔與玻璃帷幕局部<br>![入口局部](previews/tower-detail.png) |  |
+點擊 WebP 縮圖可開啟原尺寸 PNG；原始渲染與校驗檔保留。
 
 ## 下載與編輯
 
