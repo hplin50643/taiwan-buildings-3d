@@ -1,0 +1,14 @@
+# 海大北寧校區體育館｜局部材色 WebP 預覽
+
+這裡是現行模型的輕量圖集。只呈現中央紅肋朝前中段與小門棚前緣的有限補色，其餘未核實表面保持中性。點圖開啟同角度的 1200 × 900 原始 PNG。
+
+[模型、下載與限制](../../../../大專校院/國立臺灣海洋大學/北寧校區/buildings/ntou-gymnasium/README.md) · [校驗版本說明](../../../../大專校院/國立臺灣海洋大學/北寧校區/buildings/ntou-gymnasium/CHECKSUM-SCOPE.md) · [原始幾何警示](../../../../大專校院/國立臺灣海洋大學/北寧校區/buildings/ntou-gymnasium/INDEPENDENT-REVISION-AUDIT.md) · [圖檔來源校驗](gallery-proof.json)
+
+原嚴格檢查未通過，有限例外及原始工程資料均保留。本圖集不改模型或材質，不是測繪、現況、全館補色或實體試印認證。
+
+| 視角 | 視角 | 視角 |
+| --- | --- | --- |
+| [![總覽](preview-640.webp)](../../../../%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E5%8C%97%E5%AF%A7%E6%A0%A1%E5%8D%80/buildings/ntou-gymnasium/preview.png?raw=true)<br>總覽 | [![背側](rear-640.webp)](../../../../%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E5%8C%97%E5%AF%A7%E6%A0%A1%E5%8D%80/buildings/ntou-gymnasium/rear.png?raw=true)<br>背側 | [![正面](front-640.webp)](../../../../%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E5%8C%97%E5%AF%A7%E6%A0%A1%E5%8D%80/buildings/ntou-gymnasium/front.png?raw=true)<br>正面 |
+| [![背面](back-640.webp)](../../../../%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E5%8C%97%E5%AF%A7%E6%A0%A1%E5%8D%80/buildings/ntou-gymnasium/back.png?raw=true)<br>背面 | [![西側](west-640.webp)](../../../../%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E5%8C%97%E5%AF%A7%E6%A0%A1%E5%8D%80/buildings/ntou-gymnasium/west.png?raw=true)<br>西側 | [![東側](east-640.webp)](../../../../%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E5%8C%97%E5%AF%A7%E6%A0%A1%E5%8D%80/buildings/ntou-gymnasium/east.png?raw=true)<br>東側 |
+| [![頂面](top-640.webp)](../../../../%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E5%8C%97%E5%AF%A7%E6%A0%A1%E5%8D%80/buildings/ntou-gymnasium/top.png?raw=true)<br>頂面 | [![小門棚前緣](entry-detail-640.webp)](../../../../%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E5%8C%97%E5%AF%A7%E6%A0%A1%E5%8D%80/buildings/ntou-gymnasium/entry-detail.png?raw=true)<br>小門棚前緣 | [![小門棚近端](facade-detail-640.webp)](../../../../%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E5%8C%97%E5%AF%A7%E6%A0%A1%E5%8D%80/buildings/ntou-gymnasium/facade-detail.png?raw=true)<br>小門棚近端 |
+| [![小門棚遠端](roof-detail-640.webp)](../../../../%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E5%8C%97%E5%AF%A7%E6%A0%A1%E5%8D%80/buildings/ntou-gymnasium/roof-detail.png?raw=true)<br>小門棚遠端 |  |  |

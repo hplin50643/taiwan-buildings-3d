@@ -1,0 +1,176 @@
+{
+  "source_commit": "758ddc666caf3262123640b66faf23e552ecfb6e",
+  "scope": "Optional current partial-color preview gallery only; signed model delivery, full-size PNGs and prior frozen QA unchanged. Existing overview asset reused.",
+  "method": "640×480 Lanczos, WebP quality 92 (nine new thumbnails; existing signed overview reused); alpha exact after scaling.",
+  "views": {
+    "preview": {
+      "label": "總覽",
+      "source_png": "大專校院/國立臺灣海洋大學/北寧校區/buildings/ntou-gymnasium/preview.png",
+      "source_sha256": "2176341bfceb67f6d105416f0e9b9e5264f399c1991c826a5ced818e184c1d0c",
+      "source_bytes": 695724,
+      "source_rgba_sha256": "ba6db83521ef563941c955fa05731481ca12cb02735c56e2da47418b3e1328b6",
+      "webp": "docs/display/ntou/ntou-gymnasium/preview-640.webp",
+      "webp_sha256": "6ef52b60ba887eb56a8b864593efcd370048b71fad479e48367bd110dd4113a6",
+      "webp_bytes": 6174
+    },
+    "rear": {
+      "label": "背側",
+      "source_png": "大專校院/國立臺灣海洋大學/北寧校區/buildings/ntou-gymnasium/rear.png",
+      "source_sha256": "10961a81e39a9f193baab77407ced4767e38962e4f59415f6bf080d0c36cfb4c",
+      "source_bytes": 694417,
+      "source_rgba_sha256": "1651e49b3242bad02b12fa484c293396d6dabf6dbbeefcb0ffb4b985656e8549",
+      "webp": "docs/display/ntou/ntou-gymnasium/rear-640.webp",
+      "webp_sha256": "f1cf5e7b3766f7860a73918a8c0e1d3bb84d8e724271856e64b2721d52acb5ed",
+      "webp_bytes": 5474
+    },
+    "front": {
+      "label": "正面",
+      "source_png": "大專校院/國立臺灣海洋大學/北寧校區/buildings/ntou-gymnasium/front.png",
+      "source_sha256": "5c5f6c49b371a7404b732af1e32109a259da5d3b8efda7a766e6d7989428b9f4",
+      "source_bytes": 731721,
+      "source_rgba_sha256": "2b2464f821e09b29d33e1f2a7ca5efd0f2b064d98823f2ff0f7a0111625e5cd5",
+      "webp": "docs/display/ntou/ntou-gymnasium/front-640.webp",
+      "webp_sha256": "146385b81a37a72a7396e057f93205214f2bbf1b5c30972eb11e124e07087058",
+      "webp_bytes": 5816
+    },
+    "back": {
+      "label": "背面",
+      "source_png": "大專校院/國立臺灣海洋大學/北寧校區/buildings/ntou-gymnasium/back.png",
+      "source_sha256": "2a659b20b47645a71598176fc1cab05c6beed718948adb55863f8555fea47301",
+      "source_bytes": 719758,
+      "source_rgba_sha256": "b988d5ae4ae9d8f205b93dada46800dd6d8c739b1bc3394ce80668c2be2a012e",
+      "webp": "docs/display/ntou/ntou-gymnasium/back-640.webp",
+      "webp_sha256": "becba58176ebe05d8f9f2e4b582113ee9f65308ea3351de14958ab9e003cbb27",
+      "webp_bytes": 3568
+    },
+    "west": {
+      "label": "西側",
+      "source_png": "大專校院/國立臺灣海洋大學/北寧校區/buildings/ntou-gymnasium/west.png",
+      "source_sha256": "76501fbdb1a5d73d528cbccecc1a44509d4a11488326aea7aae58835e0f7b4ab",
+      "source_bytes": 660899,
+      "source_rgba_sha256": "75ddd009b9e37c211ba324697c8776e20a0796d1868d389198409ad40cbc79e4",
+      "webp": "docs/display/ntou/ntou-gymnasium/west-640.webp",
+      "webp_sha256": "9e36e54fc0637dbb9ea2735f067fd6a614062f378cea72def1cafe65a67a89c1",
+      "webp_bytes": 3114
+    },
+    "east": {
+      "label": "東側",
+      "source_png": "大專校院/國立臺灣海洋大學/北寧校區/buildings/ntou-gymnasium/east.png",
+      "source_sha256": "f926067266406f928ae981a68e899248a04431a4200a35788d35f84b8fae2d4c",
+      "source_bytes": 657217,
+      "source_rgba_sha256": "c32e9b116a07e73dec347d1091378ae7472bbbbda25cf2ac6fe0dd548893bf1e",
+      "webp": "docs/display/ntou/ntou-gymnasium/east-640.webp",
+      "webp_sha256": "9f6e09ed6c760fa92b64130546a662d567e44f0441e141d8883ec25ac3fac183",
+      "webp_bytes": 2940
+    },
+    "top": {
+      "label": "頂面",
+      "source_png": "大專校院/國立臺灣海洋大學/北寧校區/buildings/ntou-gymnasium/top.png",
+      "source_sha256": "bffebd4eace7a6cd09d4053a336884f5913dff3862ed658b835e1af878a0242c",
+      "source_bytes": 1116479,
+      "source_rgba_sha256": "9cfe8ca71d7f5ecb3747f9176b2931b3146cbcf879fec5f1fa3d1ef759afe789",
+      "webp": "docs/display/ntou/ntou-gymnasium/top-640.webp",
+      "webp_sha256": "9e9be146e2031ccd465b7b59c055bbf13774a571f9eaeab2bdb10237e159b103",
+      "webp_bytes": 5226
+    },
+    "entry-detail": {
+      "label": "小門棚前緣",
+      "source_png": "大專校院/國立臺灣海洋大學/北寧校區/buildings/ntou-gymnasium/entry-detail.png",
+      "source_sha256": "8db7a9bd1cba16a8e04a97698e70b4e25339e0f3035fc804c8ff389648f473ca",
+      "source_bytes": 1678238,
+      "source_rgba_sha256": "05fd5f93c55beba4fcaeb4de6dbb9d41d7c7a9c0a9d8f3b0b8317ffe1b7ca5ce",
+      "webp": "docs/display/ntou/ntou-gymnasium/entry-detail-640.webp",
+      "webp_sha256": "fd1df211ca2430fc8633166dca3ec90b9a03111ef4a95ad6e25cdbd6e73dc4f7",
+      "webp_bytes": 20890
+    },
+    "facade-detail": {
+      "label": "小門棚近端",
+      "source_png": "大專校院/國立臺灣海洋大學/北寧校區/buildings/ntou-gymnasium/facade-detail.png",
+      "source_sha256": "cad0736162553254953d59157d885b6bfa041957964eca3ee8a2c1c0f2debd74",
+      "source_bytes": 1669389,
+      "source_rgba_sha256": "f7f2993981264c3944f4d6da9948eb9a58909eb0a1a5655490b88e0d80c1c5c3",
+      "webp": "docs/display/ntou/ntou-gymnasium/facade-detail-640.webp",
+      "webp_sha256": "a881897469bebe014b6a359de092460e27d4e2eb3d63e7c08052d0871fad44b2",
+      "webp_bytes": 19188
+    },
+    "roof-detail": {
+      "label": "小門棚遠端",
+      "source_png": "大專校院/國立臺灣海洋大學/北寧校區/buildings/ntou-gymnasium/roof-detail.png",
+      "source_sha256": "87236145975678f9342151284830c611255540d664ab101f111ec9769c7111fd",
+      "source_bytes": 1687764,
+      "source_rgba_sha256": "6a8cadb14946fb7b2b0b800cae8d310a69639a64a2edac2559c52d49f633d73e",
+      "webp": "docs/display/ntou/ntou-gymnasium/roof-detail-640.webp",
+      "webp_sha256": "8f612af71069476708c343d7249bf4d1c23f43cfb8bd5ece688ec86848241a7a",
+      "webp_bytes": 24076
+    }
+  },
+  "native_blender": "4.3.2",
+  "pinned_delivery_qa": "大專校院/國立臺灣海洋大學/北寧校區/buildings/ntou-gymnasium/CENTRAL-RIB-FRONT-DELIVERY-QA.json",
+  "pinned_delivery_sha256": "a8bd1b95d667b16f3cd1630ffe0f077d4a4efdb7c010e52f39c23961949169df",
+  "native_current_renderer": {
+    "preview": {
+      "bytes_equal": false,
+      "rgba_equal": true,
+      "png_image_data_equal": true,
+      "all_nontext_png_chunks_equal": true
+    },
+    "rear": {
+      "bytes_equal": false,
+      "rgba_equal": true,
+      "png_image_data_equal": true,
+      "all_nontext_png_chunks_equal": true
+    },
+    "front": {
+      "bytes_equal": false,
+      "rgba_equal": true,
+      "png_image_data_equal": true,
+      "all_nontext_png_chunks_equal": true
+    },
+    "back": {
+      "bytes_equal": false,
+      "rgba_equal": true,
+      "png_image_data_equal": true,
+      "all_nontext_png_chunks_equal": true
+    },
+    "west": {
+      "bytes_equal": false,
+      "rgba_equal": true,
+      "png_image_data_equal": true,
+      "all_nontext_png_chunks_equal": true
+    },
+    "east": {
+      "bytes_equal": false,
+      "rgba_equal": true,
+      "png_image_data_equal": true,
+      "all_nontext_png_chunks_equal": true
+    },
+    "top": {
+      "bytes_equal": false,
+      "rgba_equal": true,
+      "png_image_data_equal": true,
+      "all_nontext_png_chunks_equal": true
+    },
+    "entry-detail": {
+      "bytes_equal": false,
+      "rgba_equal": true,
+      "png_image_data_equal": true,
+      "all_nontext_png_chunks_equal": true
+    },
+    "facade-detail": {
+      "bytes_equal": false,
+      "rgba_equal": true,
+      "png_image_data_equal": true,
+      "all_nontext_png_chunks_equal": true
+    },
+    "roof-detail": {
+      "bytes_equal": false,
+      "rgba_equal": true,
+      "png_image_data_equal": true,
+      "all_nontext_png_chunks_equal": true
+    }
+  },
+  "display_totals": {
+    "source_bytes": 10311606,
+    "display_bytes": 96466
+  }
+}
