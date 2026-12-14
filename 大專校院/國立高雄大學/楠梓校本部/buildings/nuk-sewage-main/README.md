@@ -2,11 +2,12 @@
 
 ## 模型預覽
 
-| 主視角 | 主入口立面 | 推定另一短端局部 |
-|---|---|---|
-| ![](previews/front.png) | ![](previews/front_elevation.png) | ![](previews/inferred_rear.png) |
-| 遮蔽長側中性處理 | 頂視圖 | 方罩細節 |
-| ![](previews/neutral_long_side.png) | ![](previews/top.webp) | ![](previews/roof_detail.webp) |
+| 實際模型 | 實際模型 | 實際模型 |
+| :---: | :---: | :---: |
+| [![主視角](../../../../../docs/display/catalog/91ef9ea1d76d29a6fde71732-640.webp)](previews/front.png?raw=true)<br>主視角 | [![主入口立面](previews/readme-front_elevation-640.webp)](previews/front_elevation.png?raw=true)<br>主入口立面 | [![推定另一短端局部](previews/readme-inferred_rear-640.webp)](previews/inferred_rear.png?raw=true)<br>推定另一短端局部 |
+| [![遮蔽長側中性處理](previews/readme-neutral_long_side-640.webp)](previews/neutral_long_side.png?raw=true)<br>遮蔽長側中性處理 | [![頂視圖](previews/top.webp)](previews/top.webp?raw=true)<br>頂視圖 | [![方罩細節](previews/roof_detail.webp)](previews/roof_detail.webp?raw=true)<br>方罩細節 |
+
+其中 4 張改用最長邊 640 像素的 WebP 縮圖。點圖可開啟對應的原尺寸檔；視角、原檔、模型與 QA 證據不變。
 
 此模型只呈現官方歷史照片中的地上主建物，不是整座污水／中水處理場、現況測繪、精確全棟復原或運作設備模型。沒有地下池槽、前方花台／水池、管路、植栽及室內機電。未攝清楚的長側採中性封閉，不能把空白牆當成已確認的實景。
 

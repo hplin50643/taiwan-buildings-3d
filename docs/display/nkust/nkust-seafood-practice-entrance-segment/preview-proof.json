@@ -1,0 +1,247 @@
+{
+  "baseline": "f1430e5d6f3c13c9cad0a1ef7032bc49519fe505",
+  "package": "大專校院/國立高雄科技大學/楠梓校區/buildings/nkust-seafood-practice-entrance-segment",
+  "signed_saved_scene_sha256": "2bf0fb771850e6e757f0f89dbaddd712ddc7d1eeff95e93335b327a8ecf1be1a",
+  "signed_mesh_sha256": "7f6d346258f55dd193921c61a2dcb567e36e66bef08854bfa2f632832002a55c",
+  "signed_native_render_script_sha256": "ecda8a46776860f41c98e5be14d054c8ee7708216fe707703628dfa5c68b5f56",
+  "native_scene_checks": {
+    "status": "PASS",
+    "checks": {
+      "mesh_vertices_match": true,
+      "mesh_faces_exact": true,
+      "mesh_sha_property_matches": true,
+      "scale_property": true,
+      "camera_exists": true,
+      "triangulated": true,
+      "historical_notice_exists": true,
+      "material_indices_match": true,
+      "three_material_slots": true,
+      "shader_0": true,
+      "shader_1": true,
+      "shader_2": true,
+      "saved_camera_full_model_margin": true
+    },
+    "mesh_sha256": "7f6d346258f55dd193921c61a2dcb567e36e66bef08854bfa2f632832002a55c"
+  },
+  "renderer": "Blender 4.3.2 stock four threads, current signed mesh, palette and script. All ten rendered views match published original decoded RGBA exactly.",
+  "encoder": "Pillow Lanczos 640×480 WebP quality 92 method 6, alpha bytes preserved after resizing",
+  "views": [
+    {
+      "angle": "preview",
+      "label": "前斜視",
+      "source": "大專校院/國立高雄科技大學/楠梓校區/buildings/nkust-seafood-practice-entrance-segment/preview.png",
+      "source_git_blob": "d87910c88fe74991a859109acf43d1c063852094",
+      "source_sha256": "c5c80465bfa3867f1af6a87015ec2384adbfabc76946d97fee3d9fdaef260352",
+      "source_rgba_sha256": "5e2f363e5a96430c692c2c782841340bf0335c137f6f85b875b5e830f84f4ee8",
+      "source_bytes": 782589,
+      "dimensions": [
+        1200,
+        900
+      ],
+      "native_rgba_exact": true,
+      "thumb_path": "大專校院/國立高雄科技大學/楠梓校區/buildings/nkust-seafood-practice-entrance-segment/previews/overview/preview-640.webp",
+      "thumb_sha256": "c756deb026357a2c661c51bbd5867993b9456d05a98937cbcf52907c1ffc9b75",
+      "thumb_bytes": 10366,
+      "thumb_size": [
+        640,
+        480
+      ]
+    },
+    {
+      "angle": "rear",
+      "label": "後斜視",
+      "source": "大專校院/國立高雄科技大學/楠梓校區/buildings/nkust-seafood-practice-entrance-segment/rear.png",
+      "source_git_blob": "06b9a118f4fc03af035f303ea9e4b4ea312d1e08",
+      "source_sha256": "ef5628677d96480b126b01c2a31092128034e5166c2a36ce652a4d8dc86d3157",
+      "source_rgba_sha256": "ffa02630debfa285a559316e2cce820787557208c2da18ba064343e820e4aec4",
+      "source_bytes": 726338,
+      "dimensions": [
+        1200,
+        900
+      ],
+      "native_rgba_exact": true,
+      "thumb_path": "docs/display/nkust/nkust-seafood-practice-entrance-segment/rear-640.webp",
+      "thumb_sha256": "57ba594b1e07f4d15da497d0f6937ae4945580645691ed787d9160ef7c3f4fe9",
+      "thumb_bytes": 5288,
+      "thumb_size": [
+        640,
+        480
+      ]
+    },
+    {
+      "angle": "front",
+      "label": "正面",
+      "source": "大專校院/國立高雄科技大學/楠梓校區/buildings/nkust-seafood-practice-entrance-segment/front.png",
+      "source_git_blob": "30dcd75c6a796e9d4d4fe2fbc37b629ff3e7ea58",
+      "source_sha256": "c3403fa075cda35816da8aec6cefde94ca2eadb56216a9a3bc490841044e6bc9",
+      "source_rgba_sha256": "ce498d9898fb23e9c07fce5aa5b5a016e28173af9ca42f67cbeb03a610be5e5b",
+      "source_bytes": 890639,
+      "dimensions": [
+        1200,
+        900
+      ],
+      "native_rgba_exact": true,
+      "thumb_path": "docs/display/nkust/nkust-seafood-practice-entrance-segment/front-640.webp",
+      "thumb_sha256": "4632f2d5ddf7627eac0c6485d22fb378a2bdcfe3a8a8ca933e6cf03548ab0c97",
+      "thumb_bytes": 10830,
+      "thumb_size": [
+        640,
+        480
+      ]
+    },
+    {
+      "angle": "back",
+      "label": "背面",
+      "source": "大專校院/國立高雄科技大學/楠梓校區/buildings/nkust-seafood-practice-entrance-segment/back.png",
+      "source_git_blob": "36072727262782cd53aa6a10e1a8634a082c95c3",
+      "source_sha256": "22c53bf6f0f526163dc6a28328f3402404a9405cff7cb21100dfbad5dfa63173",
+      "source_rgba_sha256": "afa97b72e833891b53b7bec5728d74f215cd6dcfd6d6b4ecc915495d1df30b96",
+      "source_bytes": 860527,
+      "dimensions": [
+        1200,
+        900
+      ],
+      "native_rgba_exact": true,
+      "thumb_path": "docs/display/nkust/nkust-seafood-practice-entrance-segment/back-640.webp",
+      "thumb_sha256": "de626c7bef604b24a69d1055213e1ff4218691f0c24f80e71b928bdc03dfa372",
+      "thumb_bytes": 4744,
+      "thumb_size": [
+        640,
+        480
+      ]
+    },
+    {
+      "angle": "west",
+      "label": "西側",
+      "source": "大專校院/國立高雄科技大學/楠梓校區/buildings/nkust-seafood-practice-entrance-segment/west.png",
+      "source_git_blob": "bbadd6325caeb0f21fb312bae061d2cb4bfbe5b4",
+      "source_sha256": "04d999fc89d02a4aaedd48e68acf28e657927fb5bc809524244d19c12b1d5b78",
+      "source_rgba_sha256": "d1f1725aee73561575d1237ae9cfafafbae3c380367a7cc2c1bf4e4e9a633b1e",
+      "source_bytes": 702022,
+      "dimensions": [
+        1200,
+        900
+      ],
+      "native_rgba_exact": true,
+      "thumb_path": "docs/display/nkust/nkust-seafood-practice-entrance-segment/west-640.webp",
+      "thumb_sha256": "f72e159923021c7593b43c3a17a56945230d1527051c4f87e6cbe656d3aaae0a",
+      "thumb_bytes": 3968,
+      "thumb_size": [
+        640,
+        480
+      ]
+    },
+    {
+      "angle": "east",
+      "label": "東側",
+      "source": "大專校院/國立高雄科技大學/楠梓校區/buildings/nkust-seafood-practice-entrance-segment/east.png",
+      "source_git_blob": "798d19d1330a9e3152a9956699e7e2e48eb0653f",
+      "source_sha256": "9deed4c0fa69390f36b1e5dacbec00c37f2ab5ca2e7326552670fe15674a50c2",
+      "source_rgba_sha256": "6d84d3609b2cf569350e50411d38aec5bb9939db8f12d1ccf8c6fb30c3af4122",
+      "source_bytes": 683360,
+      "dimensions": [
+        1200,
+        900
+      ],
+      "native_rgba_exact": true,
+      "thumb_path": "docs/display/nkust/nkust-seafood-practice-entrance-segment/east-640.webp",
+      "thumb_sha256": "3e98cc457e6481fa5fb0614563b7f812abc3ba4d73e77819e6aae979c55e3a10",
+      "thumb_bytes": 2974,
+      "thumb_size": [
+        640,
+        480
+      ]
+    },
+    {
+      "angle": "top",
+      "label": "頂視",
+      "source": "大專校院/國立高雄科技大學/楠梓校區/buildings/nkust-seafood-practice-entrance-segment/top.png",
+      "source_git_blob": "341fc5452372961758a8dbc4f8ff43489da8984c",
+      "source_sha256": "897379eb142a674a8cd7f8261b03dbe9ab9021e09ae2c1a9b424435b390fe4ba",
+      "source_rgba_sha256": "84896a156e156971db1996935eb28ee9cdb99cc99ec3ab6658be1e205cbe8e08",
+      "source_bytes": 1053014,
+      "dimensions": [
+        1200,
+        900
+      ],
+      "native_rgba_exact": true,
+      "thumb_path": "docs/display/nkust/nkust-seafood-practice-entrance-segment/top-640.webp",
+      "thumb_sha256": "53d165b17f226885da3f38ca83645fde93d7acb7347693bd98738ce50631a8a3",
+      "thumb_bytes": 4990,
+      "thumb_size": [
+        640,
+        480
+      ]
+    },
+    {
+      "angle": "entry-detail",
+      "label": "西入口",
+      "source": "大專校院/國立高雄科技大學/楠梓校區/buildings/nkust-seafood-practice-entrance-segment/entry-detail.png",
+      "source_git_blob": "07d53faea1744a5fe19c6aa9378fb578c3ed5cc4",
+      "source_sha256": "07c15e51067db7f1959c0dd83711926efa394a92656424f0e5ed95c14819f051",
+      "source_rgba_sha256": "f5a86ece4c72fe725585078d8b8332c473fc72544a8b7f9a605fd9911a19666a",
+      "source_bytes": 1382822,
+      "dimensions": [
+        1200,
+        900
+      ],
+      "native_rgba_exact": true,
+      "thumb_path": "docs/display/nkust/nkust-seafood-practice-entrance-segment/entry-detail-640.webp",
+      "thumb_sha256": "4a8d5435e19aca341e1654fd3123c2c1456042bfbf9415adc75817adc990032d",
+      "thumb_bytes": 19982,
+      "thumb_size": [
+        640,
+        480
+      ]
+    },
+    {
+      "angle": "facade-detail",
+      "label": "頂欄外面",
+      "source": "大專校院/國立高雄科技大學/楠梓校區/buildings/nkust-seafood-practice-entrance-segment/facade-detail.png",
+      "source_git_blob": "5fcb255ab2bd6f59b807c6533e071f249eb91c2a",
+      "source_sha256": "379cd795f2227a257b3c91e71db1a13d2a2db7707dc3ad7761be74279ee4d5de",
+      "source_rgba_sha256": "b27d1f91ab2bf84a6e0593717e3fd8f299706f0a795017d5fe5a1ab90fd36ce1",
+      "source_bytes": 1253660,
+      "dimensions": [
+        1200,
+        900
+      ],
+      "native_rgba_exact": true,
+      "thumb_path": "docs/display/nkust/nkust-seafood-practice-entrance-segment/facade-detail-640.webp",
+      "thumb_sha256": "85cedac260181305b294bc3b304890800754f361f908513df609f0ba802ab1e9",
+      "thumb_bytes": 15120,
+      "thumb_size": [
+        640,
+        480
+      ]
+    },
+    {
+      "angle": "roof-detail",
+      "label": "中性屋部",
+      "source": "大專校院/國立高雄科技大學/楠梓校區/buildings/nkust-seafood-practice-entrance-segment/roof-detail.png",
+      "source_git_blob": "a06991af7f088be2d92305d67b5a6b83d80a16bb",
+      "source_sha256": "64be35fd40d57d95eb89f9c541d8084cdc92affdb4b665cdcdeb493d1d9f1cf6",
+      "source_rgba_sha256": "d9ed2fcbfc11d8b95355b4d614af33d23a31682f5204a64467060b22943b2f11",
+      "source_bytes": 1205966,
+      "dimensions": [
+        1200,
+        900
+      ],
+      "native_rgba_exact": true,
+      "thumb_path": "docs/display/nkust/nkust-seafood-practice-entrance-segment/roof-detail-640.webp",
+      "thumb_sha256": "f541492cf260ab003c227fab0bc1583bf86c3fb8135fcf095ced2a3871121ac6",
+      "thumb_bytes": 9730,
+      "thumb_size": [
+        640,
+        480
+      ]
+    }
+  ],
+  "metrics": {
+    "canonical_converted": 0,
+    "gallery_views": 10,
+    "new_thumbnails": 9,
+    "original_bytes": 9540937,
+    "webp_bytes": 87992
+  }
+}
