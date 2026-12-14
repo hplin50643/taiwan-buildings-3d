@@ -1,0 +1,182 @@
+{
+  "source_commit": "c184969d22d755720737787d06add4a56f33086c",
+  "model_path": "../../buildings/meiho-meiho-sc",
+  "model_package_unchanged": true,
+  "active_original_ledger_sha256": "a7523b219194f3f57cf97ea381c05bea5751bdf8a437dd78093c70401cbd11cd",
+  "historical_freeze_sha256": "933a7138de18a2f5e5d95b7ce1aa8437a547e639e6927c6821765354c80f22b5",
+  "source_scene_sha256": "802b1b3d80fd6967ded8c4216a438d7b03edd29aa8cdc3d5a6908641f426ca0a",
+  "source_color_mesh_sha256": "480262f3670da12c9456ce8405dd58affaf5e35c4052da96bfe8a9fbc1f30285",
+  "independent_rebuild_exact": [
+    "model.stl",
+    "color-mesh.npz",
+    "palette.json",
+    "appearance.3mf ZIP payloads"
+  ],
+  "rebuild_3mf_payloads_sha256": {
+    "3D/3dmodel.model": "51790986e8486e0479314734eee9f672f784ff33e6c5a0e342a6a12be2791127",
+    "[Content_Types].xml": "b64b4f60185ce8fed5251ed59ebb225bdc1ad22bcd23a580656d60cb0cdf004d",
+    "_rels/.rels": "16320c5e9ae02d96c5be0452dda9c06b74425de791265c66dd4e8618cb2a43d7"
+  },
+  "renderer": "Blender 4.3.2, Cycles, 48 samples",
+  "native_saved_scene_preview_rgba_exact": true,
+  "native_unchanged_author_scene_10_view_rgba_exact": true,
+  "material_scope": {
+    "original_triangles": 1992,
+    "limited_lower_eave_colored_triangles": 2,
+    "neutral_triangles": 1990
+  },
+  "view_data": {
+    "preview": {
+      "original": "../../buildings/meiho-meiho-sc/preview.png",
+      "png_sha256": "75dfe536536a6000a9a8ce2753d0736ebc14f6081909a5e138a34efdd078b0bd",
+      "pixel_rgba_sha256": "60fd973875ed635b57dc93fcecc0512097a1c004d9f8a1d48ce4e0c71bb949ba",
+      "png_bytes": 807279,
+      "native_whole_png_byte_exact": false,
+      "native_nonmetadata_png_exact": true,
+      "webp": "../../../../../docs/display/catalog/27fb0d8d5ad0db2edda5f054-640.webp",
+      "webp_sha256": "45f3ecc3d29ad1abe248b7b2be7f7dae5c95597a81527e73b3dff9e67f34eb50",
+      "webp_bytes": 9820,
+      "size": [
+        640,
+        480
+      ]
+    },
+    "rear": {
+      "original": "../../buildings/meiho-meiho-sc/rear.png",
+      "png_sha256": "1e4a3aba48cac31c376d3741545290cc2ed040c8be4497877ea1a31c28abfc58",
+      "pixel_rgba_sha256": "127180e5e63baace3bc5c4ecd3a02ba94e5aab5687ead343caccb952608adf09",
+      "png_bytes": 766789,
+      "native_whole_png_byte_exact": false,
+      "native_nonmetadata_png_exact": true,
+      "webp": "rear-640.webp",
+      "webp_sha256": "44f15669842a670378c6ba6df85f4f7810fbc48c37b67c81da99cba4dc951615",
+      "webp_bytes": 5440,
+      "size": [
+        640,
+        480
+      ]
+    },
+    "front": {
+      "original": "../../buildings/meiho-meiho-sc/front.png",
+      "png_sha256": "6c7235315c87bcd5afd093390753135e7d44ca1c6b2ac8405ba6f959024e64a4",
+      "pixel_rgba_sha256": "ad1b87210d29bfaac23ccccadd253c7240bc0e8f1feeab4609e4f65de66ee120",
+      "png_bytes": 965348,
+      "native_whole_png_byte_exact": false,
+      "native_nonmetadata_png_exact": true,
+      "webp": "front-640.webp",
+      "webp_sha256": "2254e98e1d74b4550575e4c4a2938e376caeadfa93116e94017cc59200974589",
+      "webp_bytes": 11254,
+      "size": [
+        640,
+        480
+      ]
+    },
+    "back": {
+      "original": "../../buildings/meiho-meiho-sc/back.png",
+      "png_sha256": "db99bda5727681b70e86c62a995de07a4533a5f7525050ced0ee6c5258c1674b",
+      "pixel_rgba_sha256": "a7125bae05b1d749b970bcd3adc3aeecd34438249473507069e847bbd996f88a",
+      "png_bytes": 895540,
+      "native_whole_png_byte_exact": false,
+      "native_nonmetadata_png_exact": true,
+      "webp": "back-640.webp",
+      "webp_sha256": "64f8c867dcc70506100eb23ff7cc0b076ad12a9c6eaa6516f45d047fbee12a76",
+      "webp_bytes": 3018,
+      "size": [
+        640,
+        480
+      ]
+    },
+    "west": {
+      "original": "../../buildings/meiho-meiho-sc/west.png",
+      "png_sha256": "90a4115ddaf679046da36d77eff40114171d718bdb1a91c7f2a9eb4079596b06",
+      "pixel_rgba_sha256": "74212ee3302eb1d6b99c4123045b2c0f5a5731b26292ae65e23d3e68c930ab1c",
+      "png_bytes": 723068,
+      "native_whole_png_byte_exact": false,
+      "native_nonmetadata_png_exact": true,
+      "webp": "west-640.webp",
+      "webp_sha256": "fdb436e0987c16ec47ac333ccf9581478a2e1e2289838c99bbc0b30f978cec76",
+      "webp_bytes": 3146,
+      "size": [
+        640,
+        480
+      ]
+    },
+    "east": {
+      "original": "../../buildings/meiho-meiho-sc/east.png",
+      "png_sha256": "95f2d4cf9ac5fdc0a11f87c9c04321a54e1e682548e1e596c72c86154f01fb08",
+      "pixel_rgba_sha256": "41e9a02b386607bc103c2e923a0176b80057cbcb4b004928606d4f302ea54b5c",
+      "png_bytes": 721598,
+      "native_whole_png_byte_exact": false,
+      "native_nonmetadata_png_exact": true,
+      "webp": "east-640.webp",
+      "webp_sha256": "b6ee0e10bea11785b2cc7de4bf04cef126482519022e98a560810ac0d8d43d30",
+      "webp_bytes": 3732,
+      "size": [
+        640,
+        480
+      ]
+    },
+    "top": {
+      "original": "../../buildings/meiho-meiho-sc/top.png",
+      "png_sha256": "3a58e41bb14efa79d52f7480be38ed2d606ec0ffd5b45c06c912da6c5dc12f38",
+      "pixel_rgba_sha256": "a53889a741f31a26695ed61c6b5ba05c53f3d97ae0d55d762aa9dc2122e91591",
+      "png_bytes": 1120469,
+      "native_whole_png_byte_exact": false,
+      "native_nonmetadata_png_exact": true,
+      "webp": "top-640.webp",
+      "webp_sha256": "acc31aea3728e17273174753a9fcf89e009958e4737148a10f15a8ecf5ee7817",
+      "webp_bytes": 3460,
+      "size": [
+        640,
+        480
+      ]
+    },
+    "entry-detail": {
+      "original": "../../buildings/meiho-meiho-sc/entry-detail.png",
+      "png_sha256": "4aecfb029b016c3a8c8fbf7564ca3159b0caf373966d633abe3c277964950cc3",
+      "pixel_rgba_sha256": "f582f58607066c28e5595fd9796eff4ff0100a51576b91080bacac7e69c8cc8c",
+      "png_bytes": 1206774,
+      "native_whole_png_byte_exact": false,
+      "native_nonmetadata_png_exact": true,
+      "webp": "entry-detail-640.webp",
+      "webp_sha256": "ed7b753c8aab0803aa6a6fa1a6a862bd705bc73fadf0e993ff2af2fa06ddb52e",
+      "webp_bytes": 12224,
+      "size": [
+        640,
+        480
+      ]
+    },
+    "facade-detail": {
+      "original": "../../buildings/meiho-meiho-sc/facade-detail.png",
+      "png_sha256": "f2d8043199cc74ce092d1ae93f7539189982b11a19d0a72336c131e2534cee8d",
+      "pixel_rgba_sha256": "8063a580724d18995bac23210da70238c440b500e3d5d5ec0dd96e43dcdba06e",
+      "png_bytes": 1163437,
+      "native_whole_png_byte_exact": false,
+      "native_nonmetadata_png_exact": true,
+      "webp": "facade-detail-640.webp",
+      "webp_sha256": "0cea0e0fd8d6ef1aecb3354af8e41aab6caa3c78c4e3a9d4228e4b699b9eb659",
+      "webp_bytes": 8362,
+      "size": [
+        640,
+        480
+      ]
+    },
+    "roof-detail": {
+      "original": "../../buildings/meiho-meiho-sc/roof-detail.png",
+      "png_sha256": "5d63ad8f1a0e00928e41323900755865f30ec071628db69ff8f8e9cf89fe75ed",
+      "pixel_rgba_sha256": "224a1f8e1d62b3cf7b04812e6bbac04932b4d82d14452c2a7be0df1843b7769b",
+      "png_bytes": 1344442,
+      "native_whole_png_byte_exact": false,
+      "native_nonmetadata_png_exact": true,
+      "webp": "roof-detail-640.webp",
+      "webp_sha256": "608d16c8f6e38ec6a1967762b3f2a51814e231416858811bbaafb9c61481c81e",
+      "webp_bytes": 13628,
+      "size": [
+        640,
+        480
+      ]
+    }
+  },
+  "original_inline_bytes": 9714744,
+  "new_inline_bytes": 74084
+}

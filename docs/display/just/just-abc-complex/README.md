@@ -1,0 +1,12 @@
+# 景文科技大學 ABC 連體群｜現行局部補色圖集
+
+此頁使用現行模型的 WebP 縮圖。點圖可開啟同角度的原尺寸 PNG；原始模型、原預覽與校驗紀錄均保留。[模型與限制](../../../../大專校院/景文科技大學/校本部/buildings/just-abc-complex/README.md) · [局部材色 3MF](../../../../大專校院/景文科技大學/校本部/buildings/just-abc-complex/appearance.3mf) · [原模型 SHA256SUMS](../../../../大專校院/景文科技大學/校本部/buildings/just-abc-complex/SHA256SUMS) · [十視圖渲染核對](render-proof.json)。
+
+商管二館 A、行政 B、商管一館 C 為同一連體建築群。局部暖棕只涵蓋入口雨庇弧形與兩條直前緣的 **64 個原三角面**；屋面、柱牆、山牆、玻璃與其餘未核實處仍維持中性，不代表實景材色。這是外觀近似，不是現況測繪，未實體試印。最後三張為雨庇前緣細節。
+
+| 現版模型預覽 | 現版模型預覽 | 現版模型預覽 |
+| :---: | :---: | :---: |
+| [![總覽](../../catalog/c58877bf88d4423c69faf7c4-640.webp)](../../../../大專校院/景文科技大學/校本部/buildings/just-abc-complex/preview.png?raw=true)<br>**總覽** | [![背側](rear-640.webp)](../../../../大專校院/景文科技大學/校本部/buildings/just-abc-complex/rear.png?raw=true)<br>**背側** | [![正面](front-640.webp)](../../../../大專校院/景文科技大學/校本部/buildings/just-abc-complex/front.png?raw=true)<br>**正面** |
+| [![背面](back-640.webp)](../../../../大專校院/景文科技大學/校本部/buildings/just-abc-complex/back.png?raw=true)<br>**背面** | [![西側](west-640.webp)](../../../../大專校院/景文科技大學/校本部/buildings/just-abc-complex/west.png?raw=true)<br>**西側** | [![東側](east-640.webp)](../../../../大專校院/景文科技大學/校本部/buildings/just-abc-complex/east.png?raw=true)<br>**東側** |
+| [![頂面](top-640.webp)](../../../../大專校院/景文科技大學/校本部/buildings/just-abc-complex/top.png?raw=true)<br>**頂面** | [![入口雨庇](entry-detail-640.webp)](../../../../大專校院/景文科技大學/校本部/buildings/just-abc-complex/entry-detail.png?raw=true)<br>**入口雨庇** | [![左接縫](facade-detail-640.webp)](../../../../大專校院/景文科技大學/校本部/buildings/just-abc-complex/facade-detail.png?raw=true)<br>**左接縫** |
+| [![右接縫](roof-detail-640.webp)](../../../../大專校院/景文科技大學/校本部/buildings/just-abc-complex/roof-detail.png?raw=true)<br>**右接縫** |  |  |

@@ -1,0 +1,227 @@
+{
+  "source_main": "c184969d22d755720737787d06add4a56f33086c",
+  "source_package": "大專校院/國立高雄科技大學/建工校區/buildings/nkust-jianggong-administration-central-segment",
+  "signed_model_mesh_sha256": "d5d3a10282257995acd4e7501135de80a80a1288bf1909a8f4255d1ad14e9e79",
+  "signed_saved_scene_sha256": "dcbfab4eaa616a983d616a6f42a69cf6e8effc5040097595d7347415ca287b5c",
+  "model_scope": {
+    "triangles": 18016,
+    "confirmed_or_bounded_color_faces": 560,
+    "neutral_unverified_faces": 17456,
+    "new_central_column_faces": 32,
+    "existing_curved_band_faces": 528,
+    "fully_colored_exterior": false
+  },
+  "native_scene_checks": {
+    "status": "PASS",
+    "checks": {
+      "mesh_vertices_match": true,
+      "mesh_faces_exact": true,
+      "mesh_sha_property_matches": true,
+      "scale_property": true,
+      "camera_exists": true,
+      "triangulated": true,
+      "historical_notice_exists": true,
+      "material_indices_match": true,
+      "three_material_slots": true,
+      "shader_0": true,
+      "shader_1": true,
+      "shader_2": true,
+      "saved_camera_full_model_margin": true
+    },
+    "mesh_sha256": "d5d3a10282257995acd4e7501135de80a80a1288bf1909a8f4255d1ad14e9e79"
+  },
+  "encoder": "Pillow Lanczos 640×480 WebP quality 92 method 6; frontend thumbnail exact existing published encode; click original PNG",
+  "renderer": "Blender 4.3.2 stock four threads with current published render script, geometry and palette; exact decoded RGBA all views",
+  "views": [
+    {
+      "angle": "preview",
+      "label": "前斜視",
+      "source": "大專校院/國立高雄科技大學/建工校區/buildings/nkust-jianggong-administration-central-segment/preview.png",
+      "source_git_blob": "a699295d09f7085bdeeb36248589b235d2dabaa3",
+      "source_sha256": "bb6db64c628d88d32b99c2e8673b1caefd3322165e37d5d100d00eb73604e4a8",
+      "source_bytes": 916619,
+      "source_rgba_sha256": "a9d1f9fe81b5526cc3f9cdccdf61bba7c77e0181e2e1b698825e2bee052d6a27",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "native_png_match": false,
+      "native_non_text_chunks_match": true,
+      "native_rgba_match": true,
+      "thumb_path": "大專校院/國立高雄科技大學/建工校區/buildings/nkust-jianggong-administration-central-segment/previews/overview/preview-640.webp",
+      "thumb_sha256": "a0ec95f9a97b04b7e1817228098e5644f27163277a2d3c766a8dfb948128a2db",
+      "thumb_bytes": 13804
+    },
+    {
+      "angle": "rear",
+      "label": "後斜視",
+      "source": "大專校院/國立高雄科技大學/建工校區/buildings/nkust-jianggong-administration-central-segment/rear.png",
+      "source_git_blob": "a42de27b786543d0306644b99faf3393e7f4f2cf",
+      "source_sha256": "1408c60629848726ba5d631ecb6bfeaad9b124489ec91f0e51712fdb8165b805",
+      "source_bytes": 910381,
+      "source_rgba_sha256": "141a470e8bd3c8ef8a3535763c9aab307072ce4e0802d7a7719f4b4c0ded37bd",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "native_png_match": false,
+      "native_non_text_chunks_match": true,
+      "native_rgba_match": true,
+      "thumb_path": "docs/display/nkust/nkust-jianggong-administration-central-segment/rear-640.webp",
+      "thumb_sha256": "9d2ab15f0b7b7b08b960da074a2206d30586eaec090b70087412b625b650188d",
+      "thumb_bytes": 5444
+    },
+    {
+      "angle": "front",
+      "label": "正面",
+      "source": "大專校院/國立高雄科技大學/建工校區/buildings/nkust-jianggong-administration-central-segment/front.png",
+      "source_git_blob": "f7d338fe9521a518dc5e0e13b5d99688f58efee4",
+      "source_sha256": "9d10664de970d56e239368093eef7b21d62c66bff02963498b8f82c901f1bca9",
+      "source_bytes": 986776,
+      "source_rgba_sha256": "af80e7ae4ce8e2178f5dee64f556186fbd19ce1c69bdbaaad297523405d12c5d",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "native_png_match": false,
+      "native_non_text_chunks_match": true,
+      "native_rgba_match": true,
+      "thumb_path": "docs/display/nkust/nkust-jianggong-administration-central-segment/front-640.webp",
+      "thumb_sha256": "a3c0c34d1b0a483d9c8e5b48b4f703a35b0298054f76b6a85d056f62e6ccbcc2",
+      "thumb_bytes": 15452
+    },
+    {
+      "angle": "back",
+      "label": "背面",
+      "source": "大專校院/國立高雄科技大學/建工校區/buildings/nkust-jianggong-administration-central-segment/back.png",
+      "source_git_blob": "58b9e58b52ff64486031c8730b62c1e2f9f2f793",
+      "source_sha256": "c998ee03d8a1040545dc6abb9aba7c74cabf9b68f0e8e49615cd83d8e799c28b",
+      "source_bytes": 894368,
+      "source_rgba_sha256": "5e3074370c294f95a85a7eea36f1b87e1541985417dafa2b921d0f97d19df71b",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "native_png_match": false,
+      "native_non_text_chunks_match": true,
+      "native_rgba_match": true,
+      "thumb_path": "docs/display/nkust/nkust-jianggong-administration-central-segment/back-640.webp",
+      "thumb_sha256": "0ac0f422d10480d369486a09e0af924c248b04c3ea7acd4889aa333f3a173d47",
+      "thumb_bytes": 3558
+    },
+    {
+      "angle": "west",
+      "label": "西側",
+      "source": "大專校院/國立高雄科技大學/建工校區/buildings/nkust-jianggong-administration-central-segment/west.png",
+      "source_git_blob": "a0185018188f5d384512e91817faf6ab0700221d",
+      "source_sha256": "28b28e193b55e460affa4503547fc37efc7f7fae15026b868a7ed484778dd167",
+      "source_bytes": 771700,
+      "source_rgba_sha256": "4b5c4fd229902958703875c1fb021d4e1ea0025747ec1fe1eafa2e1c70feda80",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "native_png_match": false,
+      "native_non_text_chunks_match": true,
+      "native_rgba_match": true,
+      "thumb_path": "docs/display/nkust/nkust-jianggong-administration-central-segment/west-640.webp",
+      "thumb_sha256": "c7d7e7b8978f233768c6709a6bfc3df5df2b1411e5733bbf2deda00860714b85",
+      "thumb_bytes": 5854
+    },
+    {
+      "angle": "east",
+      "label": "東側",
+      "source": "大專校院/國立高雄科技大學/建工校區/buildings/nkust-jianggong-administration-central-segment/east.png",
+      "source_git_blob": "4feda0d462987477213d87597d191b29e02998fb",
+      "source_sha256": "7308d61091fca432f6bfe8f65096832b3a93498d78ff8244219e15c311504e3d",
+      "source_bytes": 764265,
+      "source_rgba_sha256": "ab77836b20e6710f1f1dd2397868d82bbee5c68e260b9a0a8f4594b4f8741569",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "native_png_match": false,
+      "native_non_text_chunks_match": true,
+      "native_rgba_match": true,
+      "thumb_path": "docs/display/nkust/nkust-jianggong-administration-central-segment/east-640.webp",
+      "thumb_sha256": "fee4df8c63f8cf4dbea7a969d219327ffd3596a7b19b2be863ca75f47494be0c",
+      "thumb_bytes": 5940
+    },
+    {
+      "angle": "top",
+      "label": "頂視",
+      "source": "大專校院/國立高雄科技大學/建工校區/buildings/nkust-jianggong-administration-central-segment/top.png",
+      "source_git_blob": "bb8f326d7fe360dff3fcbd611538bd9153f556c9",
+      "source_sha256": "3eb73489a3d6f8534622556c73dc7c60cfae7aa7f5cc20c0f2ee5d4fe0eac8ae",
+      "source_bytes": 1100044,
+      "source_rgba_sha256": "b231e44c32af69614a9d0cb45f9237ce41e47c1438ab6edbffce48e505af766e",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "native_png_match": false,
+      "native_non_text_chunks_match": true,
+      "native_rgba_match": true,
+      "thumb_path": "docs/display/nkust/nkust-jianggong-administration-central-segment/top-640.webp",
+      "thumb_sha256": "4615e1985132395d1faddf96c74610f93377f2026d58f3e34bad60865c9557bb",
+      "thumb_bytes": 4198
+    },
+    {
+      "angle": "entry-detail",
+      "label": "下磚帶近景",
+      "source": "大專校院/國立高雄科技大學/建工校區/buildings/nkust-jianggong-administration-central-segment/entry-detail.png",
+      "source_git_blob": "af4f5434975c3b2471fc270bf5d2640e33ce6698",
+      "source_sha256": "7002ae05cf2e8101546096b763f978f9cb1d720e06d9394335d04b8e1946d010",
+      "source_bytes": 1670294,
+      "source_rgba_sha256": "64c905e0370e33da075a1bae2bca340d00c5bcc8e3f9ef7fa33438bdbfc3befe",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "native_png_match": false,
+      "native_non_text_chunks_match": true,
+      "native_rgba_match": true,
+      "thumb_path": "docs/display/nkust/nkust-jianggong-administration-central-segment/entry-detail-640.webp",
+      "thumb_sha256": "0f0749318776b8c7fec15071e78b5f9c82ca37bd5f3ffcc01c8e65cfda7c6952",
+      "thumb_bytes": 31244
+    },
+    {
+      "angle": "facade-detail",
+      "label": "上磚帶近景",
+      "source": "大專校院/國立高雄科技大學/建工校區/buildings/nkust-jianggong-administration-central-segment/facade-detail.png",
+      "source_git_blob": "5e189354123a1610781561ac96e3a65a3d3495b2",
+      "source_sha256": "5441c82b03da8e62e5157f874d29e9cefefa31a2895a4436d0d80edf82bdebd4",
+      "source_bytes": 1691077,
+      "source_rgba_sha256": "bc9bfd33be9255256ab995a0b204710e20ed1086058d69277fed38b451781699",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "native_png_match": false,
+      "native_non_text_chunks_match": true,
+      "native_rgba_match": true,
+      "thumb_path": "docs/display/nkust/nkust-jianggong-administration-central-segment/facade-detail-640.webp",
+      "thumb_sha256": "57da4677ac891e7ba0ba66525e325230d0cb6e6e6eccca0e42750ea1bc770bcd",
+      "thumb_bytes": 35072
+    },
+    {
+      "angle": "roof-detail",
+      "label": "頂冠與周邊",
+      "source": "大專校院/國立高雄科技大學/建工校區/buildings/nkust-jianggong-administration-central-segment/roof-detail.png",
+      "source_git_blob": "0876bfb7f2e3c36632b5b0a19a2786e14c43a55c",
+      "source_sha256": "295d17c5aa9aaa091425106e240889a0f5a83f4054e5f15733b74faeda01429a",
+      "source_bytes": 1223341,
+      "source_rgba_sha256": "aabdc966f66fefd9d2f4fa1122ddbe9af3cce6f5151b0ddd340f1d74cfe02774",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "native_png_match": false,
+      "native_non_text_chunks_match": true,
+      "native_rgba_match": true,
+      "thumb_path": "docs/display/nkust/nkust-jianggong-administration-central-segment/roof-detail-640.webp",
+      "thumb_sha256": "0343d7a19d191b68ae96124139fc8c99d4e9a09c34a39514052b75f9a0785e5b",
+      "thumb_bytes": 5728
+    }
+  ]
+}
