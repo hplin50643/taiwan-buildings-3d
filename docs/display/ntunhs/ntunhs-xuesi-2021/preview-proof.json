@@ -1,0 +1,275 @@
+{
+  "source_commit": "1de23efb238cef664d439a22b968d9616340bc81",
+  "model": "大專校院/國立臺北護理健康大學/石牌校區/buildings/ntunhs-xuesi-2021",
+  "renderer": "Blender 4.3.2",
+  "current_locked_sha256_entries": 120,
+  "scope": "Ten current and visually reviewed source PNGs match the complete current checksum and current render manifest. Older signed readmes, preview directories, source-gap/SOUTH-PILASTER archive, models and original PNGs remain unchanged. Long edge 640 only for derivatives.",
+  "current_file_hashes": {
+    "CONTINUOUS-PILASTERS-SHA256SUMS": "6fba2d118ca7d3c665b6d777129ab52d089eb4862f01b7e245e2d63542f56754",
+    "README.md": "1404d80d37224b238688627bc9b0b8c62f9b6bc2ea87d80488137fc116b2b683",
+    "README.zh-TW.md": "f8aac6034f75316e05da8efac7fbf164a5834ba040862c0b1b811d7a76055cf5",
+    "scene.blend": "228b37d147ab3dbb0c0496c266bc3d0e89103edb34e60e9e8b8691f1aa14e23b",
+    "model.stl": "2de888add0b76df4136756192cd94ee9be8d5a50f91a17756464f95897bcb883",
+    "color-mesh.npz": "42e4216b70b704aeead71cf6e956c4804112a8a4b6a42add09cd920efbe93979",
+    "appearance.3mf": "159617a95cb7d7246f3735f6eb79e421bfd5f36613e9f8b400afc5cf79e4770f",
+    "rebuild-continuous-pilasters.zip": "c9076764d70f966c1d9c97ee44ea6912ee33a547d8ec23bbc3ce678ca31bd89a"
+  },
+  "isolated_rebuild": "Clean published ZIP wrapper reproduced model STL, color NPZ, original palette and colored 3MF bytes exactly, including 536 eligible complete original faces; no photography input.",
+  "saved_scene": {
+    "Blender": "4.3.2",
+    "model_stl_display_mesh_triangles_exact": true,
+    "stored_NPZ_vertices_faces_materials_exact": true,
+    "counts": [
+      18,
+      17600,
+      552
+    ],
+    "no_visible_text_or_source_texture": true,
+    "saved_scene_sha256": "228b37d147ab3dbb0c0496c266bc3d0e89103edb34e60e9e8b8691f1aa14e23b",
+    "preview_rgba_and_nonmetadata_chunks_exact": true
+  },
+  "fresh_render_comparisons_before_freeze": {
+    "native": [
+      {
+        "view": "preview.png",
+        "whole_png_byte_exact": false,
+        "rgba_and_nonmetadata_chunks_exact": true
+      },
+      {
+        "view": "rear.png",
+        "whole_png_byte_exact": false,
+        "rgba_and_nonmetadata_chunks_exact": true
+      },
+      {
+        "view": "front.png",
+        "whole_png_byte_exact": false,
+        "rgba_and_nonmetadata_chunks_exact": true
+      },
+      {
+        "view": "back.png",
+        "whole_png_byte_exact": false,
+        "rgba_and_nonmetadata_chunks_exact": true
+      },
+      {
+        "view": "west.png",
+        "whole_png_byte_exact": false,
+        "rgba_and_nonmetadata_chunks_exact": true
+      },
+      {
+        "view": "east.png",
+        "whole_png_byte_exact": false,
+        "rgba_and_nonmetadata_chunks_exact": true
+      },
+      {
+        "view": "top.png",
+        "whole_png_byte_exact": false,
+        "rgba_and_nonmetadata_chunks_exact": true
+      }
+    ],
+    "fresh": [
+      {
+        "view": "preview.png",
+        "whole_png_byte_exact": false,
+        "rgba_and_nonmetadata_chunks_exact": true
+      },
+      {
+        "view": "rear.png",
+        "whole_png_byte_exact": false,
+        "rgba_and_nonmetadata_chunks_exact": true
+      },
+      {
+        "view": "front.png",
+        "whole_png_byte_exact": false,
+        "rgba_and_nonmetadata_chunks_exact": true
+      },
+      {
+        "view": "back.png",
+        "whole_png_byte_exact": false,
+        "rgba_and_nonmetadata_chunks_exact": true
+      },
+      {
+        "view": "west.png",
+        "whole_png_byte_exact": false,
+        "rgba_and_nonmetadata_chunks_exact": true
+      },
+      {
+        "view": "east.png",
+        "whole_png_byte_exact": false,
+        "rgba_and_nonmetadata_chunks_exact": true
+      },
+      {
+        "view": "top.png",
+        "whole_png_byte_exact": false,
+        "rgba_and_nonmetadata_chunks_exact": true
+      }
+    ]
+  },
+  "encoder": {
+    "Pillow": "13.0.0",
+    "WebP": "1.6.0",
+    "quality": 92,
+    "method": 6,
+    "pixel_size": [
+      640,
+      480
+    ]
+  },
+  "views": {
+    "preview.png": {
+      "png_sha256": "b6a383ed74f3edf48e28ea07b110e847f97df06c592ac9afadc120b1715c2840",
+      "original_size_px": [
+        1200,
+        900
+      ],
+      "pixels_rgba_sha256": "40b4d627530a52e96c1fd8d6998e00b74ea59c99cce8785ad827498436cc371a",
+      "png_bytes": 827546,
+      "pinned_full_image": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/1de23efb238cef664d439a22b968d9616340bc81/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%AD%B7%E7%90%86%E5%81%A5%E5%BA%B7%E5%A4%A7%E5%AD%B8/%E7%9F%B3%E7%89%8C%E6%A0%A1%E5%8D%80/buildings/ntunhs-xuesi-2021/preview.png",
+      "webp_relative": "../../catalog/b46230d1a070ebc9beb9e767-640.webp",
+      "webp_sha256": "4b5b6f5adf0c6bc6c9c80d15757b777013827a2fd4fbde10db356ba5112f9f63",
+      "webp_bytes": 11946,
+      "webp_mean_rgb_error": 0.44776042,
+      "alpha_exact": true
+    },
+    "rear.png": {
+      "png_sha256": "11cceda9ad4cb4e50a6f544b9b5f1965b3ee118e853aea2e379be81f1a8835f3",
+      "original_size_px": [
+        1200,
+        900
+      ],
+      "pixels_rgba_sha256": "c2112dac2cf3daa9e8893797c7c1a5958f4e11dd4c426b3e9724b28aa3dab488",
+      "png_bytes": 839759,
+      "pinned_full_image": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/1de23efb238cef664d439a22b968d9616340bc81/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%AD%B7%E7%90%86%E5%81%A5%E5%BA%B7%E5%A4%A7%E5%AD%B8/%E7%9F%B3%E7%89%8C%E6%A0%A1%E5%8D%80/buildings/ntunhs-xuesi-2021/rear.png",
+      "webp_relative": "rear-640.webp",
+      "webp_sha256": "9a08b05cffa04e47b6d6848b7b22c3cc6477f671c0dbf3336883df0fca173014",
+      "webp_bytes": 14198,
+      "webp_mean_rgb_error": 0.48182075,
+      "alpha_exact": true
+    },
+    "front.png": {
+      "png_sha256": "d2bdeac5f96bc792ad8cffe7903508a4dd97e368a5fcdcf53d65aa1ff8fa9437",
+      "original_size_px": [
+        1200,
+        900
+      ],
+      "pixels_rgba_sha256": "cac164f45b42b0fb492783f2abca7c464014a735c51e72fc9e82025e4cee5ca8",
+      "png_bytes": 936728,
+      "pinned_full_image": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/1de23efb238cef664d439a22b968d9616340bc81/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%AD%B7%E7%90%86%E5%81%A5%E5%BA%B7%E5%A4%A7%E5%AD%B8/%E7%9F%B3%E7%89%8C%E6%A0%A1%E5%8D%80/buildings/ntunhs-xuesi-2021/front.png",
+      "webp_relative": "front-640.webp",
+      "webp_sha256": "c742f20b97096c52c827bd2aaca0f4d13c5f0a1195aad36fe4ba99d78c308b49",
+      "webp_bytes": 13524,
+      "webp_mean_rgb_error": 0.60057509,
+      "alpha_exact": true
+    },
+    "back.png": {
+      "png_sha256": "37bfa19625314042d77ccd921e3cf27ff55bfb76e9b5b5b27fb1003d7c354a22",
+      "original_size_px": [
+        1200,
+        900
+      ],
+      "pixels_rgba_sha256": "8c7d86cc3c041bdce2ac7b256faa1da20917bb1c14f0e0b58d5b62cc86be3604",
+      "png_bytes": 930580,
+      "pinned_full_image": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/1de23efb238cef664d439a22b968d9616340bc81/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%AD%B7%E7%90%86%E5%81%A5%E5%BA%B7%E5%A4%A7%E5%AD%B8/%E7%9F%B3%E7%89%8C%E6%A0%A1%E5%8D%80/buildings/ntunhs-xuesi-2021/back.png",
+      "webp_relative": "back-640.webp",
+      "webp_sha256": "824c0fd5326a4e9914185e32193f4dc5320e5dd8a14022ab01759be5a07f6cd2",
+      "webp_bytes": 13022,
+      "webp_mean_rgb_error": 0.58434462,
+      "alpha_exact": true
+    },
+    "west.png": {
+      "png_sha256": "d7255ce1d0d1b1cedcc2e4d544a78021931d2b4e4b169891144ea02d71042cdc",
+      "original_size_px": [
+        1200,
+        900
+      ],
+      "pixels_rgba_sha256": "201bf3c89f31cd21fb58a8cb83aaac445ad27f3e8cc3569c3c2cfcdd0e440905",
+      "png_bytes": 763583,
+      "pinned_full_image": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/1de23efb238cef664d439a22b968d9616340bc81/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%AD%B7%E7%90%86%E5%81%A5%E5%BA%B7%E5%A4%A7%E5%AD%B8/%E7%9F%B3%E7%89%8C%E6%A0%A1%E5%8D%80/buildings/ntunhs-xuesi-2021/west.png",
+      "webp_relative": "west-640.webp",
+      "webp_sha256": "9f75b59a1e19184d955e1895c75e06b6419ccc83279aae54c3befaca4821c5f8",
+      "webp_bytes": 4936,
+      "webp_mean_rgb_error": 0.31414063,
+      "alpha_exact": true
+    },
+    "east.png": {
+      "png_sha256": "d4c11806506e23f87711dbed804d332db9e2a830cff1a56e0965aad6fe5c7d04",
+      "original_size_px": [
+        1200,
+        900
+      ],
+      "pixels_rgba_sha256": "d528be9c58552af48ba1441c3acc5f16a72bd870534f951994aab1323f2e8c4e",
+      "png_bytes": 749037,
+      "pinned_full_image": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/1de23efb238cef664d439a22b968d9616340bc81/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%AD%B7%E7%90%86%E5%81%A5%E5%BA%B7%E5%A4%A7%E5%AD%B8/%E7%9F%B3%E7%89%8C%E6%A0%A1%E5%8D%80/buildings/ntunhs-xuesi-2021/east.png",
+      "webp_relative": "east-640.webp",
+      "webp_sha256": "59e81be15d15043915847e910a3d83df2b62d9cce201d6326d3af6fdac1c51d4",
+      "webp_bytes": 3898,
+      "webp_mean_rgb_error": 0.30075087,
+      "alpha_exact": true
+    },
+    "top.png": {
+      "png_sha256": "423be4771be3f5faa20be5484036389b6ced981c4467c2679e0cd38d0b482043",
+      "original_size_px": [
+        1200,
+        900
+      ],
+      "pixels_rgba_sha256": "763173c2df7613bde2fb921649fd0804bea7df7dd94c33c12a7a5bd078ec11ef",
+      "png_bytes": 1014481,
+      "pinned_full_image": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/1de23efb238cef664d439a22b968d9616340bc81/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%AD%B7%E7%90%86%E5%81%A5%E5%BA%B7%E5%A4%A7%E5%AD%B8/%E7%9F%B3%E7%89%8C%E6%A0%A1%E5%8D%80/buildings/ntunhs-xuesi-2021/top.png",
+      "webp_relative": "top-640.webp",
+      "webp_sha256": "c5ffb46506df42275a5ddeea2253bb45d2f91fc91ad209a38da7a0e4583de417",
+      "webp_bytes": 5996,
+      "webp_mean_rgb_error": 0.59087348,
+      "alpha_exact": true
+    },
+    "entry-detail.png": {
+      "png_sha256": "9d4511dbf208660dace445cb42c7496403eb9fbcd64e2baabaf76f4c99b4bc36",
+      "original_size_px": [
+        1200,
+        900
+      ],
+      "pixels_rgba_sha256": "cf17c4cc8ec395b13a45992e8f4d3d9b63b01ef3ed94717923dc0f3fd89ad844",
+      "png_bytes": 1621730,
+      "pinned_full_image": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/1de23efb238cef664d439a22b968d9616340bc81/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%AD%B7%E7%90%86%E5%81%A5%E5%BA%B7%E5%A4%A7%E5%AD%B8/%E7%9F%B3%E7%89%8C%E6%A0%A1%E5%8D%80/buildings/ntunhs-xuesi-2021/entry-detail.png",
+      "webp_relative": "entry-detail-640.webp",
+      "webp_sha256": "2e0674ecb67efa9db2bf889a491b772db26a4f582cbb18e7d13ebe27dd3810c8",
+      "webp_bytes": 30822,
+      "webp_mean_rgb_error": 1.20674154,
+      "alpha_exact": true
+    },
+    "facade-detail.png": {
+      "png_sha256": "9b273da3ccaaa0490eb1d0f0511d32733cc57d72d4cc3a61609ee323ac77cf9d",
+      "original_size_px": [
+        1200,
+        900
+      ],
+      "pixels_rgba_sha256": "6a7e4d72ea534635de196fbb822128632c29104ef29eb6220fbc8582cd27b355",
+      "png_bytes": 1616724,
+      "pinned_full_image": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/1de23efb238cef664d439a22b968d9616340bc81/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%AD%B7%E7%90%86%E5%81%A5%E5%BA%B7%E5%A4%A7%E5%AD%B8/%E7%9F%B3%E7%89%8C%E6%A0%A1%E5%8D%80/buildings/ntunhs-xuesi-2021/facade-detail.png",
+      "webp_relative": "facade-detail-640.webp",
+      "webp_sha256": "a7b0381242b59d2c224b7b209214864458550789995cf1e7499c099131a4ef49",
+      "webp_bytes": 36730,
+      "webp_mean_rgb_error": 1.27110894,
+      "alpha_exact": true
+    },
+    "roof-detail.png": {
+      "png_sha256": "30a7b8e9b1cf76d372d491859e35df159fa32c6dba79b78e122f224216b74fa2",
+      "original_size_px": [
+        1200,
+        900
+      ],
+      "pixels_rgba_sha256": "447a383faa449afcba9a427aad7eed388d1de9e57522c2f6cd34227f1e96da45",
+      "png_bytes": 1494653,
+      "pinned_full_image": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/1de23efb238cef664d439a22b968d9616340bc81/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%AD%B7%E7%90%86%E5%81%A5%E5%BA%B7%E5%A4%A7%E5%AD%B8/%E7%9F%B3%E7%89%8C%E6%A0%A1%E5%8D%80/buildings/ntunhs-xuesi-2021/roof-detail.png",
+      "webp_relative": "roof-detail-640.webp",
+      "webp_sha256": "85e5b0486d09e7cc0315c400d96285544393fdb924b33a00b722a6e0b92827cb",
+      "webp_bytes": 29288,
+      "webp_mean_rgb_error": 1.1284592,
+      "alpha_exact": true
+    }
+  },
+  "official_readonly_source_scene_edit_reopen_in_isolated_copy": {
+    "material_edit_save_reopen": true,
+    "vertex_edit_save_reopen": true,
+    "saved_scene_png_render_after_metadata_strip_exact": true,
+    "physical_print_tested": false
+  }
+}
