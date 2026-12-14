@@ -5,7 +5,7 @@
   "scope": "partial entrance service-wing segment; no high pool hall",
   "created_utc": "2026-10-24T11:55:32.563222+00:00",
   "source_pixels_included": false,
-  "revision_note": "Portable scene paths and documentation cleanup; geometry, used materials and preview files unchanged.",
+  "revision_note": "Portable scene paths and documentation cleanup; geometry, used materials and preview files unchanged. The display-only WebP revision updates README and active verification metadata; the model files and historical reports are byte-unchanged.",
   "files": [
     {
       "path": "QA.md",
@@ -14,8 +14,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 5615,
-      "sha256": "62844be2c94e2c3f40078aa5f349b92e71a637ff84dcc5fcea2ec71b6ba94b33"
+      "bytes": 6836,
+      "sha256": "a8d0995bbc879dac38fe40b79531f8d09d42e180b259d4bdee9c2ebfa0f887ed"
     },
     {
       "path": "build_geometry.py",
@@ -38,6 +38,56 @@
       "sha256": "0740ade155cec2945826d6136f71ca7c954dc8f961b4e03a0fd79bb2a1295c79"
     },
     {
+      "path": "display/front-640.webp",
+      "bytes": 4690,
+      "sha256": "c2cbbe3743cb56f6709988dfb4480f58d7a4606e70d749ca320663c1ab918dce"
+    },
+    {
+      "path": "display/front-right.webp",
+      "bytes": 880208,
+      "sha256": "f124c38fd0b54e23fe87921aa7e389da90e8a6bd28abf1ca67c9a89ef22471c1"
+    },
+    {
+      "path": "display/front.webp",
+      "bytes": 511782,
+      "sha256": "612434b8eacf1fa0526397c24c54c8368f8bcc96b8bafb2bcd4e680bea5d5174"
+    },
+    {
+      "path": "display/proof.json",
+      "bytes": 5224,
+      "sha256": "c7c982f92cafed33657e392ae6167677f5d98062aaca227508375b585add2c74"
+    },
+    {
+      "path": "display/rear-cut-640.webp",
+      "bytes": 4186,
+      "sha256": "1d31db89fa3f3a507b827d1ffa060675e4f2048e160036cd7c42d558981187ba"
+    },
+    {
+      "path": "display/rear-cut.webp",
+      "bytes": 761216,
+      "sha256": "e33f9c551113f1add1a6f488fe110813a588d5a91e4f7310ef403644dc37d737"
+    },
+    {
+      "path": "display/right-end-640.webp",
+      "bytes": 8422,
+      "sha256": "3dfe60ff2537cf1f318412620f86d0b5d95f0161c1831a837906abd52ab59319"
+    },
+    {
+      "path": "display/right-end.webp",
+      "bytes": 1032712,
+      "sha256": "a1d2468c9c342c96d1c40291ecaf7b2330f2dd6ae77ff0cb2a46a1f3eb781904"
+    },
+    {
+      "path": "display/top-640.webp",
+      "bytes": 2850,
+      "sha256": "62332da906260b4f5738d3e7a63840486b99d0f7e1ccf4dda6b47acea444e7f7"
+    },
+    {
+      "path": "display/top.webp",
+      "bytes": 810696,
+      "sha256": "a9e7bc8654ea40614b1af147b1e97a055447c1a1f3467e6d9c8b1cdc35e76982"
+    },
+    {
       "path": "geometry-qa.json",
       "bytes": 1663,
       "sha256": "65b5a75cb75e0c64dddd46d0cfd317f8a676ec3f5c8c2f4a3972180e5b9e43f9"
@@ -45,7 +95,7 @@
     {
       "path": "integration.json",
       "bytes": 845,
-      "sha256": "cdfb6419d5fe68e804c80e7646ce44aba763825506cb2f7967b09b2490f84199"
+      "sha256": "021f93196c6eeafe2b1c005f89991ab3f30d6597c12d7cb3e2c26c768b540130"
     },
     {
       "path": "mesh.json",
@@ -66,31 +116,6 @@
       "path": "parameters.json",
       "bytes": 2402,
       "sha256": "706c23379ce6d99682ac9a28744973a5857a78641a10c94688a6b3b06a5b045d"
-    },
-    {
-      "path": "previews/front-right.png",
-      "bytes": 1792558,
-      "sha256": "c9af0366ca461ec53f50f9cb5acd3c119711350c2b539cbb4001d77d925a15d0"
-    },
-    {
-      "path": "previews/front.png",
-      "bytes": 1456854,
-      "sha256": "64bc4c4d1c027a2525358d8bc0c4c337e14c7c1548a9175ff0ca937bc377d829"
-    },
-    {
-      "path": "previews/rear-cut.png",
-      "bytes": 1635985,
-      "sha256": "dfb0b72385cb367d6af41aaaba4d77a68beb9a37b3bba1b9b8252770cc33a9d1"
-    },
-    {
-      "path": "previews/right-end.png",
-      "bytes": 1949502,
-      "sha256": "2ca18ad6fb1b92ecfd535edfea2c65edf997dcfe05337c19f7e0e341e67ba45f"
-    },
-    {
-      "path": "previews/top.png",
-      "bytes": 1760097,
-      "sha256": "3565f70b2b3574606302b6577e701c291f978e2191ad039c6853eb091dcdb12a"
     },
     {
       "path": "qa/3mf-edited-readback-mesh.json",
