@@ -1,0 +1,221 @@
+{
+  "baseline_commit": "34f774c1dd6389a0bc73e0987e605d292ba79fe3",
+  "scope": "latest MoNTUE twelve south columns, 288 original outward gray and 288 inferred matching inward faces; no geometry change",
+  "canonical_readme": "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-montue/README.md",
+  "continuation_ledger_sha256": "22fcfffbac5685169c6194946b3c07f691d0b9c626d52d5b8a57d24a84e410a1",
+  "current_independent_supplement_sha256": "eb64a889c021662c27507242107fe373ca4d5f3cd1422ed3d977296f5ecca33f",
+  "published_scene_sha256": "afe40c95e3c35d1a95f271d1dfcf8470682fecfaf82a4545bc8d3091a214a038",
+  "published_mesh_sha256": "b8f090d20b8c73af0f7c132132ed9c2f9848a43a951a38e8cb1a5de54324c2b5",
+  "published_stl_sha256": "0dee5572aad7ff5d8b7fa56d4463d71dbb8585d3b029c131b554e0533194fc41",
+  "public_camera_and_renderer_source_sha256": "d422d6bb2c5e12d5f75f6428109e3bf9f3ed623341d8fabf4c04ffc41a53d65d",
+  "public_preview_normalization_source_sha256": "d629214eac59a8d823e2255ee8c0048fd6f4a17da193b352ea1b08ac89e814db",
+  "renderer": "Blender 4.3.2 Cycles CPU 48 samples, saved published scene and matching packaged camera/framing configuration",
+  "actual_rerender_normalized_png_and_rgba_exact_for_all_views": true,
+  "isolated_geometry_and_material_reconstruction_exact": true,
+  "thumbnail_encoder": "WebP q92 method 6, Lanczos max 640px; alpha preserved, original metadata not carried over",
+  "base_original_display_bytes": 8951912,
+  "gallery_display_bytes": 71482,
+  "display_reduction_percent": 99.20148902268029,
+  "images": [
+    {
+      "view": "preview",
+      "title": "總覽",
+      "original": "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-montue/preview.png",
+      "original_sha256": "feb08b1c3f13fa2974ec24b8470ec74ac9f22123f77417c4105bd4d8582a87d2",
+      "original_size": 754755,
+      "original_rgba_sha256": "2a4c83240c9e8ef22a0d0791b3f5eb3fcdc29b27a497ac1386b579e32b36154e",
+      "display": "docs/display/catalog/667d6a82d3d590f47d0faff2-640.webp",
+      "display_size": 7404,
+      "display_sha256": "7c87cce1d6b09daef8af7afeeda6a39e490885461a3b00a119b6c39b9c35b662",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native_render": {
+        "normalized_png_sha256": "feb08b1c3f13fa2974ec24b8470ec74ac9f22123f77417c4105bd4d8582a87d2",
+        "decoded_rgba_sha256": "2a4c83240c9e8ef22a0d0791b3f5eb3fcdc29b27a497ac1386b579e32b36154e",
+        "sanitized_source_bytes_exact": true
+      }
+    },
+    {
+      "view": "rear",
+      "title": "背側斜視",
+      "original": "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-montue/rear.png",
+      "original_sha256": "212c2774f61b76857605f2f70901e4a1f09061385cca00eaa7f05b591398fefa",
+      "original_size": 712558,
+      "original_rgba_sha256": "e862841e530f7a48bf24ed5878fe9549a580dc59ecef365201fc0e6d1bf4f5ca",
+      "display": "docs/display/ntue/ntue-montue/rear-640.webp",
+      "display_size": 5668,
+      "display_sha256": "d557db248ce788356f49e5168db3cfb3c52811b6b3bd60dff129b27fe49dcd0c",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native_render": {
+        "normalized_png_sha256": "212c2774f61b76857605f2f70901e4a1f09061385cca00eaa7f05b591398fefa",
+        "decoded_rgba_sha256": "e862841e530f7a48bf24ed5878fe9549a580dc59ecef365201fc0e6d1bf4f5ca",
+        "sanitized_source_bytes_exact": true
+      }
+    },
+    {
+      "view": "front",
+      "title": "正面",
+      "original": "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-montue/front.png",
+      "original_sha256": "8423f6cdb939cdf31982f1879d47e7799edd06b849ab4acbcd5e094b68e1c3fe",
+      "original_size": 821482,
+      "original_rgba_sha256": "dd05b631cdc6822d118f8851d7bd6d0942b4f6d06d78c6f91f6094bb5b55d6dd",
+      "display": "docs/display/ntue/ntue-montue/front-640.webp",
+      "display_size": 7044,
+      "display_sha256": "b43000292fab03b135bc207fc6e5d2fb186bcacc44b8a4bb5447bc76e5bc5675",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native_render": {
+        "normalized_png_sha256": "8423f6cdb939cdf31982f1879d47e7799edd06b849ab4acbcd5e094b68e1c3fe",
+        "decoded_rgba_sha256": "dd05b631cdc6822d118f8851d7bd6d0942b4f6d06d78c6f91f6094bb5b55d6dd",
+        "sanitized_source_bytes_exact": true
+      }
+    },
+    {
+      "view": "back",
+      "title": "背面",
+      "original": "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-montue/back.png",
+      "original_sha256": "cfbd768334a3b4bc913dc52b848884a95cb82801734d7043b55d7edb2add5750",
+      "original_size": 791237,
+      "original_rgba_sha256": "11d228e253b676d29afbd1c1f1afe102fdc3e49ccac4e9c565ad42a657573d26",
+      "display": "docs/display/ntue/ntue-montue/back-640.webp",
+      "display_size": 4284,
+      "display_sha256": "4ff7c1d667fa88d50f82810bf47c56702ea083356a9d6aec0dbaf1e12dc11e53",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native_render": {
+        "normalized_png_sha256": "cfbd768334a3b4bc913dc52b848884a95cb82801734d7043b55d7edb2add5750",
+        "decoded_rgba_sha256": "11d228e253b676d29afbd1c1f1afe102fdc3e49ccac4e9c565ad42a657573d26",
+        "sanitized_source_bytes_exact": true
+      }
+    },
+    {
+      "view": "west",
+      "title": "西側",
+      "original": "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-montue/west.png",
+      "original_sha256": "bb791c18855bc0f2c9e515b739d8b9722d8dbad7ed7122088c5ab25bfd9e105e",
+      "original_size": 687829,
+      "original_rgba_sha256": "33b95b91f68810a4d3537b30ff6190687f5f31723a6b3a921a74a6c8c8334693",
+      "display": "docs/display/ntue/ntue-montue/west-640.webp",
+      "display_size": 2986,
+      "display_sha256": "0d05b926d213928e9774cb8651d5d6ee379dc0ce08acf79dcdcff566970458bd",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native_render": {
+        "normalized_png_sha256": "bb791c18855bc0f2c9e515b739d8b9722d8dbad7ed7122088c5ab25bfd9e105e",
+        "decoded_rgba_sha256": "33b95b91f68810a4d3537b30ff6190687f5f31723a6b3a921a74a6c8c8334693",
+        "sanitized_source_bytes_exact": true
+      }
+    },
+    {
+      "view": "east",
+      "title": "東側",
+      "original": "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-montue/east.png",
+      "original_sha256": "21c71862b761eaeab32eefcf202076841566e1685bcf12e208777be6f6a3c696",
+      "original_size": 669405,
+      "original_rgba_sha256": "572b49b043f7ac2d99ec84609709148342ccaf6f891653269a5d0e0f11d99642",
+      "display": "docs/display/ntue/ntue-montue/east-640.webp",
+      "display_size": 2582,
+      "display_sha256": "21c85acd0a0f7124edf7b544349d903e679dc2ee071cb44ce9edae9b6cf26508",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native_render": {
+        "normalized_png_sha256": "21c71862b761eaeab32eefcf202076841566e1685bcf12e208777be6f6a3c696",
+        "decoded_rgba_sha256": "572b49b043f7ac2d99ec84609709148342ccaf6f891653269a5d0e0f11d99642",
+        "sanitized_source_bytes_exact": true
+      }
+    },
+    {
+      "view": "top",
+      "title": "頂面",
+      "original": "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-montue/top.png",
+      "original_sha256": "b30c773b475bf3af4b9efd7e9e8fe71a0aa4f4d43c550766d51113e5d5160c7d",
+      "original_size": 1020155,
+      "original_rgba_sha256": "98df190363737f57bf908050afd724998072657e2edc582f513f3a2a40e66c3d",
+      "display": "docs/display/ntue/ntue-montue/top-640.webp",
+      "display_size": 4688,
+      "display_sha256": "38e13c85746278eff74fb151ca472042e3ee935a8be55a63da7925ec9520d180",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native_render": {
+        "normalized_png_sha256": "b30c773b475bf3af4b9efd7e9e8fe71a0aa4f4d43c550766d51113e5d5160c7d",
+        "decoded_rgba_sha256": "98df190363737f57bf908050afd724998072657e2edc582f513f3a2a40e66c3d",
+        "sanitized_source_bytes_exact": true
+      }
+    },
+    {
+      "view": "entry-detail",
+      "title": "南柱近景",
+      "original": "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-montue/entry-detail.png",
+      "original_sha256": "80d124fc8b738e108231e00a5319a16ae13de70de7b10221bc7c019629d56a12",
+      "original_size": 1181441,
+      "original_rgba_sha256": "b8a1fd85f35f2bc122bc13292ecb86cd0fe6c7b8e4b8209fb6983523d716b006",
+      "display": "docs/display/ntue/ntue-montue/entry-detail-640.webp",
+      "display_size": 8848,
+      "display_sha256": "6e964e89fa8a1cc09b8c64908152b9b8af7835ab05bc8fe82398f9fd03532b5d",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native_render": {
+        "normalized_png_sha256": "80d124fc8b738e108231e00a5319a16ae13de70de7b10221bc7c019629d56a12",
+        "decoded_rgba_sha256": "b8a1fd85f35f2bc122bc13292ecb86cd0fe6c7b8e4b8209fb6983523d716b006",
+        "sanitized_source_bytes_exact": true
+      }
+    },
+    {
+      "view": "facade-detail",
+      "title": "柱廊近景",
+      "original": "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-montue/facade-detail.png",
+      "original_sha256": "e74e827bb98891e26c430f54bf6ee9c48515dbc3623131a4fb18207dd09f03fc",
+      "original_size": 1156963,
+      "original_rgba_sha256": "20feebf81ab5ef3825f64c291541adbbea43509a0dc49c4b0f6349a2b291b8bc",
+      "display": "docs/display/ntue/ntue-montue/facade-detail-640.webp",
+      "display_size": 12656,
+      "display_sha256": "a76b50d51d39b652a6c4456a9aa83dee8a5cbb6b5a5a7f63746d3300bedf85fd",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native_render": {
+        "normalized_png_sha256": "e74e827bb98891e26c430f54bf6ee9c48515dbc3623131a4fb18207dd09f03fc",
+        "decoded_rgba_sha256": "20feebf81ab5ef3825f64c291541adbbea43509a0dc49c4b0f6349a2b291b8bc",
+        "sanitized_source_bytes_exact": true
+      }
+    },
+    {
+      "view": "roof-detail",
+      "title": "屋頂細節",
+      "original": "大專校院/國立臺北教育大學/臺北校區/buildings/ntue-montue/roof-detail.png",
+      "original_sha256": "03a3013ed62728d5bcc77ccb61074fa6fef20133dd32672ef91b455d6a6d839e",
+      "original_size": 1156087,
+      "original_rgba_sha256": "a26389bb8cf9e167532428cef86239f454d21e293721f7934db3d9de11421d55",
+      "display": "docs/display/ntue/ntue-montue/roof-detail-640.webp",
+      "display_size": 15322,
+      "display_sha256": "ddea687499bdb300909a4a7123ad40af9d61fd666db75e9adffa032e8287c34c",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native_render": {
+        "normalized_png_sha256": "03a3013ed62728d5bcc77ccb61074fa6fef20133dd32672ef91b455d6a6d839e",
+        "decoded_rgba_sha256": "a26389bb8cf9e167532428cef86239f454d21e293721f7934db3d9de11421d55",
+        "sanitized_source_bytes_exact": true
+      }
+    }
+  ]
+}
