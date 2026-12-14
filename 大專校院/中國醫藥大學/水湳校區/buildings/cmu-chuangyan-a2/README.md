@@ -2,13 +2,13 @@
 
 ## 模型預覽
 
-| 南街側／偏西眼部 | 北院側／服務屏條 | 東南斜視 |
+頁面使用輕量 WebP；點圖可開啟同視角的原尺寸無失真 WebP。
+
+| 視角 | 視角 | 視角 |
 |---|---|---|
-| ![南街側](previews/front.png) | ![北院側](previews/rear.png) | ![東南](previews/oblique.png) |
-| 西短端／中性窗組 | 東短端／帶狀回折 | 屋頂／雙葉與光電 |
-| ![西端](previews/left.png) | ![東端](previews/right.png) | ![屋頂](previews/top.png) |
-| 西北斜視 | 自身小底座／底面 | 低角度入口與眼部 |
-| ![西北](previews/rear-oblique.png) | ![底面](previews/underside.png) | ![低角度](previews/low-front.png) |
+| [![南街側](../../../../../docs/display/catalog/a757d36b74857ab514e301d5-640.webp)](previews/front.webp?raw=true)<br>南街側／偏西眼部 | [![北院側](../../../../../docs/display/cmu/cmu-chuangyan-a2/rear-640.webp)](previews/rear.webp?raw=true)<br>北院側／服務屏條 | [![東南](../../../../../docs/display/cmu/cmu-chuangyan-a2/oblique-640.webp)](previews/oblique.webp?raw=true)<br>東南斜視 |
+| [![西端](../../../../../docs/display/cmu/cmu-chuangyan-a2/left-640.webp)](previews/left.webp?raw=true)<br>西短端／中性窗組 | [![東端](../../../../../docs/display/cmu/cmu-chuangyan-a2/right-640.webp)](previews/right.webp?raw=true)<br>東短端／帶狀回折 | [![屋頂](../../../../../docs/display/cmu/cmu-chuangyan-a2/top-640.webp)](previews/top.webp?raw=true)<br>屋頂／雙葉與光電 |
+| [![西北](../../../../../docs/display/cmu/cmu-chuangyan-a2/rear-oblique-640.webp)](previews/rear-oblique.webp?raw=true)<br>西北斜視 | [![底面](../../../../../docs/display/cmu/cmu-chuangyan-a2/underside-640.webp)](previews/underside.webp?raw=true)<br>自身小底座／底面 | [![低角度](../../../../../docs/display/cmu/cmu-chuangyan-a2/low-front-640.webp)](previews/low-front.webp?raw=true)<br>低角度入口與眼部 |
 
 **整棟地上外觀、有限細節彩色近似**：十二個地上編號樓層、南街側偏西眼部凹腔與成對波浪遮陽帶、北院側垂直屏條、不同短端、各自不同的地層／屋面／連續雙葉高罩體，以及 2022 可見的光電區。不是只有正面，也沒有加入 A1、A3 或整個庭院。
 
@@ -66,7 +66,9 @@
 python source/rebuild.py --out NEW_OUTPUT --geometry-python GEOMETRY_PYTHON --three-mf-python LIB3MF_PYTHON --blender blender --threads 4
 ```
 
-只需 `source/*.py`、`parameters.json`、`palette.json`；不需既有模型／NPZ／PNG、照片、登入或網路。腳本重建真實網格、STL、彩色 3MF、Blend 及全部九張 PNG，並重新執行網格及編輯重開驗證。[比對程式](source/compare_rebuild.py)比對權威陣列、STL 位元組與九張影像像素；Blend 和 ZIP 的存檔時間不當成幾何差異。
+只需 `source/*.py`、`parameters.json`、`palette.json`；不需既有模型／NPZ／PNG、照片、登入或網路。腳本重建真實網格、STL、彩色 3MF、Blend 及暫存的九張 PNG，並重新執行網格及編輯重開驗證。[比對程式](source/compare_rebuild.py)比對權威陣列、STL 位元組與九張影像的解碼 RGBA 像素；Blend 和 ZIP 的存檔時間不當成幾何差異。
+
+[現行九張影像的 SHA-256 與尺寸](qa/webp-preview-verification.json) · [歷史 PNG 與原始發布記錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/e53b6ddb0bfe7535a34c80652d3d0f4c92220c96/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E5%9C%8B%E9%86%AB%E8%97%A5%E5%A4%A7%E5%AD%B8/%E6%B0%B4%E6%B9%B3%E6%A0%A1%E5%8D%80/buildings/cmu-chuangyan-a2/README.md)。
 
 主要數值、平面控制點、厚度與重複節奏可在 JSON 修改；推導輪廓、布林構成、拓樸處理與分類是程式內固定演算法。這不是每個構件皆可獨立改動的 BIM；預設驗證座標針對隨包比例，修改參數後須重新評估特徵測試與列印限制。
 
