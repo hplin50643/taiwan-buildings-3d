@@ -1,0 +1,65 @@
+{
+  "base_main": "dd94d0922a32a4e3cea7c1bf1a350f8c2e1647da",
+  "scope": "Display-only derivative of v4 single-piece STL. Separate v2 manufacturing overview is not the source and remains untouched. Click keeps the exact public v4 PNG and its original file role.",
+  "source_public_png": "previews/v4/front.png",
+  "source_public_git_blob": "8c7fe2aa4add788eab961f73035cac516a161a42",
+  "source_public_sha256": "5666a6dbc5f22b2c471a495845c8675c620e3bf04d8d8c5aefc15bab203d9a11",
+  "source_rgba_sha256": "7ffbec6219faa4c23ef1d57df5f3a234486ac207268f2d9a95f5878fb5ddfbf7",
+  "source_idat_sha256": "d86f3734a6b2e158daea96d4261d037e33f6f4c8616ed52edeb411b06304effa",
+  "source_png_pixels": [
+    960,
+    720
+  ],
+  "source_png_bytes": 716946,
+  "reviewed_historical_v4_png_sha256": "25fe6e92d41a6ef23ce097b0e0663288033093d2e03f93ff7d387b91607c9a9a",
+  "same_camera": {
+    "name": "front",
+    "position": [
+      180,
+      230,
+      160
+    ],
+    "target": [
+      0,
+      0,
+      22
+    ],
+    "ortho_scale": 195,
+    "png_sha256": "25fe6e92d41a6ef23ce097b0e0663288033093d2e03f93ff7d387b91607c9a9a"
+  },
+  "render_manifest_reference": "previews/v4/render-manifest.json",
+  "public_model_stl_sha256": "05c1714f8b363075a2eb72cde39d21ef06eb0720f1b46336579eb48edbb1444f",
+  "render_publication_evidence": {
+    "renderer_at_publication": "5.2.2 LTS",
+    "manifest_verified_against_published_source": true,
+    "public_candidate_png_IDAT_match_verified": true,
+    "published_native_scene_ready": true,
+    "published_independent_generator_stl_byte_exact": true,
+    "fresh_native_readback_here": false,
+    "fresh_native_limit": "Installed Blender 4.3.2 cannot load the newer v4 blend; this is not a fresh native rebuild or render.",
+    "current_public_scene_sha256": "2447568bee215eac396886e027005a92a47979c29b23d70ba7c97a590e336ffc"
+  },
+  "prior_v2_assembly_frozen_ledger": {
+    "exact_historical_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/ce8fe402b601596cf0074ab913e093f3c7d2c511/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%B8/%E8%A5%BF%E5%AD%90%E7%81%A3%E6%A0%A1%E5%8D%80/buildings/nsysu-xizi-alumni-hall/SHA256SUMS",
+    "sha256": "7ccb12dced55e9cc25958785dd1ca78059063b1e612120e4efb7c5aa4e62292a",
+    "unchanged_overview_proof": "previews/overview/assembled-proof.json"
+  },
+  "thumbnail": {
+    "path": "previews/display-v4/front-640.webp",
+    "sha256": "8b806c0c70773bc669b31adaaadbee0489e99644c2fa72ac168b270168b6aac8",
+    "bytes": 7654,
+    "size": [
+      640,
+      480
+    ],
+    "encoding": "Pillow q92 m6 Lanczos",
+    "RGB_MAE": 0.7876302083333333,
+    "RGB_PSNR_dB": 47.066951068974504,
+    "8x8_luma_SSIM": 0.9947149561815544
+  },
+  "full_lossless_test": {
+    "bytes": 294808,
+    "decoded_exact_RGBA": true,
+    "not_published_original_PNG_preserved": true
+  }
+}

@@ -5,7 +5,9 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 西南西端正向<br>![正向 actual STL](appearance/previews/front.png) | 東北東端反向<br>![反向 actual STL](appearance/previews/rear.png) |  |
+| [![正向 actual STL](../../display/tku-palace-classrooms/front-640.webp)](appearance/display/front.webp?raw=true)<br>西南西端正向 | [![反向 actual STL](appearance/display/rear-640.webp)](appearance/display/rear.webp?raw=true)<br>東北東端反向 |  |
+
+點圖可看同角度的原尺寸無失真 WebP；[其餘視圖及校驗說明](appearance/README.md)。
 
 跨來源有界群組微縮近似，非精密單棟復刻。七棟主教室分離排列於坡地，整體以連續底座接成單一表面殼。數位審核紀錄見隨附報告；是否正式發布以統一發布清單為準。
 

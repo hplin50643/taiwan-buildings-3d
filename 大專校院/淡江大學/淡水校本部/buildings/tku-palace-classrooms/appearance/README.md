@@ -4,8 +4,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 西南西端向東北東<br>![正向](previews/front.png) | 反向：未知牆面保持中性<br>![反向](previews/rear.png) | ![南側立面](previews/elevation.png) |
-| ![頂視](previews/top.png) |  |  |
+| [![正向](../../../display/tku-palace-classrooms/front-640.webp)](display/front.webp?raw=true)<br>西南西端向東北東 | [![反向](display/rear-640.webp)](display/rear.webp?raw=true)<br>反向：未知牆面保持中性 | [![南側立面](display/elevation-640.webp)](display/elevation.webp?raw=true)<br>南側立面 |
+| [![頂視](display/top-640.webp)](display/top.webp?raw=true)<br>頂視 |  |  |
+
+點圖可看同角度的 1200 × 1200 無失真 WebP；[現行來源與像素校驗](display/render-identity.json)。原始 PNG 保留於[固定版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/dd94d0922a32a4e3cea7c1bf1a350f8c2e1647da/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%B7%A1%E6%B1%9F%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tku-palace-classrooms/appearance/README.md)。
 
 [彩色 3MF](tku-appearance.3mf) · [可編輯 Blender](scene.blend) · [材質色表](palette.json) · [逐面指派理由](face-materials.json) · [原 STL](../model.stl)
 
@@ -33,7 +35,7 @@ N2 小附棟與 S3 南側廁所保持中性，不能塗成第八棟紅色教室�
 
 ## 可重建、可編輯及 QA
 
-由本資料夾上層提供原 model.stl；安裝 [依賴](source/requirements.txt)，使用 Blender 4.3.2：
+請將下方獨立重建 ZIP 解壓至另外的工作目錄，保留原 model.stl；安裝 [依賴](source/requirements.txt)，使用 Blender 4.3.2 從解壓目錄執行：
 
 1. `python appearance/source/build_appearance.py`
 2. `python appearance/source/verify_exchange.py`
@@ -44,7 +46,9 @@ N2 小附棟與 S3 南側廁所保持中性，不能塗成第八棟紅色教室�
 
 [交換／拓撲核驗](qa/exchange-validation.json)確認逐面座標與順序完全相同、全部面指派、單連通、有向水密、頂點 link 單環、正體積，零退化及重複面；lib3mf 嚴格讀取零警告，實際單材質編輯後寫出再讀回，其他材質與面指派不變。SDK 六位小數存檔的量化誤差另列，測試編輯檔不是正式交付檔。
 
-[場景存讀／編輯](qa/scene-validation.json) · [渲染記錄](qa/render-manifest.json) · [獨立重建](qa/rebuild-validation.json)
+[場景存讀／編輯](qa/scene-validation.json) · [原 PNG 渲染記錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/dd94d0922a32a4e3cea7c1bf1a350f8c2e1647da/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%B7%A1%E6%B1%9F%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tku-palace-classrooms/appearance/qa/render-manifest.json) · [原 PNG 獨立重建紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/dd94d0922a32a4e3cea7c1bf1a350f8c2e1647da/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%B7%A1%E6%B1%9F%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tku-palace-classrooms/appearance/qa/rebuild-validation.json)
+
+在目前外觀資料夾安裝 Pillow 後，執行 `python verify_current_webp.py --require-retired` 驗證現行展示；若需和原樣重建的 PNG 比對，再加 `--fresh` 及重建輸出的預覽目錄。
 
 ## 製造限制仍適用
 
