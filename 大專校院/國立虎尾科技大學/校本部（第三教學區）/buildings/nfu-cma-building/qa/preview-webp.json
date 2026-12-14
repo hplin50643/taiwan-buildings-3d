@@ -1,0 +1,78 @@
+{
+  "archive_commit": "4d5e689127687d8dfef69a1b884295b89fab9379",
+  "archive_package": "https://github.com/hplin50643/taiwan-buildings-3d/tree/4d5e689127687d8dfef69a1b884295b89fab9379/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%99%8E%E5%B0%BE%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8%EF%BC%88%E7%AC%AC%E4%B8%89%E6%95%99%E5%AD%B8%E5%8D%80%EF%BC%89/buildings/nfu-cma-building",
+  "decoder": "Pillow 13.0.0 / libwebp 1.6.0; SHA-256 of raw row-major RGBA bytes",
+  "encoder": {
+    "lossless": true,
+    "quality": 75,
+    "method": 4,
+    "exact": true
+  },
+  "views": {
+    "front": {
+      "archive_png": "previews/front.png",
+      "archive_png_sha256": "05a298e73f3c5395c42e5381921d3c548e39219972224254f22431af5b3b8ff4",
+      "archive_png_bytes": 1880165,
+      "archive_png_git_blob": "ede802806a7cf934ce8b0c63c6ba1459f4660a4d",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "82eaa268d658eced7775a534ad8de64674f8ad43b046cc2a1442ea3e8aecc8a4",
+      "webp_sha256": "2924348d285dae449b0d2a71435c143a117de80a34af613b06ef9cc0e68d6335",
+      "webp_bytes": 595092
+    },
+    "rear": {
+      "archive_png": "previews/rear.png",
+      "archive_png_sha256": "b4845f7e5ac9f873d52b652d2dc5b9e23a5b30b2cc8fc1ca609cb36b934ad8e2",
+      "archive_png_bytes": 1757908,
+      "archive_png_git_blob": "0735ad523f373df9305464d849ba77355c273ff5",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "c87b8dec47fdb385e9171e84c30e8b8fb752ad491051667ec90675649849e8de",
+      "webp_sha256": "f52f98b770ad51fa70e6a33dc4dd4096aa19148e8d5a80cdbad70c8d625ce31a",
+      "webp_bytes": 477670
+    },
+    "elevation": {
+      "archive_png": "previews/elevation.png",
+      "archive_png_sha256": "dff1bee99fd2e4f517ef76adf7b193c38895e2e153f913746f14b94bd68770ad",
+      "archive_png_bytes": 1780454,
+      "archive_png_git_blob": "263404799d8c6c7b0b779505d4c4f56a469a5825",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "17dcaa169d6459ea7f1f2a37cce7518068f40df323b65a2afd8737e5f236ba69",
+      "webp_sha256": "f6cd9dc7447828966c67d646576ce7772f2cae7aeb45fbcb3cdcd9530caf5d07",
+      "webp_bytes": 547384
+    },
+    "top": {
+      "archive_png": "previews/top.png",
+      "archive_png_sha256": "8b3b3e8849cacd8beb577cfe0ae3c25b670cbd790fe95476da9c8a70fb7c0770",
+      "archive_png_bytes": 1834286,
+      "archive_png_git_blob": "075b913c765f06f09ac57340401b39a4d8972c85",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "ac3a7ace35bd972c45f560b250c0ebe209a53ff17316c80a70cf541d77e7c3fe",
+      "webp_sha256": "c89b629aba4c0cfe8b55a10452da80ca1197e2586e6f3c31c487f2a3a4ded3d3",
+      "webp_bytes": 704906
+    },
+    "left_oblique": {
+      "archive_png": "previews/left_oblique.png",
+      "archive_png_sha256": "dec2538ede857bad952997b5a5ab16642320958068cf9d5a59d24eec25fffb26",
+      "archive_png_bytes": 1859534,
+      "archive_png_git_blob": "27178c671afbd4bd80c64278d6b8a99948b37ee3",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "b5644b78a8f00de091f027bedfebfc31de0d9e30f08cb183ea9b09c3eb1f6671",
+      "webp_sha256": "d361bb75f3d06eff4659d8477fffb3eda3a4d59b69f177d39eac39280f11b508",
+      "webp_bytes": 607346
+    }
+  }
+}

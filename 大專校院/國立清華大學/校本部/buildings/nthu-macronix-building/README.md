@@ -4,8 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![原R2 00f6 正面](previews/front.png)](previews/front.png)<br>正面 | [![原R2 00f6 屋面](previews/roof.png)](previews/roof.png)<br>屋面高視角 | [![原R2 00f6 背面](previews/rear.png)](previews/rear.png)<br>背面 |
-| [![原R2 00f6 立面](previews/elevation.png)](previews/elevation.png)<br>正投影 |  |  |
+| [![原R2 00f6 正面](previews/display-webp/r2-00f6-front-640.webp)](previews/front.png?raw=true)<br>正面 | [![原R2 00f6 屋面](previews/display-webp/r2-00f6-roof-640.webp)](previews/roof.png?raw=true)<br>屋面高視角 | [![原R2 00f6 背面](previews/display-webp/r2-00f6-rear-640.webp)](previews/rear.png?raw=true)<br>背面 |
+| [![原R2 00f6 立面](previews/display-webp/r2-00f6-elevation-640.webp)](previews/elevation.png?raw=true)<br>正投影 |  |  |
 
 2026-10-18 改版。依公開來源改善前棟屋頂、退縮頂層與露台；涵蓋前後主要量體、入口翼與外梯，屬外觀近似的建築代表模型，非測繪模型。這是同一既有套件的改版，建築套數不增加；後棟尚未全面深化。
 
@@ -32,7 +32,7 @@
 - `model.obj`：輔助交換網格。
 - `previews/front.png`、`rear.png`、`elevation.png`、`roof.png`：R2／`00f6…` STL 的四個渲染視角。填縫版／`6801…` 的單張實際渲染位於 `manufacturing/fill-hidden-gaps/previews/front.png`；各自場景與檢查分開保存。配色僅供讀形，不證明玻璃分格或實際材質。
 - `sources.json`、[獨立來源覆核](qa/INDEPENDENT-SOURCE-REVIEW.md)：來源對應、年代與限制；只附 URL 與雜湊，不散布原照片或圖面。
-- `validation.json`、`layer-check.json`、`qa/`：候選實跑記錄，原始失敗與精確補證分檔保留。`hash-manifest.json` 涵蓋本套件檔案，排除自身與 Python 快取。
+- `validation.json`、`layer-check.json`、`qa/`：候選實跑記錄，原始失敗與精確補證分檔保留。[展示調整前的整包校驗](https://github.com/hplin50643/taiwan-buildings-3d/blob/4d5e689127687d8dfef69a1b884295b89fab9379/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-macronix-building/hash-manifest.json)和當時目錄保留。現行 README 與展示縮圖另用[展示校驗](DISPLAY-SHA256SUMS)；[展示來源紀錄](previews/display-webp/r2-00f6-display-proof.json)區分 R2 與填縫版。
 
 ## 來源及不確定性
 
@@ -79,4 +79,4 @@ python check_layers.py
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![填縫版6801實際正面預覽](manufacturing/fill-hidden-gaps/previews/front.png)](manufacturing/fill-hidden-gaps/model.stl) |  |  |
+| [![填縫版6801實際正面預覽](previews/display-webp/fill-hidden-gaps-6801-front-640.webp)](manufacturing/fill-hidden-gaps/model.stl) |  |  |
