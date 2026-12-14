@@ -2,13 +2,15 @@
 
 ## 模型預覽
 
-| 正面 | 背面 | 前方斜視 |
+下表為同一現行模型的輕量 WebP 預覽。點圖可看 1,200 × 900 無失真 WebP。
+
+| 視角 | 視角 | 視角 |
 |---|---|---|
-| ![正面](previews/front.png) | ![背面](previews/rear.png) | ![前方斜視](previews/oblique.png) |
-| 左側／未知收邊 | 右側 | 俯視／簡化屋頂 |
-| ![左側](previews/left.png) | ![右側](previews/right.png) | ![俯視](previews/top.png) |
-| 後方斜視 | 底面／製造底座 | 低角度入口 |
-| ![後方斜視](previews/rear-oblique.png) | ![底面](previews/underside.png) | ![低角度入口](previews/low-front.png) |
+| [![正面](../../../../../docs/display/catalog/c89cf2ed81997288e16f9855-640.webp)](previews/front.webp?raw=true)<br>正面 | [![背面](../../../../../docs/display/usc/usc-a-tung-min/rear-640.webp)](previews/rear.webp?raw=true)<br>背面 | [![前方斜視](../../../../../docs/display/usc/usc-a-tung-min/oblique-640.webp)](previews/oblique.webp?raw=true)<br>前方斜視 |
+| [![左側](../../../../../docs/display/usc/usc-a-tung-min/left-640.webp)](previews/left.webp?raw=true)<br>左側／未知收邊 | [![右側](../../../../../docs/display/usc/usc-a-tung-min/right-640.webp)](previews/right.webp?raw=true)<br>右側 | [![俯視](../../../../../docs/display/usc/usc-a-tung-min/top-640.webp)](previews/top.webp?raw=true)<br>俯視／簡化屋頂 |
+| [![後方斜視](../../../../../docs/display/usc/usc-a-tung-min/rear-oblique-640.webp)](previews/rear-oblique.webp?raw=true)<br>後方斜視 | [![底面](../../../../../docs/display/usc/usc-a-tung-min/underside-640.webp)](previews/underside.webp?raw=true)<br>底面／製造底座 | [![低角度入口](../../../../../docs/display/usc/usc-a-tung-min/low-front-640.webp)](previews/low-front.webp?raw=true)<br>低角度入口 |
+
+[現行 WebP 與原始像素校驗](qa/webp-preview-evidence.json) · [歷史 PNG 與原始校驗檔](https://github.com/hplin50643/taiwan-buildings-3d/blob/cb53529f04a49782c49d4e9b255f2be7defc7814/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%AF%A6%E8%B8%90%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/usc-a-tung-min/README.md)
 
 **完整 A 棟主要外部量體的比例近似版**：高塔、跨入口橫翼、斜向低前翼、可穿通入口、內側橋廊、後側長窗帶、教室窗格與外露樓梯。不是只做入口名牆，也不包含近景 L 棟、C、M、N、H 或整座東側橋。
 
@@ -57,7 +59,7 @@
 
 ## 數位驗證與列印限制
 
-[網格／切層 QA](qa/geometry-validation.json) · [3MF strict／改色測試](qa/3mf-validation.json) · [Blend 真實編輯重開](qa/blend-validation.json) · [全新重建比較](qa/rebuild-validation.json) · [路徑緩衝區檢查](qa/path-buffer-audit.json) · [實際預覽比對](qa/visual-review.json)
+[網格／切層 QA](qa/geometry-validation.json) · [3MF strict／改色測試](qa/3mf-validation.json) · [Blend 真實編輯重開](qa/blend-validation.json) · [全新重建比較](qa/rebuild-validation.json) · [路徑緩衝區檢查](qa/path-buffer-audit.json) · [原始 PNG 實際預覽比對](qa/visual-review.json)
 
 STL 重新讀取後檢查邊與頂點流形、朝向、連通、退化／重複面及 0.2 mm 情境逐層封閉交線。這不是實際切片器擠出工具路徑或實體試印。3MF 經 strict 讀取、round-trip 及實際改材質重存重開；Blend 實際改頂點／材質、存檔再開。全新目錄僅用腳本、參數及色盤重建，再比對幾何和九圖像素。
 
@@ -73,6 +75,6 @@ python source/rebuild.py --out NEW_OUTPUT --geometry-python GEOMETRY_PYTHON --th
 
 高階可驅動欄位列於 `parameters.json` 的 `parameter_contract`；其他數字是規格紀錄，完整幾何座標仍可在 Python 內編輯。
 
-只需要本包 `source/*.py`、`parameters.json` 與 `palette.json`。不需來源照片、既有 STL／NPZ／Blend／3MF／預覽、登入、私有封存或網路。使用新的輸出目錄；[比對器](source/compare_rebuild.py) 驗證權威陣列、STL 位元組和預覽像素。Blend／ZIP 日期等封裝變動不當作幾何不一致。
+只需要本包 `source/*.py`、`parameters.json` 與 `palette.json`。不需來源照片、既有 STL／NPZ／Blend／3MF／預覽、登入、私有封存或網路。使用新的輸出目錄；[比對器](source/compare_rebuild.py) 驗證權威陣列、STL 位元組、全尺寸 WebP 雜湊與預覽像素。新建目錄仍產生 PNG 作暫存比較；目前公開包以無失真 WebP 為基準。Blend／ZIP 日期等封裝變動不當作幾何不一致。
 
 原始照片、PDF、頁面及像素貼圖不隨公開包散布。各來源權利仍由來源權利人持有；本原創程序模型不授予原照片或建築設計的額外權利。Commons 兩張照片授權分列於來源表；沒有把它們的授權套用到其他來源。
