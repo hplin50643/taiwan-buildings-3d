@@ -1,0 +1,298 @@
+{
+  "source_commit": "34f774c1dd6389a0bc73e0987e605d292ba79fe3",
+  "model": "大專校院/國立中央大學/校本部/buildings/ncu-zhi-xi",
+  "renderer": "Blender 4.3.2",
+  "published_current_SHA256SUMS_locked": 50,
+  "released_faces": {
+    "total": 2524,
+    "six_materials": true
+  },
+  "hashed_model_assets": {
+    "SHA256SUMS": "ef9e70c39d01fcd9b0cbaf7d21fd734c7c0cd1516d594eb5c0fd8a5bbabab09d",
+    "README.md": "2f6f50decc61758d992cc29ae5cffed70c8e2da9153109019feab15ad361fc4b",
+    "README.zh-TW.md": "2f6f50decc61758d992cc29ae5cffed70c8e2da9153109019feab15ad361fc4b",
+    "scene.blend": "1520c6dd0133b118b49cfc658246b86a4dc6a17f5bc956d8b39ee43deccbc141",
+    "color-mesh.npz": "a4d74a98b95647c6557c42c6c5e60c21b75f5dcc707733954e2512a40a3109e4",
+    "appearance.3mf": "50e6edfaa210e562ac52d429c3c65ab09ffec9e5e964c093606a15c9da5c4798",
+    "model.stl": "0fa6acf0e73b9e82a5d754c464a55a8382046211707b552052ce9eb219569330",
+    "DELIVERY-QA.json": "64016a969d9dcd5bc92cf0dabd92be2f33d239fab9c96a75751c3e78be20f1c0"
+  },
+  "original_freeze_note": "Earlier historical frozen manifest predates current caption-free scene and raster. Current source determined by the SHA256SUMS and no-text DELIVERY QA, not older frozen views.",
+  "native_saved_scene": {
+    "preview_rgba_and_non_metadata_chunks_exact": true,
+    "triangles": 2524,
+    "face_material_counts": [
+      520,
+      336,
+      280,
+      266,
+      34,
+      1088
+    ],
+    "STL_triangle_volume_and_coordinates_sorted_exact": true,
+    "NPZ_geometry_order_and_materials_exact": true,
+    "camera_loc": [
+      -220.0,
+      -330.0,
+      230.0
+    ],
+    "no_visible_text_or_image_texture": true,
+    "camera_res": [
+      1200,
+      900
+    ],
+    "blender": "4.3.2",
+    "saved_scene_sha256": "1520c6dd0133b118b49cfc658246b86a4dc6a17f5bc956d8b39ee43deccbc141"
+  },
+  "fresh_renders_qualified_before_freeze": {
+    "native": [
+      {
+        "view": "preview.png",
+        "whole_png_byte_exact": false,
+        "RGBA_and_non_metadata_chunks_exact": true
+      },
+      {
+        "view": "rear.png",
+        "whole_png_byte_exact": false,
+        "RGBA_and_non_metadata_chunks_exact": true
+      },
+      {
+        "view": "front.png",
+        "whole_png_byte_exact": false,
+        "RGBA_and_non_metadata_chunks_exact": true
+      },
+      {
+        "view": "back.png",
+        "whole_png_byte_exact": false,
+        "RGBA_and_non_metadata_chunks_exact": true
+      },
+      {
+        "view": "west.png",
+        "whole_png_byte_exact": false,
+        "RGBA_and_non_metadata_chunks_exact": true
+      },
+      {
+        "view": "east.png",
+        "whole_png_byte_exact": false,
+        "RGBA_and_non_metadata_chunks_exact": true
+      },
+      {
+        "view": "top.png",
+        "whole_png_byte_exact": false,
+        "RGBA_and_non_metadata_chunks_exact": true
+      },
+      {
+        "view": "entry-detail.png",
+        "whole_png_byte_exact": false,
+        "RGBA_and_non_metadata_chunks_exact": true
+      }
+    ],
+    "fresh": [
+      {
+        "view": "preview.png",
+        "whole_png_byte_exact": false,
+        "RGBA_and_non_metadata_chunks_exact": true
+      },
+      {
+        "view": "rear.png",
+        "whole_png_byte_exact": false,
+        "RGBA_and_non_metadata_chunks_exact": true
+      },
+      {
+        "view": "front.png",
+        "whole_png_byte_exact": false,
+        "RGBA_and_non_metadata_chunks_exact": true
+      },
+      {
+        "view": "back.png",
+        "whole_png_byte_exact": false,
+        "RGBA_and_non_metadata_chunks_exact": true
+      },
+      {
+        "view": "west.png",
+        "whole_png_byte_exact": false,
+        "RGBA_and_non_metadata_chunks_exact": true
+      },
+      {
+        "view": "east.png",
+        "whole_png_byte_exact": false,
+        "RGBA_and_non_metadata_chunks_exact": true
+      },
+      {
+        "view": "top.png",
+        "whole_png_byte_exact": false,
+        "RGBA_and_non_metadata_chunks_exact": true
+      }
+    ]
+  },
+  "encoder": {
+    "Pillow": "13.0.0",
+    "WebP": "1.6.0",
+    "quality": 92,
+    "method": 6,
+    "dimensions": [
+      640,
+      480
+    ]
+  },
+  "views": {
+    "preview.png": {
+      "png_sha256": "f5eb5edda2345f690ca976aed4f0c2a4194333f78c108e14db67268d8182b303",
+      "original_size_px": [
+        1200,
+        900
+      ],
+      "pixels_rgba_sha256": "f3719db3a5968f9ded3a3a731cb51e23c5f9e916e8e536744984fa38779aa92d",
+      "png_bytes": 850021,
+      "pinned_archived_png": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/34f774c1dd6389a0bc73e0987e605d292ba79fe3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ncu-zhi-xi/preview.png",
+      "webp_relative": "front-640.webp",
+      "webp_sha256": "d1ae374ef19ef79d7f89fc0903745bbfe1e6dfba1c421541df3ff829d97cacdf",
+      "webp_bytes": 9930,
+      "webp_mean_rgb_error": 0.42399197,
+      "alpha_exact": true
+    },
+    "rear.png": {
+      "png_sha256": "ca7bd15005d9563bf6189fbf83bd86a15a01108d771e454417c294e9b909424f",
+      "original_size_px": [
+        1200,
+        900
+      ],
+      "pixels_rgba_sha256": "fa0017e986e5972ab4afdb17fe45f6739a3c66543e72aa808cab152362e88009",
+      "png_bytes": 793263,
+      "pinned_archived_png": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/34f774c1dd6389a0bc73e0987e605d292ba79fe3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ncu-zhi-xi/rear.png",
+      "webp_relative": "rear-640.webp",
+      "webp_sha256": "f960aa5cf5b8c640ed31118f1b58659760167ddb8be81cfd3384b3b8124cd60e",
+      "webp_bytes": 3912,
+      "webp_mean_rgb_error": 0.31505968,
+      "alpha_exact": true
+    },
+    "front.png": {
+      "png_sha256": "13169f2e78e7f274c68201086ef5190baf0ae455c2cf5ad6d66ad41810dc0f96",
+      "original_size_px": [
+        1200,
+        900
+      ],
+      "pixels_rgba_sha256": "7e4497f62096c7af6bf67f822b19d7fa1d0cbfca235ad3d2fc5fce389175bce6",
+      "png_bytes": 1085601,
+      "pinned_archived_png": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/34f774c1dd6389a0bc73e0987e605d292ba79fe3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ncu-zhi-xi/front.png",
+      "webp_relative": "front-elevation-640.webp",
+      "webp_sha256": "7c1a1582c7dc08ba0d508fade91b44e98cda9693005f3d6d255f5bb7d1777b1b",
+      "webp_bytes": 10424,
+      "webp_mean_rgb_error": 0.6447526,
+      "alpha_exact": true
+    },
+    "back.png": {
+      "png_sha256": "acedaefce678bcd13ddd001c253471935ca4828684c7eb324d05c2dacfdd99b5",
+      "original_size_px": [
+        1200,
+        900
+      ],
+      "pixels_rgba_sha256": "906eb75384fd6764a00596e2e9adffdadbda2bff8411705661bdb1049b2a84e2",
+      "png_bytes": 1013798,
+      "pinned_archived_png": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/34f774c1dd6389a0bc73e0987e605d292ba79fe3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ncu-zhi-xi/back.png",
+      "webp_relative": "back-640.webp",
+      "webp_sha256": "4949024e8b660cac461e9c23ae32e3be5731503d00a7f1be9467409fdd39fa31",
+      "webp_bytes": 2714,
+      "webp_mean_rgb_error": 0.47154405,
+      "alpha_exact": true
+    },
+    "west.png": {
+      "png_sha256": "9ce3e7c7d6695c6a50e1ea0057a3cf06e94c823b1f9c92f13d24a3d31b52dad4",
+      "original_size_px": [
+        1200,
+        900
+      ],
+      "pixels_rgba_sha256": "5c185440d1a25739f856b2f2e8af672cd8aeacf4330117334117216a1dc09c3f",
+      "png_bytes": 826162,
+      "pinned_archived_png": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/34f774c1dd6389a0bc73e0987e605d292ba79fe3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ncu-zhi-xi/west.png",
+      "webp_relative": "west-640.webp",
+      "webp_sha256": "0d2e0d8a1756b7139c5c54e44cb4edd9777737a9339dbee02a06f284a5f3edfc",
+      "webp_bytes": 2772,
+      "webp_mean_rgb_error": 0.32901259,
+      "alpha_exact": true
+    },
+    "east.png": {
+      "png_sha256": "3db7d03c1735424d3f04101aef232c87eeaca1a98dc57f64b67275d209ac1ca3",
+      "original_size_px": [
+        1200,
+        900
+      ],
+      "pixels_rgba_sha256": "ea174b2e866cc9a534b908fa7f07665619cfb62ffe36491baca0e22bf8dc2325",
+      "png_bytes": 830146,
+      "pinned_archived_png": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/34f774c1dd6389a0bc73e0987e605d292ba79fe3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ncu-zhi-xi/east.png",
+      "webp_relative": "east-640.webp",
+      "webp_sha256": "79dd6d22ccc03b9fa17c6944f10842c44b75f510b6987185ccbd1997a135337e",
+      "webp_bytes": 2540,
+      "webp_mean_rgb_error": 0.31931315,
+      "alpha_exact": true
+    },
+    "top.png": {
+      "png_sha256": "daae887c476ffa167a878b773ce6af9c31191e266ffea99887a0052a776bfd5e",
+      "original_size_px": [
+        1200,
+        900
+      ],
+      "pixels_rgba_sha256": "35bd4c061bdb769e670dcde8fc20aea87ae3e228558d61d1edcaf8f80b22bf0c",
+      "png_bytes": 1074161,
+      "pinned_archived_png": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/34f774c1dd6389a0bc73e0987e605d292ba79fe3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ncu-zhi-xi/top.png",
+      "webp_relative": "top-640.webp",
+      "webp_sha256": "35cc2d3e47e2811675c7845fece6e6e5a5ecf288136b10e30b3c8e4e1e2d1041",
+      "webp_bytes": 3878,
+      "webp_mean_rgb_error": 0.54053385,
+      "alpha_exact": true
+    },
+    "entry-detail.png": {
+      "png_sha256": "3ce7e64517926b7125ab8c0188c1d8c153a51dcb8ee324a5d8543d0d671455d1",
+      "original_size_px": [
+        1200,
+        900
+      ],
+      "pixels_rgba_sha256": "f54826152f959ee1ad5fcfbae93a68fd20e0e9b781d861c3a7a8f49b2aacacc2",
+      "png_bytes": 1515487,
+      "pinned_archived_png": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/34f774c1dd6389a0bc73e0987e605d292ba79fe3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ncu-zhi-xi/entry-detail.png",
+      "webp_relative": "entry-detail-640.webp",
+      "webp_sha256": "b06e72a083bbd1b81756a0badc6ff35e46452da0743ceeb3e802d22bec40be3b",
+      "webp_bytes": 12144,
+      "webp_mean_rgb_error": 0.97059245,
+      "alpha_exact": true
+    },
+    "facade-detail.png": {
+      "png_sha256": "658028144876eb556581e0451d2d5fc41ab307d68d4dd4e0221080faced1e040",
+      "original_size_px": [
+        1200,
+        900
+      ],
+      "pixels_rgba_sha256": "c406e86b441039a912ccc583176132da91c72092408eef12da1fd48269e340a0",
+      "png_bytes": 1647641,
+      "pinned_archived_png": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/34f774c1dd6389a0bc73e0987e605d292ba79fe3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ncu-zhi-xi/facade-detail.png",
+      "webp_relative": "facade-detail-640.webp",
+      "webp_sha256": "59bc11456cb1e5b90f868ade8b33809681c6d9c0a751da33acfbca53ed4829ac",
+      "webp_bytes": 22080,
+      "webp_mean_rgb_error": 1.07361437,
+      "alpha_exact": true
+    },
+    "roof-detail.png": {
+      "png_sha256": "73e7065f7b0fe545886f93bd394885d96e3b46053fd13b7a99614698e2a619bb",
+      "original_size_px": [
+        1200,
+        900
+      ],
+      "pixels_rgba_sha256": "e084f0265422184822aaa1a8760516af4881bd7aef6b13f2c507d2103c1ba1cd",
+      "png_bytes": 1159079,
+      "pinned_archived_png": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/34f774c1dd6389a0bc73e0987e605d292ba79fe3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ncu-zhi-xi/roof-detail.png",
+      "webp_relative": "roof-detail-640.webp",
+      "webp_sha256": "0f802d1096a547cd2d65759676b9f75e63d1d37de41f46bb122891cf230bfc04",
+      "webp_bytes": 10764,
+      "webp_mean_rgb_error": 0.71306641,
+      "alpha_exact": true
+    }
+  },
+  "pinned_clean_geometry": {
+    "NumPy": "2.3.5",
+    "Shapely": "2.1.2",
+    "trimesh": "5.1.1",
+    "STL_OBJ_NPZ_palette_and_appearance_metadata_bytes_exact": true,
+    "all_3MF_payload_entries_exact": true
+  },
+  "verification_scope": "Reused only ten current approved PNG views bound by the active SHA256SUMS and no-text delivery QA. Fresh native and rebuild rendered view lists contain only comparisons actually completed by freeze; unlisted render repeats are not claimed. No original file removed."
+}
