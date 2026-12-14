@@ -2,13 +2,13 @@
   "schema": "model-package-manifest-v1",
   "target": "MMU second teaching/research D–G whole connected complex",
   "period": "2014/2016 early published appearance with later official topology cross-check",
-  "payload_files": 45,
-  "payload_bytes": 21306725,
+  "payload_files": 47,
+  "payload_bytes": 12944619,
   "files": [
     {
       "path": "README.md",
-      "bytes": 6952,
-      "sha256": "f5567841b0a619634ef8c2f32e7743d4fd2764bad52bae38da02766539b6f0b6"
+      "bytes": 8340,
+      "sha256": "210760efdc77a0e29a8abfa7d7f73543f4df625aa8b59ad4ab4b6909cd971110"
     },
     {
       "path": "build-summary.json",
@@ -56,49 +56,49 @@
       "sha256": "6085a5200115ab4603e568d8444336e8fbc50294033bac0e4bddf7de9ab773b8"
     },
     {
-      "path": "previews/aerial.png",
-      "bytes": 1447755,
-      "sha256": "72650787da3d0a226f011796d53a2747a4ba4edec9a8356ad761e8e6a4024f2a"
+      "path": "previews/aerial.webp",
+      "bytes": 500342,
+      "sha256": "1fce67593b23e0f151191e9e78475829bb7102bac0b9df8e46b13e840cc9483b"
     },
     {
-      "path": "previews/front.png",
-      "bytes": 1297394,
-      "sha256": "798fd9eeb27db94c16068c2f37f3e12161586b3b24513066c7d7767ce18c0628"
+      "path": "previews/front.webp",
+      "bytes": 332924,
+      "sha256": "eff04d97253f1e493bf4437b3c1659237d89f0b422004c25ce05f30043de21d0"
     },
     {
-      "path": "previews/left.png",
-      "bytes": 1419619,
-      "sha256": "f26c903bd79f197f81ba7542a1f31d8b95406faef4f31f8a423caa2eeeb1427a"
+      "path": "previews/left.webp",
+      "bytes": 545258,
+      "sha256": "728684f1af0a080f93cab19f49a80781f2d89a70fac32817782c69bec7f040a3"
     },
     {
-      "path": "previews/oblique.png",
-      "bytes": 1419506,
-      "sha256": "80229503dba53738edd970143cab84f7aa13fa83b24dd13e53c6f400b2fab532"
+      "path": "previews/oblique.webp",
+      "bytes": 448188,
+      "sha256": "3cee2d97a60dfb59e29bb7c96684541ff6acfb42850853888d109acd9e52c8fb"
     },
     {
-      "path": "previews/rear-g.png",
-      "bytes": 1387273,
-      "sha256": "7cd7eb101b7aac388e1cdc328ae4cc066cd21b7d86845ca4e7b0b216894866ab"
+      "path": "previews/rear-g.webp",
+      "bytes": 420176,
+      "sha256": "6a4a5faa053abf05402c3a2367df57a802aaf892a60eb657067b0e063f1354d2"
     },
     {
-      "path": "previews/rear.png",
-      "bytes": 1245119,
-      "sha256": "77b204e18d3a3942822975ebe727b3076731a0eeaae82d622de3cbf40696ebb1"
+      "path": "previews/rear.webp",
+      "bytes": 290692,
+      "sha256": "f0e2d08ac7e5f80c69a1102bb9785922f9129e2b4e68510ed752193a6477e1f6"
     },
     {
-      "path": "previews/right.png",
-      "bytes": 1470726,
-      "sha256": "ea8435a3497761b2c73920f0fbb903f6ca8d41862872be206bffdda2dcee9bd2"
+      "path": "previews/right.webp",
+      "bytes": 584360,
+      "sha256": "40d7f6c8769367d481ceb7f8ac101cc4c9a5f8b771b292479d558b8dd2575bf7"
     },
     {
-      "path": "previews/road-side.png",
-      "bytes": 1276007,
-      "sha256": "60266c1077cafd6c7dc8c908296d3c9b552970058de5332fc571535321219ab3"
+      "path": "previews/road-side.webp",
+      "bytes": 321816,
+      "sha256": "20c43026d476b9a2f5623d0db093f6ec2a881c0566b30f6a30599737afac44eb"
     },
     {
-      "path": "previews/top.png",
-      "bytes": 1487084,
-      "sha256": "08a4393a5ff3493dc7d59d0e024fc13042cb5b62bb775fda1feaed2861b94ccd"
+      "path": "previews/top.webp",
+      "bytes": 632754,
+      "sha256": "6dd9031f66a1e191a819e1d35dffab4b27660f1408db5e2dd3a4ebce936c81e9"
     },
     {
       "path": "qa/3mf-validation.json",
@@ -114,6 +114,11 @@
       "path": "qa/blend-validation.json",
       "bytes": 513,
       "sha256": "256a19fd2e609548f2580c23c9efca314da5d0287467878006e71ccac5825437"
+    },
+    {
+      "path": "qa/current-webp.json",
+      "bytes": 6303,
+      "sha256": "19410da587cc147aa2ffa24d94d129840be409c8795413e031418feb096a2c48"
     },
     {
       "path": "qa/mesh-validation.json",
@@ -211,6 +216,11 @@
       "sha256": "1218ca167e653196c23ac49c26af71f898235430a3def70cba37a8288d1196c3"
     },
     {
+      "path": "source/verify_current_webp.py",
+      "bytes": 4176,
+      "sha256": "db69315370d280703bed9d514b13ae6e86f4038f2db4d87272e9814d4c1bc96c"
+    },
+    {
       "path": "source/verify_package.py",
       "bytes": 2922,
       "sha256": "bf8212ab1aca25af12d6316edd28aaf8d7034bf44ce4a480bf5d2b6147b15df0"
@@ -230,5 +240,7 @@
       "bytes": 1315,
       "sha256": "bd3db902ec32575d4a93f19a880f13bcbda23a912fd362d42f74a6620bf4582a"
     }
-  ]
+  ],
+  "current_preview_verifier": "source/verify_current_webp.py",
+  "previous_release_archive": "https://github.com/hplin50643/taiwan-buildings-3d/tree/69b57ffba00545fd64004ae2847844e90705323a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%A6%AC%E5%81%95%E9%86%AB%E5%AD%B8%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mmu-teaching-phase2"
 }
