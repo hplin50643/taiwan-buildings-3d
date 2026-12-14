@@ -2,9 +2,11 @@
 
 ## 模型預覽
 
+下列兩張是現行 v5 的 WebP 預覽。點圖可下載對應的固定版本原尺寸 PNG；原發布與驗證檔均未改動。
+
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 北入口與西圓窗<br>![北西正面](previews/v5-public/front.png) | 南服務核與東側概略分區<br>![東南背面](previews/v5-public/rear.png) |  |
+| 北入口與西圓窗<br>[![北西正面](../../../../../docs/display/catalog/10d1d4a7a502a5b1b723924c-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6c129af57217e364454cdd4865e856104cecbf30/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%AB%98%E9%9B%84%E9%86%AB%E5%AD%B8%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/kmu-library-two-early/previews/v5-public/front.png) | 南服務核與東側概略分區<br>[![東南背面](display/rear-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6c129af57217e364454cdd4865e856104cecbf30/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%AB%98%E9%9B%84%E9%86%AB%E5%AD%B8%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/kmu-library-two-early/previews/v5-public/rear.png) |  |
 
 這是已發布的 v5 外觀模型（學校代碼 1019），依建築師事務所作品頁的早期完工影像建立。照片確切拍攝日期未知，不代表 2026 年現況，也不是測繪或結構模型。
 
