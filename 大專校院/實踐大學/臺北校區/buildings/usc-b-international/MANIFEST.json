@@ -1,13 +1,15 @@
 {
   "scope": "Original bounded whole three-storey Shih Chien University Building B 2018 renovation exterior approximation, published 2019; own platform, stairs and canopy included. Western L block, glass connector and other neighbors excluded. Four unequal rooflight footprints are shallow neutral abstractions, not verified individual profiles. Public procedural sources, parameters, real mesh/color formats, nine actual renders, attribution/rights and numerical QA only; no source pixels.",
-  "payload_file_count": 41,
-  "payload_bytes": 13952870,
+  "delivery_update": "Nine original-size lossless same-model views with separate lighter 640 px README thumbnails; historical QA and PNG originals are preserved at the pinned predecessor.",
+  "archive_commit": "69b57ffba00545fd64004ae2847844e90705323a",
+  "payload_file_count": 51,
+  "payload_bytes": 6048771,
   "explicit_allowlist_enforced": true,
   "files": [
     {
       "path": "README.md",
-      "bytes": 8352,
-      "sha256": "0cf99a7c52a79cd64f8ab1a8b5ca6f9de4e830dadaee163d613582032c5e37e8"
+      "bytes": 10434,
+      "sha256": "3903ce14712c5c635238a19374c571cb5a083e0faad142b5d9daa609d56bb1ff"
     },
     {
       "path": "face-materials.csv",
@@ -40,49 +42,89 @@
       "sha256": "74b4288a74528143d28759f7a7f6c0ac6ba1badedf8f85f3e2adcd060f79f5f9"
     },
     {
-      "path": "previews/front.png",
-      "bytes": 1232097,
-      "sha256": "777f3de3d1d61cb315195036a9f3fddd8f233240e8a4b6f8a8dd91f32c03530b"
+      "path": "previews/display/left-640.webp",
+      "bytes": 5366,
+      "sha256": "62638bbef0956416a9cf2bdade84c3bc74fb472ed02a4c59c8c623264c4b87e7"
     },
     {
-      "path": "previews/left.png",
-      "bytes": 1312692,
-      "sha256": "f0f3284205790efdac80e9ff7cce7619ea73d189410070460ee5e7108d6e2da9"
+      "path": "previews/display/low-front-640.webp",
+      "bytes": 11990,
+      "sha256": "f23f3eebd0feba14bf648285c5b359c2c7d96eb52d62dd81cd3147535b7490fb"
     },
     {
-      "path": "previews/low-front.png",
-      "bytes": 1249068,
-      "sha256": "d43bc75ffa6dccf34f2be523e003e31d8c6b1b7ee7c4fb8ba0e478600e1a032c"
+      "path": "previews/display/oblique-640.webp",
+      "bytes": 17170,
+      "sha256": "17cc85fe238a5f933e55649bba3769d82f97e14c80c03c3379d8dea5a8ff583b"
     },
     {
-      "path": "previews/oblique.png",
-      "bytes": 1347759,
-      "sha256": "670996552b430ed686e60ad6394e96f742553f9d0808d6f2595ee52adcd3fb8b"
+      "path": "previews/display/rear-640.webp",
+      "bytes": 9534,
+      "sha256": "bb7c64e47ad33c677db94b7f4acb5f87f21bf6097f20c67de8379dcf55c837a2"
     },
     {
-      "path": "previews/rear-oblique.png",
-      "bytes": 1341158,
-      "sha256": "f5db680464655d28b6171a661fb1df26f3d1a73bfad349e4aac1c56e1368ab28"
+      "path": "previews/display/rear-oblique-640.webp",
+      "bytes": 16756,
+      "sha256": "1966776ee7a6c4004a63f0536c279188d37cf09912a7244f6d8db84075bde9eb"
     },
     {
-      "path": "previews/rear.png",
-      "bytes": 1225983,
-      "sha256": "e7b8d9b755801d845015f2e161bbeb3cec26149169ecd37ef0bdbae1068e9e01"
+      "path": "previews/display/right-640.webp",
+      "bytes": 8490,
+      "sha256": "c14a1797b1bd31f84ff8303044398ca084bee8d3f789a2f94c32315456704bfc"
     },
     {
-      "path": "previews/right.png",
-      "bytes": 1329251,
-      "sha256": "749e17f4af65cecbfe94972872147741ea587c9eb84445984cc6afefbdf486f1"
+      "path": "previews/display/top-640.webp",
+      "bytes": 5580,
+      "sha256": "1aa79f2aa43520601371dc10ca3f4118cbe3e2851c9e29ea7b7d5c552399344d"
     },
     {
-      "path": "previews/top.png",
-      "bytes": 1267679,
-      "sha256": "7506e644856a9a8b4d257a5e42cbaf0e53a51bcfee69b4028751030680a994a1"
+      "path": "previews/display/underside-640.webp",
+      "bytes": 13606,
+      "sha256": "2ec726ce83f981987b09d764f4b5b8408d88634e4d039f654790232d6dccc22f"
     },
     {
-      "path": "previews/underside.png",
-      "bytes": 1289089,
-      "sha256": "9fe3390f20850ca7ffc06ec774baa753d800c1cbf0af115e04423678bb04b6a9"
+      "path": "previews/front.webp",
+      "bytes": 343936,
+      "sha256": "0455e217d87ac5845a581f7a125b61290bd5c82fca2bccf78d41690020344c40"
+    },
+    {
+      "path": "previews/left.webp",
+      "bytes": 387838,
+      "sha256": "12e8a70f5f98f997cc396f475bfbadc06843b7b1b4fbe8b9e15f1443021e3d8e"
+    },
+    {
+      "path": "previews/low-front.webp",
+      "bytes": 339940,
+      "sha256": "86d78eb30df0b57d7a149f8741a3bddaea192363ae2045e1a82b3ba1d768e595"
+    },
+    {
+      "path": "previews/oblique.webp",
+      "bytes": 430518,
+      "sha256": "ae59f9d5fd7464fa07975592b0078b645103f3a46e47e8d96106716a2ac734b3"
+    },
+    {
+      "path": "previews/rear-oblique.webp",
+      "bytes": 427770,
+      "sha256": "ca72676948ffc7ef07f840ff09656a68bfa51ac77b7594590ed9b272b05b15f3"
+    },
+    {
+      "path": "previews/rear.webp",
+      "bytes": 348816,
+      "sha256": "19065c90a168d10bc369dd5c6f94b32fb38b9049b8c808368f83e43e9ea7d7ea"
+    },
+    {
+      "path": "previews/right.webp",
+      "bytes": 452898,
+      "sha256": "2f55c79049672f2980ee5ac53486777f7e86d19f0c24911b4ec59afc92a3571d"
+    },
+    {
+      "path": "previews/top.webp",
+      "bytes": 425314,
+      "sha256": "2d7bf60213e50cfea951807a4c106cf7f889588c25bbac3dda432ad8000da06b"
+    },
+    {
+      "path": "previews/underside.webp",
+      "bytes": 429358,
+      "sha256": "44e0d99c1035600aea27f6cd8dedba2b15b04e37f48f61ba51b909c2ff433f5c"
     },
     {
       "path": "qa/3mf-validation.json",
@@ -98,6 +140,11 @@
       "path": "qa/build.json",
       "bytes": 1044,
       "sha256": "46d725ceca87762d573b001e5ea62e42574a596e1f726a9166cd7e9f279c883c"
+    },
+    {
+      "path": "qa/current-webp.json",
+      "bytes": 6991,
+      "sha256": "6fdfbac64ef95e0fdffa1e9baff12d8e82a4a1055fce35be424d2c1c247a6848"
     },
     {
       "path": "qa/feature-validation.json",
@@ -183,6 +230,11 @@
       "path": "source/verify_blend.py",
       "bytes": 2828,
       "sha256": "c36096ea1277b29bbbfdb48fa44083b5f68c17069c66f748064ab821dccd1afb"
+    },
+    {
+      "path": "source/verify_current_webp.py",
+      "bytes": 6724,
+      "sha256": "9ef9f42a258af8c1d79a1ee5dff175de47f14b24a1879ecefb5ab70d49d2fa13"
     },
     {
       "path": "source/verify_package.py",

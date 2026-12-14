@@ -2,13 +2,11 @@
 
 ## 模型預覽
 
-| 北側入口 | 南側草坪立面 | 東北斜視 |
+| 視角 | 視角 | 視角 |
 |---|---|---|
-| ![北側](previews/front.png) | ![南側](previews/rear.png) | ![東北](previews/oblique.png) |
-| 西側界面／中性簡化 | 東側／退縮與平台 | 屋頂／四條不等長採光帶 |
-| ![西側](previews/left.png) | ![東側](previews/right.png) | ![屋頂](previews/top.png) |
-| 西南斜視 | 底面／自身平台 | 低角度北側通路 |
-| ![西南](previews/rear-oblique.png) | ![底面](previews/underside.png) | ![通路](previews/low-front.png) |
+| [![北側入口](../../../../../docs/display/catalog/571720da49fe12f7a06c7751-640.webp)](previews/front.webp?raw=true)<br>北側入口 | [![南側草坪立面](previews/display/rear-640.webp)](previews/rear.webp?raw=true)<br>南側草坪立面 | [![東北斜視](previews/display/oblique-640.webp)](previews/oblique.webp?raw=true)<br>東北斜視 |
+| [![西側界面／中性簡化](previews/display/left-640.webp)](previews/left.webp?raw=true)<br>西側界面／中性簡化 | [![東側／退縮與平台](previews/display/right-640.webp)](previews/right.webp?raw=true)<br>東側／退縮與平台 | [![屋頂／四條不等長採光帶](previews/display/top-640.webp)](previews/top.webp?raw=true)<br>屋頂／四條不等長採光帶 |
+| [![西南斜視](previews/display/rear-oblique-640.webp)](previews/rear-oblique.webp?raw=true)<br>西南斜視 | [![底面／自身平台](previews/display/underside-640.webp)](previews/underside.webp?raw=true)<br>底面／自身平台 | [![低角度北側通路](previews/display/low-front-640.webp)](previews/low-front.webp?raw=true)<br>低角度北側通路 |
 
 **2018 改造整棟主要外觀的彩色近似**：三個地上層、各不相同的 1F／2F 平面、頂層外挑、北側柱廊與外梯／電梯、東側玻璃會議室、南側黑色低簷幕，以及 B 自己的抬高平台與階梯。不是只做入口，也不是 2026 現況或測繪模型。
 
@@ -74,6 +72,12 @@
 python source/rebuild.py --out NEW_OUTPUT --geometry-python GEOMETRY_PYTHON --three-mf-python LIB3MF_PYTHON --blender blender --threads 4
 ```
 
-輸入只需 `source/*.py`、`parameters.json`、`palette.json`；不需要照片、既有 STL／NPZ／Blend／3MF／預覽、登入或網路。腳本重新建網格、匯出彩色 3MF、渲染全部九張 PNG，並實際測試 Blend 編輯、存檔及重開。[比對程式](source/compare_rebuild.py)檢查權威陣列、STL 位元組與九張影像像素；Blend／ZIP 的時間記錄不當成幾何差異。
+輸入只需 `source/*.py`、`parameters.json`、`palette.json`；不需要照片、既有 STL／NPZ／Blend／3MF／預覽、登入或網路。腳本重新建網格、匯出彩色 3MF、渲染全部九張 PNG，並實際測試 Blend 編輯、存檔及重開。背景重建仍將 PNG 寫入指定的新輸出目錄，不需要工作目錄內有原始預覽。用[現版校驗程式](source/verify_current_webp.py)檢查現行檔案總表、權威陣列、STL 位元組及全部九張重建影像與交付 WebP 的逐像素一致性；Blend／ZIP 的時間記錄不當成幾何差異。
+
+```sh
+python source/verify_current_webp.py --fresh NEW_OUTPUT
+```
+
+README 內嵌的是九張 **640 × 480 WebP** 預覽圖；點擊可開啟同角度的 **1200 × 900 無損 WebP**。原始 PNG、原始校驗碼與 PNG 版驗證方式保留在[固定版本的原始包](https://github.com/hplin50643/taiwan-buildings-3d/blob/69b57ffba00545fd64004ae2847844e90705323a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%AF%A6%E8%B8%90%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/usc-b-international/README.md)（[原 SHA256SUMS](https://github.com/hplin50643/taiwan-buildings-3d/blob/69b57ffba00545fd64004ae2847844e90705323a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%AF%A6%E8%B8%90%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/usc-b-international/SHA256SUMS)、[原 MANIFEST](https://github.com/hplin50643/taiwan-buildings-3d/blob/69b57ffba00545fd64004ae2847844e90705323a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%AF%A6%E8%B8%90%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/usc-b-international/MANIFEST.json)）。[現版影像對照](qa/current-webp.json)逐張記錄新舊檔案與解碼像素的 SHA-256。現版包內既有 PNG 格式 QA 報告為該固定版本的原始紀錄，未作改寫；不應以原版 PNG 檢查程式驗證現版。
 
 原始照片、PDF、頁面及建築設計的權利仍屬各權利人。本包只提供原創程序幾何、材質分類、文字、程式與模型渲染；不授予原照片、圖說或建築設計的額外權利，亦未以某個來源的名稱或授權替全部來源重新授權。
