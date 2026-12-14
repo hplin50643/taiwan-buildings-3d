@@ -4,7 +4,7 @@
   "publication_state": "LOCAL_FROZEN_NOT_UPLOADED",
   "period": "Manufacturinghall1939RC; January2004 surveyed exterior with later raised sheetroofs",
   "unit": "millimeter",
-  "nominal_scale": "1:300",
+  "nominal_scale": "1:600",
   "source_media_included": false,
   "physical_trial_print": false,
   "files": [
@@ -25,8 +25,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 4488,
-      "sha256": "27cde9cc4d058d4c452d5d61b2dec39dcdf06560079c4426452a2c211926f4c0"
+      "bytes": 5076,
+      "sha256": "2a3689b2bc681ccdd2e8d8391385b2bdc306b27b3cd0d51b7d4c57970d8247ab"
     },
     {
       "path": "REBUILD-QA.json",
@@ -207,6 +207,46 @@
       "path": "verify_scene.py",
       "bytes": 2011,
       "sha256": "21de82330320dd47fe92b6450fd0fe75e37c49b1be51dcba2cbc23faf06d2d19"
+    },
+    {
+      "path": "previews/court_detail-640.webp",
+      "bytes": 17002,
+      "sha256": "1e995337929faf37aff5d98bfdf6ad64f6b6d3a1751833eb7204b5bc2a948b20"
+    },
+    {
+      "path": "previews/east_elevation-640.webp",
+      "bytes": 6958,
+      "sha256": "d86e99b160551fd3fa7b7662ec10c3e44cc62894228ca626faf1a11b9274a9ab"
+    },
+    {
+      "path": "previews/hall_detail-640.webp",
+      "bytes": 23534,
+      "sha256": "0fd4c28c6a82fec4d98029138343d9aa5bacec9bf2788c3d5380bc4df23517dd"
+    },
+    {
+      "path": "previews/north_elevation-640.webp",
+      "bytes": 6514,
+      "sha256": "96af099e088e8b4f0cdcc13dbc35a6d508572c63d54fb320f882bf57bb32ed47"
+    },
+    {
+      "path": "previews/rear-640.webp",
+      "bytes": 15044,
+      "sha256": "9483b38ad747899054b7c01bbcb3b7d417116a10ddd3427bc3d9bab307377d62"
+    },
+    {
+      "path": "previews/south_elevation-640.webp",
+      "bytes": 6782,
+      "sha256": "8da37390c9b9c429781b058b0f6b5f00a880c6f731d3bf04642360355e0eca31"
+    },
+    {
+      "path": "previews/top-640.webp",
+      "bytes": 6026,
+      "sha256": "dd24db2c7a430810794c3da05dfe1871c93dce4de4fc5b11de9f35b9281b4073"
+    },
+    {
+      "path": "previews/west_elevation-640.webp",
+      "bytes": 7174,
+      "sha256": "de4bc490e8dffec15e6ed36db7139576508fdf1b48f798923bfdde39e79395ce"
     }
   ]
 }

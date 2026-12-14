@@ -2,12 +2,14 @@
 
 ## 模型預覽
 
-| 總覽 | 背側 | 正面 |
-|---|---|---|
-|![總覽](preview.png)|![背側](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂面](top.png)|![最高陽台](entry-detail.png)|![原實欄](facade-detail.png)|
-|![屋緣（含左端推論）近似](roof-detail.png)|||
+縮圖採現行模型的 WebP；點圖可開啟同角度原始 PNG。 [渲染來源與縮圖校驗](../../../../../docs/display/hku/hku-n-research/render-proof.json)
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![總覽](../../../../../docs/display/catalog/571db5ba3573ee9ff37c09b3-640.webp)](preview.png?raw=true)<br>總覽 | [![背側](../../../../../docs/display/hku/hku-n-research/rear-640.webp)](rear.png?raw=true)<br>背側 | [![正面](../../../../../docs/display/hku/hku-n-research/front-640.webp)](front.png?raw=true)<br>正面 |
+| [![背面](../../../../../docs/display/hku/hku-n-research/back-640.webp)](back.png?raw=true)<br>背面 | [![西側](../../../../../docs/display/hku/hku-n-research/west-640.webp)](west.png?raw=true)<br>西側 | [![東側](../../../../../docs/display/hku/hku-n-research/east-640.webp)](east.png?raw=true)<br>東側 |
+| [![頂面](../../../../../docs/display/hku/hku-n-research/top-640.webp)](top.png?raw=true)<br>頂面 | [![最高陽台](../../../../../docs/display/hku/hku-n-research/entry-detail-640.webp)](entry-detail.png?raw=true)<br>最高陽台 | [![原實欄](../../../../../docs/display/hku/hku-n-research/facade-detail-640.webp)](facade-detail.png?raw=true)<br>原實欄 |
+| [![屋緣（含左端推論）近似](../../../../../docs/display/hku/hku-n-research/roof-detail-640.webp)](roof-detail.png?raw=true)<br>屋緣（含左端推論）近似 |  |  |
 
 ## 本次弘光 N 最高長屋簷左端補色
 
