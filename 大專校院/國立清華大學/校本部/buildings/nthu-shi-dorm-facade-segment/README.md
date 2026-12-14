@@ -10,7 +10,7 @@
 
 |  |  |
 | :---: | :---: |
-| ![模型正面立體預覽](previews/front.png) | ![模型正立面預覽](previews/front_elevation.png) |
+| [![模型正面立體預覽](display/front-640.webp)](display/front.webp?raw=true) | [![模型正立面預覽](display/front-elevation-640.webp)](display/front-elevation.webp?raw=true) |
 | 模型正面立體預覽 | 模型正立面預覽 |
 
 

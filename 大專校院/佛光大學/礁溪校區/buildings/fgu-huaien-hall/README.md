@@ -5,7 +5,9 @@
 
 | 配色東南側 | 配色背面 | 配色頂視 |
 |---|---|---|
-| ![配色東南側](appearance/previews/front.png) | ![配色背面](appearance/previews/rear.png) | ![配色頂視](appearance/previews/top.png) |
+| [![配色東南側](../../../../../docs/display/catalog/d62869f2454d8744d685f02b-640.webp)](appearance/display/front.webp?raw=true) | [![配色背面](appearance/display/rear-640.webp)](appearance/display/rear.webp?raw=true) | [![配色頂視](appearance/display/top-640.webp)](appearance/display/top.webp?raw=true) |
+
+點圖可開同角度的 1400×1050 無失真 WebP；[像素與來源校驗](appearance/display/render-proof-webp.json)。
 
 ## 本次單一環廊斜柱同材質延續
 
@@ -42,7 +44,7 @@
 
 [model.stl](model.stl)採毫米，含底座150×144×47.60mm，約1:500。底座朝下。[scene.blend](scene.blend)為交付STL匯入的可編修網格；[build_model.py](build_model.py)為原創參數來源。
 
-上方七視角預覽皆由實際交付STL繪製。
+上方三個視角由現行彩色模型渲染；原 STL 是列印幾何，根目錄的中性預覽留作原版驗證。
 
 安裝[requirements.txt](requirements.txt)後執行build_model.py，再以Blender執行[render_preview.py](render_preview.py)，最後執行[run_all_checks.py](run_all_checks.py)。[validation.json](validation.json)、[qa-summary.json](qa-summary.json)、[逐構件細檢](detailed-component-check.json)、[原STL根射線](root-ray-check.json)、[細件解釋](thin-feature-review.json)與[SHA256SUMS](SHA256SUMS)供查核。
 
