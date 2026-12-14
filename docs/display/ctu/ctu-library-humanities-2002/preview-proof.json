@@ -1,0 +1,258 @@
+{
+  "source_commit": "0d39d3ff5b0d4d6c04c29531904c855d4e02469f",
+  "model": "大專校院/建國科技大學/校本部/buildings/ctu-library-humanities-2002",
+  "renderer": "Blender 4.3.2",
+  "current_locked_sha256_entries": 95,
+  "scope": "Ten current reviewed source PNGs match the active checksum. No PNGs removed; all earlier material phases and original engineering QA flags remain unchanged. The current signed verify_scene workflow requires exact preview.png render bytes.",
+  "current_file_hashes": {
+    "CONTINUATION-SHA256SUMS": "5233d78954bd8b843086fe598ead0ab7d2c7172e19a6eff8afcc5d53b944bb20",
+    "README.md": "3fe99e13233e6d34e016f8b977697fae9c45c41c70e43362ce3d03c0bfe5eab2",
+    "README.zh-TW.md": "b3429f8b88847221e03a80aa03148709f98d7de083d783676a31f9c5ea429cd0",
+    "scene.blend": "2e3cb77d2f03768c92726a4aeaa6f45203cd32665640a4855f68dc07dd72f9e5",
+    "model.stl": "86fd4f37381c68e567d5c836d44dafa5bc2378bb05664480fee790693edd003f",
+    "color-mesh.npz": "95e83bae81b3590a545d2e9bf7bdc74da9996c58d8b1da97cff163bf2d501db5",
+    "appearance.3mf": "4cb73cd3222916bded9920c25fa43878fdf921b284158e4dbeb1bf62012aa3f1",
+    "rebuild-continuous-source.zip": "1a2b3647c3bc3f2147f28a4d0eca51c64930129cc79ce8ae4d8ec5cc996f3458"
+  },
+  "isolated_rebuild": "Clean published ZIP wrapper reproduced STL, color NPZ, original palette and colored 3MF bytes exactly. No photography input. Original geometric/engineering restrictions not superseded.",
+  "official_saved_scene_reopened_preview_png_exact": true,
+  "official_isolated_material_and_vertex_edit_reopen": true,
+  "fresh_render_comparisons_before_freeze": {
+    "native": [
+      {
+        "view": "preview.png",
+        "whole_png_byte_exact": false,
+        "rgba_and_nonmetadata_chunks_exact": true
+      },
+      {
+        "view": "rear.png",
+        "whole_png_byte_exact": false,
+        "rgba_and_nonmetadata_chunks_exact": true
+      },
+      {
+        "view": "front.png",
+        "whole_png_byte_exact": false,
+        "rgba_and_nonmetadata_chunks_exact": true
+      },
+      {
+        "view": "back.png",
+        "whole_png_byte_exact": false,
+        "rgba_and_nonmetadata_chunks_exact": true
+      },
+      {
+        "view": "west.png",
+        "whole_png_byte_exact": false,
+        "rgba_and_nonmetadata_chunks_exact": true
+      },
+      {
+        "view": "east.png",
+        "whole_png_byte_exact": false,
+        "rgba_and_nonmetadata_chunks_exact": true
+      },
+      {
+        "view": "top.png",
+        "whole_png_byte_exact": false,
+        "rgba_and_nonmetadata_chunks_exact": true
+      }
+    ],
+    "fresh": [
+      {
+        "view": "preview.png",
+        "whole_png_byte_exact": false,
+        "rgba_and_nonmetadata_chunks_exact": true
+      },
+      {
+        "view": "rear.png",
+        "whole_png_byte_exact": false,
+        "rgba_and_nonmetadata_chunks_exact": true
+      },
+      {
+        "view": "front.png",
+        "whole_png_byte_exact": false,
+        "rgba_and_nonmetadata_chunks_exact": true
+      },
+      {
+        "view": "back.png",
+        "whole_png_byte_exact": false,
+        "rgba_and_nonmetadata_chunks_exact": true
+      },
+      {
+        "view": "west.png",
+        "whole_png_byte_exact": false,
+        "rgba_and_nonmetadata_chunks_exact": true
+      },
+      {
+        "view": "east.png",
+        "whole_png_byte_exact": false,
+        "rgba_and_nonmetadata_chunks_exact": true
+      },
+      {
+        "view": "top.png",
+        "whole_png_byte_exact": false,
+        "rgba_and_nonmetadata_chunks_exact": true
+      }
+    ]
+  },
+  "encoder": {
+    "Pillow": "13.0.0",
+    "WebP": "1.6.0",
+    "quality": 92,
+    "method": 6,
+    "pixel_size": [
+      640,
+      480
+    ]
+  },
+  "views": {
+    "preview.png": {
+      "png_sha256": "bd5eefe8995493e6520d9687c64c2ac35fbce7c04bac8fec06507949f7fb07a5",
+      "original_size_px": [
+        1200,
+        900
+      ],
+      "pixels_rgba_sha256": "f572ee24243c4db0b8259f7f2f253cc8838f4b6db44979b148bbdda229c7fb8a",
+      "png_bytes": 800575,
+      "pinned_full_image": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0d39d3ff5b0d4d6c04c29531904c855d4e02469f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BB%BA%E5%9C%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ctu-library-humanities-2002/preview.png",
+      "webp_relative": "../../catalog/318e20e8cf2325f3e63e5165-640.webp",
+      "webp_sha256": "b325e70b9869ccc60e70964db9a590aa3add898329d22cceae266669b6a9476a",
+      "webp_bytes": 10490,
+      "webp_mean_rgb_error": 0.38561523,
+      "alpha_exact": true
+    },
+    "rear.png": {
+      "png_sha256": "9de6f45e4e693f18a8afd0db456b8e8c0c286ad5aec00c4087d2cc9fd2d0a980",
+      "original_size_px": [
+        1200,
+        900
+      ],
+      "pixels_rgba_sha256": "23b58b031c93127d767220bbed79baff60a97439bee57326fbedacbd3e099c6a",
+      "png_bytes": 851660,
+      "pinned_full_image": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0d39d3ff5b0d4d6c04c29531904c855d4e02469f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BB%BA%E5%9C%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ctu-library-humanities-2002/rear.png",
+      "webp_relative": "rear-640.webp",
+      "webp_sha256": "4de3ada4d8060ac7c8932d4afd1da86717efe9b33a16eb7693a868f960389cba",
+      "webp_bytes": 10152,
+      "webp_mean_rgb_error": 0.43019097,
+      "alpha_exact": true
+    },
+    "front.png": {
+      "png_sha256": "e88e3a721a8083b12ee2f8ea4d4a1f2fa123b1911c23d061b2543c471a2cce53",
+      "original_size_px": [
+        1200,
+        900
+      ],
+      "pixels_rgba_sha256": "fb3a468fabbc9b917b3745eee3df6e7dc40000389c4a2a790b1c021ac8532dbc",
+      "png_bytes": 742455,
+      "pinned_full_image": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0d39d3ff5b0d4d6c04c29531904c855d4e02469f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BB%BA%E5%9C%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ctu-library-humanities-2002/front.png",
+      "webp_relative": "front-640.webp",
+      "webp_sha256": "6a0b8b465540e2ed273bced7eede36cc88043f60fd94e637622e477b84a1ee58",
+      "webp_bytes": 6740,
+      "webp_mean_rgb_error": 0.31465169,
+      "alpha_exact": true
+    },
+    "back.png": {
+      "png_sha256": "e9b1144e538342fc8363c03bfbf8dda659bc88d7b6f4406c7e6f782172f281e1",
+      "original_size_px": [
+        1200,
+        900
+      ],
+      "pixels_rgba_sha256": "d7a0e23b83541f3b2549246764ca677fa5313bc934ff9a9e74d765a95e3c1ce3",
+      "png_bytes": 734575,
+      "pinned_full_image": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0d39d3ff5b0d4d6c04c29531904c855d4e02469f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BB%BA%E5%9C%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ctu-library-humanities-2002/back.png",
+      "webp_relative": "back-640.webp",
+      "webp_sha256": "c027221924c15e7e8e68ae6e70451766f5e084f03d750c0aaaa0ef06c6ccf8b6",
+      "webp_bytes": 5960,
+      "webp_mean_rgb_error": 0.30031793,
+      "alpha_exact": true
+    },
+    "west.png": {
+      "png_sha256": "ac333074ba47dc41c3b1194ad9a6b55e6aac5155a6f0c5605825daf98abd14e7",
+      "original_size_px": [
+        1200,
+        900
+      ],
+      "pixels_rgba_sha256": "630cbdabceaa403d5ff3fddf66c277c6944c7221ca8acc93131f48b0d7e4d7e1",
+      "png_bytes": 716194,
+      "pinned_full_image": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0d39d3ff5b0d4d6c04c29531904c855d4e02469f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BB%BA%E5%9C%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ctu-library-humanities-2002/west.png",
+      "webp_relative": "west-640.webp",
+      "webp_sha256": "c20fb789c2926e19c698a7f5fd193cce2c7c8414703005798424c2460869f7de",
+      "webp_bytes": 4450,
+      "webp_mean_rgb_error": 0.27460612,
+      "alpha_exact": true
+    },
+    "east.png": {
+      "png_sha256": "4ebcf2a1a6b2b94531e49edeadd5d4e5bb4930fde99a6d86b928e7dfb37bb7be",
+      "original_size_px": [
+        1200,
+        900
+      ],
+      "pixels_rgba_sha256": "be8a849676d0e1e34872ba5d2cbfb8468093e0aed1747bebc79135838becd45b",
+      "png_bytes": 708949,
+      "pinned_full_image": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0d39d3ff5b0d4d6c04c29531904c855d4e02469f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BB%BA%E5%9C%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ctu-library-humanities-2002/east.png",
+      "webp_relative": "east-640.webp",
+      "webp_sha256": "5422ed8b9f5decfcd89b11fb74fddb58991b9e2620ee7f0e8f8b0a9e61f2a047",
+      "webp_bytes": 4404,
+      "webp_mean_rgb_error": 0.27171658,
+      "alpha_exact": true
+    },
+    "top.png": {
+      "png_sha256": "658f689032559c1d5c85bfaf02a75b403863233255c41998b54e56d8e6bd27e3",
+      "original_size_px": [
+        1200,
+        900
+      ],
+      "pixels_rgba_sha256": "1b7d32ef9b525634602e18d0b3a0ae738d34b0b8eb03d085efe9b950e69e0b74",
+      "png_bytes": 979746,
+      "pinned_full_image": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0d39d3ff5b0d4d6c04c29531904c855d4e02469f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BB%BA%E5%9C%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ctu-library-humanities-2002/top.png",
+      "webp_relative": "top-640.webp",
+      "webp_sha256": "091a820192186c0c9d12a31a233e06964f997357ec92a8d1b4bcb98b80fabc41",
+      "webp_bytes": 6462,
+      "webp_mean_rgb_error": 0.55509332,
+      "alpha_exact": true
+    },
+    "entry-detail.png": {
+      "png_sha256": "096629d34153524ae7216fa41ca5adee5fac39cf96bc707c1c44415c71047863",
+      "original_size_px": [
+        1200,
+        900
+      ],
+      "pixels_rgba_sha256": "b9bad048eec7c43cc66c2e938618614b61cc494f7648cbc87526c1189df7a752",
+      "png_bytes": 1569530,
+      "pinned_full_image": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0d39d3ff5b0d4d6c04c29531904c855d4e02469f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BB%BA%E5%9C%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ctu-library-humanities-2002/entry-detail.png",
+      "webp_relative": "entry-detail-640.webp",
+      "webp_sha256": "7e7ec69e76d934169692f91f7cd6c07489d6c3ba104249e2a876e07a4b56e13a",
+      "webp_bytes": 20166,
+      "webp_mean_rgb_error": 1.19540365,
+      "alpha_exact": true
+    },
+    "facade-detail.png": {
+      "png_sha256": "b41e3ba231ab37a34e0aafa5c6ea297ba321a589f2fae9e45e60c20c6c6715ed",
+      "original_size_px": [
+        1200,
+        900
+      ],
+      "pixels_rgba_sha256": "3986cbe512b9d8f4e2b926676d05d34f0f95787b8951c32608a52bd058e918c5",
+      "png_bytes": 1726586,
+      "pinned_full_image": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0d39d3ff5b0d4d6c04c29531904c855d4e02469f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BB%BA%E5%9C%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ctu-library-humanities-2002/facade-detail.png",
+      "webp_relative": "facade-detail-640.webp",
+      "webp_sha256": "3836c350cbaf58f52e26489c796a4b81ae6e187d76d0ec8c77f52b2afc482c06",
+      "webp_bytes": 17056,
+      "webp_mean_rgb_error": 1.32332248,
+      "alpha_exact": true
+    },
+    "roof-detail.png": {
+      "png_sha256": "d9d8dc6ee85d054fc76d5df7c673897c61cee6e221c9df00e1a3ece240a67f5d",
+      "original_size_px": [
+        1200,
+        900
+      ],
+      "pixels_rgba_sha256": "d30bfbbd17178b4cc149dcf5ed9eaa589c1f93159552a7e42190e48637ba5dab",
+      "png_bytes": 1710157,
+      "pinned_full_image": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0d39d3ff5b0d4d6c04c29531904c855d4e02469f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BB%BA%E5%9C%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ctu-library-humanities-2002/roof-detail.png",
+      "webp_relative": "roof-detail-640.webp",
+      "webp_sha256": "b66eec25fef87a965044e7d6ec21cba07ff2d1e8c9bd8403546b9d4e64734945",
+      "webp_bytes": 14118,
+      "webp_mean_rgb_error": 1.306199,
+      "alpha_exact": true
+    }
+  }
+}
