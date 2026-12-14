@@ -1,13 +1,13 @@
 {
   "scope": "Original normalized whole aboveground Chuangyan Building A2 exterior: twelve numbered levels, separate asymmetric ground support plan, whole body, distinct south eye recess and north service screens, rounded unequal ends, separate undulating roof and continuous double-lobed high screen, and 2022 PV distribution. No neighbors, source pixels, survey or occupancy claim. Public geometry, color formats, numeric inputs, original text, actual renders and numerical QA only.",
-  "payload_file_count": 45,
-  "payload_bytes": 37260766,
+  "payload_file_count": 46,
+  "payload_bytes": 28831645,
   "explicit_allowlist_enforced": true,
   "files": [
     {
       "path": "README.md",
-      "bytes": 8391,
-      "sha256": "4f77f872b7b0d8d80570f4a0dafd96a6b61546e36b0dae2f477fb4aa223617bb"
+      "bytes": 9616,
+      "sha256": "371794f0ad8bef9430d2639953ba8049f04027a40cca395cf3408f17f589a4bf"
     },
     {
       "path": "cmu-chuangyan-a2.3mf",
@@ -50,49 +50,49 @@
       "sha256": "9316a2f071127f844764a6e15b371599330cfc96ac2bd4713417a46ce146ac85"
     },
     {
-      "path": "previews/front.png",
-      "bytes": 1716583,
-      "sha256": "bc76db4f56bdfcf46285770470fe596c07a600dcc525792e92af62b1fefe44fc"
+      "path": "previews/front.webp",
+      "bytes": 896304,
+      "sha256": "8f8827a7aa6e8960e9c08990b3bc55fd8677c3c1acd3b905001e19a20944b3a7"
     },
     {
-      "path": "previews/left.png",
-      "bytes": 1276766,
-      "sha256": "f05bcd9f7dcd0d87d94639ddb8f0858ff05fb375f290ff0087e87805473dd478"
+      "path": "previews/left.webp",
+      "bytes": 285080,
+      "sha256": "7f5b983612fd8df30c1a67edf5fc06ede3386b6f2e10478c6421f4339605d55e"
     },
     {
-      "path": "previews/low-front.png",
-      "bytes": 1760053,
-      "sha256": "da28d83c7d1388e6d6784ffefe212811c03fc6e18287150fb46e5003c9302d12"
+      "path": "previews/low-front.webp",
+      "bytes": 890220,
+      "sha256": "f7ebdb1edb4756ca670080d769a9442a80e96b1ea57c6674f76ffe4ec20bc00b"
     },
     {
-      "path": "previews/oblique.png",
-      "bytes": 1632629,
-      "sha256": "517a8be07ac001e32d92cc5e31869296e5532de9bce2e4edf69a93afe5571af1"
+      "path": "previews/oblique.webp",
+      "bytes": 591160,
+      "sha256": "273106a9c50dc2ac62754d1156fcbfd6194313efa2d5583938d58071fdc0498e"
     },
     {
-      "path": "previews/rear-oblique.png",
-      "bytes": 1533222,
-      "sha256": "5d7fb078e772940207c94c18212681b51420d70af8e056dce5838128c090faa2"
+      "path": "previews/rear-oblique.webp",
+      "bytes": 527820,
+      "sha256": "1360d37f17829110b0b407df48d0f74804c70959abb4fcae9306efdf65f829f3"
     },
     {
-      "path": "previews/rear.png",
-      "bytes": 1621357,
-      "sha256": "5566b88febcfaacfbaf21d2c07657b5e3d756285faa3c2ca65ac0d8df6f9b6d7"
+      "path": "previews/rear.webp",
+      "bytes": 824374,
+      "sha256": "f3a6ac4e2835121c8ef7bc0ff8d39e9d2438317b1abb689157fe7424cdf32987"
     },
     {
-      "path": "previews/right.png",
-      "bytes": 1276405,
-      "sha256": "f34be26a1191365701a81b9da2e1a94e8af497f3897b1c4f5a8eabf97f5892bd"
+      "path": "previews/right.webp",
+      "bytes": 286298,
+      "sha256": "5d246bec0b27075080ecd7017705e818d928209a51136ebba88beecdbf4972db"
     },
     {
-      "path": "previews/top.png",
-      "bytes": 1256016,
-      "sha256": "fbdf3143c36529c8b9c150abe8ed859312271724ca7f882ccaf70667d235cd31"
+      "path": "previews/top.webp",
+      "bytes": 358602,
+      "sha256": "ec964145ddf999effa23a65aa870b438a530be6d451213fccc977e506eab4b66"
     },
     {
-      "path": "previews/underside.png",
-      "bytes": 1483430,
-      "sha256": "6206bf4d597d91ffb484d2308de9d9978eb402a98d926e1c17f3938f3e9a6b57"
+      "path": "previews/underside.webp",
+      "bytes": 455794,
+      "sha256": "06d9919ba34ca748d1a756e3967aeda74cccb189ef3e9914c17845b1c6402da3"
     },
     {
       "path": "qa/3mf-validation.json",
@@ -170,14 +170,19 @@
       "sha256": "2da63df49092449233e23ebd94b104bfd8e92a14b20497534c99efbc7f519223"
     },
     {
+      "path": "qa/webp-preview-verification.json",
+      "bytes": 8776,
+      "sha256": "a7fe660e6ddb3d08bd6dc4be756286a97cb81d895718fdb26e861f9d4c7edca1"
+    },
+    {
       "path": "source/build_geometry.py",
       "bytes": 17405,
       "sha256": "a4fedb2590e9a7a0a65c8794ac35b69a7a284483e618ff2aee717e568fdfc8b6"
     },
     {
       "path": "source/compare_rebuild.py",
-      "bytes": 1924,
-      "sha256": "e1582f87463fdc3bb547439f510b69787aa0a95761ef455bd0235dc6051c9aa3"
+      "bytes": 2353,
+      "sha256": "a64eb1ff46ef191e28c0cae774f901c5de30654f8942939427f89f30122d3252"
     },
     {
       "path": "source/export_3mf.py",
@@ -216,8 +221,8 @@
     },
     {
       "path": "source/verify_package.py",
-      "bytes": 4372,
-      "sha256": "a9caeb422a0a79cf751b15bdab508d405d0a26f5729e4e93de68dbb3c54238e4"
+      "bytes": 5630,
+      "sha256": "0ea2e01121322bd1dfa24e733133c21d6ee421ab219ad862ec3324b2ea1ec122"
     },
     {
       "path": "source/verify_path_buffers.py",
