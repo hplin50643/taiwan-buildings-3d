@@ -2,19 +2,19 @@
 
 ## 模型預覽
 
-| 正面／校園側 | 背面／北側未知開口 | 前方斜視 |
-|---|---|---|
-| ![正面](previews/front.png) | ![背面](previews/rear.png) | ![前方斜視](previews/oblique.png) |
-| 西側／服務脊 | 東側／有庠廳 | 俯視／冠部開口與退台 |
-| ![西側](previews/left.png) | ![東側](previews/right.png) | ![俯視](previews/top.png) |
-| 後方斜視 | 底面／製造底座 | 低角度柱廊 |
-| ![後方斜視](previews/rear-oblique.png) | ![底面](previews/underside.png) | ![低角度](previews/low-front.png) |
+| 視角 | 視角 | 視角 |
+| :---: | :---: | :---: |
+| [![正面](previews/front.webp)](previews/front.webp)<br>正面／校園側 | [![背面](previews/rear.webp)](previews/rear.webp)<br>背面／北側未知開口 | [![前方斜視](previews/oblique.webp)](previews/oblique.webp)<br>前方斜視 |
+| [![西側](previews/left.webp)](previews/left.webp)<br>西側／服務脊 | [![東側](previews/right.webp)](previews/right.webp)<br>東側／有庠廳 | [![俯視](previews/top.webp)](previews/top.webp)<br>俯視／冠部開口與退台 |
+| [![後方斜視](previews/rear-oblique.webp)](previews/rear-oblique.webp)<br>後方斜視 | [![底面](previews/underside.webp)](previews/underside.webp)<br>底面／製造底座 | [![低角度](previews/low-front.webp)](previews/low-front.webp)<br>低角度柱廊 |
 
 **完整相連主體的彩色歷史外觀近似**：曲面行政塔、開口曲冠與突出頂板、深玻璃槽、高矩形服務脊、完整教學長翼／退台、東端有庠廳及底層柱廊。不是只做圓柱；不包含相鄰一館、五館巨大門框或七館。
 
 依 **2016 水印航照及 2018 外觀照片**建立。後來的路線圖、校園圖、防災表僅交叉查證身份與穩定量體關係。不是 2026 現況、測繪或竣工模型。
 
 ## 同一實際網格的九個視角
+
+九張展示圖均為 1200 × 900 無失真 WebP，解碼後 RGBA 像素和原 PNG 一致；點圖可開啟同一張原尺寸 WebP。歷史 PNG、當時的 [清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/6c129af57217e364454cdd4865e856104cecbf30/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%85%83%E6%99%BA%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/yzu-building6/MANIFEST.json) 和 [校驗碼](https://github.com/hplin50643/taiwan-buildings-3d/blob/6c129af57217e364454cdd4865e856104cecbf30/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%85%83%E6%99%BA%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/yzu-building6/SHA256SUMS) 仍可在固定舊版核對。現行轉檔與九圖像素查核見 [轉檔紀錄](qa/webp-migration.json)及[重新渲染比對](qa/webp-rebuild-validation.json)。
 
 全部由本包實際 STL／Blend／3MF 共用網格直接渲染，沒有照片貼圖或 AI 示意圖。前方概略為南／校園側，右為東端；方位不代表測得方位角。北面未記錄開口中性省略，沒有鏡射南面。
 
@@ -62,7 +62,7 @@
 
 [網格／0.2 mm 切層](qa/geometry-validation.json) · [實際開口測試](qa/feature-validation.json) · [3MF strict／改色重開](qa/3mf-validation.json) · [Blend 真實編輯重開](qa/blend-validation.json) · [全新重建比較](qa/rebuild-validation.json) · [路徑殘留檢查](qa/path-buffer-audit.json) · [九圖檢視](qa/visual-review.json)
 
-重新讀取 STL 檢查邊與頂點流形、朝向、單一連通、退化／重複面及 0.2 mm 情境逐層封閉交線；不是切片器擠出工具路徑。3MF strict 讀取、round-trip、實際改材質重存重開；Blend 實際改頂點及材質、另存重開，原檔保持不變。全新空輸出目錄只由公開腳本＋參數＋色盤重建，重比網格與九圖像素。
+重新讀取 STL 檢查邊與頂點流形、朝向、單一連通、退化／重複面及 0.2 mm 情境逐層封閉交線；不是切片器擠出工具路徑。3MF strict 讀取、round-trip、實際改材質重存重開；Blend 實際改頂點及材質、另存重開，原檔保持不變。全新空輸出目錄只由公開腳本＋參數＋色盤重建，重比網格與九圖像素；原先報告留作該版 PNG 操作的歷史證據。
 
 **未實體試印。** 現尺寸已長 287 mm，請先確認機台可用成型區；不要直接縮小而期待細部不變。遮陽片／欄杆約 1.0 mm，柱約 3.8 mm，冠牆約 2.4 mm；玻璃框淺浮凸含更細細節，不能把 1 mm 誤當全模型的最小彩色可印寬度。塔帽、柱廊頂、遮陽懸挑與欄杆需要支撐及拆除評估；0.4 mm 噴嘴無保證保留所有色帶。可先放大或做局部試印。3MF 顯色依軟體支援而異；不得用於結構、抗震、消防、疏散、施工或安全評估。
 
@@ -74,6 +74,6 @@
 python source/rebuild.py --out NEW_OUTPUT --geometry-python GEOMETRY_PYTHON --three-mf-python LIB3MF_PYTHON --blender blender --threads 4
 ```
 
-輸入只需 `source/*.py`、`parameters.json`、`palette.json`；不需來源照片、既有 STL／NPZ／Blend／3MF／預覽、登入、私人封存或網路。高階驅動欄位列於參數 `parameter_contract`；詳細幾何仍可在 Python 編輯。[比對器](source/compare_rebuild.py)核對權威陣列、STL 位元組及九圖像素；Blend／ZIP 包裝時間差不誤判成幾何差。
+輸入只需 `source/*.py`、`parameters.json`、`palette.json`；不需來源照片、既有 STL／NPZ／Blend／3MF／預覽、登入、私人封存或網路。高階驅動欄位列於參數 `parameter_contract`；詳細幾何仍可在 Python 編輯。[比對器](source/compare_rebuild.py)核對權威陣列、STL 位元組及九張無失真 WebP 與新渲染暫存 PNG 的 RGBA 像素；Blend／ZIP 包裝時間差不誤判成幾何差。
 
 原始照片、PDF、頁面及像素貼圖不隨公開包散布；權利仍屬各來源權利人。這份原創程序模型不授予原照片或建築設計的額外權利。未以任何來源頁面的名稱或授權替全部資料重新授權。
