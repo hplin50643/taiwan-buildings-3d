@@ -1,0 +1,126 @@
+{
+  "source_commit": "0134f5d2ab0a4ca6f344af364b50823ddac70a92",
+  "scope": "大專校院/國立臺中教育大學/民生校區/buildings/ntcu-zhongzheng-entrance-section",
+  "native_runtime": "Blender 4.3.2 Workbench, read only opened exact current eight-face signed scene. Saved camera overview and recorded author transform rear/elevation/top match every decoded RGBA byte of respective current PNG. Original PNG files retained.",
+  "excluded_angles": "Left/right are signed in current README but saved native source does not provide their exact original camera poses, so they are not in this companion. Originally monochrome released cover is explicitly retained per author legacy representative_keep and the current article.",
+  "native_scene": {
+    "resolution": [
+      900,
+      650
+    ],
+    "camera": "Preview_camera",
+    "engine": "BLENDER_WORKBENCH",
+    "mat_counts": {
+      "0": 2580,
+      "1": 8
+    },
+    "zero_imported_pictures": true
+  },
+  "formal": {
+    "native_rebuild_exact": [
+      "model.stl",
+      "model.obj"
+    ],
+    "threeMF_strict_SDK_warnings": 0,
+    "triangles": 2588,
+    "vertices": 1292,
+    "oriented_triangle_multiset_matches_original_STL": true,
+    "perface_3mf_and_sidecar_indices_exact": true,
+    "historical_model_geometry_unchanged": true,
+    "colored_faces": 8,
+    "signed_3mf_sha256": "6b2bd6539928018e992e6c9cc668fafb12c5b7cf91ac5fe888ab6690396b8180"
+  },
+  "color_release_and_ledger_exact": {
+    "package_paths": 36,
+    "release_manifest_rows": 23,
+    "sha256sums_rows": 35
+  },
+  "source_artifact_hashes": {
+    "README.md": "5c4b34cbf368849041674bb62000fce867ba2c0eca1c6e8fc969ee5ffa2915f7",
+    "SHA256SUMS": "1a479394162ad54f7262bfe8b9e2929694e0e9793dfa398220469073b32fe85a",
+    "COLOR-RELEASE-MANIFEST.json": "11d32df176beab680433031d24021fa8ed43a36b7041d16514f9701e16f73498",
+    "3MF-COMPATIBILITY-QA.json": "dec48cfd9fb5a44569ac0fe4477ebb404a566de2f60cceb49a3ccee81c468923",
+    "independent-verification.json": "12fd81dae1a9a52b71992ee42a52366f5cdb99310ea7b2cdf737ed6a050b1a78",
+    "render_preview.py": "188cbf22d1fd7dc5c89db9437617e3d33161510d886257dbde6d53a9e39e8233",
+    "scene.blend": "4edc0e5587b69fe14c788e9be340f2df83ecf5d9bd8f447498a13911d2c36702",
+    "model.stl": "ced1f2c1ee0ad517d4925bda26ea0be78f8e3d68784329abd859582dedd33504",
+    "model.obj": "59efaaf2c025797f0fe30e7435f51213bcf70008ca6741d02646e0df809611d4",
+    "model-colored.3mf": "6b2bd6539928018e992e6c9cc668fafb12c5b7cf91ac5fe888ab6690396b8180",
+    "face-colors.json": "bf84b643435786cfa7793bc922b3e89e0de7ed8e04cc67c485ed74e37343c406"
+  },
+  "cover_unchanged": {
+    "display_path": "docs/display/catalog/c96e05519b61ac7fd47c6257-640.webp",
+    "exact_old_cover_sha256": "6c4d5d18f3b3a11388fc196c7ddbf580ee8fa81340406191bf43c03aef2b829d",
+    "exact_preserved_author_representative_blob": "8bf92b18dd6a8c7183145f60d8db0a0777264cfe"
+  },
+  "scope_boundary": "Only own existing public model renders. No original photographs, new surveyed claims, geometry, color or test print.",
+  "encoder": "Pillow RGB Lanczos max 640 px WebP q92 method 6",
+  "before_bytes": 2413053,
+  "after_bytes": 28326,
+  "views": {
+    "front": {
+      "caption": "補色版前斜視",
+      "source_path": "大專校院/國立臺中教育大學/民生校區/buildings/ntcu-zhongzheng-entrance-section/previews/color-20261118/front.png",
+      "source_sha256": "9437acee967acf3258b5b7ba0d1d3edc498208fe45fffe00bd564727ee08687f",
+      "source_oid": "9c8d4e36831bcfe4a5c40235bb893b46cc478f2e",
+      "source_bytes": 681610,
+      "decoded_exact_RGBA_sha256": "609531895b4f07123cc96d853a87a2eed0ad60252d2201160a7c69915bbc4155",
+      "native_png_SHA256_runtime_specific": "4c2272a16bd741b2cbea094267e88b2beb7d9d1f5176e671ed3f713b73f84bf6",
+      "thumbnail": "docs/display/galleries/ntcu-zhongzheng-entrance-section/front-640.webp",
+      "thumbnail_sha256": "30a0b36c771140cb8314fa22355e952894d6fab7454f19e0d60216f765ec6730",
+      "thumbnail_bytes": 16008,
+      "thumbnail_size": [
+        640,
+        462
+      ]
+    },
+    "rear": {
+      "caption": "後斜視",
+      "source_path": "大專校院/國立臺中教育大學/民生校區/buildings/ntcu-zhongzheng-entrance-section/previews/rear.png",
+      "source_sha256": "c9fc69370b50834e9724a1d11adccf89b1bf18d5c36e7d2cef05f067c7b4f46e",
+      "source_oid": "c71fd6353bdad40ab6215d47f9670069338e6339",
+      "source_bytes": 635893,
+      "decoded_exact_RGBA_sha256": "e7b1a8104cc76de61a9d4445a298c8dcbcdfe73d3dab00447bbb1b503e604c97",
+      "native_png_SHA256_runtime_specific": "255b7977ad39b1e24a74fb71fdcef7c467ecbf5e01af282da803774ef5e02dfd",
+      "thumbnail": "docs/display/galleries/ntcu-zhongzheng-entrance-section/rear-640.webp",
+      "thumbnail_sha256": "08748e958283ec404552994405ff3cc732b771480099c8a1bf6d516a6656f8c2",
+      "thumbnail_bytes": 6730,
+      "thumbnail_size": [
+        640,
+        462
+      ]
+    },
+    "elevation": {
+      "caption": "正立面",
+      "source_path": "大專校院/國立臺中教育大學/民生校區/buildings/ntcu-zhongzheng-entrance-section/previews/elevation.png",
+      "source_sha256": "91963f499b5a025318809c9c4403acdfdc131b5eae23a41038eaab7e05d1b977",
+      "source_oid": "991aea62f2c4230292aed4143b3f019dc3cca7c5",
+      "source_bytes": 552913,
+      "decoded_exact_RGBA_sha256": "612da910b31895382e4abe1fd5be76f794c15b7a9358b7c462a2d89db9786887",
+      "native_png_SHA256_runtime_specific": "e1d5498538467bc4396b1e97fdf79d6bf1fd5ce35d80816d13caccffdce89100",
+      "thumbnail": "docs/display/galleries/ntcu-zhongzheng-entrance-section/elevation-640.webp",
+      "thumbnail_sha256": "da95f2797f7703355bb92272486f8422020de2aed067aafb501d51b04eec0f51",
+      "thumbnail_bytes": 4274,
+      "thumbnail_size": [
+        640,
+        462
+      ]
+    },
+    "top": {
+      "caption": "頂視",
+      "source_path": "大專校院/國立臺中教育大學/民生校區/buildings/ntcu-zhongzheng-entrance-section/previews/top.png",
+      "source_sha256": "a1970e61275ce8fee630f6682f418add8b708cc228f814d006572e3a42e4e207",
+      "source_oid": "5163ff53ab4c8698daca4950d2b820dab8681197",
+      "source_bytes": 542637,
+      "decoded_exact_RGBA_sha256": "31c39af30bd0e44a417dc9ae79653a3f70074e2639ba097f7938e6074895fb35",
+      "native_png_SHA256_runtime_specific": "7cbc78168d9d4d0c14be8e88479d1108feae3a90dedf448e7b278c2989e39b66",
+      "thumbnail": "docs/display/galleries/ntcu-zhongzheng-entrance-section/top-640.webp",
+      "thumbnail_sha256": "f3f247ed6906b948671692f505a5e92fceab20c664543bbba23a69e0df14973e",
+      "thumbnail_bytes": 1314,
+      "thumbnail_size": [
+        640,
+        462
+      ]
+    }
+  }
+}
