@@ -4,9 +4,9 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面 actual STL<br>![正面](previews/front.png) | 背面 actual STL<br>![背面](previews/rear.webp) |  |
+| [![正面](../../../../../docs/display/catalog/2b697a8b7b45063fc616dd66-640.webp)](previews/front.webp?raw=true)<br>正面 | [![背面](previews/rear.webp)](previews/rear.webp?raw=true)<br>背面 |  |
 
-**範圍：局部段，非全棟。此為自建可列印外觀近似，不是测繪成果。**
+**範圍：局部段，非全棟。此為自建可列印外觀近似，不是測繪成果。**
 
 
 ## 幾何與來源界線
@@ -17,18 +17,16 @@
 官方2023年9月校圖確認本校為桃園市龜山區文化一路250號的國立體育大學（NTSU），不是臺中的國立臺灣體育運動大學（NTUS）。來源照片攝影日期未載；PDF、頁面與上傳日期不能代替拍攝日期。2026工程文件是預定進度，不證明當日施工或完成狀態。後側未知的出入口與後勤附屬物均未補造。
 
 ## 檔案與重建
-- [model.stl](model.stl)：毫米，底座朝下；最長含底座150 mm，各館独立近似比例。
+- [model.stl](model.stl)：毫米，底座朝下；最長含底座150 mm，各館獨立近似比例。
 - [scene.blend](scene.blend)：由交付STL匯入，可編修的網格；不是外觀照片的合成效果。
 - [build_model.py](build_model.py)：參數化Python原始碼，自建形體，未下載第三方3D模型。
 - [requirements.txt](requirements.txt)：重建環境套件版本；Blender 4.3.2用於渲染。
-- [render_preview.py](render_preview.py)：由實際STL生成front、rear、elevation、top PNG與Blend。
+- [render_preview.py](render_preview.py)：由實際 STL 產生正面、背面、立面與頂視，供獨立驗證及重建。
 - [sources.json](sources.json)：URL、可支持特徵與來源年代限制。第三方原照片、PDF不在公開包。
 
-執行 Python build_model.py；再執行 blender -b -t 2 -P render_preview.py。
+在副本中執行 `python build_model.py` 重建 STL。用 Blender 4.3.2 與 Pillow 13.0.0（libwebp 1.6.0）執行 `python export_display_webp.py`，可輸出正、背面 900 × 800 無損 WebP，不覆寫交付的 Blender。正面頁面使用與本儲存庫學校、校區索引共用的 640 像素縮圖；點任一圖可看同角度原尺寸。正、背面無損 WebP 的 RGBA 像素與原 PNG 完全相同，詳見[像素校驗](WEBP-PREVIEW-PROOF.json)。
 
-正面 PNG 與學校／校區代表圖保留。背面預覽改用 900 × 800 無損 WebP，RGBA 像素與原 Blender PNG 完全相同。
-用 Blender 4.3.2、Pillow 13.0.0（libwebp 1.6.0）執行 `python export_display_webp.py` 可重新輸出，不會覆寫交付的 Blender 或正面圖。
-要取得 SHA-256 與原始交付檔完全相同的 PNG，可加 `--archive-png-dir /path/to/output`，並參照[原交付清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/333d902234271bff391ef5309bd89d8e6c784930/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-administration-entrance-section/SHA256SUMS.txt)。自動重建會核對原始雜湊後才輸出。
+原 PNG 放在固定歷史版本：[正面](https://github.com/hplin50643/taiwan-buildings-3d/blob/333d902234271bff391ef5309bd89d8e6c784930/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-administration-entrance-section/previews/front.png?raw=true) · [背面](https://github.com/hplin50643/taiwan-buildings-3d/blob/333d902234271bff391ef5309bd89d8e6c784930/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-administration-entrance-section/previews/rear.png?raw=true) · [原交付清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/333d902234271bff391ef5309bd89d8e6c784930/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-administration-entrance-section/SHA256SUMS.txt)。如需重建原始 PNG，可加 `--archive-png-dir /path/to/output`，程式會先核對原始 SHA-256。
 
 ## 列印限制
 雙圓柱門廊頂板、中央高塔鏤空與深入口上緣可能需支撐。
