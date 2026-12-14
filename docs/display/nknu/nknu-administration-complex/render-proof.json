@@ -1,0 +1,220 @@
+{
+  "baseline_commit": "1de23efb238cef664d439a22b968d9616340bc81",
+  "scope": "current NKNU administration complex; only original 124 long-front solar panel top faces colored; unaltered geometry",
+  "canonical_readme": "大專校院/國立高雄師範大學/和平校區/buildings/nknu-administration-complex/README.md",
+  "public_checksum_sha256": "2e25d8374c766cc3467a649cd51b0c49e213f5166b80af5e74c6d5dd56c6854b",
+  "current_delivery_QA_sha256": "52b9d35a1837334423982e39010351c847c3d73ccaeb3cabbe9b2c11a6eb6ae0",
+  "published_scene_sha256": "195a9f595250add7b548854b8cde2f1607c6a82d0d86132794765bf4a19f8512",
+  "published_mesh_sha256": "ddddd2e859c8985ee54f045c95e049244eb38c413f4929cc95f8ef3c57c40dcc",
+  "published_stl_sha256": "f1abdfe63fc2154e42a209a786d7226b483d45f09af70ad14d283f9acb803210",
+  "public_camera_and_renderer_source_sha256": "c9f8ef8d1d4602fb5ec5bdf7262f842d8ffd1d55049660458b0948e3b2ec89c6",
+  "renderer": "Blender 4.3.2 Cycles CPU 48 samples, saved published scene and matching packaged camera/framing configuration",
+  "actual_rerender_RGBA_and_IDAT_exact_for_all_views": true,
+  "renderer_note": "Published original PNGs remain unchanged. Blender bookkeeping text fields may vary in fresh PNGs, but non-bookkeeping chunks including all IDAT chunks and decoded RGBA must match.",
+  "thumbnail_encoder": "WebP q92 method 6, Lanczos max 640px; alpha preserved, original metadata not carried over",
+  "base_original_display_bytes": 10853312,
+  "gallery_display_bytes": 159052,
+  "display_reduction_percent": 98.53453028900303,
+  "images": [
+    {
+      "view": "preview",
+      "title": "前斜視",
+      "original": "大專校院/國立高雄師範大學/和平校區/buildings/nknu-administration-complex/preview.png",
+      "original_sha256": "61b3b28e8a8f3c4acdb012f68d473e242979623497a2d07d0e16a757517c73c5",
+      "original_size": 868576,
+      "original_rgba_sha256": "5739fbeef18dfd0a697cf2a87d3883ec48d9c15535c64ec42f71975b65ba3912",
+      "display": "docs/display/catalog/8f6b3b33e03d2103b7d64a17-640.webp",
+      "display_size": 14736,
+      "display_sha256": "767e062461774c3b3d4a5ff98b8e3ff8bb214443f93ee17e8f2c5ede0a787ad0",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native_render": {
+        "regenerated_png_sha256": "f56f1b6a2352198cea9ff840db33a51032ffd78ecc89a3d62450065ffa2cc59d",
+        "decoded_rgba_sha256": "5739fbeef18dfd0a697cf2a87d3883ec48d9c15535c64ec42f71975b65ba3912",
+        "original_IDAT_and_non_bookkeeping_chunks_exact": true
+      }
+    },
+    {
+      "view": "rear",
+      "title": "後斜視",
+      "original": "大專校院/國立高雄師範大學/和平校區/buildings/nknu-administration-complex/rear.png",
+      "original_sha256": "5625fcbd543a823176036c43ca4f60b5f77dc23689017b7a8d6b03f7e6831761",
+      "original_size": 807974,
+      "original_rgba_sha256": "ff361340985fc14d29ac1d81da1c830ec94fdbfb3b647343dd964600d06996af",
+      "display": "docs/display/nknu/nknu-administration-complex/rear-640.webp",
+      "display_size": 12960,
+      "display_sha256": "d817dee44eeb203c1ec4e7d3c1b206aae153beba08240831b7969981a46f623a",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native_render": {
+        "regenerated_png_sha256": "3e3b5c84320f188f660a9a433f7f35d72d370e0659dcc0e31635f4f0ab6efeba",
+        "decoded_rgba_sha256": "ff361340985fc14d29ac1d81da1c830ec94fdbfb3b647343dd964600d06996af",
+        "original_IDAT_and_non_bookkeeping_chunks_exact": true
+      }
+    },
+    {
+      "view": "front",
+      "title": "正面",
+      "original": "大專校院/國立高雄師範大學/和平校區/buildings/nknu-administration-complex/front.png",
+      "original_sha256": "311c12eb7d239531a3807de40dea5543d253a6d2a3a5cc5636e0a5d13326572c",
+      "original_size": 888645,
+      "original_rgba_sha256": "fdeb781869c9ae4be6655069bb74efd6c0f1331d4a07c4451e1c3a142aa6e600",
+      "display": "docs/display/nknu/nknu-administration-complex/front-640.webp",
+      "display_size": 11828,
+      "display_sha256": "201c9e6490058c58096c0ba4e604b2ee7f42fa7442a3602b1ab135d2b047870e",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native_render": {
+        "regenerated_png_sha256": "c500a6363918bab9e83c0447970bbb66cc0ddf0331e13495bd575ef0b8735b7b",
+        "decoded_rgba_sha256": "fdeb781869c9ae4be6655069bb74efd6c0f1331d4a07c4451e1c3a142aa6e600",
+        "original_IDAT_and_non_bookkeeping_chunks_exact": true
+      }
+    },
+    {
+      "view": "back",
+      "title": "背面",
+      "original": "大專校院/國立高雄師範大學/和平校區/buildings/nknu-administration-complex/back.png",
+      "original_sha256": "d47eaf2278b4744a43ad5655dc065ccafae29b756cb7beb58b2d5974e0c7efbe",
+      "original_size": 850217,
+      "original_rgba_sha256": "c7919eba6f03f8821c906034feb1a116a2d297d62b469cd9e237509c299b8837",
+      "display": "docs/display/nknu/nknu-administration-complex/back-640.webp",
+      "display_size": 9316,
+      "display_sha256": "9386014d752b7807b98b7afb2e6143098b9d3f7d79d3a0d8ba9c40516dc8ba1f",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native_render": {
+        "regenerated_png_sha256": "d7c03255daca4ba706c8485e0af79e9673bcea60b188b65f4c69392c873577ee",
+        "decoded_rgba_sha256": "c7919eba6f03f8821c906034feb1a116a2d297d62b469cd9e237509c299b8837",
+        "original_IDAT_and_non_bookkeeping_chunks_exact": true
+      }
+    },
+    {
+      "view": "west",
+      "title": "西側",
+      "original": "大專校院/國立高雄師範大學/和平校區/buildings/nknu-administration-complex/west.png",
+      "original_sha256": "f44d983649656a219bef93b244392c58d302bf016aeea22b298df19d0b8d8051",
+      "original_size": 819226,
+      "original_rgba_sha256": "d6272d3a2ce5e6eff8086c65b3b192f885854a76f4843afe6168cbfd76f1180c",
+      "display": "docs/display/nknu/nknu-administration-complex/west-640.webp",
+      "display_size": 7928,
+      "display_sha256": "eb2999e8bbc7baf118ce4db9e5ae4b06b3ad423d31f1f824ec76573357f66af9",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native_render": {
+        "regenerated_png_sha256": "7cf19e100f24a490e5f62e3ccfa9114d367f326806e557c8fed90aeb4206bfb8",
+        "decoded_rgba_sha256": "d6272d3a2ce5e6eff8086c65b3b192f885854a76f4843afe6168cbfd76f1180c",
+        "original_IDAT_and_non_bookkeeping_chunks_exact": true
+      }
+    },
+    {
+      "view": "east",
+      "title": "東側",
+      "original": "大專校院/國立高雄師範大學/和平校區/buildings/nknu-administration-complex/east.png",
+      "original_sha256": "9e2b874725eb4060cc8ebb739fdeb1d4bb05d2a56bd57e9761028e485f9b3059",
+      "original_size": 810311,
+      "original_rgba_sha256": "f9b5bf435733a28ad5e32754ce538b7c3fb4bbc916a6a56864c1fa443c6b3deb",
+      "display": "docs/display/nknu/nknu-administration-complex/east-640.webp",
+      "display_size": 7270,
+      "display_sha256": "586b8f32ff34effa8ee7432a120fb6089741890044080006796ccec6325fdf54",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native_render": {
+        "regenerated_png_sha256": "9c6028d545403bbeb5171a86779b27c47c6fc43905202c64167bb7c1459389cd",
+        "decoded_rgba_sha256": "f9b5bf435733a28ad5e32754ce538b7c3fb4bbc916a6a56864c1fa443c6b3deb",
+        "original_IDAT_and_non_bookkeeping_chunks_exact": true
+      }
+    },
+    {
+      "view": "top",
+      "title": "頂視",
+      "original": "大專校院/國立高雄師範大學/和平校區/buildings/nknu-administration-complex/top.png",
+      "original_sha256": "19159f542eb80836ecec7e5530e8b6c37c904d63488affe950c3a217fcc4b2ba",
+      "original_size": 1098143,
+      "original_rgba_sha256": "e033c64dc0246cbf781ce1fa84bab6122e27125b7aacd74c9a90022c96756f85",
+      "display": "docs/display/nknu/nknu-administration-complex/top-640.webp",
+      "display_size": 9600,
+      "display_sha256": "7139c643cec4471549fae2a195fe2064247b8ade1efb5bc38b5a5270d7d1a843",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native_render": {
+        "regenerated_png_sha256": "588c165f92484d4acee8656757df0216b7aa67f532acbc105f241d10d67c1dba",
+        "decoded_rgba_sha256": "e033c64dc0246cbf781ce1fa84bab6122e27125b7aacd74c9a90022c96756f85",
+        "original_IDAT_and_non_bookkeeping_chunks_exact": true
+      }
+    },
+    {
+      "view": "entry-detail",
+      "title": "左前太陽能桌",
+      "original": "大專校院/國立高雄師範大學/和平校區/buildings/nknu-administration-complex/entry-detail.png",
+      "original_sha256": "0f4db2b0c8bc9e71cd09571865997b9d5c016948ad926f3a2bcc5917bea05186",
+      "original_size": 1599774,
+      "original_rgba_sha256": "08a6b163e094637dd4c5872ff93a3347b0ec836b7bbe5c74274ba6af65ba0c6c",
+      "display": "docs/display/nknu/nknu-administration-complex/entry-detail-640.webp",
+      "display_size": 29614,
+      "display_sha256": "dec91b34bb39faa7da4e160037289370b3da3756dd4d44084123db8bb8825722",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native_render": {
+        "regenerated_png_sha256": "29308d872a058e6c09d95abf8fe200ec6b0d23d51b1112fad50cecf32177fbab",
+        "decoded_rgba_sha256": "08a6b163e094637dd4c5872ff93a3347b0ec836b7bbe5c74274ba6af65ba0c6c",
+        "original_IDAT_and_non_bookkeeping_chunks_exact": true
+      }
+    },
+    {
+      "view": "facade-detail",
+      "title": "右前太陽能桌",
+      "original": "大專校院/國立高雄師範大學/和平校區/buildings/nknu-administration-complex/facade-detail.png",
+      "original_sha256": "228ffdbfbe679c46383b7f55ddb27ec0e7f66ab0c1c19eafa63c0da08f12aa84",
+      "original_size": 1606082,
+      "original_rgba_sha256": "30aad9ec874bd5e148dc24e02570fc9df3927b9927204a04f91ec0399eb243e8",
+      "display": "docs/display/nknu/nknu-administration-complex/facade-detail-640.webp",
+      "display_size": 29610,
+      "display_sha256": "8572d06fc4dffea13dd796dd42402d684b815661b6a9a3bdacb27e13a45a9ece",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native_render": {
+        "regenerated_png_sha256": "35e2fa937528a2bdb0b0fec3cb6376edc8b9dfa6c31853775c8582352a760cbe",
+        "decoded_rgba_sha256": "30aad9ec874bd5e148dc24e02570fc9df3927b9927204a04f91ec0399eb243e8",
+        "original_IDAT_and_non_bookkeeping_chunks_exact": true
+      }
+    },
+    {
+      "view": "roof-detail",
+      "title": "未確認材色的短後桌",
+      "original": "大專校院/國立高雄師範大學/和平校區/buildings/nknu-administration-complex/roof-detail.png",
+      "original_sha256": "631a24996ca7bdedea4962590f76ce57e1f7a37f9530b273dcc4c89e05a1069b",
+      "original_size": 1504364,
+      "original_rgba_sha256": "99f21814bdc7aded38888061e4a18245c27e8ef934fc537ebff41f42f2984b1e",
+      "display": "docs/display/nknu/nknu-administration-complex/roof-detail-640.webp",
+      "display_size": 26190,
+      "display_sha256": "a2f8934e2f255d75d20b1b0e29765f3f4daa54d68b3ab28ee3adf547426cfaef",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native_render": {
+        "regenerated_png_sha256": "ef8150efdd95a896771b7df8ff28ad0b00d13f803e0b5b63b9e9c38ecbfc6a81",
+        "decoded_rgba_sha256": "99f21814bdc7aded38888061e4a18245c27e8ef934fc537ebff41f42f2984b1e",
+        "original_IDAT_and_non_bookkeeping_chunks_exact": true
+      }
+    }
+  ]
+}
