@@ -19,7 +19,7 @@
 
 官方 view1 與 view3 可辨三根前廊柱為淺石色，斜照可見轉側。本次逐原箱體有限範圍核對全部頂點，取每柱14個原直立側面（含原正面2個），新增36面；不可見同柱背向面延續名義 #D1C7B3 屬推定。柱頂底、後廊柱、屏板厚邊與槽內、玻璃及混色主牆均不改，不把陰影當獨立材色。
 
-[來源與範圍](FRONT-PIER-SOURCE-QA.json) · [獨立審核](FRONT-PIER-INDEPENDENT-QA.json) · [前一版說明](qa/front-pier-previous/README.md)
+[來源與範圍](FRONT-PIER-SOURCE-QA.json) · [獨立審核](FRONT-PIER-INDEPENDENT-QA.json) · [前一版說明](https://github.com/hplin50643/taiwan-buildings-3d/blob/38caa43aef914829c7c7b59716926ab94d4c3f17/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E5%A4%A7%E5%AD%B8/%E6%A5%A0%E6%A2%93%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nuk-library-main/README.md)
 
 ## 材色範圍
 
