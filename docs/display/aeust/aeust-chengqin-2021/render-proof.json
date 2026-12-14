@@ -1,0 +1,260 @@
+{
+  "immutable_public_baseline": "0134f5d2ab0a4ca6f344af364b50823ddac70a92",
+  "canonical_model": "大專校院/亞東科技大學/校本部/buildings/aeust-chengqin-2021/README.md",
+  "display_scope": "Metadata-stripped q92 640px lightweight WebPs from byte-verified published sanitized original model renders only; all PNGs remain in the authoritative package; never used new Linux test rasters as a replacement.",
+  "issuer_stl_sha256": "4e73e7094c83de47c19bcc6121fee575c1360b285d597773d983a873f46b7f5a",
+  "issuer_saved_scene_sha256": "6172892376a613b3acf17e05009346edd7f29d1dc9f90ce4fabe7ea2330ccc98",
+  "issuer_renderer_manifest_sha256": "0d597ef87a4c6c33201547f4f729aca0662fb5fb70559e15eed7a07506587333",
+  "issuer_release_binding_sha256": "7e64e282de5821b51ed0974a1f04b95ace49531c5a755002d13b75b159bdcc52",
+  "issuer_metadata_cleanup_sha256": "b5cc17fe9d57127608c6e40821060b3095e8e31e784d1a22eff35a338f09f39d",
+  "issuer_independent_front_qa_sha256": "d67c55e8d2e36f201205585d4db0b7431f768ee8f4a0214cffde76d66fd9755c",
+  "verification_native_scope": {
+    "issuer_platform": "Windows AMD64 (release toolchain record)",
+    "comparison_platform": "Linux x86_64",
+    "exact_blender_version": "5.2.2 LTS",
+    "original_stl_byte_exact_rebuild": true,
+    "original_saved_mesh_exact": true,
+    "original_saved_source_state_exact": true,
+    "original_independent_front_evidence_preserved": true,
+    "no_image_textures": true,
+    "comparison_uses_fresh_local_pngs_only_for_checks_not_display": true,
+    "all_source_render_pixels_exact": false,
+    "all_saved_replay_pixels_exact": false,
+    "rows": [
+      {
+        "view": "front",
+        "fresh_author_source_rebuild": {
+          "different_rgba_pixels": 124,
+          "total_pixels": 780000,
+          "max_absolute_channel_delta": 6
+        },
+        "published_saved_scene_replay": {
+          "different_rgba_pixels": 124,
+          "total_pixels": 780000,
+          "max_absolute_channel_delta": 6
+        },
+        "fresh_source_vs_saved_same_local_platform": {
+          "different_rgba_pixels": 0,
+          "total_pixels": 780000,
+          "max_absolute_channel_delta": 0
+        }
+      },
+      {
+        "view": "rear",
+        "fresh_author_source_rebuild": {
+          "different_rgba_pixels": 66,
+          "total_pixels": 780000,
+          "max_absolute_channel_delta": 3
+        },
+        "published_saved_scene_replay": {
+          "different_rgba_pixels": 66,
+          "total_pixels": 780000,
+          "max_absolute_channel_delta": 3
+        },
+        "fresh_source_vs_saved_same_local_platform": {
+          "different_rgba_pixels": 0,
+          "total_pixels": 780000,
+          "max_absolute_channel_delta": 0
+        }
+      },
+      {
+        "view": "long-front",
+        "fresh_author_source_rebuild": {
+          "different_rgba_pixels": 47,
+          "total_pixels": 780000,
+          "max_absolute_channel_delta": 6
+        },
+        "published_saved_scene_replay": {
+          "different_rgba_pixels": 47,
+          "total_pixels": 780000,
+          "max_absolute_channel_delta": 6
+        },
+        "fresh_source_vs_saved_same_local_platform": {
+          "different_rgba_pixels": 0,
+          "total_pixels": 780000,
+          "max_absolute_channel_delta": 0
+        }
+      },
+      {
+        "view": "long-rear",
+        "fresh_author_source_rebuild": {
+          "different_rgba_pixels": 24,
+          "total_pixels": 780000,
+          "max_absolute_channel_delta": 1
+        },
+        "published_saved_scene_replay": {
+          "different_rgba_pixels": 24,
+          "total_pixels": 780000,
+          "max_absolute_channel_delta": 1
+        },
+        "fresh_source_vs_saved_same_local_platform": {
+          "different_rgba_pixels": 0,
+          "total_pixels": 780000,
+          "max_absolute_channel_delta": 0
+        }
+      },
+      {
+        "view": "end-negative-x",
+        "fresh_author_source_rebuild": {
+          "different_rgba_pixels": 10,
+          "total_pixels": 780000,
+          "max_absolute_channel_delta": 2
+        },
+        "published_saved_scene_replay": {
+          "different_rgba_pixels": 10,
+          "total_pixels": 780000,
+          "max_absolute_channel_delta": 2
+        },
+        "fresh_source_vs_saved_same_local_platform": {
+          "different_rgba_pixels": 0,
+          "total_pixels": 780000,
+          "max_absolute_channel_delta": 0
+        }
+      },
+      {
+        "view": "end-positive-x",
+        "fresh_author_source_rebuild": {
+          "different_rgba_pixels": 19,
+          "total_pixels": 780000,
+          "max_absolute_channel_delta": 4
+        },
+        "published_saved_scene_replay": {
+          "different_rgba_pixels": 19,
+          "total_pixels": 780000,
+          "max_absolute_channel_delta": 4
+        },
+        "fresh_source_vs_saved_same_local_platform": {
+          "different_rgba_pixels": 0,
+          "total_pixels": 780000,
+          "max_absolute_channel_delta": 0
+        }
+      },
+      {
+        "view": "top",
+        "fresh_author_source_rebuild": {
+          "different_rgba_pixels": 108,
+          "total_pixels": 780000,
+          "max_absolute_channel_delta": 3
+        },
+        "published_saved_scene_replay": {
+          "different_rgba_pixels": 108,
+          "total_pixels": 780000,
+          "max_absolute_channel_delta": 3
+        },
+        "fresh_source_vs_saved_same_local_platform": {
+          "different_rgba_pixels": 0,
+          "total_pixels": 780000,
+          "max_absolute_channel_delta": 0
+        }
+      },
+      {
+        "view": "connector",
+        "fresh_author_source_rebuild": {
+          "different_rgba_pixels": 133,
+          "total_pixels": 780000,
+          "max_absolute_channel_delta": 6
+        },
+        "published_saved_scene_replay": {
+          "different_rgba_pixels": 133,
+          "total_pixels": 780000,
+          "max_absolute_channel_delta": 6
+        },
+        "fresh_source_vs_saved_same_local_platform": {
+          "different_rgba_pixels": 0,
+          "total_pixels": 780000,
+          "max_absolute_channel_delta": 0
+        }
+      }
+    ]
+  },
+  "views": [
+    {
+      "view": "front",
+      "source_path": "大專校院/亞東科技大學/校本部/buildings/aeust-chengqin-2021/previews/v1/front.png",
+      "source_pinned_png": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/aeust-chengqin-2021/previews/v1/front.png",
+      "published_source_png_sha256": "8c1c34270646c672a0a243b03fb672781cee69ff3dccdab336a31173d91e537c",
+      "published_source_rgba_sha256": "ade793c6c3d2c46a224e02ecd353543f8a76d43d1a575aded6bf1691c7e1fac5",
+      "source_bytes": 1197641,
+      "display_path": "docs/display/catalog/ba599098f8d06637fe91cb3c-640.webp",
+      "display_webp_sha256": "85ad3cce9e65f56b9744fee9e23729841cec14f3d4e1bb2fc95e3ff2a5706958",
+      "display_bytes": 23792
+    },
+    {
+      "view": "rear",
+      "source_path": "大專校院/亞東科技大學/校本部/buildings/aeust-chengqin-2021/previews/v1/rear.png",
+      "source_pinned_png": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/aeust-chengqin-2021/previews/v1/rear.png",
+      "published_source_png_sha256": "0eab704ee7e09ceeabe4b9e2251e54344da7ca960479134a8d9e16761cc44ddc",
+      "published_source_rgba_sha256": "b6e33d694bbac3cd8cd07b88ffd75871f6447d0cf6490cd742571f989316c911",
+      "source_bytes": 1063676,
+      "display_path": "docs/display/aeust/aeust-chengqin-2021/rear-640.webp",
+      "display_webp_sha256": "3d0b05212d09b90f1fab0a361b2cd9590161eb26fd8392cb7d9db29bfb68b1d2",
+      "display_bytes": 5694
+    },
+    {
+      "view": "long-front",
+      "source_path": "大專校院/亞東科技大學/校本部/buildings/aeust-chengqin-2021/previews/v1/long-front.png",
+      "source_pinned_png": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/aeust-chengqin-2021/previews/v1/long-front.png",
+      "published_source_png_sha256": "024636501150d9294b5754274aa2cc4dd3b4b64d977d7892382caf96a4c42eb7",
+      "published_source_rgba_sha256": "c6a589a19595e9dcb76d326a388c1f14a5c26c19b9cf7de98406b12e9e0ecf4f",
+      "source_bytes": 1067110,
+      "display_path": "docs/display/aeust/aeust-chengqin-2021/long-front-640.webp",
+      "display_webp_sha256": "4147bfcac9e961b941bc17e7abbc076d1f9ddd21bf2bd5fdbfda9d015532899b",
+      "display_bytes": 16700
+    },
+    {
+      "view": "long-rear",
+      "source_path": "大專校院/亞東科技大學/校本部/buildings/aeust-chengqin-2021/previews/v1/long-rear.png",
+      "source_pinned_png": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/aeust-chengqin-2021/previews/v1/long-rear.png",
+      "published_source_png_sha256": "737dbfd4ce5c73f91dda7692cfedb2083b220c0e4900cc4e5cf6feef5addd867",
+      "published_source_rgba_sha256": "fa6b46c7309c1a9086d70c47ddf9fccdf91ec88ab1a3a66d5b89ae04f410a59a",
+      "source_bytes": 996589,
+      "display_path": "docs/display/aeust/aeust-chengqin-2021/long-rear-640.webp",
+      "display_webp_sha256": "6626a9566f6f550dd06df77475852c724a60d5df536be66447aa5f961c818991",
+      "display_bytes": 6000
+    },
+    {
+      "view": "end-negative-x",
+      "source_path": "大專校院/亞東科技大學/校本部/buildings/aeust-chengqin-2021/previews/v1/end-negative-x.png",
+      "source_pinned_png": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/aeust-chengqin-2021/previews/v1/end-negative-x.png",
+      "published_source_png_sha256": "41a4e814550c7d6d42001834d09a34f90b5a33561c31cf8a407770dadf161974",
+      "published_source_rgba_sha256": "473ddd40313f0c095209caec4704242708fefda1360421ba0905f591824a775c",
+      "source_bytes": 815483,
+      "display_path": "docs/display/aeust/aeust-chengqin-2021/end-negative-x-640.webp",
+      "display_webp_sha256": "b6f639a188ebceebd0e17ea88d6724f11d8b1083f013ca68136940799a74b4b1",
+      "display_bytes": 1628
+    },
+    {
+      "view": "end-positive-x",
+      "source_path": "大專校院/亞東科技大學/校本部/buildings/aeust-chengqin-2021/previews/v1/end-positive-x.png",
+      "source_pinned_png": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/aeust-chengqin-2021/previews/v1/end-positive-x.png",
+      "published_source_png_sha256": "c57f1c9d5404adbc36e00211c1183273239b1f8c05d30e8941ebe369ab0e53a6",
+      "published_source_rgba_sha256": "90c10fabd9b17f702df01aeb4dfcec21c28988bc2b22ee6a347ba065d8f53756",
+      "source_bytes": 844544,
+      "display_path": "docs/display/aeust/aeust-chengqin-2021/end-positive-x-640.webp",
+      "display_webp_sha256": "40fc5c15047dc4db861f907bb2d1c73fcfbdc29d2789bda24c137390959329f6",
+      "display_bytes": 3898
+    },
+    {
+      "view": "top",
+      "source_path": "大專校院/亞東科技大學/校本部/buildings/aeust-chengqin-2021/previews/v1/top.png",
+      "source_pinned_png": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/aeust-chengqin-2021/previews/v1/top.png",
+      "published_source_png_sha256": "d3bc50ede7ef1a817e7533d9713d0b1e7c26ae69464b580a9fdee96e59f1c943",
+      "published_source_rgba_sha256": "f61aa2acac1152992ef7e4caa538c603760a958af573537254f0a6e50ecea8ea",
+      "source_bytes": 1132183,
+      "display_path": "docs/display/aeust/aeust-chengqin-2021/top-640.webp",
+      "display_webp_sha256": "68b357c351e634ba845863f2a33f5c4bb597d2f95f0e3b2e1687a57cf58d552d",
+      "display_bytes": 7144
+    },
+    {
+      "view": "connector",
+      "source_path": "大專校院/亞東科技大學/校本部/buildings/aeust-chengqin-2021/previews/v1/connector.png",
+      "source_pinned_png": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/aeust-chengqin-2021/previews/v1/connector.png",
+      "published_source_png_sha256": "3bed2248a83fdbda964e628407524525e98a3d3c6977312adb175d6ac013bf37",
+      "published_source_rgba_sha256": "6edf461b04df328e78c6e889d0de617ef01e3875d027a50ca5c3b1904970e5fb",
+      "source_bytes": 1253993,
+      "display_path": "docs/display/aeust/aeust-chengqin-2021/connector-640.webp",
+      "display_webp_sha256": "45211c76c64d5252dc35e394cfb4158b249dcdb21856b77a4e5be5cce2a3cd51",
+      "display_bytes": 25884
+    }
+  ]
+}
