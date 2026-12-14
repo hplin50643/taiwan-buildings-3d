@@ -5,7 +5,7 @@
 ## 實際交付網格預覽
 | 主視角 | 正立面 | 圓孔屏及正門 |
 |---|---|---|
-| ![實際模型](previews/front.png) | ![正立面](previews/front_elevation.png) | ![局部](previews/entry_detail.png) |
+| [![實際模型](display/front-640.webp)](display/front.webp?raw=true) | [![正立面](display/front-elevation-640.webp)](display/front-elevation.webp?raw=true) | [![局部](display/entry-detail-640.webp)](display/entry-detail.webp?raw=true) |
 
 [人工背截面](previews/rear.png) · [左端切面](previews/left_end.png) · [人工截深俯視](previews/top.png)
 
