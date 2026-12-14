@@ -18,10 +18,12 @@
 
 以下為本套件模型的實際渲染，非建築現場照片；建模範圍與限制仍以本文說明為準。
 
-|  |  |
-| :---: | :---: |
-| ![模型正面立體預覽](previews/front.png) | ![模型正立面預覽](previews/front_elevation.png) |
-| 模型正面立體預覽 | 模型正立面預覽 |
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![模型正面立體預覽](../../../../../docs/display/catalog/91e149a69507394db4ec6367-640.webp)](display/front.webp?raw=true) | [![模型正立面預覽](display/front-elevation-640.webp)](display/front-elevation.webp?raw=true) |  |
+| 模型正面立體預覽 | 模型正立面預覽 |  |
+
+點圖可開啟原尺寸無損 WebP。原始六張 PNG 與逐視角渲染回條均保留，見[展示圖驗證](display/render-proof.json)及[交付校驗](SHA256SUMS)。
 
 
 ## 檔案

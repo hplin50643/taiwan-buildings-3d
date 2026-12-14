@@ -1,0 +1,43 @@
+{
+  "source_commit": "6e2ee5f2ca87e2f32a24695090b420da8986acb8",
+  "model_scope": "Historic gate removed in 1982; not the present campus gate. No geometry, colors or historical claims changed.",
+  "source_scene_sha256": "bf577729db9b6aab15c4d67c346479cd35324d114ed9423f83f2f560422d57f3",
+  "source_mesh_sha256": "e96af03c82e52f71ca46ef5cdc7129deb67fa8bef32ed7367fe508b3f1af21d9",
+  "original_pngs_and_all_six_render_receipts_preserved": true,
+  "renderer": "Blender 4.3.2 Cycles 32 (native scene and recreated scene from delivered arrays)",
+  "fresh_independent_geometry_rebuild": {
+    "mesh-data.npz": true,
+    "model.stl": true,
+    "model.3mf ZIP payloads": true
+  },
+  "views": {
+    "front": {
+      "source_png": "previews/front.png",
+      "source_png_sha256": "6f99b608d3b645a682c56314b1c15a2ed9106fb340ec307118c73c584fcd95c6",
+      "original_bytes": 1139991,
+      "current_saved_and_recreated_rgba_equal": true,
+      "clean_native_rgba_equal": true,
+      "rgba_sha256": "e9ef20d83a51787be3a8c11de6c8131d610692cad6e8814226603bdb8bfee5eb",
+      "lossless": "display/front.webp",
+      "lossless_sha256": "f5193ca67e7029901d6966b885655a025d3dceee260b64eb16441f1e333dce61",
+      "lossless_bytes": 234424,
+      "thumbnail": "../../../../../docs/display/catalog/91e149a69507394db4ec6367-640.webp",
+      "thumbnail_sha256": "aa10f2379335882de3a8c118ad3156b342fadf58bbcf8fde76d18c85aab269b5",
+      "thumbnail_bytes": 8654
+    },
+    "front_elevation": {
+      "source_png": "previews/front_elevation.png",
+      "source_png_sha256": "423241a2578285cf276ef784cd51e22d0d6543db88e1c921930cc74bd07be128",
+      "original_bytes": 1105555,
+      "current_saved_and_recreated_rgba_equal": true,
+      "clean_native_rgba_equal": true,
+      "rgba_sha256": "c1b5278db66845ef9c110e3d4eed982217cf12b9bd25d2872d2835a3f8083856",
+      "lossless": "display/front-elevation.webp",
+      "lossless_sha256": "4171f59fcb729847125f95256d1b039840ae2fe17e83b0fe554e485c37e426ab",
+      "lossless_bytes": 232772,
+      "thumbnail": "display/front-elevation-640.webp",
+      "thumbnail_sha256": "d13bae1bf027a8f671e0a5e5f540c142a056bd13c6b55096e3e35b4e1fefc088",
+      "thumbnail_bytes": 6304
+    }
+  }
+}
