@@ -2,12 +2,13 @@
 
 ## 模型預覽
 
-模型照片為現行 v3；點圖可開啟同角度原尺寸圖。
+模型照片為現行 v3；點圖可開啟同角度原尺寸圖。 [側面縮圖校驗](display/side-views-proof.json)。
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
 | [![正斜視](../../../../../docs/display/catalog/e8ffd8160bf63652d9a3b2ed-640.webp)](appearance/front.png)<br>正斜視 | [![來源角度](display/source-angle-640.webp)](appearance/source-angle.png)<br>來源角度 | [![立面](display/elevation-640.webp)](appearance/elevation.png)<br>立面 |
-| [![背向](display/rear-640.webp)](appearance/rear.png)<br>背向 | [![上視](display/top-640.webp)](appearance/top.png)<br>上視 | |
+| [![背向](display/rear-640.webp)](appearance/rear.png)<br>背向 | [![上視](display/top-640.webp)](appearance/top.png)<br>上視 |  [![左側](display/left-640.webp)](appearance/left.png)<br>左側 |
+| [![右側](display/right-640.webp)](appearance/right.png)<br>右側 | | |
 
 
 校本部公開外觀近似模型，局部建築段。含底座尺寸 150.00 × 62.00 × 66.30 mm，最長150mm。各件獨立縮放，不能直接組成等比例校園。
@@ -22,7 +23,7 @@
 
 313 個原面保留中性，尤其人為後截面、未確認的翼端、跨範圍長側面、屋頂和底座。這仍是前棟與柱廊局部段，不是完整行政大樓。
 
-[左側](appearance/left.png) · [右側](appearance/right.png) · [來源與限制](APPEARANCE.md) · [本輪九圖審核](appearance-review-v2/color-continuity-review.json)
+[來源與限制](APPEARANCE.md) · [v2 九圖審核（含兩張歷史對照）](appearance-review-v2/color-continuity-review.json)
 
 原 STL、scene、四張 previews 與歷史 QA 不改。原四支數位 QA 已原樣重跑並通過，見[摘要](appearance-review-v2/original-qa-rerun-summary.json)；未做實體試印或切片工具路徑。依 2024 年實照推估，非 2026 現況。上文為前一版的補色及數位檢查紀錄；目前模型的材色範圍見下方局部材色修正。
 
