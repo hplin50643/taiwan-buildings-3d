@@ -1,0 +1,249 @@
+{
+  "historical_release_commit": "69b57ffba00545fd64004ae2847844e90705323a",
+  "historical_png_verification_preserved": true,
+  "scope": "Public delivery preview encoding only; source renderer and transient rebuild PNG output stay unchanged; exact original PNG bytes remain immutable in the linked version. The historical QA reports refer to that earlier delivery and are unchanged.",
+  "historical_qa": {
+    "qa/clean-public-rebuild-validation.json": "e93d3a01169884303fffe5c266e28dd6e162eee6241ad8c01eedd1c9f11c9e26",
+    "qa/png-metadata-validation.json": "92722f555278621be0a50e841b0eda79ca62dda1cbf7c97f0af41a55ea52ad5b",
+    "qa/public-payload-validation.json": "2b6feaf600a4ae47b09705f9163ab3d78fdc54103a15d227f90041b50b7a041e",
+    "qa/saved-scene-render-validation.json": "bf48b333232f4faac42292d8115a680f5a4408092a16a27c7917a58e7cd7e902"
+  },
+  "encoder": {
+    "libwebp": "1.6.0",
+    "pillow": "12.3.0",
+    "method": 6,
+    "lossless": true,
+    "exact": true
+  },
+  "thumbnail_encoder": {
+    "width": 640,
+    "height": 582,
+    "quality": 92,
+    "method": 6,
+    "resampler": "lanczos",
+    "exact": true
+  },
+  "fresh_saved_native_geometry": {
+    "blender_version": "4.3.2",
+    "final_vertices": 14192,
+    "final_triangles": 28380,
+    "final_materials": 10,
+    "editable_construction_objects": 636,
+    "construction_hidden": true,
+    "final_mesh_matches_generated_arrays": true,
+    "external_image_textures": [],
+    "relative_output_and_browser_paths": true,
+    "scale_length": 0.0010000000474974513,
+    "unit_system": "METRIC"
+  },
+  "fresh_native_front_png_sha256": "9cf36a09242913bb2080024d6e9fda125312d15d552f86585c7cd5f2d231e490",
+  "views": [
+    {
+      "png_file": "previews/front.png",
+      "original_png_sha256": "9cf36a09242913bb2080024d6e9fda125312d15d552f86585c7cd5f2d231e490",
+      "original_png_git_blob": "0a5b8daf552f3663fabdecf7e54677911604a474",
+      "original_png_bytes": 1415821,
+      "original_png_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/69b57ffba00545fd64004ae2847844e90705323a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E5%92%8C%E5%B9%B3%E6%A0%A1%E5%8D%80II/buildings/ntnu-main-library/previews/front.png",
+      "webp_file": "previews/front.webp",
+      "webp_sha256": "35252fc87f94f29ce5f87b4d430cc8a127fbd2a07c66c3c3686c2e0c666776fe",
+      "webp_bytes": 558720,
+      "dimensions": [
+        1100,
+        1000
+      ],
+      "rgba_sha256": "324a35ffa74fa2148d242cd4759cc63a789b853438cdddc4c35cea0ebddf9ef2",
+      "thumbnail_file": "../../../../../docs/display/catalog/6450b9f45f56ba7bb8c09731-640.webp",
+      "thumbnail_sha256": "e63c2ab0f0ff41bb16eb21a2a7bc3efe6066798d85f7d82be98cf10c5bad7048",
+      "thumbnail_bytes": 14900,
+      "thumbnail_dimensions": [
+        640,
+        582
+      ],
+      "thumbnail_alpha_sha256": "110735c8fae4b533a087f57fd0c35d6eef3bf2d614813434716fb4eed259388d"
+    },
+    {
+      "png_file": "previews/oblique.png",
+      "original_png_sha256": "b97609b27039a5d14110221b117b37d25129528e8c52deb9db9fd2c6a759b71c",
+      "original_png_git_blob": "946e3af8c5efd166e5a95c3033b7899658188afc",
+      "original_png_bytes": 1507693,
+      "original_png_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/69b57ffba00545fd64004ae2847844e90705323a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E5%92%8C%E5%B9%B3%E6%A0%A1%E5%8D%80II/buildings/ntnu-main-library/previews/oblique.png",
+      "webp_file": "previews/oblique.webp",
+      "webp_sha256": "0aa68b4fb4838727c06dd5a73463a68e468accc90adcc97240a04d9c913d128e",
+      "webp_bytes": 581040,
+      "dimensions": [
+        1100,
+        1000
+      ],
+      "rgba_sha256": "1ad06089f4597334a2940cd3f1499945e7d6b8dbd86bc8ed919d7df1834080c4",
+      "thumbnail_file": "previews/thumbs/oblique-640.webp",
+      "thumbnail_sha256": "7621989583e7ce6ef30303fe7f307300a42bb1316b2ff8341f0e250984ecf488",
+      "thumbnail_bytes": 24946,
+      "thumbnail_dimensions": [
+        640,
+        582
+      ],
+      "thumbnail_alpha_sha256": "110735c8fae4b533a087f57fd0c35d6eef3bf2d614813434716fb4eed259388d"
+    },
+    {
+      "png_file": "previews/east.png",
+      "original_png_sha256": "b33e816f266119bbfffe388da677369a82d16e877faec04e0770790b9a2271b6",
+      "original_png_git_blob": "7203523fde1afbfec29f1f4eed55b760ac506163",
+      "original_png_bytes": 1317017,
+      "original_png_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/69b57ffba00545fd64004ae2847844e90705323a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E5%92%8C%E5%B9%B3%E6%A0%A1%E5%8D%80II/buildings/ntnu-main-library/previews/east.png",
+      "webp_file": "previews/east.webp",
+      "webp_sha256": "49ae4a1663ab35d063640f323013b84bd86d78ddb355327ffb72d81c942571a6",
+      "webp_bytes": 386984,
+      "dimensions": [
+        1100,
+        1000
+      ],
+      "rgba_sha256": "94d8771858e8f76d3e95a30ecb9be3c7fc24a93c9fc9cc8bdcf98a7df6d532af",
+      "thumbnail_file": "previews/thumbs/east-640.webp",
+      "thumbnail_sha256": "9118ae0a09e00c0061077cef664c64566ba8aaeedf2efe7062a1d21e73b3ed60",
+      "thumbnail_bytes": 8804,
+      "thumbnail_dimensions": [
+        640,
+        582
+      ],
+      "thumbnail_alpha_sha256": "110735c8fae4b533a087f57fd0c35d6eef3bf2d614813434716fb4eed259388d"
+    },
+    {
+      "png_file": "previews/west.png",
+      "original_png_sha256": "81775ae35948746e6736fe8ffd9ea1a18bc54daca152428d4fe705beffecae92",
+      "original_png_git_blob": "af13bc25ca6f693a048ff58987bfb5254ea61ab7",
+      "original_png_bytes": 1310196,
+      "original_png_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/69b57ffba00545fd64004ae2847844e90705323a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E5%92%8C%E5%B9%B3%E6%A0%A1%E5%8D%80II/buildings/ntnu-main-library/previews/west.png",
+      "webp_file": "previews/west.webp",
+      "webp_sha256": "a2cf6ad13e2aa6386baf25481bc52226c3c60dae11c472df4c14a71c5477aa8e",
+      "webp_bytes": 380236,
+      "dimensions": [
+        1100,
+        1000
+      ],
+      "rgba_sha256": "e380d7d37777561aad3e8dca29726613f9f2ca51928978d98527d2b5384fdee9",
+      "thumbnail_file": "previews/thumbs/west-640.webp",
+      "thumbnail_sha256": "7081b96b61db8243d95d68f117dcda09bb3d09c5c6314f9eaf93b48c59bd523f",
+      "thumbnail_bytes": 9010,
+      "thumbnail_dimensions": [
+        640,
+        582
+      ],
+      "thumbnail_alpha_sha256": "110735c8fae4b533a087f57fd0c35d6eef3bf2d614813434716fb4eed259388d"
+    },
+    {
+      "png_file": "previews/south.png",
+      "original_png_sha256": "ea8b4fee0975bf0f36615cb7d92b277624e676827a9a6ca9e02427aaef63c297",
+      "original_png_git_blob": "ab6d8c2973f0e7babc954a50029455955a0c5d0c",
+      "original_png_bytes": 1333571,
+      "original_png_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/69b57ffba00545fd64004ae2847844e90705323a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E5%92%8C%E5%B9%B3%E6%A0%A1%E5%8D%80II/buildings/ntnu-main-library/previews/south.png",
+      "webp_file": "previews/south.webp",
+      "webp_sha256": "b06d796834f1b2b1be218a4a4ea835a37d4be13aa9c82e222e8f09bf766c385d",
+      "webp_bytes": 486922,
+      "dimensions": [
+        1100,
+        1000
+      ],
+      "rgba_sha256": "1ac4ed9bb0d5d2927303bccd6673d84eb39b3a45c326edfcb5b3956907118f7b",
+      "thumbnail_file": "previews/thumbs/south-640.webp",
+      "thumbnail_sha256": "af8874ee10d75fe3b99cc2877a98ebbb28e20ec696142d0ec28a5ad4abb2f2ea",
+      "thumbnail_bytes": 11054,
+      "thumbnail_dimensions": [
+        640,
+        582
+      ],
+      "thumbnail_alpha_sha256": "110735c8fae4b533a087f57fd0c35d6eef3bf2d614813434716fb4eed259388d"
+    },
+    {
+      "png_file": "previews/top.png",
+      "original_png_sha256": "1d7e963cc4d7782fe1aba3e1521734762fd8344f55752e982cab462f9edaa57a",
+      "original_png_git_blob": "77c1854a9951fe88e11e276ee7afd15117c3d12b",
+      "original_png_bytes": 1448555,
+      "original_png_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/69b57ffba00545fd64004ae2847844e90705323a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E5%92%8C%E5%B9%B3%E6%A0%A1%E5%8D%80II/buildings/ntnu-main-library/previews/top.png",
+      "webp_file": "previews/top.webp",
+      "webp_sha256": "cad7aecf0faef697c2c9d2af3ff833aee133016744c6c4332fc0aba3ab1f9b6a",
+      "webp_bytes": 591320,
+      "dimensions": [
+        1100,
+        1000
+      ],
+      "rgba_sha256": "2b0c7971c7bc0c66a27bc6b5df0d0823352a0d95801606b08d69dfabfce5b427",
+      "thumbnail_file": "previews/thumbs/top-640.webp",
+      "thumbnail_sha256": "322c090018071c8a4885fd83dc01d7106427798a8144a4d7128769bbced6e9b0",
+      "thumbnail_bytes": 13662,
+      "thumbnail_dimensions": [
+        640,
+        582
+      ],
+      "thumbnail_alpha_sha256": "110735c8fae4b533a087f57fd0c35d6eef3bf2d614813434716fb4eed259388d"
+    },
+    {
+      "png_file": "previews/front-detail.png",
+      "original_png_sha256": "99716fd07bc7be77f37e450282c80ad7dac14098d41e858f3a18675f0c51ff85",
+      "original_png_git_blob": "a7a1e67a1b236d0073dc9e7de097b7e8eae01de1",
+      "original_png_bytes": 1652318,
+      "original_png_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/69b57ffba00545fd64004ae2847844e90705323a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E5%92%8C%E5%B9%B3%E6%A0%A1%E5%8D%80II/buildings/ntnu-main-library/previews/front-detail.png",
+      "webp_file": "previews/front-detail.webp",
+      "webp_sha256": "44369085c9e76dae415aab8ffdc97c58a59f05a412ae3d715c45180e9f30ad9d",
+      "webp_bytes": 860952,
+      "dimensions": [
+        1100,
+        1000
+      ],
+      "rgba_sha256": "3cbbbda064aaa31e3617d51e8c1244eca7092471cbc0276c7d1bd4132bf8bd3c",
+      "thumbnail_file": "previews/thumbs/front-detail-640.webp",
+      "thumbnail_sha256": "fc2b9b8fa36cc7dab3b67904c14977e7ed83c5d34886378e69c63c801336acbf",
+      "thumbnail_bytes": 27568,
+      "thumbnail_dimensions": [
+        640,
+        582
+      ],
+      "thumbnail_alpha_sha256": "110735c8fae4b533a087f57fd0c35d6eef3bf2d614813434716fb4eed259388d"
+    },
+    {
+      "png_file": "previews/rear-detail.png",
+      "original_png_sha256": "318f19ce1fe8fc0bcc0c53f1155ed6bdba254269ef050dba566fe26c9c92cc55",
+      "original_png_git_blob": "45e17c6a787777432ef7412bb4bb5723685ef49f",
+      "original_png_bytes": 1537391,
+      "original_png_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/69b57ffba00545fd64004ae2847844e90705323a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E5%92%8C%E5%B9%B3%E6%A0%A1%E5%8D%80II/buildings/ntnu-main-library/previews/rear-detail.png",
+      "webp_file": "previews/rear-detail.webp",
+      "webp_sha256": "5b74a51b50e87160e04d5a24a0db642ebdf20614948ad3b471d34c942d03bd35",
+      "webp_bytes": 729802,
+      "dimensions": [
+        1100,
+        1000
+      ],
+      "rgba_sha256": "ab979590a6e5e4760b6901e9ffe161bbab8aec87757e612ca27bf67c9bbfbdad",
+      "thumbnail_file": "previews/thumbs/rear-detail-640.webp",
+      "thumbnail_sha256": "e3bd1df450b9fd5fcc30b05b89b3cad85c367d7072f6dd735c46a631cc9eb4fe",
+      "thumbnail_bytes": 19646,
+      "thumbnail_dimensions": [
+        640,
+        582
+      ],
+      "thumbnail_alpha_sha256": "110735c8fae4b533a087f57fd0c35d6eef3bf2d614813434716fb4eed259388d"
+    },
+    {
+      "png_file": "previews/roof-oblique.png",
+      "original_png_sha256": "18ba1d900d8695543b7559e88f88dfb2b20b514af4afcaadc62caf02e4c34583",
+      "original_png_git_blob": "0e9189fe719fd1306a971b7b6c765166bcc4fdf7",
+      "original_png_bytes": 1529296,
+      "original_png_url": "https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/69b57ffba00545fd64004ae2847844e90705323a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E5%92%8C%E5%B9%B3%E6%A0%A1%E5%8D%80II/buildings/ntnu-main-library/previews/roof-oblique.png",
+      "webp_file": "previews/roof-oblique.webp",
+      "webp_sha256": "2adab2b15f3a6759f6149e9da034c2027a40d419db1e5fa1782161a0b3f7cc0c",
+      "webp_bytes": 609912,
+      "dimensions": [
+        1100,
+        1000
+      ],
+      "rgba_sha256": "0a553584c691a38a4787fbc3a59c5ffc14e179b4ee3fdc9aa7bba859e606017c",
+      "thumbnail_file": "previews/thumbs/roof-oblique-640.webp",
+      "thumbnail_sha256": "55bc3fa014848c1e0561de827e9ac394d68cd00d7ef49def3f8a813a8daad9b4",
+      "thumbnail_bytes": 28012,
+      "thumbnail_dimensions": [
+        640,
+        582
+      ],
+      "thumbnail_alpha_sha256": "110735c8fae4b533a087f57fd0c35d6eef3bf2d614813434716fb4eed259388d"
+    }
+  ]
+}

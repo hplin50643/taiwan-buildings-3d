@@ -24,7 +24,9 @@
     "rebuild_command": "reproduce.py",
     "fresh_rebuild_comparison": "verify_reproducibility.py",
     "sources": "sources.json",
-    "evidence_map": "evidence-map.json"
+    "evidence_map": "evidence-map.json",
+    "preview_migration": "preview-migration.json",
+    "current_preview_verification": "verify_preview_migration.py"
   },
   "geometry": {
     "vertices": 14192,
@@ -34,15 +36,15 @@
     "editable_construction_parts": 636
   },
   "previews": [
-    "previews/east.png",
-    "previews/front-detail.png",
-    "previews/front.png",
-    "previews/oblique.png",
-    "previews/rear-detail.png",
-    "previews/roof-oblique.png",
-    "previews/south.png",
-    "previews/top.png",
-    "previews/west.png"
+    "previews/east.webp",
+    "previews/front-detail.webp",
+    "previews/front.webp",
+    "previews/oblique.webp",
+    "previews/rear-detail.webp",
+    "previews/roof-oblique.webp",
+    "previews/south.webp",
+    "previews/top.webp",
+    "previews/west.webp"
   ],
   "qa_reports": [
     "qa/3mf-validation.json",
@@ -69,5 +71,16 @@
     "East storefront is simplified independently; west is not mirrored",
     "Atrium roof is closed near roof level; cap count and relative heights qualitative",
     "Geometric checks are not a physical-print guarantee"
+  ],
+  "preview_thumbnails": [
+    "../../../../../docs/display/catalog/6450b9f45f56ba7bb8c09731-640.webp",
+    "previews/thumbs/east-640.webp",
+    "previews/thumbs/front-detail-640.webp",
+    "previews/thumbs/oblique-640.webp",
+    "previews/thumbs/rear-detail-640.webp",
+    "previews/thumbs/roof-oblique-640.webp",
+    "previews/thumbs/south-640.webp",
+    "previews/thumbs/top-640.webp",
+    "previews/thumbs/west-640.webp"
   ]
 }
