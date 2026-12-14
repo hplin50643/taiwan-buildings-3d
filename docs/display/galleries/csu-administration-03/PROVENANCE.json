@@ -1,0 +1,106 @@
+{
+  "current_input_commit": "6c129af57217e364454cdd4865e856104cecbf30",
+  "original_model_readme_sha256": "b930f0d7e6b53130d2186df6a861508293a0b3f22c04439da117e1bdc361a177",
+  "historical_release_receipt_readme_sha256": "53da123452f04bcbea38ce70ea7a4f5d07fe4fbec5378d17d3180e7d13b9dc2e",
+  "historical_validator_receipt_and_source_fixed_commit": "6c129af57217e364454cdd4865e856104cecbf30",
+  "historical_receipt_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/6c129af57217e364454cdd4865e856104cecbf30/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%AD%A3%E4%BF%AE%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/csu-administration-03/qa/scene-path-redaction-1/release-validation.json",
+  "historical_checker_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/6c129af57217e364454cdd4865e856104cecbf30/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%AD%A3%E4%BF%AE%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/csu-administration-03/source/validate_scene_metadata_release.py",
+  "historical_validator_scope": "The exact metadata-release receipt and checker describe their own fixed historical delta, fixed six changes/eight indexes, and count window. This update does not claim replaying that historical full-repository policy on new main and does not alter report, scopes or outcomes. All file paths of original PNG/privacy/manufacturing/geometry evidence are unchanged.",
+  "published_inputs_have_existing_privacy_redaction": true,
+  "protected_technical_sha256": {
+    "qa/scene-path-redaction-1/release-validation.json": "839e998d4ab065dd0c1039edcbd5766d10260c5d56cf2dbf375ad9acad8d2551",
+    "qa/scene-path-redaction-1/redaction-manifest.json": "a2208baa5133c2748d88f944d4dd84f6af46660f57ef3f57a04a9a090a65595a",
+    "qa/documentation-revision-1/png-metadata-redaction.json": "ef61ce6ae39fa4b6b7ba8ecbbe80be0b844f0de4740c2498afa94f09e638c1b1",
+    "qa/documentation-revision-1/frozen-inputs-at-76681.json": "e51b3d513038184651282d9d40563b21c2a41e6d507fe91fff7d816e3e67be96",
+    "qa/documentation-revision-1/current-parameters-rebuild-report.json": "1606ba5011b52cbe3ee4340bd475018661d1836a28542b2874aeefd7167a9b21",
+    "previews/v2/render-manifest.json": "3c2bbe575a4c606d6cb12ca2e96cdc3637f9ffd38b6aa1bdb688ab875f06f8df",
+    "source/validate_scene_metadata_release.py": "d3ee5e9cc321cbd597b8ce497652a0dc48d072e724de151abc13df37d19e2623",
+    "source/validate_documentation_revision.py": "cd513786788f4147f24c0d52ae79b8813b0e175c46f2a2fd8446bd52534f3841",
+    "source/render_preview.py": "cb21b58f02057375564f0d142c198f69d4edd492a47e24927c6bc58d4b6eee76",
+    "models/v2/scene.blend": "d852f85363988a986e7ed225ebfeb39433e9e8fe6a1d8e48fb8d09f6fec0f01c"
+  },
+  "geometry_rebuild_stl_bytes_match": true,
+  "geometry_files": {
+    "parts/body.stl": "e388dff1247334ec5e79530e45a1b7e5e85d1a630aff0a9d6d53720f1362ee6c",
+    "parts/roof.stl": "7d1c8840ee11649ec4c57984ff1a0cc2c2a3916f37fc21888e7ead0f631fed04",
+    "assembly.stl": "6d3a8796831cd83bd7e012664dd8f094b6e700998031e71db38567fc1ecff416"
+  },
+  "renderer": "Official Blender 5.2.2 LTS d13f752e3b9c reopened the current verified saved scene. Small native-render pixel differences are not treated as a reproduction of the archived PNG bytes. Every published thumbnail derives only from the currently signed and redaction-verified PNG bytes, not from these fresh outputs. No shape/material/physical print conclusion.",
+  "encoder": "Pillow RGB Lanczos max 640px WebP q92 method 6, no private PNG text or third-party original image added",
+  "before_bytes": 1789747,
+  "after_bytes": 21070,
+  "views": {
+    "front-three-quarter": {
+      "source": "大專校院/正修科技大學/校本部/buildings/csu-administration-03/previews/v2/front-three-quarter.png",
+      "source_oid": "e4ce533183b54b13932c2145591a4ac15f5e34ab",
+      "source_sha256": "67105bef2edc680c6f13ce560503e8ce9a0baf5d11aa4eefe451649f9228189e",
+      "source_bytes": 897170,
+      "original_render_png_sha256": "807bcd93ad58642169deb51f3526377f364b01bfd149cce6d78669a513740cbf",
+      "published_redacted_png_pixels": {
+        "rgb_sha256": "a5cd70013187333195c72265ec6608c750c3581f01454d39e953268af81c48a9",
+        "idat_sha256": "b704d106fdeba1ca8b6d81977d9971a6c3757c3d74d9173188d0bbe5f5afcc78",
+        "text_fields": [
+          "File",
+          "Date",
+          "Time",
+          "Frame",
+          "Camera",
+          "Scene",
+          "RenderTime",
+          "cycles.ViewLayer.samples",
+          "cycles.ViewLayer.total_time",
+          "cycles.ViewLayer.render_time",
+          "cycles.ViewLayer.synchronization_time"
+        ]
+      },
+      "saved_scene_native": {
+        "fresh_scene_geometry_cameras_and_render_settings_match_signed_manifest": true,
+        "same_decoded_pixels": false,
+        "different_rgb_pixel_count": 1329,
+        "largest_absolute_channel_difference": 2,
+        "total_pixels": 1020000,
+        "use_in_preview": false,
+        "native_build": "5.2.2 LTS d13f752e3b9c"
+      },
+      "thumb": "docs/display/catalog/261f2983a7c76c6f5e099c0b-640.webp",
+      "thumb_sha256": "09e04ce22d6fae7ab9fbd0989e7427e9a08477707951ee3da9347a28d4c1e593",
+      "thumb_bytes": 10392
+    },
+    "rear-three-quarter": {
+      "source": "大專校院/正修科技大學/校本部/buildings/csu-administration-03/previews/v2/rear-three-quarter.png",
+      "source_oid": "cc20f0ad569b8f51856cfa2a20dff87401c1bed2",
+      "source_sha256": "9f554fe7d6a4bdba0b3ecf79922659dbdefd0b403868f9dca1960de16fc5a7ef",
+      "source_bytes": 892577,
+      "original_render_png_sha256": "950594727eddb49d569f54d9f5f601f2ba0904653afb89f1a7c1bd8faddd1eaf",
+      "published_redacted_png_pixels": {
+        "rgb_sha256": "181fca821c63d6f5aa117e14bdc04a38ab31e33a9cf2531010aabf31e09f0c8f",
+        "idat_sha256": "0b89841a52686e0d366092c3689b8c49bf2f5b9a6c85dd28ace4cb8b81b118f1",
+        "text_fields": [
+          "File",
+          "Date",
+          "Time",
+          "Frame",
+          "Camera",
+          "Scene",
+          "RenderTime",
+          "cycles.ViewLayer.samples",
+          "cycles.ViewLayer.total_time",
+          "cycles.ViewLayer.render_time",
+          "cycles.ViewLayer.synchronization_time"
+        ]
+      },
+      "saved_scene_native": {
+        "fresh_scene_geometry_cameras_and_render_settings_match_signed_manifest": true,
+        "same_decoded_pixels": false,
+        "different_rgb_pixel_count": 1497,
+        "largest_absolute_channel_difference": 2,
+        "total_pixels": 1020000,
+        "use_in_preview": false,
+        "native_build": "5.2.2 LTS d13f752e3b9c"
+      },
+      "thumb": "docs/display/galleries/csu-administration-03/rear-three-quarter-640.webp",
+      "thumb_sha256": "9dc6b5eec5e7d3b9bc0965f1a899effad2b26f79308700212aa68e89339d97e0",
+      "thumb_bytes": 10678
+    }
+  }
+}

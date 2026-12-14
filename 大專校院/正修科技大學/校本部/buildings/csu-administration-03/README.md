@@ -4,7 +4,9 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 組裝正面<br>![正面](previews/v2/front-three-quarter.png) | 組裝背面<br>![背面](previews/v2/rear-three-quarter.png) |  |
+| 組裝正面<br>[![正面](../../../../../docs/display/catalog/261f2983a7c76c6f5e099c0b-640.webp)](previews/v2/front-three-quarter.png) | 組裝背面<br>[![背面](../../../../../docs/display/galleries/csu-administration-03/rear-three-quarter-640.webp)](previews/v2/rear-three-quarter.png) |  |
+
+預覽採 WebP；點圖可開啟同角度的原尺寸 PNG，原檔及校驗不變。[縮圖來源與核對](../../../../../docs/display/galleries/csu-administration-03/PROVENANCE.json)。
 
 **正式交付版：固定幾何及文書修正已獨立增量 GO；保留製造條件與嚴格 false。** 03A/B/C 為同棟三區，本件只算一套，含主體與截頂屋蓋兩個列印分件。外觀依實看公開影像作相對估計，非測繪、BIM、工程圖或 2026 現況紀錄。[發布範圍與核對](PUBLICATION.md)。
 
