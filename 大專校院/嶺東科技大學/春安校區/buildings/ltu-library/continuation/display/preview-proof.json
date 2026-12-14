@@ -1,0 +1,253 @@
+{
+  "source_commit": "8343735ea88ef9cba9d244d0b50be6abae030f7f",
+  "model_path": "大專校院/嶺東科技大學/春安校區/buildings/ltu-library",
+  "scope": "Current rendered derivatives; neutral representative assets and old render and independent QA retained unchanged. Six views are camera-only reproductions from saved published colored scene. No model, palette, geometry or engineering qualification changes.",
+  "native": {
+    "blender": "4.3.2",
+    "scene_sha256": "79d1817407f94e1ba2a1cf5ffd83748aa1494bc280dd97324239aaffe49e158b",
+    "colored_3mf_sha256": "325c734b4dc029c6f76c91595118d28fb13232a48346bb81350fa63321054c39",
+    "stl_sha256": "b83ae9af72a556f200762afe11e13cd55cff55243a5dc03a38760ff971d17f74",
+    "triangles": 7080,
+    "material_assignments": [
+      6958,
+      122
+    ],
+    "exact_stl_triangle_order_and_3mf_assignment": true,
+    "camera_source": "Current camera positions and orientation reused from the original public neutral preview source; no new material, geometry or physical print claim.",
+    "images": {
+      "front": "826fcdd2b0a97c82328cd966e6bb9ff6d4a393d6d510cc0a27628c8177045de3",
+      "rear": "ea075e92d1ccb11613218d24eb678b1254e0e8a29cb680983e4eae7632b15787",
+      "west": "be3cdf4ab00f60d46af8647462d45b71842a378d15802b29d028658fe76dec2f",
+      "east": "d36f295782dfbc8a0763511edcaef177b30cfc57b64f9e925ed397187e9f7888",
+      "aerial": "ae548e05ab6a08c2bf724ce9e98506623f44887a9b3a420763f7c372fa374b25",
+      "westfit": "8cedb18bdf73c7ddc2fbbb5392b45cd57eff4f7266a6a15d5ecbc043154bbec4"
+    },
+    "cameras": {
+      "front": {
+        "camera": [
+          5,
+          -290,
+          165
+        ],
+        "target": [
+          0.0,
+          0.0,
+          20.0
+        ],
+        "mode": "ORTHO",
+        "lens": 45.0,
+        "orthographic_scale": 169.7906036376953
+      },
+      "rear": {
+        "camera": [
+          -190,
+          230,
+          150
+        ],
+        "target": [
+          0.0,
+          0.0,
+          20.0
+        ],
+        "mode": "ORTHO",
+        "lens": 45.0,
+        "orthographic_scale": 196.5970458984375
+      },
+      "west": {
+        "camera": [
+          -280,
+          -20,
+          145
+        ],
+        "target": [
+          0.0,
+          0.0,
+          20.0
+        ],
+        "mode": "ORTHO",
+        "lens": 45.0,
+        "orthographic_scale": 153.02764892578125
+      },
+      "east": {
+        "camera": [
+          280,
+          -20,
+          145
+        ],
+        "target": [
+          0.0,
+          0.0,
+          20.0
+        ],
+        "mode": "ORTHO",
+        "lens": 45.0,
+        "orthographic_scale": 153.02764892578125
+      },
+      "aerial": {
+        "camera": [
+          -145,
+          -235,
+          220
+        ],
+        "target": [
+          0.0,
+          0.0,
+          20.0
+        ],
+        "mode": "ORTHO",
+        "lens": 45.0,
+        "orthographic_scale": 198.2776336669922
+      },
+      "westfit": {
+        "camera": [
+          -220,
+          -55,
+          5
+        ],
+        "target": [
+          -36.0,
+          6.0,
+          20.0
+        ],
+        "mode": "PERSP",
+        "lens": 45.0,
+        "orthographic_scale": null
+      }
+    }
+  },
+  "independent_repeat_each_png_byte_identical": true,
+  "protected_neutral_representatives": {
+    "previews/west.png": "f3f7ede90cae57a6b85b81b78b2f02a504e6465aeaff76fdcdbd0317ac12ea06",
+    "previews/rear.png": "c2ee1a8f20c53920b3af29c3d4935ad2a701790bd98879df9c5a8013052891fa",
+    "previews/topedges.png": "08be68fd3bb9ad16881fb76725647f69c634bc92e865ffdd77082d1337c4c838",
+    "previews/westfit.png": "f1e5874f9914dbe146803b636cc600d5418f75a40df51645ef41bbec12d83453",
+    "previews/backfit.png": "0a43a2c7a386f08753723c5c00266b5ca95074b9a0f228177b24a5d47a32fdb9",
+    "previews/east.png": "2c35a8be1eb64f07bea3b531ea04d0055b055345eb547accd0aafd4dc5bc6877",
+    "previews/top.png": "2770348d8b6770ae75852f69ffc970954a5b1bc9481ddb7e3d5e81cbe1280dea",
+    "previews/front.png": "fd539209c4e3b90890d726e5f383bf35732e72b6fb6ca8cbe83be191ff234ed3",
+    "previews/frontfit.png": "77b2340dfae26c943542c69ffe203dc2c3b7a7a0adce8bb8b84bc17fbabdf70e",
+    "previews/aerial.png": "3d076f740cd97a870a8f4bfc35e8566b4505964e2bd5d9999e74ce1c57ac67c3"
+  },
+  "protected_neutral_school_and_campus_cover": {
+    "path": "docs/display/catalog/5fbd0f3525da53db72b6d969-640.webp",
+    "sha256": "8f029cce98f48a6b5f80d37a148741103dc4cf5215c37d290980b26733e5a821",
+    "exact_q92_from_both_historical_neutral_front_and_new_saved_colored_front": true,
+    "full_front_rgba_changed_pixels": 1,
+    "maximum_channel_delta": 1,
+    "west_colored_faces_not_visible_in_front_view": true
+  },
+  "encoder": {
+    "Pillow": "13.0.0",
+    "WebP": "1.6.0",
+    "thumb_quality": 92,
+    "thumb_size": [
+      640,
+      480
+    ],
+    "full_format": "Lossless 1200×900 RGBA equivalence"
+  },
+  "six_views": {
+    "west": {
+      "alt_text": "西側：低段磚色範圍",
+      "native_png_sha256": "be3cdf4ab00f60d46af8647462d45b71842a378d15802b29d028658fe76dec2f",
+      "native_png_bytes": 1230477,
+      "native_RGBA_sha256": "9b3ed2ba123d0be7706ed8dea5ea9534ddfe50134b6d8b81200b4b912b6676f5",
+      "RGBA_dimensions": [
+        1200,
+        900
+      ],
+      "q92_thumb_file": "west-640.webp",
+      "q92_thumb_bytes": 15206,
+      "q92_thumb_sha256": "5731b9059cb7e2baa707d6252c14243330f5f7b823c58b5306f7fd45593c8516",
+      "full_lossless_file": "west.webp",
+      "full_lossless_bytes": 226634,
+      "full_lossless_sha256": "65bfdccf0e750c7c6471cafe89b99371b086563bca10d812c44f1e6efd27c73d",
+      "RGB_brick_tint_pixels_heuristic": 21042
+    },
+    "aerial": {
+      "alt_text": "俯斜視",
+      "native_png_sha256": "ae548e05ab6a08c2bf724ce9e98506623f44887a9b3a420763f7c372fa374b25",
+      "native_png_bytes": 1198622,
+      "native_RGBA_sha256": "f817f1ac216f07856134f0f47d3121435ef956ce9ea8ad46454a0be52ca889fc",
+      "RGBA_dimensions": [
+        1200,
+        900
+      ],
+      "q92_thumb_file": "aerial-640.webp",
+      "q92_thumb_bytes": 17352,
+      "q92_thumb_sha256": "3823f3b65862a975fa1cb316fd8f3872f88b589893ea97933b2223867053f99f",
+      "full_lossless_file": "aerial.webp",
+      "full_lossless_bytes": 232722,
+      "full_lossless_sha256": "a27e5c2c56332a3beeb4d1b7394e0e1906a05c5da18a079584ae7e78658f183c",
+      "RGB_brick_tint_pixels_heuristic": 4982
+    },
+    "westfit": {
+      "alt_text": "西側近地透視（輔助視角）",
+      "native_png_sha256": "8cedb18bdf73c7ddc2fbbb5392b45cd57eff4f7266a6a15d5ecbc043154bbec4",
+      "native_png_bytes": 1105757,
+      "native_RGBA_sha256": "e92f3b352fa1d96a8858575c623ae848d729cae20a9d6d162a7c30f170cca9f4",
+      "RGBA_dimensions": [
+        1200,
+        900
+      ],
+      "q92_thumb_file": "westfit-640.webp",
+      "q92_thumb_bytes": 10452,
+      "q92_thumb_sha256": "1fe2aea13423ef5f25fc2a896fcd418f3bd0bba66eb8bad590a3750e76bb4a4d",
+      "full_lossless_file": "westfit.webp",
+      "full_lossless_bytes": 157618,
+      "full_lossless_sha256": "7bfc75b323155b7638c365a6ba07ff8fdea0905170004fff521d91aba381619d",
+      "RGB_brick_tint_pixels_heuristic": 33818
+    },
+    "front": {
+      "alt_text": "正面",
+      "native_png_sha256": "826fcdd2b0a97c82328cd966e6bb9ff6d4a393d6d510cc0a27628c8177045de3",
+      "native_png_bytes": 1177395,
+      "native_RGBA_sha256": "e52925b17b4af909b9ebb8b298def5015c2def01eafebb7921e8dc15bad1a70c",
+      "RGBA_dimensions": [
+        1200,
+        900
+      ],
+      "q92_thumb_file": "front-640.webp",
+      "q92_thumb_bytes": 16210,
+      "q92_thumb_sha256": "8f029cce98f48a6b5f80d37a148741103dc4cf5215c37d290980b26733e5a821",
+      "full_lossless_file": "front.webp",
+      "full_lossless_bytes": 237280,
+      "full_lossless_sha256": "3dab8d07c2b347a1fda49a2cd94645cea991510372bbb85e9ee31c29a7934565",
+      "RGB_brick_tint_pixels_heuristic": 0
+    },
+    "rear": {
+      "alt_text": "背面",
+      "native_png_sha256": "ea075e92d1ccb11613218d24eb678b1254e0e8a29cb680983e4eae7632b15787",
+      "native_png_bytes": 1136516,
+      "native_RGBA_sha256": "1a12177faf70dee0fbbeeb5fc113af75ec86b47f3b8c96c4a526c60eb9e10a79",
+      "RGBA_dimensions": [
+        1200,
+        900
+      ],
+      "q92_thumb_file": "rear-640.webp",
+      "q92_thumb_bytes": 10196,
+      "q92_thumb_sha256": "eee1daa6f273e07a0c6655b281ccc6903ff61a7e1bcf111a3d3da576b10b9d2a",
+      "full_lossless_file": "rear.webp",
+      "full_lossless_bytes": 204142,
+      "full_lossless_sha256": "02b7cdd2e1be04a8383dece489200613fd8dcc870c87b51570b02b421d9ddccc",
+      "RGB_brick_tint_pixels_heuristic": 403
+    },
+    "east": {
+      "alt_text": "東側",
+      "native_png_sha256": "d36f295782dfbc8a0763511edcaef177b30cfc57b64f9e925ed397187e9f7888",
+      "native_png_bytes": 1192547,
+      "native_RGBA_sha256": "8b63314029c9d635fc3f1f627f8fc1c2c0ef9ed7d14b0f09f2faf653a3b7ad8d",
+      "RGBA_dimensions": [
+        1200,
+        900
+      ],
+      "q92_thumb_file": "east-640.webp",
+      "q92_thumb_bytes": 9492,
+      "q92_thumb_sha256": "c7a3a0dfe489c0c6434bb0339e402ab8bcc068bd4986cd8b059c6015914556f2",
+      "full_lossless_file": "east.webp",
+      "full_lossless_bytes": 204008,
+      "full_lossless_sha256": "266dbef571de349b511e2df7b6dd15536f7fa45add811a4c9d844e94c3ff3445",
+      "RGB_brick_tint_pixels_heuristic": 0
+    }
+  }
+}

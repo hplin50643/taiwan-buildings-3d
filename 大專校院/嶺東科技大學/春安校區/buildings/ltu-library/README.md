@@ -2,20 +2,38 @@
 
 ## 模型預覽
 
+[跳到現行補色 WebP](#webp-現行補色模型)。
+
+<details>
+<summary>原指定中性代表圖與重建校驗（展開）</summary>
+
+下方原指定正、背代表圖為中性原版，供重建校驗；不代表現行補色成果。
+
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
 | 正面（實際 STL）<br>![正面](previews/front.png) | 背面（同件實際 STL）<br>![背面](previews/rear.png) |  |
 
+</details>
+
 照片與公開正射製作的全棟外觀有界近似，含西楔形七層高玻璃館、校園側階退/竪核、東約三層淺四坡低館、門棚與外梯。不代表全校已完成。
 
+
+## WebP 現行補色模型
+
+下列六個視角由現行 [Blender 場景](scene.blend) 重新渲染；西端低段短牆 122 面為名義磚紅，其餘區域仍為中性。正面、東側等視角不一定看到補色部位。點圖可開同視角的原尺寸無失真 WebP；西側近地透視僅作輔助。[渲染與像素校驗](continuation/display/preview-proof.json)
+
+| 視角 | 視角 | 視角 |
+| :---: | :---: | :---: |
+| [![西側：低段磚色範圍](continuation/display/west-640.webp)](continuation/display/west.webp)<br>西側：低段磚色範圍 | [![俯斜視](continuation/display/aerial-640.webp)](continuation/display/aerial.webp)<br>俯斜視 | [![西側近地透視（輔助視角）](continuation/display/westfit-640.webp)](continuation/display/westfit.webp)<br>西側近地透視（輔助視角） |
+| [![正面](continuation/display/front-640.webp)](continuation/display/front.webp)<br>正面 | [![背面](continuation/display/rear-640.webp)](continuation/display/rear.webp)<br>背面 | [![東側](continuation/display/east-640.webp)](continuation/display/east.webp)<br>東側 |
 
 ## 2026-11-20 局部來源補色（原代表圖保持不變）
 
 | 補色前輔助視角 | 補色後輔助視角 |
 | :---: | :---: |
-| ![補色前西側全景](continuation/qa/before-west.png) | ![補色後西側全景](continuation/qa/after-west.png) |
+| [查看補色前西側全景](continuation/qa/before-west.png) | [查看補色後西側全景](continuation/qa/after-west.png) |
 | 原中性模型，西側全景 | 僅西端低段短牆新增磚紅代理，完整模型及底座 |
-| ![補色前短牆局部](continuation/qa/before-wall-detail.png) | ![補色後短牆局部](continuation/qa/after-wall-detail.png) |
+| [查看補色前短牆局部](continuation/qa/before-wall-detail.png) | [查看補色後短牆局部](continuation/qa/after-wall-detail.png) |
 | 同相機局部裁切，不是全景 | 四排共20方窗的凹面與周邊原中性面不變 |
 
 本次保留原10張 `previews/` 圖片的全部bytes，包含上方指定代表圖；它們仍為原中性版本，不假稱已呈現本次配色。上述4張只是新增QA對照，不替換原代表圖。
