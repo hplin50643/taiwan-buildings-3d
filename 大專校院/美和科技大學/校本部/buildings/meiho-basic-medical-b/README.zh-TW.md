@@ -4,18 +4,22 @@
 
 新讀官方Piwigo北校區DSC3578公開原幅2240×1488，前薄石帶與下暗底、柱及窗背可分。右段棕櫚局部遮擋，有限同帶連續推定，不誇逐pixel直證；拍攝日未獨立核實，2021上傳路徑非拍攝日期，不稱2026現況。原136×12×1.8代理厚深非測量認證，右鄰白廊與其他棟不可移植。頂底、12深返、其餘屋棚/柱/主牆/窗背不擴。原工程限制與aliases保留，未做多料試印。來源照片私存，SOURCE pending固定階段快照，終審後不得回寫。
 
+## 現行模型預覽
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![前斜視](../../../../../docs/display/catalog/fca9ee3c47ea2d12482c50c6-640.webp)](preview.png?raw=true)<br>**前斜視** | [![後斜視](display/rear-640.webp)](rear.png?raw=true)<br>**後斜視** | [![正面](display/front-640.webp)](front.png?raw=true)<br>**正面** |
+| [![背面](display/back-640.webp)](back.png?raw=true)<br>**背面** | [![西側](display/west-640.webp)](west.png?raw=true)<br>**西側** | [![東側](display/east-640.webp)](east.png?raw=true)<br>**東側** |
+| [![頂視](display/top-640.webp)](top.png?raw=true)<br>**頂視** | [![長棚近景](display/entry-detail-640.webp)](entry-detail.png?raw=true)<br>**長棚近景** | [![完整前沿](display/facade-detail-640.webp)](facade-detail.png?raw=true)<br>**完整前沿** |
+| [![兩棚同棟](display/roof-detail-640.webp)](roof-detail.png?raw=true)<br>**兩棚同棟** |  |  |
+
+點圖可開同角度全尺寸 PNG。[現行展示頁](display/README.md) · [模型檔案校驗](SHA256SUMS)。[更換展示圖前的校驗清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/4d5e689127687d8dfef69a1b884295b89fab9379/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%BE%8E%E5%92%8C%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/meiho-basic-medical-b/SHA256SUMS)及[原凍結清冊](https://github.com/hplin50643/taiwan-buildings-3d/blob/4d5e689127687d8dfef69a1b884295b89fab9379/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%BE%8E%E5%92%8C%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/meiho-basic-medical-b/CANOPY-FRONT-FREEZE-MANIFEST.json)保留於固定版本。
+
 ## 原版歷史說明
 
 # 美和科技大學基礎醫學大樓（B）｜長頂棚前沿局部淺灰白
 
 **局部補色未完成：只右長頂棚完整前沿2原三角淺灰白；屋面、暗底、主牆與其他材色未完成。** partial_color_incomplete=true、fully_colored_exterior=false。同項 meiho-basic-medical-b／count_delta=0。原repo分類「美和科技大學／校本部」保持不改，原README所述北校區為位置描述，不另搬目錄。英文身份 Meiho Basic Medical B partial color。左右屋頂棚均同一B棟，不拆兩件。
-
-| 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![長棚近景](entry-detail.png) | ![完整前沿](facade-detail.png) |
-| ![兩棚同棟](roof-detail.png) | | |
 
 ## 材色範圍
 

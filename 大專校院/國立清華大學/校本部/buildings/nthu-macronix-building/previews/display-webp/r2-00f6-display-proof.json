@@ -1,0 +1,64 @@
+{
+  "basis": "4d5e689127687d8dfef69a1b884295b89fab9379",
+  "release_manifest_sha256": "c74a27db54e580b5468d929725f2ee5dd24f0ac92dc4ce222ba53c482064936f",
+  "scope": "Display conversion only. R2 images and manufacturing infill cover remain distinct. The source PNG, frozen technical files, geometry and material are unchanged. Reference slicing only; no physical print.",
+  "r2": {
+    "stl_sha256": "00f6bbdd09196fba873d843bb9d50a1c3aad4e19e760978333dce6f49740627c",
+    "render_manifest_sha256": "c8ea9641ab2a4d9ee4e5817be8bc6abf31b07e80d1559d1816d5fe8ef624e431",
+    "views": {
+      "previews/front.png": {
+        "sha256": "0c9bcee99495d9170df5dd8b85c5687f15be626fd014d5eb72640858fa128878",
+        "git_blob": "70e25fb085e237a8822c4fbc72c583fd39e2636f",
+        "source_rgba_sha256": "a7384e46b6423ecb508ef46b1561bb1b9c3303602d243454c642a7e411525ccd",
+        "bytes": 956529,
+        "thumbnail": "previews/display-webp/r2-00f6-front-640.webp",
+        "thumb_sha256": "2b8c33be00608ab39b4b63a17a5356afed2aa698b1cd0e7c575d8b279f81cdc0",
+        "thumb_bytes": 10786
+      },
+      "previews/rear.png": {
+        "sha256": "1acf919e15af2aa0db8ba912d266a14edcf8ed4973fea8ba0b8cb88437948b27",
+        "git_blob": "98338234c03329adaf16c0653e67c1db67334c74",
+        "source_rgba_sha256": "e9d4cabdb874be85226f31587311b82be91da93d45f451cb5a0a1ef76298eba2",
+        "bytes": 898062,
+        "thumbnail": "previews/display-webp/r2-00f6-rear-640.webp",
+        "thumb_sha256": "b3a02a137b3b4612c7ad7d40dcdfa4cc0762e2ef075f76b69847d985abcae2bc",
+        "thumb_bytes": 6128
+      },
+      "previews/elevation.png": {
+        "sha256": "aa2a9dfba595fcf5f6fd897aa48d426ff72d7b0421cf6fd364936876c21f4b45",
+        "git_blob": "29bbfef03c7258f4ef1adb66c58ba2e52bb33c30",
+        "source_rgba_sha256": "b81696832a86f52981c18f7eb831858b3cc3ab6e4e0b5e1121d905cd3999d3df",
+        "bytes": 966631,
+        "thumbnail": "previews/display-webp/r2-00f6-elevation-640.webp",
+        "thumb_sha256": "e2a8395708ab184696fe21b1456172a79acac21f467b1453599ae08384c94b2e",
+        "thumb_bytes": 9902
+      },
+      "previews/roof.png": {
+        "sha256": "5b833862020ade02254d7ad4e27f4af6a4493343aa9a09104f731f86497b084d",
+        "git_blob": "9b37941072f2549d39b97105ab28d46478779983",
+        "source_rgba_sha256": "d0e76a420e287a451c8af4a3989835d671a4b7be9604dc0617f1596e8b524f55",
+        "bytes": 932453,
+        "thumbnail": "previews/display-webp/r2-00f6-roof-640.webp",
+        "thumb_sha256": "d530932db54e94cb5e2c2dbad130c16b6ff3f8401052d0e119736d08de2bdd3d",
+        "thumb_bytes": 9654
+      }
+    }
+  },
+  "infill": {
+    "stl_sha256": "6801f9c41c9fd986df4167523ec36195e715d6a38a680c09aff002cba1351b2a",
+    "manifest_sha256": "88c7905cd77a94d9967bd3c861d4b16c9ff82aca8c173b5e4325760ab806a7ea",
+    "reuse_existing_same_variant_webp": "previews/display-webp/fill-hidden-gaps-6801-front-640.webp",
+    "thumbnail_bytes": 5822,
+    "thumbnail_sha256": "1815fddf848d3f22a6cb9d8df7813b152cd3f98f76781fb725fb97a1e97ffc4e",
+    "png_sha256": "752e1aee4a834f52890832f3df222b0a68ef8b151f341e090a2da9f0baf064a8",
+    "anchor": "manufacturing/fill-hidden-gaps/model.stl"
+  },
+  "encoder": {
+    "resize": "Lanczos",
+    "width": 640,
+    "height": 499,
+    "webp_quality": 92,
+    "method": 6,
+    "exact_alpha": true
+  }
+}
