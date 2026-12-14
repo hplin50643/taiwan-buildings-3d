@@ -6,10 +6,14 @@
 
 | 視圖 | 視圖 | 視圖 |
 | --- | --- | --- |
-| ![總覽](preview.png) | ![背側](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![圖示左端](west.png) | ![圖示右端](east.png) |
-| ![屋頂](top.png) | ![圓洞層次](circles-detail.png) | ![折牆與窗](folds-detail.png) |
-| ![開放走廊](corridor-detail.png) |  |  |
+| [![總覽](previews/display-webp/preview-640.webp)](preview.png?raw=true)<br>**總覽** | [![背側](previews/display-webp/rear-640.webp)](rear.png?raw=true)<br>**背側** | [![正面](previews/display-webp/front-640.webp)](front.png?raw=true)<br>**正面** |
+| [![背面](previews/display-webp/back-640.webp)](back.png?raw=true)<br>**背面** | [![圖示左端](previews/display-webp/west-640.webp)](west.png?raw=true)<br>**圖示左端** | [![圖示右端](previews/display-webp/east-640.webp)](east.png?raw=true)<br>**圖示右端** |
+| [![屋頂](previews/display-webp/top-640.webp)](top.png?raw=true)<br>**屋頂** | [![圓洞層次](previews/display-webp/circles-detail-640.webp)](circles-detail.png?raw=true)<br>**圓洞層次** | [![折牆與窗](previews/display-webp/folds-detail-640.webp)](folds-detail.png?raw=true)<br>**折牆與窗** |
+| [![開放走廊](previews/display-webp/corridor-detail-640.webp)](corridor-detail.png?raw=true)<br>**開放走廊** |  |  |
+
+展示圖沿用同一模型重繪的 WebP；角度、幾何、配色、相機與照明不變，年代說明移到圖外。點圖可開啟同視角的全尺寸 PNG。
+
+[展示圖來源及校驗](previews/display-webp/render-proof.json) · [現行檔案校驗](SHA256SUMS)。[校驗對應版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/4462bbf23342c678548c01ddf207031537105e58/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E9%86%AB%E5%AD%B8%E5%A4%A7%E5%AD%B8/%E4%BF%A1%E7%BE%A9%E6%A0%A1%E5%8D%80/buildings/tmu-oral-medicine-building-historical-asbuilt)保留當時的 [凍結證據](https://github.com/hplin50643/taiwan-buildings-3d/blob/4462bbf23342c678548c01ddf207031537105e58/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E9%86%AB%E5%AD%B8%E5%A4%A7%E5%AD%B8/%E4%BF%A1%E7%BE%A9%E6%A0%A1%E5%8D%80/buildings/tmu-oral-medicine-building-historical-asbuilt/freeze-manifest.json)和[原發布校驗清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/4462bbf23342c678548c01ddf207031537105e58/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E9%86%AB%E5%AD%B8%E5%A4%A7%E5%AD%B8/%E4%BF%A1%E7%BE%A9%E6%A0%A1%E5%8D%80/buildings/tmu-oral-medicine-building-historical-asbuilt/SHA256SUMS)；若要重跑歷史整包校驗，請使用該固定版本，不要將舊校驗與現行 README 混用。
 
 ## 2. 檔案與重建
 

@@ -2,12 +2,18 @@
 
 **局部補色未完成：僅鐘端外石壁及兩側長屋簷前緣局部補灰；長壁、窗背與未知面未完成。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。同項目 `ntu-bizhen-hall`／`count_delta=0`，不新增套數。
 
-| 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![鐘端石壁](entry-detail.png) | ![長簷前緣](facade-detail.png) |
-| ![未完成屋面](roof-detail.png) | | |
+## 模型預覽
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![前斜視](display/preview-640.webp)](display/preview.webp?raw=true)<br>前斜視 | [![後斜視](display/rear-640.webp)](display/rear.webp?raw=true)<br>後斜視 | [![正面](display/front-640.webp)](display/front.webp?raw=true)<br>正面 |
+| [![背面](display/back-640.webp)](display/back.webp?raw=true)<br>背面 | [![西側](display/west-640.webp)](display/west.webp?raw=true)<br>西側 | [![東側](display/east-640.webp)](display/east.webp?raw=true)<br>東側 |
+| [![頂視](display/top-640.webp)](display/top.webp?raw=true)<br>頂視 | [![鐘端石壁](display/entry-detail-640.webp)](display/entry-detail.webp?raw=true)<br>鐘端石壁 | [![長簷前緣](display/facade-detail-640.webp)](display/facade-detail.webp?raw=true)<br>長簷前緣 |
+| [![未完成屋面](display/roof-detail-640.webp)](display/roof-detail.webp?raw=true)<br>未完成屋面 |  |  |
+
+點圖可開啟同角度的全尺寸無失真 WebP；十張原始 PNG 仍供工程校驗，模型與材色範圍未變。
+
+[現行渲染驗證](display/render-proof.json) · [現行工程校驗](SHA256SUMS) · [原材色發布凍結清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/b5e4f448188c9b58383d453ec8361d1dd439b414/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E7%AB%B9%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntu-bizhen-hall/FREEZE-MANIFEST.json) · [調整展示前的版本校驗](https://github.com/hplin50643/taiwan-buildings-3d/blob/4462bbf23342c678548c01ddf207031537105e58/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E7%AB%B9%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntu-bizhen-hall/SHA256SUMS) · [校級歷史清單對照](historical-checksum-targets.json)
 
 ## 材色範圍
 
