@@ -1,0 +1,164 @@
+{
+  "schema": "current-display-webp-v1",
+  "source_commit": "8343735ea88ef9cba9d244d0b50be6abae030f7f",
+  "stl_sha256": "df84e1b7a4290b799082c7d2a2d23427fd6bb5cb3719ee2c82f73c152c84847b",
+  "render_script_sha256": "55c183e4a535823d49ab9b0b93ef610eb40c31afbf8ad4ac1de691bf415d0a2e",
+  "encoder": "Pillow 13.0.0 libwebp; full lossless exact, display Lanczos 640px and q92",
+  "evidence_limits": "Same decoded pixels as seven published originals and seven fresh Blender 4.3.2 Workbench re-renders. Not architecture/print validation; frozen PNG render manifest is retained.",
+  "views": [
+    {
+      "view": "front",
+      "archive_png": "previews/front.png",
+      "archive_png_bytes": 1144301,
+      "archive_png_sha256": "0257a469bbbe4896f758da4f59e0bb1a055473acd059db16e64beb18d9cff172",
+      "full_webp": "previews/front.webp",
+      "full_bytes": 268430,
+      "full_sha256": "b2f63cc5452a2f8428dbc199b7d968bfe1ec8b2134d032d10ec05d69b7385621",
+      "rgba_sha256": "fd5da7d5247933fdc5ea8a489b4844d791da249274f9363d38f54c6b1ed372f6",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "display_webp": "display/front-640.webp",
+      "display_bytes": 13272,
+      "display_sha256": "a506b27519c7c860b99fe2608fe0c2ad2a8eb4a2811e5649f339f4f5164a5bdc",
+      "display_dimensions": [
+        640,
+        480
+      ],
+      "display_psnr_db": 45.29
+    },
+    {
+      "view": "rear",
+      "archive_png": "previews/rear.png",
+      "archive_png_bytes": 1115680,
+      "archive_png_sha256": "6b032120b2b2b938eb87ba166fb1ea69c624dbf39ab9d0cc1d5e103d86560d65",
+      "full_webp": "previews/rear.webp",
+      "full_bytes": 246928,
+      "full_sha256": "ad56762bf57d5effacd2447f362e7d2918c8f2295038ff46e8c2d3f58ef3f60a",
+      "rgba_sha256": "f969b9012ac1160cabfd0ed3adc20c670cd2cbf23b55e39af248f52a72641a7b",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "display_webp": "display/rear-640.webp",
+      "display_bytes": 9038,
+      "display_sha256": "602e50fc4620e8d3c4fdfc82bb8c0f3684d9be72d1046099217522fc7198520d",
+      "display_dimensions": [
+        640,
+        480
+      ],
+      "display_psnr_db": 46.49
+    },
+    {
+      "view": "left",
+      "archive_png": "previews/left.png",
+      "archive_png_bytes": 1113265,
+      "archive_png_sha256": "8122bd6cdb020a562d28a43873c9b62a0eb07b915acbb0080c72af2b8eea4da0",
+      "full_webp": "previews/left.webp",
+      "full_bytes": 262168,
+      "full_sha256": "c78a4a5396b0c1c48315a0bb482098c12aa00cff258eb4f70c8c2d5364f411f0",
+      "rgba_sha256": "b1270637027fb60b73cc1775d60fb452dd8172d86107b89e4fe5e4729bb3db9c",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "display_webp": "display/left-640.webp",
+      "display_bytes": 7130,
+      "display_sha256": "ad8f358238d180aaa17f82309d3400eeeeb985d7e31b10899cd9342cd4eff644",
+      "display_dimensions": [
+        640,
+        480
+      ],
+      "display_psnr_db": 46.36
+    },
+    {
+      "view": "right",
+      "archive_png": "previews/right.png",
+      "archive_png_bytes": 1147494,
+      "archive_png_sha256": "d8bcff2616f156ccd0da8fc9470dfdb507df4a2adc5ae1f60a9186beb17d0077",
+      "full_webp": "previews/right.webp",
+      "full_bytes": 291400,
+      "full_sha256": "95bd1d64fcd3d6b5e4637880f4631f2165466de4e7701f7adf0c3f5eb377dd45",
+      "rgba_sha256": "0a4c14d0c136acfe7f375bba62dac2290a9213c1a97fc2db9bcb8ce645cdb0c2",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "display_webp": "display/right-640.webp",
+      "display_bytes": 10438,
+      "display_sha256": "02bdd4839211c5262ad567969bf4042adce5148690cc358267a8d1319c9dc7cc",
+      "display_dimensions": [
+        640,
+        480
+      ],
+      "display_psnr_db": 45.26
+    },
+    {
+      "view": "top",
+      "archive_png": "previews/top.png",
+      "archive_png_bytes": 1120965,
+      "archive_png_sha256": "6aa356731f418df242c5d7c2501fe2f0c8bbad2f7f1a34ecc3da0677a44e03df",
+      "full_webp": "previews/top.webp",
+      "full_bytes": 299526,
+      "full_sha256": "52fc3a977de76a862981830b5656e8fd8fa2b248d0bce935206388ec2550649c",
+      "rgba_sha256": "3d5ffd1da95ce754ae3763c79ac126c2ed77c4873c2c31e6fb23ff8570b6657d",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "display_webp": "display/top-640.webp",
+      "display_bytes": 8358,
+      "display_sha256": "8c0f9c1b19d71496fdefc5fd22abad2df901870dfd0a7742fd12115ba2ee994f",
+      "display_dimensions": [
+        640,
+        480
+      ],
+      "display_psnr_db": 45.99
+    },
+    {
+      "view": "elevation",
+      "archive_png": "previews/elevation.png",
+      "archive_png_bytes": 1065660,
+      "archive_png_sha256": "e226f201742398dbe5674b39f14bdf5dbcd46c17d7d1f47eb46b19e26826520b",
+      "full_webp": "previews/elevation.webp",
+      "full_bytes": 216724,
+      "full_sha256": "58bbbcc667e79ce775c54f882078b3f67b4ab99d167430bc6f09f715937c07a7",
+      "rgba_sha256": "ba9d532df97070b1e146ddc49cb3c98e3855d439165f1f0252dd4728b87378f4",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "display_webp": "display/elevation-640.webp",
+      "display_bytes": 6932,
+      "display_sha256": "37ae38609659522efdd68e7e1eaaad7ffc53eed6539b9359835be80fc467c556",
+      "display_dimensions": [
+        640,
+        480
+      ],
+      "display_psnr_db": 46.52
+    },
+    {
+      "view": "aerial",
+      "archive_png": "previews/aerial.png",
+      "archive_png_bytes": 1203733,
+      "archive_png_sha256": "188414b0937e55c0e62ac648aed0351278ec96d59031ccac5000ac2a9672b6e4",
+      "full_webp": "previews/aerial.webp",
+      "full_bytes": 317404,
+      "full_sha256": "75b0af623c1da581d79c0df6c9e03f5991f3e7226ea48587126a5f5e6415d33b",
+      "rgba_sha256": "26534fba8f3c9980f57488981cd231353ac69a8ccf27c724f6db24af0d60408f",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "display_webp": "display/aerial-640.webp",
+      "display_bytes": 14474,
+      "display_sha256": "4423b137041f5cc5b490692a2a9724c673fd8d5b8f19f6b9b48626c4bd320e86",
+      "display_dimensions": [
+        640,
+        480
+      ],
+      "display_psnr_db": 44.74
+    }
+  ]
+}
