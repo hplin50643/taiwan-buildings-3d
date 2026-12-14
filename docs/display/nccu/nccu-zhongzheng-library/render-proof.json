@@ -1,0 +1,281 @@
+{
+  "baseline_commit": "ffb60e822a8ccebb93aa6ec9b3224275069d63fd",
+  "scope": "current front-shoulder color withdrawal; 45 faces back to existing neutral; unchanged geometry",
+  "canonical_readme": "大專校院/國立政治大學/山下校區/buildings/nccu-zhongzheng-library/README.md",
+  "public_model_ledger_sha256": "474a98bc6b0ed29c09fadaf1d0236b87d27b1bdebde7ee135f449a0a156af64b",
+  "current_freeze_manifest_sha256": "1d938d2bc84fdbf5424dd5292d5aed1c6d8b651c2df0894af8b2e1b4a9116fdd",
+  "current_review_sha256": "0245fc7f89bfa06b2f886ffe7c5ae255f6623f939612ab0e6f5d68d74130b3a3",
+  "published_scene_sha256": "cb367de239d386c89b8aebf9a878bc50d5d82faf2a74409700f92449fd1e55ff",
+  "published_mesh_sha256": "277c84f160a11a529eaa0b35f6fe26def59beab69989085e23f89585dacaf2e4",
+  "published_stl_sha256": "c7ad8d7559310965da3dcf737fd335d2dba0387e2bd434b5c6d30761ea62b459",
+  "public_camera_and_renderer_source_sha256": "be03074bcdeb4433367c414534788905b2d857ffb84ed6105dcc6b11fbfb1504",
+  "renderer": "Blender 4.3.2 Cycles CPU 48 samples, published scene and matching packaged camera/framing configuration",
+  "actual_rerender_rgba_and_idat_exact_for_all_views": true,
+  "note": "The original PNGs remain byte-exact and unchanged. Blender text metadata (filename/date/timing) may differ in separately re-rendered PNG containers.",
+  "thumbnail_encoder": "WebP q92 method 6, Lanczos max 640px; alpha preserved, original metadata not carried over",
+  "base_original_display_bytes": 10602574,
+  "gallery_display_bytes": 114188,
+  "display_reduction_percent": 98.92301624115049,
+  "images": [
+    {
+      "view": "preview",
+      "title": "整體斜視",
+      "original": "大專校院/國立政治大學/山下校區/buildings/nccu-zhongzheng-library/preview.png",
+      "original_sha256": "8f0a7e23fdd2b5877695a48a2906a832b7a4ef8d2726e5c97e5a21ac96273823",
+      "original_size": 954810,
+      "original_rgba_sha256": "da35e19face8ea2295cdc9372f9a4fff6da4a80b8849cb3a7f97c50aed7e3626",
+      "display": "docs/display/catalog/ffc3b71f4e238498e0b076d1-640.webp",
+      "display_size": 13680,
+      "display_sha256": "26ebd51f3a9be0e4e8925a27a9e1a1a317c9d8f67cbef0d410a67a51d83d7689",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native_render": {
+        "sha256": "4828cf14d09cebb89bb9172a14d786cde0eb2a886b5e36f5e351a6a84d2b5748",
+        "different_nonvisual_metadata_keys": [
+          "File",
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.total_time",
+          "cycles.ViewLayer.render_time"
+        ],
+        "IDAT_and_non_bookkeeping_chunks_exact": true
+      }
+    },
+    {
+      "view": "rear",
+      "title": "反向斜視",
+      "original": "大專校院/國立政治大學/山下校區/buildings/nccu-zhongzheng-library/rear.png",
+      "original_sha256": "5215cf1b95ecd7402360e207cb2b7b36046856832bf67f748aaf982ddb52ce8e",
+      "original_size": 930409,
+      "original_rgba_sha256": "35982e8ba8e888d0657c7c29c633ea74d297d66fdc21ec9627863fc14f0e3b43",
+      "display": "docs/display/nccu/nccu-zhongzheng-library/rear-640.webp",
+      "display_size": 11350,
+      "display_sha256": "c564cdf5fb768bedbe2b5856f5cfe1796c0ff5c8f8585a6a730073b79f655400",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native_render": {
+        "sha256": "9d1cb9fd447348d3b4248dc45a5c638b4c03e6babe325fe7f108693f0ecfb546",
+        "different_nonvisual_metadata_keys": [
+          "File",
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.total_time",
+          "cycles.ViewLayer.render_time"
+        ],
+        "IDAT_and_non_bookkeeping_chunks_exact": true
+      }
+    },
+    {
+      "view": "front",
+      "title": "正面",
+      "original": "大專校院/國立政治大學/山下校區/buildings/nccu-zhongzheng-library/front.png",
+      "original_sha256": "1477d9039de79429eabe62103cc25f690710ac11867455cb8ccab417f9290e40",
+      "original_size": 839097,
+      "original_rgba_sha256": "69a7f10e8f043da5981b9a44f0dbab11dbdeb8b8b30e81816d7fcb8d788cdb3b",
+      "display": "docs/display/nccu/nccu-zhongzheng-library/front-640.webp",
+      "display_size": 7584,
+      "display_sha256": "1464df1d8d618eee83edacc7e8e205dac9b6ebfa006e05a5066059ae1ba01e31",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native_render": {
+        "sha256": "6004f6d36353c5ad2ac0df0eef7b79b8957d8a517dd5e6847ebefa1b3040bd10",
+        "different_nonvisual_metadata_keys": [
+          "File",
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.total_time",
+          "cycles.ViewLayer.render_time"
+        ],
+        "IDAT_and_non_bookkeeping_chunks_exact": true
+      }
+    },
+    {
+      "view": "back",
+      "title": "後部",
+      "original": "大專校院/國立政治大學/山下校區/buildings/nccu-zhongzheng-library/back.png",
+      "original_sha256": "accedfbf99ea20574cc3d4253e7592ec186e5b3633ca4cca8f057bf290088e68",
+      "original_size": 826385,
+      "original_rgba_sha256": "94984f2350f09a8d8bc92c5ca750785c7ff737edc71386e392a95254a881ed2a",
+      "display": "docs/display/nccu/nccu-zhongzheng-library/back-640.webp",
+      "display_size": 6236,
+      "display_sha256": "5e2b22e6921ee9067e50ea875dc22335dc440ea79414db8c4980dab4c1583bcc",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native_render": {
+        "sha256": "a6f78b067f09e6a3bf6448d7776d2249bbc898981dfa35c991ad2e4a1cce78f8",
+        "different_nonvisual_metadata_keys": [
+          "File",
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.total_time",
+          "cycles.ViewLayer.render_time"
+        ],
+        "IDAT_and_non_bookkeeping_chunks_exact": true
+      }
+    },
+    {
+      "view": "west",
+      "title": "西側",
+      "original": "大專校院/國立政治大學/山下校區/buildings/nccu-zhongzheng-library/west.png",
+      "original_sha256": "09b471b70604a58ecd11a8a5268cb499f40ac174aa00d77eefa9de47dc073441",
+      "original_size": 755467,
+      "original_rgba_sha256": "9ab2b346496f8759265751a970af30341debbbb27abf070c7118aac7e1b7d781",
+      "display": "docs/display/nccu/nccu-zhongzheng-library/west-640.webp",
+      "display_size": 3996,
+      "display_sha256": "384e7a2e58fc9ea2525ec59e7a6db77338e7a751443300fa8b1a688ee99c6e60",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native_render": {
+        "sha256": "efcd4ea25bf9e7e3d49b4fd7e4b1813a6531aadf61a8f33b307780a076c972ff",
+        "different_nonvisual_metadata_keys": [
+          "File",
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.total_time",
+          "cycles.ViewLayer.render_time"
+        ],
+        "IDAT_and_non_bookkeeping_chunks_exact": true
+      }
+    },
+    {
+      "view": "east",
+      "title": "東側",
+      "original": "大專校院/國立政治大學/山下校區/buildings/nccu-zhongzheng-library/east.png",
+      "original_sha256": "2d575d495fbafa46ef02aed3553ec183e7de2262382d44b7758079d53e8ff8bf",
+      "original_size": 750490,
+      "original_rgba_sha256": "e64c6bbb127c212bd1028e6506dd6924599112ff98091912bddb3e38d1a2b840",
+      "display": "docs/display/nccu/nccu-zhongzheng-library/east-640.webp",
+      "display_size": 3748,
+      "display_sha256": "1681dfa4605e1a3893d7e064e21a76c2d15fc618ae220826d29e84c6186e76ea",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native_render": {
+        "sha256": "103e3e495ad9d8c21531edb3107c590472e835738049c677f21a8b4d9a91b4e0",
+        "different_nonvisual_metadata_keys": [
+          "File",
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.total_time",
+          "cycles.ViewLayer.render_time"
+        ],
+        "IDAT_and_non_bookkeeping_chunks_exact": true
+      }
+    },
+    {
+      "view": "top",
+      "title": "俯視",
+      "original": "大專校院/國立政治大學/山下校區/buildings/nccu-zhongzheng-library/top.png",
+      "original_sha256": "1d083a8719a5c1dc9965b2488b3bf3eb2a87b8558eec3fce82e2a35bcbc2e0d6",
+      "original_size": 1098960,
+      "original_rgba_sha256": "3de4387cca3d80aa3ec994b29445b1777d56c1bdad57dd208da704384a27131d",
+      "display": "docs/display/nccu/nccu-zhongzheng-library/top-640.webp",
+      "display_size": 5940,
+      "display_sha256": "901654784519172cf9411ad3644743481a2e573bd4da34a1616eccc74219bf76",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native_render": {
+        "sha256": "1e7196fbdbd74cb8582e5e4d62e7085a999e2bae651f26a4f0d1194a28e618b0",
+        "different_nonvisual_metadata_keys": [
+          "File",
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.total_time",
+          "cycles.ViewLayer.render_time"
+        ],
+        "IDAT_and_non_bookkeeping_chunks_exact": true
+      }
+    },
+    {
+      "view": "entry-detail",
+      "title": "入口細節",
+      "original": "大專校院/國立政治大學/山下校區/buildings/nccu-zhongzheng-library/entry-detail.png",
+      "original_sha256": "2e98c25cccbfad2b1b547aab4bd77f22f5aa5184e3e570a33d6904c99880c2ae",
+      "original_size": 1559380,
+      "original_rgba_sha256": "0581c14ba8746dfd819c1b40612e58f7f3c213db1b504d9837986adefc4049e1",
+      "display": "docs/display/nccu/nccu-zhongzheng-library/entry-detail-640.webp",
+      "display_size": 21222,
+      "display_sha256": "5c9b92a931ad1adbbd764a01ed0f82fc598d1fe9c4d583a52f88271b7192543e",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native_render": {
+        "sha256": "ff05f1145bb7d3bbc19608e4df17d21c7a6fbe4cf774e2b2bea03cf379a7b236",
+        "different_nonvisual_metadata_keys": [
+          "File",
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.total_time",
+          "cycles.ViewLayer.render_time"
+        ],
+        "IDAT_and_non_bookkeeping_chunks_exact": true
+      }
+    },
+    {
+      "view": "screen-detail",
+      "title": "角部格柵細節",
+      "original": "大專校院/國立政治大學/山下校區/buildings/nccu-zhongzheng-library/screen-detail.png",
+      "original_sha256": "8ec68608a506cc46ae576ae2089aae5e967d38fc220a4f64c07ba83aafa9d57b",
+      "original_size": 1624672,
+      "original_rgba_sha256": "313f1b63e8103f30a6671dd5dd26759b9d869e6dc67481b2cc846dbceeba1528",
+      "display": "docs/display/nccu/nccu-zhongzheng-library/screen-detail-640.webp",
+      "display_size": 19960,
+      "display_sha256": "3e432dc768ea3f6072e14ebcd9d307c9a11cec225070c76b5b786a0bfab85b7a",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native_render": {
+        "sha256": "136f8edbb561110f2a89fbd6db66472d15bdede1c8d94778fac27e1bc0e32624",
+        "different_nonvisual_metadata_keys": [
+          "File",
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.total_time",
+          "cycles.ViewLayer.render_time"
+        ],
+        "IDAT_and_non_bookkeeping_chunks_exact": true
+      }
+    },
+    {
+      "view": "roof-detail",
+      "title": "屋面細節",
+      "original": "大專校院/國立政治大學/山下校區/buildings/nccu-zhongzheng-library/roof-detail.png",
+      "original_sha256": "1b2f7af1097e2163e47ccbdaf0cd77392a9e6fc8ee87c5b399402683f1d670ee",
+      "original_size": 1262904,
+      "original_rgba_sha256": "62f0fd65fd75784acf490dcf8fc553b76532e6958d4f6b62f86e2ebeb4ef742d",
+      "display": "docs/display/nccu/nccu-zhongzheng-library/roof-detail-640.webp",
+      "display_size": 20472,
+      "display_sha256": "8bc97b29bc8a1808472d1eebc760b2f7283809f4a1450bf98f60ae59e762fd24",
+      "dimensions": [
+        640,
+        480
+      ],
+      "native_render": {
+        "sha256": "dbb26efa3088fa36e24214705fbe88a02c628e4d006a517a533c1c8c5d3420ac",
+        "different_nonvisual_metadata_keys": [
+          "File",
+          "Date",
+          "RenderTime",
+          "cycles.ViewLayer.total_time",
+          "cycles.ViewLayer.render_time"
+        ],
+        "IDAT_and_non_bookkeeping_chunks_exact": true
+      }
+    }
+  ]
+}
