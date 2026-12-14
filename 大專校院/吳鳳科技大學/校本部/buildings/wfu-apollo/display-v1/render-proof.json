@@ -1,0 +1,137 @@
+{
+  "views": [
+    {
+      "view": "front",
+      "source": "大專校院/吳鳳科技大學/校本部/buildings/wfu-apollo/previews/v1/front.png",
+      "source_sha256": "6f4127380e816602dc3507bce5f863c018ff61b40e573c2a722299a806f14aa1",
+      "source_bytes": 1040567,
+      "display": "docs/display/catalog/a86caa4f620866f2563d619f-640.webp",
+      "display_bytes": 8476,
+      "display_sha256": "3a57a8db6eb7e51526eb951e991200768e5e050d113ae992623f72baa014ea31"
+    },
+    {
+      "view": "rear",
+      "source": "大專校院/吳鳳科技大學/校本部/buildings/wfu-apollo/previews/v1/rear.png",
+      "source_sha256": "ce0085231e6a212a6fc1dbecfc6dad2f48d4b3071571dfb2aa6b2758a3b0259c",
+      "source_bytes": 1034674,
+      "display": "大專校院/吳鳳科技大學/校本部/buildings/wfu-apollo/display-v1/rear-640.webp",
+      "display_bytes": 6622,
+      "display_sha256": "24c1619f3b94de7657349cc1700f4c07679c278600a642f9d07e425faa82b5fd"
+    },
+    {
+      "view": "long-front",
+      "source": "大專校院/吳鳳科技大學/校本部/buildings/wfu-apollo/previews/v1/long-front.png",
+      "source_sha256": "247e3edcef410e02f9401d09ab7afe9cd4bb9d801873a23b0767f3c6cf36f729",
+      "source_bytes": 811803,
+      "display": "大專校院/吳鳳科技大學/校本部/buildings/wfu-apollo/display-v1/long-front-640.webp",
+      "display_bytes": 4146,
+      "display_sha256": "25bf24b4f901ae0cc1a4345cf2c183553a30211add77b1eb0bd5816fcd3e903b"
+    },
+    {
+      "view": "end",
+      "source": "大專校院/吳鳳科技大學/校本部/buildings/wfu-apollo/previews/v1/end.png",
+      "source_sha256": "50fd2c9b215f4de5bf7ec2f810a1e9da41ff6d56c98f35d87bc4d6aa0cc40d12",
+      "source_bytes": 810740,
+      "display": "大專校院/吳鳳科技大學/校本部/buildings/wfu-apollo/display-v1/end-640.webp",
+      "display_bytes": 2762,
+      "display_sha256": "c9989a867ddae29465d4d2378685fe0a6c43b20fcd3c91948d906b4ab0304b85"
+    },
+    {
+      "view": "top",
+      "source": "大專校院/吳鳳科技大學/校本部/buildings/wfu-apollo/previews/v1/top.png",
+      "source_sha256": "4ef914838c6f87530d0604654d6edf06fa4e1fcc9a43eea758fcd8d9704e5d98",
+      "source_bytes": 1021690,
+      "display": "大專校院/吳鳳科技大學/校本部/buildings/wfu-apollo/display-v1/top-640.webp",
+      "display_bytes": 4642,
+      "display_sha256": "df8af52b349113011f1230ec926e0f864fd44f3256e936736d1f32cc81f34bf7"
+    }
+  ],
+  "pinned_signed_current_main": "6c129af57217e364454cdd4865e856104cecbf30",
+  "historical_published_manifest_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/7cd1d946991db15c63dc8da53ff4c7a4871f8c0a/吳鳳科技大學/校本部/buildings/wfu-apollo/qa/PACKAGE-MANIFEST.json",
+  "historical_published_manifest_sha256": "649f25c473f93402b2e2b8a28f99dea94f67b8be8c5a7d8abb5fc37f7c63cc72",
+  "historical_matching_readme_url": "https://github.com/hplin50643/taiwan-buildings-3d/blob/7cd1d946991db15c63dc8da53ff4c7a4871f8c0a/吳鳳科技大學/校本部/buildings/wfu-apollo/README.md",
+  "historical_matching_readme_sha256": "85ac41cd01da990371b9c25c8e402c2b04eba85686b51e14a1b41a9fdc8414ed",
+  "pre_migration_current_readme_sha256": "571acb2421bd03256cd913a75a2ff35fa0b05033e427971d72f39deb5653994b",
+  "inherited_readme_hash_mismatch": "Old package manifest still bound initial publication README after later layout normalization. Initial publication pair verified from GitHub commit above. All other 28 local package files match old manifest.",
+  "signed_geometry_and_scene": {
+    "stl_sha256": "9f748b6c8347bc8faaa1a9dd1194a164fff272510614c8a0629958a15ac67b87",
+    "scene_sha256": "22c8e3620d004559fcb87f86c02c603112c5b5a201df10658d0aeb259990472c",
+    "author_qa_pass": true
+  },
+  "width_px": 640,
+  "height_px": 499,
+  "encoding": "sRGB RGB as signed PNG, Lanczos q92, method 6",
+  "source_total_bytes": 4719474,
+  "display_total_bytes": 26648,
+  "comparison": {
+    "author_independent_geometry_recheck": {
+      "all_original_results_except_environment_exact": true,
+      "input_triangle_count": 248,
+      "negative_controls_exact": true,
+      "layer_sections_exact": true,
+      "fresh_report_sha256": "808c9713f672d639f22a10bb901bbbb94a0f493ed1b1a52abade624ed5c86241"
+    },
+    "blender_linux": "5.2.2 LTS bpy build d13f752e3b9c",
+    "same_saved_and_new_scene_geometry_material_light_camera_state_sha256": "c18fe302eedc4e452b4213ef822458fcd12c23968b903b53a9223f6316a91307",
+    "author_saved_scene_verify_sha256": "855e210ae5f23a0467659e6e445776adda2fc9fb9b5fed06ae8e5b06754de435",
+    "source_pinned_manifest_sha256": "72419ad64636716e69824c8ae47367557d3dedd337b3eba8fa005f7af818881a",
+    "source_render_comparator": "Independent same Blender release/Linux; deviation measured vs signed Windows 8-bit RGBA. WebP derives only from signed PNGs, never Linux renders.",
+    "source_linux_vs_signed_windows": {
+      "front": {
+        "width": 1000,
+        "height": 780,
+        "any_channel_changed": 93,
+        "max_channel_delta": 5,
+        "mean_absolute_channel_error": 7.564102564102564e-05,
+        "baseline_sha256": "6f4127380e816602dc3507bce5f863c018ff61b40e573c2a722299a806f14aa1",
+        "linux_rerender_sha256": "ae970f5a6d066e3e5b1b6d68085146d032fc799140b78f1813e1d7fdc483b730"
+      },
+      "rear": {
+        "width": 1000,
+        "height": 780,
+        "any_channel_changed": 96,
+        "max_channel_delta": 6,
+        "mean_absolute_channel_error": 6.73076923076923e-05,
+        "baseline_sha256": "ce0085231e6a212a6fc1dbecfc6dad2f48d4b3071571dfb2aa6b2758a3b0259c",
+        "linux_rerender_sha256": "82051b84e74897c09211ce3467d36cad8f6ca4c1f085b34b13aa7364d3c24858"
+      },
+      "long-front": {
+        "width": 1000,
+        "height": 780,
+        "any_channel_changed": 16,
+        "max_channel_delta": 3,
+        "mean_absolute_channel_error": 1.1217948717948719e-05,
+        "baseline_sha256": "247e3edcef410e02f9401d09ab7afe9cd4bb9d801873a23b0767f3c6cf36f729",
+        "linux_rerender_sha256": "fbb80792b0618a6165c6d5d57954514acc36c723d52d91ba693874e052b95528"
+      },
+      "end": {
+        "width": 1000,
+        "height": 780,
+        "any_channel_changed": 15,
+        "max_channel_delta": 2,
+        "mean_absolute_channel_error": 6.08974358974359e-06,
+        "baseline_sha256": "50fd2c9b215f4de5bf7ec2f810a1e9da41ff6d56c98f35d87bc4d6aa0cc40d12",
+        "linux_rerender_sha256": "49597ea9543f2e6c96d74be7a4f247435ac8ede38498eead50869819dea44271"
+      },
+      "top": {
+        "width": 1000,
+        "height": 780,
+        "any_channel_changed": 111,
+        "max_channel_delta": 3,
+        "mean_absolute_channel_error": 8.141025641025641e-05,
+        "baseline_sha256": "4ef914838c6f87530d0604654d6edf06fa4e1fcc9a43eea758fcd8d9704e5d98",
+        "linux_rerender_sha256": "0a636a63d5162bf66d962a3505d63c7d2fa32524703cd149f68226b9fe77544e"
+      }
+    },
+    "saved_scene_front_linux_vs_signed_windows": {
+      "width": 1000,
+      "height": 780,
+      "any_channel_changed": 93,
+      "max_channel_delta": 5,
+      "mean_absolute_channel_error": 7.564102564102564e-05,
+      "baseline_sha256": "6f4127380e816602dc3507bce5f863c018ff61b40e573c2a722299a806f14aa1",
+      "linux_rerender_sha256": "a756d08352e9b34f5bff424641a56be2b44c1946d974ee5bbe4fcc5a2d4fcfa1"
+    },
+    "finished_blender_source": true
+  }
+}
