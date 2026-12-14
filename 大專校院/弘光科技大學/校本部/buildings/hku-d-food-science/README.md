@@ -2,12 +2,14 @@
 
 ## 模型預覽
 
-| 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![完整頂帽前帶](entry-detail.png) | ![窄白前緣](facade-detail.png) |
-| ![中性屋上皮](roof-detail.png) | | |
+縮圖採現行模型的 WebP；點圖可開啟同角度原始 PNG。 [渲染來源與縮圖校驗](../../../../../docs/display/hku/hku-d-food-science/render-proof.json)
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [![前斜視](../../../../../docs/display/catalog/8ba0e09a4f6e1623714eb84f-640.webp)](preview.png?raw=true)<br>前斜視 | [![後斜視](../../../../../docs/display/hku/hku-d-food-science/rear-640.webp)](rear.png?raw=true)<br>後斜視 | [![正面](../../../../../docs/display/hku/hku-d-food-science/front-640.webp)](front.png?raw=true)<br>正面 |
+| [![背面](../../../../../docs/display/hku/hku-d-food-science/back-640.webp)](back.png?raw=true)<br>背面 | [![西側](../../../../../docs/display/hku/hku-d-food-science/west-640.webp)](west.png?raw=true)<br>西側 | [![東側](../../../../../docs/display/hku/hku-d-food-science/east-640.webp)](east.png?raw=true)<br>東側 |
+| [![頂視](../../../../../docs/display/hku/hku-d-food-science/top-640.webp)](top.png?raw=true)<br>頂視 | [![完整頂帽前帶](../../../../../docs/display/hku/hku-d-food-science/entry-detail-640.webp)](entry-detail.png?raw=true)<br>完整頂帽前帶 | [![窄白前緣](../../../../../docs/display/hku/hku-d-food-science/facade-detail-640.webp)](facade-detail.png?raw=true)<br>窄白前緣 |
+| [![中性屋上皮](../../../../../docs/display/hku/hku-d-food-science/roof-detail-640.webp)](roof-detail.png?raw=true)<br>中性屋上皮 |  |  |
 
 ## 本次弘光 D 食品科技大樓屋頂帽側端補色
 
