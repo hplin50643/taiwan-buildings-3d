@@ -11,3 +11,5 @@
 只建四層、近直角 L 形教學樓與低屋突。排除右側紅色六層營運中心及白入口、SPA／餐飲／綜合／宿舍／壽豐會館／廚藝樓；沒有把蘆洲或東華校區混入。組裝參考 STL 不能當一體列印方案。九件需分別切片及列印，偶數 cap 於組裝時翻回；沒有試印、拆支撐或試合。薄特徵 opening 殘差與原失敗旗標保留，詳 [QA 與製造限制](buildings/nou-shoufeng-teaching-2022/QA-SUMMARY.md)。
 
 來源照片僅私人參考，公開包只引用 URL，不重發第三方原圖。發布判定與 Library 未完成狀態見 [發布說明](buildings/nou-shoufeng-teaching-2022/RELEASE-NOTES.md)。
+
+[四視角 WebP 圖庫](../../../docs/display/nou/nou-shoufeng-teaching-2022/README.md)（同一現行模型，不新增套數）。
