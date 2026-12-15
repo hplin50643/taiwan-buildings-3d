@@ -2,7 +2,7 @@
 
 現行主圖鑑共 **2 套**：安素堂暨愛徒樓連體模型、白色大拱校門；不是全校／全校區完成，均須詳閱各件範圍與列印限制。
 
-[安素堂暨愛徒樓，一組連體](buildings/scu-chapel-aitu/README.md)
+[安素堂暨愛徒樓，一組連體](buildings/scu-chapel-aitu/README.md) · [七視角 WebP 預覽](../../../docs/display/scu/scu-chapel-aitu/README.md)
 
 | 建築模型 | 建築模型 | 建築模型 |
 | :---: | :---: | :---: |
