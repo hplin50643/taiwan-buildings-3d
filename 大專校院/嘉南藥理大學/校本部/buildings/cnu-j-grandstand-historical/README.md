@@ -6,14 +6,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>![正面](previews/front.png) | 後面<br>![後面](previews/rear.png) |  |
+| [![正面](../../../../../docs/display/catalog/4a9c6e00c4107449ca1bc966-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/8ff1817b9388e50d378eeb7ea0fceb413b73a88a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%98%89%E5%8D%97%E8%97%A5%E7%90%86%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cnu-j-grandstand-historical/previews/front.png)<br>正面 | [![後面](../../../../../docs/display/cnu/cnu-j-grandstand-historical/rear-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/8ff1817b9388e50d378eeb7ea0fceb413b73a88a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%98%89%E5%8D%97%E8%97%A5%E7%90%86%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cnu-j-grandstand-historical/previews/rear.png)<br>後面 | [![正面低視角](../../../../../docs/display/cnu/cnu-j-grandstand-historical/front-low-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/8ff1817b9388e50d378eeb7ea0fceb413b73a88a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%98%89%E5%8D%97%E8%97%A5%E7%90%86%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cnu-j-grandstand-historical/previews/front-low.png)<br>正面低視角 |
+| [![側面](../../../../../docs/display/cnu/cnu-j-grandstand-historical/side-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/8ff1817b9388e50d378eeb7ea0fceb413b73a88a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%98%89%E5%8D%97%E8%97%A5%E7%90%86%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cnu-j-grandstand-historical/previews/side.png)<br>側面 |  |  |
 
-這是一套低細節、可分件膠合的外觀候選，依校方 2006、2010、2012 年照片及拍攝年未知的高視角棚面照片組合。**不是 2026 即時現況、精密測繪或工程模型；尚未試印、拆支撐、試合或測膠強度。** 四個固定列印 STL 經獨立覆核有條件 GO，必須遵守下述橋向、支撐及組裝條件；原主體自動橋向診斷切片不放行。本候選未推送，未更新公開數量。
-
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 正面低視角<br>![正面低視角](previews/front-low.png) | 側面<br>![側面](previews/side.png) |  |
+這是一套低細節、可分件膠合的外觀候選，依校方 2006、2010、2012 年照片及拍攝年未知的高視角棚面照片組合。**不是 2026 即時現況、精密測繪或工程模型；尚未試印、拆支撐、試合或測膠強度。** 四個固定列印 STL 經獨立覆核有條件 GO，必須遵守下述橋向、支撐及組裝條件；原主體自動橋向診斷切片不放行。
 
 保留長方薄棚、10 站柱／桅杆與斜撐節奏、棚下開放空間、座階、中央平司令平台、斜側牆、雙前梯、側梯／露台，以及**後側兩層封閉量體與跨層中央玻璃段**。背景高樓、田徑場、球場及 U 紹宗體育館均排除；CN11427 研究對象是 U 棟，未用作本件依據。
 
