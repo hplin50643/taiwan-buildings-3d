@@ -1,0 +1,67 @@
+{
+  "historical_source_commit": "267ee88fea422b2ea39e2f18e8cadd18033f2615",
+  "historical_proofs": [
+    "qa/render-manifest.json",
+    "qa/isolated-rebuild.json",
+    "qa/render-reopen-validation.json",
+    "display/preview-proof.json"
+  ],
+  "method": "Exact decoded RGBA match (including alpha) at the original dimensions; Pillow 13.0.0/libwebp 1.6.0 lossless, exact=True.",
+  "views": {
+    "front": {
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "3f73b3daea293ef0c86e61c769ec150f7729648f88a44fbdc35b2b1391926bf7",
+      "historical_png_sha256": "88c23f4f0e3040193f0e99af85d9389c9396234d5bf95f3a2f688e31aa0c3fad",
+      "historical_png_bytes": 1683973,
+      "webp_sha256": "bb47a1245d774ead869a09ca195922cdb009e6126a84130f57739bdfb76a007f",
+      "webp_bytes": 452076
+    },
+    "rear": {
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "f4edf067c0cfc5cb3f2852ae8352ad77dd2950ee2d0bd9b5c7022ac4b408aff3",
+      "historical_png_sha256": "9088dab6bb00c48d3c3e792c0e9be928e3b8b764670459ff917a8449c42b2992",
+      "historical_png_bytes": 1680312,
+      "webp_sha256": "7d3b94816e293f6964b89ffb6273a5ff06fafd22086ce8c7e3ec0de0d5eaeed4",
+      "webp_bytes": 440768
+    },
+    "elevation": {
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "9f5e7bba5efabe9da73ada33f7627b8b6890fb1511f338f9be86782dd4571ffb",
+      "historical_png_sha256": "35eb7b37918459695aa64b9abb93ba1bc4838971e9bc57fd23f24b457065b672",
+      "historical_png_bytes": 1560722,
+      "webp_sha256": "f9a68f0912c528b03156f6d56cc344ff92c2816c1080a9513f932a86956702bf",
+      "webp_bytes": 252870
+    },
+    "top": {
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "0b690eb1db4dbbcf0cfa6dcd983f02828dd23b50097294ff51abbeb63937332a",
+      "historical_png_sha256": "2c1b934ed9342359a3ecea6cfb60724880aca0f004a96ad725ae6e605642836c",
+      "historical_png_bytes": 1698203,
+      "webp_sha256": "b7890fbc918edc6c46fec58b2706d3065c66f1be16ed06f412e1dc78352a2d4f",
+      "webp_bytes": 526824
+    },
+    "left_oblique": {
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "rgba_sha256": "ad61b87a89dd528e36e2e05799d847dbefbf0421e99b6568042ce5a2dfa150d3",
+      "historical_png_sha256": "669c1447e477f7ab1c36edce6f078bbc5b8f6977cef7a7cd5875ac73fd0365aa",
+      "historical_png_bytes": 1690505,
+      "webp_sha256": "872bf7b7df3b40b63ff10145c5f9f863ea9419903a1092a7eaa7ebd99312166e",
+      "webp_bytes": 447706
+    }
+  }
+}
