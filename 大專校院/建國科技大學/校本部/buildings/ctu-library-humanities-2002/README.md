@@ -2,12 +2,14 @@
 
 ## 模型預覽
 
-| 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![四柱外露柱身（含側返推論）](entry-detail.png) | ![左雙柱](facade-detail.png) |
-| ![右雙柱](roof-detail.png) | | |
+下表沿用現行四柱補色模型的十個 WebP 視角。點圖可開同視角的原尺寸 PNG；原 PNG 仍保留供校驗與重建。
+
+| 視角 | 視角 | 視角 |
+| :---: | :---: | :---: |
+| [![前斜視](../../../../../docs/display/catalog/318e20e8cf2325f3e63e5165-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0d39d3ff5b0d4d6c04c29531904c855d4e02469f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BB%BA%E5%9C%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ctu-library-humanities-2002/preview.png)<br>前斜視 | [![後斜視](../../../../../docs/display/ctu/ctu-library-humanities-2002/rear-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0d39d3ff5b0d4d6c04c29531904c855d4e02469f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BB%BA%E5%9C%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ctu-library-humanities-2002/rear.png)<br>後斜視 | [![正面](../../../../../docs/display/ctu/ctu-library-humanities-2002/front-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0d39d3ff5b0d4d6c04c29531904c855d4e02469f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BB%BA%E5%9C%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ctu-library-humanities-2002/front.png)<br>正面 |
+| [![背面](../../../../../docs/display/ctu/ctu-library-humanities-2002/back-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0d39d3ff5b0d4d6c04c29531904c855d4e02469f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BB%BA%E5%9C%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ctu-library-humanities-2002/back.png)<br>背面 | [![西側](../../../../../docs/display/ctu/ctu-library-humanities-2002/west-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0d39d3ff5b0d4d6c04c29531904c855d4e02469f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BB%BA%E5%9C%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ctu-library-humanities-2002/west.png)<br>西側 | [![東側](../../../../../docs/display/ctu/ctu-library-humanities-2002/east-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0d39d3ff5b0d4d6c04c29531904c855d4e02469f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BB%BA%E5%9C%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ctu-library-humanities-2002/east.png)<br>東側 |
+| [![頂視](../../../../../docs/display/ctu/ctu-library-humanities-2002/top-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0d39d3ff5b0d4d6c04c29531904c855d4e02469f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BB%BA%E5%9C%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ctu-library-humanities-2002/top.png)<br>頂視 | [![四柱外露柱身（含側返推論）](../../../../../docs/display/ctu/ctu-library-humanities-2002/entry-detail-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0d39d3ff5b0d4d6c04c29531904c855d4e02469f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BB%BA%E5%9C%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ctu-library-humanities-2002/entry-detail.png)<br>四柱外露柱身（含側返推論） | [![左雙柱](../../../../../docs/display/ctu/ctu-library-humanities-2002/facade-detail-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0d39d3ff5b0d4d6c04c29531904c855d4e02469f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BB%BA%E5%9C%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ctu-library-humanities-2002/facade-detail.png)<br>左雙柱 |
+| [![右雙柱](../../../../../docs/display/ctu/ctu-library-humanities-2002/roof-detail-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0d39d3ff5b0d4d6c04c29531904c855d4e02469f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BB%BA%E5%9C%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ctu-library-humanities-2002/roof-detail.png)<br>右雙柱 |  |  |
 
 ## 本次四入口柱身完整外露側返延色
 
