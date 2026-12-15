@@ -2,11 +2,13 @@
 
 此變體只補中央山牆塔右側、藍灰坡瓦下的窄直立檐口。以原模型正面朝 -Y 為基準，目標是外法向 +X、x=11 mm 的完整原矩形（y=24–44 mm、z=77–78 mm，兩個原三角面，共 20 mm²）。原中性槽改用既有的灰窗楣／雨棚材質槽 `#99A5A3`，是近似灰色而非從照片取樣或色度校正；並非推斷實際材質、漆色或現況。
 
-| 校正前（局部） | 校正後（局部） |
-| :---: | :---: |
-| ![原中性檐口](before-eave-detail.png) | ![新灰色檐口](after-eave-detail.png) |
+| 視角 | 視角 | 視角 |
+| :---: | :---: | :---: |
+| [![原中性檐口](before-eave-detail.webp)](before-eave-detail.webp?raw=true)<br>原中性檐口 | [![新灰色檐口](after-eave-detail.webp)](after-eave-detail.webp?raw=true)<br>新灰色檐口 |  |
 
-[校正前整體](before-overview.png) · [校正後整體](after-overview.png) · [色彩 3MF](model-colored.3mf) · [可編輯 Blender](scene.blend) · [原 STL](../model.stl) · [新檔校驗](SHA256SUMS)
+兩張局部 WebP 與原 1100 × 800 PNG 的解碼 RGBA 像素完全相同。原 PNG 保留供位元組校驗與配對重建。
+
+[校正前局部 PNG](before-eave-detail.png?raw=true) · [校正後局部 PNG](after-eave-detail.png?raw=true) · [校正前整體](before-overview.png) · [校正後整體](after-overview.png) · [色彩 3MF](model-colored.3mf) · [可編輯 Blender](scene.blend) · [原 STL](../model.stl) · [新檔校驗](SHA256SUMS)
 
 ## 對位及未改範圍
 
