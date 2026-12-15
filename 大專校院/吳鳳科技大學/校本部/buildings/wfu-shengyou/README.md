@@ -4,7 +4,9 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 入口斜視<br>![入口斜視](qa/render-check/v13/sanitized-previews/front.png) | 後側斜視<br>![後側斜視](qa/render-check/v13/sanitized-previews/rear.png) |  |
+| [![入口斜視](../../../../../docs/display/catalog/8c3c6dcf5defb574b1e18d47-640.webp)](qa/render-check/v13/sanitized-previews/front.png?raw=true)<br>入口斜視 | [![後側斜視](../../../../../docs/display/wfu/wfu-shengyou/rear-640.webp)](qa/render-check/v13/sanitized-previews/rear.png?raw=true)<br>後側斜視 | [![圖面左側](../../../../../docs/display/wfu/wfu-shengyou/west-640.webp)](qa/render-check/v13/sanitized-previews/west.png?raw=true)<br>圖面左側 |
+| [![圖面右側](../../../../../docs/display/wfu/wfu-shengyou/east-640.webp)](qa/render-check/v13/sanitized-previews/east.png?raw=true)<br>圖面右側 | [![俯視](../../../../../docs/display/wfu/wfu-shengyou/top-640.webp)](qa/render-check/v13/sanitized-previews/top.png?raw=true)<br>俯視 | [![入口正向](../../../../../docs/display/wfu/wfu-shengyou/north-640.webp)](qa/render-check/v13/sanitized-previews/north.png?raw=true)<br>入口正向 |
+| [![後側正向](../../../../../docs/display/wfu/wfu-shengyou/south-640.webp)](qa/render-check/v13/sanitized-previews/south.png?raw=true)<br>後側正向 | [![中庭深廊](../../../../../docs/display/wfu/wfu-shengyou/courtyard-gallery-640.webp)](qa/render-check/v13/sanitized-previews/courtyard-gallery.png?raw=true)<br>中庭深廊 | [![屋頂分段與露空近景](../../../../../docs/display/wfu/wfu-shengyou/courtyard-arcade-640.webp)](qa/render-check/v13/sanitized-previews/courtyard-arcade.png?raw=true)<br>屋頂分段與露空近景 |
 
 以校方標稱2014空拍外觀、2025年10月配置圖的相對平面關係交叉約束，保留三層入口挑空、開放三角中庭、低翼與較小高體、分層深廊及分段露空屋頂。
 
@@ -16,20 +18,6 @@
 未實體試印，未驗證特定機器、材料或切片支撐策略。入口、內廊、平台及屋頂需要支撐與移除路徑規劃。220 mm長邊未含brim、skirt與安全邊界；縮小後不能沿用原尺寸QA。有限截層與法線射線不證明任意方向的全域最薄壁。
 
 原normal／-O各33 flags、strict=false與實際exit1完整保留。同次actualhex有界精確補證另列，不將原嚴格失敗改稱通過。STL SHA-256：8348213614296746732da6a8024821ff48536e847419fe13545dc1ab20730ca0。
-
-## 其他視角
-
-| 圖面左側 | 圖面右側 | 俯視 |
-| :---: | :---: | :---: |
-| ![圖面左側](qa/render-check/v13/sanitized-previews/west.png) | ![圖面右側](qa/render-check/v13/sanitized-previews/east.png) | ![俯視](qa/render-check/v13/sanitized-previews/top.png) |
-
-| 入口正向 | 後側正向 | 中庭深廊與分層平台 |
-| :---: | :---: | :---: |
-| ![入口正向](qa/render-check/v13/sanitized-previews/north.png) | ![後側正向](qa/render-check/v13/sanitized-previews/south.png) | ![中庭深廊](qa/render-check/v13/sanitized-previews/courtyard-gallery.png) |
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| ![屋頂分段與露空近景](qa/render-check/v13/sanitized-previews/courtyard-arcade.png) |  |  |
 
 視圖鍵名為固定驗證介面，沒有已知地理方位的主張。公開九圖只移除指定非視覺metadata，原圖像資料與解碼像素不變。
 
