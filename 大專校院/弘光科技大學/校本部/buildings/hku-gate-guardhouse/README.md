@@ -2,12 +2,14 @@
 
 ## 模型預覽
 
-| 總覽 | 背側 | 正面 |
-|---|---|---|
-|![總覽](preview.png)|![背側](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂面](top.png)|![前弧外面](entry-detail.png)|![右弧交接](facade-detail.png)|
-|![弧帶頂底](roof-detail.png)|||
+| 視角 | 視角 | 視角 |
+| :---: | :---: | :---: |
+| [![總覽](../../../../../docs/display/catalog/a1ca1eeece9f9ae09a98a035-640.webp)](preview.png?raw=true)<br>總覽 | [![背側](../../../../../docs/display/hku/hku-gate-guardhouse/rear-640.webp)](rear.png?raw=true)<br>背側 | [![正面](../../../../../docs/display/hku/hku-gate-guardhouse/front-640.webp)](front.png?raw=true)<br>正面 |
+| [![背面](../../../../../docs/display/hku/hku-gate-guardhouse/back-640.webp)](back.png?raw=true)<br>背面 | [![西側](../../../../../docs/display/hku/hku-gate-guardhouse/west-640.webp)](west.png?raw=true)<br>西側 | [![東側](../../../../../docs/display/hku/hku-gate-guardhouse/east-640.webp)](east.png?raw=true)<br>東側 |
+| [![頂面](../../../../../docs/display/hku/hku-gate-guardhouse/top-640.webp)](top.png?raw=true)<br>頂面 | [![前弧外面](../../../../../docs/display/hku/hku-gate-guardhouse/entry-detail-640.webp)](entry-detail.png?raw=true)<br>前弧外面 | [![右弧交接](../../../../../docs/display/hku/hku-gate-guardhouse/facade-detail-640.webp)](facade-detail.png?raw=true)<br>右弧交接 |
+| [![弧帶頂底](../../../../../docs/display/hku/hku-gate-guardhouse/roof-detail-640.webp)](roof-detail.png?raw=true)<br>弧帶頂底 |  |  |
+
+點圖可查看同視角的原尺寸 PNG。[渲染來源與縮圖校驗](../../../../../docs/display/hku/hku-gate-guardhouse/render-proof.json)。
 
 ## 本次弘光校門警衛室外弧帶有限延色
 
