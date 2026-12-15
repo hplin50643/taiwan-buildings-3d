@@ -2,11 +2,12 @@
 
 ## 模型預覽
 
-| 東南整體 | 西北／北通廊截斷 | 東立面 |
+| | | |
 |---|---|---|
-| [![東南實mesh](display/front-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/267ee88fea422b2ea39e2f18e8cadd18033f2615/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%8E%84%E5%A5%98%E5%A4%A7%E5%AD%B8/%E9%A6%99%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hcu-hsuan-fo-hall/previews/front.png) | [![西北、北共享通廊外緣為鄰棟省略邊界，沒有新增柱](display/rear-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/267ee88fea422b2ea39e2f18e8cadd18033f2615/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%8E%84%E5%A5%98%E5%A4%A7%E5%AD%B8/%E9%A6%99%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hcu-hsuan-fo-hall/previews/rear.png) | [![東立面](display/elevation-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/267ee88fea422b2ea39e2f18e8cadd18033f2615/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%8E%84%E5%A5%98%E5%A4%A7%E5%AD%B8/%E9%A6%99%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hcu-hsuan-fo-hall/previews/elevation.png) |
+| [![東南實mesh](display/front-640.webp)](previews/front.webp) | [![西北、北共享通廊外緣為鄰棟省略邊界，沒有新增柱](display/rear-640.webp)](previews/rear.webp) | [![東立面](display/elevation-640.webp)](previews/elevation.webp) |
+| 東南整體 | 西北／北通廊截斷 | 東立面 |
+| [![鳥瞰；北外緣截斷](display/top-640.webp)](previews/top.webp) | [![西端兩小百葉與南側](display/left_oblique-640.webp)](previews/left_oblique.webp) | |
 | 鳥瞰 | 西南整體 | |
-| [![鳥瞰；北外緣截斷](display/top-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/267ee88fea422b2ea39e2f18e8cadd18033f2615/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%8E%84%E5%A5%98%E5%A4%A7%E5%AD%B8/%E9%A6%99%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hcu-hsuan-fo-hall/previews/top.png) | [![西端兩小百葉與南側](display/left_oblique-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/267ee88fea422b2ea39e2f18e8cadd18033f2615/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%8E%84%E5%A5%98%E5%A4%A7%E5%AD%B8/%E9%A6%99%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hcu-hsuan-fo-hall/previews/left_oblique.png) | |
 
 **2025論文所示整修完工單棟外觀近似；非測繪、非2026現況認證。** 場域：玄奘大學香山校本部旁慈恩精舍／玄奘文教園區；2025-05-07啟用，照片原拍日期未知。
 
@@ -21,8 +22,8 @@
 - `scene.blend`：可編輯三角網格、6材質、相機與燈光。
 - `model.3mf`：同一毫米mesh、逐面多色與RGBA；不是耗材設定。玻璃灰藍alpha 95/255，檢視器支援可能不同。
 - `model.stl`：相同實片與框架，**STL沒有顏色或透明度**，不能把透光片當不存在的幾何。
-- 五張 `previews/*.png` 渲染實交付mesh，不是AI概念圖。
-- 來源、許可、`QA.md`、重建與驗證腳本及SHA256SUMS。
+- 五張 `previews/*.webp` 為 1200 × 1200 無失真原尺寸渲染，與原 PNG 的 RGBA 像素一致；點縮圖可開啟。不是 AI 概念圖。
+- 來源、許可、`QA.md`、重建與驗證腳本及[本版 SHA256SUMS](SHA256SUMS)。學校和校區的總表是歷史彙整，並非本版校驗。
 
 ## 製造限制
 未實印、不宣稱免支撐。透光片名義厚0.9 mm不是全模型最薄保證；屋脊、坡屋沿與斜撐近切層有真實薄尖失敗，見QA。長簷、北截斷通廊、主屋頂與中空室內需要支撐／拆件及設備評估。不能把虛構柱塞入來規避支撐。
@@ -30,13 +31,6 @@
 ## 重建
 ```sh
 python -m pip install -r requirements.txt
-python build_model.py
-blender -b -t 4 --python-exit-code 1 --python render_model.py
-python qa_model.py
-python check_features.py
-python verify_exchange.py
-blender -b -t 4 --python-exit-code 1 --python verify_scene.py
-blender -b -t 4 --python-exit-code 1 --python verify_render.py
-python rebuild.py --output /tmp/hcu-hsuan-fo-hall-new-rebuild --blender blender --threads 4
+python run_all_checks.py --rebuild-dir /tmp/hcu-hsuan-fo-hall-new-rebuild --blender blender
 ```
-輸出重建目錄必須不存在；核心四檔＋五PNG比較實際bytes。物件是合併且連通的可編輯三角網格，不是分層BIM或參數化施工圖。
+輸出重建目錄必須不存在；核心四檔逐位元組比較，另在暫存目錄重繪五個視角，與現行 WebP 比對解碼後的 RGBA 像素；PNG 中間檔不留在交付目錄。原 PNG 與原檔校驗可在[原始版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/267ee88fea422b2ea39e2f18e8cadd18033f2615/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%8E%84%E5%A5%98%E5%A4%A7%E5%AD%B8/%E9%A6%99%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hcu-hsuan-fo-hall)追溯。物件是合併且連通的可編輯三角網格，不是分層BIM或參數化施工圖。
