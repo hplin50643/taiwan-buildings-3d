@@ -38,7 +38,7 @@ python rebuild_lossless_previews.py --output ../hku-jk-native-new --threads 4
 
 場景僅同步更新 source_mesh_sha256 以對應本次含四面材質指派變更的 color-mesh.npz；原 scope 與全部其他原屬性、全部材質定義及幾何不變。原粗化簷厚與進深、未知建築後側中性、photo65 拍攝時刻未確認及未實印等限制完整保留；新增側端明示同構件材料延續推論，非完整側面獨立照片證實。兩槽 palette.json 原 bytes 完全保留，既有槽名僅描述原前緣觀察，不代表新增端面逐面直接實證。
 
-本頁為現行說明；根 README.zh-TW.md 保留舊版本原文及原 bytes，僅作歷史記錄。
+本頁為現行說明。[歷史版原文與十張原圖](https://github.com/hplin50643/taiwan-buildings-3d/blob/674522dfcab9ee414f47d5679a5c12cebdc001c3/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/README.zh-TW.md)僅供對照前版，不代表現行模型；根 README.zh-TW.md 原檔仍按歷史校驗保留。
 
 ## 前版說明與保留限制（完整歷史文字）
 

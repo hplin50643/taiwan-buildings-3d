@@ -13,4 +13,4 @@
 
 [現行彩色 Blender](../scene.blend) · [局部材色 3MF](../appearance.3mf) · [STL](../model.stl) · [OBJ](../model.obj) · [渲染驗證](render-proof.json) · [本頁校驗](SHA256SUMS)
 
-[現行模型與限制](../README.md) · [中文說明](../README.zh-TW.md) · [現行工程校驗](../SHA256SUMS)。原始 PNG 與工程檔保留；如需原文件與凍結證據，請見[原材色發布](https://github.com/hplin50643/taiwan-buildings-3d/blob/b5e4f448188c9b58383d453ec8361d1dd439b414/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E7%AB%B9%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntu-bizhen-hall/FREEZE-MANIFEST.json)及[校級歷史清單對照](../historical-checksum-targets.json)。
+[現行模型與限制](../README.md) · [現行工程校驗](../SHA256SUMS)。原始 PNG 與工程檔保留；如需原文件與凍結證據，請見[原材色發布](https://github.com/hplin50643/taiwan-buildings-3d/blob/b5e4f448188c9b58383d453ec8361d1dd439b414/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E7%AB%B9%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntu-bizhen-hall/FREEZE-MANIFEST.json)及[校級歷史清單對照](../historical-checksum-targets.json)。
