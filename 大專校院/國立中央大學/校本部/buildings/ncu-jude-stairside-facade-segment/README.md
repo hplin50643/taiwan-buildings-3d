@@ -6,18 +6,20 @@
 
 以下為本套件模型的實際渲染，非建築現場照片；建模範圍與限制仍以本文說明為準。
 
-|  |  |
-| :---: | :---: |
-| [![模型正面立體預覽](display/front-640.webp)](display/front.webp?raw=true) | [![模型正立面預覽](display/front-elevation-640.webp)](display/front-elevation.webp?raw=true) |
-| 模型正面立體預覽 | 模型正立面預覽 |
+|  |  |  |
+| :---: | :---: | :---: |
+| [![正面斜視](display/front-640.webp)](display/front.webp?raw=true) | [![正立面](display/front-elevation-640.webp)](display/front-elevation.webp?raw=true) | [![模型背側（閉合面）](display/rear-640.webp)](display/rear.webp?raw=true) |
+| 正面斜視 | 正立面 | 模型背側（閉合面） |
+| [![模型左端](display/left-end-640.webp)](display/left-end.webp?raw=true) | [![模型頂視](display/top-640.webp)](display/top.webp?raw=true) | [![高框與窗細節](display/entry-detail-640.webp)](display/entry-detail.webp?raw=true) |
+| 模型左端 | 模型頂視 | 高框與窗細節 |
 
-點圖可開啟原尺寸無損 WebP；[六個角度與影像校驗](display/README.md)。
+點圖可開 1200×900 無失真 WebP；六張均與本版模型重新渲染的完整 RGBA 像素一致。[影像校驗與下載](display/README.md) · [遷移前固定版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/6858475abba4e5b8b1bb05f81563f20d1d3b06f8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ncu-jude-stairside-facade-segment)
 
-
+## 檔案
 - `model.stl`：封閉單連通幾何。
 - `model.3mf`：同幾何基礎材質色。
 - `scene.blend`：實際網格、相機燈光及隱藏可編輯前布林構件。
-- `previews/`：六張實際渲染；共用流程檔名`entry_detail.png`顯示上部框/窗細節，不代表完整入口。
+- `display/`：六張現行無失真 WebP 與縮圖。`entry-detail.webp` 是上部高框與窗細節，不代表完整入口。`previews/` 保留原渲染回條；現行像素雜湊見 [PREVIEW-PIXELS.json](PREVIEW-PIXELS.json)。
 - 程式與QA隨包；官方照片留私人研究資料夾，未嵌入模型或再散布。
 
 ## 限定範圍
