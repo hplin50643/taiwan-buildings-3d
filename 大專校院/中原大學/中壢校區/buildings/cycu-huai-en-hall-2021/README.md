@@ -82,4 +82,4 @@
 
 ## 版本
 
-2026-10-14 的原幾何版已完成四向來源與數位自測。現行外觀版只更新材色，不改形體；[先前僅主屋面配色的版本](extra/docs/display/catalog/cycu-huai-en-hall-2021/top.webp%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E5%8E%9F%E5%A4%A7%E5%AD%B8/%E4%B8%AD%E5%A3%A2%E6%A0%A1%E5%8D%80/buildings/cycu-huai-en-hall-2021/appearance/README.md)可查原檔與歷史驗證。
+2026-10-14 的原幾何版已完成四向來源與數位自測。現行外觀版只更新材色，不改形體；[先前僅主屋面配色的版本](appearance/README.md)可查原檔與歷史驗證。

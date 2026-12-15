@@ -17,7 +17,7 @@
 - [Blender場景](scene.blend)：單一原網格、兩種可編輯材質、燈光與相機，無照片貼圖。
 - [色票](palette.json)、[面映射](face-materials.json)、[來源](SOURCES.md)、[權利](LICENSE-NOTICE.md)。
 - [可重建來源包](rebuild-source.zip)：解壓後於appearance/source依序執行`python build_appearance.py`、`python verify_exchange.py`、`python verify_material_boundaries.py`、`blender -b -t 2 -P render_appearance.py`、`blender -b -t 2 -P verify_scene.py`。依[requirements](source/requirements.txt)。
-- 五圖：[前斜](previews/front.png)、[正面](previews/elevation.png)、[側面](previews/side.png)、[背面](previews/rear.png)、[俯視](previews/top.png)。
+- 五圖：[前斜](previews/front.webp)、[正面](previews/elevation.webp)、[側面](previews/side.webp)、[背面](previews/rear.webp)、[俯視](previews/top.webp)。
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
