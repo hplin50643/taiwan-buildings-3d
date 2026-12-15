@@ -8,17 +8,20 @@
 
 以下為本套件模型的實際渲染，非建築現場照片；建模範圍與限制仍以本文說明為準。
 
-|  |  |
-| :---: | :---: |
-| [![模型正面立體預覽](display/front-640.webp)](display/front.webp?raw=true) | [![模型正立面預覽](display/front-elevation-640.webp)](display/front-elevation.webp?raw=true) |
-| 模型正面立體預覽 | 模型正立面預覽 |
+|  |  |  |
+| :---: | :---: | :---: |
+| [![正面斜視](display/front-640.webp)](display/front.webp?raw=true) | [![正立面](display/front-elevation-640.webp)](display/front-elevation.webp?raw=true) | [![模型背側（裁切封口）](display/rear-640.webp)](display/rear.webp?raw=true) |
+| 正面斜視 | 正立面 | 模型背側（裁切封口） |
+| [![模型左端（裁切封口）](display/left-end-640.webp)](display/left-end.webp?raw=true) | [![模型頂視（裁切封口）](display/top-640.webp)](display/top.webp?raw=true) | [![五跨窗牆細節](display/entry-detail-640.webp)](display/entry-detail.webp?raw=true) |
+| 模型左端（裁切封口） | 模型頂視（裁切封口） | 五跨窗牆細節 |
 
+點圖可開 1200×900 無失真 WebP。原始 PNG 保存在[遷移前固定版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/ab13565e9300682554bde80cb7a08bfeefbf437f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-shi-dorm-facade-segment)，目前分支不再保留重複的 PNG。
 
 ## 檔案
 - `model.stl`：單一封閉幾何，無色。
 - `model.3mf`：同一幾何，逐面基礎材質色。
 - `scene.blend`：實際輸出網格、相機、燈光及隱藏的可編輯前布林構件。
-- `previews/`：六張由模型實際渲染的 PNG；`entry_detail.png` 為共用流程檔名，內容為窗跨細節，**不是入口**。
+- `display/`：六張實際渲染的全解析度 WebP 及展示縮圖；`entry-detail.webp` 是窗跨細節，**不是入口**。原渲染回條留在 `previews/`；現行像素核對見 [PREVIEW-PIXELS.json](PREVIEW-PIXELS.json)。
 - 程式、來源說明與 QA 均隨包提供；參考照片不嵌入、不再散布。
 
 ## 規格與限制
