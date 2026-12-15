@@ -1,21 +1,17 @@
 # 國立金門大學圓樓・正面中央入口立面段
 
-## 模型預覽
-
-| 正面 | 斜前方 | 左側切面 |
-|---|---|---|
-| ![中央入口正面](previews/front.png) | ![中央入口斜前方](previews/oblique.png) | ![人工左側切面](previews/left.png) |
-
 **局部、照片近似；不是整棟圓樓，也不代表全校完成。** 本件是金寧校本部圓樓學生餐廳的中央入口立面，與楊清廉圖資大樓銃樓段不同。只保留三張官方來源正面照片重複可見的入口、淺拱窗、上層五開口組、兩對圓柱、欄杆及正面簷口。沒有繞成一整圈。
 
 ## 模型預覽
 
 以下均為本件實際材料網格的渲染，非來源照片或概念生成圖。局部座標「前／後／左／右」不是地理方位。後方平牆與側切面是中性灰的**人工裁切／列印支撐**，不是建築實際背面；頂視的空缺表示未建模範圍，**不是圓樓有露天中庭的證據**。
 
-
-| 右側切面 | 人工背襯 | 頂視：只有前簷條帶 |
+| 正面 | 斜前方 | 左側切面 |
 |---|---|---|
-| ![人工右側切面](previews/right.png) | ![中性灰人工背襯，非真實背立面](previews/rear.png) | ![前簷條帶與明示截斷，非完整屋頂](previews/top.png) |
+| [![中央入口正面](previews/display/front-640.webp)](previews/front.png?raw=true)<br>正面 | [![中央入口斜前方](previews/display/oblique-640.webp)](previews/oblique.png?raw=true)<br>斜前方 | [![人工左側切面](previews/display/left-640.webp)](previews/left.png?raw=true)<br>左側切面 |
+| [![人工右側切面](previews/display/right-640.webp)](previews/right.png?raw=true)<br>右側切面 | [![中性灰人工背襯，非真實背立面](previews/display/rear-640.webp)](previews/rear.png?raw=true)<br>人工背襯 | [![前簷條帶與明示截斷，非完整屋頂](previews/display/top-640.webp)](previews/top.png?raw=true)<br>頂視：只有前簷條帶 |
+
+原始發行清單記錄的兩個預覽表是當時的版面；上方已合併為一表，仍為相同的六個視角。點圖片可開啟發行時的原始 PNG。
 
 ## 下載與編輯
 
