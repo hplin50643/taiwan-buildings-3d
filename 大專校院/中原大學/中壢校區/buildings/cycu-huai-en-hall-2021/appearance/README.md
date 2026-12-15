@@ -38,7 +38,7 @@
 
 [交換／拓撲 QA](qa/exchange-validation.json)核對原座標與面序、全部面材質、單連通、有向水密邊、頂點 link 單環、正體積與零退化／重複面；lib3mf 嚴格讀取零警告，實際編輯單材質再存讀，其他材質及面指派不變。SDK 六位小數量化誤差另列。
 
-[Blender 存讀與編輯](qa/scene-validation.json) · [原 PNG 渲染清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/a7e046a383bc3db1b246a01bbbcf08de787fa280/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E5%8E%9F%E5%A4%A7%E5%AD%B8/%E4%B8%AD%E5%A3%A2%E6%A0%A1%E5%8D%80/buildings/cycu-huai-en-hall-2021/appearance/qa/render-manifest.json) · [上版 PNG 替換驗證](extra/docs/display/catalog/cycu-huai-en-hall-2021/top.webp%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E5%8E%9F%E5%A4%A7%E5%AD%B8/%E4%B8%AD%E5%A3%A2%E6%A0%A1%E5%8D%80/buildings/cycu-huai-en-hall-2021/appearance/qa/webp-retirement.json) · [獨立重建](qa/rebuild-validation.json)
+[Blender 存讀與編輯](qa/scene-validation.json) · [原 PNG 渲染清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/a7e046a383bc3db1b246a01bbbcf08de787fa280/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E5%8E%9F%E5%A4%A7%E5%AD%B8/%E4%B8%AD%E5%A3%A2%E6%A0%A1%E5%8D%80/buildings/cycu-huai-en-hall-2021/appearance/qa/render-manifest.json) · [上版 PNG 替換驗證](qa/webp-retirement.json) · [獨立重建](qa/rebuild-validation.json)
 
 ## 製造限制照舊
 
