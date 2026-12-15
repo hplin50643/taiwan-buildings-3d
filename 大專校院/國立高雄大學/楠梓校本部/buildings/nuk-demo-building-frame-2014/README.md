@@ -2,12 +2,6 @@
 
 本件呈現承造團隊公開施工照片中的 **五道完整主木構架**，不是竣工示範屋，也不是現況模型。照片當時尚未鋪設屋面；本模型沒有刻意漏掉竣工屋頂，而是選定尚未鋪屋面的施工階段。沒有混入其他年份的黑色側幕、白色百葉、室內實驗單元或展示牆。
 
-|  |
-| :---: |
-| ![前方透視](previews/front.png) |
-| 前方透視 |
-
-
 ## 範圍與可信度
 - 保留五道高低不等的 V 形屋架、兩側 X 形柱系統、主要雙拼木梁／柱及柱腳。
 - 建築設計者公開文章記載南向屋面傾斜 23.5°；本研究將此角度用於高翼主梁。地理方向未測繪，模型的前後左右只是局部座標。
@@ -23,13 +17,12 @@
 
 ## 六視圖
 
-|  |  |  |
+| 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![正立面](previews/front_elevation.png) | ![背向透視](previews/rear.png) | ![高翼端側](previews/left_end.png) |
-| 正立面 | 背向透視 | 高翼端側 |
-| ![俯視](previews/top.png) | ![結構細看](previews/entry_detail.png) |  |
-| 俯視 | 結構細看 |  |
+| [![前方透視](display/front-640.webp)](previews/front.webp)<br>前方透視 | [![正立面](display/front_elevation-640.webp)](previews/front_elevation.webp)<br>正立面 | [![背向透視](display/rear-640.webp)](previews/rear.webp)<br>背向透視 |
+| [![高翼端側](display/left_end-640.webp)](previews/left_end.webp)<br>高翼端側 | [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 | [![結構細看](display/entry_detail-640.webp)](previews/entry_detail.webp)<br>結構細看 |
 
+點圖可開啟同視角的 1200 × 900 無失真 WebP。
 
 ## 驗證與製造限制
 幾何／格式 QA、乾淨目錄逐頂點逐面逐材料重建、Blender 綁定及渲染視角檢查由隨附程式執行。通過水密與單連通 **不等於通過實體試印**：屋架懸臂長、雙拼縫與細板可能需要支撐、改變擺放或放大列印；沒有宣稱無支撐列印、建築結構安全或構件真實承載能力。
