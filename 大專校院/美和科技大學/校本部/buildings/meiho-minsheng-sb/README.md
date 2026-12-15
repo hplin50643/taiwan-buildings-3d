@@ -4,9 +4,11 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>![正面](previews/front.png) | 背面（未見部分按詳頁明示簡化）<br>![背面](previews/rear.png) |  |
+| [![側色全景](display/qa-side-20261120-overview-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/9245ae36a819a1da16f0222f169d0ff6ae8f7eeb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%BE%8E%E5%92%8C%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/meiho-minsheng-sb/qa-side-20261120/overview.png)<br>現行模型：有限側弧補色全景 | [![側弧近圖](display/qa-side-20261120-flank-detail-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/9245ae36a819a1da16f0222f169d0ff6ae8f7eeb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%BE%8E%E5%92%8C%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/meiho-minsheng-sb/qa-side-20261120/flank-detail.png)<br>側弧近圖（局部） |  |
 
-南校區。這是公开外觀照片推估的可列印建築微縮研究，非測繪級BIM。館名依總務處和招生中心核對；現行網頁不保證照片為2026年。
+僅依可見照片補色側弧窗間牆，背面與其餘未核實部分維持中性。原中性版的[正面](previews/front.png)、[背面](previews/rear.png)及[立面](previews/elevation.png)供歷史比對，不是現行彩色展示。
+
+南校區。這是公開外觀照片推估的可列印建築微縮研究，非測繪級BIM。館名依總務處和招生中心核對；現行網頁不保證照片為2026年。
 
 ## 外觀依據
 - 圓角窗帶樓梯塔與長向凹入廊道
@@ -15,7 +17,7 @@
 ## 尺度與未知處
 - 含底板 150.00 × 91.00 × 103.80 mm；各棟獨立縮放至最長150 mm，不能當同一比例校園拼圖。
 - 無實測尺寸。整體深度、背面、隱蔽屋頂與被樹遮蔽位置為目測/簡化；背側不任意複製正面窗格。
-- 官方照片很小，門窗数量、柱距、曲率及細部不是精密還原。省略空調、海報、文字和細欄杆；細框為列印加厚。
+- 官方照片很小，門窗數量、柱距、曲率及細部不是精密還原。省略空調、海報、文字和細欄杆；細框為列印加厚。
 - 只重建本棟，不連同鄰棟、校園景物、中學或幼兒園。樓層表含屋頂層，與照片可見完整樓層不直接相等。
 
 ## 檔案與重建
@@ -44,11 +46,6 @@
 原1703頂點、3546面、全部幾何/面序、STL與三張指定previews圖片不變。只改scene的40材索引，加一材及必要face attribute，保留全部原物件與原材；原孤兒Material以fake-user旗標保存，不刪原節點。[重套指定色程式](source/apply_side_color.py)可對現行scene重複執行 `blender -b -P source/apply_side_color.py`：先核原3546面全部角點順序雜湊及原索引範圍，再使用同名材質，只作用指定40面，不新增重複材質。由原STL及原render_preview重建中性scene後也可套用；原build/render程式仍為歷史幾何與展示流程，不能當新版補色器。
 
 [側色3MF](side-colored.3mf) · [可編輯scene](scene.blend) · [面域](side-color-domain.json) · [色表](side-color-palette.json) · [材面表](side-color-faces.json)。3MF無原版可比，本次新增而非聲稱更新既有3MF。
-
-### 額外QA預覽，不替換原代表圖
-|[![側色全景](display/qa-side-20261120-overview-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/9245ae36a819a1da16f0222f169d0ff6ae8f7eeb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%BE%8E%E5%92%8C%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/meiho-minsheng-sb/qa-side-20261120/overview.png)|[![側弧近圖](display/qa-side-20261120-flank-detail-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/9245ae36a819a1da16f0222f169d0ff6ae8f7eeb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%BE%8E%E5%92%8C%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/meiho-minsheng-sb/qa-side-20261120/flank-detail.png)|
-|---|---|
-|完整入鏡的新QA全景|局部近圖，非整棟全景|
 
 親看[校方校園導覽原圖](https://adm.meiho.edu.tw/var/file/26/1026/img/1339/875261653.jpg)中標示SB的民生大樓照片，僅將可見圓角窗間牆的橙粉色族有限映射到五組原面。原來源照片本身很小、受招牌及陰影影響，色值是未校準代理；不把青玻璃、招牌、高灰直塔、屋頂、其他牆及未知背面染色。拍攝日期未知，不代表2026現況。原曲率、尺寸及窗間牆厚度是粗化近似，本次補色不追認為測繪。照片未納入公開檔案或貼圖。
 
