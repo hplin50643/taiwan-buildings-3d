@@ -4,7 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 內院方向預覽<br>![教學大樓內院方向](previews/front.png) | 背面方向預覽<br>![教學大樓背面方向](previews/rear.png) |  |
+| [![教學大樓內院方向](../../../../../docs/display/catalog/cbc4f1338bfed03864271688-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/8401245ca728ddcf720ad6cf803745cce4976c6e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E7%A9%BA%E4%B8%AD%E5%A4%A7%E5%AD%B8/%E5%A3%BD%E8%B1%90%E6%A0%A1%E5%8D%80/buildings/nou-shoufeng-teaching-2022/previews/front.png)<br>內院方向 | [![教學大樓背面方向](../../../../../docs/display/nou/nou-shoufeng-teaching-2022/rear-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/8401245ca728ddcf720ad6cf803745cce4976c6e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E7%A9%BA%E4%B8%AD%E5%A4%A7%E5%AD%B8/%E5%A3%BD%E8%B1%90%E6%A0%A1%E5%8D%80/buildings/nou-shoufeng-teaching-2022/previews/rear.png)<br>背面方向 | [![俯視](../../../../../docs/display/nou/nou-shoufeng-teaching-2022/top-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/8401245ca728ddcf720ad6cf803745cce4976c6e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E7%A9%BA%E4%B8%AD%E5%A4%A7%E5%AD%B8/%E5%A3%BD%E8%B1%90%E6%A0%A1%E5%8D%80/buildings/nou-shoufeng-teaching-2022/previews/top.png)<br>俯視 |
+| [![九件分解圖](../../../../../docs/display/nou/nou-shoufeng-teaching-2022/exploded-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/8401245ca728ddcf720ad6cf803745cce4976c6e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E7%A9%BA%E4%B8%AD%E5%A4%A7%E5%AD%B8/%E5%A3%BD%E8%B1%90%E6%A0%A1%E5%8D%80/buildings/nou-shoufeng-teaching-2022/previews/exploded.png)<br>九件分解圖（非列印排版） |  |  |
 
 以官方照片為依據的原創簡化 3D 列印候選：約直角 L 形兩翼、地上四層、內院開放走廊、白色柱梁與局部黃欄板、端部拱形開口、平頂女兒牆及低矮屋突。主照右下角日期為 **2022-12-08 10:03**；其他斜照日期未知。尺寸為相對估計，不是測繪、現況 BIM、結構安全或 2026 年管理權的證明。
 
@@ -83,6 +84,3 @@ python source/qa_geometry.py
 發布副本的 metadata 與私人路徑清理綁定見 [PUBLICATION-METADATA.md](qa/PUBLICATION-METADATA.md) 與 [current-binding.json](qa/current-binding.json)。原候選測值與旗標沒有重算或改判；目前檔案 SHA 以 [PACKAGE-SHA256.json](PACKAGE-SHA256.json) 為準。
 
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 俯視<br>![俯視](previews/top.png) | 九件分解圖<br>![九件分解圖](previews/exploded.png) |  |
