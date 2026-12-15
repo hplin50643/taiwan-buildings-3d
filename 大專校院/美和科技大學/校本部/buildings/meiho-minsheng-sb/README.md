@@ -46,7 +46,7 @@
 [側色3MF](side-colored.3mf) · [可編輯scene](scene.blend) · [面域](side-color-domain.json) · [色表](side-color-palette.json) · [材面表](side-color-faces.json)。3MF無原版可比，本次新增而非聲稱更新既有3MF。
 
 ### 額外QA預覽，不替換原代表圖
-|![側色全景](qa-side-20261120/overview.png)|![側弧近圖](qa-side-20261120/flank-detail.png)|
+|[![側色全景](display/qa-side-20261120-overview-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/9245ae36a819a1da16f0222f169d0ff6ae8f7eeb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%BE%8E%E5%92%8C%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/meiho-minsheng-sb/qa-side-20261120/overview.png)|[![側弧近圖](display/qa-side-20261120-flank-detail-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/9245ae36a819a1da16f0222f169d0ff6ae8f7eeb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%BE%8E%E5%92%8C%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/meiho-minsheng-sb/qa-side-20261120/flank-detail.png)|
 |---|---|
 |完整入鏡的新QA全景|局部近圖，非整棟全景|
 

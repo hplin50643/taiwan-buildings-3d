@@ -3,9 +3,12 @@
 依臺中市文化資產處公開圖照建立的五跨長立面研究模型，**不是完整銘賢堂**。包含中央格柵門、兩側各二跨紅磚高窗、六道灰色結構直線、簷口、向較短屋脊收窄的前屋坡與簡化台基。來源照片拍攝日期未標示，不聲稱為2026年現況。
 
 ## 實際網格預覽
+
+縮圖採 WebP，點圖可開啟同角度原尺寸的 PNG。
+
 | 主視角 | 正立面 | 俯視 |
 |---|---|---|
-| ![實際模型](previews/front.png) | ![正立面](previews/front_elevation.png) | ![俯視](previews/top.png) |
+| [![實際模型](../../../../../docs/display/catalog/thu-mingxian-courtyard-facade-segment-640.webp)](previews/front.png?raw=true)<br>實際模型 | [![正立面](display/front_elevation-640.webp)](previews/front_elevation.png?raw=true)<br>正立面 | [![俯視](display/top-640.webp)](previews/top.png?raw=true)<br>俯視 |
 
 [人工背截面](previews/rear.png) · [左端](previews/left_end.png) · [格柵局部](previews/entry_detail.png)
 

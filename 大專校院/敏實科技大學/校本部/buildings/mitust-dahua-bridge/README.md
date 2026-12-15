@@ -1,11 +1,5 @@
 # 敏實科技大學｜大華橋上部橋體
 
-|  |
-| :---: |
-| ![大華橋上部橋體模型](previews/front.png) |
-| 大華橋上部橋體模型 |
-
-
 依校方公開日間外觀與夜間橋內照片製作的來源約束展示模型。模型範圍是**整跨上部橋體**，不是包含橋墩、基礎、谷地的完整工程橋梁，也不是量測或結構設計成果。
 
 ## 可辨識主體
@@ -29,12 +23,12 @@
 
 ## 六視圖
 
-|  |  |  |
-| :---: | :---: | :---: |
-| ![front_elevation](previews/front_elevation.png) | ![背面斜視](previews/rear.png) | ![left_end](previews/left_end.png) |
-| front_elevation | 背面斜視 | left_end |
-| ![俯視](previews/top.png) | ![entry_detail](previews/entry_detail.png) |  |
-| 俯視 | entry_detail |  |
+| 視角一 | 視角二 | 視角三 |
+|---|---|---|
+| [![大華橋上部橋體模型](previews/front-640.webp)](previews/front.png "放大：大華橋上部橋體模型")<br>大華橋上部橋體模型 | [![正立面](previews/front_elevation-640.webp)](previews/front_elevation.png "放大：正立面")<br>正立面 | [![背面斜視](previews/rear-640.webp)](previews/rear.png "放大：背面斜視")<br>背面斜視 |
+| [![端部側面](previews/left_end-640.webp)](previews/left_end.png "放大：端部側面")<br>端部側面 | [![俯視](previews/top-640.webp)](previews/top.png "放大：俯視")<br>俯視 | [![入口近景](previews/entry_detail-640.webp)](previews/entry_detail.png "放大：入口近景")<br>入口近景 |
+
+點選 WebP 縮圖可開啟原尺寸模型渲染圖。
 
 
 薄吊桿及微細連接省略。側拱腳與橋板接法是作者名義連通處理，不是現場基礎或工程結構的證明。
