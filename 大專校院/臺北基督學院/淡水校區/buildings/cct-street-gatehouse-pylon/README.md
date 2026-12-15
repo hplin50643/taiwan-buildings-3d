@@ -4,8 +4,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 街側彩色外觀<br>![街側校門房、固定門片與字塔](previews/front.png) | 背面估計封閉面<br>![背面僅簡單封閉估計，不含未見細節](previews/rear.png) | 頂蓋上表面估計<br>![平整頂蓋上表面，不假造設備](previews/top.png) |
-| 四分件示意<br>![屋頂、門片及水平格柵分開](previews/exploded.png) |  |  |
+| [![街側校門房、固定門片與字塔](../../../../../docs/display/catalog/1b7e5ca8e4e82ddf2055b741-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/8401245ca728ddcf720ad6cf803745cce4976c6e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E5%9F%BA%E7%9D%A3%E5%AD%B8%E9%99%A2/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E5%8D%80/buildings/cct-street-gatehouse-pylon/previews/front.png)<br>街側彩色外觀 | [![背面僅簡單封閉估計，不含未見細節](../../../../../docs/display/cct/cct-street-gatehouse-pylon/rear-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/8401245ca728ddcf720ad6cf803745cce4976c6e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E5%9F%BA%E7%9D%A3%E5%AD%B8%E9%99%A2/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E5%8D%80/buildings/cct-street-gatehouse-pylon/previews/rear.png)<br>背面估計封閉面 | [![平整頂蓋上表面，不假造設備](../../../../../docs/display/cct/cct-street-gatehouse-pylon/top-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/8401245ca728ddcf720ad6cf803745cce4976c6e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E5%9F%BA%E7%9D%A3%E5%AD%B8%E9%99%A2/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E5%8D%80/buildings/cct-street-gatehouse-pylon/previews/top.png)<br>頂蓋上表面估計 |
+| [![屋頂、門片及水平格柵分開](../../../../../docs/display/cct/cct-street-gatehouse-pylon/exploded-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/8401245ca728ddcf720ad6cf803745cce4976c6e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E5%9F%BA%E7%9D%A3%E5%AD%B8%E9%99%A2/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E5%8D%80/buildings/cct-street-gatehouse-pylon/previews/exploded.png)<br>四分件示意 |  |  |
+
+點縮圖可開啟同版原尺寸 PNG；幾何、材質與實體切片待驗的範圍不變。
 
 > **外觀、幾何與配色交付完成；FFF 實際切片尚未驗證。** 這是有界小結構的外觀與分件候選，不是全校模型、實測復原或 2026 現況保證。
 
@@ -28,7 +30,7 @@
 
 ## 來源能支持什麼
 
-本次完整實看學校官方 [DSC_0619](https://www.cct.edu.tw/n_index/img/campusphoto/DSC_0619.jpg) 與 [DSC_0623](https://www.cct.edu.tw/n_index/img/campusphoto/DSC_0623.jpg) 兩個街側角度。第三個既有網址 DSC_0622 下載截斷／503，本次維持局部 HOLD，沒有假稱實看。
+本次完整實看學校官方 [DSC_0619](https://www.cct.edu.tw/n_index/img/campusphoto/DSC_0619.jpg) 與 [DSC_0623](https://www.cct.edu.tw/n_index/img/campusphoto/DSC_0623.jpg) 兩個街側角度。原交付時第三張下載截斷；2026-12-16 已讀取官方 [DSC_0622](https://www.cct.edu.tw/n_index/img/campusphoto/DSC_0622.jpg)。這張沿街斜視補充可見的暖灰薄頂蓋、開放格柵、磚紅窗下部與灰色字塔，仍未拍到背面及屋頂上表面；未以此改動模型或填補未見區域。
 
 [官方校園剪影頁](https://www.cct.edu.tw/n_index/campusview.html) 把這組圖列在「2016 校園校門口建置」。這是建置年度線索；照片 EXIF 日期未另核實。原下載 SHA、舊研究圖與本次原圖的差異、逐圖依據見 [sources.json](sources.json)。不內含照片或裁切像素。
 
