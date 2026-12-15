@@ -2,12 +2,14 @@
 
 ## 模型預覽
 
-| 總覽 | 背側 | 正面 |
-|---|---|---|
-|![總覽](preview.png)|![背側](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂面](top.png)|![南柱近景](entry-detail.png)|![柱廊](facade-detail.png)|
-|![原屋頂](roof-detail.png)|||
+| 視角 | 視角 | 視角 |
+| :---: | :---: | :---: |
+| [![總覽](../../../../../docs/display/catalog/667d6a82d3d590f47d0faff2-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/34f774c1dd6389a0bc73e0987e605d292ba79fe3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-montue/preview.png)<br>總覽 | [![背側](../../../../../docs/display/ntue/ntue-montue/rear-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/34f774c1dd6389a0bc73e0987e605d292ba79fe3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-montue/rear.png)<br>背側 | [![正面](../../../../../docs/display/ntue/ntue-montue/front-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/34f774c1dd6389a0bc73e0987e605d292ba79fe3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-montue/front.png)<br>正面 |
+| [![背面](../../../../../docs/display/ntue/ntue-montue/back-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/34f774c1dd6389a0bc73e0987e605d292ba79fe3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-montue/back.png)<br>背面 | [![西側](../../../../../docs/display/ntue/ntue-montue/west-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/34f774c1dd6389a0bc73e0987e605d292ba79fe3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-montue/west.png)<br>西側 | [![東側](../../../../../docs/display/ntue/ntue-montue/east-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/34f774c1dd6389a0bc73e0987e605d292ba79fe3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-montue/east.png)<br>東側 |
+| [![頂面](../../../../../docs/display/ntue/ntue-montue/top-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/34f774c1dd6389a0bc73e0987e605d292ba79fe3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-montue/top.png)<br>頂面 | [![南柱近景](../../../../../docs/display/ntue/ntue-montue/entry-detail-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/34f774c1dd6389a0bc73e0987e605d292ba79fe3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-montue/entry-detail.png)<br>南柱近景 | [![柱廊](../../../../../docs/display/ntue/ntue-montue/facade-detail-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/34f774c1dd6389a0bc73e0987e605d292ba79fe3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-montue/facade-detail.png)<br>柱廊 |
+| [![原屋頂](../../../../../docs/display/ntue/ntue-montue/roof-detail-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/34f774c1dd6389a0bc73e0987e605d292ba79fe3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-montue/roof-detail.png)<br>原屋頂 |  |  |
+
+縮圖採 WebP，點圖可查看同角度的原尺寸 PNG。[縮圖與渲染證據](../../../../../docs/display/ntue/ntue-montue/render-proof.json)。
 
 ## 本次南側十二柱內半同構件灰色延續
 
