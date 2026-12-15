@@ -3,11 +3,15 @@
 依住宿組公開外觀及正門照片建立的**淺立面截段，不是完整宿舍**。包含左側四層五窗跨、中央入口與三段褐色圓孔屏、右側較高四層窗塔。無寢室、室內、安全設備或未見背部的重建。
 
 ## 實際交付網格預覽
-| 主視角 | 正立面 | 圓孔屏及正門 |
-|---|---|---|
-| [![實際模型](display/front-640.webp)](display/front.webp?raw=true) | [![正立面](display/front-elevation-640.webp)](display/front-elevation.webp?raw=true) | [![局部](display/entry-detail-640.webp)](display/entry-detail.webp?raw=true) |
 
-[人工背截面](previews/rear.png) · [左端切面](previews/left_end.png) · [人工截深俯視](previews/top.png)
+|  |  |  |
+| :---: | :---: | :---: |
+| [![正面斜視](display/front-640.webp)](display/front.webp?raw=true) | [![正立面](display/front-elevation-640.webp)](display/front-elevation.webp?raw=true) | [![圓孔屏及正門](display/entry-detail-640.webp)](display/entry-detail.webp?raw=true) |
+| 正面斜視 | 正立面 | 圓孔屏及正門 |
+| [![人工背截面](display/rear-640.webp)](display/rear.webp?raw=true) | [![左端切面](display/left-end-640.webp)](display/left-end.webp?raw=true) | [![人工截深俯視](display/top-640.webp)](display/top.webp?raw=true) |
+| 人工背截面 | 左端切面 | 人工截深俯視 |
+
+點圖可開 1200×900 無失真 WebP。六張均與本版模型重新渲染的 RGBA 像素一致。背截面、左端與頂面為裁切支承，不代表真實背面或屋頂。原 PNG 及原校驗見[遷移前固定版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/57ee3bd5fae6394c97ee6800a87e0d95d71dcf3c/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-li-dorm-front-facade-segment)；現行像素雜湊見 [PREVIEW-PIXELS.json](PREVIEW-PIXELS.json)。
 
 ## 來源支持與近似
 - 左四層五窗跨、右較高四層塔、中央三段**圓孔**屏、方棚與門，均可於兩張官方照片辨認。

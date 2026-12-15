@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "original_commit": "57ee3bd5fae6394c97ee6800a87e0d95d71dcf3c",
+  "proof": "Existing full-size lossless WebP, archived PNG and fresh independent Blender 4.3.2 render equal every decoded row-major 8-bit RGBA channel (1200×900). Historical PNG hashes apply only to their archived files. Display thumbnails are separate 640px derivatives.",
+  "views": {
+    "front": {
+      "resolution": [
+        1200,
+        900
+      ],
+      "original_png_sha256": "5862d29317a69d09e615c0ea977b44d9abdc9b1a3864f875a1629bd47db0a06b",
+      "rgba_sha256": "1a27059b6a194027338c8069d3c7fdcfa0e3d25c6c622794e4c381e312fbf488",
+      "lossless_webp_sha256": "e9c416a58a49353b0f6bcdabd5f2a9c76732dc3256c49e471302a3aa5465e1d5",
+      "full_webp": "display/front.webp",
+      "thumb_webp": "display/front-640.webp",
+      "thumb_sha256": "ebd780fd0323573fe431024155827d6c33f64cbc1e699847057b66dd1bf01df5"
+    },
+    "front_elevation": {
+      "resolution": [
+        1200,
+        900
+      ],
+      "original_png_sha256": "68edf8932e4fd8063881f9c46ff9a5a43881798511fdec25eafe060e726d1672",
+      "rgba_sha256": "a9e1c7d80df43100843aff205435dbee2cc949e24447c5700200565e3eceeb2c",
+      "lossless_webp_sha256": "72f2c2583ce1baea249a8a7dfe51f03fe30b5bada5540e2675c58be07f2e93ce",
+      "full_webp": "display/front-elevation.webp",
+      "thumb_webp": "display/front-elevation-640.webp",
+      "thumb_sha256": "76bd136d7817e049bb5408c1d226975faf5d07fe322b1ded43e74a9c7931e022"
+    },
+    "rear": {
+      "resolution": [
+        1200,
+        900
+      ],
+      "original_png_sha256": "4beeaa841a479d1d998863c4de79d85ebfea925cada987a70473e8ffd1ed2cb0",
+      "rgba_sha256": "50e9b47e5e88b598090179eea0a9dfb1daf1c5fb19c930bba20dc475fc332590",
+      "lossless_webp_sha256": "817a8bdd76ce6d028a5d1941ce782e6bbec6c44c4755a8e8c8341fc5a289f2e6",
+      "full_webp": "display/rear.webp",
+      "thumb_webp": "display/rear-640.webp",
+      "thumb_sha256": "fbe78935cb3674b83aba8e832c6e46d2dd2f5430aa8129e8e27d65c0b7f4508c"
+    },
+    "left_end": {
+      "resolution": [
+        1200,
+        900
+      ],
+      "original_png_sha256": "f1bb45a1a68748baf6fbd5bbb15474885c944aed8ad22433324f4540e549598d",
+      "rgba_sha256": "81f4b98139957dac7b452277e65954d97b2ee6da20238a06306988f25127f88a",
+      "lossless_webp_sha256": "af27648e2349c47b57da6093fb5c81b6e3d903d392df012052d2b8d6123a4571",
+      "full_webp": "display/left-end.webp",
+      "thumb_webp": "display/left-end-640.webp",
+      "thumb_sha256": "5e2bb3e3b564fbf4e91f48186dbc17d7c5bb9a6e797823bd844efcd4d1846ab3"
+    },
+    "top": {
+      "resolution": [
+        1200,
+        900
+      ],
+      "original_png_sha256": "4fc86819edc0b12274eb49b64fcd15b126992cc5645369830fe127303be616de",
+      "rgba_sha256": "8216b1d84d9398fa4435c49987a27fd736857edf65982e087bfea5c0d20cdf3d",
+      "lossless_webp_sha256": "a07639285dd4f82e62743f35e03cc939b37e2218c995ee1451ef53496f387393",
+      "full_webp": "display/top.webp",
+      "thumb_webp": "display/top-640.webp",
+      "thumb_sha256": "13a15cdf8d9f4073e09b5d9675893f236f542d5dc72b9a691f0cdd9680678b08"
+    },
+    "entry_detail": {
+      "resolution": [
+        1200,
+        900
+      ],
+      "original_png_sha256": "efcf1a35a313e14822dbe584a03b9811f6a0402b1a254b617fd808d29e824fba",
+      "rgba_sha256": "378621f6d390db702315aebed856a241d126e41bf21bd2b2d0d28503f8764f13",
+      "lossless_webp_sha256": "049b43f55a589f27f721c76edada01110e5bec9abbdac8ff209615fb39912bb4",
+      "full_webp": "display/entry-detail.webp",
+      "thumb_webp": "display/entry-detail-640.webp",
+      "thumb_sha256": "75c3d72af59123f9c6cbc1a9ea622777c26538ca168ed15fe771acecab97c35d"
+    }
+  }
+}
