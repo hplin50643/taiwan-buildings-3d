@@ -4,16 +4,14 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面新配色<br>![正面](previews/appearance-front.png) | 背面新配色<br>![背面](previews/appearance-rear.png) |  |
+| [![正面](display/appearance-front-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/ff15af19bbd2e1ea88c76670942bbb81fa90f612/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%80%A2%E7%94%B2%E5%A4%A7%E5%AD%B8/%E6%B0%B4%E6%B9%B3%E6%96%B0%E6%A0%A1%E5%8D%80/buildings/fcu-gongshan/previews/appearance-front.png)<br>正面新配色 | [![背面](display/appearance-rear-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/ff15af19bbd2e1ea88c76670942bbb81fa90f612/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%80%A2%E7%94%B2%E5%A4%A7%E5%AD%B8/%E6%B0%B4%E6%B9%B3%E6%96%B0%E6%A0%A1%E5%8D%80/buildings/fcu-gongshan/previews/appearance-rear.png)<br>背面新配色 | [![頂圖](display/appearance-top-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/ff15af19bbd2e1ea88c76670942bbb81fa90f612/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%80%A2%E7%94%B2%E5%A4%A7%E5%AD%B8/%E6%B0%B4%E6%B9%B3%E6%96%B0%E6%A0%A1%E5%8D%80/buildings/fcu-gongshan/previews/appearance-top.png)<br>頂圖 |
+| [![鳥瞰](display/appearance-aerial-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/ff15af19bbd2e1ea88c76670942bbb81fa90f612/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%80%A2%E7%94%B2%E5%A4%A7%E5%AD%B8/%E6%B0%B4%E6%B9%B3%E6%96%B0%E6%A0%A1%E5%8D%80/buildings/fcu-gongshan/previews/appearance-aerial.png)<br>鳥瞰 |  |  |
 
 2025年建成外觀的原創比例近似模型。單件全樓主體與周邊高低地景示意，不代表全校區已完成。本輪僅更新外觀材質，原幾何與62跨層警示／3類既有例外均保留；本版已完成外觀重建與匯出格式核驗。
 
 
 [頂圖](previews/appearance-top.png) · [STL](model.stl) · [新配色Blend](appearance.blend) · [彩色3MF](appearance.3mf) · [鳥瞰](previews/appearance-aerial.png) · [來源](sources.json) · [QA](QA.md)
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 頂圖<br>![頂圖](previews/appearance-top.png) | 鳥瞰<br>![鳥瞰](previews/appearance-aerial.png) |  |
 
 ## 模型範圍與證據限制
 - 多翼斜屋面、D完整斜四邊形高端、O真退縮廊下、三角植栽庭院、下沉灰廣場、主要玻璃框與階梯保留。O不是植栽三角院。
