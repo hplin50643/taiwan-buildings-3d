@@ -9,12 +9,14 @@
 
 **局部補色未完成：只四上遮陽前面黃色及六層廊柱前面灰色；玻璃、代欄實板與未知面未完成。2012來源非2026現況。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。同項目`ntust-international-plaza`／`count_delta=0`，不新增套數。
 
+縮圖採用 WebP，點圖可開啟同角度的原尺寸 PNG。
+
 | 前斜視 | 後斜視 | 正面 |
 |---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![廊柱](entry-detail.png) | ![遮陽](facade-detail.png) |
-| ![未知屋面](roof-detail.png) | | |
+| [![前斜視](../../../../../docs/display/catalog/c55dabf9beb20fef6897c1da-640.webp)](preview.png?raw=true) | [![後斜視](../../display/ntust-international-plaza/thumbs/rear-640.webp)](rear.png?raw=true) | [![正面](../../display/ntust-international-plaza/thumbs/front-640.webp)](front.png?raw=true) |
+| [![背面](../../display/ntust-international-plaza/thumbs/back-640.webp)](back.png?raw=true) | [![西側](../../display/ntust-international-plaza/thumbs/west-640.webp)](west.png?raw=true) | [![東側](../../display/ntust-international-plaza/thumbs/east-640.webp)](east.png?raw=true) |
+| [![頂視](../../display/ntust-international-plaza/thumbs/top-640.webp)](top.png?raw=true) | [![廊柱](../../display/ntust-international-plaza/thumbs/entry-detail-640.webp)](entry-detail.png?raw=true) | [![遮陽](../../display/ntust-international-plaza/thumbs/facade-detail-640.webp)](facade-detail.png?raw=true) |
+| [![未知屋面](../../display/ntust-international-plaza/thumbs/roof-detail-640.webp)](roof-detail.png?raw=true) | | |
 
 ## 材色範圍
 

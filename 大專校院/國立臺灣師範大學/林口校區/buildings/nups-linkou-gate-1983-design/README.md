@@ -1,8 +1,10 @@
 # 國立僑生大學先修班林口大門｜1983年5–6月原設計圖版
 
+縮圖採用 WebP，點圖可開啟同角度的原尺寸 PNG。
+
 |  |
 | :---: |
-| ![原設計模型實際渲染](preview.png) |
+| [![原設計模型實際渲染](../../../../../docs/display/catalog/nups-linkou-gate-1983-design-640.webp)](preview.png?raw=true) |
 | 原設計模型實際渲染 |
 
 
@@ -39,11 +41,11 @@
 
 |  |  |  |
 | :---: | :---: | :---: |
-| ![背斜視](rear.png) | ![前立面](front.png) | ![背立面](back.png) |
+| [![背斜視](display/thumbs/rear-640.webp)](rear.png?raw=true) | [![前立面](display/thumbs/front-640.webp)](front.png?raw=true) | [![背立面](display/thumbs/back-640.webp)](back.png?raw=true) |
 | 背斜視 | 前立面 | 背立面 |
-| ![西側](west.png) | ![東側](east.png) | ![頂視](top.png) |
+| [![西側](display/thumbs/west-640.webp)](west.png?raw=true) | [![東側](display/thumbs/east-640.webp)](east.png?raw=true) | [![頂視](display/thumbs/top-640.webp)](top.png?raw=true) |
 | 西側 | 東側 | 頂視 |
-| ![井字頂棚局部低視角](coffer-detail.png) | ![門房拱廊局部](portal-detail.png) |  |
+| [![井字頂棚局部低視角](display/thumbs/coffer-detail-640.webp)](coffer-detail.png?raw=true) | [![門房拱廊局部](display/thumbs/portal-detail-640.webp)](portal-detail.png?raw=true) |  |
 | 井字頂棚局部低視角 | 門房拱廊局部 |  |
 
 
