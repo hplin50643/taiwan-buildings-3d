@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "original_commit": "de5722a3212ff0891d75f4de913b821bd778525d",
+  "proof": "Published 1200×900 lossless WebP is byte-exact to the decoded, row-major unsigned 8-bit RGBA channels of archived PNG and a fresh independent Blender 4.3.2 render. Historical PNG encoded hashes still apply to their original files only.",
+  "views": {
+    "front": {
+      "resolution": [
+        1200,
+        900
+      ],
+      "original_png_sha256": "493c7388939bed709077220a61b01c693249c2a03014a49a6e2a089880669521",
+      "rgba_sha256": "a149ef06c0b945d049bf4ff77143b2468eceb2596cef8f0010519af9fb0da539",
+      "lossless_webp_sha256": "3aca3ccc03a035323ae77890f3a7855036ea0522fce45e6c07dfc4fb1699d6fe"
+    },
+    "front_elevation": {
+      "resolution": [
+        1200,
+        900
+      ],
+      "original_png_sha256": "4bbea42cfde70ebe00b27dd6015574a99c5fab3114b5a2743dbd19b9440cad2d",
+      "rgba_sha256": "2c34fec0811ef144197b50973f16806d137470211fc822713fd19cd0af034a8b",
+      "lossless_webp_sha256": "693fd9d46e4a3f222c8d8fe33fb0aeb24bccd2f7a423e640188a47327d4d42a2"
+    },
+    "rear": {
+      "resolution": [
+        1200,
+        900
+      ],
+      "original_png_sha256": "ff3acfe6a2e2c56dde9884b22ccd6a54b318353a496f5c9a0f8ecc127b2d716d",
+      "rgba_sha256": "662ae35d6a343e891ddde895a207bed44574be99dd02dc8de1f575b88063808d",
+      "lossless_webp_sha256": "580e09926ecf5c87b9e0ba62666e6e461b451929081649a5558fbff28af661cf"
+    },
+    "left_end": {
+      "resolution": [
+        1200,
+        900
+      ],
+      "original_png_sha256": "7506a61f959e04a21cb9a518fa5ad7c757c5088f90e027f8f25a456cd5bda845",
+      "rgba_sha256": "dbc47e33a99380a26ab5698a827db1bedb5547895ddaaa475d169fdd3c3ab258",
+      "lossless_webp_sha256": "2243c14af09fe78536c5044476da125091f88696f7b412b76b39ddab126cfae7"
+    },
+    "top": {
+      "resolution": [
+        1200,
+        900
+      ],
+      "original_png_sha256": "884eae7fb339436e01c55f59f220c8b345658e4668b0b0b4ebd48534ed87f228",
+      "rgba_sha256": "3bd14380588084bc188ab7a26ef2960a768d7b34811b2671ec2d9e205dc227b4",
+      "lossless_webp_sha256": "e63a100b5097d21af671c67994db31f091bf594bde73556b068d7025caef2e9c"
+    },
+    "entry_detail": {
+      "resolution": [
+        1200,
+        900
+      ],
+      "original_png_sha256": "e9e66bacc1ac8b77039dccac58a40bd328e3e9bc3c8436f9192db1628cbdde2f",
+      "rgba_sha256": "6b75ca71238a5aa0b89b0a6466b1b432744a800e0feb26c6327e2d0e5121f9df",
+      "lossless_webp_sha256": "ee9b74a499173b82c93bdaf898ccbf89af54caf6f67d1e3882c5a3a4206bdbe3"
+    }
+  }
+}
