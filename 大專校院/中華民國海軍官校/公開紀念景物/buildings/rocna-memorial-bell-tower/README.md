@@ -4,8 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 彩色外觀<br>![九材質鐘樓外觀](previews/front.png) | 另一側外觀<br>![另一側與通空柱間](previews/rear.png) | 俯視<br>![雙圓台與八邊帽頂](previews/top.png) |
-| 四分件示意，非列印排版<br>![四個分件位置](previews/exploded.png) |  |  |
+| [![九材質鐘樓外觀](display/front-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/5f874788942f1ec9cba89ad9952c3c81fb41d686/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E6%B5%B7%E8%BB%8D%E5%AE%98%E6%A0%A1/%E5%85%AC%E9%96%8B%E7%B4%80%E5%BF%B5%E6%99%AF%E7%89%A9/buildings/rocna-memorial-bell-tower/previews/front.png)<br>彩色外觀 | [![另一側與通空柱間](display/rear-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/5f874788942f1ec9cba89ad9952c3c81fb41d686/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E6%B5%B7%E8%BB%8D%E5%AE%98%E6%A0%A1/%E5%85%AC%E9%96%8B%E7%B4%80%E5%BF%B5%E6%99%AF%E7%89%A9/buildings/rocna-memorial-bell-tower/previews/rear.png)<br>另一側外觀 | [![雙圓台與八邊帽頂](display/top-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/5f874788942f1ec9cba89ad9952c3c81fb41d686/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E6%B5%B7%E8%BB%8D%E5%AE%98%E6%A0%A1/%E5%85%AC%E9%96%8B%E7%B4%80%E5%BF%B5%E6%99%AF%E7%89%A9/buildings/rocna-memorial-bell-tower/previews/top.png)<br>俯視 |
+| [![四個分件位置](display/exploded-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/5f874788942f1ec9cba89ad9952c3c81fb41d686/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E6%B5%B7%E8%BB%8D%E5%AE%98%E6%A0%A1/%E5%85%AC%E9%96%8B%E7%B4%80%E5%BF%B5%E6%99%AF%E7%89%A9/buildings/rocna-memorial-bell-tower/previews/exploded.png)<br>四分件示意，非列印排版 |  |  |
 
 依校方公開人文景物照片製作的有界外觀近似模型。只含雙層圓台、四根收腰白柱、通空圓環、紅色多邊帽頂、頂珠與吊鐘；不含周圍建築或校區配置。**外觀、幾何與九材質配色已完成，尚未進行 FFF 切片或實體試印，不能視為已驗證可印檔。**
 
