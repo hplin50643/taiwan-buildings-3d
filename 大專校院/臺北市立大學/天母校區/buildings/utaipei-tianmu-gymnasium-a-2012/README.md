@@ -4,23 +4,17 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 西南入口側<br>![西南入口側](renders/front.png) | 東北背側<br>![東北背側](renders/rear.png) |  |
+| [![西南入口側](../../../../../docs/display/catalog/1492c8c3a1b18782bc4d6e38-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E5%B8%82%E7%AB%8B%E5%A4%A7%E5%AD%B8/%E5%A4%A9%E6%AF%8D%E6%A0%A1%E5%8D%80/buildings/utaipei-tianmu-gymnasium-a-2012/renders/front.png)<br>西南入口側 | [![東北背側](../../../../../docs/display/utaipei/utaipei-tianmu-gymnasium-a-2012/rear-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E5%B8%82%E7%AB%8B%E5%A4%A7%E5%AD%B8/%E5%A4%A9%E6%AF%8D%E6%A0%A1%E5%8D%80/buildings/utaipei-tianmu-gymnasium-a-2012/renders/rear.png)<br>東北背側 | [![西](../../../../../docs/display/utaipei/utaipei-tianmu-gymnasium-a-2012/west-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E5%B8%82%E7%AB%8B%E5%A4%A7%E5%AD%B8/%E5%A4%A9%E6%AF%8D%E6%A0%A1%E5%8D%80/buildings/utaipei-tianmu-gymnasium-a-2012/renders/west.png)<br>西 |
+| [![東](../../../../../docs/display/utaipei/utaipei-tianmu-gymnasium-a-2012/east-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E5%B8%82%E7%AB%8B%E5%A4%A7%E5%AD%B8/%E5%A4%A9%E6%AF%8D%E6%A0%A1%E5%8D%80/buildings/utaipei-tianmu-gymnasium-a-2012/renders/east.png)<br>東 | [![南](../../../../../docs/display/utaipei/utaipei-tianmu-gymnasium-a-2012/south-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E5%B8%82%E7%AB%8B%E5%A4%A7%E5%AD%B8/%E5%A4%A9%E6%AF%8D%E6%A0%A1%E5%8D%80/buildings/utaipei-tianmu-gymnasium-a-2012/renders/south.png)<br>南 | [![北](../../../../../docs/display/utaipei/utaipei-tianmu-gymnasium-a-2012/north-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E5%B8%82%E7%AB%8B%E5%A4%A7%E5%AD%B8/%E5%A4%A9%E6%AF%8D%E6%A0%A1%E5%8D%80/buildings/utaipei-tianmu-gymnasium-a-2012/renders/north.png)<br>北 |
+| [![俯視](../../../../../docs/display/utaipei/utaipei-tianmu-gymnasium-a-2012/top-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E5%B8%82%E7%AB%8B%E5%A4%A7%E5%AD%B8/%E5%A4%A9%E6%AF%8D%E6%A0%A1%E5%8D%80/buildings/utaipei-tianmu-gymnasium-a-2012/renders/top.png)<br>俯視 | [![入口雙梯](../../../../../docs/display/utaipei/utaipei-tianmu-gymnasium-a-2012/entry-detail-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E5%B8%82%E7%AB%8B%E5%A4%A7%E5%AD%B8/%E5%A4%A9%E6%AF%8D%E6%A0%A1%E5%8D%80/buildings/utaipei-tianmu-gymnasium-a-2012/renders/entry-detail.png)<br>入口雙梯 | [![雙向屋頂與採光帽](../../../../../docs/display/utaipei/utaipei-tianmu-gymnasium-a-2012/roof-detail-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E5%B8%82%E7%AB%8B%E5%A4%A7%E5%AD%B8/%E5%A4%A9%E6%AF%8D%E6%A0%A1%E5%8D%80/buildings/utaipei-tianmu-gymnasium-a-2012/renders/roof-detail.png)<br>雙向屋頂與採光帽 |
 
 原創外觀模型一套，以銀色雙向曲面主屋頂、低矩形裙邊、抬高採光帽、米黃牆、粉色波形飾板及西側雙外梯為辨識重點。只包含 A 棟，不含 B／C 館；前身臺北體育學院不另算一所學校。
 
 **原始網格完整計算 QA 通過；未實際試印。** 獨立重播與最終總判定見 [QA 說明](qa/README.md)，計算檢查不等於免支撐或列印保證。
 
-## 正反並排
-
-
 其餘主視圖：[西](renders/west.png)、[東](renders/east.png)、[南](renders/south.png)、[北](renders/north.png)、[俯視](renders/top.png)。
 局部：[入口雙梯](renders/entry-detail.png)、[雙向屋頂與採光帽](renders/roof-detail.png)。以上共七張主視圖、兩張局部圖。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 西<br>![西](renders/west.png) | 東<br>![東](renders/east.png) | 南<br>![南](renders/south.png) |
-| 北<br>![北](renders/north.png) | 俯視<br>![俯視](renders/top.png) | 入口雙梯<br>![入口雙梯](renders/entry-detail.png) |
-| 雙向屋頂與採光帽<br>![雙向屋頂與採光帽](renders/roof-detail.png) |  |  |
 
 ## 模型與比例
 
