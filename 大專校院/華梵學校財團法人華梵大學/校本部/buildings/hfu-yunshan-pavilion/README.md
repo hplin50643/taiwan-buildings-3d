@@ -6,10 +6,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![主視角](../../../../../docs/display/catalog/8a35ee79d3b9a60cad43cc99-640.webp)](previews/front.png?raw=true)<br>主視角 | [![正面](display/front_elevation-640.webp)](previews/front_elevation.png?raw=true)<br>正面 | [![背面](display/rear-640.webp)](previews/rear.png?raw=true)<br>背面 |
-| [![側面](display/left_end-640.webp)](previews/left_end.png?raw=true)<br>側面 | [![俯視](display/top-640.webp)](previews/top.png?raw=true)<br>俯視 | [![局部：上部與匾額，非全體](display/entry_detail-640.webp)](previews/entry_detail.png?raw=true)<br>局部：上部與匾額，非全體 |
+| [![主視角](../../../../../docs/display/catalog/8a35ee79d3b9a60cad43cc99-640.webp)](previews/front.webp)<br>主視角 | [![正面](display/front_elevation-640.webp)](previews/front_elevation.webp)<br>正面 | [![背面](display/rear-640.webp)](previews/rear.webp)<br>背面 |
+| [![側面](display/left_end-640.webp)](previews/left_end.webp)<br>側面 | [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 | [![局部：上部與匾額，非全體](display/entry_detail-640.webp)](previews/entry_detail.webp)<br>局部：上部與匾額，非全體 |
 
-點選縮圖可看原尺寸 PNG。
+點選縮圖可看 1200 × 900 無失真 WebP。原始 PNG 可在[歷史版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/7d2e2b19894284f558e1a3370ed97070592a19eb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%8F%AF%E6%A2%B5%E5%AD%B8%E6%A0%A1%E8%B2%A1%E5%9C%98%E6%B3%95%E4%BA%BA%E8%8F%AF%E6%A2%B5%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hfu-yunshan-pavilion/previews)查看。
 
 ## 範圍與省略
 - 覆面使用照片比例近似的厚實體；不將纖維覆材虛構為精細瓦片。背側未確認樑細節不添加。
@@ -21,6 +21,6 @@
 `model.stl` 單色幾何；`model.3mf` 五色面材質；`scene.blend` 含可編輯隱藏原始元件；`build_model.py` 可重建同一網格。尺寸約 135 × 108 × 107.1 mm。
 
 ## 驗證
-幾何與檔案一致性見 `QA.json`；全新目錄重建見 `REBUILD-QA.json`；Blender/渲染/構圖及來源視覺審核各有獨立紀錄。這些不是實際試印保證。
+幾何與檔案一致性見 `QA.json`；全新目錄重建見 `REBUILD-QA.json`；Blender/渲染/構圖及來源視覺審核各有獨立紀錄。現行圖檔可用 [WebP 像素校驗](VERIFY-PREVIEWS.md)核對。這些不是實際試印保證。
 
 參考照片僅用於研究，不嵌入模型或發布包。來源與誤差見 [SOURCES.md](SOURCES.md)。
