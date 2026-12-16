@@ -13,3 +13,9 @@
 整個連通區內縮存活不能保證每個小細節都完整。0.9 mm 窗框是有背襯的淺浮雕，機器切片可能弱化；本測試不是逐噴嘴路徑檢查。懸挑屋頂、入口梁、柱廊需實際切片安排支撐或方向。未經 FFF 切片、擠出機映射、實體試印、結構／建築安全測試。沒有量測比例或真實施工尺寸。
 
 獨立視覺審查與最終場景回讀結果另存於 `qa/`，只有實際存在的報告代表已執行項目。
+
+## 現行放大圖與歷史校驗
+
+五張 1200 × 1200 無失真 WebP 逐張保留原始 PNG 解碼後的完整 RGBA 像素。[WebP 校驗清單](qa/webp-preview-manifest.json)記錄新檔 SHA-256、原 PNG SHA-256 與 RGBA SHA-256。執行 `python verify_webp_previews.py`；使用原始 Blender 4.3.2 四執行緒，在隔離目錄重新驗證原圖時執行 `python verify_webp_previews.py --rebuild`。需安裝 Pillow。
+
+原始 PNG、歷史 `SHA256SUMS` 與當時交付檔仍可在[固定的歷史快照](https://github.com/hplin50643/taiwan-buildings-3d/tree/195d8139fcd3ce11e42f23a5160828daa52efbd7/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%BD%B0%E5%8C%96%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E9%80%B2%E5%BE%B7%E6%A0%A1%E5%8D%80/buildings/ncue-hongdao-entry-colonnade-segment)核對；原渲染清單、縮圖證明與獨立外觀審查不改。根目錄 `SHA256SUMS` 只用於現行交付檔。[原始 PNG 目錄](https://github.com/hplin50643/taiwan-buildings-3d/tree/195d8139fcd3ce11e42f23a5160828daa52efbd7/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%BD%B0%E5%8C%96%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E9%80%B2%E5%BE%B7%E6%A0%A1%E5%8D%80/buildings/ncue-hongdao-entry-colonnade-segment/previews)。

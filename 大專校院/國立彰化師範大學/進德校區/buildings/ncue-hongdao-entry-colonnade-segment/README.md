@@ -2,11 +2,13 @@
 
 ## 模型預覽
 
-以下為本包模型的實際渲染。以 WebP 顯示縮圖；點圖可開啟原尺寸 PNG，原檔保留供既有校驗。
+以下為本包模型的實際渲染。點縮圖可開啟原尺寸無失真 WebP。
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面](../../../../../docs/display/catalog/c0f2cf534a921f492c5fd7e8-640.webp)](previews/front.png) |  |  |
+| [![正面](../../../../../docs/display/catalog/c0f2cf534a921f492c5fd7e8-640.webp)](previews/front.webp) |  |  |
+
+[正面](previews/front.webp) · [正立面](previews/elevation.webp) · [入口斜視](previews/entrance.webp) · [截斷後方](previews/rear.webp) · [俯視](previews/top.webp)（1200 × 1200 無失真 WebP）
 
 **新增幾何，不是既有模型換色。** 以 2018 年可核對正面照片建立中央入口及左右各兩跨的局部外觀研究；不是整棟、不是校園完成宣告、不是 2026 現況紀錄。
 
@@ -39,4 +41,4 @@ blender -b --python verify_scene.py
 
 第三方照片與 PDF 不在交付包內；來源與取捨見 `SOURCES.md`。
 
-[STL](model.stl) · [3MF](model.3mf) · [Blender](scene.blend) · [現行檔案 SHA-256](SHA256SUMS) · [縮圖核對](display/preview-proof.json)。
+[STL](model.stl) · [3MF](model.3mf) · [Blender](scene.blend) · [現行檔案 SHA-256](SHA256SUMS) · [歷史縮圖核對](https://github.com/hplin50643/taiwan-buildings-3d/blob/195d8139fcd3ce11e42f23a5160828daa52efbd7/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%BD%B0%E5%8C%96%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E9%80%B2%E5%BE%B7%E6%A0%A1%E5%8D%80/buildings/ncue-hongdao-entry-colonnade-segment/display/preview-proof.json)。
