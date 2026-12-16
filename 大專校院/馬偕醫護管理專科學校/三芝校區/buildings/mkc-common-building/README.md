@@ -4,10 +4,10 @@
 
 | 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| [![正面](../../../../../docs/display/catalog/d5f31b0f9bc6f2269da47ab8-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a7538530555b6ff6ed80d526ec00c82aba85a14e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%A6%AC%E5%81%95%E9%86%AB%E8%AD%B7%E7%AE%A1%E7%90%86%E5%B0%88%E7%A7%91%E5%AD%B8%E6%A0%A1/%E4%B8%89%E8%8A%9D%E6%A0%A1%E5%8D%80/buildings/mkc-common-building/previews/front.png)<br>正面斜視 | [![背面](display/rear-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a7538530555b6ff6ed80d526ec00c82aba85a14e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%A6%AC%E5%81%95%E9%86%AB%E8%AD%B7%E7%AE%A1%E7%90%86%E5%B0%88%E7%A7%91%E5%AD%B8%E6%A0%A1/%E4%B8%89%E8%8A%9D%E6%A0%A1%E5%8D%80/buildings/mkc-common-building/previews/rear.png)<br>背面斜視 | [![正立面](display/elevation-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a7538530555b6ff6ed80d526ec00c82aba85a14e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%A6%AC%E5%81%95%E9%86%AB%E8%AD%B7%E7%AE%A1%E7%90%86%E5%B0%88%E7%A7%91%E5%AD%B8%E6%A0%A1/%E4%B8%89%E8%8A%9D%E6%A0%A1%E5%8D%80/buildings/mkc-common-building/previews/elevation.png)<br>正立面 |
-| [![屋頂](display/top-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a7538530555b6ff6ed80d526ec00c82aba85a14e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%A6%AC%E5%81%95%E9%86%AB%E8%AD%B7%E7%AE%A1%E7%90%86%E5%B0%88%E7%A7%91%E5%AD%B8%E6%A0%A1/%E4%B8%89%E8%8A%9D%E6%A0%A1%E5%8D%80/buildings/mkc-common-building/previews/top.png)<br>屋頂 | [![端側](display/left_oblique-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a7538530555b6ff6ed80d526ec00c82aba85a14e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%A6%AC%E5%81%95%E9%86%AB%E8%AD%B7%E7%AE%A1%E7%90%86%E5%B0%88%E7%A7%91%E5%AD%B8%E6%A0%A1/%E4%B8%89%E8%8A%9D%E6%A0%A1%E5%8D%80/buildings/mkc-common-building/previews/left_oblique.png)<br>另一端斜視 |  |
+| [![正面](../../../../../docs/display/catalog/d5f31b0f9bc6f2269da47ab8-640.webp)](previews/front.webp)<br>正面斜視 | [![背面](display/rear-640.webp)](previews/rear.webp)<br>背面斜視 | [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |
+| [![屋頂](display/top-640.webp)](previews/top.webp)<br>屋頂 | [![端側](display/left_oblique-640.webp)](previews/left_oblique.webp)<br>另一端斜視 |  |
 
-圖為同一現行模型的 WebP 縮圖，點圖可開啟對應的原尺寸 PNG。
+圖為同一現行模型的 WebP 縮圖；點圖可開啟對應的 1200 × 1200 無失真 WebP。
 
 完整地上主棟的照片比例近似模型。**不是馬偕醫學大學，也不是關渡校區工程。** 金石聯合建築師專案名「共同教室大樓」，現場題名與落成新聞稱「綜合大樓」。五層長矩形量體、中央服務核、三段異高低坡屋蓋、兩長面及兩短端、入口與可見端部階梯均納入。
 
