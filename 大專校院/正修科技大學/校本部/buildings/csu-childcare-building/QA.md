@@ -15,3 +15,9 @@
 - 五張1200px圖皆由交付mesh、固定CPU Cycles種子實際渲染。重開Blend後front PNG精確一致；新目錄重建core四檔＋五PNG共九檔逐bytes一致，見`qa/isolated-rebuild.json`。
 - 初版曾發現兩個離散小件及4個薄截層；已以幾何連接/端部加厚修正並全重跑，而非排除失敗層或修補輸出STL。初始前面手向亦已校正；最終獨審只適用當前hash。
 - 51檔來源checksum驗證、74份校內Git blob身份及legacy126份全文別名掃描已核；第三方照片/HTML未放包。版界／署名／引用見SOURCES，原照片不受模型LICENSE覆蓋。
+
+## 現行展示圖與校驗
+
+5 張原尺寸無失真 WebP 與原 PNG 的 RGBA 完全一致。現行檔案見 [SHA-256 清單](CHECKSUMS.sha256) 與 [WebP 像素、檔案及原 PNG 摘要](webp-preview-proof.json)。隔離重建仍核對 4 個核心檔、5 張原 PNG 編碼及現行 WebP 像素；場景重新開啟也仍核對正面原 PNG 摘要。
+
+原 `qa/isolated-rebuild.json`、`qa/render-manifest.json` 等保留舊發布版的原 PNG 位元證據，不作現行檔案清單。見 [原發布版 SHA-256 清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/fcb512c2d0bcde86e384e9cf899753555f62259f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%AD%A3%E4%BF%AE%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/csu-childcare-building/CHECKSUMS.sha256) 與 [歷史重建紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/fcb512c2d0bcde86e384e9cf899753555f62259f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%AD%A3%E4%BF%AE%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/csu-childcare-building/qa/isolated-rebuild.json)。

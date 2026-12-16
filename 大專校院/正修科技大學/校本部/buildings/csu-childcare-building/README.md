@@ -4,14 +4,12 @@
 
 ## 模型預覽
 
-點擊 WebP 縮圖可開啟 1200 × 1200 原始 PNG，並保留原檔供重建與校驗。
+點擊 WebP 縮圖可開啟 1200 × 1200 的無失真 WebP。
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面](../../../../../docs/display/catalog/f82cb719a5b85e9f4625598b-640.webp)](previews/front.png?raw=true) | [![背面](display/rear-640.webp)](previews/rear.png?raw=true) | [![正立面](display/elevation-640.webp)](previews/elevation.png?raw=true) |
-| 正面 | 背面 | 正立面 |
-| [![左斜視](display/left_oblique-640.webp)](previews/left_oblique.png?raw=true) | [![俯視](display/top-640.webp)](previews/top.png?raw=true) |  |
-| 左斜視 | 俯視 |  |
+| [![正面](../../../../../docs/display/catalog/f82cb719a5b85e9f4625598b-640.webp)](previews/front.webp?raw=true)<br>**正面** | [![背面](display/rear-640.webp)](previews/rear.webp?raw=true)<br>**背面** | [![正立面](display/elevation-640.webp)](previews/elevation.webp?raw=true)<br>**正立面** |
+| [![左斜視](display/left_oblique-640.webp)](previews/left_oblique.webp?raw=true)<br>**左斜視** | [![俯視](display/top-640.webp)](previews/top.webp?raw=true)<br>**俯視** |  |
 
 ## 檔案
 - [`scene.blend`](scene.blend)：可編輯三角mesh，8組實材質；不是只有貼圖或不可編輯預覽。
@@ -30,13 +28,13 @@
 PV表面格線名義寬0.35 mm，附著於板片而非自由懸空桿，可能低於常見噴嘴可辨細節；全局截層0.8 mm檢查不是所有局部厚度保證。階梯、挑簷、格架、PV及弧頂有懸挑，須自行評估方向、支撐、噴嘴與材料。未做實體試印，不承諾免支撐。
 
 ## 重建
-Python 3＋numpy/trimesh/manifold3d/shapely/rtree；交換驗證另需lib3mf；Blender 4.3.2或相容版本。正式輸出用CPU Cycles 48samples，1200×1200。
+Python 3＋numpy/trimesh/manifold3d/shapely/rtree/Pillow；交換驗證另需lib3mf；Blender 4.3.2或相容版本。正式輸出用CPU Cycles 48samples，1200×1200。
 
 ```sh
-python build_model.py
-blender -b -t 4 --python-exit-code 1 --python render_model.py
+sha256sum -c CHECKSUMS.sha256
+python verify_webp_previews.py
 python run_all_checks.py --lib3mf-python /path/to/python-with-lib3mf --blender blender
 python rebuild.py --output /new/empty/directory --blender blender
 ```
 
-重建腳本要求不存在的新目錄，實核四個core檔和五張PNG完全相同；不承諾不同Blender版本的圖像位元一致。發布時仍需維持既有首頁代表圖，不以本模型替換使用者選圖。
+重建腳本要求不存在的新目錄。四個核心檔與原圖編碼逐位元核對，並對照現行 WebP 的解碼像素；中間 PNG 只產生在新目錄，不寫回交付資料夾。不承諾不同 Blender 版本的圖像位元一致。發布時仍需維持既有首頁代表圖，不以本模型替換使用者選圖。
