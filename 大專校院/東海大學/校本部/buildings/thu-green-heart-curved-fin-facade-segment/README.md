@@ -4,7 +4,9 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![曲面翼片立面](../../../../../docs/display/catalog/thu-green-heart-curved-fin-facade-segment-640.webp)](previews/front.png?raw=true) | [![正立面](previews/elevation-640.webp)](previews/elevation.png?raw=true) |  |
+| [![曲面翼片立面](../../../../../docs/display/catalog/thu-green-heart-curved-fin-facade-segment-640.webp)](previews/front.webp?raw=true) | [![正立面](previews/elevation-640.webp)](previews/elevation.webp?raw=true) |  |
+
+[正面](previews/front.webp) · [正立面](previews/elevation.webp) · [背面](previews/rear.webp) · [側面](previews/side.webp) · [俯視](previews/top.webp)（1200 × 1200 無失真 WebP）
 
 東海大學・校本部。依 **2016 年 10 月建築師雜誌所刊建築師提供照片**建立的九跨局部立面模型，表現上層向外翻出的曲面翼片、水平肋、懸挑板底與下層退縮入口。校方 2017 年活動頁確認「綠之心－乳品小棧」名稱。**不是完整建築、測繪復原或 2026 現況模型；與舊藝術中心及路思義教堂不同。**
 
