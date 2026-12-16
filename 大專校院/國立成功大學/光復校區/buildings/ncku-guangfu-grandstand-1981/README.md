@@ -8,9 +8,9 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面斜視](display/front-640.webp)](previews/front.png)<br>正面斜視 | [![西側正立面](display/front_elevation-640.webp)](previews/front_elevation.png)<br>西側正立面 | [![背面斜視](display/rear-640.webp)](previews/rear.png)<br>背面斜視 |
-| [![北端斜視](display/north_end-640.webp)](previews/north_end.png)<br>北端斜視 | [![南端立面](display/south_elevation-640.webp)](previews/south_elevation.png)<br>南端立面 | [![頂視](display/top-640.webp)](previews/top.png)<br>頂視 |
-| [![頂棚細部](display/canopy_detail-640.webp)](previews/canopy_detail.png)<br>頂棚細部 |  |  |
+| [![正面斜視](display/front-640.webp)](previews/front.webp)<br>正面斜視 | [![西側正立面](display/front_elevation-640.webp)](previews/front_elevation.webp)<br>西側正立面 | [![背面斜視](display/rear-640.webp)](previews/rear.webp)<br>背面斜視 |
+| [![北端斜視](display/north_end-640.webp)](previews/north_end.webp)<br>北端斜視 | [![南端立面](display/south_elevation-640.webp)](previews/south_elevation.webp)<br>南端立面 | [![頂視](display/top-640.webp)](previews/top.webp)<br>頂視 |
+| [![頂棚細部](display/canopy_detail-640.webp)](previews/canopy_detail.webp)<br>頂棚細部 |  |  |
 
 
 [English documentation](README.en.md)。
@@ -40,6 +40,6 @@
 ## 來源權利
 吳明修建築師／國立臺灣博物館建築圖，典藏圖像標示 **CC BY-NC**。本包保留設計者與來源。原圖像授權與自建幾何的權利分開說明，不自動將整個模型一概限制為非商業，也不宣稱取得不限用途商用權利；原始照片、圖紙和全景均未重新散布。參見 [來源權利](SOURCE-RIGHTS.md)。
 
-[展示圖與重繪校驗](display/README.md)。點選縮圖可查看已核對的原尺寸影像。
+[展示圖與重繪校驗](display/README.md)。點選縮圖可查看已核對的原尺寸無失真 WebP。
 
-舊版繁中副本與當時的校驗記錄保留於[固定歷史版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/3a86be9fbf10c049739d32d8284e3823f9d91746/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/ncku-guangfu-grandstand-1981)；現行繁中說明以本頁為準。
+舊版繁中副本保留於[固定歷史版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/3a86be9fbf10c049739d32d8284e3823f9d91746/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/ncku-guangfu-grandstand-1981)；原始三份說明的校驗對應[首次發布版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/e0cc0efac69b1a570050bdb0dccf975f54dc847f/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/ncku-guangfu-grandstand-1981)，現行繁中說明以本頁為準。
