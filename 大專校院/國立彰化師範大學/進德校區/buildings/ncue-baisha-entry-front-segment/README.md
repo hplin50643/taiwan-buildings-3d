@@ -2,11 +2,13 @@
 
 ## 模型預覽
 
-以下為本包模型的實際渲染。以 WebP 顯示縮圖；點圖可開啟原尺寸 PNG，原檔保留供既有校驗。
+以下為本包模型的實際渲染。點擊縮圖可開啟原尺寸無失真 WebP。
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![前方](../../../../../docs/display/catalog/3dede60df88bd2596666c7ac-640.webp)](previews/front.png) |  |  |
+| [![前方](../../../../../docs/display/catalog/3dede60df88bd2596666c7ac-640.webp)](previews/front.webp)<br>**前方** |  |  |
+
+其他全尺寸視角：[正立面](previews/elevation.webp) · [俯視](previews/top.webp) · [低視角入口](previews/portal.webp) · [後側裁切面](previews/rear.webp)
 
 **新建模／歷史影像限定片段，不是整棟模型或測繪成果。** 此套件重建中央高入口、實際貫通的斜角門洞、門頂淺格梁、兩排橫帶窗、兩側細長窗帶、少量左翼與前階梯。右方受樹木遮擋的翼部不補鏡像；後側及深度為明確裁切邊界，不代表實際背面。既有彰師大其他模型不變。
 
@@ -32,9 +34,10 @@ python build_model.py
 python qa_model.py --out .
 python check_features.py
 python verify_exchange.py
-blender -b --python render_model.py
 blender -b --python verify_scene.py
 ```
+
+安裝 Pillow 後執行 `python verify_webp_previews.py --rebuild`，可在暫存重繪並核對放大圖；PNG 中間檔不會寫回套件。
 
 請先在支援 mm 的切片器檢查方向、支撐和最小特徵。門洞上方約 43 mm 跨距、斜角肩部與格梁需要支撐／拆件評估；**未做實際列印或機器切片，不保證免支撐**。0.9 mm 窗框是有背板的浮雕，不是獨立懸空細棒。不要只因網格封閉就直接判定可印。
 
