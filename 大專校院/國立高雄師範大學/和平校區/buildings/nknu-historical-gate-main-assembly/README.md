@@ -20,10 +20,11 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![模型正面立體預覽](../../../../../docs/display/catalog/91e149a69507394db4ec6367-640.webp)](display/front.webp?raw=true) | [![模型正立面預覽](display/front-elevation-640.webp)](display/front-elevation.webp?raw=true) |  |
-| 模型正面立體預覽 | 模型正立面預覽 |  |
+| [![模型正面立體預覽](../../../../../docs/display/catalog/91e149a69507394db4ec6367-640.webp)](display/front.webp?raw=true)<br>模型正面立體預覽 | [![模型正立面預覽](display/front-elevation-640.webp)](display/front-elevation.webp?raw=true)<br>模型正立面預覽 |  |
 
-點圖可開啟原尺寸無損 WebP。原始六張 PNG 與逐視角渲染回條均保留，見[展示圖驗證](display/render-proof.json)及[交付校驗](SHA256SUMS)。
+點圖可開啟 1200 × 900 無失真 WebP。其他視角：[背面](display/rear.webp) · [側面](display/left-end.webp) · [俯視](display/top.webp) · [入口細部](display/entry-detail.webp)。
+
+[六視角現行像素校驗](PREVIEW-PIXELS.json) · [原始 PNG（歷史版本）](https://github.com/hplin50643/taiwan-buildings-3d/tree/6e2ee5f2ca87e2f32a24695090b420da8986acb8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E5%92%8C%E5%B9%B3%E6%A0%A1%E5%8D%80/buildings/nknu-historical-gate-main-assembly/previews) · [原雙視角核對紀錄](display/render-proof.json) · [交付校驗](SHA256SUMS)。
 
 
 ## 檔案
