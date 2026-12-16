@@ -15,3 +15,9 @@
 機器證據：`qa-topology.json`、`qa-layers.json`、`qa/feature-validation.json`、`qa/exchange-validation.json`、`qa/scene-validation.json`、`qa/render-reopen-validation.json`、`qa/isolated-rebuild.json`。獨審結果另見 `qa/independent-appearance-review.json`。
 
 **模型是永久可見外觀近似，沒有水柱或水下噴嘴；平底與中央最上平面為展示封閉，不代表真實池深、工程坡度、水下設備或地下基礎。** 石條材質簡化，圖像光照不能當精確色票。三維列印仍需依設備、材料、方向及比例自行試印；多色為表面材質指派，不是每色分拆的機械嵌件。
+
+## 現行展示圖與校驗
+
+5 張 1200 × 1200 無失真 WebP 與原 PNG 的 RGBA 完全相同。現行檔案與像素驗證見 [SHA-256 清單](SHA256SUMS) 與 [WebP 像素、檔案及原 PNG 摘要](webp-preview-proof.json)。隔離重建仍核對 4 個核心檔、5 張原 PNG 編碼及現行 WebP 的像素；重開 Blender 場景也仍核對正面原 PNG 的編碼摘要。
+
+原 `qa/isolated-rebuild.json`、`qa/render-manifest.json`、`display/manifest.json` 等保留當時 PNG 位元證據，不作現行檔案清單。見 [原發布版 SHA-256 清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/fcb512c2d0bcde86e384e9cf899753555f62259f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E6%96%B0%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%96%B0%E8%B1%90%E6%A0%A1%E5%8D%80/buildings/must-central-cascade-fountain/SHA256SUMS)、[歷史重建紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/fcb512c2d0bcde86e384e9cf899753555f62259f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E6%96%B0%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%96%B0%E8%B1%90%E6%A0%A1%E5%8D%80/buildings/must-central-cascade-fountain/qa/isolated-rebuild.json)與 [縮圖來源紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/32fa7771053e48d2a3ff5e89ee5e0acdd75db720/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E6%96%B0%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%96%B0%E8%B1%90%E6%A0%A1%E5%8D%80/buildings/must-central-cascade-fountain/display/manifest.json)。
