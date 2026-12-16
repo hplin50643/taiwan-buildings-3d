@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "scope": "Full-resolution lossless presentation; model geometry, materials and inline thumbnails unchanged.",
+  "pre_migration_commit": "0ea86ca2f3a9a99e315d01be5f0a8a6a11730c88",
+  "original_png_archive_commit": "273a592b9c36d76f4ce7568c61756d441af6ef67",
+  "model_input_sha256": {
+    "mesh-data.npz": "227580d161ac17cdd9397344bdee2ab7c17416ad70f356c38ea24e058630e048",
+    "editable-parts.json": "beb287537f957aa13af6e63f46a5f058703fb2dccc532e84b28fc9d4a889484c",
+    "construction-parts.json": "5af19d817a76a573923bca6663ea3013ea2181477c6968eb9b97d03118f14e3e",
+    "render_model.py": "c3ae3eff4cc6508aa84314d227d5f689cdc8abeb23c837c9150ec6ce60895df0"
+  },
+  "images": [
+    {
+      "png": "previews/central_detail.png",
+      "png_bytes": 1516324,
+      "png_sha256": "90a58ffbe2905de5d2e9ecd96412fe82b23ac86abb4842697fbcff3eacf0e2b7",
+      "webp": "previews/central_detail.webp",
+      "webp_bytes": 840182,
+      "webp_sha256": "77815decf434fa70f00e408848eec19560313aed141781b2db6fe556a1e3d2b4",
+      "size": [
+        1600,
+        650
+      ],
+      "rgba_sha256": "f7882d974bf84c1aecbaca6a3ae5573fcee35436a8033c832fb84181e70f0ea2"
+    },
+    {
+      "png": "previews/elevation.png",
+      "png_bytes": 1017447,
+      "png_sha256": "1ff9d2a6843e37a08f13876630df2ecb4e8a5c1c75c3a82d6371f0a2b24c8c48",
+      "webp": "previews/elevation.webp",
+      "webp_bytes": 146678,
+      "webp_sha256": "bda88d6f0d5f241389c9006515d00c39dc2b35eddaecbd938a8901c600017d41",
+      "size": [
+        1600,
+        650
+      ],
+      "rgba_sha256": "9ffaf4aac1bfba7c8e0effa5ce1c3ecda1a197067b5f00d86f8ca391b0dd2318"
+    },
+    {
+      "png": "previews/front.png",
+      "png_bytes": 1146846,
+      "png_sha256": "ca945eae718b816141c9619e592645801682545117345f76d7d9939d0b9fe376",
+      "webp": "previews/front.webp",
+      "webp_bytes": 342270,
+      "webp_sha256": "7f6c675046de5f63c478d93de77aaec4602884115d136a985d9d03fea02161b2",
+      "size": [
+        1600,
+        650
+      ],
+      "rgba_sha256": "7192c345def9d01836b42cf84e4aca16f6a22eac2590bd2bd9a1a5f2d7af5d87"
+    },
+    {
+      "png": "previews/grandstand_overview.png",
+      "png_bytes": 1169643,
+      "png_sha256": "29f3cdfeaaf958592aee56154ae668d94875c87379ea5a8e4a6a81ef8dd9c93f",
+      "webp": "previews/grandstand_overview.webp",
+      "webp_bytes": 378802,
+      "webp_sha256": "875e60eff25bd3d5b26b8af344251338537654adfecca3dc97b704fa3615fa32",
+      "size": [
+        1600,
+        650
+      ],
+      "rgba_sha256": "3af12624229a8f76c24742307d266c0caedc11d647711256cd772a10fb9a25a6"
+    },
+    {
+      "png": "previews/left_oblique.png",
+      "png_bytes": 1154352,
+      "png_sha256": "12d9f770d419106c8549bbdbd9355bdf896f39c70e51e08daa85cb1a6057581d",
+      "webp": "previews/left_oblique.webp",
+      "webp_bytes": 345442,
+      "webp_sha256": "7ef6c013f0eec152c85fe64057a5996455d055c4aa79055a5e8d74a0fe621fdb",
+      "size": [
+        1600,
+        650
+      ],
+      "rgba_sha256": "380521dbb65a39a9b070377aafe0d2c4056d3871cefb287f03b80022bb01d77f"
+    },
+    {
+      "png": "previews/rear.png",
+      "png_bytes": 1061502,
+      "png_sha256": "ae13ddd6421d5810d7b6a13a9149bc6c6a227295c99a61f5be3b93aead70abfb",
+      "webp": "previews/rear.webp",
+      "webp_bytes": 212310,
+      "webp_sha256": "1f303bea5c5bb1de1321e6567b7f4276e764ec7f44f9d8d6a39d9090cf7294c0",
+      "size": [
+        1600,
+        650
+      ],
+      "rgba_sha256": "1a9bb33da049beebe9f2d0262a6430df72c5e81fb441599737eccbefad2d8deb"
+    },
+    {
+      "png": "previews/rear_detail.png",
+      "png_bytes": 1258697,
+      "png_sha256": "dbe622bf8a97ed827e50ef7f99b503a8f295885b4154dbba624ab5b59fc3c654",
+      "webp": "previews/rear_detail.webp",
+      "webp_bytes": 490322,
+      "webp_sha256": "c119db3a6902a95f991799c4d35d01d3fd90854097d6861b628a5dd8c609a5ec",
+      "size": [
+        1600,
+        650
+      ],
+      "rgba_sha256": "880d29aa0ec1b77aa79b532561d921b556de5d57e1161e49733ea1565c04d8f0"
+    },
+    {
+      "png": "previews/top.png",
+      "png_bytes": 1197821,
+      "png_sha256": "63716f69d78850d727688c5bb4146930d3d68107a52dfa899a5907ece53ad529",
+      "webp": "previews/top.webp",
+      "webp_bytes": 424052,
+      "webp_sha256": "a6c6ade27851662984947cea4e1ab791be8793da00fa064e6a3ce2c538051a7e",
+      "size": [
+        1600,
+        650
+      ],
+      "rgba_sha256": "55d7f5312f4ef8f0a1bd0b6551b53e6be5710cb6bc61e49f50f6e8085d7c6602"
+    }
+  ]
+}
