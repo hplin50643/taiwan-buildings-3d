@@ -20,3 +20,9 @@
 [reproducibility.json](qa/reproducibility.json)：相同生成／渲染程式執行兩輪，五張 PNG SHA-256 逐一完全一致；不宣稱 Blender 檔二進位確定性。
 
 來源與外觀獨立審查記錄見 [visual-review.md](qa/visual-review.md)。檢查不能補足未知實尺、穿孔、省略屋頂或展示背板的來源限制。
+
+## 現行放大圖與歷史校驗
+
+五張 1200 × 1200 無失真 WebP 逐張保留原始 PNG 解碼後的完整 RGBA 像素。[WebP 校驗清單](qa/webp-preview-manifest.json)記錄新檔 SHA-256、原 PNG SHA-256 與 RGBA SHA-256。執行 `python verify_webp_previews.py`；使用原始 Blender 4.3.2 四執行緒，在隔離目錄重新驗證原圖時執行 `python verify_webp_previews.py --rebuild`。需安裝 Pillow。
+
+原始 PNG、歷史 `SHA256SUMS` 與當時交付檔仍可在[固定的歷史快照](https://github.com/hplin50643/taiwan-buildings-3d/tree/a9d0fd8bcc6cd61e4a3558e1316424d49cb47a2e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%9D%B1%E6%B5%B7%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/thu-green-heart-curved-fin-facade-segment)核對；原渲染清單、重現紀錄與獨立外觀審查不改。根目錄 `SHA256SUMS` 只用於現行交付檔。[原始 PNG 目錄](https://github.com/hplin50643/taiwan-buildings-3d/tree/a9d0fd8bcc6cd61e4a3558e1316424d49cb47a2e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%9D%B1%E6%B5%B7%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/thu-green-heart-curved-fin-facade-segment/previews)。
