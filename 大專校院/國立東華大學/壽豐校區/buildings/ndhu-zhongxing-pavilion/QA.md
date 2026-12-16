@@ -21,4 +21,9 @@
 - 原研究者完整來源及最終五視圖對照見 [qa/source-visual-review.json](qa/source-visual-review.json)；只驗證有界外觀近似，並非尺寸、材料、隱藏接頭或列印認證。
 
 ## 重跑
-需要 Python requirements.txt、Blender 4.3.2及lib3mf SDK；依序執行 build_model.py、qa_model.py、check_features.py、verify_exchange.py；Blender背景執行 render_model.py、verify_scene.py、verify_render.py。參數程式是編輯來源；STL本身不保存語意零件。交付色彩是展示材質，並未指定印表機或多料耗材。
+現行檔案校驗：執行 `sha256sum -c SHA256SUMS`。完整驗證：依 `requirements.txt` 安裝 Python 套件，另裝 Pillow 與 Blender 4.3.2，再執行 `python verify_preview_pixels.py`。
+程式會在暫存區重建 STL、3MF、網格與材質清單，重繪五張 PNG 並逐位元比對原始校驗碼；再核對現行 WebP 的檔案雜湊與解碼 RGBA，重開原 Blender 場景比對原正斜視及場景報告，並執行未變更的 `verify_package.py`。PNG 只在暫存產生，不寫回工作目錄。原 PNG 可由 [固定歷史版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/c9181ed6e2637cd736d63b7c32cb5f254c6cf4a3/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%9D%B1%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E5%A3%BD%E8%B1%90%E6%A0%A1%E5%8D%80/buildings/ndhu-zhongxing-pavilion/previews) 查閱；原始 QA 的 PNG 校驗碼沒有改寫。
+
+需另外重跑薄截面與交換格式時，請在獨立副本執行 `qa_model.py`、`check_features.py`、`verify_exchange.py`（需 lib3mf SDK）。參數程式是編輯來源；STL 不保存語意零件。交付色彩是展示材質，未指定印表機或多料耗材。
+
+[2026-10-21 校級交付校驗清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/224c6f9e38defe0f64e587350dc8be6afa80da4f/%E5%9C%8B%E7%AB%8B%E6%9D%B1%E8%8F%AF%E5%A4%A7%E5%AD%B8/SHA256SUMS_ZHONGXING_20261021.txt) 僅適用於該次交付的目錄，不是現行檔案清單。
