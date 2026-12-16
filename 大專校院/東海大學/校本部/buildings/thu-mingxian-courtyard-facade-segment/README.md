@@ -4,13 +4,13 @@
 
 ## 實際網格預覽
 
-縮圖採 WebP，點圖可開啟同角度原尺寸的 PNG。
+點擊縮圖可開啟同角度、原尺寸的無失真 WebP。
 
 | 主視角 | 正立面 | 俯視 |
 |---|---|---|
-| [![實際模型](../../../../../docs/display/catalog/thu-mingxian-courtyard-facade-segment-640.webp)](previews/front.png?raw=true)<br>實際模型 | [![正立面](display/front_elevation-640.webp)](previews/front_elevation.png?raw=true)<br>正立面 | [![俯視](display/top-640.webp)](previews/top.png?raw=true)<br>俯視 |
+| [![實際模型](../../../../../docs/display/catalog/thu-mingxian-courtyard-facade-segment-640.webp)](previews/front.webp?raw=true)<br>實際模型 | [![正立面](display/front_elevation-640.webp)](previews/front_elevation.webp?raw=true)<br>正立面 | [![俯視](display/top-640.webp)](previews/top.webp?raw=true)<br>俯視 |
 
-[人工背截面](previews/rear.png) · [左端](previews/left_end.png) · [格柵局部](previews/entry_detail.png)
+[人工背截面](previews/rear.webp) · [左端](previews/left_end.webp) · [格柵局部](previews/entry_detail.webp)
 
 ## 模型與來源界線
 - 實尺寸未知；名義單位經5.5 mm縮放，僅為照片比例近似，不能換算實物尺度。
