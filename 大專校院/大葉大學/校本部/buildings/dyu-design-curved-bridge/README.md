@@ -4,10 +4,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![上部橋體](display/front-640.webp)](previews/front.png) | [![front_elevation](display/front_elevation-640.webp)](previews/front_elevation.png) | [![背面斜視](display/rear-640.webp)](previews/rear.png) |
-| 上部橋體 | 正立面 | 背面斜視 |
-| [![left_end](display/left_end-640.webp)](previews/left_end.png) | [![俯視](display/top-640.webp)](previews/top.png) | [![entry_detail](display/entry_detail-640.webp)](previews/entry_detail.png) |
-| 端部 | 俯視 | 入口細部 |
+| [![上部橋體](display/front-640.webp)](previews/front.webp)<br>上部橋體 | [![正立面](display/front_elevation-640.webp)](previews/front_elevation.webp)<br>正立面 | [![背面斜視](display/rear-640.webp)](previews/rear.webp)<br>背面斜視 |
+| [![端部](display/left_end-640.webp)](previews/left_end.webp)<br>端部 | [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 | [![入口細部](display/entry_detail-640.webp)](previews/entry_detail.webp)<br>入口細部 |
+
+點選縮圖可開啟 1200 × 900 無失真 WebP。[現行像素校驗](PREVIEW-PIXELS.json) · [歷史原 PNG](https://github.com/hplin50643/taiwan-buildings-3d/tree/d402b006e74f0758866e93dff1c003e46e08a845/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%A4%A7%E8%91%89%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/dyu-design-curved-bridge/previews)。
 
 官方公開外觀拼圖及校園 360 全景支持的來源約束展示模型。保留整跨雙黃側拱、多道上方橫桿、圓直桿、直線綠橋面及兩側灰白格柵；上方**沒有屋頂**。不擴張到相接校舍。
 
