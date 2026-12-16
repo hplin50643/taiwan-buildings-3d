@@ -8,10 +8,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![代表斜視](../../../../../docs/display/catalog/e819921ecf2626fa7766bcc3-640.webp)](previews/front.png)<br>**代表斜視** | [![教室側](display/rear-640.webp)](previews/rear.png)<br>**教室側** | [![看臺側正立面](display/elevation-640.webp)](previews/elevation.png)<br>**看臺側正立面** |
-| [![另一側斜視](display/left_oblique-640.webp)](previews/left_oblique.png)<br>**另一側斜視** | [![俯視](display/top-640.webp)](previews/top.png)<br>**俯視** | [![中央看臺細節](display/central_detail-640.webp)](previews/central_detail.png)<br>**中央看臺細節** |
+| [![代表斜視](../../../../../docs/display/catalog/e819921ecf2626fa7766bcc3-640.webp)](previews/front.webp)<br>**代表斜視** | [![教室側](display/rear-640.webp)](previews/rear.webp)<br>**教室側** | [![看臺側正立面](display/elevation-640.webp)](previews/elevation.webp)<br>**看臺側正立面** |
+| [![另一側斜視](display/left_oblique-640.webp)](previews/left_oblique.webp)<br>**另一側斜視** | [![俯視](display/top-640.webp)](previews/top.webp)<br>**俯視** | [![中央看臺細節](display/central_detail-640.webp)](previews/central_detail.webp)<br>**中央看臺細節** |
 
-全部是交付網格的實際 Blender Cycles 渲染，不是 AI 示意圖。代表斜視採 yaw 36.87°、elevation 23.43°，完整底座入鏡。`front` 是本模型選定的看臺側代表視角，不聲稱地理正北或原照片「正面」。另附 `grandstand_overview.png` 與 `rear_detail.png`。
+全部是交付網格的實際 Blender Cycles 渲染，不是 AI 示意圖。代表斜視採 yaw 36.87°、elevation 23.43°，完整底座入鏡。`front` 是本模型選定的看臺側代表視角，不聲稱地理正北或原照片「正面」。另附全解析度 [看臺總覽](previews/grandstand_overview.webp) 與 [教室側細節](previews/rear_detail.webp)。
 
 ## 檔案
 
@@ -40,8 +40,7 @@ Python 需 `numpy`、`trimesh`、`manifold3d`；Blender 4.3.2。
 ```sh
 python build_model.py
 python validate_model.py
-blender -b -t 4 --python-exit-code 1 --python render_model.py
 blender -b -t 4 --python-exit-code 1 --python verify_scene.py
 ```
 
-詳見 `SOURCES.md`、`QA.md` 與 `qa/`。原 DWG、PDF、官照、來源圖面渲染及裁圖不在本交付資料夾，亦不得混入公開模型包。
+在套件目錄執行 `sha256sum -c SHA256SUMS` 可檢查現行檔案。若要獨立重繪核對，安裝 Pillow 後執行 `python verify_webp_previews.py --rebuild`，重繪 PNG 只寫入暫存。詳見 [SOURCES.md](SOURCES.md)、[QA.md](QA.md) 與 `qa/`。原 DWG、PDF、官照、來源圖面渲染及裁圖不在本交付資料夾，亦不得混入公開模型包。
