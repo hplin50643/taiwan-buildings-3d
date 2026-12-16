@@ -16,11 +16,17 @@ Blend重開核頂點／面／材料，實際改一頂點及一材質顏色與Alp
 六作者外照、六NLSC原磚及原像素拼圖親看，25來源檔hash核過，六磚重拼與PNG像素精確一致。來源只作研究，不在交付包。教育部原頁核私立專科、三芝校區；非馬偕醫學大學。2019完工不是拍攝日，NLSC2024不是已證實航拍年；選無PV版本。屋脊窄平頂和階梯／欄板為製作加厚，後細窗及坡地收口近似，原始比例未測量。
 
 ## 重跑
-Python：numpy、trimesh、manifold3d、shapely、rtree；交換驗證另需lib3mf。Blender 4.3.2 CPU Cycles固定seed0、48samples、1200²；渲染strip文字日期metadata，保留像素。
+Python：numpy、trimesh、manifold3d、shapely、rtree、Pillow；交換驗證另需lib3mf。Blender 4.3.2 CPU Cycles固定seed0、48samples、1200²；渲染strip文字日期metadata，保留像素。
 ```sh
-python build_model.py
-blender -b -t 4 --python-exit-code 1 --python render_model.py
+sha256sum -c CHECKSUMS.sha256
+python verify_webp_previews.py
 python run_all_checks.py --lib3mf-python /path/to/python-with-lib3mf
 python rebuild.py --output /new/empty/output
 ```
 本工作環境幾何用 `modeling-toolchain/.venv/bin/python`，lib3mf用預設python；不可誤報同一環境都有lib3mf。獨立外觀終審另見 `qa/independent-appearance-review.json`。庫發布、同步數量與Library狀態由父代理另行處理。
+
+## 現行展示圖與校驗
+
+5 張全尺寸無失真 WebP 與原 PNG 的 RGBA 完全相同。現行檔案與像素驗證見 [SHA-256 清單](CHECKSUMS.sha256) 與 [WebP 像素、檔案及原 PNG 摘要](webp-preview-proof.json)。隔離重建只在新目錄生成中間 PNG，核對 4 個核心檔、5 張原 PNG 編碼及現行 WebP 的像素，不寫回交付資料夾。重開 Blender 場景也仍核對正面原 PNG 的原始編碼摘要。
+
+原 `qa/isolated-rebuild.json`、`qa/render-manifest.json` 等保留當時 PNG 位元證據，不作現行檔案清單。見 [原 PNG 版本 SHA-256 清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/a7538530555b6ff6ed80d526ec00c82aba85a14e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%A6%AC%E5%81%95%E9%86%AB%E8%AD%B7%E7%AE%A1%E7%90%86%E5%B0%88%E7%A7%91%E5%AD%B8%E6%A0%A1/%E4%B8%89%E8%8A%9D%E6%A0%A1%E5%8D%80/buildings/mkc-common-building/CHECKSUMS.sha256) 與 [歷史重建紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/a7538530555b6ff6ed80d526ec00c82aba85a14e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%A6%AC%E5%81%95%E9%86%AB%E8%AD%B7%E7%AE%A1%E7%90%86%E5%B0%88%E7%A7%91%E5%AD%B8%E6%A0%A1/%E4%B8%89%E8%8A%9D%E6%A0%A1%E5%8D%80/buildings/mkc-common-building/qa/isolated-rebuild.json)。
