@@ -10,12 +10,12 @@
 
 ## 模型預覽
 
-展示圖採用 WebP；點選可開啟原尺寸 PNG。重建與校驗保留原 PNG，不受此展示變更影響。
+點擊縮圖可開啟 1200 × 1200 的無失真 WebP。
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面](../../../../../docs/display/catalog/c054d0b32bc564ec0b920a04-640.webp)](previews/front.png)<br>正面 | [![背面](display/rear-640.webp)](previews/rear.png)<br>背面 | [![正立面](display/elevation-640.webp)](previews/elevation.png)<br>正立面 |
-| [![左斜視](display/left_oblique-640.webp)](previews/left_oblique.png)<br>左斜視 | [![俯視](display/top-640.webp)](previews/top.png)<br>俯視 |  |
+| [![正面](../../../../../docs/display/catalog/c054d0b32bc564ec0b920a04-640.webp)](previews/front.webp)<br>正面 | [![背面](display/rear-640.webp)](previews/rear.webp)<br>背面 | [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |
+| [![左斜視](display/left_oblique-640.webp)](previews/left_oblique.webp)<br>左斜視 | [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 |  |
 
 ## 重要範圍
 中央四級石面使用簡化分條材質，無逐塊石數承諾。動態水全部省略；中央最上平面及水面下水平封底為模型封閉展示處理，**不是測繪池底/真實池深/基礎/噴嘴復原**。仍保留外圈至中央的開放環槽負空間，沒有把池面填成高臺。顏色受光線影響；未知水下設施、周圍校舍與環境人物均不造。
@@ -23,17 +23,12 @@
 採作者報稱 2026-04-22 現地影片（2026-04-24 發表）及拍攝日未知的官方照片一致外觀；始建/改造年份未知。來源詳 `SOURCES.md`/`sources.json`。
 
 ## 重建與驗證
-Python 依賴見 `requirements.txt`，另需 Blender 4.3.2+；lib3mf 可在獨立 Python 安裝，設定 BUILD_PYTHON 指向建模 Python。
+Python 依賴見 `requirements.txt`，另需 Blender 4.3.2+。若 lib3mf 安裝在另一個 Python 環境，加上 `--exchange-python /path/to/python-with-lib3mf`。
 
 ```sh
-python build_model.py
-blender -b -t 4 --python-exit-code 1 --python render_model.py
-python qa_model.py
-python check_features.py
-python verify_exchange.py
-blender -b -t 4 --python-exit-code 1 --python verify_scene.py
-blender -b -t 4 --python-exit-code 1 --python verify_render.py
-python rebuild.py --output /new/empty/directory --blender blender
+sha256sum -c SHA256SUMS
+python verify_webp_previews.py
+python run_all_checks.py --rebuild-dir /new/empty/directory --blender blender
 ```
 
-拓樸、切片和局部探針報告並不等於已實印、全面最小壁厚或免支撐認證。詳 `QA.md`。
+重建只在新目錄生成中間 PNG，核對原圖編碼摘要與現行 WebP 的解碼像素，不寫回交付資料夾。拓樸、切片和局部探針報告並不等於已實印、全面最小壁厚或免支撐認證。詳 `QA.md`。
