@@ -25,10 +25,10 @@
 
 | 視角一 | 視角二 | 視角三 |
 |---|---|---|
-| [![大華橋上部橋體模型](previews/front-640.webp)](previews/front.png "放大：大華橋上部橋體模型")<br>大華橋上部橋體模型 | [![正立面](previews/front_elevation-640.webp)](previews/front_elevation.png "放大：正立面")<br>正立面 | [![背面斜視](previews/rear-640.webp)](previews/rear.png "放大：背面斜視")<br>背面斜視 |
-| [![端部側面](previews/left_end-640.webp)](previews/left_end.png "放大：端部側面")<br>端部側面 | [![俯視](previews/top-640.webp)](previews/top.png "放大：俯視")<br>俯視 | [![入口近景](previews/entry_detail-640.webp)](previews/entry_detail.png "放大：入口近景")<br>入口近景 |
+| [![大華橋上部橋體模型](previews/front-640.webp)](previews/front.webp "放大：大華橋上部橋體模型")<br>大華橋上部橋體模型 | [![正立面](previews/front_elevation-640.webp)](previews/front_elevation.webp "放大：正立面")<br>正立面 | [![背面斜視](previews/rear-640.webp)](previews/rear.webp "放大：背面斜視")<br>背面斜視 |
+| [![端部側面](previews/left_end-640.webp)](previews/left_end.webp "放大：端部側面")<br>端部側面 | [![俯視](previews/top-640.webp)](previews/top.webp "放大：俯視")<br>俯視 | [![入口近景](previews/entry_detail-640.webp)](previews/entry_detail.webp "放大：入口近景")<br>入口近景 |
 
-點選 WebP 縮圖可開啟原尺寸模型渲染圖。
+點選 WebP 縮圖可開啟 1200 × 900 的無失真 WebP。[現行像素校驗](PREVIEW-PIXELS.json)；[原始 PNG（歷史版本）](https://github.com/hplin50643/taiwan-buildings-3d/tree/261bb738f8297916cb505e00de52d05122796c1a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%95%8F%E5%AF%A6%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mitust-dahua-bridge/previews)。
 
 
 薄吊桿及微細連接省略。側拱腳與橋板接法是作者名義連通處理，不是現場基礎或工程結構的證明。
