@@ -4,10 +4,10 @@
 
 | 實際模型 | 實際模型 | 實際模型 |
 | :---: | :---: | :---: |
-| [![總覽](../../../../../docs/display/catalog/b8ef919f211c18a237c7a643-640.webp)](previews/front.png?raw=true)<br>總覽 | [![正立面](previews/readme-front_elevation-640.webp)](previews/front_elevation.png?raw=true)<br>正立面 | [![模型背側非實拍證實](previews/readme-campus_side-640.webp)](previews/campus_side.png?raw=true)<br>模型背側非實拍證實 |
-| [![側面](previews/readme-side-640.webp)](previews/side.png?raw=true)<br>側面 | [![模型頂視](previews/top.webp)](previews/top.webp?raw=true)<br>模型頂視 | [![車阻近似](previews/readme-barrier_detail-640.webp)](previews/barrier_detail.png?raw=true)<br>車阻近似 |
+| [![總覽](../../../../../docs/display/catalog/b8ef919f211c18a237c7a643-640.webp)](previews/front.webp?raw=true)<br>總覽 | [![正立面](previews/readme-front_elevation-640.webp)](previews/front_elevation.webp?raw=true)<br>正立面 | [![模型背側非實拍證實](previews/readme-campus_side-640.webp)](previews/campus_side.webp?raw=true)<br>模型背側非實拍證實 |
+| [![側面](previews/readme-side-640.webp)](previews/side.webp?raw=true)<br>側面 | [![模型頂視](previews/top.webp)](previews/top.webp?raw=true)<br>模型頂視 | [![車阻近似](previews/readme-barrier_detail-640.webp)](previews/barrier_detail.webp?raw=true)<br>車阻近似 |
 
-其中 5 張改用最長邊 640 像素的 WebP 縮圖。點圖可開啟對應的原尺寸檔；視角、原檔、模型與 QA 證據不變。
+其中 5 張改用最長邊 640 像素的 WebP 縮圖。點圖可開啟對應的原尺寸檔；無損 WebP 保留原 PNG 的完整 RGBA 像素。[替換前的預覽目錄](https://github.com/hplin50643/taiwan-buildings-3d/tree/2eea19f8bec17c09e5e8536375716b59ee54bcec/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E5%A4%A7%E5%AD%B8/%E6%A5%A0%E6%A2%93%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nuk-west-gate-core/previews)可供核對原檔。
 
 官方歷史照片支持的有界入口構造近似，不是獨立館舍，不含背景綜合第一大樓、整條道路或西門全景。四張照片未標攝影日期，不能當作2026現況。
 

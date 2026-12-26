@@ -4,10 +4,10 @@
 
 | 實際模型 | 實際模型 | 實際模型 |
 | :---: | :---: | :---: |
-| [![主視角](../../../../../docs/display/catalog/91ef9ea1d76d29a6fde71732-640.webp)](previews/front.png?raw=true)<br>主視角 | [![主入口立面](previews/readme-front_elevation-640.webp)](previews/front_elevation.png?raw=true)<br>主入口立面 | [![推定另一短端局部](previews/readme-inferred_rear-640.webp)](previews/inferred_rear.png?raw=true)<br>推定另一短端局部 |
-| [![遮蔽長側中性處理](previews/readme-neutral_long_side-640.webp)](previews/neutral_long_side.png?raw=true)<br>遮蔽長側中性處理 | [![頂視圖](previews/top.webp)](previews/top.webp?raw=true)<br>頂視圖 | [![方罩細節](previews/roof_detail.webp)](previews/roof_detail.webp?raw=true)<br>方罩細節 |
+| [![主視角](../../../../../docs/display/catalog/91ef9ea1d76d29a6fde71732-640.webp)](previews/front.webp?raw=true)<br>主視角 | [![主入口立面](previews/readme-front_elevation-640.webp)](previews/front_elevation.webp?raw=true)<br>主入口立面 | [![推定另一短端局部](previews/readme-inferred_rear-640.webp)](previews/inferred_rear.webp?raw=true)<br>推定另一短端局部 |
+| [![遮蔽長側中性處理](previews/readme-neutral_long_side-640.webp)](previews/neutral_long_side.webp?raw=true)<br>遮蔽長側中性處理 | [![頂視圖](previews/top.webp)](previews/top.webp?raw=true)<br>頂視圖 | [![方罩細節](previews/roof_detail.webp)](previews/roof_detail.webp?raw=true)<br>方罩細節 |
 
-其中 4 張改用最長邊 640 像素的 WebP 縮圖。點圖可開啟對應的原尺寸檔；視角、原檔、模型與 QA 證據不變。
+其中 4 張改用最長邊 640 像素的 WebP 縮圖。點圖可開啟對應的原尺寸檔；無損 WebP 保留原 PNG 的完整 RGBA 像素。[替換前的預覽目錄](https://github.com/hplin50643/taiwan-buildings-3d/tree/2eea19f8bec17c09e5e8536375716b59ee54bcec/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E5%A4%A7%E5%AD%B8/%E6%A5%A0%E6%A2%93%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nuk-sewage-main/previews)可供核對原檔。
 
 此模型只呈現官方歷史照片中的地上主建物，不是整座污水／中水處理場、現況測繪、精確全棟復原或運作設備模型。沒有地下池槽、前方花台／水池、管路、植栽及室內機電。未攝清楚的長側採中性封閉，不能把空白牆當成已確認的實景。
 

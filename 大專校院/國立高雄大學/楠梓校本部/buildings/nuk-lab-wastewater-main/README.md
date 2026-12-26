@@ -4,10 +4,10 @@
 
 | 實際模型 | 實際模型 | 實際模型 |
 | :---: | :---: | :---: |
-| [![主視角](../../../../../docs/display/catalog/3903252223e09c58c8c9bb89-640.webp)](previews/front.png?raw=true)<br>主視角 | [![正立面](previews/readme-front_elevation-640.webp)](previews/front_elevation.png?raw=true)<br>正立面 | [![已見短端](previews/readme-observed_left-640.webp)](previews/observed_left.png?raw=true)<br>已見短端 |
-| [![未見背面中性處理](previews/neutral_rear.webp)](previews/neutral_rear.webp?raw=true)<br>未見背面中性處理 | [![頂視圖](previews/top.webp)](previews/top.webp?raw=true)<br>頂視圖 | [![圓形屋突](previews/readme-drum_detail-640.webp)](previews/drum_detail.png?raw=true)<br>圓形屋突 |
+| [![主視角](../../../../../docs/display/catalog/3903252223e09c58c8c9bb89-640.webp)](previews/front.webp?raw=true)<br>主視角 | [![正立面](previews/readme-front_elevation-640.webp)](previews/front_elevation.webp?raw=true)<br>正立面 | [![已見短端](previews/readme-observed_left-640.webp)](previews/observed_left.webp?raw=true)<br>已見短端 |
+| [![未見背面中性處理](previews/neutral_rear.webp)](previews/neutral_rear.webp?raw=true)<br>未見背面中性處理 | [![頂視圖](previews/top.webp)](previews/top.webp?raw=true)<br>頂視圖 | [![圓形屋突](previews/readme-drum_detail-640.webp)](previews/drum_detail.webp?raw=true)<br>圓形屋突 |
 
-其中 4 張改用最長邊 640 像素的 WebP 縮圖。點圖可開啟對應的原尺寸檔；視角、原檔、模型與 QA 證據不變。
+其中 4 張改用最長邊 640 像素的 WebP 縮圖。點圖可開啟對應的原尺寸檔；無損 WebP 保留原 PNG 的完整 RGBA 像素。[替換前的預覽目錄](https://github.com/hplin50643/taiwan-buildings-3d/tree/2eea19f8bec17c09e5e8536375716b59ee54bcec/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E5%A4%A7%E5%AD%B8/%E6%A5%A0%E6%A2%93%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nuk-lab-wastewater-main/previews)可供核對原檔。
 
 僅呈現官方舊頁所見的地上主建物，非整座實驗廢水處理設施、現況測繪或精確全棟復原。不含地下池槽、機電、管路、旁側貨櫃屋及前方整片廣場／擋土牆。未見背面和另一短端以中性封閉處理，不能把空白牆當作已確認無窗。
 

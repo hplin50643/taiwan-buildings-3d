@@ -359,7 +359,7 @@ def new_card(root,page):
     # an exact-pixel full-size WebP. Keep that colour view before the old mono.
     if root=='大專校院/文藻外語大學/校本部/buildings/wzu-administration':
         front_options.append(root+'/appearance/display/full/front.webp')
-    front_options.append(root+'/previews/front.png')
+    front_options.extend(root+f'/previews/front.{suffix}' for suffix in ('png', 'webp'))
     preview=next((p for p in front_options if p in FILES),None)
     if not preview:
         for source,source_page in [(read(page),page),(text,rd)]:
