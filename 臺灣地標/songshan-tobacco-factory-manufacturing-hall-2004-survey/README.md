@@ -4,11 +4,11 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![北西](../../docs/display/catalog/97d0235016d0799299925fb1-640.webp)](previews/front.png?raw=true)<br>北西整體 | [![南東](previews/rear-640.webp)](previews/rear.png?raw=true)<br>南東整體 | [![西面](previews/west_elevation-640.webp)](previews/west_elevation.png?raw=true)<br>西立面 |
-| [![東面](previews/east_elevation-640.webp)](previews/east_elevation.png?raw=true)<br>東立面 | [![北面](previews/north_elevation-640.webp)](previews/north_elevation.png?raw=true)<br>推定北立面 | [![南面](previews/south_elevation-640.webp)](previews/south_elevation.png?raw=true)<br>推定南立面 |
-| [![俯視](previews/top-640.webp)](previews/top.png?raw=true)<br>屋頂與三庭院 | [![禮堂](previews/hall_detail-640.webp)](previews/hall_detail.png?raw=true)<br>西中央禮堂局部（刻意裁切） | [![院落](previews/court_detail-640.webp)](previews/court_detail.png?raw=true)<br>大庭院局部（刻意裁切） |
+| [![北西](../../docs/display/catalog/97d0235016d0799299925fb1-640.webp)](previews/front.webp?raw=true)<br>北西整體 | [![南東](previews/rear-640.webp)](previews/rear.webp?raw=true)<br>南東整體 | [![西面](previews/west_elevation-640.webp)](previews/west_elevation.webp?raw=true)<br>西立面 |
+| [![東面](previews/east_elevation-640.webp)](previews/east_elevation.webp?raw=true)<br>東立面 | [![北面](previews/north_elevation-640.webp)](previews/north_elevation.webp?raw=true)<br>推定北立面 | [![南面](previews/south_elevation-640.webp)](previews/south_elevation.webp?raw=true)<br>推定南立面 |
+| [![俯視](previews/top-640.webp)](previews/top.webp?raw=true)<br>屋頂與三庭院 | [![禮堂](previews/hall_detail-640.webp)](previews/hall_detail.webp?raw=true)<br>西中央禮堂局部（刻意裁切） | [![院落](previews/court_detail-640.webp)](previews/court_detail.webp?raw=true)<br>大庭院局部（刻意裁切） |
 
-展示圖取自現行模型，縮圖最大邊為 640 像素；點圖可查看同角度的 1800 × 950 原始 PNG。
+展示圖取自現行模型，縮圖最大邊為 640 像素；點圖可查看同角度的 1800 × 950 原尺寸 WebP。
 
 ## 對象與時期
 
@@ -40,3 +40,5 @@
 [STL](model.stl) · [彩色3MF](model.3mf) · [BLEND](scene.blend) · [腳本](build_model.py) · [重建](REBUILD.md) · [來源](SOURCES.md) · [QA](QA.json) · [場景QA](BLEND-QA.json) · [獨立45項](review/model-independent-check.json) · [九視圖](review/visual-review.json) · [乾淨重建](REBUILD-QA.json)
 
 來源PDF、照片、裁圖與私人材料不在公開包，也沒有當貼圖。數位封閉／格式驗證不等於完整史實復原。
+
+> 現行預覽請依 [WebP 校驗](../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/songshan-tobacco-factory-manufacturing-hall-2004-survey/README.md)。

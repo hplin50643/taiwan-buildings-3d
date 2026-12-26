@@ -2,12 +2,12 @@
 
 ## 模型預覽
 
-點擊 WebP 縮圖可開啟原尺寸 PNG；原始 PNG 保留供重建與校驗。
+點擊 WebP 縮圖可開啟原尺寸 WebP；原始 PNG 保留供重建與校驗。
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![七柱三門與弧形入口](../../../../../docs/display/catalog/354711db2458ccb1a15dc1e0-640.webp)](previews/front.png?raw=true)<br>八材質中央局部外觀 | [![背板僅為模型封閉面](display/rear-640.webp)](previews/rear.png?raw=true)<br>背部與側向裁切界面 | [![弧形局部與低階平台](display/top-640.webp)](previews/top.png?raw=true)<br>俯視：估計曲率與段落範圍 |
-| [![台座、七柱、後板與弧簷](display/exploded-640.webp)](previews/exploded.png?raw=true)<br>四種零件／十實件，非列印排版 |  |  |
+| [![七柱三門與弧形入口](../../../../../docs/display/catalog/354711db2458ccb1a15dc1e0-640.webp)](previews/front.webp?raw=true)<br>八材質中央局部外觀 | [![背板僅為模型封閉面](display/rear-640.webp)](previews/rear.webp?raw=true)<br>背部與側向裁切界面 | [![弧形局部與低階平台](display/top-640.webp)](previews/top.webp?raw=true)<br>俯視：估計曲率與段落範圍 |
+| [![台座、七柱、後板與弧簷](display/exploded-640.webp)](previews/exploded.webp?raw=true)<br>四種零件／十實件，非列印排版 |  |  |
 
 依兩張互補實景照片製作的**中央局部外觀模型**，選取連續七柱、六柱間與三處入口，含弧簷及近前低階平台。左右、背部與頂部均為明示裁切面；不是完整柱廊、整棟教學樓或全校模型。外觀、幾何與八材質配色完成，**尚未 FFF 切片、實體試印或試合，不能視為已驗證可印檔**。
 
@@ -45,3 +45,5 @@
 解析承托篩檢仍保留**柱原型 2 個、弧簷 2 個旗標**；同一柱原型使用七次，不能把四個原型旗標當成十實件全部風險數。此為截面面積篩檢，不是 FFF 切片或無支撐保證。底座、柱與背板及簷帶的名義接觸不等於膠合強度、公差、支撐清除或實物組裝驗證。
 
 [SHA256SUMS](SHA256SUMS)／[檔案雜湊清單](PACKAGE-SHA256.json)。原圖只作私人研究參考，不隨模型散布；公開內容僅含原創模型、預覽、源碼與來源事實／連結。
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%80%E8%B2%AB%E9%81%93%E5%B4%87%E5%BE%B7%E5%AD%B8%E9%99%A2/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/iktcds-curved-entrance-section/README.md)。

@@ -17,10 +17,10 @@
 
 | 整體 | 反向 | 正面 |
 |---|---|---|
-| ![整體](preview.png) | ![反向](rear.png) | ![正面](front.png) |
-| ![後面](back.png) | ![西面](west.png) | ![東面](east.png) |
-| ![屋頂](top.png) | ![入口](entry-detail.png) | ![內庭](courtyard-detail.png) |
-| ![屋面](roof-detail.png) | | |
+| ![整體](preview.webp) | ![反向](rear.webp) | ![正面](front.webp) |
+| ![後面](back.webp) | ![西面](west.webp) | ![東面](east.webp) |
+| ![屋頂](top.webp) | ![入口](entry-detail.webp) | ![內庭](courtyard-detail.webp) |
+| ![屋面](roof-detail.webp) | | |
 
 ## 可用檔案與限制
 
@@ -47,16 +47,16 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面（實際 STL）<br>![正面](previews/front.png) | 背面（實際 STL）<br>![背面](previews/rear.png) |  |
+| 正面（實際 STL）<br>![正面](previews/front.webp) | 背面（實際 STL）<br>![背面](previews/rear.webp) |  |
 
 山下校區。本件為依公開實拍與官方平面外輪廓自建的完整建物外觀近似模型，不是測繪、BIM或結構工程資料。
 
 
-[俯視圖](previews/top.png) · [正立面](previews/elevation.png)
+[俯視圖](previews/top.webp) · [正立面](previews/elevation.webp)
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 俯視圖<br>![俯視圖](previews/top.png) | 正立面<br>![正立面](previews/elevation.png) |  |
+| 俯視圖<br>![俯視圖](previews/top.webp) | 正立面<br>![正立面](previews/elevation.webp) |  |
 
 ## 特徵與證據限制
 
@@ -95,3 +95,5 @@
 ## 2026-11-18 下層結構柱外側四面有限修正
 
 原 508/510/524/526 四面由鋁框代理 1 改為既有灰洗石族 0；原四正面保留、其餘 1,022 面及幾何不變。合計 36 mm² 是模型域面積，不是照片量測。採同一結構柱材族連續推論，不宣稱原圖完整證實回深或現況。完整限制、SHA 鎖定重建、孤立 Material 保存旗標及驗證見 [PIER-SIDES-CONTINUITY.md](PIER-SIDES-CONTINUITY.md)。舊色碼重跑會退回四側舊色；本輪入口為 `rebuild_pier_sides.py`。公開包不含第三方原照片。
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%94%BF%E6%B2%BB%E5%A4%A7%E5%AD%B8/%E5%B1%B1%E4%B8%8B%E6%A0%A1%E5%8D%80/buildings/nccu-zhixi/README.md)。

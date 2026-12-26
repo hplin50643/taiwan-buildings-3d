@@ -10,7 +10,7 @@
 2025年建成外觀的原創比例近似模型。單件全樓主體與周邊高低地景示意，不代表全校區已完成。本輪僅更新外觀材質，原幾何與62跨層警示／3類既有例外均保留；本版已完成外觀重建與匯出格式核驗。
 
 
-[頂圖](previews/appearance-top.png) · [STL](model.stl) · [新配色Blend](appearance.blend) · [彩色3MF](appearance.3mf) · [鳥瞰](previews/appearance-aerial.png) · [來源](sources.json) · [QA](QA.md)
+[頂圖](previews/appearance-top.webp) · [STL](model.stl) · [新配色Blend](appearance.blend) · [彩色3MF](appearance.3mf) · [鳥瞰](previews/appearance-aerial.webp) · [來源](sources.json) · [QA](QA.md)
 
 
 ## 模型範圍與證據限制

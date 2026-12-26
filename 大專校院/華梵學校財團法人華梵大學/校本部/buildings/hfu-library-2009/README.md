@@ -4,12 +4,12 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 |---|---|---|
-| [![前斜視](../../../../../docs/display/catalog/c920cc169d23e4e76717c2ac-640.webp)](preview.png?raw=true)<br>**前斜視** | [![後斜視](display/rear-640.webp)](rear.png?raw=true)<br>**後斜視** | [![正面](display/front-640.webp)](front.png?raw=true)<br>**正面** |
-| [![背面](display/back-640.webp)](back.png?raw=true)<br>**背面** | [![西側](display/west-640.webp)](west.png?raw=true)<br>**西側** | [![東側](display/east-640.webp)](east.png?raw=true)<br>**東側** |
-| [![頂視](display/top-640.webp)](top.png?raw=true)<br>**頂視** | [![兩長簷](display/entry-detail-640.webp)](entry-detail.png?raw=true)<br>**兩長簷** | [![左簷端](display/facade-detail-640.webp)](facade-detail.png?raw=true)<br>**左簷端** |
-| [![右簷端](display/roof-detail-640.webp)](roof-detail.png?raw=true)<br>**右簷端** | | |
+| [![前斜視](../../../../../docs/display/catalog/c920cc169d23e4e76717c2ac-640.webp)](preview.webp?raw=true)<br>**前斜視** | [![後斜視](display/rear-640.webp)](rear.webp?raw=true)<br>**後斜視** | [![正面](display/front-640.webp)](front.webp?raw=true)<br>**正面** |
+| [![背面](display/back-640.webp)](back.webp?raw=true)<br>**背面** | [![西側](display/west-640.webp)](west.webp?raw=true)<br>**西側** | [![東側](display/east-640.webp)](east.webp?raw=true)<br>**東側** |
+| [![頂視](display/top-640.webp)](top.webp?raw=true)<br>**頂視** | [![兩長簷](display/entry-detail-640.webp)](entry-detail.webp?raw=true)<br>**兩長簷** | [![左簷端](display/facade-detail-640.webp)](facade-detail.webp?raw=true)<br>**左簷端** |
+| [![右簷端](display/roof-detail-640.webp)](roof-detail.webp?raw=true)<br>**右簷端** | | |
 
-展示圖沿用本版模型的同角度 WebP，點圖可開啟全尺寸 PNG。模型、原圖和局部補色限制不變。
+展示圖沿用本版模型的同角度 WebP，點圖可開啟原尺寸 WebP。模型、原圖和局部補色限制不變。
 
 [展示圖來源與校驗](display/render-proof.json) · [現行檔案校驗](CONTINUOUS-FASCIA-SHA256SUMS)。如需核對更換展示圖前的文件，請使用[固定版本的校驗清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/d71dd71b155a10f657d0c411033b75b68826221b/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%8F%AF%E6%A2%B5%E5%AD%B8%E6%A0%A1%E8%B2%A1%E5%9C%98%E6%B3%95%E4%BA%BA%E8%8F%AF%E6%A2%B5%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hfu-library-2009/CONTINUOUS-FASCIA-SHA256SUMS)；[上一輪右返面交付的校驗範圍](https://github.com/hplin50643/taiwan-buildings-3d/blob/d71dd71b155a10f657d0c411033b75b68826221b/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%8F%AF%E6%A2%B5%E5%AD%B8%E6%A0%A1%E8%B2%A1%E5%9C%98%E6%B3%95%E4%BA%BA%E8%8F%AF%E6%A2%B5%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hfu-library-2009/CHECKSUM-SCOPE.md)與原歷史檔維持不變。
 
@@ -25,7 +25,7 @@
 
 南照原 EXIF 2008:05:18 11:18:44 早於 2009-10-30 啟用記錄；相機時鐘與時區未獨立驗證，不視為已證竣工後照或 2026 現況。四亭與廣欽紀念圖書館仍是同棟 count_delta=0。原 77 方柱段、2 圓柱與 2053 跨層 loss 記錄不混淆；原 268 抽層、2804 多邊形、25 全層>1%、全層最大3.157475829520%、分量最大3.251605705027986%、角外非零殘差及有限厚度 probe 等原例外完整保留於下方原說明與舊 QA。本次不重簽全域列印/工程/強度合格，未實體試印、未重新做 FFF 切片，不可任意縮小。
 
-本次 QA 另存 qa-continuous-fascia，含兩道獨立域審核、新輸出複核、STL/NPZ/3MF 精確交換、lib3mf strict 與隔離改材往返、Blender 改材/改一點另存重開及交付場景重渲染 PNG 比對、ZIP 隔離重建和十視角檢查。模型重建由固定 SHA 公開 baseline NPZ、原 STL 與 palette 執行 build_continuous_fascia.py，不依賴私人圖片。原照片與來源 PDF 不打包、不貼圖或假定有再散布授權。
+本次 QA 另存 qa-continuous-fascia，含兩道獨立域審核、新輸出複核、STL/NPZ/3MF 精確交換、lib3mf strict 與隔離改材往返、Blender 改材/改一點另存重開及交付場景重渲染 原尺寸 WebP 比對、ZIP 隔離重建和十視角檢查。模型重建由固定 SHA 公開 baseline NPZ、原 STL 與 palette 執行 build_continuous_fascia.py，不依賴私人圖片。原照片與來源 PDF 不打包、不貼圖或假定有再散布授權。
 
 以下舊版數量與「不得延左」均保留為歷史範圍，新增左端的範圍與推論限制以本段及本次 QA 為準。
 
@@ -73,3 +73,5 @@
 HFU Library 2009 partial color. Only four original triangles on two complete south vertical eave fascias receive nominal gray;15098remain unknownneutral. Whole y=-63.1plane exactly equals two connected original rectangles. Original15102triangles and all33assets retained,noOBJ. Originalthreepresentationmaterials preserved in aliases/privatehistory; this is a source-gap variant,count0,not a newlymonochromebuilding.
 
 Original77squarepostsegments plus2roundcolumns are not the2053cross-layerlossrecords. Originalnonzerooutside-corner residuals,lossfractions andfiniteprobe limitations remain. Samegeometry identity and colorformat PASS do not certify globalprintability,physicalprint,strength or unrestrictedscale. Southphoto rawEXIF2008 predates2009opening; metadata unverified/nozone,not current2026. Fouropenpavilions remain oneboundedbuilding; roofs/glass/railproxies/mixedwalls/unknownback neutral. Sources private.
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%8F%AF%E6%A2%B5%E5%AD%B8%E6%A0%A1%E8%B2%A1%E5%9C%98%E6%B3%95%E4%BA%BA%E8%8F%AF%E6%A2%B5%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hfu-library-2009/README.md)。

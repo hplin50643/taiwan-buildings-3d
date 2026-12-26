@@ -16,13 +16,13 @@
 
 | 新正斜視 | 新來源角度 | 新立面 |
 | :---: | :---: | :---: |
-| ![彩色正斜視](appearance/front.png) | ![彩色來源角度](appearance/source-angle.png) | ![彩色立面](appearance/elevation.png) |
+| ![彩色正斜視](appearance/front.webp) | ![彩色來源角度](appearance/source-angle.webp) | ![彩色立面](appearance/elevation.webp) |
 | 新背向 | 新上視 | 新外觀下載 |
-| ![彩色背向](appearance/rear.png) | ![彩色上視](appearance/top.png) | [3MF](appearance.3mf) · [Blender](appearance.blend) |
+| ![彩色背向](appearance/rear.webp) | ![彩色上視](appearance/top.webp) | [3MF](appearance.3mf) · [Blender](appearance.blend) |
 
 | 新左側 | 新右側 | 同相機原圖 |
 | :---: | :---: | :---: |
-| ![左側](appearance/left.png) | ![右側](appearance/right.png) | [原正斜視](appearance-review-v2/original-front.png) · [原背向](appearance-review-v2/original-rear.png) |
+| ![左側](appearance/left.webp) | ![右側](appearance/right.webp) | [原正斜視](appearance-review-v2/original-front.png) · [原背向](appearance-review-v2/original-rear.png) |
 
 [本輪來源、原面界與限制](APPEARANCE.md) · [v2審核](appearance-review-v2/color-continuity-review.json)。四張舊模型圖保留原檔，但不再於README展示。原形狀／STL／scene及原列印警告不變。
 
@@ -78,3 +78,5 @@ Python3.12依 requirements.txt 安裝版本後執行 build_model.py；再用Blen
 [關渡校本部](../../README.md) · [國立臺北藝術大學](../../../README.md)
 
 重建與重跑驗證前，請先把本資料夾複製到可寫工作目錄。凍結套件不直接覆寫，修訂另建版本。
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%97%9D%E8%A1%93%E5%A4%A7%E5%AD%B8/%E9%97%9C%E6%B8%A1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tnua-teaching-bell-tower-section/README.md)。

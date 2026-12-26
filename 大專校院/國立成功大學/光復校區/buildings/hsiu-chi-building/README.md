@@ -16,8 +16,8 @@ PORTAL-WITHDRAWAL來源QA是固定pending快照，最終獨審另檔。以下原
 | :---: | :---: | :---: |
 | [![斜視](display/preview-640.webp)](display/preview.webp)<br>斜視 | [![背斜](display/rear-640.webp)](display/rear.webp)<br>背斜 | [![正面](display/front-640.webp)](display/front.webp)<br>正面 |
 | [![背面](display/back-640.webp)](display/back.webp)<br>背面 | [![左側](display/west-640.webp)](display/west.webp)<br>左側 | [![右側](display/east-640.webp)](display/east.webp)<br>右側 |
-| [![頂面](display/top-640.webp)](display/top.webp)<br>頂面 | [![入口](display/entry-detail-640.webp)](entry-detail.png)<br>入口 | [![立面](display/facade-detail-640.webp)](facade-detail.png)<br>立面 |
-| [![屋面](display/roof-detail-640.webp)](roof-detail.png)<br>屋面 |  |  |
+| [![頂面](display/top-640.webp)](display/top.webp)<br>頂面 | [![入口](display/entry-detail-640.webp)](entry-detail.webp)<br>入口 | [![立面](display/facade-detail-640.webp)](facade-detail.webp)<br>立面 |
+| [![屋面](display/roof-detail-640.webp)](roof-detail.webp)<br>屋面 |  |  |
 
 ## 原版說明與限制
 

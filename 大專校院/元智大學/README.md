@@ -8,7 +8,7 @@
 
 ## 五館既有範圍與警示
 
-[建物完整說明](校本部/buildings/yzu-building5-library-extension/README.md) · [STL](校本部/buildings/yzu-building5-library-extension/model.stl) · [Blend](校本部/buildings/yzu-building5-library-extension/scene.blend) · [原創源](校本部/buildings/yzu-building5-library-extension/build_model.py) · [頂圖](校本部/buildings/yzu-building5-library-extension/previews/top.png) · [來源](校本部/buildings/yzu-building5-library-extension/sources.json) · [QA](校本部/buildings/yzu-building5-library-extension/qa-summary.json)
+[建物完整說明](校本部/buildings/yzu-building5-library-extension/README.md) · [STL](校本部/buildings/yzu-building5-library-extension/model.stl) · [Blend](校本部/buildings/yzu-building5-library-extension/scene.blend) · [原創源](校本部/buildings/yzu-building5-library-extension/build_model.py) · [頂圖](校本部/buildings/yzu-building5-library-extension/previews/top.webp) · [來源](校本部/buildings/yzu-building5-library-extension/sources.json) · [QA](校本部/buildings/yzu-building5-library-extension/qa-summary.json)
 
 含底座123×150×54.3mm。保留西斜收大口、懸盒和圓柱、兩覆蓋中庭、南低擴建及獨立西南窄翼。北窗無證省略；東北停車坪為地面。31m主屋面／12.2m南翼等均為跨年影像配比，不是測繪分翼標高；低翼樹遮牆基與B1地腳仍未知。原照片／PDF不隨公開包散布。
 

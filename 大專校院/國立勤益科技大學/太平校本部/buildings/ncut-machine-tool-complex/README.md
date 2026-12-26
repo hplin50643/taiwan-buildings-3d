@@ -2,17 +2,17 @@
 
 ## 模型預覽
 
-十張展示縮圖使用 640 像素 WebP；點選仍可開啟同一角度原始 1200 × 900 PNG。原始 PNG 亦供原有重建校驗與歷史頁面使用，仍保留；[展示圖校驗清單](display/preview-proof.json)列出來源、尺寸與像素雜湊。
+十張展示縮圖使用 640 像素 WebP；點選仍可開啟同一角度原始 1200 × 900 原尺寸 WebP。原始 PNG 亦供原有重建校驗與歷史頁面使用，仍保留；[展示圖校驗清單](display/preview-proof.json)列出來源、尺寸與像素雜湊。
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 |---|---|---|
-| [![前斜視](display/preview-640.webp)](preview.png) | [![後斜視](display/rear-640.webp)](rear.png) | [![正面](display/front-640.webp)](front.png) |
+| [![前斜視](display/preview-640.webp)](preview.webp) | [![後斜視](display/rear-640.webp)](rear.webp) | [![正面](display/front-640.webp)](front.webp) |
 | 前斜視 | 後斜視 | 正面 |
-| [![背面](display/back-640.webp)](back.png) | [![西側](display/west-640.webp)](west.png) | [![東側](display/east-640.webp)](east.png) |
+| [![背面](display/back-640.webp)](back.webp) | [![西側](display/west-640.webp)](west.webp) | [![東側](display/east-640.webp)](east.webp) |
 | 背面 | 西側 | 東側 |
-| [![頂視](display/top-640.webp)](top.png) | [![西廠房弧屋](display/entry-detail-640.webp)](entry-detail.png) | [![東廠房屋檐界線](display/facade-detail-640.webp)](facade-detail.png) |
+| [![頂視](display/top-640.webp)](top.webp) | [![西廠房弧屋](display/entry-detail-640.webp)](entry-detail.webp) | [![東廠房屋檐界線](display/facade-detail-640.webp)](facade-detail.webp) |
 | 頂視 | 西廠房弧屋 | 東廠房屋檐界線 |
-| [![兩屋上皮與中性院落](display/roof-detail-640.webp)](roof-detail.png) | | |
+| [![兩屋上皮與中性院落](display/roof-detail-640.webp)](roof-detail.webp) | | |
 | 兩屋上皮與中性院落 |  |  |
 
 ## 本次後圓塔帽外側垂直環邊同材質延續
@@ -69,3 +69,5 @@
 ## English limitations
 
 Partial roof-and-rear-tower update:260original upper-skin triangles (130 per factory) nominal gray metal;276 original rear round tower side faces nominal offwhite; 9126 neutral. Unseen cylindrical-wall continuity inferred. Inverse original +/-18-degree transforms and all-vertex finite 48-chord roof-facet tests; no centroid selection or infinite-plane extension. Original Boolean clipping retained. Thick eaves, vertical ends, undersides, mixed yellow/white teaching walls and gray bases, window backs mixing mullions/reflections, other towers, solid canopy proxies and unknown surfaces neutral. Neutral is not observed gray; evidence boundaries are not real material seams. One connected teaching/factory group, not three deliveries.9662originaltriangles, STL/build bytes and dimensions unchanged/count_delta0. No immutable OBJ exists. Four actual reference photographs viewed privately; capture dates unknown, no2026current or surveyed accuracy claim. No photo textures/public source images/commercial rights assumption. Not test-printed; three display materials are not a validated four-filament project.
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%8B%A4%E7%9B%8A%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E5%A4%AA%E5%B9%B3%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ncut-machine-tool-complex/README.md)。

@@ -4,8 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面](display/front-640.webp)](previews/front.png)<br>正面斜視 | [![反面](display/rear-640.webp)](previews/rear.png)<br>反面斜視 | [![立面](display/elevation-640.webp)](previews/elevation.webp)<br>長側立面 |
-| [![俯視](display/top-640.webp)](previews/top.png)<br>俯視漸縮屋面 | [![寬端](display/left_oblique-640.webp)](previews/left_oblique.webp)<br>寬高端及屋頂底面 |  |
+| [![正面](display/front-640.webp)](previews/front.webp)<br>正面斜視 | [![反面](display/rear-640.webp)](previews/rear.webp)<br>反面斜視 | [![立面](display/elevation-640.webp)](previews/elevation.webp)<br>長側立面 |
+| [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視漸縮屋面 | [![寬端](display/left_oblique-640.webp)](previews/left_oblique.webp)<br>寬高端及屋頂底面 |  |
 
 **完整可見亭體外觀近似；非測繪、非全校完成。** 2021年建成、2022-11-11揭牌；另用2023-08-07拍攝的官方全景核對，拍攝日不等於2023-08-09上傳日。本包不是2026年現況調查。
 

@@ -123,7 +123,11 @@ def is_model_preview(src,page,expected):
         relative=target[len(root)+1:]
         # Explicit preview paths, plus the two existing legacy image conventions.
         # A photograph under buildings/<slug>/sources/ is NOT a model preview.
-        return bool(re.fullmatch(r'(?:(?:appearance/)?previews/.+|(?:front|rear|elevation|top|left_oblique)\.png|output/preview-[^/]+\.png)',relative,re.I))
+        return bool(re.fullmatch(
+            r'(?:(?:appearance/)?previews/.+|'
+            r'(?:front|rear|elevation|top|left_oblique|output/preview-[^/]+)\.(?:png|webp))',
+            relative, re.I,
+        ))
     return False
 
 # None activates the reviewed policy for every canonical school/campus overview.
@@ -354,12 +358,12 @@ def new_card(root,page):
     title=re.sub(r'\s*[｜|]?\s*3D\s*(?:列印|模型).*$', '',title).strip() or title
     title=html.escape(title.replace('|','｜'))
     # Preserve an explicitly chosen special preview from existing page/model docs when standard front is absent.
-    front_options=[root+'/appearance/previews/front.png']
+    front_options = [root + '/appearance/previews/front.webp', root + '/appearance/previews/front.png']
     # WZU Administration retired its verified colour front PNG in favour of
     # an exact-pixel full-size WebP. Keep that colour view before the old mono.
     if root=='大專校院/文藻外語大學/校本部/buildings/wzu-administration':
         front_options.append(root+'/appearance/display/full/front.webp')
-    front_options.extend(root+f'/previews/front.{suffix}' for suffix in ('png', 'webp'))
+    front_options.extend(root+f'/previews/front.{suffix}' for suffix in ('webp', 'png'))
     preview=next((p for p in front_options if p in FILES),None)
     if not preview:
         for source,source_page in [(read(page),page),(text,rd)]:

@@ -14,13 +14,13 @@
 
 | 正斜視 | 來源角度 | 正立面 |
 | :---: | :---: | :---: |
-| ![彩色正斜視](appearance/front.png) | ![彩色來源角度](appearance/source-angle.png) | ![彩色正立面](appearance/elevation.png) |
+| ![彩色正斜視](appearance/front.webp) | ![彩色來源角度](appearance/source-angle.webp) | ![彩色正立面](appearance/elevation.webp) |
 | 背向 | 上視 | 新外觀下載 |
-| ![彩色背向](appearance/rear.png) | ![彩色上視](appearance/top.png) | [3MF](appearance.3mf) · [Blender](appearance.blend) |
+| ![彩色背向](appearance/rear.webp) | ![彩色上視](appearance/top.webp) | [3MF](appearance.3mf) · [Blender](appearance.blend) |
 
 | 左側 | 右側 | 同相機比較 |
 | :---: | :---: | :---: |
-| ![左側](appearance/left.png) | ![右側](appearance/right.png) | [原版／新版](appearance-review-v2/comparison.png) |
+| ![左側](appearance/left.webp) | ![右側](appearance/right.webp) | [原版／新版](appearance-review-v2/comparison.png) |
 
 [材料證據、推估範圍與未知面](APPEARANCE.md)。原四張模型圖檔保留，README只展示新彩圖；原幾何、STL、scene與原列印警告不變。
 
@@ -52,3 +52,5 @@ Python執行build_model.py；Blender背景執行render_preview.py產生實際STL
 [thin-feature-check.json](thin-feature-check.json)：canonical邊內插，1 mm取樣，以0.8 mm參考寬度形態opening輔助篩檢；最大面積損失0.05196%，大於1%層數0。不是全面最小壁厚或實際工具路徑。
 
 未做Cura/Prusa实际切片或實體試印，不宣稱保證可印或全校完成。
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%94%BF%E6%B2%BB%E5%A4%A7%E5%AD%B8/%E5%B1%B1%E4%B8%8B%E6%A0%A1%E5%8D%80/buildings/nccu-administration/README.md)。

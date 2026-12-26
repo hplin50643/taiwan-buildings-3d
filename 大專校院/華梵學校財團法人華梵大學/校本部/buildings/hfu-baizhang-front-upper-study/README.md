@@ -4,7 +4,7 @@
 
 | 正面研究截段 | 斜視／人工厚度 | 人工背封與切界 |
 | :---: | :---: | :---: |
-| ![正面](previews/front.png) | ![斜視](previews/oblique.png) | ![人工背面](previews/artificial-back.png) |
+| ![正面](previews/front.webp) | ![斜視](previews/oblique.webp) | ![人工背面](previews/artificial-back.webp) |
 
 [二進位 STL](model.stl) · [毫米單位 3MF](model.3mf) · [Blender 場景](scene.blend) · [檢查結果](validation.json) · [來源與限制](sources.md)
 
@@ -39,3 +39,5 @@ rebuild-check.json記隔離重建STL雜湊相同。3MF/Blender檔可能帶容器
 建模腳本使用相對預覽路徑；保存後依Blender內嵌SDNA定位路徑fixed buffer，清除整個尾端緩衝，只保相對路徑。PNG文字中繼資料已移除，影像像素不變。metadata-hygiene.json與path-buffer-verification.json記處理範圍，semantic-reopen-check.json實際重開比對幾何、材質及相機不變。這不是單靠搜尋字串的驗證。
 
 TRIAL-QA.json記數位建構檢查，不表示目前發布是否批准；發布狀態應依repository交付紀錄判斷。
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%8F%AF%E6%A2%B5%E5%AD%B8%E6%A0%A1%E8%B2%A1%E5%9C%98%E6%B3%95%E4%BA%BA%E8%8F%AF%E6%A2%B5%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hfu-baizhang-front-upper-study/README.md)。

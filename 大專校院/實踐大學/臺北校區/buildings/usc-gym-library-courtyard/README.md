@@ -4,15 +4,15 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![M 體育館、N 圖資大樓與中央庭院正面](../../../../../docs/display/catalog/949a264c3dd88f54c8ee3a87-640.webp)](previews/front.png?raw=true)<br>正面 | [![M 體育館、N 圖資大樓與中央庭院背面](previews/display-webp/rear-640.webp)](previews/rear.png?raw=true)<br>背面 | [![俯視圖](previews/display-webp/top-640.webp)](previews/top.png?raw=true)<br>俯視圖 |
+| [![M 體育館、N 圖資大樓與中央庭院正面](../../../../../docs/display/catalog/949a264c3dd88f54c8ee3a87-640.webp)](previews/front.webp?raw=true)<br>正面 | [![M 體育館、N 圖資大樓與中央庭院背面](previews/display-webp/rear-640.webp)](previews/rear.webp?raw=true)<br>背面 | [![俯視圖](previews/display-webp/top-640.webp)](previews/top.webp?raw=true)<br>俯視圖 |
 
-點圖可開啟校驗用的全尺寸 PNG；[現行展示來源與校驗](previews/display-webp/render-proof.json) · [現行展示檔案 SHA-256](previews/display-webp/SHA256SUMS)。若要驗證原發布整包，請使用[固定版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/1505b7c499b7af2df9eea86c556bfa2bb63cc610/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%AF%A6%E8%B8%90%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/usc-gym-library-courtyard)內的[發布清冊](https://github.com/hplin50643/taiwan-buildings-3d/blob/1505b7c499b7af2df9eea86c556bfa2bb63cc610/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%AF%A6%E8%B8%90%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/usc-gym-library-courtyard/manifest.json)與[SHA-256 清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/1505b7c499b7af2df9eea86c556bfa2bb63cc610/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%AF%A6%E8%B8%90%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/usc-gym-library-courtyard/SHA256SUMS)。
+點圖可開啟原尺寸 WebP；[現行展示來源與校驗](previews/display-webp/render-proof.json) · [現行展示檔案 SHA-256](previews/display-webp/SHA256SUMS)。若要驗證原發布整包，請使用[固定版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/1505b7c499b7af2df9eea86c556bfa2bb63cc610/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%AF%A6%E8%B8%90%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/usc-gym-library-courtyard)內的[發布清冊](https://github.com/hplin50643/taiwan-buildings-3d/blob/1505b7c499b7af2df9eea86c556bfa2bb63cc610/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%AF%A6%E8%B8%90%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/usc-gym-library-courtyard/manifest.json)與[SHA-256 清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/1505b7c499b7af2df9eea86c556bfa2bb63cc610/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%AF%A6%E8%B8%90%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/usc-gym-library-courtyard/SHA256SUMS)。
 
 一套來源導向的簡化外觀模型。建模者自檢、獨立來源外觀與獨立幾何／重現檢查已通過。完整原始CSV僅採無損壓縮；這不等同實體試印或測繪精度保證。
 
 ## 模型下載
 
-[下載 STL](model.stl) · [Blender 原始場景](scene.blend) · [原尺寸俯視圖](previews/top.png?raw=true) · [校級獨立 QA 摘要](../../../inventory/qa/usc-gym-library-courtyard-review.md)
+[下載 STL](model.stl) · [Blender 原始場景](scene.blend) · [原尺寸俯視圖](previews/top.webp?raw=true) · [校級獨立 QA 摘要](../../../inventory/qa/usc-gym-library-courtyard-review.md)
 
 ## 模型範圍
 
@@ -98,3 +98,5 @@ qa/current/dense/dense-original.csv.xz包含全部108,120條原始射線與逐�
 也可直接執行python validate_model.py，以內建lzma串流核對壓縮檔、明示格式、magic、副檔名、解壓CSV及大小，不需先產出70MB暫存檔。check_dense_surface.py支援--csv-compression xz或gzip；兩個實際寫入路徑都由小盒控制驗證CSV位元組一致。缺檔、損毀、錯hash、未知格式與gzip偽裝xz會使驗證失敗。其他切片／旗標JSON及精確接觸JSONL依其檔名採gzip，未刪任何最終原始明細。
 
 run_checks.py同時跑壓縮格式控制、聚合負控制與重跑器模擬控制。請在成品的工作副本執行，以保留原下載檔案；所有正確性條件在普通Python及-O均有效。
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%AF%A6%E8%B8%90%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/usc-gym-library-courtyard/README.md)。

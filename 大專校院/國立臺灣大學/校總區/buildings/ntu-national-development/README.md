@@ -10,14 +10,14 @@
 
 ## 模型預覽
 
-下列十張縮圖來自撤色勘誤後的現行模型，不是歷史版本。點圖可開啟對應原尺寸 PNG；原 PNG 與其校驗證據保留。[現行檔案校驗碼](SHA256SUMS) · [縮圖核對](display/preview-proof.json)。
+下列十張縮圖來自撤色勘誤後的現行模型，不是歷史版本。點圖可開啟對應原尺寸 WebP；原 PNG 與其校驗證據保留。[現行檔案校驗碼](SHA256SUMS) · [縮圖核對](display/preview-proof.json)。
 
 | 預覽 | 背斜視 | 正面 |
 |---|---|---|
-| [![預覽](display/preview-640.webp)](preview.png) | [![背斜視](display/rear-640.webp)](rear.png) | [![正面](display/front-640.webp)](front.png) |
-| [![背面](display/back-640.webp)](back.png) | [![西側](display/west-640.webp)](west.png) | [![東側](display/east-640.webp)](east.png) |
-| [![頂視](display/top-640.webp)](top.png) | [![入口](display/entry-detail-640.webp)](entry-detail.png) | [![側格](display/corridor-detail-640.webp)](corridor-detail.png) |
-| [![冠部](display/roof-detail-640.webp)](roof-detail.png) | 原幾何保留 | 未證面中性 |
+| [![預覽](display/preview-640.webp)](preview.webp) | [![背斜視](display/rear-640.webp)](rear.webp) | [![正面](display/front-640.webp)](front.webp) |
+| [![背面](display/back-640.webp)](back.webp) | [![西側](display/west-640.webp)](west.webp) | [![東側](display/east-640.webp)](east.webp) |
+| [![頂視](display/top-640.webp)](top.webp) | [![入口](display/entry-detail-640.webp)](entry-detail.webp) | [![側格](display/corridor-detail-640.webp)](corridor-detail.webp) |
+| [![冠部](display/roof-detail-640.webp)](roof-detail.webp) | 原幾何保留 | 未證面中性 |
 
 ## 歷史原版說明
 

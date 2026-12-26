@@ -4,9 +4,9 @@
 
 | 視角一 | 視角二 | 視角三 |
 |---|---|---|
-| [![入口](previews/front-640.webp)](previews/front.png "放大：入口")<br>入口 | [![完整斜角](previews/oblique-640.webp)](previews/oblique.png "放大：完整斜角")<br>完整斜角 | [![道路側](previews/east-640.webp)](previews/east.png "放大：道路側")<br>道路側 |
-| [![操場側](previews/west-640.webp)](previews/west.png "放大：操場側")<br>操場側 | [![西南端](previews/south-640.webp)](previews/south.png "放大：西南端")<br>西南端 | [![屋頂全貌](previews/top-640.webp)](previews/top.png "放大：屋頂全貌")<br>屋頂全貌 |
-| [![入口細節](previews/front-detail-640.webp)](previews/front-detail.png "放大：入口細節")<br>入口細節 | [![停車棚斜角](previews/road-detail-640.webp)](previews/road-detail.png "放大：停車棚斜角")<br>停車棚斜角 | [![屋頂斜角](previews/roof-oblique-640.webp)](previews/roof-oblique.png "放大：屋頂斜角")<br>屋頂斜角 |
+| [![入口](previews/front-640.webp)](previews/front.webp "放大：入口")<br>入口 | [![完整斜角](previews/oblique-640.webp)](previews/oblique.webp "放大：完整斜角")<br>完整斜角 | [![道路側](previews/east-640.webp)](previews/east.webp "放大：道路側")<br>道路側 |
+| [![操場側](previews/west-640.webp)](previews/west.webp "放大：操場側")<br>操場側 | [![西南端](previews/south-640.webp)](previews/south.webp "放大：西南端")<br>西南端 | [![屋頂全貌](previews/top-640.webp)](previews/top.webp "放大：屋頂全貌")<br>屋頂全貌 |
+| [![入口細節](previews/front-detail-640.webp)](previews/front-detail.webp "放大：入口細節")<br>入口細節 | [![停車棚斜角](previews/road-detail-640.webp)](previews/road-detail.webp "放大：停車棚斜角")<br>停車棚斜角 | [![屋頂斜角](previews/roof-oblique-640.webp)](previews/roof-oblique.webp "放大：屋頂斜角")<br>屋頂斜角 |
 
 一座完整館舍：東北低入口翼、西南高球場主館，以及道路側兩排**開放停車棚**。這不是介仁校區合心樓，也不是全校模型。
 
@@ -52,7 +52,7 @@ python reproduce.py --out rebuilt --blender blender
 python verify_reproducibility.py --out . --blender blender
 ```
 
-建模、顏色匯出、九視角與驗證只使用本包公開程序／參數，不需網路、外部照片或 Blender 外掛。不同軟體版本／渲染平台可能改變浮點或 PNG 結果；已測版本的乾淨重建比對見 `qa/clean-public-rebuild-validation.json`。
+建模、顏色匯出、九視角與驗證只使用本包公開程序／參數，不需網路、外部照片或 Blender 外掛。不同軟體版本／渲染平台可能改變浮點或 原尺寸 WebP 結果；已測版本的乾淨重建比對見 `qa/clean-public-rebuild-validation.json`。
 
 ## 幾何與列印注意
 

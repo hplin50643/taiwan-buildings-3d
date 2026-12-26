@@ -8,8 +8,8 @@
 
 | 現版模型預覽 | 現版模型預覽 | 現版模型預覽 |
 | :---: | :---: | :---: |
-| ![前斜視／正面](previews/color-20261118/front.png)<br>前斜視／正面 | ![後斜視](previews/rear.png)<br>後斜視 | ![立面](previews/elevation.png)<br>立面 |
-| ![頂視](previews/top.png)<br>頂視 | ![左側](previews/left.png)<br>左側 | ![右側](previews/right.png)<br>右側 |
+| ![前斜視／正面](previews/color-20261118/front.webp)<br>前斜視／正面 | ![後斜視](previews/rear.webp)<br>後斜視 | ![立面](previews/elevation.webp)<br>立面 |
+| ![頂視](previews/top.webp)<br>頂視 | ![左側](previews/left.webp)<br>左側 | ![右側](previews/right.webp)<br>右側 |
 
 3MF 交付版僅補一個物件預設材質索引，嚴格 SDK 可讀取並在私有副本改色存回重開；原逐面色值、網格、Blender 與預覽不變。[公開相容化程式](source/normalize_3mf_compat.py)可重做此格式步驟。舊查核僅為建模檔案歷史，本版嚴格互通以新版相容性查核為準。
 
@@ -43,7 +43,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![實際STL正面](previews/front.png) ![實際STL背面](previews/rear.png) |  |  |
+| ![實際STL正面](previews/front.webp) ![實際STL背面](previews/rear.webp) |  |  |
 
 依官方公開實拍自建的局部建築外觀近似模型。不是全棟、不是測繪，也不提供真實建築比例尺。原照片不隨公開包散布。
 
@@ -75,3 +75,5 @@
 2026-10-13外觀覆核已准，以此版本凍結交獨立QA；發布前須由獨立驗證者放行。
 
 上層連續玻璃帶的窗面僅凹約0.4毫米，細直框為齊平淺分格，不是突出主柱。`check_portico_void.py`與`portico-void-check.json`以原STL共18條射線核對凹廊及雙主柱間淨空；射線距離是模型毫米，不能當實際建築尺寸，有限採樣不是全面空間證明。
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E4%B8%AD%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%B0%91%E7%94%9F%E6%A0%A1%E5%8D%80/buildings/ntcu-zhongzheng-entrance-section/README.md)。

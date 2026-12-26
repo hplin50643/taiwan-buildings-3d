@@ -1,6 +1,6 @@
 # 臺北醫學院學生活動中心｜未定年原設計圖版
 
-![原設計模型實際渲染](preview.png)
+![原設計模型實際渲染](preview.webp)
 
 依高而潘／高而潘建築師事務所「私立台北醫學院學生活動中心新建工程設計圖」CGEP234、工作號5716重建。**圖面年代未確認、是否實現未知；不是竣工測繪，不等同現今北醫體育館，也不是2026年校園現況。** 工作號不當作年代；圖號旁2/21、4/21為張次，不是日期。
 
@@ -31,14 +31,14 @@
 
 ## 其他實際渲染
 
-![背面透視](rear.png)
-![前立面](front.png)
-![後立面](back.png)
-![y0側](south.png)
-![y24側](north.png)
-![俯視](top.png)
-![外梯局部](stair-detail.png)
-![入口局部](entry-detail.png)
+![背面透視](rear.webp)
+![前立面](front.webp)
+![後立面](back.webp)
+![y0側](south.webp)
+![y24側](north.webp)
+![俯視](top.webp)
+![外梯局部](stair-detail.webp)
+![入口局部](entry-detail.webp)
 
 比例1:200，STL／3MF單位mm，含底座257×155×71.75mm。縮尺窗框、欄板及懸空梯板需依設備設定支撐；數位水密不等於實體試印保證。可重現程式、網格與檢核檔隨包保存，無原始典藏圖像。
 
@@ -47,3 +47,5 @@
 ## 下載與重建檔案
 
 [單色 STL](model.stl) · [彩色 3MF](model.3mf) · [可編輯 Blender 場景](scene.blend) · [建模程式](build_model.py) · [渲染程式](render_model.py) · [3MF 匯出程式](export_3mf.py) · [重建依賴](requirements.txt)
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E9%86%AB%E5%AD%B8%E5%A4%A7%E5%AD%B8/%E4%BF%A1%E7%BE%A9%E6%A0%A1%E5%8D%80/buildings/tmu-activity-center-undated-design/MODEL.md)。

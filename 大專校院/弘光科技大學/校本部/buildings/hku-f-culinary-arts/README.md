@@ -4,10 +4,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![總覽](../../../../../docs/display/catalog/1afb22804ed08837b1e24b14-640.webp)](preview.png?raw=true)<br>**總覽** | [![背側](display/rear-640.webp)](rear.png?raw=true)<br>**背側** | [![正面](display/front-640.webp)](front.png?raw=true)<br>**正面** |
-| [![背面](display/back-640.webp)](back.png?raw=true)<br>**背面** | [![西側](display/west-640.webp)](west.png?raw=true)<br>**西側** | [![東側](display/east-640.webp)](east.png?raw=true)<br>**東側** |
-| [![頂面](display/top-640.webp)](top.png?raw=true)<br>**頂面** | [![六直框（含側返推論）](display/entry-detail-640.webp)](entry-detail.png?raw=true)<br>**六直框（含側返推論）** | [![前面近景](display/facade-detail-640.webp)](facade-detail.png?raw=true)<br>**前面近景** |
-| [![未知屋緣](display/roof-detail-640.webp)](roof-detail.png?raw=true)<br>**未知屋緣** |  |  |
+| [![總覽](../../../../../docs/display/catalog/1afb22804ed08837b1e24b14-640.webp)](preview.webp?raw=true)<br>**總覽** | [![背側](display/rear-640.webp)](rear.webp?raw=true)<br>**背側** | [![正面](display/front-640.webp)](front.webp?raw=true)<br>**正面** |
+| [![背面](display/back-640.webp)](back.webp?raw=true)<br>**背面** | [![西側](display/west-640.webp)](west.webp?raw=true)<br>**西側** | [![東側](display/east-640.webp)](east.webp?raw=true)<br>**東側** |
+| [![頂面](display/top-640.webp)](top.webp?raw=true)<br>**頂面** | [![六直框（含側返推論）](display/entry-detail-640.webp)](entry-detail.webp?raw=true)<br>**六直框（含側返推論）** | [![前面近景](display/facade-detail-640.webp)](facade-detail.webp?raw=true)<br>**前面近景** |
+| [![未知屋緣](display/roof-detail-640.webp)](roof-detail.webp?raw=true)<br>**未知屋緣** |  |  |
 
 點圖可開同一角度的原尺寸渲染。原始模型、原大圖與現行局部材色範圍不變。[變更前 README](https://github.com/hplin50643/taiwan-buildings-3d/blob/4d5e689127687d8dfef69a1b884295b89fab9379/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-f-culinary-arts/README.md) 與 [原版校驗](https://github.com/hplin50643/taiwan-buildings-3d/blob/4d5e689127687d8dfef69a1b884295b89fab9379/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-f-culinary-arts/CONTINUOUS-FRAMES-SHA256SUMS) 保留作此前展示證據的對照。
 
@@ -59,3 +59,5 @@
 
 ## English scope
 Partial only: twelve original triangles on six complete front framing strips are nominal off-white;4168 faces remain neutral. All4180 original triangles and source bytes unchanged. Original18-file package contains noOBJ. F Culinary Arts is not the event-page L venue or separate D Food Technology building. Whole y−24 plane equals six original finite rectangles; awning Boolean boundaries retained. Topcap correspondence is unproven, so no partial-span painting. Mixed brown louvers/glazing, gold lettering wall, marked awning, windows, sides and roof remain neutral. Visible2024 flag does not establish capture date; no2026 condition or survey claim. Not testprinted or filament-slicer validated.
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-f-culinary-arts/README.md)。

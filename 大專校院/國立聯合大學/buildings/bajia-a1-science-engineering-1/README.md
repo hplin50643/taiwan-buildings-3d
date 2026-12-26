@@ -11,7 +11,7 @@
 
 目前展示採[七材質外觀主版](appearance/README.md)，屋頂灰綠、太陽能板深藍與灰立面分開，不受四色工具數限制；可下載[通用七材質 3MF](appearance/a1-appearance-core.3mf)及[可編輯彩色場景](appearance/scene.blend)。[四色／四工具方案](multicolor/README.md)另作選配製造衍生版。原無支撐切片路線 **NO-GO**；開支撐僅完成生成比較，真機設定、支撐清除、黏結及試印未驗。
 
-[單色 STL 幾何正面](previews/front.png) · [單色 STL 幾何背面](previews/rear.png)。
+[單色 STL 幾何正面](previews/front.webp) · [單色 STL 幾何背面](previews/rear.webp)。
 
 ## 外觀依據
 

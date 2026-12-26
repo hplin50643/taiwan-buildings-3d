@@ -11,9 +11,9 @@
 
 | 正斜視 | 來源角度 | 正立面 |
 | :---: | :---: | :---: |
-| ![彩色正斜視](appearance/front.png) | ![彩色斜視](appearance/source-angle.png) | ![彩色正立面](appearance/elevation.png) |
+| ![彩色正斜視](appearance/front.webp) | ![彩色斜視](appearance/source-angle.webp) | ![彩色正立面](appearance/elevation.webp) |
 | 背向 | 上視 | 外觀檔案 |
-| ![背向](appearance/rear.png) | ![上視](appearance/top.png) | [3MF](appearance.3mf) · [Blender](appearance.blend) |
+| ![背向](appearance/rear.webp) | ![上視](appearance/top.webp) | [3MF](appearance.3mf) · [Blender](appearance.blend) |
 
 [左側檢查](appearance/left.png) · [右側檢查](appearance/right.png) · [同相機原正面](appearance-review-v2/original-front.png) · [同相機原背面](appearance-review-v2/original-rear.png)
 
@@ -51,3 +51,5 @@
 驗證命令：python validate_model.py；python check_contour_validity.py；python check_thin_features.py。需先以 blender -b -t 2 -P render_preview.py 建立scene.blend。
 
 本版逐點逐面、材質值與乾淨重建結果見 appearance-review-v2。原 appearance-review 作為 v1 歷史保留，不代表本版重測結果。發布狀態由實際遠端提交與讀回確認，不以本機凍結代替。
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-wenhui/README.md)。

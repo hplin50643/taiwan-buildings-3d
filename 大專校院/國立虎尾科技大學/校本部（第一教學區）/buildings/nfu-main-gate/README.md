@@ -4,10 +4,10 @@
 
 | 總覽 | 背側 | 正面 |
 |---|---|---|
-|![總覽](preview.png)|![背側](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂面](top.png)|![完整雨庇](entry-detail.png)|![左外緣](facade-detail.png)|
-|![右外緣](roof-detail.png)|||
+|![總覽](preview.webp)|![背側](rear.webp)|![正面](front.webp)|
+|![背面](back.webp)|![西側](west.webp)|![東側](east.webp)|
+|![頂面](top.webp)|![完整雨庇](entry-detail.webp)|![左外緣](facade-detail.webp)|
+|![右外緣](roof-detail.webp)|||
 
 ## 材色範圍
 同 nfu-main-gate 原項目，same-item、count_delta=0。國立虎尾科技大學校本部（第一教學區）既有校門與警衛室，非全廣場。原1720三角及STL/build_model.py字節不變，20原件無OBJ。
@@ -27,3 +27,5 @@
 
 ## English scope
 Partial only:128 original outer curved canopy fascia triangles pale muted blue-green;1592 neutral. Exact64 finite chord facets centered48,67 radius83 angles254..286 z19..21.7,all3vertex whole planes equal finite domains. Canopy top/inner/ends/underside, lettered walls, mixed glass and guardhouse rear neutral. Original1720 triangles and20 immutable files unchanged;no originalOBJ. OfficialPDF2025-06-27 publication not imagecapture;not2026. No tiger sculpture, adjacent teaching tower, transparency or geometrychanges; sameitem/count0/no filament test.
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%99%8E%E5%B0%BE%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8%EF%BC%88%E7%AC%AC%E4%B8%80%E6%95%99%E5%AD%B8%E5%8D%80%EF%BC%89/buildings/nfu-main-gate/README.md)。

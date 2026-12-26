@@ -14,7 +14,7 @@
 **Library 未上傳、未官方回下載、未驗證。** 使用者已取消額外備份作本次發布門檻；這不是備份成功聲明。原候選保持不變；公開歷史 QA／NO-GO 紀錄保留原測值、布林判定、失敗旗標與歷史 SHA，僅將私人執行路徑中性化，按其記錄時點解讀。
 
 
-[俯視](previews/top.png) · [九件分解圖](previews/exploded.png) · [分層截面](qa/sections.png)
+[俯視](previews/top.webp) · [九件分解圖](previews/exploded.webp) · [分層截面](qa/sections.png)
 
 預覽及 QA 檔由本包程式產生；最終 QA 狀態與限制另見 [QA-SUMMARY.md](QA-SUMMARY.md)。場景配色只便於辨識，STL 不含顏色。
 
@@ -83,4 +83,4 @@ python source/qa_geometry.py
 
 發布副本的 metadata 與私人路徑清理綁定見 [PUBLICATION-METADATA.md](qa/PUBLICATION-METADATA.md) 與 [current-binding.json](qa/current-binding.json)。原候選測值與旗標沒有重算或改判；目前檔案 SHA 以 [PACKAGE-SHA256.json](PACKAGE-SHA256.json) 為準。
 
-
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E7%A9%BA%E4%B8%AD%E5%A4%A7%E5%AD%B8/%E5%A3%BD%E8%B1%90%E6%A0%A1%E5%8D%80/buildings/nou-shoufeng-teaching-2022/README.md)。

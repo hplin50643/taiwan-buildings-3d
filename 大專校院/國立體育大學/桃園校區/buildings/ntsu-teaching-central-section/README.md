@@ -4,10 +4,10 @@
 
 | 總覽 | 背側 | 正面 |
 |---|---|---|
-|![總覽](preview.png)|![背側](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂面](top.png)|![入口與fin](entry-detail.png)|![中央豎fin](facade-detail.png)|
-|![上部fin](roof-detail.png)|||
+|![總覽](preview.webp)|![背側](rear.webp)|![正面](front.webp)|
+|![背面](back.webp)|![西側](west.webp)|![東側](east.webp)|
+|![頂面](top.webp)|![入口與fin](entry-detail.webp)|![中央豎fin](facade-detail.webp)|
+|![上部fin](roof-detail.webp)|||
 
 ## 材色範圍
 同 ntsu-teaching-central-section 原項目，same-item、count_delta=0。1734原三角面、STL與build_model.py字節不變。國立體育大學（NTSU）桃園校區，僅六列可見樓帶的中央教研立面群及窄鄰翼，不是全棟／全翼／房間數復原。原公開包無OBJ，不假稱保存不存在的原件。
@@ -35,3 +35,5 @@ Partial only:2original triangles onthe whole central verticalfin front,nominalgr
 ## 版本 2 名稱勘誤
 
 3MF 與 Blender 物件顯示名稱統一更正為「NTSU Teaching Central Section partial color」，並同步匯出、渲染與驗證程式的名稱。場景重新開啟與保存後，除物件名稱及非渲染執行期記錄外，網格、材質、變換、相機、燈光與字幕語義完全相同；場景檔案雜湊因此更新。原 STL、材色陣列與十張預覽位元不變，未重新渲染。原有局部補色及未試印限制不變。
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-teaching-central-section/README.md)。

@@ -6,10 +6,10 @@
 
 | 前斜視 | 後斜視 | 正面 |
 |---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![四窗頭位置](entry-detail.png) | ![左上窗頭](facade-detail.png) |
-| ![右上窗頭](roof-detail.png) | | |
+| ![前斜視](preview.webp) | ![後斜視](rear.webp) | ![正面](front.webp) |
+| ![背面](back.webp) | ![西側](west.webp) | ![東側](east.webp) |
+| ![頂視](top.webp) | ![四窗頭位置](entry-detail.webp) | ![左上窗頭](facade-detail.webp) |
+| ![右上窗頭](roof-detail.webp) | | |
 
 ## 材色範圍
 
@@ -30,3 +30,5 @@
 ## English limitations
 
 MCUT Innovation Facade Segment partial color. Four complete upper window-head fronts only: 8 muted-gray faces,3598 neutral,3606 original triangles unchanged. Whole y=-7.45 plane has32 faces in16 complete edge-connected rectangles; select the upper two rows on both sides after component construction,not by splitting triangles. Both sides are directly evidenced,not mirrored. Other heads,brick/pale-band mixed walls,glazing/spandrels/curtains,solid gallery proxies,columns,roofs and rear cuts remain unverified neutral. The62mm depth is a shallow modeling cut,not the actual building depth. No verified capture date;2008–2010 construction is not capture and no2026 condition claim. Original19 immutable files contain noOBJ; isolated builder output is private. No geometry changes,count_delta0,no public reference images,no test print.
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E5%BF%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B3%B0%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mcut-innovation-facade-segment/README.md)。

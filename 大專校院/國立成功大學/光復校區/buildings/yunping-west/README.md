@@ -6,13 +6,13 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![整體](display/preview-640.webp)](preview.png) | [![後向](display/rear-640.webp)](rear.png) | [![正向](display/front-640.webp)](front.png) |
+| [![整體](display/preview-640.webp)](preview.webp) | [![後向](display/rear-640.webp)](rear.webp) | [![正向](display/front-640.webp)](front.webp) |
 | 整體 | 後向 | 正向 |
-| [![背面](display/back-640.webp)](back.png) | [![西側](display/west-640.webp)](west.png) | [![東側](display/east-640.webp)](east.png) |
+| [![背面](display/back-640.webp)](back.webp) | [![西側](display/west-640.webp)](west.webp) | [![東側](display/east-640.webp)](east.webp) |
 | 背面 | 西側 | 東側 |
-| [![頂面](display/top-640.webp)](top.png) | [![低前翼](display/entry-detail-640.webp)](entry-detail.png) | [![主體窗域](display/corridor-detail-640.webp)](corridor-detail.png) |
+| [![頂面](display/top-640.webp)](top.webp) | [![低前翼](display/entry-detail-640.webp)](entry-detail.webp) | [![主體窗域](display/corridor-detail-640.webp)](corridor-detail.webp) |
 | 頂面 | 低前翼 | 主體窗域 |
-| [![屋面](display/roof-detail-640.webp)](roof-detail.png) |  |  |
+| [![屋面](display/roof-detail-640.webp)](roof-detail.webp) |  |  |
 | 屋面 |  |  |
 
 [圖片校驗與重繪](display/README.md)記錄目前彩色預覽及其來源。點擊上方縮圖可開啟原尺寸預覽。

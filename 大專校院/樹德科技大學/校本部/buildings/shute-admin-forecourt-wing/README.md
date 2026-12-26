@@ -5,7 +5,7 @@
 
 將原屋頂開放格架的 50 個中性三角面延用同構件混凝土灰，明示隱蔽背面為材料連續性推估。大面主翼／短回翼仍是人工終止面而非完整背立面，保持中性；主屋頂、底座及鋪面也保留。5,520 個原有色面、幾何、尺寸、transform 及八種原材質值不改。
 
-[左側](appearance/left.png) · [右側](appearance/right.png) · [近景相似角度](appearance/source-angle.png) · [九圖檢視](appearance-review-v2/color-continuity-review.json) · [變更、來源與限制](APPEARANCE.md)
+[左側](appearance/left.webp) · [右側](appearance/right.webp) · [近景相似角度](appearance/source-angle.png) · [九圖檢視](appearance-review-v2/color-continuity-review.json) · [變更、來源與限制](APPEARANCE.md)
 
 本輪七張終圖及兩張原色同相機比較均採 900 × 800、CPU 96 samples、單執行緒、無降噪。原代表圖及歷史 QA 不改；尚未發布，最新 HEAD 未重查，未做試印。
 
@@ -14,9 +14,9 @@
 
 | 新彩色斜前 | 新彩色正面 | 新彩色上視 |
 | :---: | :---: | :---: |
-| ![新增彩色斜前](appearance/front.png) | ![新增彩色正面](appearance/elevation.png) | ![新增彩色上視](appearance/top.png) |
+| ![新增彩色斜前](appearance/front.webp) | ![新增彩色正面](appearance/elevation.webp) | ![新增彩色上視](appearance/top.webp) |
 | 新彩色背面（未知終止面維持中性） | 原單色斜前代表（保留） | 彩色下載 |
-| ![新增彩色背面](appearance/rear.png) |  | [彩色 3MF](appearance.3mf) · [彩色 Blender](appearance.blend) |
+| ![新增彩色背面](appearance/rear.webp) |  | [彩色 3MF](appearance.3mf) · [彩色 Blender](appearance.blend) |
 
 ### 彩色外觀增補（原幾何不變）
 
@@ -75,3 +75,5 @@ run_checks.py 對個別原始法向診斷的預期退出碼為 1，並保留其 
 依原生成器已明示backed mullions的40個完整前表面有限共面域，將80三角面由玫瑰牆材1改為既有銀灰金屬材6。全頂點核y=-17.04及原x柱中心16+4.3k/四窗段界，不切新界或造框；側面、端面、return窗、遮陽板及其他混域原樣保留，不聲稱全部框面已重配色。原框數/寬仍是近似，不提高測繪可信度。其餘5654面、8材值、座標/transform、STL/scene/previews與原v2格架背50面修正均不變。
 本輪worker直接取得與舊登錄SHA一致的104前照JPEG並實看；獨審另次URL回HTML，故記錄回應不穩定，不宣稱網址一直回相同照片。合法歷史原幅亦同SHA；照片可見四條窗帶淺銀灰豎框，非牆面粉褐。官方航拍沿用已保存且SHA一致的抽圖並實看，未重下載整份PDF；航拍只支持建築身分/整體，不用小像素推斷框色。來源日期未知，不能當現況。原appearance-sources歷史保留，現次依MULLION-FRONT-SOURCE-QA.json；照片私用不公開。
 原91blob與root90條SHA256SUMS全部吻合，無歷史例外；BASELINE-CHECKSUM-AUDIT.json列原expected/actual與精確保存路徑。7原生900×800圖與2原基線同相機比較寫入新v3，不覆寫v2歷史。原1977個短法向段、最短0.01331mm及3方向旗標未修，不稱全面壁厚通過或可免支撐試印。
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%A8%B9%E5%BE%B7%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/shute-admin-forecourt-wing/README.md)。

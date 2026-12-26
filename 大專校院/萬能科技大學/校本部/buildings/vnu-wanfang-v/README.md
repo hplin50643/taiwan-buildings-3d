@@ -4,10 +4,10 @@
 
 | 總覽 | 背側 | 正面 |
 |---|---|---|
-|![總覽](preview.png)|![背側](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂面](top.png)|![主帽前緣](entry-detail.png)|![右側未核屋帽](facade-detail.png)|
-|![主屋帽與上皮](roof-detail.png)|||
+|![總覽](preview.webp)|![背側](rear.webp)|![正面](front.webp)|
+|![背面](back.webp)|![西側](west.webp)|![東側](east.webp)|
+|![頂面](top.webp)|![主帽前緣](entry-detail.webp)|![右側未核屋帽](facade-detail.webp)|
+|![主屋帽與上皮](roof-detail.webp)|||
 
 ## 材色範圍
 同 vnu-wanfang-v 原項目，same-item、count_delta=0。萬能科技大學校本部萬芳樓單群；萬能會館與迎賓用途非另棟，不增套數。3742原三角與STL/build_model.py原bytes不變，17原件無OBJ，不造原件。
@@ -27,3 +27,5 @@
 
 ## English scope
 Partial only:2 complete main tower cap front faces muted gray-brown;3740 neutral. Whole y-21 infinite-plane selection equals finite rectangle x-47..31,z132..134.2. Right loggia cap10 connected triangles remain neutral because full photographic termination is not verified. Gold-lettered walls, full-height piers, glazing, roof top/underside/returns, rear and base remain neutral. Original3742 triangles and17 immutable files unchanged,noOBJ. Wanfang hotel/reception associations are one building, not added models. Original190x143 photo nominal family only, unknown capture, not2026 survey. No tested filament slicing.
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%90%AC%E8%83%BD%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/vnu-wanfang-v/README.md)。

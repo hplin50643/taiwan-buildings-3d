@@ -12,11 +12,11 @@
 
 | 正面斜視 | 背面斜視 | 俯視 |
 | :---: | :---: | :---: |
-| ![屋面族別示意，非實際配色](previews/front.png) | ![僅屋面標記，後牆保留原預覽](previews/rear.png) | ![保留原採光罩的屋面示意](previews/top.png) |
+| ![屋面族別示意，非實際配色](previews/front.webp) | ![僅屋面標記，後牆保留原預覽](previews/rear.webp) | ![保留原採光罩的屋面示意](previews/top.webp) |
 | 正立面 | 背立面 | 左側抬高視角 |
-| ![原中性入口立面未上色](previews/front-elevation.png) | ![未知背牆保持原預覽](previews/rear-elevation.png) | ![側牆及採光罩未上色](previews/left.png) |
+| ![原中性入口立面未上色](previews/front-elevation.webp) | ![未知背牆保持原預覽](previews/rear-elevation.webp) | ![側牆及採光罩未上色](previews/left.webp) |
 | 右側抬高視角 | 屋面前斜視 | 屋面後斜視 |
-| ![右側屋面族別示意](previews/right.png) | ![連續桶拱屋面中性標記](previews/roof-oblique.png) | ![屋端立面排除於屋面標記之外](previews/rear-roof.png) |
+| ![右側屋面族別示意](previews/right.webp) | ![連續桶拱屋面中性標記](previews/roof-oblique.webp) | ![屋端立面排除於屋面標記之外](previews/rear-roof.webp) |
 
 ## 檔案與可編輯性
 
@@ -69,3 +69,5 @@ python reproduce.py --input ../model.stl --out ../roof-illustration-rebuild --bl
 保留原模型 132 × 150 × 59.46669 mm 包絡與實心桶拱，原三角面沒有變更。原模型既有 30 個粗化光導罩只是佈局節奏，不是設備數量／施工規格；不因報導或本次示意重排。
 
 標準色彩 3MF 能表達面色，不保證每個切片器都採用色彩或支援多材料；STL 本身仍無色。材質標記不等於實際列印材質建議。單一封閉網格與正體積不是可列印保證；門廊跨梁、圓柱、窗楣、細部、支撐、縮尺、機器與耗材仍須切片及試印評估。沒有新增壁厚保證、支撐方案或實體試印宣稱。
+
+> 現行預覽請依 [WebP 校驗](../../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%95%B7%E6%A6%AE%E5%A4%A7%E5%AD%B8/%E6%AD%B8%E4%BB%81%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cjcu-gymnasium/appearance/README.md)。

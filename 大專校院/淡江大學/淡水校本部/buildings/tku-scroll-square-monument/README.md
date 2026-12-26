@@ -2,12 +2,12 @@
 
 ## 模型預覽
 
-圖片直接使用交付3MF內與STL逐三角相同的幾何，不是概念圖、照片或AI影像。 展示圖使用 WebP，點圖可開啟原尺寸 PNG；原圖供重建與校驗。
+圖片直接使用交付3MF內與STL逐三角相同的幾何，不是概念圖、照片或AI影像。 展示圖使用 WebP，點圖可開啟原尺寸 WebP；原圖供重建與校驗。
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面](../../../../../docs/display/catalog/25071289dbb9f5784c8cbc99-640.webp)](previews/front.png)<br>正面斜視 | [![反面](../../display/tku-scroll-square-monument/rear-640.webp)](previews/rear.png)<br>反面斜視 | [![立面](../../display/tku-scroll-square-monument/elevation-640.webp)](previews/elevation.png)<br>立面 |
-| [![俯視](../../display/tku-scroll-square-monument/top-640.webp)](previews/top.png)<br>俯視四片分離曲線 | [![側高斜](../../display/tku-scroll-square-monument/left_oblique-640.webp)](previews/left_oblique.png)<br>側高斜視 |  |
+| [![正面](../../../../../docs/display/catalog/25071289dbb9f5784c8cbc99-640.webp)](previews/front.webp)<br>正面斜視 | [![反面](../../display/tku-scroll-square-monument/rear-640.webp)](previews/rear.webp)<br>反面斜視 | [![立面](../../display/tku-scroll-square-monument/elevation-640.webp)](previews/elevation.webp)<br>立面 |
+| [![俯視](../../display/tku-scroll-square-monument/top-640.webp)](previews/top.webp)<br>俯視四片分離曲線 | [![側高斜](../../display/tku-scroll-square-monument/left_oblique-640.webp)](previews/left_oblique.webp)<br>側高斜視 |  |
 
 **完整單一地標外觀近似；不是整座廣場、不是測繪、不是2026現況。** 林貴榮設計、1986年竣工；依原拍日期未知的官方照片，選擇完整舊圈階版本，**不混入2025景觀改造新步道**。
 
@@ -43,3 +43,5 @@ python verify_package.py
 ```
 
 `rebuild.py`只接受新空目錄，檢查4核心檔與5PNG共9檔byte一致。套件／Blender版本改變可能改變布林或渲染輸出。`verify_exchange.py`可用`BUILD_PYTHON`指定含建模依賴的Python。完整雜湊見`SHA256SUMS`，它不包含自身。
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%B7%A1%E6%B1%9F%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tku-scroll-square-monument/README.md)。

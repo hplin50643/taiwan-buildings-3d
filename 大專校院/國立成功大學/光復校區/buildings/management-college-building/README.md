@@ -8,8 +8,8 @@
 | :---: | :---: | :---: |
 | [![整體](display/preview-640.webp)](display/preview.webp)<br>整體 | [![後向](display/rear-640.webp)](display/rear.webp)<br>後向 | [![正向](display/front-640.webp)](display/front.webp)<br>正向 |
 | [![背面](display/back-640.webp)](display/back.webp)<br>背面 | [![西側](display/west-640.webp)](display/west.webp)<br>西側 | [![東側](display/east-640.webp)](display/east.webp)<br>東側 |
-| [![頂面](display/top-640.webp)](display/top.webp)<br>頂面 | [![入口](display/entry-detail-640.webp)](entry-detail.png)<br>入口 | [![弧台與欄板](display/corridor-detail-640.webp)](corridor-detail.png)<br>弧台與欄板 |
-| [![屋面](display/roof-detail-640.webp)](roof-detail.png)<br>屋面 |  |  |
+| [![頂面](display/top-640.webp)](display/top.webp)<br>頂面 | [![入口](display/entry-detail-640.webp)](entry-detail.webp)<br>入口 | [![弧台與欄板](display/corridor-detail-640.webp)](corridor-detail.webp)<br>弧台與欄板 |
+| [![屋面](display/roof-detail-640.webp)](roof-detail.webp)<br>屋面 |  |  |
 
 ## 材質範圍與限制
 

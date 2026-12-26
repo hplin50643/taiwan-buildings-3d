@@ -4,10 +4,10 @@
 
 | 前斜視 | 後斜視 | 正面 |
 |---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![低角梁底](entry-detail.png) | ![天窗梁底與屋板](facade-detail.png) |
-| ![中性屋板及天窗](roof-detail.png) | | |
+| ![前斜視](preview.webp) | ![後斜視](rear.webp) | ![正面](front.webp) |
+| ![背面](back.webp) | ![西側](west.webp) | ![東側](east.webp) |
+| ![頂視](top.webp) | ![低角梁底](entry-detail.webp) | ![天窗梁底與屋板](facade-detail.webp) |
+| ![中性屋板及天窗](roof-detail.webp) | | |
 
 ## 材色範圍
 
@@ -32,3 +32,5 @@
 ## English limitations
 
 Very limited partial: only four complete original skylight beam underside rectangles at z46.5, two triangles and57mm² each,8gray-metal/2342neutral. Low-angle views reveal them; no expansion onto broad roof underside for visibility. Beam sides/top/ends, roof sheets, fullheight columns with mixed base/junction zones, solid bridge proxies replacing photographed open orange truss, windows and unknown surfaces remain neutral. Two successful built photographs viewed; capture dates unknown, archbook403 source not accessed.2350originaltriangles/STL/build bytes unchanged/count_delta0; color review does not authenticate original simplified geometry. Photos privately retained, not textures, no current-condition or commercial permission claim; not test-printed.
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8D%97%E8%97%9D%E8%A1%93%E5%A4%A7%E5%AD%B8/%E5%AE%98%E7%94%B0%E6%A0%A1%E5%8D%80/buildings/tnnua-architecture-institute/README.md)。

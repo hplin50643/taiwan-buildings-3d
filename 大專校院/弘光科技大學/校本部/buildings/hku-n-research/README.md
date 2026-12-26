@@ -2,14 +2,14 @@
 
 ## 模型預覽
 
-縮圖採現行模型的 WebP；點圖可開啟同角度原始 PNG。 [渲染來源與縮圖校驗](../../../../../docs/display/hku/hku-n-research/render-proof.json)
+縮圖採現行模型的 WebP；點圖可開啟同角度原尺寸 WebP。 [渲染來源與縮圖校驗](../../../../../docs/display/hku/hku-n-research/render-proof.json)
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![總覽](../../../../../docs/display/catalog/571db5ba3573ee9ff37c09b3-640.webp)](preview.png?raw=true)<br>總覽 | [![背側](../../../../../docs/display/hku/hku-n-research/rear-640.webp)](rear.png?raw=true)<br>背側 | [![正面](../../../../../docs/display/hku/hku-n-research/front-640.webp)](front.png?raw=true)<br>正面 |
-| [![背面](../../../../../docs/display/hku/hku-n-research/back-640.webp)](back.png?raw=true)<br>背面 | [![西側](../../../../../docs/display/hku/hku-n-research/west-640.webp)](west.png?raw=true)<br>西側 | [![東側](../../../../../docs/display/hku/hku-n-research/east-640.webp)](east.png?raw=true)<br>東側 |
-| [![頂面](../../../../../docs/display/hku/hku-n-research/top-640.webp)](top.png?raw=true)<br>頂面 | [![最高陽台](../../../../../docs/display/hku/hku-n-research/entry-detail-640.webp)](entry-detail.png?raw=true)<br>最高陽台 | [![原實欄](../../../../../docs/display/hku/hku-n-research/facade-detail-640.webp)](facade-detail.png?raw=true)<br>原實欄 |
-| [![屋緣（含左端推論）近似](../../../../../docs/display/hku/hku-n-research/roof-detail-640.webp)](roof-detail.png?raw=true)<br>屋緣（含左端推論）近似 |  |  |
+| [![總覽](../../../../../docs/display/catalog/571db5ba3573ee9ff37c09b3-640.webp)](preview.webp?raw=true)<br>總覽 | [![背側](../../../../../docs/display/hku/hku-n-research/rear-640.webp)](rear.webp?raw=true)<br>背側 | [![正面](../../../../../docs/display/hku/hku-n-research/front-640.webp)](front.webp?raw=true)<br>正面 |
+| [![背面](../../../../../docs/display/hku/hku-n-research/back-640.webp)](back.webp?raw=true)<br>背面 | [![西側](../../../../../docs/display/hku/hku-n-research/west-640.webp)](west.webp?raw=true)<br>西側 | [![東側](../../../../../docs/display/hku/hku-n-research/east-640.webp)](east.webp?raw=true)<br>東側 |
+| [![頂面](../../../../../docs/display/hku/hku-n-research/top-640.webp)](top.webp?raw=true)<br>頂面 | [![最高陽台](../../../../../docs/display/hku/hku-n-research/entry-detail-640.webp)](entry-detail.webp?raw=true)<br>最高陽台 | [![原實欄](../../../../../docs/display/hku/hku-n-research/facade-detail-640.webp)](facade-detail.webp?raw=true)<br>原實欄 |
+| [![屋緣（含左端推論）近似](../../../../../docs/display/hku/hku-n-research/roof-detail-640.webp)](roof-detail.webp?raw=true)<br>屋緣（含左端推論）近似 |  |  |
 
 ## 本次弘光 N 最高長屋簷左端補色
 
@@ -68,3 +68,5 @@
 
 ## English scope
 Partial only:12 original triangles on the highest whole connected balcony front component are pale warm gray;7058 neutral. All7070 original triangles and source bytes unchanged;18 immutable files have noOBJ. N Research connected group excludes neighboring D and sculpture. Enumerate all44 y−7 plane triangles first:four components12/10/10/12, only the highest complete component selected. Original slab/rail overlap and single slot remain. Lower three full solid proxies lack actual open red railing/white-panel boundaries and stay neutral, not right-half painted. Roofs, mixed walls/windows, opaque glazing proxies and garage remain neutral. Construction/project/URL dates are not capture dates. No2026 survey, full color or tested filament-slicing claim.
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-n-research/README.md)。

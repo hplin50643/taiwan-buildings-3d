@@ -4,10 +4,10 @@
 
 | 總覽 | 背側 | 南向 |
 |---|---|---|
-|![總覽](preview.png)|![背側](rear.png)|![南向](front.png)|
-|![北向](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂面](top.png)|![西柱近景](entry-detail.png)|![東柱近景](facade-detail.png)|
-|![柱列與雨棚](roof-detail.png)|||
+|![總覽](preview.webp)|![背側](rear.webp)|![南向](front.webp)|
+|![北向](back.webp)|![西側](west.webp)|![東側](east.webp)|
+|![頂面](top.webp)|![西柱近景](entry-detail.webp)|![東柱近景](facade-detail.webp)|
+|![柱列與雨棚](roof-detail.webp)|||
 
 ## 材色範圍
 同 `nkuht-student-health-center` 原項目，same-item、count_delta=0。**7854原三角面、STL與build_model.py字節不變**；不切面或補斜撐。原公開包無OBJ，不假稱保留。
@@ -36,3 +36,5 @@ GO是有界來源放行，不是發布核准或幾何重審；先期review-only�
 
 ## English scope
 Partial color only: retain 327 original observed north-facing column facets and add inferred same-column silvergray continuity to 335 original reverse-side faces, totaling 662. All 7,192 other faces remain unknown-neutral, including caps, mixed canopy, glazing and rails. All vertices must lie on finite original 48-gon side facets with tangent and axial bounds; no new geometry, cuts or mixed coplanar material domains. The original 7,854 triangles and STL/build bytes are unchanged; the original package has no OBJ. Daylight official photos support the material family, not direct observation of every reverse face. Night lighting is excluded. Capture dates unknown, not a claim of 2026 condition. Approximate original geometry, uncalibrated color, no physical printing or validated filament slicing. Reference photos stay private. Historical QA is not current release approval.
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E9%A4%90%E6%97%85%E5%A4%A7%E5%AD%B8/%E5%B0%8F%E6%B8%AF%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nkuht-student-health-center/README.md)。

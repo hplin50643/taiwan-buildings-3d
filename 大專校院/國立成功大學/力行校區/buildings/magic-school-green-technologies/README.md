@@ -4,8 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面斜視](display/front-640.webp)](previews/front.png)<br>正面斜視 | [![背面斜視](display/rear-640.webp)](previews/rear.png)<br>背面斜視 | [![正立面](display/elevation-640.webp)](previews/elevation.png)<br>正立面 |
-| [![頂視](display/top-640.webp)](previews/top.png)<br>頂視 | [![左側斜視](display/left_oblique-640.webp)](previews/left_oblique.png)<br>左側斜視 |  |
+| [![正面斜視](display/front-640.webp)](previews/front.webp)<br>正面斜視 | [![背面斜視](display/rear-640.webp)](previews/rear.webp)<br>背面斜視 | [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |
+| [![頂視](display/top-640.webp)](previews/top.webp)<br>頂視 | [![左側斜視](display/left_oblique-640.webp)](previews/left_oblique.webp)<br>左側斜視 |  |
 
 [學校總覽](../../../README.md) · [力行校區](../../README.md) · [全站](../../../../../README.md)
 
@@ -53,3 +53,5 @@ python rebuild.py --output /tmp/ncku-magic-clean --threads 4
 校級 `model-manifest.json`、`bundle-validation.json` 與 `publication-manifest.json` 保留初始批次原始紀錄，當中的舊 STL／舊 QA／檔案清單不是此升級版的現行驗證。請以此目錄的新檔與 QA 為準；舊版38檔可由上列固定 `8bd98a3a8c306d4195336529208f97a0b5a57790` 歷史連結完整還原。活 `model-index.json` 與校級 SHA256SUMS 另同步此新版。
 
 點縮圖可看原尺寸。[展示圖與重繪校驗](display/README.md)。
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8/%E5%8A%9B%E8%A1%8C%E6%A0%A1%E5%8D%80/buildings/magic-school-green-technologies/README.md)。

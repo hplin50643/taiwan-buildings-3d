@@ -4,9 +4,9 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面](display/front-640.webp)](previews/front.png) | [![背側](display/rear-640.webp)](display/rear.webp) | [![正立面](display/elevation-640.webp)](previews/elevation.png) |
+| [![正面](display/front-640.webp)](previews/front.webp) | [![背側](display/rear-640.webp)](display/rear.webp) | [![正立面](display/elevation-640.webp)](previews/elevation.webp) |
 | 正面 | 背側 | 正立面 |
-| [![俯視](display/top-640.webp)](previews/top.png) |  |  |
+| [![俯視](display/top-640.webp)](previews/top.webp) |  |  |
 | 俯視 |  |  |
 
 點圖可看原尺寸；[目前圖檔的校驗與重繪](display/README.md)。
@@ -72,3 +72,5 @@ Architect2 selected front ring only; no private evidence hashes.
 本節提及原ZIP/QA/校驗數目屬歷史記錄，不是現版ZIP清單。現版ZIP僅含原STL、必要舊建置與渲染程式、三支現版包裝／驗證程式、requirements-current.txt與本README及授權說明（如原有）。完整來源研究、照片、私人審核與廣泛校驗清單不公開。PUBLIC-MODEL-SHA256SUMS僅核當前交付產品；原QA不替代當前驗證。
 
 現版命令：`python -B appearance/source/build_current.py`、`python -B appearance/source/verify_current.py`、`blender -b -t 4 --python-exit-code 1 --python appearance/source/render_current.py`。依requirements-current.txt安裝必要依賴。直接執行舊builder會重建歷史配色。包裝程式僅執行固定本地舊程式，新增材質時只替換新材質粗糙度運算；寫模型、材質、場景、原視角PNG與當前本地QA。歷史報告先保存再還原；原不存在時只刪該次產生的舊名報告。不進行網路或憑證操作。
+
+> 現行預覽請依 [WebP 校驗](../../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8/%E6%88%90%E5%8A%9F%E6%A0%A1%E5%8D%80/buildings/science-south-high-wing/appearance/README.md)。

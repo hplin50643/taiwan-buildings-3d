@@ -6,10 +6,10 @@
 
 | 前斜視 | 後斜視 | 正面 |
 |---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![完整長帽前緣](entry-detail.png) | ![左端前緣](facade-detail.png) |
-| ![右塔接點前緣](roof-detail.png) | | |
+| ![前斜視](preview.webp) | ![後斜視](rear.webp) | ![正面](front.webp) |
+| ![背面](back.webp) | ![西側](west.webp) | ![東側](east.webp) |
+| ![頂視](top.webp) | ![完整長帽前緣](entry-detail.webp) | ![左端前緣](facade-detail.webp) |
+| ![右塔接點前緣](roof-detail.webp) | | |
 
 ## 材色範圍
 
@@ -30,3 +30,5 @@
 ## English limitations
 
 JUST Library I partial color. Only the complete original upper setback cap front edge receives nominal pale warm gray:2faces,1580neutral,1582originaltriangles unchanged. Whole infinite y=-5.5 plane enumeration yields one connected rectangle; exposed x=-63..48.5 andz53.5..55.299999 are reported after enumeration,not crop limits. Original union with the right tower hides the rest of the designed slab; no face addition. Top/underside/returns/rear,mixed screen windows/panels,sign tower,ground columns,canopy,roof room and unknown rear remain neutral. Actual official photographs only,not schematic PNG; capture dates unknown,no2026claim. Original17files have noOBJ and onlyREADME.zh-TW.md; isolated generatedOBJ private. Same libraryI building,count_delta0,no geometry changes/public photos/testprint.
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%99%AF%E6%96%87%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/just-library-i/README.md)。

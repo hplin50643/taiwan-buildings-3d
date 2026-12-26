@@ -4,10 +4,10 @@
 
 | 總覽 | 背側 | 正面 |
 |---|---|---|
-|![總覽](preview.png)|![背側](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂面](top.png)|![入口雨庇](entry-detail.png)|![左接縫](facade-detail.png)|
-|![右接縫](roof-detail.png)|||
+|![總覽](preview.webp)|![背側](rear.webp)|![正面](front.webp)|
+|![背面](back.webp)|![西側](west.webp)|![東側](east.webp)|
+|![頂面](top.webp)|![入口雨庇](entry-detail.webp)|![左接縫](facade-detail.webp)|
+|![右接縫](roof-detail.webp)|||
 
 ## 材色範圍
 同 just-abc-complex 原項目，same-item、count_delta=0。景文科技大學校本部ABC連體群維持一群，不拆為三棟。2798原三角及STL/build_model.py字節不變，18原件無OBJ；原code可輸出重建OBJ不代表有原件。
@@ -27,3 +27,5 @@
 
 ## English scope
 Partial only:64 original front canopy fascia triangles pale muted warm tan,2734 neutral. Thirty complete finite80gon chord facets60 plus two straight rectangles4; original Boolean end trims retained. Green top with missing pale perimeter boundary, underside, banner columns, mixed pediment, glass/window proxies, A/C walls and rear remain neutral. Original2798 triangles and18 immutable files unchanged;no originalOBJ. ABC connected complex remains one group/sameitem/count0. Capture dates unverified,not2026 survey. No geometrychanges or filament test.
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%99%AF%E6%96%87%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/just-abc-complex/README.md)。

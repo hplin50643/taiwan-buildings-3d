@@ -6,7 +6,7 @@
 | :---: | :---: | :---: |
 | [![側色全景](display/qa-side-20261120-overview-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/9245ae36a819a1da16f0222f169d0ff6ae8f7eeb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%BE%8E%E5%92%8C%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/meiho-minsheng-sb/qa-side-20261120/overview.png)<br>現行模型：有限側弧補色全景 | [![側弧近圖](display/qa-side-20261120-flank-detail-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/9245ae36a819a1da16f0222f169d0ff6ae8f7eeb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%BE%8E%E5%92%8C%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/meiho-minsheng-sb/qa-side-20261120/flank-detail.png)<br>側弧近圖（局部） |  |
 
-僅依可見照片補色側弧窗間牆，背面與其餘未核實部分維持中性。原中性版的[正面](previews/front.png)、[背面](previews/rear.png)及[立面](previews/elevation.png)供歷史比對，不是現行彩色展示。
+僅依可見照片補色側弧窗間牆，背面與其餘未核實部分維持中性。原中性版的[正面](previews/front.webp)、[背面](previews/rear.webp)及[立面](previews/elevation.webp)供歷史比對，不是現行彩色展示。
 
 南校區。這是公開外觀照片推估的可列印建築微縮研究，非測繪級BIM。館名依總務處和招生中心核對；現行網頁不保證照片為2026年。
 
@@ -53,3 +53,5 @@
 [交換QA](side-color-exchange-QA.json)對全部原三角角點/順序、所有材質指派與色表核對，strict lib3mf零警告；實際修改單材後寫回再讀，量化誤差上限另記。 [場景QA](side-color-scene-QA.json)新開檔比對原完整RNA，除指定索引、必要face attribute、新材槽與原孤兒材保存旗標外全部受檢資料一致；相機、render設定、世界及原材節點保留。UV Sculpt與runtime/更新計數等不穩定資料明列排除，非Blender每個內部狀態都被檢核。[真實Blender材質編輯存讀](side-color-native-edit-QA.json)使用私人副本、不修改交付scene。[獨立全mesh/指定面對照](side-color-independent-QA.json)另核全部物件transform/visibility與幾何。
 
 原519層與薄特徵限制維持歷史範圍，本次非重做實體列印或切片工具路徑，不能保證免支撐或全域壁厚。原代表圖保留的舊展示色不可用作本次色檢證據。本次hash-manifest列現行檔案，舊validation中的原scene/hash仍屬歷史版本，不宣稱新場景具相同bytes。
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%BE%8E%E5%92%8C%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/meiho-minsheng-sb/README.md)。

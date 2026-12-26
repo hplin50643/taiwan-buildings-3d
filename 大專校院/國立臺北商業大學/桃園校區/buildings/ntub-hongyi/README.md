@@ -4,16 +4,16 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![前斜視](../../../../../docs/display/catalog/e2edf71f380b239dab1d4491-640.webp)](preview.png) | [![後斜視](display/rear-640.webp)](rear.png) | [![正面](display/front-640.webp)](front.png) |
+| [![前斜視](../../../../../docs/display/catalog/e2edf71f380b239dab1d4491-640.webp)](preview.webp) | [![後斜視](display/rear-640.webp)](rear.webp) | [![正面](display/front-640.webp)](front.webp) |
 | 前斜視 | 後斜視 | 正面 |
-| [![背面](display/back-640.webp)](back.png) | [![西側](display/west-640.webp)](west.png) | [![東側](display/east-640.webp)](east.png) |
+| [![背面](display/back-640.webp)](back.webp) | [![西側](display/west-640.webp)](west.webp) | [![東側](display/east-640.webp)](east.webp) |
 | 背面 | 西側 | 東側 |
-| [![頂視](display/top-640.webp)](top.png) | [![兩塔位置](display/entry-detail-640.webp)](entry-detail.png) | [![左塔帽（側緣含推論）](display/facade-detail-640.webp)](facade-detail.png) |
+| [![頂視](display/top-640.webp)](top.webp) | [![兩塔位置](display/entry-detail-640.webp)](entry-detail.webp) | [![左塔帽（側緣含推論）](display/facade-detail-640.webp)](facade-detail.webp) |
 | 頂視 | 兩塔位置 | 左塔帽（側緣含推論） |
-| [![右塔帽（側緣含推論）](display/roof-detail-640.webp)](roof-detail.png) |  |  |
+| [![右塔帽（側緣含推論）](display/roof-detail-640.webp)](roof-detail.webp) |  |  |
 | 右塔帽（側緣含推論） |  |  |
 
-展示用 WebP；點圖可看原尺寸 PNG。原 PNG 保留供現行重建校驗。參閱[展示圖與校驗範圍](WEBP-CHECKSUM-SCOPE.md)及[現行校驗表](CONTINUOUS-CAPS-SHA256SUMS)。
+展示用 WebP；點圖可看原尺寸 WebP。原 PNG 保留供現行重建校驗。參閱[展示圖與校驗範圍](WEBP-CHECKSUM-SCOPE.md)及[現行校驗表](CONTINUOUS-CAPS-SHA256SUMS)。
 
 [原 STL](model.stl) · [彩色 3MF](appearance.3mf) · [Blender 場景](scene.blend)
 
@@ -59,3 +59,5 @@
 ## English limitations
 
 NTUB Hongyi partial color. Sameonebuilding/slug,count_delta0,originalphoto-derived overallmassing notmeasured fullcondition. Entire originaly=-64 plane4triangles forms two complete2triangle capfrontrectangles,nominalpalewarmgray4/neutral21912;original21916triangles/STL/build unchanged,noimmutableOBJ. Bothcaps directlyobserved incourtyardphoto,notmirrorinference. Tops/undersides/returns,lettered towers,glazing/reflections,mixedwalls,balconyproxies,roofs/PVunknownneutral. EXIF2017:08:30 09:57:33 and2015:06:17 11:43:40 have notimezone/clockverification;modificationisnotcapture,no2026claim. PVlocationnotestablished,nofabricatedequipment orprePVdate. No publicphotos/textures,not testprinted.
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E5%95%86%E6%A5%AD%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntub-hongyi/README.md)。

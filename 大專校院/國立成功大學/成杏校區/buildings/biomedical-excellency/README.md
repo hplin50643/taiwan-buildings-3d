@@ -10,7 +10,7 @@
 | 正面斜視 | 背面斜視 | 正面 |
 | [![背面](display/back-640.webp)](display/back.webp) | [![西面](display/west-640.webp)](display/west.webp) | [![東面](display/east-640.webp)](display/east.webp) |
 | 背面 | 西面 | 東面 |
-| [![頂面](display/top-640.webp)](top.png) | [![入口](display/entry-detail-640.webp)](entry-detail.png) | [![左高凹口](display/corridor-detail-640.webp)](corridor-detail.png) |
+| [![頂面](display/top-640.webp)](top.webp) | [![入口](display/entry-detail-640.webp)](entry-detail.webp) | [![左高凹口](display/corridor-detail-640.webp)](corridor-detail.webp) |
 | 頂面 | 入口 | 左高凹口 |
 | [![屋面](display/roof-detail-640.webp)](display/roof-detail.webp) |  |  |
 | 屋面 |  |  |

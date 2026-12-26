@@ -10,9 +10,9 @@
 | 總覽 | 背側 | 正面 |
 | [![背面](display/back-640.webp)](display/back.webp) | [![西側](display/west-640.webp)](display/west.webp) | [![東側](display/east-640.webp)](display/east.webp) |
 | 背面 | 西側 | 東側 |
-| [![頂面](display/top-640.webp)](display/top.webp) | [![入口與下層](display/entry-detail-640.webp)](entry-detail.png) | [![上部板緣](display/facade-detail-640.webp)](facade-detail.png) |
+| [![頂面](display/top-640.webp)](display/top.webp) | [![入口與下層](display/entry-detail-640.webp)](entry-detail.webp) | [![上部板緣](display/facade-detail-640.webp)](facade-detail.webp) |
 | 頂面 | 入口與下層 | 上部板緣 |
-| [![屋部](display/roof-detail-640.webp)](roof-detail.png) |  |  |
+| [![屋部](display/roof-detail-640.webp)](roof-detail.webp) |  |  |
 | 屋部 |  |  |
 
 縮圖來自現行模型，點圖可開原尺寸圖。見[來源與校驗](display/README.md)。

@@ -4,10 +4,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面](../../../../../../docs/display/catalog/3e7c3204c8856dbfd60436fd-640.webp)](previews/front.png?raw=true)<br>入口與南側可見表面近似色 | [![背面](display/rear-640.webp)](previews/rear.png?raw=true)<br>背面原幾何，未確認色區保持中性 | [![頂視](display/top-640.webp)](previews/top.png?raw=true)<br>頂視，屋面飾面未確認 |
-| [![入口局部](display/tower-detail-640.webp)](previews/tower-detail.png?raw=true)<br>入口分片塔與玻璃帷幕局部 |  |  |
+| [![正面](../../../../../../docs/display/catalog/3e7c3204c8856dbfd60436fd-640.webp)](previews/front.webp?raw=true)<br>入口與南側可見表面近似色 | [![背面](display/rear-640.webp)](previews/rear.webp?raw=true)<br>背面原幾何，未確認色區保持中性 | [![頂視](display/top-640.webp)](previews/top.webp?raw=true)<br>頂視，屋面飾面未確認 |
+| [![入口局部](display/tower-detail-640.webp)](previews/tower-detail.webp?raw=true)<br>入口分片塔與玻璃帷幕局部 |  |  |
 
-點擊 WebP 縮圖可開啟原尺寸 PNG；原始渲染與校驗檔保留。
+點擊 WebP 縮圖可開啟原尺寸 WebP；原始渲染與校驗檔保留。
 
 ## 下載與編輯
 
@@ -40,3 +40,5 @@
 [交換驗證](qa/exchange-validation.json)、[scene 重開驗證](qa/scene-validation.json)、[預覽資訊](qa/render-manifest.json)。lib3mf 2.5.0 嚴格讀取零警告；單一材質改色往返保留其餘材質和逐面指派。SDK 六位小數寫出的測試檔最大量化差 0.0000038147 mm、零退化面；該測試檔不交付，交付 3MF 與 STL 本身座標完全相同。
 
 使用標準 Python 執行 source/build_appearance.py，由原 STL 與 palette.json 重建 3MF 和面材質清單；Blender 4.3.2 執行 source/render_appearance.py 產生四圖及 scene，之後執行 source/verify_scene.py。source/verify_exchange.py 使用 numpy/lib3mf，驗證原座標、材質編輯及兩個輸出逐位元重建一致。沒有重跑原 CSG 或歷史製造 QA。
+
+> 現行預覽請依 [WebP 校驗](../../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E8%8F%AF%E7%A6%8F%E9%9F%B3%E7%A5%9E%E5%AD%B8%E7%A0%94%E7%A9%B6%E5%AD%B8%E9%99%A2/%E5%85%AB%E5%BE%B7%E6%A0%A1%E5%8D%80/buildings/ces-trinity-chapel/appearance/README.md)。

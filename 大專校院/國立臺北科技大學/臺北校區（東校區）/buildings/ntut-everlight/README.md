@@ -2,10 +2,10 @@
 
 | 正前 | 後方 | 正面 |
 |---|---|---|
-|![preview](preview.png)|![rear](rear.png)|![front](front.png)|
-|![back](back.png)|![west](west.png)|![east](east.png)|
-|![top](top.png)|![entry-detail](entry-detail.png)|![facade-detail](facade-detail.png)|
-|![roof-detail](roof-detail.png)|||
+|![preview](preview.webp)|![rear](rear.webp)|![front](front.webp)|
+|![back](back.webp)|![west](west.webp)|![east](east.webp)|
+|![top](top.webp)|![entry-detail](entry-detail.webp)|![facade-detail](facade-detail.webp)|
+|![roof-detail](roof-detail.webp)|||
 
 ## 材色範圍
 
@@ -32,3 +32,5 @@
 ## 權利
 
 原照／PDF 未確認 CC 或再散布授權，僅私人參照，不隨模型公開、不貼圖、不保證商用；原模型授權不涵蓋來源照片。來源已私人備份，原檔與歷程全保留。來源詳 `COLOR-SOURCE-REGISTER.json`。幾何、格式、隔離重建、十視角與人工視覺分開驗證；未證部分明示未完成。
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80%EF%BC%88%E6%9D%B1%E6%A0%A1%E5%8D%80%EF%BC%89/buildings/ntut-everlight/README.md)。

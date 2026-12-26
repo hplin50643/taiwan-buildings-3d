@@ -6,8 +6,8 @@
 |---|---|---|
 | [![前斜視](display/preview-640.webp)](display/preview.webp) | [![後斜視](display/rear-640.webp)](display/rear.webp) | [![正面](display/front-640.webp)](display/front.webp) |
 | [![背面](display/back-640.webp)](display/back.webp) | [![西側](display/west-640.webp)](display/west.webp) | [![東側](display/east-640.webp)](display/east.webp) |
-| [![頂視](display/top-640.webp)](display/top.webp) | [![前凸橫帶](display/entry-detail-640.webp)](entry-detail.png) | [![原柱前面](display/facade-detail-640.webp)](facade-detail.png) |
-| [![未完成屋面](display/roof-detail-640.webp)](roof-detail.png) | | |
+| [![頂視](display/top-640.webp)](display/top.webp) | [![前凸橫帶](display/entry-detail-640.webp)](entry-detail.webp) | [![原柱前面](display/facade-detail-640.webp)](facade-detail.webp) |
+| [![未完成屋面](display/roof-detail-640.webp)](roof-detail.webp) | | |
 
 ## 材色範圍
 
@@ -38,3 +38,5 @@
 **未實際列印。** 2展示材非已驗證四色工程，材料映射、支撐、薄細部強度與切片另驗，不保證直接多料成功。
 
 [現行展示圖校驗](display/README.md)保留原尺寸放大入口與可重繪像素證據。舊單色圖僅供歷史追溯，不是目前展示。
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8/%E5%AE%89%E5%8D%97%E6%A0%A1%E5%8D%80/buildings/research-center-high-wing/README.md)。

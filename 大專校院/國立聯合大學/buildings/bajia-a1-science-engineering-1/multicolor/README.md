@@ -6,7 +6,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![四工具方案實際網格預覽](previews/front.png) |  |  |
+| ![四工具方案實際網格預覽](previews/front.webp) |  |  |
 
 ## 照片依據與四色取捨
 
@@ -67,3 +67,5 @@ python source/render_color_preview.py --three-mf a1-four-tool-core.3mf --fine-pa
 渲染另外需要現有 Blender／`bpy`；程式只讀 3MF，保存 `.blend` 與 PNG，不回寫列印幾何。不要把生成 3MF 或 Blender 材質成功當成切片器工具映射已驗證。
 
 已查官方資料：[3MF 規格](https://3mf.io/spec/)、[Core](https://github.com/3MFConsortium/spec_core/blob/master/3MF%20Core%20Specification.md)、[Prusa 多材料匯入](https://help.prusa3d.com/article/importing-multi-material-model_121191)、[工具／耗材指定](https://help.prusa3d.com/article/assigning-tools-colors-extruders_124811)、[parts 與 objects](https://help.prusa3d.com/article/split-to-objects-parts_1751)、[PrusaSlicer 2.9.6 3MF 原碼](https://github.com/prusa3d/PrusaSlicer/blob/version_2.9.6/src/libslic3r/Format/3mf.cpp)。Core 顯示顏色不等於列印工具；Prusa 專用 metadata 不等於每個切片器都能理解。
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%81%AF%E5%90%88%E5%A4%A7%E5%AD%B8/buildings/bajia-a1-science-engineering-1/multicolor/README.md)。

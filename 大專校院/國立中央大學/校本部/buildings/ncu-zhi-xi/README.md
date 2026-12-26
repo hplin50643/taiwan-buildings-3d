@@ -6,10 +6,10 @@
 
 | 整體 | 反向 | 正面 |
 |---|---|---|
-| ![整體](preview.png) | ![反向](rear.png) | ![正面](front.png) |
-| ![後面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂面](top.png) | ![入口](entry-detail.png) | ![正面細節](facade-detail.png) |
-| ![未核頂部](roof-detail.png) | | |
+| ![整體](preview.webp) | ![反向](rear.webp) | ![正面](front.webp) |
+| ![後面](back.webp) | ![西側](west.webp) | ![東側](east.webp) |
+| ![頂面](top.webp) | ![入口](entry-detail.webp) | ![正面細節](facade-detail.webp) |
+| ![未核頂部](roof-detail.webp) | | |
 
 ## 材色範圍與重要不確定性
 
@@ -45,7 +45,7 @@
 
 | 正向 | 背向 | 立面視角 |
 |---|---|---|
-| ![正向](previews/front.png) | ![背向](previews/rear.png) | ![立面](previews/elevation.png) |
+| ![正向](previews/front.webp) | ![背向](previews/rear.webp) | ![立面](previews/elevation.webp) |
 
 此為公開外觀資料研究模型，非測繪、施工或正式切片檔。每棟獨立縮尺，含底座最長150 mm，不能直接當作同一比例校園拼圖。本檔尺寸約 150 × 89 × 108.528 mm。
 
@@ -97,3 +97,5 @@ SHA256SUMS含可發布檔案雜湊。尚未實體試印。此為全校持續研�
 本發布包已直接採用canonical-edge-v2薄篩工具與結果，固定共邊插值方向，要求節點度數2、閉環及各Polygon有效，再做1 mm間距的0.8 mm XY開運算。舊版可能因共邊端點分開計算後取整而漏環，不能沿用舊面積值。這項修正不改STL、Blender或重建來源；真實薄特徵警示照常保留。
 
 另以0.2 mm間距逐層補查閉環及Polygon有效性，共 543 層通過，見[有效性報告](contour-validity-check.json)與[可攜檢查程式](check_contour_validity.py)。這項較密補查沒有做薄篩開運算；薄篩採樣間距仍是1 mm。兩者都不是正式切片、試印或全域壁厚保證。
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ncu-zhi-xi/README.md)。

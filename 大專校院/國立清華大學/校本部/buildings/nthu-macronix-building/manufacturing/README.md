@@ -10,7 +10,7 @@
 
 ## 填縫版下載與實際預覽
 
-檔案：[STL](fill-hidden-gaps/model.stl)、[生成器](fill-hidden-gaps/build_variant.py)、[場景](fill-hidden-gaps/scene.blend)、[實際 STL 預覽](fill-hidden-gaps/previews/front.png)。尺寸仍為 150 × 124 × 68 mm。
+檔案：[STL](fill-hidden-gaps/model.stl)、[生成器](fill-hidden-gaps/build_variant.py)、[場景](fill-hidden-gaps/scene.blend)、[實際 STL 預覽](fill-hidden-gaps/previews/front.webp)。尺寸仍為 150 × 124 × 68 mm。
 
 STL：198,784 bytes；SHA-256：`6801f9c41c9fd986df4167523ec36195e715d6a38a680c09aff002cba1351b2a`。
 
@@ -18,7 +18,7 @@ STL：198,784 bytes；SHA-256：`6801f9c41c9fd986df4167523ec36195e715d6a38a680c0
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![填縫版6801實際正面預覽](fill-hidden-gaps/previews/front.png)](fill-hidden-gaps/model.stl) |  |  |
+| [![填縫版6801實際正面預覽](fill-hidden-gaps/previews/front.webp)](fill-hidden-gaps/model.stl) |  |  |
 
 生成器鎖定並保留原 R2 原始碼，只在原切除之後加 12 塊入口格柵背肋及 8 塊後窗台背微縫填料。參數見操作條件與 QA 的 20 筆填料帳。實際新增體積 153.3999374 mm³；淨變化 153.3999322 mm³，約原體積 0.03765%。入口 fin 最前平面、X 寬與 bay 邊界保留，格柵側／背面及斜視凹槽外觀會改變。這是製造簡化，不能稱所有可見表面完全不變，也不是建築準確度改善；後棟主要量體、層間輪廓與屋頂沒有重新設計。
 
@@ -51,3 +51,5 @@ python ../qa/exact_intersections.py --stl fill-hidden-gaps/model.stl --initial-r
 R2比較報告只更正一段與同檔表／JSON矛盾的尾文：[更正記錄](documentation-correction/correction-record.json)和[修正前Markdown](documentation-correction/r2-geometry-delta-before.md)。R2 JSON、較早e45對main的非零殘量／false及原QA失敗皆保持原位。
 
 既有Library v2已完成官方回讀，對應固定`8758edad`候選；本次加入最終覆核及發布資料的備份新版仍由發布流程辦理，不在本頁預稱完成。回條身分、檔案角色及公開正規化方式見[公開證據說明](../publication/PUBLIC-EVIDENCE.zh-TW.md)。
+
+> 現行預覽請依 [WebP 校驗](../../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-macronix-building/manufacturing/README.md)。

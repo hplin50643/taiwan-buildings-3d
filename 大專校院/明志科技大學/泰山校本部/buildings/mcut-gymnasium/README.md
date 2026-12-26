@@ -12,13 +12,15 @@
 ## 十視角
 |前斜|後斜|正面|
 |---|---|---|
-|![前斜](preview.png)|![後斜](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂](top.png)|![入口](entry-detail.png)|![詳1](facade-detail.png)|
-|![詳2](roof-detail.png)|||
+|![前斜](preview.webp)|![後斜](rear.webp)|![正面](front.webp)|
+|![背面](back.webp)|![西側](west.webp)|![東側](east.webp)|
+|![頂](top.webp)|![入口](entry-detail.webp)|![詳1](facade-detail.webp)|
+|![詳2](roof-detail.webp)|||
 
 ## 檢核範圍
 本次SOFFIT-SOURCE-QA、COLOR-ASSIGNMENT、COLOR-FORMAT-GEOMETRY、SCENE及SOFFIT-SCENE-QA對應新候選。舊文件及QA保存在qa/soffit-previous；舊FREEZE、獨審及預覽歷史不作本次放行。來源狀態固定為SOURCE_SCOPE_SUPPORTED_PENDING_FINAL_MODEL_REVIEW，最終獨審另檔記錄，不回寫來源快照。私人低仰補光圖僅為模型檢查，不是照片、非正式十圖，未改保存scene。尚待最終獨審及凍結，未發布。
 
 ## English limitations
 Original4 front faces retained;87 original soffit faces added,91 colored/5901 neutral/5992 original triangles. Only two bounded exposed balcony bottoms;19 left-return candidates rejected across coplanar boundaries. No roofs, slab tops, sides, columns, glazing or rails added. Same-photo native-pixel reinspection. Simplified flat slab omits panel joints and tiny light fixtures, with unmeasured depth; uniform pale-family mapping is not per-vertex proof. No calibrated colors, current-condition or physical-print certification. No original OBJ. Reference pixels remain private.
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E5%BF%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B3%B0%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mcut-gymnasium/README.md)。

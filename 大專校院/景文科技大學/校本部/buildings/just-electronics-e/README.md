@@ -4,10 +4,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![總覽](../../../../../docs/display/catalog/827b7e09e1517a315c2a193e-640.webp)](preview.png?raw=true)<br>**總覽** | [![背側](display/rear-640.webp)](rear.png?raw=true)<br>**背側** | [![正面](display/front-640.webp)](front.png?raw=true)<br>**正面** |
-| [![背面](display/back-640.webp)](back.png?raw=true)<br>**背面** | [![西側](display/west-640.webp)](west.png?raw=true)<br>**西側** | [![東側](display/east-640.webp)](east.png?raw=true)<br>**東側** |
-| [![頂面](display/top-640.webp)](top.png?raw=true)<br>**頂面** | [![入口雨庇](display/entry-detail-640.webp)](entry-detail.png?raw=true)<br>**入口雨庇** | [![近側完整立邊](display/facade-detail-640.webp)](facade-detail.png?raw=true)<br>**近側完整立邊** |
-| [![近側與前緣分界](display/roof-detail-640.webp)](roof-detail.png?raw=true)<br>**近側與前緣分界** |  |  |
+| [![總覽](../../../../../docs/display/catalog/827b7e09e1517a315c2a193e-640.webp)](preview.webp?raw=true)<br>**總覽** | [![背側](display/rear-640.webp)](rear.webp?raw=true)<br>**背側** | [![正面](display/front-640.webp)](front.webp?raw=true)<br>**正面** |
+| [![背面](display/back-640.webp)](back.webp?raw=true)<br>**背面** | [![西側](display/west-640.webp)](west.webp?raw=true)<br>**西側** | [![東側](display/east-640.webp)](east.webp?raw=true)<br>**東側** |
+| [![頂面](display/top-640.webp)](top.webp?raw=true)<br>**頂面** | [![入口雨庇](display/entry-detail-640.webp)](entry-detail.webp?raw=true)<br>**入口雨庇** | [![近側完整立邊](display/facade-detail-640.webp)](facade-detail.webp?raw=true)<br>**近側完整立邊** |
+| [![近側與前緣分界](display/roof-detail-640.webp)](roof-detail.webp?raw=true)<br>**近側與前緣分界** |  |  |
 
 點圖可開啟同視角原尺寸渲染。
 

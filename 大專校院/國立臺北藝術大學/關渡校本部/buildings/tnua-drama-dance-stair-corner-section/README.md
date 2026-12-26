@@ -14,10 +14,10 @@
 
 | 總覽 | 背側 | 正面 |
 |---|---|---|
-|![總覽](preview.png)|![背側](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂面](top.png)|![塔帽前緣](entry-detail.png)|![塔帽右緣](facade-detail.png)|
-|![塔帽上皮中性](roof-detail.png)|||
+|![總覽](preview.webp)|![背側](rear.webp)|![正面](front.webp)|
+|![背面](back.webp)|![西側](west.webp)|![東側](east.webp)|
+|![頂面](top.webp)|![塔帽前緣](entry-detail.webp)|![塔帽右緣](facade-detail.webp)|
+|![塔帽上皮中性](roof-detail.webp)|||
 
 ## 材色範圍
 同 tnua-drama-dance-stair-corner-section 原項目，same-item、count_delta=0。國立臺北藝術大學關渡校本部戲劇舞蹈教學大樓外角樓梯塔暨玻璃轉角段，只含兩裁短翼，不是全教學棟、中庭或雕塑。3196原三角、STL與build_model.py原bytes不變；22原件無OBJ，不造原件。
@@ -37,3 +37,5 @@
 
 ## English scope
 Partial only:4 original front and right tower-cap outer vertical faces light stone gray;3192 neutral. Each whole infinite plane equals finite all-three-vertex rectangle. Original3196 triangles and22 files retained,noOBJ. Only outer stair/glazing corner plus cropped wings, not whole complex, courtyard or sculpture. Full-height walls, mixed glazing, brick/base, cap top/underside/rear and landings remain neutral.2016 article and filename do not establish capture, no2026 claim. Original150mm-height approximation, count0, no geometry changes or tested filament slicing.
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%97%9D%E8%A1%93%E5%A4%A7%E5%AD%B8/%E9%97%9C%E6%B8%A1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tnua-drama-dance-stair-corner-section/README.md)。

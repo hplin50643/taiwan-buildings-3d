@@ -4,13 +4,13 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![組回外觀](previews/assembled.png) |  |  |
+| ![組回外觀](previews/assembled.webp) |  |  |
 
 歸檔報告中的原暫存名稱與交付包重跑入口，請見[歷史證據的路徑對照](EVIDENCE-READING.md)。
 
 公開副本只清除私人路徑及影像／場景中的私人路徑 metadata；固定六件與原單件 STL 位元組未變。歷史報告、原始候選 hash 與公開檔案 hash 的範圍見[公開版本說明](../../PUBLICATION.md)。
 
-[六件 STL 與固定 SHA](models/SHA256SUMS) · [編輯場景](scene.blend) · [分解圖](previews/exploded.png) · [列印方向與編號](previews/print-orientations.png) · [設計與量化](DESIGN-REPORT.md) · [實切報告](slicing/solid100-confirmed/SLICE-REVIEW.md)
+[六件 STL 與固定 SHA](models/SHA256SUMS) · [編輯場景](scene.blend) · [分解圖](previews/exploded.webp) · [列印方向與編號](previews/print-orientations.webp) · [設計與量化](DESIGN-REPORT.md) · [實切報告](slicing/solid100-confirmed/SLICE-REVIEW.md)
 
 ## 普通單噴頭 FFF 的明確條件
 
@@ -77,4 +77,6 @@ prusa-slicer-console --datadir output/local-data --load slicing/solid100-confirm
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 分解圖<br>![分解圖](previews/exploded.png) | 列印方向與編號<br>![列印方向與編號](previews/print-orientations.png) |  |
+| 分解圖<br>![分解圖](previews/exploded.webp) | 列印方向與編號<br>![列印方向與編號](previews/print-orientations.webp) |  |
+
+> 現行預覽請依 [WebP 校驗](../../../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%B8/%E8%A5%BF%E5%AD%90%E7%81%A3%E6%A0%A1%E5%8D%80/buildings/nsysu-xizi-alumni-hall/manufacturing/v2/README.md)。

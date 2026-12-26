@@ -8,8 +8,8 @@
 
 | 現版模型預覽 | 現版模型預覽 | 現版模型預覽 |
 | :---: | :---: | :---: |
-| ![前斜視／正面](previews/color-20261118/front.png)<br>前斜視／正面 | ![後斜視](previews/rear.png)<br>後斜視 | ![立面](previews/elevation.png)<br>立面 |
-| ![頂視](previews/top.png)<br>頂視 | ![左側](previews/left.png)<br>左側 | ![右側](previews/right.png)<br>右側 |
+| ![前斜視／正面](previews/color-20261118/front.webp)<br>前斜視／正面 | ![後斜視](previews/rear.webp)<br>後斜視 | ![立面](previews/elevation.webp)<br>立面 |
+| ![頂視](previews/top.webp)<br>頂視 | ![左側](previews/left.webp)<br>左側 | ![右側](previews/right.webp)<br>右側 |
 
 3MF 交付版僅補一個物件預設材質索引，嚴格 SDK 可讀取並在私有副本改色存回重開；原逐面色值、網格、Blender 與預覽不變。[公開相容化程式](source/normalize_3mf_compat.py)可重做此格式步驟。舊查核僅為建模檔案歷史，本版嚴格互通以新版相容性查核為準。
 
@@ -38,7 +38,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面 actual STL<br>![正面](previews/front.png) | 背面 actual STL<br>![背面](previews/rear.png) |  |
+| 正面 actual STL<br>![正面](previews/front.webp) | 背面 actual STL<br>![背面](previews/rear.webp) |  |
 
 ## 來源與近似範圍
 
@@ -75,3 +75,5 @@ NW後長帶21×5m、NE側短塊13.4×2.7m依同圖端點量級放置在相鄰近
 332層722原Polygon零侵蝕／opening分裂或消失。331跨層警告仍分112柱樣本、218拱冠／邊段及1截尖頂；最大構件損失7.69880658786%、保留92.30119341214%，唯一>1%整層損失1.17005322693%。非凸拱段保留原始截面與開運算，不用矩形mask替代。
 作者高損樣本XY兩向caliper最小1.006995422mm，不等於斜曲面真法線厚度。獨立17拱各30位置共510筆原三角面法線量測最小0.9177203mm，34處下端背接主牆重現，未見封閉薄皮。門格0.809999466mm是另項背接浮雕的局部值；兩門柱法線2.2679996mm與採光頂主體根亦另驗，不能混為全域最小壁厚。
 原頂點0.41mm區外損失最高0.000511942012mm²；只為辨識真轉角而去除0.00001mm內共線細分點後，同樣0.41mm區外最高0.001187490485mm²／原構件0.03011838706%，保留兩種口徑，不能概稱純角零損。這是指定有限薄細節與根證據的特例，非全方向壁厚、強度或印製保證；細拱、窗框、門格和懸挑需實際切片、支撐與拆除評估，不得任意縮小，未實體試印。
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E6%96%B0%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%96%B0%E8%B1%90%E6%A0%A1%E5%8D%80/buildings/must-youren-library/README.md)。

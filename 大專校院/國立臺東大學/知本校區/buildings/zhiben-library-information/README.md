@@ -4,12 +4,12 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 |---|---|---|
-| [![前斜視](../../../../../docs/display/catalog/6c2a290ef657043c315e0a47-640.webp)](preview.png?raw=true)<br>**前斜視** | [![後斜視](display/rear-640.webp)](rear.png?raw=true)<br>**後斜視** | [![正面](display/front-640.webp)](front.png?raw=true)<br>**正面** |
-| [![背面](display/back-640.webp)](back.png?raw=true)<br>**背面** | [![西側](display/west-640.webp)](west.png?raw=true)<br>**西側** | [![東側](display/east-640.webp)](east.png?raw=true)<br>**東側** |
-| [![頂視](display/top-640.webp)](top.png?raw=true)<br>**頂視** | [![湖側完整主牆](display/entry-detail-640.webp)](entry-detail.png?raw=true)<br>**湖側完整主牆** | [![主牆與中性窗框](display/facade-detail-640.webp)](facade-detail.png?raw=true)<br>**主牆與中性窗框** |
-| [![中性坡屋與內V](display/roof-detail-640.webp)](roof-detail.png?raw=true)<br>**中性坡屋與內V** | | |
+| [![前斜視](../../../../../docs/display/catalog/6c2a290ef657043c315e0a47-640.webp)](preview.webp?raw=true)<br>**前斜視** | [![後斜視](display/rear-640.webp)](rear.webp?raw=true)<br>**後斜視** | [![正面](display/front-640.webp)](front.webp?raw=true)<br>**正面** |
+| [![背面](display/back-640.webp)](back.webp?raw=true)<br>**背面** | [![西側](display/west-640.webp)](west.webp?raw=true)<br>**西側** | [![東側](display/east-640.webp)](east.webp?raw=true)<br>**東側** |
+| [![頂視](display/top-640.webp)](top.webp?raw=true)<br>**頂視** | [![湖側完整主牆](display/entry-detail-640.webp)](entry-detail.webp?raw=true)<br>**湖側完整主牆** | [![主牆與中性窗框](display/facade-detail-640.webp)](facade-detail.webp?raw=true)<br>**主牆與中性窗框** |
+| [![中性坡屋與內V](display/roof-detail-640.webp)](roof-detail.webp?raw=true)<br>**中性坡屋與內V** | | |
 
-展示圖沿用同一版模型重繪的 WebP，點圖可開啟同視角全尺寸 PNG。模型、原圖與局部補色範圍不變。
+展示圖沿用同一版模型重繪的 WebP，點圖可開啟同視角原尺寸 WebP。模型、原圖與局部補色範圍不變。
 
 [現行檔案校驗](SHA256SUMS) · [展示來源原校驗](https://github.com/hplin50643/taiwan-buildings-3d/blob/d71dd71b155a10f657d0c411033b75b68826221b/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E6%9D%B1%E5%A4%A7%E5%AD%B8/%E7%9F%A5%E6%9C%AC%E6%A0%A1%E5%8D%80/buildings/zhiben-library-information/display/render-proof.json)。如需核對更換展示圖前的文件，請使用[固定版本的原交付 SHA-256 清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/d71dd71b155a10f657d0c411033b75b68826221b/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E6%9D%B1%E5%A4%A7%E5%AD%B8/%E7%9F%A5%E6%9C%AC%E6%A0%A1%E5%8D%80/buildings/zhiben-library-information/SHA256SUMS)。更早含原版有字預覽的[完整 42 項凍結版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/ce5a961bc5170a814c18c991bcfaa3791a9352a7/%E5%9C%8B%E7%AB%8B%E8%87%BA%E6%9D%B1%E5%A4%A7%E5%AD%B8/%E7%9F%A5%E6%9C%AC%E6%A0%A1%E5%8D%80/buildings/zhiben-library-information)維持歷史用途，不與現行無字預覽或 README 混用。
 

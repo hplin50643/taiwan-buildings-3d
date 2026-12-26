@@ -6,10 +6,10 @@
 
 | 前斜視 | 後斜視 | 正面 |
 |---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![入口帽位置](entry-detail.png) | ![完整前右緣](facade-detail.png) |
-| ![中性曲牆屋頂](roof-detail.png) | | |
+| ![前斜視](preview.webp) | ![後斜視](rear.webp) | ![正面](front.webp) |
+| ![背面](back.webp) | ![西側](west.webp) | ![東側](east.webp) |
+| ![頂視](top.webp) | ![入口帽位置](entry-detail.webp) | ![完整前右緣](facade-detail.webp) |
+| ![中性曲牆屋頂](roof-detail.webp) | | |
 
 ## 材色範圍
 
@@ -28,3 +28,5 @@ architect1完整可見入口頂帽前右薄邊，獨立於上皮與暗底，只�
 ## English limitations
 
 TNUA Kuandu Museum Upper Section partial color. Upperfourth-floor entry/curvedroof segment only,notwholemuseum/downhillstoreys/neighboringresearchblocks. Wholeplanes y=-40 andx64.5 each2connected triangles completefront/rightcapedge z54.2..56;4silvergray/6024neutral,original6028triangles/STL/build unchanged,noimmutableOBJ,count_delta0. Mergedfrontframe/lowbase-skirt,blinds/reflections/windowbacks,roofupper/soffit/otherreturns,curvedwalls/brickbannerpanel/plaque/stairs/terraces/skylightneutral. Captureunknown,URL2022/03notcaptured,no2026survey,no historicalauthorship overclaim. Originalgeometricapproximation notrecertified,no publicphotos/textures,not testprinted.
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%97%9D%E8%A1%93%E5%A4%A7%E5%AD%B8/%E9%97%9C%E6%B8%A1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tnua-kuandu-museum-upper-section/README.md)。

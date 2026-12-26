@@ -300,6 +300,25 @@ class GalleryTests(unittest.TestCase):
         with patch.object(g,'FILES',fs),patch.object(g,'read',return_value='# A\n'):
             card=g.new_card(R1,PAGE)
         self.assertIn('width="220"',card);self.assertNotIn('height=',card)
+    def test_new_cards_prefer_webp_within_the_selected_appearance_tier(self):
+        front_views = (
+            'appearance/previews/front.webp',
+            'appearance/previews/front.png',
+            'previews/front.webp',
+            'previews/front.png',
+        )
+        for index, preferred in enumerate(front_views):
+            with self.subTest(preferred=preferred):
+                files = {R1 + '/' + view for view in front_views[index:]}
+                files.add(R1 + '/README.md')
+                with patch.object(g, 'FILES', files), patch.object(g, 'read', return_value='# A\n'):
+                    card = g.new_card(R1, PAGE)
+                self.assertEqual(g.preview_images(card)[0]['src'], 'buildings/a/' + preferred)
+    def test_legacy_preview_paths_accept_webp_without_accepting_source_images(self):
+        for path in ('front.webp', 'output/preview-rear.webp', 'front.png', 'output/preview-rear.png'):
+            with self.subTest(path=path):
+                self.assertTrue(g.is_model_preview('buildings/a/' + path, PAGE, [R1]))
+        self.assertFalse(g.is_model_preview('buildings/a/sources/front.webp', PAGE, [R1]))
     def test_model_source_photo_is_not_mistaken_for_model_preview(self):
         before=TABLE(['![來源照](buildings/a/sources/exterior.jpg)',CARD('b').replace('front.png"','front.png" width="220"'),''])
         self.assertEqual(g.normalize_mixed_preview_widths(before,PAGE,[R1,R2]),before)

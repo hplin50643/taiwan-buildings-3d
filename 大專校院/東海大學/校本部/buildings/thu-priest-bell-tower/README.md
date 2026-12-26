@@ -4,10 +4,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![畢律斯鐘樓模型](../../../../../docs/display/catalog/thu-priest-bell-tower-640.webp)](previews/front.png) | [![背斜視](display/rear-640.webp)](previews/rear.png) | [![正立面](display/elevation-640.webp)](previews/elevation.png) |
-| [![頂視](display/top-640.webp)](previews/top.png) | [![左斜視](display/left_oblique-640.webp)](previews/left_oblique.png) |  |
+| [![畢律斯鐘樓模型](../../../../../docs/display/catalog/thu-priest-bell-tower-640.webp)](previews/front.webp) | [![背斜視](display/rear-640.webp)](previews/rear.webp) | [![正立面](display/elevation-640.webp)](previews/elevation.webp) |
+| [![頂視](display/top-640.webp)](previews/top.webp) | [![左斜視](display/left_oblique-640.webp)](previews/left_oblique.webp) |  |
 
-五張預覽皆為目前六材質交付網格的 WebP 縮圖；點圖可查看原尺寸 PNG。[縮圖來源與校驗](display/preview-proof.json)。
+五張預覽皆為目前六材質交付網格的 WebP 縮圖；點圖可查看原尺寸 WebP。[縮圖來源與校驗](display/preview-proof.json)。
 
 **新增幾何｜依官方公開照片近似，不是現場測繪，也不宣稱2026現況。** 本模型是路思義教堂旁的畢律斯鐘樓，不是校友鐘樓，不包含教堂或後方辦公室。
 

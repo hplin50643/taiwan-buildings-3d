@@ -4,9 +4,9 @@
 
 | 前斜視 | 右短翼正視 |  |
 | :---: | :---: | :---: |
-| [![右短翼補色版：前斜視](../display/brick-side-20261120-front.webp)](previews/front.png) | [![右短翼補色版：右短翼正視](../display/brick-side-20261120-right-side.webp)](previews/right-side.png) |  |
+| [![右短翼補色版：前斜視](../display/brick-side-20261120-front.webp)](previews/front.webp) | [![右短翼補色版：右短翼正視](../display/brick-side-20261120-right-side.webp)](previews/right-side.webp) |  |
 
-展示圖使用無損 WebP；點圖可開啟同版原始 PNG。原始六張技術渲染及 QA 檔案未改動，可查[固定發布版本的完整證據](https://github.com/hplin50643/taiwan-buildings-3d/tree/d3d082b4f58fecd9399329acc34abf7ed5159ffa/%E9%95%B7%E6%A6%AE%E5%A4%A7%E5%AD%B8/%E6%AD%B8%E4%BB%81%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cjcu-library/brick-side-20261120/)。
+展示圖使用無損 WebP；點圖可開啟同版原尺寸 WebP。原始六張技術渲染及 QA 檔案未改動，可查[固定發布版本的完整證據](https://github.com/hplin50643/taiwan-buildings-3d/tree/d3d082b4f58fecd9399329acc34abf7ed5159ffa/%E9%95%B7%E6%A6%AE%E5%A4%A7%E5%AD%B8/%E6%AD%B8%E4%BB%81%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cjcu-library/brick-side-20261120/)。
 
 這是既有 [主量體模型](../README.md) 的局部外觀補色；不新增建築、不改原 STL 幾何。僅右短翼 +X 外向磚牆原有 92 個三角面設為名義暖紅磚。其餘 3,850 面保持原展示材；不是全棟完成補色，也不代表未驗證面的實景顏色。
 
@@ -32,3 +32,5 @@ sha256sum --strict -c SHA256SUMS
 ```
 
 最後校驗命令在本發行目錄執行，重建檢查則使用隔離輸出。PNG 清理需 Pillow，交換驗證需 numpy、lib3mf。原編輯場景、相機、光照、使用中的原材保留；新增一個磚材與兩個範圍記錄屬性。原無使用者的 Blender 預設 Material/node tree 以 fake user 留存，該旗標不影響渲染。原四個視角保留，另加一張右短翼驗證角度與原前後排版。
+
+> 現行預覽請依 [WebP 校驗](../../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%95%B7%E6%A6%AE%E5%A4%A7%E5%AD%B8/%E6%AD%B8%E4%BB%81%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cjcu-library/brick-side-20261120/README.md)。

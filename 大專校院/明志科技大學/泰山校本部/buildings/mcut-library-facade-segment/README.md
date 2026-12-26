@@ -16,10 +16,10 @@
 
 | 總覽 | 背側 | 正面 |
 |---|---|---|
-|![總覽](preview.png)|![背側](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂面](top.png)|![三前環](entry-detail.png)|![左窗環](facade-detail.png)|
-|![右窗環與弧欄](roof-detail.png)|||
+|![總覽](preview.webp)|![背側](rear.webp)|![正面](front.webp)|
+|![背面](back.webp)|![西側](west.webp)|![東側](east.webp)|
+|![頂面](top.webp)|![三前環](entry-detail.webp)|![左窗環](facade-detail.webp)|
+|![右窗環與弧欄](roof-detail.webp)|||
 
 ## 材色範圍
 同 mcut-library-facade-segment 原項目，same-item、count_delta=0。明志科技大學泰山校本部圖書資訊大樓前立面片段，原68mm厚度與平背為人工截段，不是全館深度或真實背立面。原4662三角及STL/build_model.py字節不變，19原件無OBJ，原code能輸出重建OBJ不等於有原件。
@@ -39,3 +39,5 @@
 
 ## English scope
 Partial only:24 original triangles on three complete upper window front rings medium gray, not shadowblack;4638 neutral. Whole y=-10.5 plane40 triangles, three8triangle rings selected and eight unrelated2triangle balcony-end components neutral. Glass, inner frames/reveals, mixed brick-yellow walls, gold-lettered tower, railing proxies and backs remain neutral. Original4662 triangles and19 immutable files unchanged;no originalOBJ. Artificial68mm deep front section, not full library. Source0 captureunknown;source1 EXIF2011-07-24 unverified timezone/clock, not2026 survey. Sameitem/count0/no geometrychanges/no filament test.
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E5%BF%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B3%B0%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mcut-library-facade-segment/README.md)。

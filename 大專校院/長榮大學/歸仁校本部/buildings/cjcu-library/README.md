@@ -4,9 +4,9 @@
 
 | 前斜視 | 右短翼正視 |  |
 | :---: | :---: | :---: |
-| [![右短翼補色版：前斜視](display/brick-side-20261120-front.webp)](brick-side-20261120/previews/front.png) | [![右短翼補色版：右短翼正視](display/brick-side-20261120-right-side.webp)](brick-side-20261120/previews/right-side.png) |  |
+| [![右短翼補色版：前斜視](display/brick-side-20261120-front.webp)](brick-side-20261120/previews/front.webp) | [![右短翼補色版：右短翼正視](display/brick-side-20261120-right-side.webp)](brick-side-20261120/previews/right-side.webp) |  |
 
-點圖可開啟當版原始 PNG。兩張皆為同一份 `brick-side-20261120` 補色模型的實際渲染，並非來源照片。
+點圖可開啟當版原尺寸 WebP。兩張皆為同一份 `brick-side-20261120` 補色模型的實際渲染，並非來源照片。
 
 僅將右短翼三排窗周圍的磚牆外皮 **92 個三角面**補為近似暖紅磚；另 **3,850 個三角面**維持原展示材。未改 STL 幾何、未新增建築，也不是全棟完成補色。照片未校色，未實體試印。
 

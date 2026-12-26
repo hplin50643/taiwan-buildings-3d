@@ -4,10 +4,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 |---|---|---|
-| [![前斜視](display/preview-640.webp)](preview.png?raw=true)<br>**前斜視** | [![後斜視](display/rear-640.webp)](rear.png?raw=true)<br>**後斜視** | [![正面](display/front-640.webp)](front.png?raw=true)<br>**正面** |
-| [![背面](display/back-640.webp)](back.png?raw=true)<br>**背面** | [![西側](display/west-640.webp)](west.png?raw=true)<br>**西側** | [![東側](display/east-640.webp)](east.png?raw=true)<br>**東側** |
-| [![頂視](display/top-640.webp)](top.png?raw=true)<br>**頂視** | [![藍前緣](display/entry-detail-640.webp)](entry-detail.png?raw=true)<br>**藍前緣** | [![未證混材頂帽](display/facade-detail-640.webp)](facade-detail.png?raw=true)<br>**未證混材頂帽** |
-| [![未證後頂](display/roof-detail-640.webp)](roof-detail.png?raw=true)<br>**未證後頂** | | |
+| [![前斜視](display/preview-640.webp)](preview.webp?raw=true)<br>**前斜視** | [![後斜視](display/rear-640.webp)](rear.webp?raw=true)<br>**後斜視** | [![正面](display/front-640.webp)](front.webp?raw=true)<br>**正面** |
+| [![背面](display/back-640.webp)](back.webp?raw=true)<br>**背面** | [![西側](display/west-640.webp)](west.webp?raw=true)<br>**西側** | [![東側](display/east-640.webp)](east.webp?raw=true)<br>**東側** |
+| [![頂視](display/top-640.webp)](top.webp?raw=true)<br>**頂視** | [![藍前緣](display/entry-detail-640.webp)](entry-detail.webp?raw=true)<br>**藍前緣** | [![未證混材頂帽](display/facade-detail-640.webp)](facade-detail.webp?raw=true)<br>**未證混材頂帽** |
+| [![未證後頂](display/roof-detail-640.webp)](roof-detail.webp?raw=true)<br>**未證後頂** | | |
 
 WebP 使用同一版模型的十個視角，可點開原尺寸圖。原模型、原渲染圖與材色限制不變。
 

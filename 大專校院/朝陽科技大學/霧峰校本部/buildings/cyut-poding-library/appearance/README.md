@@ -4,13 +4,13 @@
 
 - [彩色3MF](cyut-poding-library-appearance.3mf)：單網格、每面原頂點可編輯、三個可獨立改色材質。
 - [Blender原生可編輯檔](scene.blend)：保存全部原三角面；材質及頂點實際修改／保存／重開驗證。
-- [正面](previews/front.png)・[左側](previews/left.png)・[右側](previews/right.png)・[背面](previews/rear.png)・[俯視](previews/top.png)
+- [正面](previews/front.webp)・[左側](previews/left.webp)・[右側](previews/right.webp)・[背面](previews/rear.webp)・[俯視](previews/top.webp)
 - [重建原始碼ZIP](rebuild-source.zip)；Python numpy、lib3mf 2.5.0，Blender 4.3.2。解壓後依序執行 source/build_appearance.py、verify_exchange.py，再以 Blender --background --python 執行 render_appearance.py、verify_scene.py。
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>![正面](previews/front.png) | 左側<br>![左側](previews/left.png) | 右側<br>![右側](previews/right.png) |
-| 背面<br>![背面](previews/rear.png) | 俯視<br>![俯視](previews/top.png) |  |
+| 正面<br>![正面](previews/front.webp) | 左側<br>![左側](previews/left.webp) | 右側<br>![右側](previews/right.webp) |
+| 背面<br>![背面](previews/rear.webp) | 俯視<br>![俯視](previews/top.webp) |  |
 
 ## 範圍與未知
 只涵蓋主立面上兩排窗、上／中長窗帶、塔上部實窗背及左後退高塊六窗。不擴染紅灰大牆、下方27窗組、低塔窗、拱背、門廊槽、百葉、雙折屋頂、框／橫檔／分格、背面、側牆、階梯和底座；沒有新增幾何、切面或以三角形硬湊材料邊界。原簡化窗分割節奏保持，不等於逐片實景窗格測繪。

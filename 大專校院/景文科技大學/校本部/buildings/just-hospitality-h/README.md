@@ -6,10 +6,10 @@
 
 | 前斜視 | 後斜視 | 正面 |
 |---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![右塔最高帽](entry-detail.png) | ![帽前緣左視](facade-detail.png) |
-| ![帽前緣右視](roof-detail.png) | | |
+| ![前斜視](preview.webp) | ![後斜視](rear.webp) | ![正面](front.webp) |
+| ![背面](back.webp) | ![西側](west.webp) | ![東側](east.webp) |
+| ![頂視](top.webp) | ![右塔最高帽](entry-detail.webp) | ![帽前緣左視](facade-detail.webp) |
+| ![帽前緣右視](roof-detail.webp) | | |
 
 ## 完整原材域
 
@@ -30,3 +30,5 @@
 ## English limitations
 
 JUST Hospitality H partial color. Whole original infinite y=-21 plane gives2triangles in one complete uppermost tower-cap front rectangle; exposed x48.5..71.5,z68..69.9000015 recorded after enumeration.2nominal lightgray,1474neutral,1476originaltriangles unchanged. Cap top/under/returns/supports/back,lettered tower,glazed framework,mixed mainwall/AC/window details,roof/terrace/stairs unknownneutral. Only actual official oblique photograph,not schematic illustration;captureunknown/no2026claim. Samebuilding notbackgroundneighbors,count_delta0,no geometry changes. Original17files contain noOBJ and onlyChineseREADME; generatedOBJ private,no publicphotos/testprint.
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%99%AF%E6%96%87%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/just-hospitality-h/README.md)。

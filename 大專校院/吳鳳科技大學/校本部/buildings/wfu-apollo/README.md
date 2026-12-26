@@ -4,10 +4,10 @@
 
 | 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| [![主館斜視（已見長立面一側）](../../../../../docs/display/catalog/a86caa4f620866f2563d619f-640.webp)](previews/v1/front.png)<br>主館斜視（已見長立面一側） | [![另一側斜視與短端](display-v1/rear-640.webp)](previews/v1/rear.png)<br>另一側斜視與短端 | [![已見長立面正視](display-v1/long-front-640.webp)](previews/v1/long-front.png)<br>已見長立面正視 |
-| [![短端正視](display-v1/end-640.webp)](previews/v1/end.png)<br>短端正視 | [![俯視](display-v1/top-640.webp)](previews/v1/top.png)<br>俯視 |  |
+| [![主館斜視（已見長立面一側）](../../../../../docs/display/catalog/a86caa4f620866f2563d619f-640.webp)](previews/v1/front.webp)<br>主館斜視（已見長立面一側） | [![另一側斜視與短端](display-v1/rear-640.webp)](previews/v1/rear.webp)<br>另一側斜視與短端 | [![已見長立面正視](display-v1/long-front-640.webp)](previews/v1/long-front.webp)<br>已見長立面正視 |
+| [![短端正視](display-v1/end-640.webp)](previews/v1/end.webp)<br>短端正視 | [![俯視](display-v1/top-640.webp)](previews/v1/top.webp)<br>俯視 |  |
 
-點圖可看同一份已發布模型的原尺寸 PNG。視圖的 front／rear 為模型工作方向，不表示地理方位。 [圖片來源校驗](display-v1/render-proof.json) · [展示交付校驗](display-v1/DELIVERY-MANIFEST.json)
+點圖可看同一份已發布模型的原尺寸 WebP。視圖的 front／rear 為模型工作方向，不表示地理方位。 [圖片來源校驗](display-v1/render-proof.json) · [展示交付校驗](display-v1/DELIVERY-MANIFEST.json)
 
 2021 年 10 月啟用主館的低細節外觀代表模型。以 2023／2024 年官方簡介照片為外觀時期，2025 年 10 月平面圖核對主館平面與跨距；不宣稱為 2026 年即時現況。本件固定候選已完成來源與獨立數位覆核，詳見[覆核摘要](../../../inventory/qa/wfu-apollo-review.md)；吳鳳原已收錄生有樓，本件也不代表全校完成。
 
@@ -34,3 +34,5 @@ python qa/independent_geometry_qa.py models/v1/model.stl --json /a/new/qa-report
 生成器不需要參考照片或 PDF；原創幾何、參數與材質均在套件中。預覽程式也可由 Blender 5.2.2 執行 `blender -b --python source/render_preview.py`，會更新本套件的場景與五張預覽，請在工作副本操作。實測環境見 [toolchain.json](toolchain.json)。
 
 以底座平面貼床、Z 軸向上列印。190 × 88 mm 未計 brim、skirt 與印床邊界。幾何及逐層支撐分析見 QA；**尚未以實體機器試印，沒有機器設定的實際切片 G-code 驗證**。0.4 mm 噴嘴、0.2 mm 層高僅為數位評估基準，仍須自行檢查首層、支撐、材料、冷卻及縮放後的細節。淺凹與脊線可因切片線寬消失；模型沒有宣稱任意縮放都可印。不要將截層抽查或網格通過當作試印成功。
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%90%B3%E9%B3%B3%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wfu-apollo/README.md)。

@@ -1,6 +1,6 @@
 # 唯一一套實際參考切片：設定、證據與限制
 
-2026-10-18已實際使用PrusaSlicer 2.9.6完成一次G-code切片，exit 0；另一次動作只是3MF匯出。固定輸入為[填縫版STL](../fill-hidden-gaps/model.stl)，SHA-256 `6801f9c41c9fd986df4167523ec36195e715d6a38a680c09aff002cba1351b2a`，沒有增加變體或另選參數。其生成器、STL、場景與[實際預覽](../fill-hidden-gaps/previews/front.png)保持`ad7023e`身分。根目錄原R2／`00f6bbdd…`只作外觀和幾何對照，未接受本次切片。
+2026-10-18已實際使用PrusaSlicer 2.9.6完成一次G-code切片，exit 0；另一次動作只是3MF匯出。固定輸入為[填縫版STL](../fill-hidden-gaps/model.stl)，SHA-256 `6801f9c41c9fd986df4167523ec36195e715d6a38a680c09aff002cba1351b2a`，沒有增加變體或另選參數。其生成器、STL、場景與[實際預覽](../fill-hidden-gaps/previews/front.webp)保持`ad7023e`身分。根目錄原R2／`00f6bbdd…`只作外觀和幾何對照，未接受本次切片。
 
 [最終獨立覆核](../../publication/independent-review-8758/FINAL-INCREMENTAL-REVIEW.zh-TW.md)對固定`8758edad`給予**有條件GO：可附製造條件交付代表模型**。這是generic Marlin2配置檢查，**NOT-MACHINE-READY**；未連印表機、未試印，也未驗證全棟硬支撐移除。版本與證據身分見[公開證據說明](../../publication/PUBLIC-EVIDENCE.zh-TW.md)。
 
@@ -50,3 +50,5 @@ G-code：20,642,153 bytes；SHA `7f614cbe4a31e59cfed5e843f90b797f1032984c173da04
 原「40點」不支持一律要求可溶。若真機硬支撐工法無法履行，替代方案須是經驗證的雙／多材料設備、整個可能困住骨架與介面皆可溶、逐區實際進液／交換／排出及殘料清除確認；本次單材料配置未驗液路，前口或浸泡時間不能保證盲槽可洗淨。必要時才處理對應局部分件。0.8 mm細節、屋緣下垂與拆後存活仍待真機確認，未試印。
 
 檢查依據和原始程式保存在 `qa/`、原始命令與日誌在 `raw-runs/`。`replay_checks.py` 可在自足備份根目錄用新輸出資料夾重做解析，避免覆寫原結果。完整 G-code 不重複加入 Git；其大小／SHA 與備份全檔清單固定它的身分。
+
+> 現行預覽請依 [WebP 校驗](../../../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-macronix-building/manufacturing/slice-reference-2.9.6/README.md)。

@@ -4,8 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![原R2 00f6 正面](previews/display-webp/r2-00f6-front-640.webp)](previews/front.png?raw=true)<br>正面 | [![原R2 00f6 屋面](previews/display-webp/r2-00f6-roof-640.webp)](previews/roof.png?raw=true)<br>屋面高視角 | [![原R2 00f6 背面](previews/display-webp/r2-00f6-rear-640.webp)](previews/rear.png?raw=true)<br>背面 |
-| [![原R2 00f6 立面](previews/display-webp/r2-00f6-elevation-640.webp)](previews/elevation.png?raw=true)<br>正投影 |  |  |
+| [![原R2 00f6 正面](previews/display-webp/r2-00f6-front-640.webp)](previews/front.webp?raw=true)<br>正面 | [![原R2 00f6 屋面](previews/display-webp/r2-00f6-roof-640.webp)](previews/roof.webp?raw=true)<br>屋面高視角 | [![原R2 00f6 背面](previews/display-webp/r2-00f6-rear-640.webp)](previews/rear.webp?raw=true)<br>背面 |
+| [![原R2 00f6 立面](previews/display-webp/r2-00f6-elevation-640.webp)](previews/elevation.webp?raw=true)<br>正投影 |  |  |
 
 2026-10-18 改版。依公開來源改善前棟屋頂、退縮頂層與露台；涵蓋前後主要量體、入口翼與外梯，屬外觀近似的建築代表模型，非測繪模型。這是同一既有套件的改版，建築套數不增加；後棟尚未全面深化。
 
@@ -14,7 +14,7 @@
 | 選擇與下載 | STL 身分／預覽／檢查 |
 |---|---|
 | [R2 外觀對照 STL](model.stl) · [場景](scene.blend) | SHA-256 `00f6bbdd09196fba873d843bb9d50a1c3aad4e19e760978333dce6f49740627c`；上方四張根目錄預覽均對應此檔。原 R2 的幾何 QA 保留；未對此檔執行本次參考切片。 |
-| [填縫版 STL](manufacturing/fill-hidden-gaps/model.stl) · [場景](manufacturing/fill-hidden-gaps/scene.blend) · [實際預覽](manufacturing/fill-hidden-gaps/previews/front.png) | SHA-256 `6801f9c41c9fd986df4167523ec36195e715d6a38a680c09aff002cba1351b2a`；本次唯一參考切片輸入。請配讀[製造入口](manufacturing/README.md)、[實際切片設定與支撐限制](manufacturing/slice-reference-2.9.6/README.md)。 |
+| [填縫版 STL](manufacturing/fill-hidden-gaps/model.stl) · [場景](manufacturing/fill-hidden-gaps/scene.blend) · [實際預覽](manufacturing/fill-hidden-gaps/previews/front.webp) | SHA-256 `6801f9c41c9fd986df4167523ec36195e715d6a38a680c09aff002cba1351b2a`；本次唯一參考切片輸入。請配讀[製造入口](manufacturing/README.md)、[實際切片設定與支撐限制](manufacturing/slice-reference-2.9.6/README.md)。 |
 
 完整版本角色、原始失敗與補證及備份回條見[公開證據說明](publication/PUBLIC-EVIDENCE.zh-TW.md)。兩版均為 150 × 124 × 68 mm；填縫版改變格柵背／側凹槽及窗台背微縫，不能稱所有可見表面不變。
 
@@ -80,3 +80,5 @@ python check_layers.py
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
 | [![填縫版6801實際正面預覽](previews/display-webp/fill-hidden-gaps-6801-front-640.webp)](manufacturing/fill-hidden-gaps/model.stl) |  |  |
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-macronix-building/README.md)。

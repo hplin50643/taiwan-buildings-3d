@@ -8,8 +8,8 @@
 | :---: | :---: | :---: |
 | [![彩色整體](display/preview-640.webp)](display/preview.webp)<br>彩色整體 | [![反向](display/rear-640.webp)](display/rear.webp)<br>反向 | [![正向](display/front-640.webp)](display/front.webp)<br>正向 |
 | [![後部](display/back-640.webp)](display/back.webp)<br>後部 | [![西側](display/west-640.webp)](display/west.webp)<br>西側 | [![東側](display/east-640.webp)](display/east.webp)<br>東側 |
-| [![屋頂](display/top-640.webp)](display/top.webp)<br>屋頂 | [![入口](display/entry-detail-640.webp)](entry-detail.png)<br>入口 | [![拱廊](display/arcade-detail-640.webp)](arcade-detail.png)<br>拱廊 |
-| [![屋面](display/roof-detail-640.webp)](roof-detail.png)<br>屋面 |  |  |
+| [![屋頂](display/top-640.webp)](display/top.webp)<br>屋頂 | [![入口](display/entry-detail-640.webp)](entry-detail.webp)<br>入口 | [![拱廊](display/arcade-detail-640.webp)](arcade-detail.webp)<br>拱廊 |
+| [![屋面](display/roof-detail-640.webp)](roof-detail.webp)<br>屋面 |  |  |
 
 ## 分色範圍與重要限制
 

@@ -4,12 +4,12 @@
 
 | 前斜視 | 後斜視 | 正面 |
 |---|---|---|
-| [![前斜視](../../../../../docs/display/catalog/3f1d5e09eb55d893f8ab0afd-640.webp)](preview.png) | [![後斜視](display/rear-640.webp)](rear.png) | [![正面](display/front-640.webp)](front.png) |
-| [![背面](display/back-640.webp)](back.png) | [![西側](display/west-640.webp)](west.png) | [![東側](display/east-640.webp)](east.png) |
-| [![頂視](display/top-640.webp)](top.png) | [![前低館窗格](display/entry-detail-640.webp)](entry-detail.png) | [![25條直肋前緣與側返（含推論）](display/facade-detail-640.webp)](facade-detail.png) |
-| [![中性屋皮後高棟](display/roof-detail-640.webp)](roof-detail.png) | | |
+| [![前斜視](../../../../../docs/display/catalog/3f1d5e09eb55d893f8ab0afd-640.webp)](preview.webp) | [![後斜視](display/rear-640.webp)](rear.webp) | [![正面](display/front-640.webp)](front.webp) |
+| [![背面](display/back-640.webp)](back.webp) | [![西側](display/west-640.webp)](west.webp) | [![東側](display/east-640.webp)](east.webp) |
+| [![頂視](display/top-640.webp)](top.webp) | [![前低館窗格](display/entry-detail-640.webp)](entry-detail.webp) | [![25條直肋前緣與側返（含推論）](display/facade-detail-640.webp)](facade-detail.webp) |
+| [![中性屋皮後高棟](display/roof-detail-640.webp)](roof-detail.webp) | | |
 
-十張皆為同一現行補色模型的 WebP 縮圖；點圖可查看同一視角的原尺寸 PNG。[縮圖來源與校驗](display/preview-proof.json) · [現行檔案校驗](CONTINUOUS-FINS-SHA256SUMS)。
+十張皆為同一現行補色模型的 WebP 縮圖；點圖可查看同一視角的原尺寸 WebP。[縮圖來源與校驗](display/preview-proof.json) · [現行檔案校驗](CONTINUOUS-FINS-SHA256SUMS)。
 
 ## 本次弘光 G 圖資群窗格直肋側返補色
 
@@ -28,3 +28,5 @@
 場景僅同步更新 source_mesh_sha256 以對應本次含材質指派的 color-mesh.npz，並更新 scope，明示 25 條直肋左右側返同淺白推論；玻璃背板、橫框、粉色長簷與後高棟未改，攝影日期未知。原簡化幾何、未知建築後側維持中性，以及非現況、未實際列印的限制仍保留；非遮蔽面獨立照片證實；其餘原屬性、全部材質定義與幾何不變。兩槽 palette.json 原 bytes 完全保留，既有槽名稱只描述原前緣觀察，不表示側返也有逐面直接證據。
 
 本頁為現行說明。舊版原文、原圖和校驗碼只供歷史查考，請見[原版公開套件](https://github.com/hplin50643/taiwan-buildings-3d/tree/3a0e6c0f6de079d98f0db3c22d8e47437e3ba765/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-g-library-information)；舊的配色範圍不代表目前模型。
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-g-library-information/README.md)。

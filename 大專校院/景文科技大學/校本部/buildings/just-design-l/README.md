@@ -14,10 +14,10 @@
 
 | 前斜視 | 後斜視 | 正面 |
 |---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![門廊完整前皮](entry-detail.png) | ![左側交柱原碎面](facade-detail.png) |
-| ![右側交柱原碎面](roof-detail.png) | | |
+| ![前斜視](preview.webp) | ![後斜視](rear.webp) | ![正面](front.webp) |
+| ![背面](back.webp) | ![西側](west.webp) | ![東側](east.webp) |
+| ![頂視](top.webp) | ![門廊完整前皮](entry-detail.webp) | ![左側交柱原碎面](facade-detail.webp) |
+| ![右側交柱原碎面](roof-detail.webp) | | |
 
 ## 完整原面與材色
 
@@ -38,3 +38,5 @@
 ## English limitations
 
 JUST Design L partial color. Original4064triangles unchanged:96offwhite front curved portico vertical faces,3968neutral. Recompute original80gon centered(0,-10),radius18,chords40..79;whole infinite planes equal finite tangent/z/y domains. Eight column-intersection facets retain4Boolean triangles each,other32facets2each;no normal/centroid cutoff. Preserve originalunion-trimmed endfacets andv3truepitchedroofpavilions. Cap top/under/rear,columns/bases/fixtures,mixed walls/glass,roofslopes/steps unknownneutral. ClosephotoEXIF2017:09:16 15:35:24 withoutverifiedtimezone;2022modifydate notcapture,otherphoto unknown,no2026claim. Original17files,noOBJ,originalChineseREADME retained,count_delta0,no publicphotos/geometrychanges/testprint.
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%99%AF%E6%96%87%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/just-design-l/README.md)。

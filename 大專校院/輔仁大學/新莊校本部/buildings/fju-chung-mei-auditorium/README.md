@@ -13,13 +13,15 @@
 ## 十視角
 |前斜|後斜|正面|
 |---|---|---|
-|![前斜](preview.png)|![後斜](rear.png)|![正面](front.png)|
-|![背](back.png)|![西](west.png)|![東](east.png)|
-|![頂](top.png)|![入口](entry-detail.png)|![立面](facade-detail.png)|
-|![屋頂](roof-detail.png)|||
+|![前斜](preview.webp)|![後斜](rear.webp)|![正面](front.webp)|
+|![背](back.webp)|![西](west.webp)|![東](east.webp)|
+|![頂](top.webp)|![入口](entry-detail.webp)|![立面](facade-detail.webp)|
+|![屋頂](roof-detail.webp)|||
 
 ## QA範圍
 CLERESTORY-SOURCE-QA、COLOR-ASSIGNMENT、COLOR-FORMAT-GEOMETRY、SCENE與CLERESTORY-SCENE-QA為本次；歷史QA位於qa/clerestory-previous，舊凍結與舊獨審不替代本次。來源QA固定pending-final狀態，最終獨審另檔記錄。五種展示材質不是已驗五料切片，STL無色，未實體試印。原近似外觀與孔洞尺度不因配色得到新保證。尚未發布。
 
 ## English limitations
 Add492 complete original front clerestory exterior faces,174 coplanar domains; preserve3516original coloredfaces and all four palette entries. Total4008colored/16654neutral/20662triangles. Nominaloffwhite appendedindex4. Public photographer source,notofficial;1024x768image and~150pxring support limitedfamily continuity,not everyfacet or measuredHEX. Windowrecesses,returns,top,bottom,rear unchanged.20231231 is authorinscription,not independentlyverified or2026condition. Newimage shows threearched red doors without invalidating olderunknown-date evidence. Historicalerrata preserved. No geometrychanges or printassurance.
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8/%E6%96%B0%E8%8E%8A%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/fju-chung-mei-auditorium/README.md)。

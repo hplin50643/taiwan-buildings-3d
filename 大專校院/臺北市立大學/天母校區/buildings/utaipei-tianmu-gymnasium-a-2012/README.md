@@ -12,8 +12,8 @@
 
 **原始網格完整計算 QA 通過；未實際試印。** 獨立重播與最終總判定見 [QA 說明](qa/README.md)，計算檢查不等於免支撐或列印保證。
 
-其餘主視圖：[西](renders/west.png)、[東](renders/east.png)、[南](renders/south.png)、[北](renders/north.png)、[俯視](renders/top.png)。
-局部：[入口雙梯](renders/entry-detail.png)、[雙向屋頂與採光帽](renders/roof-detail.png)。以上共七張主視圖、兩張局部圖。
+其餘主視圖：[西](renders/west.webp)、[東](renders/east.webp)、[南](renders/south.webp)、[北](renders/north.webp)、[俯視](renders/top.webp)。
+局部：[入口雙梯](renders/entry-detail.webp)、[雙向屋頂與採光帽](renders/roof-detail.webp)。以上共七張主視圖、兩張局部圖。
 
 
 ## 模型與比例
@@ -81,3 +81,5 @@ blender -b -t 1 -P qa/render-tools/inspect_and_rerender_blend.py -- \
   --expected-sha256 f93ed0ab95e13707d390f480174f63e31086b48041fc7a7a873975cad8892a8c \
   --out qa/replay-nine-views
 ```
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E5%B8%82%E7%AB%8B%E5%A4%A7%E5%AD%B8/%E5%A4%A9%E6%AF%8D%E6%A0%A1%E5%8D%80/buildings/utaipei-tianmu-gymnasium-a-2012/README.md)。

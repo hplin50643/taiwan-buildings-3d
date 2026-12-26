@@ -14,10 +14,10 @@
 
 | 材色預覽 | 材色預覽 | 材色預覽 |
 |---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![左側](west.png) | ![右側](east.png) |
-| ![頂視](top.png) | ![入口](entry-detail.png) | ![窗帶](facade-detail.png) |
-| ![頂帽](roof-detail.png) | | |
+| ![前斜視](preview.webp) | ![後斜視](rear.webp) | ![正面](front.webp) |
+| ![背面](back.webp) | ![左側](west.webp) | ![右側](east.webp) |
+| ![頂視](top.webp) | ![入口](entry-detail.webp) | ![窗帶](facade-detail.webp) |
+| ![頂帽](roof-detail.webp) | | |
 
 ## 材色範圍
 同一既有 E3 主立面近似模型補材（count_delta 0），原 6318 三角面、頂點、STL、OBJ 與 build_model.py 不變，不新增冷氣、金字、窗扇或修正原比例。採官方 **2010 建築影像**色族，不稱當前精確外觀或竣工測繪。
@@ -39,3 +39,5 @@ build_model.py 重建原幾何；colorize_model.py 只指定原面材料；expor
 
 ## QA 與原件歷程
 新色版 QA 為 COLOR-FORMAT-GEOMETRY-QA、SCENE-QA、FRAMING-QA、DELIVERY-QA 與獨立視覺審核。舊預覽、報告、README.zh-TW.md及ORIGINAL-MONOCHROME-README.md保留原樣作歷程，不是本次色版入口。以上十圖及scene.blend是新版；所有原檔不刪，不增加套數。
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-electrical-engineering-two/README.md)。

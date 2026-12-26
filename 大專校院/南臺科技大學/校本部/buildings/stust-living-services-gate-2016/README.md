@@ -6,7 +6,7 @@
 
 |  |  |  |
 | :---: | :---: | :---: |
-| [![校園三分之四代表圖](../../../../../docs/display/catalog/stust-living-services-gate-2016-current-640.webp)](previews/homepage-three-quarter-current.png)<br>校園三分之四代表圖 | [![總覽](previews/display-current/preview.webp)](previews/display-current/preview.webp)<br>總覽 | [![背側](previews/display-current/rear.webp)](previews/display-current/rear.webp)<br>背側 |
+| [![校園三分之四代表圖](../../../../../docs/display/catalog/stust-living-services-gate-2016-current-640.webp)](previews/homepage-three-quarter-current.webp)<br>校園三分之四代表圖 | [![總覽](previews/display-current/preview.webp)](previews/display-current/preview.webp)<br>總覽 | [![背側](previews/display-current/rear.webp)](previews/display-current/rear.webp)<br>背側 |
 | [![正面](previews/display-current/front.webp)](previews/display-current/front.webp)<br>正面 | [![背面](previews/display-current/back.webp)](previews/display-current/back.webp)<br>背面 | [![西側](previews/display-current/west.webp)](previews/display-current/west.webp)<br>西側 |
 | [![東側](previews/display-current/east.webp)](previews/display-current/east.webp)<br>東側 | [![頂面](previews/display-current/top.webp)](previews/display-current/top.webp)<br>頂面 |  |
 
@@ -16,7 +16,7 @@
 
 |  |  |  |
 | :---: | :---: | :---: |
-| [![完整曲門外立緣](previews/display-current/entry-detail.webp)](entry-detail.png)<br>完整曲門外立緣 | [![門柱原聯集端](previews/display-current/facade-detail.webp)](facade-detail.png)<br>門柱原聯集端 | [![館舍接端](previews/display-current/roof-detail.webp)](roof-detail.png)<br>館舍接端 |
+| [![完整曲門外立緣](previews/display-current/entry-detail.webp)](entry-detail.webp)<br>完整曲門外立緣 | [![門柱原聯集端](previews/display-current/facade-detail.webp)](facade-detail.webp)<br>門柱原聯集端 | [![館舍接端](previews/display-current/roof-detail.webp)](roof-detail.webp)<br>館舍接端 |
 
 這三張有意裁切，以檢查曲門外緣、門柱端與館舍接端，不是整棟外觀。
 

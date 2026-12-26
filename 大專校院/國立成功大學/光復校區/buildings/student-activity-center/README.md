@@ -18,9 +18,9 @@
 | 整體 | 後斜 | 正面 |
 | [![背面](display/back-640.webp)](display/back.webp) | [![西面](display/west-640.webp)](display/west.webp) | [![東面](display/east-640.webp)](display/east.webp) |
 | 背面 | 西面 | 東面 |
-| [![頂面](display/top-640.webp)](top.png) | [![階梯](display/entry-detail-640.webp)](entry-detail.png) | [![西前面](display/facade-detail-640.webp)](facade-detail.png) |
+| [![頂面](display/top-640.webp)](top.webp) | [![階梯](display/entry-detail-640.webp)](entry-detail.webp) | [![西前面](display/facade-detail-640.webp)](facade-detail.webp) |
 | 頂面 | 階梯 | 西前面 |
-| [![屋面](display/roof-detail-640.webp)](roof-detail.png) |  |  |
+| [![屋面](display/roof-detail-640.webp)](roof-detail.webp) |  |  |
 | 屋面 |  |  |
 
 [圖片校驗與重繪](display/README.md)記錄目前彩色預覽及其來源。點擊上方縮圖可開啟原尺寸預覽。

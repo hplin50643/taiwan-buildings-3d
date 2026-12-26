@@ -16,10 +16,10 @@ REAR-PLATFORM-SOURCE-QA為來源階段pending快照，最終完成品另審。qa
 
 | 全群 | 背側 | 窗列側 |
 |---|---|---|
-|![總覽](preview.png)|![背側](rear.png)|![窗列側](front.png)|
-|![露台側](back.png)|![左端](west.png)|![右端](east.png)|
-|![頂面](top.png)|![第一組露台](entry-detail.png)|![第二組露台](facade-detail.png)|
-|![第三四組露台](roof-detail.png)|||
+|![總覽](preview.webp)|![背側](rear.webp)|![窗列側](front.webp)|
+|![露台側](back.webp)|![左端](west.webp)|![右端](east.webp)|
+|![頂面](top.webp)|![第一組露台](entry-detail.webp)|![第二組露台](facade-detail.webp)|
+|![第三四組露台](roof-detail.webp)|||
 
 ## 材色範圍與異文
 同 nups-archives-four-paired-buildings-1983-design，16568原三角與原檔bytes完全保留，四組同向雙拼共八單元只計單一工程群，count_delta=0。不是CCCK257校門，不因廚衛改稱宿舍，不宣稱實建或今日地址。原無OBJ，不新增。
@@ -37,3 +37,5 @@ A1粉刷表T213/T214勾選「鋪尺二紅方磚」；A2同露台寫「鋪尺三�
 
 ## English scope
 1983 DESIGN tile color only,not asbuilt/current appearance. A1 says尺二紅方磚; A2 says尺三磁方磚; discrepancy retained.85 complete terrace topfaces appended nominalred;16483 original seven illustrative assignments/RGB EXACT,not newly certified.16568 unchanged triangles,four paired groups/eightunits oneengineeringpackage,count0,noOBJ.Original classification version,QA,dimensional conflicts,printthickening and untested manufacture remain preserved. Photos/scans private; no newgeometry or tilejoints.
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E6%9E%97%E5%8F%A3%E6%A0%A1%E5%8D%80/buildings/nups-archives-four-paired-buildings-1983-design/README.md)。

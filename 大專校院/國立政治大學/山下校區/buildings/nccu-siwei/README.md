@@ -14,13 +14,13 @@
 
 | 正斜視 | 來源角度 | 正立面 |
 | :---: | :---: | :---: |
-| ![彩色正斜視](appearance/front.png) | ![彩色來源角度](appearance/source-angle.png) | ![彩色正立面](appearance/elevation.png) |
+| ![彩色正斜視](appearance/front.webp) | ![彩色來源角度](appearance/source-angle.webp) | ![彩色正立面](appearance/elevation.webp) |
 | 背向 | 俯視 | 新外觀下載 |
-| ![彩色背向](appearance/rear.png) | ![彩色俯視](appearance/top.png) | [3MF](appearance.3mf) · [Blender](appearance.blend) |
+| ![彩色背向](appearance/rear.webp) | ![彩色俯視](appearance/top.webp) | [3MF](appearance.3mf) · [Blender](appearance.blend) |
 
 | 左側 | 右側 | 原版比較 |
 | :---: | :---: | :---: |
-| ![左側](appearance/left.png) | ![右側](appearance/right.png) | [兩角度原版比較](appearance-review-v2/comparison.png) |
+| ![左側](appearance/left.webp) | ![右側](appearance/right.webp) | [兩角度原版比較](appearance-review-v2/comparison.png) |
 
 [來源、材料與未驗證範圍](APPEARANCE.md)。原4張模型圖檔保留，不再於README展示；原模型幾何、STL與scene不改。
 
@@ -66,3 +66,5 @@
 
 ## 公開交付版審核範圍
 本版保留模型、材質及七張原生視角圖像。研究過程的比較圖、來源下載副本及完整審核工作紀錄不隨本版交付；既有儲存庫歷史檔案未刪除。公開校驗表僅驗證明列的公開檔案，不代替私人證據鏈，亦不構成新的工程或試印認證。
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%94%BF%E6%B2%BB%E5%A4%A7%E5%AD%B8/%E5%B1%B1%E4%B8%8B%E6%A0%A1%E5%8D%80/buildings/nccu-siwei/README.md)。

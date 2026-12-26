@@ -4,18 +4,18 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![actual STL南側](display/front-640.webp)](previews/front.png) | [![actual STL北側](display/rear-640.webp)](previews/rear.png) | [![頂視](display/top-640.webp)](previews/top.png) |
+| [![actual STL南側](display/front-640.webp)](previews/front.webp) | [![actual STL北側](display/rear-640.webp)](previews/rear.webp) | [![頂視](display/top-640.webp)](previews/top.webp) |
 | 正面：南側 | 背面：北側 | 頂視 |
-| [![西側](display/west-640.webp)](previews/west.png) | [![東側](display/east-640.webp)](previews/east.png) | [![南側正立面](display/south-elevation-640.webp)](previews/south-elevation.png) |
+| [![西側](display/west-640.webp)](previews/west.webp) | [![東側](display/east-640.webp)](previews/east.webp) | [![南側正立面](display/south-elevation-640.webp)](previews/south-elevation.webp) |
 | 西側 | 東側 | 南側正立面 |
-| [![北側正立面](display/north-elevation-640.webp)](previews/north-elevation.png) |  |  |
+| [![北側正立面](display/north-elevation-640.webp)](previews/north-elevation.webp) |  |  |
 | 北側正立面 |  |  |
 
 國立臺東專科學校｜誠樸校區｜完整主體、簡化細部。
 
 **狀態：模型凍結 v1；本次只更新展示。** 既有外觀覆核與獨立數位 QA 紀錄保留；本件不代表整個校區或全校完成。
 
-縮圖為 WebP。點圖可開啟原始 900 × 675 PNG；原 PNG 的檔案位元組仍是重建校驗的依據，這次不替換。另見[展示圖校驗清單](display/preview-proof.json)。
+縮圖為 WebP。點圖可開啟原始 900 × 675 原尺寸 WebP；原 PNG 的檔案位元組仍是重建校驗的依據，這次不替換。另見[展示圖校驗清單](display/preview-proof.json)。
 
 ## 範圍與證據年代
 

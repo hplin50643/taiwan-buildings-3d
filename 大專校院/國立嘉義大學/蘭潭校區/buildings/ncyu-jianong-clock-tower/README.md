@@ -4,8 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正斜視](../../../../../docs/display/catalog/942ce7468e5ec334c54625e8-640.webp)](appearance/front.png?raw=true)<br>正斜視 | [![來源角度](display/source-angle-640.webp)](appearance/source-angle.png?raw=true)<br>來源角度 | [![立面](display/elevation-640.webp)](appearance/elevation.png?raw=true)<br>立面 |
-| [![背向](display/rear-640.webp)](appearance/rear.png?raw=true)<br>背向 | [![上視](display/top-640.webp)](appearance/top.png?raw=true)<br>上視 |  |
+| [![正斜視](../../../../../docs/display/catalog/942ce7468e5ec334c54625e8-640.webp)](appearance/front.webp?raw=true)<br>正斜視 | [![來源角度](display/source-angle-640.webp)](appearance/source-angle.webp?raw=true)<br>來源角度 | [![立面](display/elevation-640.webp)](appearance/elevation.webp?raw=true)<br>立面 |
+| [![背向](display/rear-640.webp)](appearance/rear.webp?raw=true)<br>背向 | [![上視](display/top-640.webp)](appearance/top.webp?raw=true)<br>上視 |  |
 
 [彩色3MF](appearance.3mf) · [Blender](appearance.blend)
 
@@ -36,7 +36,7 @@
 ## 交付與驗證
 [model.stl](model.stl)、[scene.blend](scene.blend)、[build_model.py](build_model.py)、[requirements.txt](requirements.txt)。Blend由交付STL匯入可編輯網格，參數腳本是幾何重建來源。
 
-actual STL預覽：[正面](appearance/front.png)、[背面](appearance/rear.png)、[正立面](appearance/elevation.png)、[頂視](appearance/top.png)。
+actual STL預覽：[正面](appearance/front.webp)、[背面](appearance/rear.webp)、[正立面](appearance/elevation.webp)、[頂視](appearance/top.webp)。
 
 
 Python3.12安裝requirements.txt後，依序執行build_model.py、Blender背景執行render_preview.py、validate_model.py、check_contour_validity.py、check_thin_features.py。每個命令需exit0且JSON checks全true，失敗立即停止，不用repair掩蓋原STL問題。
@@ -51,7 +51,7 @@ Python3.12安裝requirements.txt後，依序執行build_model.py、Blender背景
 
 ## 本版材料核對
 
-[新版左側](appearance/left.png) · [新版右側](appearance/right.png) · [原版同相機正斜視](appearance-review-v2/original-front.png) · [原版同相機背向](appearance-review-v2/original-rear.png)。
+[新版左側](appearance/left.webp) · [新版右側](appearance/right.webp) · [原版同相機正斜視](appearance-review-v2/original-front.png) · [原版同相機背向](appearance-review-v2/original-rear.png)。
 
 [逐點逐面與材料](appearance-review-v2/model-verification.json) · [完整面域分類](appearance-review-v2/boundary-continuity-audit.json) · [來源判讀](appearance-review-v2/source-register.json) · [九張渲染審閱](appearance-review-v2/color-continuity-review.json) · [乾淨重建](appearance-review-v2/clean-rebuild-equality.json)。
 

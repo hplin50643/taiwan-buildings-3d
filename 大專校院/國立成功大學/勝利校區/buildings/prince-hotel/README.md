@@ -20,11 +20,11 @@
 | :---: | :---: | :---: |
 | [![正面斜視](display/preview-640.webp)](display/preview.webp) | [![背面斜視](display/rear-640.webp)](display/rear.webp) | [![正面](display/front-640.webp)](display/front.webp) |
 | 正面斜視 | 背面斜視 | 正面 |
-| [![背面](display/back-640.webp)](back.png) | [![西面](display/west-640.webp)](west.png) | [![東面](display/east-640.webp)](east.png) |
+| [![背面](display/back-640.webp)](back.webp) | [![西面](display/west-640.webp)](west.webp) | [![東面](display/east-640.webp)](east.webp) |
 | 背面 | 西面 | 東面 |
-| [![頂面](display/top-640.webp)](top.png) | [![裙樓拱洞](display/entry-detail-640.webp)](entry-detail.png) | [![鐘塔](display/corridor-detail-640.webp)](corridor-detail.png) |
+| [![頂面](display/top-640.webp)](top.webp) | [![裙樓拱洞](display/entry-detail-640.webp)](entry-detail.webp) | [![鐘塔](display/corridor-detail-640.webp)](corridor-detail.webp) |
 | 頂面 | 裙樓拱洞 | 鐘塔 |
-| [![屋面](display/roof-detail-640.webp)](roof-detail.png) |  |  |
+| [![屋面](display/roof-detail-640.webp)](roof-detail.webp) |  |  |
 | 屋面 |  |  |
 
 縮圖來自現行彩色模型的重新渲染；點擊可開啟原尺寸圖（已轉換的角度使用無損 WebP）。 [來源與影像校驗](display/README.md)。

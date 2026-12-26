@@ -4,12 +4,12 @@
 
 | 前斜視 | 後斜視 | 正面 |
 |---|---|---|
-| [![前斜視](../../../../../docs/display/catalog/5e420f090710428d30f391ac-640.webp)](preview.png) | [![後斜視](display/rear-640.webp)](rear.png) | [![正面](display/front-640.webp)](front.png) |
-| [![背面](display/back-640.webp)](back.png) | [![西側](display/west-640.webp)](west.png) | [![東側](display/east-640.webp)](east.png) |
-| [![頂視](display/top-640.webp)](top.png) | [![左前柱與樓板](display/entry-detail-640.webp)](entry-detail.png) | [![完整柱面](display/facade-detail-640.webp)](facade-detail.png) |
-| [![中性屋檐](display/roof-detail-640.webp)](roof-detail.png) | | |
+| [![前斜視](../../../../../docs/display/catalog/5e420f090710428d30f391ac-640.webp)](preview.webp) | [![後斜視](display/rear-640.webp)](rear.webp) | [![正面](display/front-640.webp)](front.webp) |
+| [![背面](display/back-640.webp)](back.webp) | [![西側](display/west-640.webp)](west.webp) | [![東側](display/east-640.webp)](east.webp) |
+| [![頂視](display/top-640.webp)](top.webp) | [![左前柱與樓板](display/entry-detail-640.webp)](entry-detail.webp) | [![完整柱面](display/facade-detail-640.webp)](facade-detail.webp) |
+| [![中性屋檐](display/roof-detail-640.webp)](roof-detail.webp) | | |
 
-縮圖由現行八面局部補色模型產生，點擊可看原尺寸 PNG。[預覽來源與校驗](display/preview-proof.json)。
+縮圖由現行八面局部補色模型產生，點擊可看原尺寸 WebP。[預覽來源與校驗](display/preview-proof.json)。
 
 ## 本次左上入口柱完整露出側返延色
 
@@ -30,3 +30,5 @@
 現行場景僅同步材質指派對應的來源網格雜湊和範圍標記，其他原屬性、材質定義與幾何不變。沒有原始公開 OBJ；重建生成的 OBJ 不當成原件。原照片不公開或作貼圖，不推定商用。
 
 [此次轉換前的說明及限制](https://github.com/hplin50643/taiwan-buildings-3d/blob/bc0c71c33c20692dc98a0ed9488f4612c48d0689/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-student-center/README.md) · [原兩面版說明與對應原圖](https://github.com/hplin50643/taiwan-buildings-3d/blob/bea5b8ce9099426e807562ca50a7237d5067f045/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-student-center/README.zh-TW.md) · [原兩面版校驗表](https://github.com/hplin50643/taiwan-buildings-3d/blob/bea5b8ce9099426e807562ca50a7237d5067f045/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-student-center/SHA256SUMS)。
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-student-center/README.md)。

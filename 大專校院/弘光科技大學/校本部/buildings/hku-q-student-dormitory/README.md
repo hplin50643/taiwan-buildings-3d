@@ -4,10 +4,10 @@
 
 | 前斜視 | 後斜視 | 正面 |
 |---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![入口與最低板](entry-detail.png) | ![完整板前緣](facade-detail.png) |
-| ![中性屋架與核心](roof-detail.png) | | |
+| ![前斜視](preview.webp) | ![後斜視](rear.webp) | ![正面](front.webp) |
+| ![背面](back.webp) | ![西側](west.webp) | ![東側](east.webp) |
+| ![頂視](top.webp) | ![入口與最低板](entry-detail.webp) | ![完整板前緣](facade-detail.webp) |
+| ![中性屋架與核心](roof-detail.webp) | | |
 
 ## 材色範圍
 
@@ -26,3 +26,5 @@
 ## English limitations
 
 HKU Q Student Dormitory partial color. Only entire y=-14 plane:20triangles in10complete shared-edge rectangular balcony slab front components,original Boolean interruptions retained;9500neutral,2284coplanar domains uniform. Original9520triangles/STL/build unchanged,noimmutableOBJ,count_delta0. Original hku-q-dormitory intake was only an alias mistake,not another model. Photo2supports modeled front by asymmetric entry;opposite uphill photo1does not authorize front recess colors. Perforated screens/solid rail proxies,windowbacks,roof frame,bluecore,slab tops/undersides/ends,entrance,rear and sides remainneutral. Both capture dates unknown,constructionyear not capture,no2026survey. No geometry recertification,no public sourcephotos/textures,no exact color calibration,not testprinted.
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-q-student-dormitory/README.md)。

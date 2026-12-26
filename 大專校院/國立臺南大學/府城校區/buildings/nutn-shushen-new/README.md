@@ -12,13 +12,15 @@
 ## 十視角
 |前斜|後斜|正面|
 |---|---|---|
-|![前斜](preview.png)|![後斜](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂](top.png)|![入口](entry-detail.png)|![詳](facade-detail.png)|
-|![屋詳](roof-detail.png)|||
+|![前斜](preview.webp)|![後斜](rear.webp)|![正面](front.webp)|
+|![背面](back.webp)|![西側](west.webp)|![東側](east.webp)|
+|![頂](top.webp)|![入口](entry-detail.webp)|![詳](facade-detail.webp)|
+|![屋詳](roof-detail.webp)|||
 
 ## 本次與歷史QA
 本次WHITE-BAND-SOURCE-QA、COLOR-ASSIGNMENT、COLOR-FORMAT-GEOMETRY、SCENE及WHITE-BAND-SCENE-QA對應新候選。舊文件及QA原字節存於qa/white-band-previous，原FREEZE、舊獨審不作本次放行。來源狀態固定SOURCE_SCOPE_SUPPORTED_PENDING_FINAL_MODEL_REVIEW，最終獨審另檔記錄不回寫來源快照。STL/build不變，STL本身無色；五種展示材質非已驗多料切片，未實體試印。獨立審核與凍結另行完成，未發布。
 
 ## English limitations
 Retain28 original yellow/ochre/terracottafaces. Add20 complete upperfront-band faces(6+14), total48colored/1704neutral/1752triangles. Originalpalette0..3 and their unaffected assignments unchanged; nominaloffwhite appendedat4,neutralremains3. Sameofficialphoto nativepixel reinspection,not newphoto. Originalbanddepth/notches approximate; no exactcoloror surveyclaims. No tops,undersides,returns,lower treehiddenbands,fullwalls,glass,tanks,roof,rear or adjacentbuildings changed. Captureunknown,not2026. Sourcesprivate,no physicalprint assurance.
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8D%97%E5%A4%A7%E5%AD%B8/%E5%BA%9C%E5%9F%8E%E6%A0%A1%E5%8D%80/buildings/nutn-shushen-new/README.md)。

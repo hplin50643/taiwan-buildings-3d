@@ -4,10 +4,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![前斜視](display/preview-640.webp)](preview.png?raw=true)<br>前斜視 | [![後斜視](display/rear-640.webp)](rear.png?raw=true)<br>後斜視 | [![正面](display/front-640.webp)](front.png?raw=true)<br>正面 |
-| [![背面](display/back-640.webp)](back.png?raw=true)<br>背面 | [![左側](display/west-640.webp)](west.png?raw=true)<br>左側 | [![右側](display/east-640.webp)](east.png?raw=true)<br>右側 |
-| [![頂視](display/top-640.webp)](top.png?raw=true)<br>頂視 | [![入口細部](display/entry-detail-640.webp)](entry-detail.png?raw=true)<br>入口細部 | [![立面細部](display/facade-detail-640.webp)](facade-detail.png?raw=true)<br>立面細部 |
-| [![屋頂細部](display/roof-detail-640.webp)](roof-detail.png?raw=true)<br>屋頂細部 |  |  |
+| [![前斜視](display/preview-640.webp)](preview.webp?raw=true)<br>前斜視 | [![後斜視](display/rear-640.webp)](rear.webp?raw=true)<br>後斜視 | [![正面](display/front-640.webp)](front.webp?raw=true)<br>正面 |
+| [![背面](display/back-640.webp)](back.webp?raw=true)<br>背面 | [![左側](display/west-640.webp)](west.webp?raw=true)<br>左側 | [![右側](display/east-640.webp)](east.webp?raw=true)<br>右側 |
+| [![頂視](display/top-640.webp)](top.webp?raw=true)<br>頂視 | [![入口細部](display/entry-detail-640.webp)](entry-detail.webp?raw=true)<br>入口細部 | [![立面細部](display/facade-detail-640.webp)](facade-detail.webp?raw=true)<br>立面細部 |
+| [![屋頂細部](display/roof-detail-640.webp)](roof-detail.webp?raw=true)<br>屋頂細部 |  |  |
 
 點圖可看同角度的全尺寸原圖。WebP 只用於展示，工程原圖、模型與材色範圍保持不變。
 

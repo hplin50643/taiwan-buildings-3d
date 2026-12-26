@@ -4,10 +4,10 @@
 
 | 總覽 | 背側 | 正面 |
 |---|---|---|
-|![總覽](preview.png)|![背側](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂面](top.png)|![窄端屋簷](entry-detail.png)|![屋簷交接](facade-detail.png)|
-|![上棚與下簷](roof-detail.png)|||
+|![總覽](preview.webp)|![背側](rear.webp)|![正面](front.webp)|
+|![背面](back.webp)|![西側](west.webp)|![東側](east.webp)|
+|![頂面](top.webp)|![窄端屋簷](entry-detail.webp)|![屋簷交接](facade-detail.webp)|
+|![上棚與下簷](roof-detail.webp)|||
 
 ## 材色範圍
 同 meiho-meiho-sc 原項目，same-item、count_delta=0。美和科技大學美和大樓SC含兩層開放基座為單一群；實南校區，原repo校本部分類保留，不搬路徑、不拆套。1992原三角與STL/build_model.py原bytes不變；17原件無OBJ，不造原件。
@@ -27,3 +27,5 @@
 
 ## English scope
 Partial only:2 original complete lower narrow-end eave faces pale gray;1990 neutral. The x69.5 plane contains two disconnected rectangle components; only the lower original component is approved, not the upper rooftop canopy. All-three-vertex finite bounds and whole coplanar closure preserve original1992 triangles and bytes.17 immutable files contain no OBJ. Official map SC photo is small, capture unknown; not2026 survey or calibrated color. Actual south campus, original repository campus classification retained. No geometry changes, no new count, no tested filament slicing.
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%BE%8E%E5%92%8C%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/meiho-meiho-sc/README.md)。

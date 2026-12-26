@@ -4,10 +4,10 @@
 
 | 西南全景 | 東北全景 | 南向 |
 | --- | --- | --- |
-| ![西南](preview.png) | ![東北](rear.png) | ![南向](south.png) |
-| ![北向](north.png) | ![西向](west.png) | ![東向](east.png) |
-| ![屋頂](top.png) | ![西入口細節](entrance-detail.png) | ![東翼屋頂細節](rooflight-detail.png) |
-| ![內庭細節](corner-detail.png) | 內庭與西入口採背襯幾何表達 | 全部圖片由本包 mesh 實際渲染 |
+| ![西南](preview.webp) | ![東北](rear.webp) | ![南向](south.webp) |
+| ![北向](north.webp) | ![西向](west.webp) | ![東向](east.webp) |
+| ![屋頂](top.webp) | ![西入口細節](entrance-detail.webp) | ![東翼屋頂細節](rooflight-detail.webp) |
+| ![內庭細節](corner-detail.webp) | 內庭與西入口採背襯幾何表達 | 全部圖片由本包 mesh 實際渲染 |
 
 ## 範圍與交付
 
@@ -54,3 +54,5 @@ blender -b --python verify_scene.py
 ## 權利分列
 
 館藏原圖逐張標示 CC BY-NC，保留作者與來源，僅私人備份。這不自動替新幾何設定一個全包授權，也不代表取得商業利用保證；請見 [來源及權利說明](SOURCES.md)。
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%95%B7%E6%A6%AE%E5%A4%A7%E5%AD%B8/%E6%AD%B8%E4%BB%81%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cjcu-public-health-1995-design/README.md)。

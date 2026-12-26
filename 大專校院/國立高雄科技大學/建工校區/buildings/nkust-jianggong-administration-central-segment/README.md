@@ -14,10 +14,10 @@
 
 | 前斜視 | 後斜視 | 正面 |
 |---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![下磚帶](entry-detail.png) | ![上磚帶](facade-detail.png) |
-| ![未證頂冠](roof-detail.png) | | |
+| ![前斜視](preview.webp) | ![後斜視](rear.webp) | ![正面](front.webp) |
+| ![背面](back.webp) | ![西側](west.webp) | ![東側](east.webp) |
+| ![頂視](top.webp) | ![下磚帶](entry-detail.webp) | ![上磚帶](facade-detail.webp) |
+| ![未證頂冠](roof-detail.webp) | | |
 
 ## 原面材色範圍
 
@@ -42,3 +42,5 @@
 ## English limitations
 
 Partial color only: two complete original radius36 regular160gon outward spandrel fields, z45.7–51 and77.7–83. Lettered middle strip, all windows/curtains/reflections, crown, lowest darkedge, wings, columns, stairs, rear cut and roof remain unverified neutral. This is the central photographed segment, not the complete administration building. Original18016triangles and STL/build bytes unchanged; no new geometry/letters or face splitting. Conference2025 is not authenticated capture date; all source dates unknown, not2026condition. Nominal color families only, count_delta0, source photos private, not physically test-printed.
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E5%BB%BA%E5%B7%A5%E6%A0%A1%E5%8D%80/buildings/nkust-jianggong-administration-central-segment/README.md)。

@@ -21,11 +21,11 @@
 
 | 東南側 | 背面 | 頂視 |
 |---|---|---|
-| ![東南側](previews/front.png) | ![背面](previews/rear.png) | ![頂視](previews/top.png) |
+| ![東南側](previews/front.webp) | ![背面](previews/rear.webp) | ![頂視](previews/top.webp) |
 | 正面低視角 | 背面低視角 | 東側 |
-| ![正面低視角](previews/front-low.png) | ![背面低視角](previews/rear-low.png) | ![東側](previews/east.png) |
+| ![正面低視角](previews/front-low.webp) | ![背面低視角](previews/rear-low.webp) | ![東側](previews/east.webp) |
 | 西側 | 前窗細節 | 環廊窗細節 |
-| ![西側](previews/west.png) | ![前窗細節](previews/glazing-front-detail.png) | ![環廊窗細節](previews/glazing-gallery-detail.png) |
+| ![西側](previews/west.webp) | ![前窗細節](previews/glazing-front-detail.webp) | ![環廊窗細節](previews/glazing-gallery-detail.webp) |
 
 ## 本次單一環廊斜柱同材質延續
 
@@ -84,3 +84,5 @@ python appearance/source/verify_package.py
 模型、材質、原生視角圖與必要重建程式沿用完成候選，未改幾何或新切材界，不代表全館精確復色、現況或實體試印通過。原來源年代、工程與列印限制仍適用，舊說明與審核僅屬各自版本，本段更新上述局部範圍。
 
 本次只公開模型、必要重建輸入／腳本、預覽與說明；完整來源、比較及研究審核不隨本批交付。根目錄PUBLIC-MODEL-SHA256SUMS僅校驗所列當前產品，舊表不驗證新版。重建ZIP只含必要重建檔與本說明；歷史來源及QA連結指儲存庫既有文件，非ZIP內的新增審核附件。
+
+> 現行預覽請依 [WebP 校驗](../../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BD%9B%E5%85%89%E5%A4%A7%E5%AD%B8/%E7%A4%81%E6%BA%AA%E6%A0%A1%E5%8D%80/buildings/fgu-huaien-hall/appearance/README.md)。

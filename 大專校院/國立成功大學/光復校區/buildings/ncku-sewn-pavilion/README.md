@@ -4,7 +4,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面斜視](display/front-640.webp)](previews/front.webp)<br>正面斜視 | [![背面斜視](display/rear-640.webp)](previews/rear.webp)<br>背面斜視 | [![正立面](display/elevation-640.webp)](previews/elevation.png)<br>正立面 |
+| [![正面斜視](display/front-640.webp)](previews/front.webp)<br>正面斜視 | [![背面斜視](display/rear-640.webp)](previews/rear.webp)<br>背面斜視 | [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |
 | [![頂視](display/top-640.webp)](previews/top.webp)<br>頂視 | [![左側斜視](display/left_oblique-640.webp)](previews/left_oblique.webp)<br>左側斜視 |  |
 
 **建築系館院落研究實作亭的完整可見外觀近似；不是測繪復原，也不代表目前仍存。** 身分取自2013年論文公開書目／目錄，形體主要依2014年4月文章中的已組裝成品與構築圖。照片拍攝日、精確完工日與2025／2026存續狀態均未確認。
@@ -58,3 +58,5 @@ python verify_package.py
 [展示圖與重繪校驗](display/README.md)。點選縮圖可查看已核對的原尺寸影像。
 
 正面、背面、頂視及左側斜視的原尺寸圖改用無失真 WebP；正立面仍為 PNG。
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/ncku-sewn-pavilion/README.md)。

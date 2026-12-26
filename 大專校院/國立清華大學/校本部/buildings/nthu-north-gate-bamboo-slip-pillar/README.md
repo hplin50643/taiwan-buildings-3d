@@ -14,7 +14,7 @@
 ## 可編輯檔與實際模型視圖
 - [Blender 可編輯場景](scene.blend) · [彩色 3MF](model.3mf) · [單色 STL](model.stl)
 - [生成器](build_model.py) · [渲染器](render_model.py) · [材質表](palette.json)
-- [正面斜視](previews/front.png) · [背面](previews/rear.png) · [正立面](previews/elevation.png) · [俯視](previews/top.png) · [左斜視](previews/left_oblique.png)
+- [正面斜視](previews/front.webp) · [背面](previews/rear.webp) · [正立面](previews/elevation.webp) · [俯視](previews/top.webp) · [左斜視](previews/left_oblique.webp)
 - [來源與取捨](SOURCES.md) · [列印限制與 QA](QA.md)
 
 三種獨立命名展示材質可換色，3MF 顏色不是列印機料槽指派。保留三片**等高**平行牆體的外形、兩道側面淺凹縫，以及照片中三組雙橫飾。凹縫有實心背板，並非貫通孔；內部採加厚實體，不聲稱重建真實結構。正面校名字體刻意省略，以避免臆造書法與細碎凸字。背面平整簡化，沒有鏡像文字。

@@ -6,10 +6,10 @@
 
 | 整體 | 背斜 | 正面 |
 |---|---|---|
-| ![整體](preview.png) | ![背斜](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![左側](west.png) | ![右側](east.png) |
-| ![頂面](top.png) | ![入口](entry-detail.png) | ![窗帶](facade-detail.png) |
-| ![屋頂](roof-detail.png) | | |
+| ![整體](preview.webp) | ![背斜](rear.webp) | ![正面](front.webp) |
+| ![背面](back.webp) | ![左側](west.webp) | ![右側](east.webp) |
+| ![頂面](top.webp) | ![入口](entry-detail.webp) | ![窗帶](facade-detail.webp) |
+| ![屋頂](roof-detail.webp) | | |
 
 ## 材色範圍
 
@@ -40,3 +40,5 @@ blender -b --python-exit-code 1 -P verify_color_scene.py
 [輔仁大學官方濟時樓介紹與正面照片](https://jmomission.fju.edu.tw/aboutFju.jsp?labelID=28)為來源（完整來源角色見 COLOR-SOURCE-REGISTER.json）；未確認個別 CC。原照片、原頁與裁圖只私人研究，不公開、不作紋理。模型授權不包含照片或建築設計權利，不保證商用。
 
 原幾何範圍為輔仁大學新莊校本部濟時樓主塔外觀近似；背面素牆、側窗缺漏和樹遮入口概括仍保留，不因補彩冒稱全館完整精測。
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8/%E6%96%B0%E8%8E%8A%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/fju-fahy-memorial-building/README.md)。

@@ -10,12 +10,12 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 |---|---|---|
-| [![前斜視](../../../../../docs/display/ntou/ntou-matsu-dorm-entrance-section/preview-640.webp)](preview.png?raw=true)<br>**前斜視** | [![後斜視](display/rear-640.webp)](rear.png?raw=true)<br>**後斜視** | [![正面](display/front-640.webp)](front.png?raw=true)<br>**正面** |
-| [![背面](display/back-640.webp)](back.png?raw=true)<br>**背面** | [![西側](display/west-640.webp)](west.png?raw=true)<br>**西側** | [![東側](display/east-640.webp)](east.png?raw=true)<br>**東側** |
-| [![頂視](display/top-640.webp)](top.png?raw=true)<br>**頂視** | [![兩簷全幅](display/entry-detail-640.webp)](entry-detail.png?raw=true)<br>**兩簷全幅** | [![左完整前緣](display/facade-detail-640.webp)](facade-detail.png?raw=true)<br>**左完整前緣** |
-| [![右完整前緣](display/roof-detail-640.webp)](roof-detail.png?raw=true)<br>**右完整前緣** | | |
+| [![前斜視](../../../../../docs/display/ntou/ntou-matsu-dorm-entrance-section/preview-640.webp)](preview.webp?raw=true)<br>**前斜視** | [![後斜視](display/rear-640.webp)](rear.webp?raw=true)<br>**後斜視** | [![正面](display/front-640.webp)](front.webp?raw=true)<br>**正面** |
+| [![背面](display/back-640.webp)](back.webp?raw=true)<br>**背面** | [![西側](display/west-640.webp)](west.webp?raw=true)<br>**西側** | [![東側](display/east-640.webp)](east.webp?raw=true)<br>**東側** |
+| [![頂視](display/top-640.webp)](top.webp?raw=true)<br>**頂視** | [![兩簷全幅](display/entry-detail-640.webp)](entry-detail.webp?raw=true)<br>**兩簷全幅** | [![左完整前緣](display/facade-detail-640.webp)](facade-detail.webp?raw=true)<br>**左完整前緣** |
+| [![右完整前緣](display/roof-detail-640.webp)](roof-detail.webp?raw=true)<br>**右完整前緣** | | |
 
-展示圖沿用同一版模型重繪的 WebP，點圖可開啟同視角全尺寸 PNG。模型、原圖與局部補色範圍不變。
+展示圖沿用同一版模型重繪的 WebP，點圖可開啟同視角原尺寸 WebP。模型、原圖與局部補色範圍不變。
 
 [現行檔案校驗](SHA256SUMS) · [展示來源原校驗](https://github.com/hplin50643/taiwan-buildings-3d/blob/d71dd71b155a10f657d0c411033b75b68826221b/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E7%A5%96%E6%A0%A1%E5%8D%80/buildings/ntou-matsu-dorm-entrance-section/display/render-proof.json)。如需核對更換展示圖前的文件，請使用[固定版本的原交付 SHA-256 清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/d71dd71b155a10f657d0c411033b75b68826221b/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E7%A5%96%E6%A0%A1%E5%8D%80/buildings/ntou-matsu-dorm-entrance-section/SHA256SUMS)。[原交付 89 項凍結清冊](https://github.com/hplin50643/taiwan-buildings-3d/blob/d71dd71b155a10f657d0c411033b75b68826221b/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E7%A5%96%E6%A0%A1%E5%8D%80/buildings/ntou-matsu-dorm-entrance-section/UPPER-FIN-FRONT-FREEZE-MANIFEST.json)與[代表圖原校驗](https://github.com/hplin50643/taiwan-buildings-3d/blob/d71dd71b155a10f657d0c411033b75b68826221b/docs/display/ntou/ntou-matsu-dorm-entrance-section/preview-proof.json)亦保留於固定版本。更早的四面版凍結紀錄與原限制維持歷史用途，不與現行 README 混用。
 

@@ -14,10 +14,10 @@
 
 | 前斜視 | 後斜視 | 正面 |
 |---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![門廊薄板](entry-detail.png) | ![完整外緣](facade-detail.png) |
-| ![中性上欄板與薄板](roof-detail.png) | | |
+| ![前斜視](preview.webp) | ![後斜視](rear.webp) | ![正面](front.webp) |
+| ![背面](back.webp) | ![西側](west.webp) | ![東側](east.webp) |
+| ![頂視](top.webp) | ![門廊薄板](entry-detail.webp) | ![完整外緣](facade-detail.webp) |
+| ![中性上欄板與薄板](roof-detail.webp) | | |
 
 ## 材色範圍
 
@@ -36,3 +36,5 @@
 ## English limitations
 
 Partial only:128 original lower-slab outer vertical fascia triangles palegray;4958neutral. Recompute64 original chords from radius88.5,cy49,span±42degrees. All three vertices must lie on each infinite plane and finite tangent/z17.6..19.8 bounds;infinite plane equals finite pair for every facet. All1349coplanar components uniform,original5086triangles unchanged,noOBJ,count_delta0. Lettered upper parapet,columns with notices/mixedfeet,slabtop/underside/inneredge/endcaps,wingwalls,glazing and cutrear neutral. Cropped concave-corner portico section,not entire complex. Retain original older appearance and2021wall/2024AC context;unknown capture,no2026current survey. No source photos/textures public,no geometry recertification,not testprinted.
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-science-portico-section/README.md)。

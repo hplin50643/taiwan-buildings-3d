@@ -4,7 +4,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 西南側（正面）<br>![西南側原始 STL 預覽](previews/front.png) | 東北側（背面）<br>![東北側原始 STL 預覽](previews/rear.png) |  |
+| 西南側（正面）<br>![西南側原始 STL 預覽](previews/front.webp) | 東北側（背面）<br>![東北側原始 STL 預覽](previews/rear.webp) |  |
 
 國立政治大學公共行政及企業管理教育中心（住宿棟＋會展棟＋公共連接），只計一套模型。2021 完工，依 2021–2022 公開影像重建。本件為自行參照公開圖文建立的比例近似，不是竣工測繪，也不代表 2026 年現況。
 
@@ -15,7 +15,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![俯視原始 STL](previews/top.png) |  |  |
+| ![俯視原始 STL](previews/top.webp) |  |  |
 
 PNG 及 scene.blend 都使用同一份 model.stl 的原始有向三角面；色彩只幫助辨識材質區，STL 為單色實體，沒有透明玻璃。圖中沒有另加渲染專用的建築構件。
 
@@ -96,3 +96,5 @@ python -B run_checks.py --out ../nccu-public-center-full-replay
 若只要配送檢查，可執行 `python -B validate_model.py --delivery-only`；若要核完整已重建證據，執行 `python -B validate_model.py --dense-cache ../nccu-public-center-cache/dense-original.csv.gz`。預設完整模式沒有指定完整 CSV、或 CSV 不正確時，具名失敗並非零退出。上述證據讀取不冒稱本次全部 science 重跑；只有完整入口的當次有序 stages 都完成，current-run.json 才會標記 current_science_replayed=true。
 
 最終彙總需重新綁定當前 README、PNG、來源、參數、所有檢查器及報告，不接受僅依賴舊 passed JSON 的結論。目前原法向短弦已為 0，但四條射線的共面邊界控制仍保留 strict=false，完整入口因此必須以非零狀態結束，不能當成全通過。逐點證據與未通過範圍見 QA.md。公開打包只採 manifest 白名單，不能加入來源圖、私人對照板、操作記錄、__pycache__、私人路徑或 PNG 路徑中繼資料。
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%94%BF%E6%B2%BB%E5%A4%A7%E5%AD%B8/%E9%87%91%E8%8F%AF%E6%A0%A1%E5%8D%80/buildings/nccu-public-center-2021/README.md)。

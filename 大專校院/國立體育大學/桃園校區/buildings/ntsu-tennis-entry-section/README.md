@@ -4,10 +4,10 @@
 
 | 前斜視 | 後斜視 | 正面 |
 |---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![開放山牆](entry-detail.png) | ![完整前緣尖端](facade-detail.png) |
-| ![中性屋皮與白前緣](roof-detail.png) | | |
+| ![前斜視](preview.webp) | ![後斜視](rear.webp) | ![正面](front.webp) |
+| ![背面](back.webp) | ![西側](west.webp) | ![東側](east.webp) |
+| ![頂視](top.webp) | ![開放山牆](entry-detail.webp) | ![完整前緣尖端](facade-detail.webp) |
+| ![中性屋皮與白前緣](roof-detail.webp) | | |
 
 ## 材色範圍
 
@@ -26,3 +26,5 @@
 ## English limitations
 
 Partial only:all7 original triangles on y=-15.5 form one complete shared-edge front open-gable fascia component,offwhite;809neutral. Whole infinite plane selection with all3vertices tolerance0.0001mm,no bbox/centroid/normal/area clipping;retain pointed flattened tip and eave-end pieces. All190coplanar components uniform,original816triangles/STL/build unchanged,noOBJ,count_delta0. Roofupper/underside/reargable/depthfaces,piers with yellowstripes/notices,mixed signband,bluegreen truss,windows,ramp/solidrail proxy and hidden cuts neutral. Central pavilion plus one side-window bay each,not whole tennis/multiuse hall or separate buildings. Captureunknown,PVplan not installed-state proof,no2026survey. No source images/textures public,no geometry recertification,not testprinted.
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-tennis-entry-section/README.md)。

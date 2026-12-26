@@ -6,10 +6,10 @@
 
 | 前斜視 | 後斜視 | 正面 |
 |---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![主錐完整上皮](entry-detail.png) | ![太子樓錐頂](facade-detail.png) |
-| ![背向上皮與中性立簷](roof-detail.png) | | |
+| ![前斜視](preview.webp) | ![後斜視](rear.webp) | ![正面](front.webp) |
+| ![背面](back.webp) | ![西側](west.webp) | ![東側](east.webp) |
+| ![頂視](top.webp) | ![主錐完整上皮](entry-detail.webp) | ![太子樓錐頂](facade-detail.webp) |
+| ![背向上皮與中性立簷](roof-detail.webp) | | |
 
 ## 完整原面材域
 
@@ -32,3 +32,5 @@
 ## English limitations
 
 CJCU Hall partial color. Main144gon frustum448faces and lantern96gon192faces receive nominal metalgray;4094neutral,4734originaltriangles unchanged. Exact original4point trapezoid supportingplanes and normalized edge halfspaces independently enumerate complete finite domains. Whole-plane union equalsfiniteunion;16near-boundary slivers may match adjacentplanes but are assigned once,none omitted. Preserve eaveunionz21.2 and lanternrib Boolean fragments. Three actual aerial photos support fullroofcircumference,not mirrorinference. Verticalfascias/undersides/apexdisk/ribs/glass/solid-drums/sideannex/stairs/base remain neutral;no hiddenbamboo interior. Captureunknown,URL/modifydate notcapture,no2026claim. Original22files,noOBJ,count_delta0,no geometry/publicphoto/testprint.
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%95%B7%E6%A6%AE%E5%A4%A7%E5%AD%B8/%E6%AD%B8%E4%BB%81%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cjcu-hall/README.md)。

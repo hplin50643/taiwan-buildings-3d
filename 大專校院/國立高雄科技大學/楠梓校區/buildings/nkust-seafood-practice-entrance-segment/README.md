@@ -14,10 +14,10 @@
 
 | 總覽 | 背側 | 正面 |
 |---|---|---|
-|![總覽](preview.png)|![背側](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂面](top.png)|![西入口](entry-detail.png)|![頂欄外面](facade-detail.png)|
-|![中性屋部](roof-detail.png)|||
+|![總覽](preview.webp)|![背側](rear.webp)|![正面](front.webp)|
+|![背面](back.webp)|![西側](west.webp)|![東側](east.webp)|
+|![頂面](top.webp)|![西入口](entry-detail.webp)|![頂欄外面](facade-detail.webp)|
+|![中性屋部](roof-detail.webp)|||
 
 ## 材色範圍
 同 `nkust-seafood-practice-entrance-segment` 原項目，same-item、count_delta=0。**6966原三角面、STL與build_model.py字節不變**，無切面／新增幾何。原公開包沒有OBJ，不假稱保留。
@@ -42,3 +42,5 @@
 
 ## English scope
 Partial color only: 72 existing outward faces of the west oblique screen's top rail are charcoal. The other6894 faces remain unverified neutral, including lettered wall, long facade, east tower and mixed-color rooftop core. This is an entrance/south-facade segment, not the entire building. Original6966 triangles unchanged; no original OBJ in the immutable package. Photo capture date unknown; unavailable503 long-facade source not used. Not test printed and not a verified multicolor slicer project.
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A5%A0%E6%A2%93%E6%A0%A1%E5%8D%80/buildings/nkust-seafood-practice-entrance-segment/README.md)。

@@ -8,10 +8,10 @@
 
 | 正面 | 斜前方 | 左側切面 |
 |---|---|---|
-| [![中央入口正面](previews/display/front-640.webp)](previews/front.png?raw=true)<br>正面 | [![中央入口斜前方](previews/display/oblique-640.webp)](previews/oblique.png?raw=true)<br>斜前方 | [![人工左側切面](previews/display/left-640.webp)](previews/left.png?raw=true)<br>左側切面 |
-| [![人工右側切面](previews/display/right-640.webp)](previews/right.png?raw=true)<br>右側切面 | [![中性灰人工背襯，非真實背立面](previews/display/rear-640.webp)](previews/rear.png?raw=true)<br>人工背襯 | [![前簷條帶與明示截斷，非完整屋頂](previews/display/top-640.webp)](previews/top.png?raw=true)<br>頂視：只有前簷條帶 |
+| [![中央入口正面](previews/display/front-640.webp)](previews/front.webp?raw=true)<br>正面 | [![中央入口斜前方](previews/display/oblique-640.webp)](previews/oblique.webp?raw=true)<br>斜前方 | [![人工左側切面](previews/display/left-640.webp)](previews/left.webp?raw=true)<br>左側切面 |
+| [![人工右側切面](previews/display/right-640.webp)](previews/right.webp?raw=true)<br>右側切面 | [![中性灰人工背襯，非真實背立面](previews/display/rear-640.webp)](previews/rear.webp?raw=true)<br>人工背襯 | [![前簷條帶與明示截斷，非完整屋頂](previews/display/top-640.webp)](previews/top.webp?raw=true)<br>頂視：只有前簷條帶 |
 
-原始發行清單記錄的兩個預覽表是當時的版面；上方已合併為一表，仍為相同的六個視角。點圖片可開啟發行時的原始 PNG。
+原始發行清單記錄的兩個預覽表是當時的版面；上方已合併為一表，仍為相同的六個視角。點圖片可開啟原尺寸 WebP。
 
 ## 下載與編輯
 

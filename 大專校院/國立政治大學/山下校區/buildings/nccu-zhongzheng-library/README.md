@@ -18,10 +18,10 @@
 
 | 整體 | 反向 | 正向 |
 |---|---|---|
-| ![整體](preview.png) | ![反向](rear.png) | ![正向](front.png) |
-| ![後部](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![屋頂](top.png) | ![入口](entry-detail.png) | ![角部格柵](screen-detail.png) |
-| ![屋面](roof-detail.png) |  |  |
+| ![整體](preview.webp) | ![反向](rear.webp) | ![正向](front.webp) |
+| ![後部](back.webp) | ![西側](west.webp) | ![東側](east.webp) |
+| ![屋頂](top.webp) | ![入口](entry-detail.webp) | ![角部格柵](screen-detail.webp) |
+| ![屋面](roof-detail.webp) |  |  |
 
 ## 材質解讀與限制
 
@@ -59,16 +59,16 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面（實際STL）<br>![正面](previews/front.png) | 背面（實際STL）<br>![背面](previews/rear.png) |  |
+| 正面（實際STL）<br>![正面](previews/front.webp) | 背面（實際STL）<br>![背面](previews/rear.webp) |  |
 
 山下校區。依公開實景與官方平面外輪廓自建的完整建物外觀近似，非测绘、BIM或結構設計。
 
 
-[俯視](previews/top.png) · [正立面](previews/elevation.png)
+[俯視](previews/top.webp) · [正立面](previews/elevation.webp)
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 俯視<br>![俯視](previews/top.png) | 正立面<br>![正立面](previews/elevation.png) |  |
+| 俯視<br>![俯視](previews/top.webp) | 正立面<br>![正立面](previews/elevation.webp) |  |
 
 ## 形狀及證據限制
 
@@ -100,3 +100,5 @@ Python執行build_model.py；Blender背景執行render_preview.py產生實際STL
 [thin-feature-check.json](thin-feature-check.json)：canonical邊內插，1 mm取樣，以0.8 mm參考寬度形態opening輔助篩檢；最大面積損失0.13274%，大於1%層數0。不是全面最小壁厚或實際工具路徑。
 
 未做Cura/Prusa实际切片或實體試印，不宣稱保證可印或全校完成。
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%94%BF%E6%B2%BB%E5%A4%A7%E5%AD%B8/%E5%B1%B1%E4%B8%8B%E6%A0%A1%E5%8D%80/buildings/nccu-zhongzheng-library/README.md)。

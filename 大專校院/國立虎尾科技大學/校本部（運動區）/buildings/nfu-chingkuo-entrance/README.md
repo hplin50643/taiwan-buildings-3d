@@ -14,13 +14,15 @@
 ## 十視角
 |前斜|後斜|正面|
 |---|---|---|
-|![前斜](preview.png)|![後斜](rear.png)|![正面](front.png)|
-|![背面](back.png)|![西側](west.png)|![東側](east.png)|
-|![頂](top.png)|![入口](entry-detail.png)|![左詳](facade-detail.png)|
-|![右詳](roof-detail.png)|||
+|![前斜](preview.webp)|![後斜](rear.webp)|![正面](front.webp)|
+|![背面](back.webp)|![西側](west.webp)|![東側](east.webp)|
+|![頂](top.webp)|![入口](entry-detail.webp)|![左詳](facade-detail.webp)|
+|![右詳](roof-detail.webp)|||
 
 ## 本次與歷史QA
 本次RIB-RETURN-SOURCE-QA、COLOR-ASSIGNMENT、COLOR-FORMAT-GEOMETRY、SCENE及RIB-RETURN-SCENE-QA對應候選。本次以前的文件及QA原字節保存在qa/rib-return-previous；原FREEZE與獨審只對舊版有效，不作本次放行。原無OBJ，不新增或冒稱OBJ。獨立審核與凍結另行完成，未發布。
 
 ## English limitations
 Original14 front ends retained. Add18 original faces only: five central rib bottoms and four inward-facing sides. Total32 colored,3406 unknown-neutral,3438 triangles unchanged. Reinspection of the same official photograph, not new imagery. Rectangular depth/joints remain illustrative; nominal cream not measured color. Ribs at +/-48 have incompatible real brackets and receive no new color. Center sides, outward sides, outer ribs, whole canopy, artificial rear, glazing and all other domains unchanged. Partial entrance section only, not full gym. Capture date unknown, not2026. References private; no print/material assurance.
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%99%8E%E5%B0%BE%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8%EF%BC%88%E9%81%8B%E5%8B%95%E5%8D%80%EF%BC%89/buildings/nfu-chingkuo-entrance/README.md)。

@@ -9,11 +9,11 @@
 
 | 正斜視 | 來源角度 | 正立面 |
 | :---: | :---: | :---: |
-| ![彩色正斜視](appearance/front.png) | ![彩色來源角度](appearance/source-angle.png) | ![彩色正立面](appearance/elevation.png) |
+| ![彩色正斜視](appearance/front.webp) | ![彩色來源角度](appearance/source-angle.webp) | ![彩色正立面](appearance/elevation.webp) |
 | 背向 | 上視 | 新外觀下載 |
-| ![彩色背向](appearance/rear.png) | ![彩色上視](appearance/top.png) | [3MF](appearance.3mf) · [Blender](appearance.blend) |
+| ![彩色背向](appearance/rear.webp) | ![彩色上視](appearance/top.webp) | [3MF](appearance.3mf) · [Blender](appearance.blend) |
 
-[左側](appearance/left.png) · [右側](appearance/right.png) · [原版同相機正斜視](appearance-review-v2/original-front.png) · [原版同相機背向](appearance-review-v2/original-rear.png)。七張新版及兩張對照均為900×800無字真網格渲染。
+[左側](appearance/left.webp) · [右側](appearance/right.webp) · [原版同相機正斜視](appearance-review-v2/original-front.png) · [原版同相機背向](appearance-review-v2/original-rear.png)。七張新版及兩張對照均為900×800無字真網格渲染。
 
 [材料來源與限制](APPEARANCE.md)。原九張模型圖保留檔案，README僅展示新版；原幾何及十架薄特徵警告保持。
 
@@ -64,3 +64,5 @@
 [逐點逐面驗證](appearance-review-v2/model-verification.json)、[完整面界與中性保留原因](appearance-review-v2/boundary-continuity-audit.json)、[來源判讀](appearance-review-v2/source-register.json)、[乾淨重建](appearance-review-v2/clean-rebuild-equality.json)。
 
 原freeze-record.json與render-manifest.json保留原bytes，屬原幾何／九張原圖及當時文件的歷史記錄；其中舊README雜湊不適用本版。原appearance-review為前版材料審核歷史；新版由appearance-review-v2、appearance-freeze.json及更新的SHA256SUMS綁定。未重跑實體試印，原十架薄特徵警告完整保留。
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%9D%B1%E5%90%B3%E5%A4%A7%E5%AD%B8/%E5%A4%96%E9%9B%99%E6%BA%AA%E6%A0%A1%E5%8D%80/buildings/scu-chapel-aitu/README.md)。

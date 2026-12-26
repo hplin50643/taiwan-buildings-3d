@@ -7,9 +7,9 @@
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
 | [![整體斜視](display/preview-640.webp)](display/preview.webp)<br>整體斜視 | [![背面斜視](display/rear-640.webp)](display/rear.webp)<br>背面斜視 | [![正面](display/front-640.webp)](display/front.webp)<br>正面 |
-| [![背面](display/back-640.webp)](display/back.webp)<br>背面 | [![西面](display/west-640.webp)](display/west.webp)<br>西面 | [![東面](display/east-640.webp)](east.png)<br>東面 |
-| [![頂面](display/top-640.webp)](display/top.webp)<br>頂面 | [![入口細節](display/entry-detail-640.webp)](entry-detail.png)<br>入口細節 | [![外牆細節](display/facade-detail-640.webp)](facade-detail.png)<br>外牆細節 |
-| [![屋面細節](display/roof-detail-640.webp)](roof-detail.png)<br>屋面細節 |  |  |
+| [![背面](display/back-640.webp)](display/back.webp)<br>背面 | [![西面](display/west-640.webp)](display/west.webp)<br>西面 | [![東面](display/east-640.webp)](east.webp)<br>東面 |
+| [![頂面](display/top-640.webp)](display/top.webp)<br>頂面 | [![入口細節](display/entry-detail-640.webp)](entry-detail.webp)<br>入口細節 | [![外牆細節](display/facade-detail-640.webp)](facade-detail.webp)<br>外牆細節 |
+| [![屋面細節](display/roof-detail-640.webp)](roof-detail.webp)<br>屋面細節 |  |  |
 
 ## 材色範圍
 

@@ -9,14 +9,14 @@
 
 **局部補色未完成：只四上遮陽前面黃色及六層廊柱前面灰色；玻璃、代欄實板與未知面未完成。2012來源非2026現況。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。同項目`ntust-international-plaza`／`count_delta=0`，不新增套數。
 
-縮圖採用 WebP，點圖可開啟同角度的原尺寸 PNG。
+縮圖採用 WebP，點圖可開啟同角度的原尺寸 WebP。
 
 | 前斜視 | 後斜視 | 正面 |
 |---|---|---|
-| [![前斜視](../../../../../docs/display/catalog/c55dabf9beb20fef6897c1da-640.webp)](preview.png?raw=true) | [![後斜視](../../display/ntust-international-plaza/thumbs/rear-640.webp)](rear.png?raw=true) | [![正面](../../display/ntust-international-plaza/thumbs/front-640.webp)](front.png?raw=true) |
-| [![背面](../../display/ntust-international-plaza/thumbs/back-640.webp)](back.png?raw=true) | [![西側](../../display/ntust-international-plaza/thumbs/west-640.webp)](west.png?raw=true) | [![東側](../../display/ntust-international-plaza/thumbs/east-640.webp)](east.png?raw=true) |
-| [![頂視](../../display/ntust-international-plaza/thumbs/top-640.webp)](top.png?raw=true) | [![廊柱](../../display/ntust-international-plaza/thumbs/entry-detail-640.webp)](entry-detail.png?raw=true) | [![遮陽](../../display/ntust-international-plaza/thumbs/facade-detail-640.webp)](facade-detail.png?raw=true) |
-| [![未知屋面](../../display/ntust-international-plaza/thumbs/roof-detail-640.webp)](roof-detail.png?raw=true) | | |
+| [![前斜視](../../../../../docs/display/catalog/c55dabf9beb20fef6897c1da-640.webp)](preview.webp?raw=true) | [![後斜視](../../display/ntust-international-plaza/thumbs/rear-640.webp)](rear.webp?raw=true) | [![正面](../../display/ntust-international-plaza/thumbs/front-640.webp)](front.webp?raw=true) |
+| [![背面](../../display/ntust-international-plaza/thumbs/back-640.webp)](back.webp?raw=true) | [![西側](../../display/ntust-international-plaza/thumbs/west-640.webp)](west.webp?raw=true) | [![東側](../../display/ntust-international-plaza/thumbs/east-640.webp)](east.webp?raw=true) |
+| [![頂視](../../display/ntust-international-plaza/thumbs/top-640.webp)](top.webp?raw=true) | [![廊柱](../../display/ntust-international-plaza/thumbs/entry-detail-640.webp)](entry-detail.webp?raw=true) | [![遮陽](../../display/ntust-international-plaza/thumbs/facade-detail-640.webp)](facade-detail.webp?raw=true) |
+| [![未知屋面](../../display/ntust-international-plaza/thumbs/roof-detail-640.webp)](roof-detail.webp?raw=true) | | |
 
 ## 材色範圍
 
@@ -50,3 +50,5 @@ Partial material reference only: four original sunshade front plates8yellow tria
 ## 2026-11-18 單一廊柱側面有限延色
 
 僅頂層中柱 −X 原六面 2→1，6488 面幾何不變，8 黃／162 暖灰／6318 未驗中性。原文與歷史 QA 保留；本輪 [有限推論、範圍與重建入口](SINGLE-COLUMN-CONTINUITY.md) 明列完整深度非逐像素證明、2012 非現況。舊分類器未改，單獨重跑回歷史版；使用附加 SHA-locked wrapper。
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ntust-international-plaza/README.md)。

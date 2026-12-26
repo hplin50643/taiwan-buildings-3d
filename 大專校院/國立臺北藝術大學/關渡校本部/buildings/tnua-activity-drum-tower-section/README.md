@@ -6,10 +6,10 @@
 
 | 前斜視 | 後斜視 | 正面 |
 |---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![上層位置](entry-detail.png) | ![突出上山牆](facade-detail.png) |
-| ![屋頂中性範圍](roof-detail.png) | | |
+| ![前斜視](preview.webp) | ![後斜視](rear.webp) | ![正面](front.webp) |
+| ![背面](back.webp) | ![西側](west.webp) | ![東側](east.webp) |
+| ![頂視](top.webp) | ![上層位置](entry-detail.webp) | ![突出上山牆](facade-detail.webp) |
+| ![屋頂中性範圍](roof-detail.webp) | | |
 
 ## 材色範圍
 
@@ -28,3 +28,5 @@
 ## English limitations
 
 TNUA Activity Drum Tower Section partial color. Local drumtower segment only,notbelltower/wholeactivitybuilding/pond/plaza. Entire originalx1.9 plane33faces inthree complete7/19/7 sharededgecomponents,includingBoolean down toz132.8. Nominalstonegray33/neutral3389;original3422triangles/STL/buildunchanged,noimmutableOBJ,count_delta0. Mainx1.5screen extendsbelowgallery andremainsneutral;roofs/soffits/eaves/ornaments,brickgraymixedwalls,windows/rails/stairs/returns/cutendsneutral. RawEXIF2018:02:19 15:05:27 hasnotimezone orcertifiedclock,no2026survey. Intakealias notasecondmodel. Originalgeometricapproximation notrevalidated,no publicphotos/textures,not testprinted.
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%97%9D%E8%A1%93%E5%A4%A7%E5%AD%B8/%E9%97%9C%E6%B8%A1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tnua-activity-drum-tower-section/README.md)。

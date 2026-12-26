@@ -4,10 +4,10 @@
 
 | 前斜視 | 後斜視 | 正面 |
 |---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![正坡位置](entry-detail.png) | ![完整梯形坡面](facade-detail.png) |
-| ![中性側後坡與頂平](roof-detail.png) | | |
+| ![前斜視](preview.webp) | ![後斜視](rear.webp) | ![正面](front.webp) |
+| ![背面](back.webp) | ![西側](west.webp) | ![東側](east.webp) |
+| ![頂視](top.webp) | ![正坡位置](entry-detail.webp) | ![完整梯形坡面](facade-detail.webp) |
+| ![中性側後坡與頂平](roof-detail.webp) | | |
 
 ## 材色範圍
 
@@ -26,3 +26,5 @@
 ## English limitations
 
 VNU Fitness PH partial color. Only original front hip trapezoid2triangles:plane13(y+56)-43.68(z-26)=0,completefinite taper from(+-42,-56,26)to(+-9.24,-12.32,39).Whole infiniteplane equals finite allvertex selection;338neutral,104coplanar domains uniform,original340triangles/STL/build unchanged,noimmutableOBJ,count_delta0. Adjacent/rear slopes not mirrored,topflat/underside/edges/letteredwall/windowbacks/groundneutral. Source190x143 photograph only nominal pale family,captureunknown,no2026survey;originaloctagonal approximation and slope unchanged,not geometryrecertification. No publicphoto/textures,not testprinted.
+
+> 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%90%AC%E8%83%BD%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/vnu-fitness-ph/README.md)。

@@ -4,9 +4,9 @@
 
 | 原代表角度總覽 | 另一側斜視（此次補色面） | 屋頂十字局部 |
 | :---: | :---: | :---: |
-| [![原代表角度總覽](display/cross-back-preview.webp)](preview.png) | [![另一側斜視（此次補色面）](display/cross-back-rear.webp)](rear.png) | [![屋頂十字局部](display/cross-back-roof-detail.webp)](roof-detail.png) |
+| [![原代表角度總覽](display/cross-back-preview.webp)](preview.webp) | [![另一側斜視（此次補色面）](display/cross-back-rear.webp)](rear.webp) | [![屋頂十字局部](display/cross-back-roof-detail.webp)](roof-detail.webp) |
 
-三張皆為同一份已發布的屋頂十字反面補色模型（原三角面 5,500），不是舊版模型或照片；點圖可開啟同版原始 PNG。總覽保留首頁既有代表角度；另一側斜視呈現此次補色面，局部圖顯示同版保留的十字範圍。
+三張皆為同一份已發布的屋頂十字反面補色模型（原三角面 5,500），不是舊版模型或照片；點圖可開啟同版原尺寸 WebP。總覽保留首頁既有代表角度；另一側斜視呈現此次補色面，局部圖顯示同版保留的十字範圍。
 
 ## 現行下載
 
