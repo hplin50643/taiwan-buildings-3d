@@ -28,7 +28,7 @@ MOE 1080。以最終方案 C、2016 年完成資訊與 2017-09-17 已落成實�
 
 九張正式圖為 front、rear、east、west、south、north、top、courtyard-gallery、courtyard-arcade。前七張正交，院內兩張為 20 mm 透視，投影與焦距逐圖綁定 manifest。Cycles CPU、64 samples、單執行緒，未使用 OIDN 或其他降噪。公開 PNG 只允許移除 File／時間文字 metadata；IDAT、解碼 RGBA 及保留色彩 chunks 必須逐圖不變。
 
-[東正面](previews/v14-public/east.png) · [西背面](previews/v14-public/west.png) · [南短側](previews/v14-public/south.png) · [北短側](previews/v14-public/north.png) · [俯視](previews/v14-public/top.png) · [院內高棟深廊](previews/v14-public/courtyard-gallery.png) · [院內前裙樓通廊](previews/v14-public/courtyard-arcade.png)
+[東正面](previews/v14-public/east.webp) · [西背面](previews/v14-public/west.webp) · [南短側](previews/v14-public/south.webp) · [北短側](previews/v14-public/north.webp) · [俯視](previews/v14-public/top.webp) · [院內高棟深廊](previews/v14-public/courtyard-gallery.webp) · [院內前裙樓通廊](previews/v14-public/courtyard-arcade.webp)
 
 
 ## 來源

@@ -4,15 +4,15 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![前斜](../../../../../docs/display/catalog/377e6d4a15ef0ed4f5e4138b-640.webp)](previews/front.png?raw=true)<br>前斜 | [![後斜](previews/display-webp/rear-640.webp)](previews/rear.png?raw=true)<br>後斜 | [![正立面](previews/display-webp/elevation-640.webp)](previews/elevation.png?raw=true)<br>正立面 |
-| [![屋頂](previews/display-webp/top-640.webp)](previews/top.png?raw=true)<br>屋頂 | [![另一側](previews/display-webp/left_oblique-640.webp)](previews/left_oblique.png?raw=true)<br>另一側斜視 |  |
+| [![前斜](../../../../../docs/display/catalog/377e6d4a15ef0ed4f5e4138b-640.webp)](previews/front.webp?raw=true)<br>前斜 | [![後斜](previews/display-webp/rear-640.webp)](previews/rear.webp?raw=true)<br>後斜 | [![正立面](previews/display-webp/elevation-640.webp)](previews/elevation.webp?raw=true)<br>正立面 |
+| [![屋頂](previews/display-webp/top-640.webp)](previews/top.webp?raw=true)<br>屋頂 | [![另一側](previews/display-webp/left_oblique-640.webp)](previews/left_oblique.webp?raw=true)<br>另一側斜視 |  |
 
 2021 施工履歷竣工實拍所示完整地上主要外觀之多色可編輯近似模型。**不是學思樓（11F），不包含舊圓形體育館、蕙質／蘭心、白色大屋蓋或全校地形。** 爾雅為地上13層、地下2層；本模型不還原地下室。圖中展示封底不是實際地下樓板或地形。
 
 ## 同一實際mesh五視圖
 
 
-五個視角集中於上方的「模型預覽」。點圖可開啟全解析度的校驗用原始 PNG；[WebP 來源與校驗紀錄](previews/display-webp/render-proof.json)。
+五個視角集中於上方的「模型預覽」。點圖可開啟原尺寸 WebP。校驗仍使用原始 PNG，詳見[WebP 來源與校驗紀錄](previews/display-webp/render-proof.json)。
 
 ## 檔案
 - `scene.blend`：可編輯原始三角幾何及8材質；不是照片貼圖。

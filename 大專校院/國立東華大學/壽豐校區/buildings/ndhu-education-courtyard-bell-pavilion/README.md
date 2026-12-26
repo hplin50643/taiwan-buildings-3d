@@ -4,11 +4,11 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![東面入口與塔樓](display/front-640.webp)](previews/front.png)<br>東面入口與塔樓 | [![西北側與後翼](display/rear-640.webp)](previews/rear.png)<br>西北側與後翼 | [![頂視](display/top-640.webp)](previews/top.png)<br>頂視 |
-| [![正立面](display/front-elevation-640.webp)](previews/front-elevation.png)<br>正立面 | [![鐸鐘蓮花亭與架空橋](display/courtyard-640.webp)](previews/courtyard.png)<br>鐸鐘蓮花亭與架空橋 | [![西翼三組屋頂](display/west-roof-detail-640.webp)](previews/west-roof-detail.png)<br>西翼三組屋頂 |
+| [![東面入口與塔樓](display/front-640.webp)](previews/front.webp)<br>東面入口與塔樓 | [![西北側與後翼](display/rear-640.webp)](previews/rear.webp)<br>西北側與後翼 | [![頂視](display/top-640.webp)](previews/top.webp)<br>頂視 |
+| [![正立面](display/front-elevation-640.webp)](previews/front-elevation.webp)<br>正立面 | [![鐸鐘蓮花亭與架空橋](display/courtyard-640.webp)](previews/courtyard.webp)<br>鐸鐘蓮花亭與架空橋 | [![西翼三組屋頂](display/west-roof-detail-640.webp)](previews/west-roof-detail.webp)<br>西翼三組屋頂 |
 
 國立東華大學壽豐校區。自寫參數式外觀近似，依官方歷年實拍、活動文件1F與3F平面辨識四翼及角塔；不擷取第三方mesh。全校及全國尚未完成。
-頁面使用 WebP 縮圖；點圖可查看有校驗碼的原尺寸 PNG。 正背合圖中的兩個視角改為分開展示，原合圖仍保留供驗證。 [來源與校驗關係](display/preview-proof.json)。
+頁面使用 WebP 縮圖；點圖可查看原尺寸 WebP。 正背合圖中的兩個視角改為分開展示，原合圖仍保留供驗證。 [來源與校驗關係](display/preview-proof.json)。
 
 ## 模型與下載
 
@@ -16,7 +16,7 @@
 - [毫米STL](model.stl)、[可編輯Blend網格](scene.blend)
 - [參數腳本](build_model.py)、[相依版本](requirements.txt)、[actual STL渲染腳本](render_preview.py)
 - [公開來源與日期](sources.json)、[逐面窗列／柱跨／屋頂退階高度](facade-observations.json)、[模型資訊](model-info.json)
-- [正立面](previews/front-elevation.png)、[院徽亭與架空橋近圖](previews/courtyard.png)、[西翼三組屋頂近圖](previews/west-roof-detail.png)
+- [正立面](previews/front-elevation.webp)、[院徽亭與架空橋近圖](previews/courtyard.webp)、[西翼三組屋頂近圖](previews/west-roof-detail.webp)
 
 
 含底座150 × 136 × 64mm，STL毫米，各館獨立比例。底座朝下。前視為東入口偏南，後視為西北；方位以校圖與照片推定，1F／3F原圖沒有北向及尺寸，非地理或建築測繪。

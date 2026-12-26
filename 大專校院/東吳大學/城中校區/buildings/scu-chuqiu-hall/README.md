@@ -4,7 +4,7 @@
 
 | 正面 | 背面 | 頂視 |
 | :---: | :---: | :---: |
-| ![正面](previews/front.png) | ![背面](previews/rear.png) | ![頂視](previews/top.png) |
+| ![正面](previews/front.webp) | ![背面](previews/rear.webp) | ![頂視](previews/top.webp) |
 
 [城中校區圖鑑](../../README.md) · [東吳大學圖鑑](../../../README.md) · [全部模型](../../../../../README.md)
 

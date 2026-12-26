@@ -4,11 +4,11 @@
 
 [模型與配色範圍](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-montue/README.md) · [局部配色 3MF](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-montue/appearance.3mf) · [圖像來源校驗](render-proof.json)
 
-下表為輕量 WebP。點圖可看同角度的原尺寸 PNG（1,200 × 900）。原圖、模型與既有校驗檔均保留。
+下表為輕量 WebP。點圖可看同角度的原尺寸 WebP（1,200 × 900）。原圖、模型與既有校驗檔均保留。
 
 | 視角 | 視角 | 視角 |
 |---|---|---|
-| [![總覽](../../catalog/667d6a82d3d590f47d0faff2-640.webp)](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-montue/preview.png?raw=true)<br>總覽 | [![背側斜視](rear-640.webp)](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-montue/rear.png?raw=true)<br>背側斜視 | [![正面](front-640.webp)](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-montue/front.png?raw=true)<br>正面 |
-| [![背面](back-640.webp)](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-montue/back.png?raw=true)<br>背面 | [![西側](west-640.webp)](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-montue/west.png?raw=true)<br>西側 | [![東側](east-640.webp)](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-montue/east.png?raw=true)<br>東側 |
-| [![頂面](top-640.webp)](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-montue/top.png?raw=true)<br>頂面 | [![南柱近景](entry-detail-640.webp)](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-montue/entry-detail.png?raw=true)<br>南柱近景 | [![柱廊近景](facade-detail-640.webp)](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-montue/facade-detail.png?raw=true)<br>柱廊近景 |
-| [![屋頂細節](roof-detail-640.webp)](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-montue/roof-detail.png?raw=true)<br>屋頂細節 |  |  |
+| [![總覽](../../catalog/667d6a82d3d590f47d0faff2-640.webp)](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-montue/preview.webp?raw=true)<br>總覽 | [![背側斜視](rear-640.webp)](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-montue/rear.webp?raw=true)<br>背側斜視 | [![正面](front-640.webp)](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-montue/front.webp?raw=true)<br>正面 |
+| [![背面](back-640.webp)](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-montue/back.webp?raw=true)<br>背面 | [![西側](west-640.webp)](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-montue/west.webp?raw=true)<br>西側 | [![東側](east-640.webp)](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-montue/east.webp?raw=true)<br>東側 |
+| [![頂面](top-640.webp)](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-montue/top.webp?raw=true)<br>頂面 | [![南柱近景](entry-detail-640.webp)](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-montue/entry-detail.webp?raw=true)<br>南柱近景 | [![柱廊近景](facade-detail-640.webp)](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-montue/facade-detail.webp?raw=true)<br>柱廊近景 |
+| [![屋頂細節](roof-detail-640.webp)](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-montue/roof-detail.webp?raw=true)<br>屋頂細節 |  |  |

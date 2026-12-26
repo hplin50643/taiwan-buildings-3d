@@ -4,11 +4,11 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![原設計模型實際渲染](display/preview-640.webp)](preview.png?raw=true)<br>原設計模型實際渲染 | [![背面透視](display/rear-640.webp)](rear.png?raw=true)<br>背面透視 | [![前立面](display/front-640.webp)](front.png?raw=true)<br>前立面 |
-| [![後立面](display/back-640.webp)](back.png?raw=true)<br>後立面 | [![y0側](display/south-640.webp)](south.png?raw=true)<br>y0側 | [![y24側](display/north-640.webp)](north.png?raw=true)<br>y24側 |
-| [![俯視](display/top-640.webp)](top.png?raw=true)<br>俯視 | [![外梯局部](display/stair-detail-640.webp)](stair-detail.png?raw=true)<br>外梯局部 | [![入口局部](display/entry-detail-640.webp)](entry-detail.png?raw=true)<br>入口局部 |
+| [![原設計模型實際渲染](display/preview-640.webp)](preview.webp?raw=true)<br>原設計模型實際渲染 | [![背面透視](display/rear-640.webp)](rear.webp?raw=true)<br>背面透視 | [![前立面](display/front-640.webp)](front.webp?raw=true)<br>前立面 |
+| [![後立面](display/back-640.webp)](back.webp?raw=true)<br>後立面 | [![y0側](display/south-640.webp)](south.webp?raw=true)<br>y0側 | [![y24側](display/north-640.webp)](north.webp?raw=true)<br>y24側 |
+| [![俯視](display/top-640.webp)](top.webp?raw=true)<br>俯視 | [![外梯局部](display/stair-detail-640.webp)](stair-detail.webp?raw=true)<br>外梯局部 | [![入口局部](display/entry-detail-640.webp)](entry-detail.webp?raw=true)<br>入口局部 |
 
-點可看同一視角原尺寸 PNG。八張縮圖新轉 WebP，總覽沿用校方圖鑑原代表圖；模型、來源資料與工程檢核原檔不變。外梯與入口局部仍為刻意裁切。
+點可看同一視角原尺寸 WebP。八張縮圖新轉 WebP，總覽沿用校方圖鑑原代表圖；模型、來源資料與工程檢核原檔不變。外梯與入口局部仍為刻意裁切。
 
 [現行校驗](SHA256SUMS) · [展示轉檔與來源核對](display/thumbnail-proof.json) · [原發布文件（歷史文件 QA 的對照）](MODEL.md) · [展示調整前留存驗證](https://github.com/hplin50643/taiwan-buildings-3d/blob/d71dd71b155a10f657d0c411033b75b68826221b/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E9%86%AB%E5%AD%B8%E5%A4%A7%E5%AD%B8/%E4%BF%A1%E7%BE%A9%E6%A0%A1%E5%8D%80/buildings/tmu-activity-center-undated-design/SHA256SUMS)
 

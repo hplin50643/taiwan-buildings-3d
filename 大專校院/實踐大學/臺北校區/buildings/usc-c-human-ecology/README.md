@@ -2,13 +2,13 @@
 
 ## 模型預覽
 
-七張 WebP 均由現行模型渲染；點縮圖可開啟原尺寸 PNG。
+七張 WebP 均由現行模型渲染；點縮圖可開啟原尺寸 WebP。
 
 | 視角一 | 視角二 | 視角三 |
 |---|---|---|
-| [![正面](../../../../../docs/display/catalog/06ce714b3343948f86fdf181-640.webp)](previews/front.png "放大：南西正面")<br>南西正面 | [![背面](../../../../../docs/display/usc/usc-c-human-ecology/rear-640.webp)](previews/rear.png "放大：北東背面")<br>北東背面 | [![頂視](../../../../../docs/display/usc/usc-c-human-ecology/top-640.webp)](previews/top.png "放大：頂視")<br>頂視 |
-| [![西側](../../../../../docs/display/usc/usc-c-human-ecology/west-640.webp)](previews/west.png "放大：西側")<br>西側 | [![東側](../../../../../docs/display/usc/usc-c-human-ecology/east-640.webp)](previews/east.png "放大：東側")<br>東側 | [![南立面](../../../../../docs/display/usc/usc-c-human-ecology/south-elevation-640.webp)](previews/south-elevation.png "放大：南立面")<br>南立面 |
-| [![北立面](../../../../../docs/display/usc/usc-c-human-ecology/north-elevation-640.webp)](previews/north-elevation.png "放大：北立面")<br>北立面 |  |  |
+| [![正面](../../../../../docs/display/catalog/06ce714b3343948f86fdf181-640.webp)](previews/front.webp "放大：南西正面")<br>南西正面 | [![背面](../../../../../docs/display/usc/usc-c-human-ecology/rear-640.webp)](previews/rear.webp "放大：北東背面")<br>北東背面 | [![頂視](../../../../../docs/display/usc/usc-c-human-ecology/top-640.webp)](previews/top.webp "放大：頂視")<br>頂視 |
+| [![西側](../../../../../docs/display/usc/usc-c-human-ecology/west-640.webp)](previews/west.webp "放大：西側")<br>西側 | [![東側](../../../../../docs/display/usc/usc-c-human-ecology/east-640.webp)](previews/east.webp "放大：東側")<br>東側 | [![南立面](../../../../../docs/display/usc/usc-c-human-ecology/south-elevation-640.webp)](previews/south-elevation.webp "放大：南立面")<br>南立面 |
+| [![北立面](../../../../../docs/display/usc/usc-c-human-ecology/north-elevation-640.webp)](previews/north-elevation.webp "放大：北立面")<br>北立面 |  |  |
 
 2016–2017更新版完整外部主體近似，非2026測繪；本件不代表全校已完成。往D棟橋廊僅建C棟側4m截段，不含D棟。
 
@@ -18,7 +18,7 @@
 - [scene.blend](scene.blend)：由交付STL直接匯入的可編輯網格；[build_model.py](build_model.py)是原創參數來源
 - Python 3.12，pip install -r requirements.txt；python build_model.py；blender -b -t 3 -P render_preview.py
 - python check_thin_features.py；python check_layer_components.py；python check_screen.py；python validate_model.py
-- [頂視](previews/top.png)、[西側](previews/west.png)、[東側](previews/east.png)、[南立面](previews/south-elevation.png)、[北立面](previews/north-elevation.png)
+- [頂視](previews/top.webp)、[西側](previews/west.webp)、[東側](previews/east.webp)、[南立面](previews/south-elevation.webp)、[北立面](previews/north-elevation.webp)
 
 
 ## 建模依據與限制

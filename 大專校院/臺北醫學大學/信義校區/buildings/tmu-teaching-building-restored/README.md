@@ -17,7 +17,7 @@
 ## 原尺寸圖
 
 
-其餘主圖： [SE 端](previews/v3/west.png) · [NW 端](previews/v3/east.png) · [NE 正立面](previews/v3/south.png) · [SW 正立面](previews/v3/north.png) · [頂視](previews/v3/top.png)。局部：[中央穿堂](previews/v3/entry-detail.png) · [NW 電梯與屋頂](previews/v3/roof-detail.png)。檔名中的 west/east/south/north 是模型局部座標相機名，並非真地理方位。
+其餘主圖： [SE 端](previews/v3/west.webp) · [NW 端](previews/v3/east.webp) · [NE 正立面](previews/v3/south.webp) · [SW 正立面](previews/v3/north.webp) · [頂視](previews/v3/top.webp)。局部：[中央穿堂](previews/v3/entry-detail.webp) · [NW 電梯與屋頂](previews/v3/roof-detail.webp)。檔名中的 west/east/south/north 是模型局部座標相機名，並非真地理方位。
 
 
 ## 檔案與重建

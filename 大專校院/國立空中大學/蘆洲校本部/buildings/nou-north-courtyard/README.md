@@ -13,7 +13,7 @@ WebP 展示圖可點開原凍結版本的同角度大圖；[展示與原圖核�
 紅色防漏坡屋蓋版，完整主體低細節近似。包含外環四翼、中央行政橫棟、前大後小雙庭院、內院柱廊與正門穿堂。這是一件原創外觀模型，不是測繪、歷史原貌復原、精確現況 BIM，也不表示全校已完成。
 
 
-[頂視](previews/top.png) · [側向](previews/side.png) · [正立面](previews/front_elevation.png) · [正門近圖](previews/gate_detail.png) · [柱廊視角](previews/courtyard_detail.png)
+[頂視](previews/top.webp) · [側向](previews/side.webp) · [正立面](previews/front_elevation.webp) · [正門近圖](previews/gate_detail.webp) · [柱廊視角](previews/courtyard_detail.webp)
 
 
 ## 版本與依據

@@ -4,11 +4,11 @@
 
 [正式模型說明、下載與限制](../../../../大專校院/弘光科技大學/校本部/buildings/hku-d-food-science/README.md) · [圖片來源校驗](render-proof.json)
 
-十張 WebP 均由同一份已發布模型渲染。點圖可看原尺寸 PNG；最後三張為局部特寫。
+十張 WebP 均由同一份已發布模型渲染。點圖可看原尺寸 WebP；最後三張為局部特寫。
 
 | 視角 | 視角 | 視角 |
 |---|---|---|
-| [![前斜視](../../catalog/8ba0e09a4f6e1623714eb84f-640.webp)](../../../../大專校院/弘光科技大學/校本部/buildings/hku-d-food-science/preview.png)<br>前斜視 | [![後斜視](rear-640.webp)](../../../../大專校院/弘光科技大學/校本部/buildings/hku-d-food-science/rear.png)<br>後斜視 | [![正面](front-640.webp)](../../../../大專校院/弘光科技大學/校本部/buildings/hku-d-food-science/front.png)<br>正面 |
-| [![背面](back-640.webp)](../../../../大專校院/弘光科技大學/校本部/buildings/hku-d-food-science/back.png)<br>背面 | [![西側](west-640.webp)](../../../../大專校院/弘光科技大學/校本部/buildings/hku-d-food-science/west.png)<br>西側 | [![東側](east-640.webp)](../../../../大專校院/弘光科技大學/校本部/buildings/hku-d-food-science/east.png)<br>東側 |
-| [![頂視](top-640.webp)](../../../../大專校院/弘光科技大學/校本部/buildings/hku-d-food-science/top.png)<br>頂視 | [![完整頂帽前帶](entry-detail-640.webp)](../../../../大專校院/弘光科技大學/校本部/buildings/hku-d-food-science/entry-detail.png)<br>完整頂帽前帶 | [![窄白前緣](facade-detail-640.webp)](../../../../大專校院/弘光科技大學/校本部/buildings/hku-d-food-science/facade-detail.png)<br>窄白前緣 |
-| [![中性屋上皮](roof-detail-640.webp)](../../../../大專校院/弘光科技大學/校本部/buildings/hku-d-food-science/roof-detail.png)<br>中性屋上皮 |  |  |
+| [![前斜視](../../catalog/8ba0e09a4f6e1623714eb84f-640.webp)](../../../../大專校院/弘光科技大學/校本部/buildings/hku-d-food-science/preview.webp)<br>前斜視 | [![後斜視](rear-640.webp)](../../../../大專校院/弘光科技大學/校本部/buildings/hku-d-food-science/rear.webp)<br>後斜視 | [![正面](front-640.webp)](../../../../大專校院/弘光科技大學/校本部/buildings/hku-d-food-science/front.webp)<br>正面 |
+| [![背面](back-640.webp)](../../../../大專校院/弘光科技大學/校本部/buildings/hku-d-food-science/back.webp)<br>背面 | [![西側](west-640.webp)](../../../../大專校院/弘光科技大學/校本部/buildings/hku-d-food-science/west.webp)<br>西側 | [![東側](east-640.webp)](../../../../大專校院/弘光科技大學/校本部/buildings/hku-d-food-science/east.webp)<br>東側 |
+| [![頂視](top-640.webp)](../../../../大專校院/弘光科技大學/校本部/buildings/hku-d-food-science/top.webp)<br>頂視 | [![完整頂帽前帶](entry-detail-640.webp)](../../../../大專校院/弘光科技大學/校本部/buildings/hku-d-food-science/entry-detail.webp)<br>完整頂帽前帶 | [![窄白前緣](facade-detail-640.webp)](../../../../大專校院/弘光科技大學/校本部/buildings/hku-d-food-science/facade-detail.webp)<br>窄白前緣 |
+| [![中性屋上皮](roof-detail-640.webp)](../../../../大專校院/弘光科技大學/校本部/buildings/hku-d-food-science/roof-detail.webp)<br>中性屋上皮 |  |  |
