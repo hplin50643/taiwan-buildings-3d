@@ -18,7 +18,7 @@
 保留原彩面，再為98個完整原三角面補色：中央高牆8個磚側返、4個灰頂帶側返、54個灰簷頂／底／端面，以及灰拱框32個因float32容差漏分的小面。官方低角、兩張背照及新增遊記低角照片支持材料族；未入鏡頂面與精確側帶延續明列推估。下外牆磚／灰石齒接、門洞米色格狀天花與灰樑、內側磚石混合處沒有原面界，259面仍中性，不以三角中心補出假斜塊。
 
 
-[左側](display/full/left.webp) · [右側](display/full/right.webp) · [原版同相機正斜視](appearance-review-v2/original-front.png) · [原版同相機背向](appearance-review-v2/original-rear.png)。七張新版、兩張原版對照均900×800，Cycles CPU 96samples、單執行緒、無降噪。
+[左側](display/full/left.webp) · [右側](display/full/right.webp) · [原版同相機正斜視](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-main-gate/appearance-review-v2/original-front.png) · [原版同相機背向](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-main-gate/appearance-review-v2/original-rear.png)。七張新版、兩張原版對照均900×800，Cycles CPU 96samples、單執行緒、無降噪。
 
 [來源、範圍與文案勘誤](APPEARANCE.md)。只正門入口段，不含後警衛空間或歷史舊警衛室。原幾何／STL／scene／六張原圖與數位QA不改；未實體試印。
 

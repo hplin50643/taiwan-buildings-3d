@@ -4,7 +4,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![實際STL前視](previews/front.png) ![實際STL背切面](previews/rear.png) |  |  |
+| ![實際STL前視](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E5%95%86%E6%A5%AD%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntub-student-center-west-facade/previews/front.png) ![實際STL背切面](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E5%95%86%E6%A5%AD%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntub-student-center-west-facade/previews/rear.png) |  |  |
 
 **局部立面模型，不是全館，也不是2026年現況測繪。** 外觀根據2023年9月2日公開實拍建立；原照片與PDF未包含於此包。正面朝校園球場。背面平整面是**人工切面**，不是建築真正背立面；模型12毫米主體厚度是列印與展示選擇，不能還原真實建築進深。已知另有改建規劃，尚未建立拆除／新建完成證據。
 

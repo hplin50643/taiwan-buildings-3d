@@ -21,7 +21,7 @@
 
 下柱灰石基腳、右柱紅牌與電梯重疊、弧簷灰/白帶、磚陽臺、玻璃代理等混材域均維持中性HOLD，不擴白。原版 QA、來源與舊版校驗表保留，舊兩面數字不適用於現行模型。本輪只做外觀延續；原94採樣層、最大0.8mm開運算損失0.0009130592734792984、零超1%層的工程記錄保持原限制，不是薄壁或耗材驗證，未切片、支撐／實印測試。
 
-新 qa-continuous-column 含獨立域二審／輸出補核、材料幾何保護、strict3MF零警告及編輯往返、Blender材質與點編輯存檔重開、重渲染精確、ZIP孤立重建及10圖親看。重建 python continuous-column-source/build_continuous.py，交換verify_exchange.py，Blender render_continuous.py、strip_previews.py、Blender verify_scene.py。原色盤名稱保留字節，其front描述是舊標籤，本次範圍以新說明和域檔為準。
+新 qa-continuous-column 含獨立域二審／輸出補核、材料幾何保護、strict3MF零警告及編輯往返、Blender材質與點編輯存檔重開、重渲染精確、ZIP孤立重建及10圖親看。重建 python continuous-column-source/build_continuous.py，交換verify_exchange.py，Blender 執行 render_continuous.py，再執行 strip_previews.py。原 PNG 的位元組驗證請用下方固定版本的命令。原色盤名稱保留字節，其front描述是舊標籤，本次範圍以新說明和域檔為準。
 
 ## 模型檔案與歷史
 
@@ -32,3 +32,13 @@
 [此次轉換前的說明及限制](https://github.com/hplin50643/taiwan-buildings-3d/blob/bc0c71c33c20692dc98a0ed9488f4612c48d0689/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-student-center/README.md) · [原兩面版說明與對應原圖](https://github.com/hplin50643/taiwan-buildings-3d/blob/bea5b8ce9099426e807562ca50a7237d5067f045/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-student-center/README.zh-TW.md) · [原兩面版校驗表](https://github.com/hplin50643/taiwan-buildings-3d/blob/bea5b8ce9099426e807562ca50a7237d5067f045/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-student-center/SHA256SUMS)。
 
 > 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-student-center/README.md)。
+
+## 固定版本的 PNG 渲染校驗
+
+從儲存庫根目錄執行。歷史 QA 在暫存副本中還原已交付的 PNG，再比對原腳本指定的位元組。
+現行 WebP 另以套件發布清單核對。
+
+```sh
+python3 tools/run_historical_qa.py '大專校院/國立臺北教育大學/臺北校區/buildings/ntue-student-center' --ref a869584a4471594662703eb3fbfd2ce671f7b948 -- blender -b --python-exit-code 1 --python continuous-column-source/verify_scene.py
+python3 tools/verify_webp_publication.py --package '大專校院/國立臺北教育大學/臺北校區/buildings/ntue-student-center'
+```

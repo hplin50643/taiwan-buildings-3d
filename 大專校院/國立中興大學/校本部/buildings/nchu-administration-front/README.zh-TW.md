@@ -4,15 +4,15 @@
 
 | 新彩色正斜視 | 新彩色來源角度 | 新彩色立面 |
 | :---: | :---: | :---: |
-| ![正斜視](appearance/front.png) | ![來源角度](appearance/source-angle.png) | ![立面](appearance/elevation.png) |
+| ![正斜視](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E8%88%88%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nchu-administration-front/appearance/front.png) | ![來源角度](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E8%88%88%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nchu-administration-front/appearance/source-angle.png) | ![立面](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E8%88%88%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nchu-administration-front/appearance/elevation.png) |
 | 新彩色背向 | 新彩色上視 | 彩色下載 |
-| ![背向](appearance/rear.png) | ![上視](appearance/top.png) | [彩色3MF](appearance.3mf) · [Blender](appearance.blend) |
+| ![背向](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E8%88%88%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nchu-administration-front/appearance/rear.png) | ![上視](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E8%88%88%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nchu-administration-front/appearance/top.png) | [彩色3MF](appearance.3mf) · [Blender](appearance.blend) |
 
 
 校本部公開外觀近似模型，局部建築段。含底座尺寸 150.00 × 62.00 × 66.30 mm，最長150mm。各件獨立縮放，不能直接組成等比例校園。
 
 
-[正投影](appearance/elevation.png) / [頂面與退縮區](appearance/top.png)
+[正投影](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E8%88%88%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nchu-administration-front/appearance/elevation.png) / [頂面與退縮區](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E8%88%88%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nchu-administration-front/appearance/top.png)
 
 
 ### v2：前棟構件延伸補色（原四圖保留）
@@ -21,7 +21,7 @@
 
 313 個原面保留中性，尤其人為後截面、未確認的翼端、跨範圍長側面、屋頂和底座。這仍是前棟與柱廊局部段，不是完整行政大樓。
 
-[左側](appearance/left.png) · [右側](appearance/right.png) · [來源與限制](APPEARANCE.md) · [本輪九圖審核](appearance-review-v2/color-continuity-review.json)
+[左側](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E8%88%88%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nchu-administration-front/appearance/left.png) · [右側](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E8%88%88%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nchu-administration-front/appearance/right.png) · [來源與限制](APPEARANCE.md) · [本輪九圖審核](appearance-review-v2/color-continuity-review.json)
 
 原 STL、scene、四張 previews 與歷史 QA 不改。原四支數位 QA 已原樣重跑並通過，見[摘要](appearance-review-v2/original-qa-rerun-summary.json)；未做實體試印或切片工具路徑。依 2024 年實照推估，非 2026 現況。本輪只在本機準備，尚未發布，最新 HEAD 未重查。
 

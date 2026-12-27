@@ -33,13 +33,22 @@
 
 ## 重建
 安裝 `requirements.txt`（Blender獨立安裝），執行：
+原重建使用相同版本的 PNG 與校驗紀錄。從儲存庫根目錄依[歷史 QA 操作方式](../../../../../tools/README.md#歷史-qa)執行固定版本暫存重建。
+
 ```sh
-python build_model.py
-python qa_model.py
-python check_features.py
-blender --background --python-exit-code 1 --python render_model.py
-python verify_exchange.py
-blender --background --python-exit-code 1 --python verify_scene.py
-blender --background --python-exit-code 1 --python verify_render.py
+python tools/run_historical_qa.py \
+  "大專校院/臺北醫學大學/信義校區/buildings/tmu-dream-way-building" \
+  --ref a869584a4471594662703eb3fbfd2ce671f7b948 \
+  -- sh -ec '
+    python build_model.py
+    python qa_model.py
+    python check_features.py
+    blender --background --python-exit-code 1 --python render_model.py
+    python verify_exchange.py
+    blender --background --python-exit-code 1 --python verify_scene.py
+    blender --background --python-exit-code 1 --python verify_render.py
+'
 ```
+
+現行預覽依[WebP 發布與校驗](../../../../../tools/README.md#webp-預覽發布與校驗)校驗。
 `verify_exchange.py`另需lib3mf SDK可載入；機台/套件版本差異可能影響PNG位元組。實際確認的重建結果見qa資料，不把未執行項目宣稱通過。自製幾何依[LICENSE](LICENSE)，引用資料之權利屬各原作者。

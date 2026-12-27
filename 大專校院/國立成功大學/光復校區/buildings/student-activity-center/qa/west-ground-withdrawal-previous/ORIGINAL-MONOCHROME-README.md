@@ -8,7 +8,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![正面](previews/front.png) | ![背面](previews/rear.png) |  |
+| ![正面](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/student-activity-center/previews/front.png) | ![背面](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%88%90%E5%8A%9F%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/student-activity-center/previews/rear.png) |  |
 
 第十一批，光復校區。尺寸 150 × 98 × 38 mm，含底座最長邊150 mm；每件獨立比例。
 

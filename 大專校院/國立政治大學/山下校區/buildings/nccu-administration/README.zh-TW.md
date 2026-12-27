@@ -14,13 +14,13 @@
 
 | 正斜視 | 來源角度 | 正立面 |
 | :---: | :---: | :---: |
-| ![彩色正斜視](appearance/front.png) | ![彩色來源角度](appearance/source-angle.png) | ![彩色正立面](appearance/elevation.png) |
+| ![彩色正斜視](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%94%BF%E6%B2%BB%E5%A4%A7%E5%AD%B8/%E5%B1%B1%E4%B8%8B%E6%A0%A1%E5%8D%80/buildings/nccu-administration/appearance/front.png) | ![彩色來源角度](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%94%BF%E6%B2%BB%E5%A4%A7%E5%AD%B8/%E5%B1%B1%E4%B8%8B%E6%A0%A1%E5%8D%80/buildings/nccu-administration/appearance/source-angle.png) | ![彩色正立面](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%94%BF%E6%B2%BB%E5%A4%A7%E5%AD%B8/%E5%B1%B1%E4%B8%8B%E6%A0%A1%E5%8D%80/buildings/nccu-administration/appearance/elevation.png) |
 | 背向 | 上視 | 新外觀下載 |
-| ![彩色背向](appearance/rear.png) | ![彩色上視](appearance/top.png) | [3MF](appearance.3mf) · [Blender](appearance.blend) |
+| ![彩色背向](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%94%BF%E6%B2%BB%E5%A4%A7%E5%AD%B8/%E5%B1%B1%E4%B8%8B%E6%A0%A1%E5%8D%80/buildings/nccu-administration/appearance/rear.png) | ![彩色上視](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%94%BF%E6%B2%BB%E5%A4%A7%E5%AD%B8/%E5%B1%B1%E4%B8%8B%E6%A0%A1%E5%8D%80/buildings/nccu-administration/appearance/top.png) | [3MF](appearance.3mf) · [Blender](appearance.blend) |
 
 | 左側 | 右側 | 同相機比較 |
 | :---: | :---: | :---: |
-| ![左側](appearance/left.png) | ![右側](appearance/right.png) | [原版／新版](appearance-review-v2/comparison.png) |
+| ![左側](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%94%BF%E6%B2%BB%E5%A4%A7%E5%AD%B8/%E5%B1%B1%E4%B8%8B%E6%A0%A1%E5%8D%80/buildings/nccu-administration/appearance/left.png) | ![右側](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%94%BF%E6%B2%BB%E5%A4%A7%E5%AD%B8/%E5%B1%B1%E4%B8%8B%E6%A0%A1%E5%8D%80/buildings/nccu-administration/appearance/right.png) | [原版／新版](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%94%BF%E6%B2%BB%E5%A4%A7%E5%AD%B8/%E5%B1%B1%E4%B8%8B%E6%A0%A1%E5%8D%80/buildings/nccu-administration/appearance-review-v2/comparison.png) |
 
 [材料證據、推估範圍與未知面](APPEARANCE.md)。原四張模型圖檔保留，README只展示新彩圖；原幾何、STL、scene與原列印警告不變。
 

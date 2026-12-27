@@ -14,7 +14,7 @@
 **Library 未上傳、未官方回下載、未驗證。** 使用者已取消額外備份作本次發布門檻；這不是備份成功聲明。原候選保持不變；公開歷史 QA／NO-GO 紀錄保留原測值、布林判定、失敗旗標與歷史 SHA，僅將私人執行路徑中性化，按其記錄時點解讀。
 
 
-[俯視](previews/top.webp) · [九件分解圖](previews/exploded.webp) · [分層截面](qa/sections.png)
+[俯視](previews/top.webp) · [九件分解圖](previews/exploded.webp) · [分層截面](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E7%A9%BA%E4%B8%AD%E5%A4%A7%E5%AD%B8/%E5%A3%BD%E8%B1%90%E6%A0%A1%E5%8D%80/buildings/nou-shoufeng-teaching-2022/qa/sections.png)
 
 預覽及 QA 檔由本包程式產生；最終 QA 狀態與限制另見 [QA-SUMMARY.md](QA-SUMMARY.md)。場景配色只便於辨識，STL 不含顏色。
 
@@ -62,7 +62,7 @@ STL 應以毫米匯入。Blender 場景必須使用正確毫米單位，並與 S
 - [scene.blend](scene.blend)：組裝與分解預覽場景；[previews/](previews/) 為實際輸出預覽。
 - [source/build_model.py](source/build_model.py)：原創參數化幾何；[parameters.json](parameters.json) 記錄尺寸、每件 SHA-256 與組裝位置。
 - [source/build_scene.py](source/build_scene.py)：場景與預覽產生程式。
-- [source/qa_geometry.py](source/qa_geometry.py)：幾何與截面檢查程式；[qa/geometry-report.json](qa/geometry-report.json) 及 [qa/sections.png](qa/sections.png) 為其證據。
+- [source/qa_geometry.py](source/qa_geometry.py)：幾何與截面檢查程式；[qa/geometry-report.json](qa/geometry-report.json) 及 [qa/sections.png](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E7%A9%BA%E4%B8%AD%E5%A4%A7%E5%AD%B8/%E5%A3%BD%E8%B1%90%E6%A0%A1%E5%8D%80/buildings/nou-shoufeng-teaching-2022/qa/sections.png) 為其證據。
 - [qa/slicer-summary.json](qa/slicer-summary.json)：九件真實切片的結果與限制；其狀態須依內容判讀，本說明不預先宣稱通過。
 - [SOURCES.md](SOURCES.md)：外觀來源、排除範圍、年代與移交限制。
 - [ESTIMATES-AND-SIMPLIFICATIONS.md](ESTIMATES-AND-SIMPLIFICATIONS.md)：相對估計與製造性簡化。

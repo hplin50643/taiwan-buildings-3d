@@ -9,9 +9,11 @@ python tools/verify_webp_publication.py
 python tools/verify_webp_publication.py --verify-originals
 ```
 
-第一個指令逐張檢查發布版 WebP 的檔案雜湊、尺寸和 RGBA，即使工作目錄沒有原始 PNG 也能執行。第二個指令另外從本機 Git 的固定提交檢查原始 PNG 與受遷移影響的原始文件。
+第一個指令逐張檢查發布版 WebP 的檔案雜湊、尺寸和 RGBA，並拒絕發布樹中的 `.png` 路徑。第二個指令另外從本機 Git 的固定提交讀取原始 PNG，比對兩種格式解碼後的像素，並核對原始文件的雜湊。
 
-重建時，將套件原本的預覽指令交給 `rebuild_webp_previews.py`。工具在暫存副本執行渲染，逐張比較新出圖和 WebP 的尺寸、RGBA 及所支援的中繼資料，再將 WebP 和校驗紀錄寫到指定的新目錄。套件與交付模型檔可直接作為輸入。
+用 `--package <套件路徑>` 限定要核對的預覽。發布前可用 `--git-index` 核對已暫存的 Git 物件，或以 `--git-ref <提交 ID>` 核對已提交的發布樹。
+
+重建時，將套件原本的預覽指令交給 `rebuild_webp_previews.py`。暫存副本內可由原渲染器產生中間 PNG。工具逐張比較新出圖和 WebP 的尺寸、RGBA 及所支援的中繼資料，再將 WebP 和校驗紀錄寫到指定的新目錄。套件與交付模型檔可直接作為輸入。
 
 ```sh
 python tools/rebuild_webp_previews.py "大專校院/國立東華大學/壽豐校區/buildings/ndhu-education-courtyard-bell-pavilion" \
@@ -19,7 +21,21 @@ python tools/rebuild_webp_previews.py "大專校院/國立東華大學/壽豐校
   -- blender -b -P render_preview.py
 ```
 
-可重複指定 `--preview`。要核對新重建和既有發布版的像素，加入 `--publication-manifest tools/webp-publication.json`，並使用該套件指定的渲染環境。要執行固定版本的重建，在本機已有該 Git 提交時加入 `--rebuild-from-ref <完整提交 ID>`。涉及 PNG 位元組、IDAT、原始中繼資料或舊文件的歷史 QA，仍使用校驗紀錄對應的原始版本。
+可重複指定 `--preview`。要核對新重建和既有發布版的像素，加入 `--publication-manifest tools/webp-publication.json`，並使用該套件指定的渲染環境。要執行固定版本的重建，在本機已有該 Git 提交時加入 `--rebuild-from-ref <完整提交 ID>`。
+
+### 歷史 QA
+
+核對原始 PNG 位元組、IDAT、中繼資料、舊文件或完整發布清單時，依套件的歷史紀錄選擇固定提交。預設為發布清單記錄的 [原始版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/a869584a4471594662703eb3fbfd2ce671f7b948)。
+
+可在 [清單遷移前的版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/cd2d74ae328e36a5ba7171a5112e5b37cd0738db) 讀取當時各套件的完整 `SHA256SUMS`，包含已失效或無法對應現行資產的舊 PNG 記錄。這些記錄可用來追查舊版的校驗結果。
+
+從儲存庫根目錄執行以下形式的指令，用套件文件記載的原始 QA 指令替換 `<QA 指令與參數>`。Windows 可在 WSL 內執行，用 `--scratch-parent /tmp` 指定區分大小寫的暫存空間。
+
+```sh
+python3 tools/run_historical_qa.py "<套件路徑>" --scratch-parent /tmp -- <QA 指令與參數>
+```
+
+工具會把完整套件與 `--dependency` 指定的其他路徑還原到暫存空間，其中包含該版本的 QA 壓縮檔。預設從套件根目錄執行，可用 `--cwd` 指定另一個已還原的儲存庫相對路徑。可用 `--ref <完整提交 ID>` 或 `--source-git <本機 Git 儲存庫>` 選用另一個本機歷史版本。已備妥本機 tar 或 ZIP 時，也可用 `--archive <封存檔>` 搭配 `--archive-sha256 <SHA-256>`，封存內需使用儲存庫相對路徑。請執行可信任的 QA 指令。
 
 ## 校園主圖鑑發布檢查
 
@@ -38,7 +54,7 @@ python tools/school_gallery.py --check --report navigation-check.json
 - 相鄰碎片表格合併為每列三個模型；新增先填滿前列，再接下一列，僅末列可留白，不再每次另開空表格。同欄標題、圖片、下載、來源與限定文字一起保留；同模型正背視圖留在同一卡，不當兩件。模型內特選製造版連結與預覽不換版。未交付提示保留在表格後，不充作模型。
 - 不跨文字／章節邊界合併；原有單一多視角表格及完整非表格目錄保留。無法確定同欄關聯的特殊表格不自動轉換。`--check` 會拒絕可安全整併卻仍分散的相鄰圖鑑。
 - 首頁只維持地點入口；校級總圖鑑位於 [大專校院](../大專校院/README.md)。兩頁都，不再附加「最新新增／最近新增的建築物」逐件區段；新模型放入所屬學校與校區主圖鑑。`--check` 會拒絕這類首頁區段復發，不影響「新增大專校院圖鑑」正常總表。
-- 新增卡片優先採用既有外觀版的同視角預覽。同一視角與外觀版本有 WebP 時優先採用 WebP，只有 PNG 時沿用 PNG。特別製造衍生版不擅自改成一般外觀版。
+- 新增卡片採用已發布的 WebP 預覽，優先選擇既有外觀版的同視角。特別製造衍生版保有對應的預覽版本。
 - 同一主圖鑑表混用不限寬與不同寬度的模型預覽時，`--check` 會提示 `mixed_preview_widths`；`--sync` 統一為 `width="220"`、不設高度，保留圖片比例、原圖與所有文字連結。同一卡正背圖刻意並排、一致限寬的特殊模板、非表格大圖及來源照片不自動改寫；全部不限寬的表格不能僅憑語法判定尺寸不同，須另外核對實際圖片。這不是手機／桌面實際渲染驗證，也不保證欄寬等分或取消 GitHub 的表格橫向捲動。
 - 已在主圖鑑的模型又出現在「新增／補建」頁尾導航時，檢查會失敗。請直接更新主圖鑑，不要先 append 頁尾再期待工具刪除。既有詳細 `<details>`、獨立 QA／修版／歷史紀錄保留；來源、限制與 QA 必須留在模型詳頁，刪摘要前需人工核對。
 - 檢查主入口套件集合、產生卡片唯一性、表格結構、相對圖／連結、預覽版本與現行統計。不是只搜尋整篇是否出現連結。

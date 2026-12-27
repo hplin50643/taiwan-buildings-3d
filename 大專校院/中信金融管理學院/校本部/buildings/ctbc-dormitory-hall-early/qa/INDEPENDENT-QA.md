@@ -22,9 +22,21 @@ STL SHA-256：`fa05503ab8ea54036a9312d4a2d263545c7b01bd61bbe07108558b4ea5974db6`
 - [獨立兩模式 science](independent/geometry/)、[作者 science](candidate-v11/)，含原 CSV、flags、逐 Polygon 與 exact 事件
 - [場景重建](independent/source-scene-audit.json)、[九圖重渲](independent/blend-rerender-audit.json)、[來源/圖hash綁定](independent/source-appearance-binding.json)
 - [原 byte 公開複製及私人省略 ledger](PUBLICATION-BINDING.json)、[完整證據覆蓋](EVIDENCE-COVERAGE.json)
-- [controls 封包](controls/controls.tar.xz)、[索引](controls/controls-index.json)、[normal/-O 安全解包及逐byte重建](controls/replay-verification.json)
+- [controls 封包](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E4%BF%A1%E9%87%91%E8%9E%8D%E7%AE%A1%E7%90%86%E5%AD%B8%E9%99%A2/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ctbc-dormitory-hall-early/qa/controls/controls.tar.xz)、[索引](controls/controls-index.json)、[normal/-O 安全解包及逐byte重建](controls/replay-verification.json)
 
-在 qa 目錄執行 `python -B tools/archive_verify.py --archive controls/controls.tar.xz --index controls/controls-index.json --out NEW_CONTROL_TREE`；輸出須全新、父目錄由執行者擁有且非群組/其他人可寫。依封包 ARCHIVE-SCOPE.json 重播。normal/-O 每模式 aggregate 26、descriptor/flag 30、archive 65、PNG 10 控制全過；本件 postflight 政策另有24項 fresh控制。每一模型模式還有12通用fixture/30子執行、2,736精確predicate、36個AABB暴力比對與48相交子程序控制。既有工具中的舊專案標籤只是通用程式/封包layout名稱，沒有繼承其他模型結果。
+請從儲存庫根目錄依[歷史 QA 操作方式](../../../../../../tools/README.md#歷史-qa)還原固定版本，將原封包和對應索引一起驗證。
+
+```sh
+python tools/run_historical_qa.py \
+  "大專校院/中信金融管理學院/校本部/buildings/ctbc-dormitory-hall-early" \
+  --ref a869584a4471594662703eb3fbfd2ce671f7b948 \
+  --cwd "大專校院/中信金融管理學院/校本部/buildings/ctbc-dormitory-hall-early/qa" \
+  -- python -B tools/archive_verify.py --archive controls/controls.tar.xz --index controls/controls-index.json --out NEW_CONTROL_TREE
+```
+
+這次執行的解包輸出位於暫存副本；需要逐項檢視時，可在同一次執行中讀取輸出，或在另建的固定版本副本重現。
+
+輸出須全新、父目錄由執行者擁有且非群組/其他人可寫。依封包 ARCHIVE-SCOPE.json 重播。normal/-O 每模式 aggregate 26、descriptor/flag 30、archive 65、PNG 10 控制全過；本件 postflight 政策另有24項 fresh控制。每一模型模式還有12通用fixture/30子執行、2,736精確predicate、36個AABB暴力比對與48相交子程序控制。既有工具中的舊專案標籤只是通用程式/封包layout名稱，沒有繼承其他模型結果。
 
 `python -B tools/run_full_qa.py --stl ../models/v11/model.stl --expected-sha256 fa05503ab8ea54036a9312d4a2d263545c7b01bd61bbe07108558b4ea5974db6 --expected-longest-mm 200 --out NEW_QA` 可重做數值檢查；因原9旗標，預期原 aggregate 返回非零且 strict false。每模式再用 `tools/diagnose_recorded_cpp_rays.py`，傳入該模式的原STL、原dense報告、flags、raw報告與intersections報告，對完整9原runhex作精確補證，不能刪旗標或將原 strict 改成 true。
 

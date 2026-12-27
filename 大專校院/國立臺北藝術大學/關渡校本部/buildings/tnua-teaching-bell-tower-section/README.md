@@ -22,7 +22,7 @@
 
 | 新左側 | 新右側 | 同相機原圖 |
 | :---: | :---: | :---: |
-| ![左側](appearance/left.webp) | ![右側](appearance/right.webp) | [原正斜視](appearance-review-v2/original-front.png) · [原背向](appearance-review-v2/original-rear.png) |
+| ![左側](appearance/left.webp) | ![右側](appearance/right.webp) | [原正斜視](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%97%9D%E8%A1%93%E5%A4%A7%E5%AD%B8/%E9%97%9C%E6%B8%A1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tnua-teaching-bell-tower-section/appearance-review-v2/original-front.png) · [原背向](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%97%9D%E8%A1%93%E5%A4%A7%E5%AD%B8/%E9%97%9C%E6%B8%A1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tnua-teaching-bell-tower-section/appearance-review-v2/original-rear.png) |
 
 [本輪來源、原面界與限制](APPEARANCE.md) · [v2審核](appearance-review-v2/color-continuity-review.json)。四張舊模型圖保留原檔，但不再於README展示。原形狀／STL／scene及原列印警告不變。
 

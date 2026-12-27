@@ -4,7 +4,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![STL斜前方](previews/front.png) | ![STL斜後方](previews/rear.png) |  |
+| ![STL斜前方](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8/%E6%96%B0%E8%8E%8A%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/fju-yu-pin-administration/previews/front.png) | ![STL斜後方](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8/%E6%96%B0%E8%8E%8A%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/fju-yu-pin-administration/previews/rear.png) |  |
 
 新莊校本部，官方校圖2號；含底座最大150 mm，每件獨立估計比例。不是測绘或BIM，也不是整校完成。
 

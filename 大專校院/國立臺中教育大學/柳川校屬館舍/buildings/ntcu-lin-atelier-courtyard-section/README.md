@@ -52,14 +52,23 @@ NTCU Lin Atelier Courtyard Section partial color. Courtyard elevation section on
 
 3MF僅26面p1改0，另補原object缺少的 `pid=1/pindex=1` 預設，讓SDK可編修寫回；每面本來都有明示p1，故預設不另改外觀。XML頂點原字串與所有原材保留。NPZ原座標／面序／dtype不變。
 
-[變更紀錄](cheek-return-change.json) · [本次QA](CHEEK-QA.json) · [本次逐檔校驗](CHEEK-MANIFEST.json) · [公開原件重建基準ZIP](cheek-baseline-inputs.zip) · [基準hash](cheek-baseline-inputs.json)
+[變更紀錄](cheek-return-change.json) · [本次QA](CHEEK-QA.json) · [本次逐檔校驗](CHEEK-MANIFEST.json) · [固定版本的公開原件重建基準 ZIP](https://github.com/hplin50643/taiwan-buildings-3d/blob/34e39fa2c875b4d0a75c056808b1fd3f8299c9e2/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E4%B8%AD%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%9F%B3%E5%B7%9D%E6%A0%A1%E5%B1%AC%E9%A4%A8%E8%88%8D/buildings/ntcu-lin-atelier-courtyard-section/cheek-baseline-inputs.zip) · [基準hash](cheek-baseline-inputs.json)
+
+重建基準 ZIP 內保存的是較早的原件。以下從儲存庫根目錄執行，依[歷史 QA 操作方式](../../../../../tools/README.md#歷史-qa)將後續窗框外頰版本連同基準 ZIP 還原到暫存副本，再重現該版本的修訂與預覽。
 
 ```sh
-unzip cheek-baseline-inputs.zip -d baseline
-blender -b -t 2 -P rebuild_cheek_return.py -- baseline rebuilt
-blender -b -t 3 -P render_cheek_views.py -- rebuilt
-python finalize_cheek_previews.py rebuilt
+python tools/run_historical_qa.py \
+  "大專校院/國立臺中教育大學/柳川校屬館舍/buildings/ntcu-lin-atelier-courtyard-section" \
+  --ref 34e39fa2c875b4d0a75c056808b1fd3f8299c9e2 \
+  -- sh -ec '
+    unzip cheek-baseline-inputs.zip -d baseline
+    blender -b -t 2 -P rebuild_cheek_return.py -- baseline rebuilt
+    blender -b -t 3 -P render_cheek_views.py -- rebuilt
+    python finalize_cheek_previews.py rebuilt
+'
 ```
+
+若要重跑原發布驗證，可用同一固定版本執行 `python -B validate_color.py`。現行十張 WebP 依[WebP 發布與校驗](../../../../../tools/README.md#webp-預覽發布與校驗)校驗。
 
 Blender4.3.2、numpy、lib3mf2.5.0；PNG清理另需Pillow。鎖定原公開件重現局部材質修訂，不重建原幾何。原10視角以同定義、1200×900、Cycles48samples重渲；scene存檔相機不變，圖無文字覆蓋。私人同相機前後已親看；該視點26個面心射線中14可見，另12個後緣溝縫小面被旁側原直條面530遮擋。同一完整框域照留，不單獨剔除或切色，不冒稱所有面或像素無遮擋。原幾何製造QA未重跑，未切片或實印，不保證可印／多材工具路徑。展示圖格式及歷史重建驗證方式見 [校驗範圍](CHECKSUM-SCOPE.md)。
 

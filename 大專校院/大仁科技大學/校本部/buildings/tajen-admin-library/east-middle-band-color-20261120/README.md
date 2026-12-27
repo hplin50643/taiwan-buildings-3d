@@ -9,7 +9,7 @@
 
 | 原中性色 | 局部補色後 |
 | --- | --- |
-| ![東牆原色診斷](before-band.png) | ![東牆一條灰色橫帶](after-band.png) |
+| ![東牆原色診斷](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%A4%A7%E4%BB%81%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tajen-admin-library/east-middle-band-color-20261120/before-band.png) | ![東牆一條灰色橫帶](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%A4%A7%E4%BB%81%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tajen-admin-library/east-middle-band-color-20261120/after-band.png) |
 
 兩圖都是同角度原網格渲染，不含來源放樣或照片。不是全棟代表圖。
 

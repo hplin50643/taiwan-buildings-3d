@@ -4,10 +4,16 @@
 
 The main public entry remains the unchanged `qa/restore_scientific_layout.py`, together with the unchanged `qa/roster_primitives.py` and public `qa/PUBLIC-COPY-MAP.json`. With sufficient ordinary free disk space, it verifies canonical public bytes and writes the full declared logical layout to a fresh directory. It does not need any private receipt or original private location.
 
+Run from the repository root with the [historical QA runner](../../../../../../../../tools/README.md#歷史-qa). It restores the pinned inputs before invoking the original reader.
+
 ```sh
-python -B PUBLIC_ROOT/qa/restore_scientific_layout.py \
-  --public-root PUBLIC_ROOT --out NEW_LOGICAL_DIRECTORY
+python tools/run_historical_qa.py \
+  "大專校院/長庚科技大學/林口校區/buildings/cgust-linkou-gym" \
+  --ref a869584a4471594662703eb3fbfd2ce671f7b948 \
+  -- python -B qa/restore_scientific_layout.py --public-root . --out NEW_LOGICAL_DIRECTORY
 ```
+
+The logical directory produced by this example lives in the runner’s temporary workspace.
 
 That command requires enough space for every logical payload plus filesystem overhead. It does not decode archives, reconstruct omitted private sources, upgrade projected public metadata, or rerun geometry or rendering.
 
@@ -20,7 +26,7 @@ The optional experiment:
 1. Validates the full final map with the unchanged original validator and authenticates every canonical file with the unchanged original exact reader before restoring any logical payload.
 2. Removes exactly one fixed archive alias from an in-memory sub-map. Retained descriptors remain unchanged, and the source map file is never edited.
 3. Uses the original restore function to newly write every other logical file to a fresh directory.
-4. Adds one regular hardlink for canonical `qa/controls-history/controls.tar.xz`, at logical `history/qa/controls/controls.tar.xz`: exactly 59,649,412 bytes, SHA-256 `e5c4465705d5e5299c5d9aa7fa7e99f5db44a61437990508ecee72d615e165b9`.
+4. Adds one regular hardlink for canonical [the pinned canonical control archive](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%95%B7%E5%BA%9A%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%9E%97%E5%8F%A3%E6%A0%A1%E5%8D%80/buildings/cgust-linkou-gym/qa/controls-history/controls.tar.xz), at logical `history/qa/controls/controls.tar.xz`: exactly 59,649,412 bytes, SHA-256 `e5c4465705d5e5299c5d9aa7fa7e99f5db44a61437990508ecee72d615e165b9`.
 5. Checks the complete logical file/directory set, regular-file types, sizes and every SHA-256, including that hardlink. Every canonical source is authenticated again afterward.
 
 This is newly written data plus one authenticated hardlink. It is not a wholly newly allocated copy. The archive must be on the same filesystem as the destination. A cross-filesystem link fails rather than silently copying. Creating/removing the hardlink necessarily changes source link count and ctime; the tool never applies chmod or utime to that archive, and verifies its mode, size, mtime and bytes around linking.

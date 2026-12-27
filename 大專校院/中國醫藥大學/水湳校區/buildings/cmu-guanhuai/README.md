@@ -52,9 +52,24 @@ model.stl 單位毫米，含2mm底座最長150mm，底座朝下。參數源 buil
 - 2個斜柱、6支帽柱與3處最低露台，以原網格實際首命中／首段連續路徑驗根；薄底名義0.38m、頂板整合為連續主體，避免接縫近共面反面。
 - 獨立加密及限定交面根裁定詳見補充，原失敗嘗試如實保留。不要自行縮小，不宣稱無支撐或試印保證。
 
-重跑：安裝requirements.txt後執行 python run_all_checks.py。需要Blender及g++；完整密採樣和預覽重現會耗時。--bind-existing只核已完成且綁當前SHA的報告。short-root-classification.csv的raw_air=-1表示原CSV的inf（之後沒有再入）；原dense-samples.csv.gz保留原字串。
+安裝 requirements.txt 所列依賴後，依下方的固定版本命令重跑。需要Blender及g++；完整密採樣和預覽重現會耗時。--bind-existing只核已完成且綁當前SHA的報告。short-root-classification.csv的raw_air=-1表示原CSV的inf（之後沒有再入）；原dense-samples.csv.gz保留原字串。
 
 
 ## 獨立審核補充
 
 [完整獨立數字、限定根與露台失敗控制](independent-review.md)。沒有opening例外，原29073短段與210失敗pair不抹除，不保證全域壁厚或實印。
+
+## 現行 WebP 校驗與歷史 QA
+
+請在儲存庫根目錄執行。第一個命令核對本套件的現行 WebP。歷史 QA 會在暫存目錄還原固定版本的 PNG，再執行原有的驗證程式。請先備妥本套件所列的依賴。
+
+```sh
+python3 tools/verify_webp_publication.py --package '大專校院/中國醫藥大學/水湳校區/buildings/cmu-guanhuai'
+python3 tools/run_historical_qa.py '大專校院/中國醫藥大學/水湳校區/buildings/cmu-guanhuai' --ref a869584a4471594662703eb3fbfd2ce671f7b948 -- python run_all_checks.py
+```
+
+如需核對本次報告的綁定，須在同一暫存副本先完整重跑，再執行原腳本的 `--bind-existing`。從 Git 還原的報告不含原來的修改時間。
+
+```sh
+python3 tools/run_historical_qa.py '大專校院/中國醫藥大學/水湳校區/buildings/cmu-guanhuai' --ref a869584a4471594662703eb3fbfd2ce671f7b948 -- sh -c 'python run_all_checks.py && python run_all_checks.py --bind-existing'
+```

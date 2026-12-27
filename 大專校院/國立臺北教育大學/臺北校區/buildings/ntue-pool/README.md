@@ -19,7 +19,7 @@
 
 保留原十道磚柱、右端外牆、真窗背及灰入口框／花臺彩色面，再為64個完整原始三角面補色：右端四窗的磚色返面、入口灰框後端與頂板頂／底／後面、花臺右端。同構件未見部分明列延續推估。**五道混材遮陽、缺少真實窗／綠牆分界的大側背面、一般正牆與主屋頂仍中性，不是整館復原。**
 
-[原版同相機正斜視](appearance-review-v2/original-front.png) · [原版同相機背向](appearance-review-v2/original-rear.png)（歷史 QA）。
+[原版同相機正斜視](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-pool/appearance-review-v2/original-front.png) · [原版同相機背向](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-pool/appearance-review-v2/original-rear.png)（歷史 QA）。
 
 [來源與限制](APPEARANCE.md)。原七張模型圖仍保留檔案；原幾何與列印警告不變。
 

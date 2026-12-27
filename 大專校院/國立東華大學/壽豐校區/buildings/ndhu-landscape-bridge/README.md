@@ -22,17 +22,25 @@
 顯示尺寸約202 × 92 × 62.62 mm，無可靠實物比例尺。細欄杆名義0.85 mm、亭格柵0.9 mm；尖端與接面切片可能更薄，不保證0.8 mm全層通過。未實印，非免支撐保證；橋跨、亭頂、卷托與欄杆懸挑需依設備規劃支撐／拆件。
 
 ## 重建
+安裝 [requirements.txt](requirements.txt) 中的套件。原重建與圖像位元組核對使用相同歷史輸入。從儲存庫根目錄依[歷史 QA 操作方式](../../../../../tools/README.md#歷史-qa)執行。
+
 ```sh
-python -m pip install -r requirements.txt
-python build_model.py
-blender -b -t 4 --python-exit-code 1 --python render_model.py
-python qa_model.py
-python check_features.py
-python verify_exchange.py
-blender -b -t 4 --python-exit-code 1 --python verify_scene.py
-blender -b -t 4 --python-exit-code 1 --python verify_render.py
-python rebuild.py --output /tmp/ndhu-bridge-new-rebuild --blender blender --threads 4
+python tools/run_historical_qa.py \
+  "大專校院/國立東華大學/壽豐校區/buildings/ndhu-landscape-bridge" \
+  --ref 890dca94c1eb400f9c280ab36e01c262c56120a6 \
+  -- sh -ec '
+    python build_model.py
+    blender -b -t 4 --python-exit-code 1 --python render_model.py
+    python qa_model.py
+    python check_features.py
+    python verify_exchange.py
+    blender -b -t 4 --python-exit-code 1 --python verify_scene.py
+    blender -b -t 4 --python-exit-code 1 --python verify_render.py
+    python rebuild.py --output ../ndhu-bridge-new-rebuild --blender blender --threads 4
+'
 ```
+
+現行圖像依[WebP 發布與校驗](../../../../../tools/README.md#webp-預覽發布與校驗)核對。
 `--output` 必須不存在。重建比較STL/3MF/mesh/palette和五PNG實際bytes；Blend由幾何、材質實編存回讀另驗證。
 
 ## 限制

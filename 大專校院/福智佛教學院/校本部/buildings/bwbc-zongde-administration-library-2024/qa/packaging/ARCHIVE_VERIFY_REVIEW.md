@@ -5,13 +5,21 @@
 Read-only verification:
 
 ```sh
-python archive_verify.py --archive controls.tar.xz --index controls-index.json
+python tools/run_historical_qa.py \
+  "大專校院/福智佛教學院/校本部/buildings/bwbc-zongde-administration-library-2024" \
+  --ref a869584a4471594662703eb3fbfd2ce671f7b948 \
+  --cwd "大專校院/福智佛教學院/校本部/buildings/bwbc-zongde-administration-library-2024/qa" \
+  -- python -B packaging/archive_verify.py --archive controls.tar.xz --index controls-index.json
 ```
 
 Verification followed by extraction:
 
 ```sh
-python archive_verify.py --archive controls.tar.xz --index controls-index.json --out fresh-controls
+python tools/run_historical_qa.py \
+  "大專校院/福智佛教學院/校本部/buildings/bwbc-zongde-administration-library-2024" \
+  --ref a869584a4471594662703eb3fbfd2ce671f7b948 \
+  --cwd "大專校院/福智佛教學院/校本部/buildings/bwbc-zongde-administration-library-2024/qa" \
+  -- python -B packaging/archive_verify.py --archive controls.tar.xz --index controls-index.json --out fresh-controls
 ```
 
 The index has exactly these keys:

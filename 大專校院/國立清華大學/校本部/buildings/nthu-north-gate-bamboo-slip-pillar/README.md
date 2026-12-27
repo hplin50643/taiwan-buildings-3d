@@ -32,9 +32,18 @@ python check_features.py
 python verify_exchange.py
 blender -b -t 4 --python-exit-code 1 --python render_model.py
 blender -b -t 4 --python-exit-code 1 --python verify_scene.py
-blender -b -t 4 --python-exit-code 1 --python verify_render.py
-python verify_package.py
 ```
 若 SDK 與幾何 Python 分開，設 BUILD_PYTHON 指定幾何環境。CPU Cycles seed 0、48 samples；跨平台與版本不保證渲染位元組相同。
 
 **未做實體列印，不保證免支撐或直接可印。** 高瘦柱體有晃動、翹曲風險，橫飾下緣有水平懸挑；須依材料、線寬、切片及黏床條件試印。全局截面通過不代表所有局部細節合格。
+
+## 固定版本的 PNG 渲染校驗
+
+從儲存庫根目錄執行。歷史 QA 在暫存副本中還原已交付的 PNG，再比對原腳本指定的位元組。
+現行 WebP 另以套件發布清單核對。
+
+```sh
+python3 tools/run_historical_qa.py '大專校院/國立清華大學/校本部/buildings/nthu-north-gate-bamboo-slip-pillar' --ref a869584a4471594662703eb3fbfd2ce671f7b948 -- sh -ec 'blender -b -t 4 --python-exit-code 1 --python verify_render.py
+python verify_package.py'
+python3 tools/verify_webp_publication.py --package '大專校院/國立清華大學/校本部/buildings/nthu-north-gate-bamboo-slip-pillar'
+```

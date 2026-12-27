@@ -4,16 +4,16 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 西南主要面：西框口及南低翼<br>![西南面](previews/front.png) | 同件東北背面<br>![東北面](previews/rear.png) |  |
+| 西南主要面：西框口及南低翼<br>![西南面](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%85%83%E6%99%BA%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/yzu-building5-library-extension/previews/front.png) | 同件東北背面<br>![東北面](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%85%83%E6%99%BA%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/yzu-building5-library-extension/previews/rear.png) |  |
 
 本件涵蓋五館（圖書資訊大樓）與相接的2006圖書館擴建，合為同一建築模型。不含鄰接六館，也不代表全校完成。校史五館1998年8月啟用／7F及B1，圖書館沿革另記1997遷入，兩種口徑並存；2006擴建完成、啟用及剪綵月份不同，未混寫同一天。
 
 
-[STL](model.stl) · [可編輯Blend](scene.blend) · [原創Python源](build_model.py) · [頂圖](previews/top.png) · [西立面](previews/west.png) · [來源](sources.json) · [尺寸與限制](dimensional-evidence.json) · [QA摘要](qa-summary.json)
+[STL](model.stl) · [可編輯Blend](scene.blend) · [原創Python源](build_model.py) · [頂圖](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%85%83%E6%99%BA%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/yzu-building5-library-extension/previews/top.png) · [西立面](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%85%83%E6%99%BA%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/yzu-building5-library-extension/previews/west.png) · [來源](sources.json) · [尺寸與限制](dimensional-evidence.json) · [QA摘要](qa-summary.json)
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 頂圖<br>![頂圖](previews/top.png) | 西立面<br>![西立面](previews/west.png) |  |
+| 頂圖<br>![頂圖](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%85%83%E6%99%BA%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/yzu-building5-library-extension/previews/top.png) | 西立面<br>![西立面](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%85%83%E6%99%BA%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/yzu-building5-library-extension/previews/west.png) |  |
 
 ## 來源約束與未測繪部分
 2024正射逐片配合官方B1／1F／2F服務平面、2018西／東後／南實景和建築師照片建模。另以水印2016正射核低屋面；其服務層名PHOTO2018不等於2018拍攝。官方平面以西斜收大口、擴建庭院和東道路梯間共同對向；灰色非本層服務區沒有挖空。擴建官方B1+3F，服務平面缺3F不等於實體缺層。

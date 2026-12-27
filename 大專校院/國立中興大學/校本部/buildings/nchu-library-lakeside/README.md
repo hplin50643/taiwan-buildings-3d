@@ -21,7 +21,7 @@
 
 **背面為人為截斷／剖切面，不是真實背立面，維持中性。** 屋頂、設備量體及標示牆亦保留原狀，不為求全彩虛構外觀。不宣稱全館完成或2026現況。
 
-[修補前正面](appearance-review-v2/before-front.png) · [修補前背面](appearance-review-v2/before-rear.png)
+[修補前正面](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E8%88%88%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nchu-library-lakeside/appearance-review-v2/before-front.png) · [修補前背面](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E8%88%88%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nchu-library-lakeside/appearance-review-v2/before-rear.png)
 
 [材料來源與限制](APPEARANCE.md) · [逐面保留檢查](appearance-review-v2/model-verification.json) · [乾淨重建](appearance-review-v2/clean-rebuild-equality.json)。原STL、scene及四張鎖定預覽不變，沒有實體試印。舊appearance-review為歷史v1審核。
 

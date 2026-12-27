@@ -16,7 +16,7 @@
 
 模型預覽
 
-[模型完整說明](buildings/hfu-library-2009/README.md) · [STL](buildings/hfu-library-2009/model.stl) · [Blend](buildings/hfu-library-2009/scene.blend) · [屋頂](buildings/hfu-library-2009/previews/top.png) · [來源](buildings/hfu-library-2009/sources.json) · [QA](buildings/hfu-library-2009/qa-summary.json)
+[模型完整說明](buildings/hfu-library-2009/README.md) · [STL](buildings/hfu-library-2009/model.stl) · [Blend](buildings/hfu-library-2009/scene.blend) · [屋頂](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%8F%AF%E6%A2%B5%E5%AD%B8%E6%A0%A1%E8%B2%A1%E5%9C%98%E6%B3%95%E4%BA%BA%E8%8F%AF%E6%A2%B5%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hfu-library-2009/previews/top.png) · [來源](buildings/hfu-library-2009/sources.json) · [QA](buildings/hfu-library-2009/qa-summary.json)
 
 含底座150×140×53.5毫米。四開放柱亭、北高南低平台、東兩高柱入口及南雙層深廊依照片／正射建模。北道路名義15.2m、北平台19.2m等都是有界影像推估，未取得測繪標高；北西背窗保守省略，坡台非真實地形測繪。原來源照片／PDF不隨包散布。
 

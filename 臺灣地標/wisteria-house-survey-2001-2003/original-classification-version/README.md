@@ -4,9 +4,9 @@
 
 | 前方整體 | 南立面 | 北後側 |
 |---|---|---|
-| ![修復前調查外殼前方](previews/front.png) | ![修復前調查南立面](previews/front_elevation.png) | ![修復前調查北後側](previews/rear.png) |
+| ![修復前調查外殼前方](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/wisteria-house-survey-2001-2003/original-classification-version/previews/front.png) | ![修復前調查南立面](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/wisteria-house-survey-2001-2003/original-classification-version/previews/front_elevation.png) | ![修復前調查北後側](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/wisteria-house-survey-2001-2003/original-classification-version/previews/rear.png) |
 | 東端 | 屋頂 | 入口局部 |
-| ![調查外殼東端](previews/left_end.png) | ![調查屋頂關係](previews/top.png) | ![調查入口局部](previews/entry_detail.png) |
+| ![調查外殼東端](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/wisteria-house-survey-2001-2003/original-classification-version/previews/left_end.png) | ![調查屋頂關係](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/wisteria-house-survey-2001-2003/original-classification-version/previews/top.png) | ![調查入口局部](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/wisteria-house-survey-2001-2003/original-classification-version/previews/entry_detail.png) |
 
 本包依官方調查報告所附2001/06、2003/03圖面，製作**修復前調查建築外殼**的簡化研究模型，包括西側木造低屋、東側二層增築及低服務屋／花廳屋頂。**不是2008年整修後、2024年底封館修繕後的現況，也不是1920年代原始住宅復原。** 不含庭園植物、基地圍牆、室內與家具；兩處貼屋棚架粗略保留。[範圍示意](scope-plan.svg)
 

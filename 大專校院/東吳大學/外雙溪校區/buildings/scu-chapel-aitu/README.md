@@ -13,7 +13,7 @@
 | 背向 | 上視 | 新外觀下載 |
 | ![彩色背向](appearance/rear.webp) | ![彩色上視](appearance/top.webp) | [3MF](appearance.3mf) · [Blender](appearance.blend) |
 
-[左側](appearance/left.webp) · [右側](appearance/right.webp) · [原版同相機正斜視](appearance-review-v2/original-front.png) · [原版同相機背向](appearance-review-v2/original-rear.png)。七張新版及兩張對照均為900×800無字真網格渲染。
+[左側](appearance/left.webp) · [右側](appearance/right.webp) · [原版同相機正斜視](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%9D%B1%E5%90%B3%E5%A4%A7%E5%AD%B8/%E5%A4%96%E9%9B%99%E6%BA%AA%E6%A0%A1%E5%8D%80/buildings/scu-chapel-aitu/appearance-review-v2/original-front.png) · [原版同相機背向](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%9D%B1%E5%90%B3%E5%A4%A7%E5%AD%B8/%E5%A4%96%E9%9B%99%E6%BA%AA%E6%A0%A1%E5%8D%80/buildings/scu-chapel-aitu/appearance-review-v2/original-rear.png)。七張新版及兩張對照均為900×800無字真網格渲染。
 
 [材料來源與限制](APPEARANCE.md)。原九張模型圖保留檔案，README僅展示新版；原幾何及十架薄特徵警告保持。
 
@@ -45,7 +45,7 @@
 
 ## 重現與檔案
 
-依requirements.txt及Blender4.3.2執行`python build_model.py`、`blender -b -t 4 -P render_preview.py`、`python run_all_checks.py`。
+依requirements.txt及Blender4.3.2執行`python build_model.py`、`blender -b -t 4 -P render_preview.py`。完整 QA 請在下方固定版本中執行。
 
 - [STL](model.stl)、[Blend](scene.blend)、[原創參數](build_model.py)
 - [原網格及重現](validation.json)、[逐層](layer-opening-check.json)、[逐原Polygon](detailed-component-check.json)
@@ -66,3 +66,12 @@
 原freeze-record.json與render-manifest.json保留原bytes，屬原幾何／九張原圖及當時文件的歷史記錄；其中舊README雜湊不適用本版。原appearance-review為前版材料審核歷史；新版由appearance-review-v2、appearance-freeze.json及更新的SHA256SUMS綁定。未重跑實體試印，原十架薄特徵警告完整保留。
 
 > 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%9D%B1%E5%90%B3%E5%A4%A7%E5%AD%B8/%E5%A4%96%E9%9B%99%E6%BA%AA%E6%A0%A1%E5%8D%80/buildings/scu-chapel-aitu/README.md)。
+
+## 現行 WebP 校驗與歷史 QA
+
+請在儲存庫根目錄執行。第一個命令核對本套件的現行 WebP。歷史 QA 會在暫存目錄還原固定版本的 PNG，再執行原有的驗證程式。請先備妥本套件所列的依賴。
+
+```sh
+python3 tools/verify_webp_publication.py --package '大專校院/東吳大學/外雙溪校區/buildings/scu-chapel-aitu'
+python3 tools/run_historical_qa.py '大專校院/東吳大學/外雙溪校區/buildings/scu-chapel-aitu' --ref a869584a4471594662703eb3fbfd2ce671f7b948 -- python run_all_checks.py
+```

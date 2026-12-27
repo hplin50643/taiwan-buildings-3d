@@ -16,7 +16,7 @@
 本輪重新取得並實看校方翻修募款頁兩張實照，可見白米柱廊、白米花格及另一面灰綠填牆。以原模型完整支持平面，將右側及背側獨立填牆延伸原灰綠，外角、垂直屋緣及廊口端部延伸原白米。**這是同棟材料連續性推估，照片未驗證地理方位，不代表逐面實照核對。** 左側填牆與正面粗花格相交，部分原三角跨越可能混合材料且無分界，因此整組左填牆保留原色，避免新增斜塊或擅改原彩面。屋頂、內院、底座及未分界混合面也保留中性。不新增窗或幾何；原花格凹底仍是低飽和灰綠不透明代理，不能當作逐格玻璃。
 
 
-原三張中性幾何驗證圖、STL／OBJ／scene.blend、尺寸與首頁代表圖均不改；校級及校區展示保留原角度。照片拍攝日期未知；2025募款頁日期不是翻修完成證明，本包不聲稱翻修後或2026現況。詳[配色來源與重建限制](APPEARANCE.md)。歷史 v2 技術審核可參考[同相機原版正面](appearance-review-v2/original-front.png)／[原版背面](appearance-review-v2/original-rear.png)對照。v2 逐點逐面、材值、面界與重建證據見[當時審核](appearance-review-v2/boundary-continuity-audit.json)。
+原三張中性幾何驗證圖、STL／OBJ／scene.blend、尺寸與首頁代表圖均不改；校級及校區展示保留原角度。照片拍攝日期未知；2025募款頁日期不是翻修完成證明，本包不聲稱翻修後或2026現況。詳[配色來源與重建限制](APPEARANCE.md)。歷史 v2 技術審核可參考[同相機原版正面](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ncu-zhongzheng-library/appearance-review-v2/original-front.png)／[原版背面](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ncu-zhongzheng-library/appearance-review-v2/original-rear.png)對照。v2 逐點逐面、材值、面界與重建證據見[當時審核](appearance-review-v2/boundary-continuity-audit.json)。
 
 此為公開外觀資料研究模型，非測繪、施工或正式切片檔。每棟獨立縮尺，含底座最長150 mm，不能直接當作同一比例校園拼圖。本檔尺寸約 150 × 142 × 42 mm。
 

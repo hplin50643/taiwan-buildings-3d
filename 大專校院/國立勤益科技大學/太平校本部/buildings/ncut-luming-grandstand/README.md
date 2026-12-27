@@ -18,7 +18,7 @@
 
 ### 原短端及立面同材補色
 
-原短端主牆、結構、既有窗背／返面與階梯等補足同棟材料連續性；新增官方照片支持粉赭短端與構架，遮擋及對稱面仍屬推估。只改原中性面，原幾何、原已彩面及所有 RGBA／roughness 不變。原版同相機對照：[正面](appearance-review-v2/original-front.png) · [背面](appearance-review-v2/original-rear.png)。
+原短端主牆、結構、既有窗背／返面與階梯等補足同棟材料連續性；新增官方照片支持粉赭短端與構架，遮擋及對稱面仍屬推估。只改原中性面，原幾何、原已彩面及所有 RGBA／roughness 不變。原版同相機對照：[正面](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%8B%A4%E7%9B%8A%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E5%A4%AA%E5%B9%B3%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ncut-luming-grandstand/appearance-review-v2/original-front.png) · [背面](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%8B%A4%E7%9B%8A%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E5%A4%AA%E5%B9%B3%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ncut-luming-grandstand/appearance-review-v2/original-rear.png)。
 
 大屋面粉／白差異仍未釐清，新增官方空拍另見原模型沒有的光電板陣，因此屋面繼續中性，不增幾何、不宣稱當前完整狀態。新照片後側偏粉與舊版米黃判讀有差異，依保留原彩限制不改米黃，也不擴塗內面。真通道不填玻璃，人工底座仍中性。
 

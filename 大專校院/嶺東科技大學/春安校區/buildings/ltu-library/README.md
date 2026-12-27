@@ -9,7 +9,7 @@
 
 原指定正、背代表圖為中性原版，僅供重建校驗，不代表現行補色成果。
 
-[中性原版正面 PNG](previews/front.png) · [中性原版背面 PNG](previews/rear.png)
+[中性原版正面 PNG](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%B6%BA%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%98%A5%E5%AE%89%E6%A0%A1%E5%8D%80/buildings/ltu-library/previews/front.png) · [中性原版背面 PNG](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%B6%BA%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%98%A5%E5%AE%89%E6%A0%A1%E5%8D%80/buildings/ltu-library/previews/rear.png)
 
 </details>
 
@@ -29,9 +29,9 @@
 
 | 補色前輔助視角 | 補色後輔助視角 |
 | :---: | :---: |
-| [查看補色前西側全景](continuation/qa/before-west.png) | [查看補色後西側全景](continuation/qa/after-west.png) |
+| [查看補色前西側全景](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%B6%BA%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%98%A5%E5%AE%89%E6%A0%A1%E5%8D%80/buildings/ltu-library/continuation/qa/before-west.png) | [查看補色後西側全景](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%B6%BA%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%98%A5%E5%AE%89%E6%A0%A1%E5%8D%80/buildings/ltu-library/continuation/qa/after-west.png) |
 | 原中性模型，西側全景 | 僅西端低段短牆新增磚紅代理，完整模型及底座 |
-| [查看補色前短牆局部](continuation/qa/before-wall-detail.png) | [查看補色後短牆局部](continuation/qa/after-wall-detail.png) |
+| [查看補色前短牆局部](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%B6%BA%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%98%A5%E5%AE%89%E6%A0%A1%E5%8D%80/buildings/ltu-library/continuation/qa/before-wall-detail.png) | [查看補色後短牆局部](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%B6%BA%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%98%A5%E5%AE%89%E6%A0%A1%E5%8D%80/buildings/ltu-library/continuation/qa/after-wall-detail.png) |
 | 同相機局部裁切，不是全景 | 四排共20方窗的凹面與周邊原中性面不變 |
 
 本次保留原10張 `previews/` 圖片的全部bytes，包含上方連結的指定代表圖；它們仍為原中性版本，不假稱已呈現本次配色。上述4張只是新增QA對照，不替換原代表圖。
@@ -68,11 +68,23 @@
 - 原Polygon原頂點mask與去共線真角mask分開保存；真角mask僅測量遮罩，未替換原輪廓/opening。外梯最大0.41mm真角區外損失0.000320252638mm²，不能寫完全零。
 
 ## 重建與檢查
-執行 `python build_model.py`，再 `blender -b -t 2 -P render_preview.py`。`validate_model.py`獨立重建STL SHA與saved Blend幾何；`check_render_rebuild.py`逐張10PNG重建像素/byte。topedges僅疊加原STL真折邊視覺引導，不另加建築幾何。
+執行 `python build_model.py`，再 `blender -b -t 2 -P render_preview.py`。`validate_model.py`獨立重建STL SHA與saved Blend幾何；下方的固定版本命令會以 `check_render_rebuild.py` 逐張核對 10 張原 PNG 的重建像素與位元組。topedges僅疊加原STL真折邊視覺引導，不另加建築幾何。
 
-`python run_all_checks.py`保存每支原exit及摘要；指定strict項會exit1，限定例外已另核，但仍不能宣稱全部自動過。全密原值保存在 `dense-original.csv.gz`，可用Python `gzip.open(...,'rt')`或`gzip -dc`逐行CSV讀，解壓SHA見報告。來源原圖不在包內，只列公開URL於[sources.json](sources.json)。
+下方的固定版本全套檢查會保留每支的原始結束狀態及摘要；指定strict項會exit1，限定例外已另核，但仍不能宣稱全部自動過。全密原值保存在 `dense-original.csv.gz`，可用Python `gzip.open(...,'rt')`或`gzip -dc`逐行CSV讀，解壓SHA見報告。來源原圖不在包內，只列公開URL於[sources.json](sources.json)。
 
 
 ## 獨立審核補充
 
 [完整獨驗數字、真角外非零、有限根與17沿面段](independent-review.md)。原嚴格結果四支exit1保持，主正背完整，fit僅輔助配景。未經實體試印。
+
+## 固定版本的 PNG 渲染校驗
+
+從儲存庫根目錄執行。歷史 QA 在暫存副本中還原已交付的 PNG，再比對原腳本指定的位元組。
+現行 WebP 另以套件發布清單核對。
+原全套檢查仍可能回報其保留的嚴格失敗。
+
+```sh
+python3 tools/run_historical_qa.py '大專校院/嶺東科技大學/春安校區/buildings/ltu-library' --ref a869584a4471594662703eb3fbfd2ce671f7b948 -- python check_render_rebuild.py
+python3 tools/run_historical_qa.py '大專校院/嶺東科技大學/春安校區/buildings/ltu-library' --ref a869584a4471594662703eb3fbfd2ce671f7b948 -- python run_all_checks.py
+python3 tools/verify_webp_publication.py --package '大專校院/嶺東科技大學/春安校區/buildings/ltu-library'
+```

@@ -27,7 +27,7 @@
 
 所有舊 QA、來源登錄、原建模／配色程式及舊 checksum 保留。舊說明中的「側緣中性」記錄原版範圍，本節明示新增 8 面。同色推論驗證在 `qa-continuous-walls/`，新版校驗表 `CONTINUOUS-CAPS-SHA256SUMS`。現行 PNG、WebP 展示圖與 scene.blend 均無文字覆蓋；舊 previews/ 仍是歷史基準，不應當作新版預覽。
 
-新版 3MF 完整精度字串精確對回原 STL，避免舊輸出小數截位傳播；不改幾何。lib3mf 在臨時材料編輯副本的重存精度誤差另記，交付不採重存副本。重建包 `rebuild-continuous-caps.zip` 含固定 SHA 的原公開 NPZ／STL／色盤，執行 `python build_continuous_caps.py`，再 `python verify_continuous_exchange.py`；Blender 執行 `render_continuous_caps.py`、`verify_continuous_scene.py`。numpy、lib3mf 2.5.0、Blender 4.3.2。原 colorize_model.py 及 export_appearance.py 是歷史入口，會還原舊 4 面版本。原製造限制與未經多料切片／試印限制完整保留。
+新版 3MF 完整精度字串精確對回原 STL，避免舊輸出小數截位傳播；不改幾何。lib3mf 在臨時材料編輯副本的重存精度誤差另記，交付不採重存副本。重建包 `rebuild-continuous-caps.zip` 含固定 SHA 的原公開 NPZ／STL／色盤，執行 `python build_continuous_caps.py`，再 `python verify_continuous_exchange.py`；Blender 執行 `render_continuous_caps.py`。原 PNG 的位元組驗證請用下方固定版本的命令。numpy、lib3mf 2.5.0、Blender 4.3.2。原 colorize_model.py 及 export_appearance.py 是歷史入口，會還原舊 4 面版本。原製造限制與未經多料切片／試印限制完整保留。
 
 場景僅同步更新 source_mesh_sha256 以對應本次含材質指派的 color-mesh.npz，並更新 scope，明示四個完整塔帽側緣同淺灰推論，以及頂底、後緣、塔身與混材牆維持中性、非現況證明；其餘原屬性、全部材質定義與幾何不變。
 
@@ -61,3 +61,13 @@
 NTUB Hongyi partial color. Sameonebuilding/slug,count_delta0,originalphoto-derived overallmassing notmeasured fullcondition. Entire originaly=-64 plane4triangles forms two complete2triangle capfrontrectangles,nominalpalewarmgray4/neutral21912;original21916triangles/STL/build unchanged,noimmutableOBJ. Bothcaps directlyobserved incourtyardphoto,notmirrorinference. Tops/undersides/returns,lettered towers,glazing/reflections,mixedwalls,balconyproxies,roofs/PVunknownneutral. EXIF2017:08:30 09:57:33 and2015:06:17 11:43:40 have notimezone/clockverification;modificationisnotcapture,no2026claim. PVlocationnotestablished,nofabricatedequipment orprePVdate. No publicphotos/textures,not testprinted.
 
 > 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E5%95%86%E6%A5%AD%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntub-hongyi/README.md)。
+
+## 固定版本的 PNG 渲染校驗
+
+從儲存庫根目錄執行。歷史 QA 在暫存副本中還原已交付的 PNG，再比對原腳本指定的位元組。
+現行 WebP 另以套件發布清單核對。
+
+```sh
+python3 tools/run_historical_qa.py '大專校院/國立臺北商業大學/桃園校區/buildings/ntub-hongyi' --ref a869584a4471594662703eb3fbfd2ce671f7b948 -- blender -b --python-exit-code 1 --python verify_continuous_scene.py
+python3 tools/verify_webp_publication.py --package '大專校院/國立臺北商業大學/桃園校區/buildings/ntub-hongyi'
+```

@@ -77,7 +77,7 @@ It only copies retained PNG chunks and removes the explicit tEXt whitelist; no i
 
 ## Small controls
 
-First read `CONTROLS.md`. The complete observed control subtrees are stored in `controls.tar.xz`, with a per-member SHA index. Verify and extract the archive into a new directory; prepare a separate fresh replay workspace before running scripts that write next to their source. The published model science files remain directly available.
+First read `CONTROLS.md`. The complete observed control subtrees are stored in [the pinned controls archive](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%A6%8F%E6%99%BA%E4%BD%9B%E6%95%99%E5%AD%B8%E9%99%A2/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/bwbc-zongde-administration-library-2024/qa/controls.tar.xz), with a per-member SHA index. Verify and extract the archive into a new directory; prepare a separate fresh replay workspace before running scripts that write next to their source. The published model science files remain directly available.
 
 Each control output is retained with per-case input/result evidence. Run the scripts against fresh output paths. The public PNG comparison harness is `predicate-review/review_png_compare_public.py`; its 242 outcomes per mode are identical to the original reviewed cases, while its report identifies the module by basename rather than an execution-machine path.
 

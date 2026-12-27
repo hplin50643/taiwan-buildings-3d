@@ -71,7 +71,7 @@ SHA256SUMS含可發布檔案雜湊。尚未實體試印。此為全校持續研�
 
 ## 本版原面補色與核對
 
-[新版左側](display/left.webp) · [新版右側](display/right.webp) · [原版同相機正斜視](appearance-review-v2/original-front.png) · [原版同相機背向](appearance-review-v2/original-rear.png)。
+[新版左側](display/left.webp) · [新版右側](display/right.webp) · [原版同相機正斜視](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ncu-teaching-research/appearance-review-v2/original-front.png) · [原版同相機背向](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ncu-teaching-research/appearance-review-v2/original-rear.png)。
 
 [逐點逐面及材質值核對](appearance-review-v2/model-verification.json) · [完整面域／中性原因](appearance-review-v2/boundary-continuity-audit.json) · [本輪來源判讀](appearance-review-v2/source-register.json) · [九圖審閱](https://github.com/hplin50643/taiwan-buildings-3d/blob/c96ff68b7b35e9bae2fe88a6b208085ea6426149/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ncu-teaching-research/appearance-review-v2/color-continuity-review.json) · [乾淨重建](appearance-review-v2/clean-rebuild-equality.json)。
 

@@ -36,9 +36,18 @@
 入口實際三跨淨空與兩柱上下根、花園向上無遮蓋、前屏／回牆根、斜扇玻璃含外緣的原面內向厚度均以未修復STL ray核驗；指定面檢查不等於全域壁厚或完整自交證書。最小斜玻璃面內向實體路徑約4.451534mm，透明外觀用實體背板代理。
 
 ## 重建
-依requirements.txt安裝Python套件並執行build_model.py，再用Blender執行render_preview.py。validate_model.py獨立重建、檢Blend原面與7PNG；check_feature_losses.py保留所有原Polygon結果，check_architectural_rays.py及check_cap_edge_normals.py保留實際根與原邊證據。程式不修復輸入STL。
+依requirements.txt安裝Python套件並執行build_model.py，再用Blender執行render_preview.py。下方固定版本中的 `validate_model.py` 獨立重建、檢Blend原面與7PNG；check_feature_losses.py保留所有原Polygon結果，check_architectural_rays.py及check_cap_edge_normals.py保留實際根與原邊證據。程式不修復輸入STL。
 
 ## 獨立原面補充
 193層374原Polygon侵蝕及opening後皆單核，零消失／分裂。兩入口柱134跨層樣本最大損失2.411285388063887%、保留97.58871461193611%，指定原面法向最小2.3936166mm；兩端帽6跨層樣本最大2.046496836074406%、保留97.95350316392559%，其中兩筆非矩形仍使用原Polygon，130原邊逐一對原三角面法向最小1.9148941mm。140筆是四個指定部位的跨層樣本，不是140支柱。
 去共線真角0.41mm區外最大3.494131650683131e−16mm²為數值殘差，不寫絕對零；端帽族最大1.578458475037798e−16mm²。所有140代表點下根至底座z0；兩入口柱上接約20.5383984mm。整層最大0.3501286751147624%、無整層超1%，不取代局部警告。
 1103指定斜玻璃原面中心內向連續實體最小4.4515337mm，起點均在原STL實體內；3花園向上射線無命中，入口三處模型淨空15.638298mm。以上為指定位置模型數值，非全域最小壁厚。局部截尖／回牆背板、未知背窗、分翼高程與16–22m高度界限、85m名義長度、跨年影像與非測量限制維持；需切片支撐及謹慎拆支撐，不得任意縮小，未實體試印。
+
+## 現行 WebP 校驗與歷史 QA
+
+請在儲存庫根目錄執行。第一個命令核對本套件的現行 WebP。歷史 QA 會在暫存目錄還原固定版本的 PNG，再執行原有的驗證程式。請先備妥本套件所列的依賴。
+
+```sh
+python3 tools/verify_webp_publication.py --package '大專校院/大葉大學/校本部/buildings/dyu-library-1998'
+python3 tools/run_historical_qa.py '大專校院/大葉大學/校本部/buildings/dyu-library-1998' --ref a869584a4471594662703eb3fbfd2ce671f7b948 -- python3 validate_model.py
+```

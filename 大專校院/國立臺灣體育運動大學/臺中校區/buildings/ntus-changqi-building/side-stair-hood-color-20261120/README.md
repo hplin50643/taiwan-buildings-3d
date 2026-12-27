@@ -9,7 +9,7 @@
 
 | 原中性色 | 局部補色後 |
 | --- | --- |
-| ![原型遮簷外緣近照渲染](before-hood.png) | ![淺冷灰遮簷外緣近照渲染](after-hood.png) |
+| ![原型遮簷外緣近照渲染](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E9%AB%94%E8%82%B2%E9%81%8B%E5%8B%95%E5%A4%A7%E5%AD%B8/%E8%87%BA%E4%B8%AD%E6%A0%A1%E5%8D%80/buildings/ntus-changqi-building/side-stair-hood-color-20261120/before-hood.png) | ![淺冷灰遮簷外緣近照渲染](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E9%AB%94%E8%82%B2%E9%81%8B%E5%8B%95%E5%A4%A7%E5%AD%B8/%E8%87%BA%E4%B8%AD%E6%A0%A1%E5%8D%80/buildings/ntus-changqi-building/side-stair-hood-color-20261120/after-hood.png) |
 
 兩圖是由原網格產生的同角度局部診斷，沒有原照片貼圖。畫面不當作全棟代表圖。
 

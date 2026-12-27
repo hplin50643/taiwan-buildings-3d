@@ -5,7 +5,7 @@
 
 將原屋頂開放格架的 50 個中性三角面延用同構件混凝土灰，明示隱蔽背面為材料連續性推估。大面主翼／短回翼仍是人工終止面而非完整背立面，保持中性；主屋頂、底座及鋪面也保留。5,520 個原有色面、幾何、尺寸、transform 及八種原材質值不改。
 
-[左側](appearance/left.png) · [右側](appearance/right.png) · [近景相似角度](appearance/source-angle.png) · [九圖檢視](appearance-review-v2/color-continuity-review.json) · [變更、來源與限制](APPEARANCE.md)
+[左側](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%A8%B9%E5%BE%B7%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/shute-admin-forecourt-wing/qa/mullion-front-previous/appearance/left.png) · [右側](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%A8%B9%E5%BE%B7%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/shute-admin-forecourt-wing/qa/mullion-front-previous/appearance/right.png) · [近景相似角度](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%A8%B9%E5%BE%B7%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/shute-admin-forecourt-wing/qa/mullion-front-previous/appearance/source-angle.png) · [九圖檢視](appearance-review-v2/color-continuity-review.json) · [變更、來源與限制](APPEARANCE.md)
 
 本輪七張終圖及兩張原色同相機比較均採 900 × 800、CPU 96 samples、單執行緒、無降噪。原代表圖及歷史 QA 不改；尚未發布，最新 HEAD 未重查，未做試印。
 
@@ -14,9 +14,9 @@
 
 | 新彩色斜前 | 新彩色正面 | 新彩色上視 |
 | :---: | :---: | :---: |
-| ![新增彩色斜前](appearance/front.png) | ![新增彩色正面](appearance/elevation.png) | ![新增彩色上視](appearance/top.png) |
+| ![新增彩色斜前](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%A8%B9%E5%BE%B7%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/shute-admin-forecourt-wing/qa/mullion-front-previous/appearance/front.png) | ![新增彩色正面](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%A8%B9%E5%BE%B7%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/shute-admin-forecourt-wing/qa/mullion-front-previous/appearance/elevation.png) | ![新增彩色上視](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%A8%B9%E5%BE%B7%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/shute-admin-forecourt-wing/qa/mullion-front-previous/appearance/top.png) |
 | 新彩色背面（未知終止面維持中性） | 原單色斜前代表（保留） | 彩色下載 |
-| ![新增彩色背面](appearance/rear.png) |  | [彩色 3MF](appearance.3mf) · [彩色 Blender](appearance.blend) |
+| ![新增彩色背面](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%A8%B9%E5%BE%B7%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/shute-admin-forecourt-wing/qa/mullion-front-previous/appearance/rear.png) |  | [彩色 3MF](appearance.3mf) · [彩色 Blender](appearance.blend) |
 
 ### 彩色外觀增補（原幾何不變）
 

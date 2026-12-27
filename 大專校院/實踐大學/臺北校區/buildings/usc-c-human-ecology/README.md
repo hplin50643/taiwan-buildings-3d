@@ -17,7 +17,7 @@
 - [model.stl](model.stl)：毫米，150×53×32.923mm，底座朝下；主體約1:357.14，底座厚2.4mm
 - [scene.blend](scene.blend)：由交付STL直接匯入的可編輯網格；[build_model.py](build_model.py)是原創參數來源
 - Python 3.12，pip install -r requirements.txt；python build_model.py；blender -b -t 3 -P render_preview.py
-- python check_thin_features.py；python check_layer_components.py；python check_screen.py；python validate_model.py
+- python check_thin_features.py；python check_layer_components.py；python check_screen.py
 - [頂視](previews/top.webp)、[西側](previews/west.webp)、[東側](previews/east.webp)、[南立面](previews/south-elevation.webp)、[北立面](previews/north-elevation.webp)
 
 
@@ -47,3 +47,12 @@
 
 ## 權利與狀態
 模型由公開圖原創參數建造。蘇富源建築師事務所＋嶼山工房／建築師雜誌及校方來源僅列URL署名，原照片與PDF不在此交付包。外觀已獲來源限定近似版核准；原STL維持凍結。本文件補充opening高損失例外及獨立證據，須與原檔案一同閱讀，待文件覆核納入正式包。
+
+## 現行 WebP 校驗與歷史 QA
+
+請在儲存庫根目錄執行。第一個命令核對本套件的現行 WebP。歷史 QA 會在暫存目錄還原固定版本的 PNG，再執行原有的驗證程式。請先備妥本套件所列的依賴。
+
+```sh
+python3 tools/verify_webp_publication.py --package '大專校院/實踐大學/臺北校區/buildings/usc-c-human-ecology'
+python3 tools/run_historical_qa.py '大專校院/實踐大學/臺北校區/buildings/usc-c-human-ecology' --ref a869584a4471594662703eb3fbfd2ce671f7b948 -- python validate_model.py
+```

@@ -35,9 +35,9 @@ G-code：20,642,153 bytes；SHA `7f614cbe4a31e59cfed5e843f90b797f1032984c173da04
 
 ## 浮雕與屋緣的實際路徑
 
-![實際 G-code 路徑](qa/actual-path-sections.png)
+![實際 G-code 路徑](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-macronix-building/manufacturing/slice-reference-2.9.6/qa/actual-path-sections.png)
 
-此圖僅對應`6801f9c41c9fd986df4167523ec36195e715d6a38a680c09aff002cba1351b2a` STL與本頁固定G-code：藍色為模型、橘色為支撐、紅色為介面、紫色為橋接；灰色為同一STL截面。圖顯示選定的真實Z，沒有重新切片或改幾何。另見[切片前區域定位圖](../region-map.png)；舊圖的未切片註記只屬幾何交接階段。
+此圖僅對應`6801f9c41c9fd986df4167523ec36195e715d6a38a680c09aff002cba1351b2a` STL與本頁固定G-code：藍色為模型、橘色為支撐、紅色為介面、紫色為橋接；灰色為同一STL截面。圖顯示選定的真實Z，沒有重新切片或改幾何。另見[切片前區域定位圖](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-macronix-building/manufacturing/region-map.png)；舊圖的未切片註記只屬幾何交接階段。
 
 0.8 mm 豎肋在 206 個實際模型層都有非零路徑，四道橫條共 22 層也有跨條連續足跡。最初的「同層窄走廊直連背牆」測試保留 12／824 個 false，恰位於四道橫條首層的三個 fin；其實際前部路徑均與前一模型層連牆的 fin 沉積相交，不能解讀為 12 處缺絲。見 [原同層量測](qa/model-path-audit.json) 及 [前層依附補證](qa/model-path-layer-supplement.json)。線寬足跡是數位近似，不是實際擠出、層間強度或拆支撐後存活的證明。
 

@@ -11,7 +11,7 @@
 
 可點縮圖開啟無失真大圖。[現行重繪與像素校驗](display/preview-proof.json)。
 
-[左](previews/left.webp) · [右](previews/right.webp) · [頂](previews/top.webp) · [同角中性對照](qa/mono-front.png)
+[左](previews/left.webp) · [右](previews/right.webp) · [頂](previews/top.webp) · [同角中性對照](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%B1%8F%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E5%85%A7%E5%9F%94%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npust-yukang-library/appearance/qa/mono-front.png)
 
 全7106原三角／面序不變，沒有增建或切割面。原模型跨1991、2012、105學年度、2024正射及2026照片的有界外觀近似、尺寸／薄件／支承限制均繼承原README與QA。本次只改材料，未實體試印、未產生切片工具路徑、不保證無支撐可印。模型外觀層不是校方色碼、結構或製造認證。
 

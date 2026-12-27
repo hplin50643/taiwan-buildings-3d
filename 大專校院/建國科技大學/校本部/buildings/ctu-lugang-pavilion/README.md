@@ -23,15 +23,24 @@
 顯示尺寸約108 ×108 ×128.8 mm，無可靠實物比例尺。柱截面採圓形近似，尺寸/階數/瓦壟/欄杆及石紋均估值；細格與瓦紋減量、列印加厚。最細名義桿0.9 mm不等於全表面最小厚度證書。未實印，不能宣稱免支撐；月洞上緣、樓板、挑簷、屋頂及外階需依設備支撐/拆件。全域薄處切片如失敗會保留披露，不豁免或修補原STL。
 
 ## 重建
+原重建使用相同版本的 PNG 與校驗紀錄。從儲存庫根目錄依[歷史 QA 操作方式](../../../../../tools/README.md#歷史-qa)執行固定版本暫存重建。
+
 ```sh
-python -m pip install -r requirements.txt
-python build_model.py
-blender -b -t 4 --python-exit-code 1 --python render_model.py
-python qa_model.py
-python check_features.py
-python verify_exchange.py
-blender -b -t 4 --python-exit-code 1 --python verify_scene.py
-blender -b -t 4 --python-exit-code 1 --python verify_render.py
-python rebuild.py --output /tmp/ctu-pavilion-new-rebuild --blender blender --threads 4
+python tools/run_historical_qa.py \
+  "大專校院/建國科技大學/校本部/buildings/ctu-lugang-pavilion" \
+  --ref a869584a4471594662703eb3fbfd2ce671f7b948 \
+  -- sh -ec '
+    python -m pip install -r requirements.txt
+    python build_model.py
+    blender -b -t 4 --python-exit-code 1 --python render_model.py
+    python qa_model.py
+    python check_features.py
+    python verify_exchange.py
+    blender -b -t 4 --python-exit-code 1 --python verify_scene.py
+    blender -b -t 4 --python-exit-code 1 --python verify_render.py
+    python rebuild.py --output ../ctu-pavilion-new-rebuild --blender blender --threads 4
+'
 ```
+
+現行預覽依[WebP 發布與校驗](../../../../../tools/README.md#webp-預覽發布與校驗)校驗。
 新重建目錄必須不存在；核心四檔與五PNG比較實際bytes。Blend幾何/材料實編存回讀另驗證。

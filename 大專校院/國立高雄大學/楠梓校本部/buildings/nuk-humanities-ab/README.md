@@ -37,7 +37,17 @@ python qa_model.py
 python check_features.py
 BUILD_PYTHON=python python_with_lib3mf verify_exchange.py
 blender -b -t 4 --python-exit-code 1 --python verify_scene.py
-blender -b -t 4 --python-exit-code 1 --python verify_render.py
-python rebuild.py --output /new/empty/path
 ```
 原 CAD、官方照片、PDF 與完整研究圖紙不包含在本模型包；來源與權利見 SOURCES.md / LICENSE。
+
+## 固定版本的 PNG 渲染校驗
+
+從儲存庫根目錄執行。歷史 QA 在暫存副本中還原已交付的 PNG，再比對原腳本指定的位元組。
+現行 WebP 另以套件發布清單核對。
+隔離重建的輸出也留在暫存區，命令結束後隨副本清除。
+
+```sh
+python3 tools/run_historical_qa.py '大專校院/國立高雄大學/楠梓校本部/buildings/nuk-humanities-ab' --ref a869584a4471594662703eb3fbfd2ce671f7b948 -- sh -ec 'blender -b -t 4 --python-exit-code 1 --python verify_render.py
+python rebuild.py --output ../historical-rebuild'
+python3 tools/verify_webp_publication.py --package '大專校院/國立高雄大學/楠梓校本部/buildings/nuk-humanities-ab'
+```

@@ -30,7 +30,7 @@
 
 共1329個原中性三角面改材質：1173面延伸既有灰石、156面為右側既有凹窗背的暗色代理。原已上色面、六個材質的RGBA與roughness、2537個頂點、5150個三角面、transform及112.163513×150×80.832504mm尺寸均完全保留。沒有新增文字、窗格、表面、室內或光電板。
 
-[逐點逐面檢查](appearance-review-v2/model-verification.json)、[原材質值](appearance-review-v2/material-value-verification.json)、[乾淨重建](appearance-review-v2/clean-rebuild-equality.json)與[人工實圖審核](appearance-review-v2/color-continuity-review.json)可查。七角度均為900×800實網格Cycles CPU、96 samples、單程序單執行緒、關閉denoise，無圖中文字與PNG文字metadata。[同相機右側及背面比較](appearance-review-v2/comparison.png)每列左原版右新版。
+[逐點逐面檢查](appearance-review-v2/model-verification.json)、[原材質值](appearance-review-v2/material-value-verification.json)、[乾淨重建](appearance-review-v2/clean-rebuild-equality.json)與[人工實圖審核](appearance-review-v2/color-continuity-review.json)可查。七角度均為900×800實網格Cycles CPU、96 samples、單程序單執行緒、關閉denoise，無圖中文字與PNG文字metadata。[同相機右側及背面比較](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%94%BF%E6%B2%BB%E5%A4%A7%E5%AD%B8/%E5%B1%B1%E4%B8%8B%E6%A0%A1%E5%8D%80/buildings/nccu-administration/appearance-review-v2/comparison.png)每列左原版右新版。
 
 原appearance-review為v1歷史資料保留，不作v2目前配色與渲染綁定證據；本輪以appearance-review-v2及更新appearance-freeze.json為準。原四張previews圖不變，來源照片不納公開包。
 

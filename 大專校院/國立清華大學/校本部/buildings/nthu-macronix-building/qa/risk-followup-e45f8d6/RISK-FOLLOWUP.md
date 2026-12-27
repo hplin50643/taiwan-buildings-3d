@@ -23,7 +23,7 @@ R2 STL SHA-256：`00f6bbdd09196fba873d843bb9d50a1c3aad4e19e760978333dce6f4974062
 
 布林對照實際增加約 605.225582 mm³、移除約 0.0000255 mm³，後者為浮點運算量級；後棟、入口、外梯 crop 對稱差均為 0。完整操作狀態、原嚴格比較門檻與數值殘差保留於 `r2-delta/geometry-delta.json`。沒有重做建築量體。
 
-![原座標與修後實體剖面](fixed-sections.png)
+![原座標與修後實體剖面](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-macronix-building/qa/risk-followup-e45f8d6/fixed-sections.png)
 
 圖中 XY 使用原最短源點的 Z=52.7333323161；右下 YZ 使用新最短源點 X=-36.5529136658，均未移動源點平面。`thin_r2_fixed_sections.json` 的製造尺寸另在明示的 Z=52.0 求全分段截面最小值。
 

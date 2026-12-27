@@ -32,10 +32,19 @@ blender --background --threads 1 --python-exit-code 1 --python source/render_pre
 
 完整指令與必要前置條件見qa/VERIFICATION-INTEGRATION.md。所有幾何、Blender及大型壓縮工作都必須序列執行，使用同一qa/.heavy.lock及單CPU親和性。主流程是：
 
+完整影像驗證讀取原始交付 PNG。從儲存庫根目錄依[歷史 QA 操作方式](../../../../../tools/README.md#歷史-qa)，在同一固定版本暫存副本依序檢查。
+
 ```sh
-python -B qa/tools/run_full_qa.py --stl models/v15/model.stl --expected-sha256 46649566e965a049e6e333e9d82b075407c8e926e55c9034f11fbe3dbdf15a5d --expected-longest-mm 219 --out qa/NEW-FULL-RUN
-python -B qa/render-tools/run_source_render_verification.py --author-root "$PWD" --version v15 --expected-stl-sha256 46649566e965a049e6e333e9d82b075407c8e926e55c9034f11fbe3dbdf15a5d --out qa/render-check/NEW-SOURCE-RENDER-RUN --rerender
+python tools/run_historical_qa.py \
+  "大專校院/亞東科技大學/校本部/buildings/aeust-youxiang-building" \
+  --ref 890dca94c1eb400f9c280ab36e01c262c56120a6 \
+  -- sh -ec '
+    python -B qa/tools/run_full_qa.py --stl models/v15/model.stl --expected-sha256 46649566e965a049e6e333e9d82b075407c8e926e55c9034f11fbe3dbdf15a5d --expected-longest-mm 219 --out qa/NEW-FULL-RUN
+    python -B qa/render-tools/run_source_render_verification.py --author-root . --version v15 --expected-stl-sha256 46649566e965a049e6e333e9d82b075407c8e926e55c9034f11fbe3dbdf15a5d --out qa/render-check/NEW-SOURCE-RENDER-RUN --rerender
+'
 ```
+
+現行圖像的發布校驗見[WebP 發布與校驗](../../../../../tools/README.md#webp-預覽發布與校驗)。
 
 全量幾何wrapper會分別執行normal與-O，包含原始拓樸、三組0.2毫米XY截層、每個原三角形10條法線射線、完整原三角形精確相交、完整射線CSV綁定及控制案例。失敗報告、非零exit、flags與原始actual-hex資料必須保留，不能在彙整中覆蓋成通過。
 

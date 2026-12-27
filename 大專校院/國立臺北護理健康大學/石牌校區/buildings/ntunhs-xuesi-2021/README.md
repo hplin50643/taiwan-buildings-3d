@@ -75,3 +75,12 @@
 
 ## English scope
 Partial source-gap variant,not monochrome discovery:18 complete north outer-frame front triangles medium gray;18152 neutral. Original18170 triangles/30files unchanged,no originalOBJ. Four old display materials and scene/renderer/QA preserved. 22columns/890cross-layer corner-loss samples,max2.0436738percent is a retained finite local exception,not global minimum-wall or printability certification.49.9m project total not building-specific;2022mirror-suspect aerial not orientation evidence.2021publication/2024archive not verified capture or2026. Sameitem/count0,no geometry repair or physical print.
+
+## 現行 WebP 校驗與歷史 QA
+
+請在儲存庫根目錄執行。第一個命令核對本套件的現行 WebP。歷史 QA 會在暫存目錄還原固定版本的 PNG，再執行原有的驗證程式。請先備妥本套件所列的依賴。
+
+```sh
+python3 tools/verify_webp_publication.py --package '大專校院/國立臺北護理健康大學/石牌校區/buildings/ntunhs-xuesi-2021'
+python3 tools/run_historical_qa.py '大專校院/國立臺北護理健康大學/石牌校區/buildings/ntunhs-xuesi-2021' --ref a869584a4471594662703eb3fbfd2ce671f7b948 -- python3 validate_model.py
+```

@@ -12,7 +12,7 @@
 
 ### 照片近似彩色預覽 v2
 
-[原色同相機正面](appearance-review-v2/original-front.png) · [原色同相機背向](appearance-review-v2/original-rear.png) · [本次審核](appearance-review-v2/color-continuity-review.json)
+[原色同相機正面](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ncu-female-dorm14-front-study/appearance-review-v2/original-front.png) · [原色同相機背向](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ncu-female-dorm14-front-study/appearance-review-v2/original-rear.png) · [本次審核](appearance-review-v2/color-continuity-review.json)
 
 依校方女14舍入口實照，保留原遮屏、石柱、磚褐附柱、藍灰拱框與雨棚配色。本次僅把58個狹長窗槽的464個實體返邊沿用相鄰淺灰青色；這是同牆材料延續推論，暗色槽背不變。照片中的雨棚含綠板與紅框，無完整分件所以不改。人工背平切、側截面、屋頂及粗化空白保持中性，共1441面。
 

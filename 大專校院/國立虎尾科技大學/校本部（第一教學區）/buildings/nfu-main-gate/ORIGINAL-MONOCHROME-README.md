@@ -4,18 +4,18 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 實際 STL 正面<br>![正面](previews/front.png) | 實際 STL 背面<br>![背面](previews/rear.png) |  |
+| 實際 STL 正面<br>![正面](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%99%8E%E5%B0%BE%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8%EF%BC%88%E7%AC%AC%E4%B8%80%E6%95%99%E5%AD%B8%E5%8D%80%EF%BC%89/buildings/nfu-main-gate/previews/front.png) | 實際 STL 背面<br>![背面](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%99%8E%E5%B0%BE%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8%EF%BC%88%E7%AC%AC%E4%B8%80%E6%95%99%E5%AD%B8%E5%8D%80%EF%BC%89/buildings/nfu-main-gate/previews/rear.png) |  |
 
 校區：校本部（第一教學區）。研究核對日：2026-10-13。
 
 **只做既有校門曲牆與警衛室，不含後方相鄰教學大樓。不是整個校門廣場現況模型；2025新增虎雕、旗桿與路障未建。**
 
 
-[上視圖](previews/top.png) · [低角度立面圖](previews/elevation.png)
+[上視圖](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%99%8E%E5%B0%BE%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8%EF%BC%88%E7%AC%AC%E4%B8%80%E6%95%99%E5%AD%B8%E5%8D%80%EF%BC%89/buildings/nfu-main-gate/previews/top.png) · [低角度立面圖](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%99%8E%E5%B0%BE%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8%EF%BC%88%E7%AC%AC%E4%B8%80%E6%95%99%E5%AD%B8%E5%8D%80%EF%BC%89/buildings/nfu-main-gate/previews/elevation.png)
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 上視圖<br>![上視圖](previews/top.png) | 低角度立面圖<br>![低角度立面圖](previews/elevation.png) |  |
+| 上視圖<br>![上視圖](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%99%8E%E5%B0%BE%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8%EF%BC%88%E7%AC%AC%E4%B8%80%E6%95%99%E5%AD%B8%E5%8D%80%EF%BC%89/buildings/nfu-main-gate/previews/top.png) | 低角度立面圖<br>![低角度立面圖](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%99%8E%E5%B0%BE%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8%EF%BC%88%E7%AC%AC%E4%B8%80%E6%95%99%E5%AD%B8%E5%8D%80%EF%BC%89/buildings/nfu-main-gate/previews/elevation.png) |  |
 
 ## 下載與重建
 - [毫米 STL](model.stl)（150.0 × 76.0 × 47.8 mm，含3mm底座，各件獨立近似比例）
@@ -43,9 +43,9 @@
 ### 曲牆頂端薄件提示
 1個取樣層超過1% opening loss，並非零警告。[逐構件補充檢查](component-thin-audit.json)及[可重跑腳本](check_component_thin.py)確認全部48個取樣層之各Polygon均留存，0.4mm侵蝕核心未分裂。最不利z=47.071mm只有1個Polygon，11.703887mm²中保留98.836039%；包圍矩形最小寬3.0521mm。設計徑向壁厚3mm，包圍矩形寬不能當全面局部最小壁厚。開運算損失集中於角落，仍須實際切片與試印確認。
 
-[最不利頂端截面圖（自製數位QA）](previews/top-section-qa.png)
+[最不利頂端截面圖（自製數位QA）](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%99%8E%E5%B0%BE%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8%EF%BC%88%E7%AC%AC%E4%B8%80%E6%95%99%E5%AD%B8%E5%8D%80%EF%BC%89/buildings/nfu-main-gate/previews/top-section-qa.png)
 
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 最不利頂端截面圖（自製數位QA）<br>![最不利頂端截面圖（自製數位QA）](previews/top-section-qa.png) |  |  |
+| 最不利頂端截面圖（自製數位QA）<br>![最不利頂端截面圖（自製數位QA）](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%99%8E%E5%B0%BE%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8%EF%BC%88%E7%AC%AC%E4%B8%80%E6%95%99%E5%AD%B8%E5%8D%80%EF%BC%89/buildings/nfu-main-gate/previews/top-section-qa.png) |  |  |

@@ -358,23 +358,31 @@ def new_card(root,page):
     title=re.sub(r'\s*[｜|]?\s*3D\s*(?:列印|模型).*$', '',title).strip() or title
     title=html.escape(title.replace('|','｜'))
     # Preserve an explicitly chosen special preview from existing page/model docs when standard front is absent.
-    front_options = [root + '/appearance/previews/front.webp', root + '/appearance/previews/front.png']
-    # WZU Administration retired its verified colour front PNG in favour of
-    # an exact-pixel full-size WebP. Keep that colour view before the old mono.
+    front_options = [root + '/appearance/previews/front.webp']
+    # Keep the verified colour view before the original monochrome view.
     if root=='大專校院/文藻外語大學/校本部/buildings/wzu-administration':
         front_options.append(root+'/appearance/display/full/front.webp')
-    front_options.extend(root+f'/previews/front.{suffix}' for suffix in ('webp', 'png'))
+    front_options.append(root + '/previews/front.webp')
     preview=next((p for p in front_options if p in FILES),None)
     if not preview:
         for source,source_page in [(read(page),page),(text,rd)]:
             for u in urls(source):
                 p=resolve(u,source_page)
-                if p and p.startswith(root+'/') and re.search(r'\.(png|jpg|webp)$',p,re.I) and p in FILES:
+                if p and p.startswith(root+'/') and re.search(r'\.(jpe?g|webp)$',p,re.I) and p in FILES:
                     preview=p;break
             if preview:break
-    if not preview: raise ValueError('No existing preview: '+root)
+    if not preview: raise ValueError('No existing WebP or JPEG preview: '+root)
     base=posixpath.dirname(page); link=posixpath.relpath(rd,base); image=posixpath.relpath(preview,base)
     return f'[<img src="{image}" alt="{title}：實際模型預覽" width="220">]({link})<br>**[{title}]({link})**'
+
+def appearance_webp(target, root):
+    if target.startswith(root + '/previews/'):
+        stem, extension = posixpath.splitext(target[len(root) + 1:])
+        if extension.lower() in ('.png', '.webp'):
+            preferred = root + '/appearance/' + stem + '.webp'
+            if preferred in FILES:
+                return preferred
+    return None
 
 def pages():
     result={school_root(s)+'/README.md':rs for s,rs in BY_SCHOOL.items()}
@@ -433,10 +441,10 @@ def sync(page,expected):
             target=resolve(u,page)
             if not target:continue
             for r in expected:
-                if target.startswith(r+'/previews/'):
-                    preferred=r+'/appearance/'+target[len(r)+1:]
-                    if preferred in FILES:
-                        group=group.replace(u,posixpath.relpath(preferred,posixpath.dirname(page)))
+                preferred = appearance_webp(target, r)
+                if preferred:
+                    group=group.replace(u,posixpath.relpath(preferred,posixpath.dirname(page)))
+                    break
         group=normalize_overview_representatives(group,page,expected)
         group=normalize_mixed_preview_widths(group,page,expected)
         lines[a:b]=[group];text=''.join(lines)
@@ -482,9 +490,8 @@ def audit(page,expected):
     for u in urls(primary):
         p=resolve(u,page)
         if p and not exists(p):broken.append(u)
-        if p:
-            for r in expected:
-                if p.startswith(r+'/previews/') and r+'/appearance/'+p[len(r)+1:] in FILES:stale.append(p)
+        if p and any(appearance_webp(p, r) for r in expected):
+            stale.append(p)
     if broken:errors.append('broken_relative_links')
     if stale:errors.append('stale_preview')
     mixed_widths=[i['src'] for _,images in mixed_preview_blocks(primary,page,expected) for i in images]

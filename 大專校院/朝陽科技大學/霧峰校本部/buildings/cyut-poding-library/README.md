@@ -57,7 +57,7 @@
 
 ## 重建與驗證
 
-Python依[requirements.txt](requirements.txt)；Blender 4.3.2。先執行build_model.py，再以Blender執行render_preview.py，最後執行run_all_checks.py。不使用repair吞掉不合法輸入。
+Python依[requirements.txt](requirements.txt)；Blender 4.3.2。先執行build_model.py，再以Blender執行render_preview.py。完整 QA 請在下方固定版本中執行。不使用repair吞掉不合法輸入。
 
 - [原STL拓樸／獨立重建／Blend及PNG驗證](validation.json)
 - [0.2mm逐層每原Polygon erosion/opening](layer-component-check.json)
@@ -72,3 +72,11 @@ Python依[requirements.txt](requirements.txt)；Blender 4.3.2。先執行build_m
 
 [較早窗背材質的來源與技術紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/1fa7d0e4c55ca0ffcd7854dead95572ca8e3a2e8/%E6%9C%9D%E9%99%BD%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E9%9C%A7%E5%B3%B0%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cyut-poding-library/appearance/README.md)：僅438個原上部／正面窗背三角面（316灰藍窗、122淺長窗帶），709.94116457 mm²；其餘6816面中性。紅灰牆、低窗、拱背、雙折屋頂與背面不染。原7254面／3621頂點與STL bytes不變，不是全棟實景精準復原。照片EXIF原攝自述2015無offset，IPTC +0000獨立保留，2019為後製。歷史兩柱56角損樣本、最大3.495800054%損失的有限接受及v1／v2報告界限全部保留，沒有新增列印保證。
 
+## 現行 WebP 校驗與歷史 QA
+
+請在儲存庫根目錄執行。第一個命令核對本套件的現行 WebP。歷史 QA 會在暫存目錄還原固定版本的 PNG，再執行原有的驗證程式。請先備妥本套件所列的依賴。
+
+```sh
+python3 tools/verify_webp_publication.py --package '大專校院/朝陽科技大學/霧峰校本部/buildings/cyut-poding-library'
+python3 tools/run_historical_qa.py '大專校院/朝陽科技大學/霧峰校本部/buildings/cyut-poding-library' --ref a869584a4471594662703eb3fbfd2ce671f7b948 -- python run_all_checks.py
+```

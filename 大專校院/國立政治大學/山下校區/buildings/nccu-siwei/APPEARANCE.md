@@ -28,7 +28,7 @@
 
 執行 `blender -b -t 1 --python-exit-code 1 -P build_appearance.py` 可從原 scene.blend／model.stl 重建新外觀。七張 900 × 800 實際網格渲染採 Cycles CPU、96 samples、單執行緒、denoising=False，不含字物件、戳記或影像文字疊加。
 
-[逐點逐面驗證](appearance-review-v2/model-verification.json)核對 BLEND 原版與新版的頂點、連接、transform、尺寸、原彩面；3MF 頂點、每面與材質指派對應 BLEND，並保持原 palette。[原材質值核對](appearance-review-v2/material-value-verification.json)保存 RGBA 與 roughness 比較；[乾淨重建](appearance-review-v2/clean-rebuild-equality.json)比較新目錄重建結果。[同相機比較](appearance-review-v2/comparison.png)為兩列原版（左）與本次（右），照片本身未入比較圖。
+[逐點逐面驗證](appearance-review-v2/model-verification.json)核對 BLEND 原版與新版的頂點、連接、transform、尺寸、原彩面；3MF 頂點、每面與材質指派對應 BLEND，並保持原 palette。[原材質值核對](appearance-review-v2/material-value-verification.json)保存 RGBA 與 roughness 比較；[乾淨重建](appearance-review-v2/clean-rebuild-equality.json)比較新目錄重建結果。[同相機比較](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%94%BF%E6%B2%BB%E5%A4%A7%E5%AD%B8/%E5%B1%B1%E4%B8%8B%E6%A0%A1%E5%8D%80/buildings/nccu-siwei/appearance-review-v2/comparison.png)為兩列原版（左）與本次（右），照片本身未入比較圖。
 
 原 appearance-review 屬歷史 v1，仍保留但不代表本版材質指派；本版以 appearance-review-v2 與 appearance-freeze.json 為準。本次未重跑幾何列印 QA，原輪廓／薄特徵記錄仍為歷史結果。未做 Cura／Prusa 實際切片或實體試印；不保證 AMS 相容、免支撐或任意縮放可印。
 

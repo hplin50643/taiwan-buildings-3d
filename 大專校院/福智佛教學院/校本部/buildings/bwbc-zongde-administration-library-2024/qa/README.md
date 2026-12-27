@@ -32,7 +32,7 @@
 
 ## 證據與控制
 
-為便於閱讀與分發，完整 2,348 份控制檔案封入 `controls.tar.xz`，未刪除任何最終反例或觀測結果。模型科學 CSV/JSON 仍直接列出，normal/`-O` 各自保留。控制索引逐成員綁 SHA；安全解包與重現入口見 `CONTROLS.md`。另附封裝工具本身的完整負控制 archive。下列控制目錄為解包後的邏輯路徑。
+為便於閱讀與分發，完整 2,348 份控制檔案封入 [固定版本的控制封包](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%A6%8F%E6%99%BA%E4%BD%9B%E6%95%99%E5%AD%B8%E9%99%A2/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/bwbc-zongde-administration-library-2024/qa/controls.tar.xz)，未刪除任何最終反例或觀測結果。模型科學 CSV/JSON 仍直接列出，normal/`-O` 各自保留。控制索引逐成員綁 SHA；安全解包與重現入口見 `CONTROLS.md`。另附封裝工具本身的完整負控制 archive。下列控制目錄為解包後的邏輯路徑。
 
 - `QA-RESULT.json`：從完整私人 postflight 衍生的公開結果摘要；原數值 strict=false 明確保留。
 - `resume-v17/geometry/{normal,optimized}/`：兩模式完整科學報告、無損壓縮 CSV、全部旗標/相交詳證；其中合成控制子目錄另存於 archive。

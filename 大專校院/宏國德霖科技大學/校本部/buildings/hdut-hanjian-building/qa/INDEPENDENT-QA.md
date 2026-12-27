@@ -50,7 +50,7 @@ v14 將所有原面頂點都納入材質區域判定，中性實牆統一色，�
 
 一般／`-O` 各有 aggregate 26、原 descriptor/flag 30、archive 65、PNG 10、Noise mapping 32、九視圖 batch manifest 34、最終場景 policy 12、固定案例後檢 24 項控制。幾何正負例及相交廣相對照另有完整結構化輸入／輸出。缺／多視圖、projection/lens 變造、非正面相機位置變造、材質與 render 設定變造均應被拒絕。固定案例政策測試不代替真幾何執行；場景控制不額外重渲圖片。
 
-所有 fresh 與正式作者／獨立 run 的合成控制集中於 `controls/controls.tar.xz`，含逐成員 index 和精確原路徑映射。安全驗證／解包／逐 byte 重建均經一般與 `-O` 驗證。刻意損壞的壓縮拒絕 fixture 保留原 bytes；symlink 提取負例不跟隨，保留描述與生成方式。routine stdout/stderr 只在省略 ledger 記錄私人原檔 hash。
+所有 fresh 與正式作者／獨立 run 的合成控制集中於 [固定版本的控制封包](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%AE%8F%E5%9C%8B%E5%BE%B7%E9%9C%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hdut-hanjian-building/qa/controls/controls.tar.xz)，含逐成員 index 和精確原路徑映射。安全驗證／解包／逐 byte 重建均經一般與 `-O` 驗證。刻意損壞的壓縮拒絕 fixture 保留原 bytes；symlink 提取負例不跟隨，保留描述與生成方式。routine stdout/stderr 只在省略 ledger 記錄私人原檔 hash。
 
 ## 歷史與製造限制
 

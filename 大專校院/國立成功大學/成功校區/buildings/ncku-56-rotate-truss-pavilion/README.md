@@ -30,18 +30,27 @@ Blender與3MF保留8個具名材質及逐面分派；PC顯示alpha為112／255�
 ## 重建與檢查
 Python依賴見[requirements.txt](requirements.txt)，另需Blender4.3.2或相容版。所有路徑相對此包，不需要原圖或外部字型。
 
-```bash
-python build_model.py
-blender -b -t 8 --python-exit-code 1 --python render_model.py
-python qa_model.py
-python check_features.py
-python verify_exchange.py
-blender -b -t 8 --python-exit-code 1 --python verify_scene.py
-blender -b -t 8 --python-exit-code 1 --python verify_render.py
-python rebuild.py --output ../new-clean-rebuild --blender blender --threads 8
-python verify_identity.py
-python verify_package.py
+原套件驗證需要固定的預覽檔案清單及原 PNG。從儲存庫根目錄依[歷史 QA 操作方式](../../../../../tools/README.md#歷史-qa)執行。
+
+```sh
+python tools/run_historical_qa.py \
+  "大專校院/國立成功大學/成功校區/buildings/ncku-56-rotate-truss-pavilion" \
+  --ref 890dca94c1eb400f9c280ab36e01c262c56120a6 \
+  -- sh -ec '
+    python build_model.py
+    blender -b -t 8 --python-exit-code 1 --python render_model.py
+    python qa_model.py
+    python check_features.py
+    python verify_exchange.py
+    blender -b -t 8 --python-exit-code 1 --python verify_scene.py
+    blender -b -t 8 --python-exit-code 1 --python verify_render.py
+    python rebuild.py --output ../new-clean-rebuild --blender blender --threads 8
+    python verify_identity.py
+    python verify_package.py
+'
 ```
+
+現行圖像依[WebP 發布與校驗](../../../../../tools/README.md#webp-預覽發布與校驗)核對。
 
 `rebuild.py`要求全新輸出目錄，核對 4 個核心輸出與 5 張暫存重繪 PNG 的原始校驗碼，不改寫既有 QA；不同Blender／套件版本可能改變渲染或布林輸出。`verify_exchange.py`若跨Python環境，可用`BUILD_PYTHON`指向具建模依賴的Python。`SHA256SUMS`涵蓋此包除校驗檔本身外全部檔案。
 

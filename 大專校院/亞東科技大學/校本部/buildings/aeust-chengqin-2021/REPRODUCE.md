@@ -20,8 +20,13 @@ python -B qa/flag_diagnosis.py qa/fresh-rebuild/model.stl qa/fresh-screen.json -
 
 已有的 STL、場景與預覽可在不重複渲染的情況下驗證：
 
-```text
-python -B qa/verify_reproducibility.py
+位元組重現會讀取固定版本原 PNG。從儲存庫根目錄依[歷史 QA 操作方式](../../../../../tools/README.md#歷史-qa)執行。
+
+```sh
+python tools/run_historical_qa.py \
+  "大專校院/亞東科技大學/校本部/buildings/aeust-chengqin-2021" \
+  --ref 890dca94c1eb400f9c280ab36e01c262c56120a6 \
+  -- python -B qa/verify_reproducibility.py
 ```
 
 這會在暫存目錄重新生成 STL，逐 byte 比對，讀回既存 `scene.blend` 比對有向三角多重集合，核對八張 PNG、場景及 STL 雜湊，並在記憶體重新執行場景函式，比對材質、逐面指定、相機、燈光及設定。它不重新渲染，也不宣稱已完成八圖渲染重現。另可執行 `python -B qa/run_controls.py` 重建小型合成負例。
@@ -41,6 +46,6 @@ python -B source/render_preview.py
 
 ## 發布 metadata 與嚴格失敗的重現
 
-固定候選的原始渲染可能包含本機路徑 metadata。發布版執行 `python -B qa/sanitize_publication_metadata.py`：只去 PNG File 文字欄、清理保存場景 FileSelectParams.dir 目錄，並匿名化日誌路徑；不重新渲染、改像素或幾何。Pillow／zstandard 版本列在 requirements.txt。公開渲染 manifest 的圖像／場景 SHA 已更新，原候選 manifest 以 CANDIDATE-RENDER-MANIFEST.json 保留，二者以 IDAT／像素及場景解壓差異證據連結。
+固定候選的原始渲染可能包含本機路徑 metadata。在同一固定版本還原暫存副本，將命令換成 `python -B qa/sanitize_publication_metadata.py`。處理範圍為只去 PNG File 文字欄、清理保存場景 FileSelectParams.dir 目錄，並匿名化日誌路徑；不重新渲染、改像素或幾何。Pillow／zstandard 版本列在 requirements.txt。公開渲染 manifest 的圖像／場景 SHA 已更新，原候選 manifest 以 CANDIDATE-RENDER-MANIFEST.json 保留，二者以 IDAT／像素及場景解壓差異證據連結。
 
 獨立嚴格檢查的原 exit 1／36 支撐旗標保留，不能以原作者較寬面積容差的結果取代。其 1/131072 mm 倒角量化微差判讀，以及公開可執行檢查與限制，見 [獨立覆核入口](qa/release-review/README.md)。重建數位檔案不等於切片或試印。

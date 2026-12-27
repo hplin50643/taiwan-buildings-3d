@@ -21,9 +21,16 @@ PUBLIC-COPY-MAP.json 列出每個實際公開檔案的大小與 SHA-256，並列
 
 在 Linux/POSIX 系統，從 building 根目錄執行：
 
+請從儲存庫根目錄依[歷史 QA 操作方式](../../../../../../tools/README.md#歷史-qa)還原固定版本，將原封包和對應索引一起驗證。
+
 ```sh
-python -B qa/restore_scientific_layout.py --public-root . --out /your-owned-directory/wfu-restored
+python tools/run_historical_qa.py \
+  "大專校院/吳鳳科技大學/校本部/buildings/wfu-shengyou" \
+  --ref a869584a4471594662703eb3fbfd2ce671f7b948 \
+  -- python -B qa/restore_scientific_layout.py --public-root . --out wfu-restored
 ```
+
+這次執行的解包輸出位於暫存副本；需要逐項檢視時，可在同一次執行中讀取輸出，或在另建的固定版本副本重現。
 
 輸出父目錄必須已存在、由目前使用者擁有，且不可讓群組或其他人寫入。輸出目錄必須全新。工具先檢查全部 canonical bytes，再以逐層 descriptor-relative、O_NOFOLLOW、exclusive-create 寫入，最後逐檔重驗。它拒絕路徑穿越、symlink、FIFO、重複目標、檔案／目錄衝突和 hash 不符；不啟動 Blender、不解壓 CSV、不展開 controls archive。
 
@@ -54,7 +61,7 @@ capture 原 generator 保留 selected-Python 契約。公開位置特別放在 q
 
 public privacy r3 checker 只將 BLEND_PATH 與 CSV_PATH 改為 building 根目錄的公開 canonical 位置；控制 generator 只同步 checker SHA／bytes pins。所有 r3 scanner、mask、bounds、predicates 及 162 cases 不變，兩模式公共版 controls 另行實跑。原 checker/test 與完整 diff 私存；SOURCE-ADAPTATION.json 綁定兩版來源。
 
-qa/controls-history 保留前案已完成的九個原檔，包括 16,730-member archive、index、selection、完整 packaging result、三個 allowlists、原 packager 和 prior replay。其 AEUST case identity 是歷史測試資料，不能當作 WFU 科學批准。WFU 的新 history replay 另外提供當次來源與真實雙模式重播證明。
+前案的九個原檔可從固定版本查閱，其中[固定版本的控制封包](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%90%B3%E9%B3%B3%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wfu-shengyou/qa/controls-history/controls.tar.xz)含 16,730 個成員；其他留存包含index、selection、完整 packaging result、三個 allowlists、原 packager 和 prior replay。其 AEUST case identity 是歷史測試資料，不能當作 WFU 科學批准。WFU 的新 history replay 另外提供當次來源與真實雙模式重播證明。
 
 新的小 controls archive 不重複加入主公開包。主包保留唯一 canonical generator／results，加上精確 selection、index、雙模式安全解包與 bitwise rebuild 證明。依該 selection 從主包 canonical bytes 建立全新臨時 staging tree，再以原 build_controls_archive.py --root STAGE --index INDEX --out NEW_ARCHIVE 重建；結果必須符合 index 的 archive SHA。確切 staging mapping 與已完成的重建結果以 NEW-CONTROLS-SELECTION.json 和相鄰 replay proof 為準。先執行同一 restore 入口，將 --copy-map 指向 qa/NEW-CONTROLS-STAGING-MAP.json，即可只建立該小 selection；不重複完整 science。
 

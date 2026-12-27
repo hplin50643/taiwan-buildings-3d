@@ -19,7 +19,7 @@
 - 原頂點、三角面、尺寸、transform及全部原已著色面保留；詳見[逐面驗證](appearance-review-v2/model-verification.json)。
 - 原 model.stl、scene.blend、build_model.py及歷史列印檢查均不變。
 - 3MF逐頂點、三角形及逐面材質與Blender一致；[乾淨重建檢查](appearance-review-v2/clean-rebuild-equality.json)。
-- 七張圖片由交付網格實際渲染，無圖片內文字、文字物件或stamp。前後對照見[修補前正面](appearance-review-v2/before-front.png)、[修補前背面](appearance-review-v2/before-rear.png)，與appearance目錄新版同視角比較。
+- 七張圖片由交付網格實際渲染，無圖片內文字、文字物件或stamp。前後對照見[修補前正面](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E8%88%88%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nchu-library-lakeside/appearance-review-v2/before-front.png)、[修補前背面](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E8%88%88%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nchu-library-lakeside/appearance-review-v2/before-rear.png)，與appearance目錄新版同視角比較。
 - 舊 appearance-review 為歷史 v1 審核，不冒充 v2 測試。
 
 重建：將原scene.blend、model.stl和build_appearance.py放在同目錄，執行 `blender -b -t 1 --python-exit-code 1 -P build_appearance.py`。使用 `-- --skip-render` 可只重建模型與材質JSON。

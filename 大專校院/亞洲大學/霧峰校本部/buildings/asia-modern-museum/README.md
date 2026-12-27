@@ -49,3 +49,13 @@ blender -b --disable-autoexec /path/to/baseline/scene.blend -t 2 --python-exit-c
 ```
 
 校驗以目前 SHA256SUMS 為準。[前次說明](https://github.com/hplin50643/taiwan-buildings-3d/blob/f1c33922b9cdd91992147061e548bc8fd1fcd1b9/%E4%BA%9E%E6%B4%B2%E5%A4%A7%E5%AD%B8/%E9%9C%A7%E5%B3%B0%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/asia-modern-museum/README.md)、[前次校驗](https://github.com/hplin50643/taiwan-buildings-3d/blob/f1c33922b9cdd91992147061e548bc8fd1fcd1b9/%E4%BA%9E%E6%B4%B2%E5%A4%A7%E5%AD%B8/%E9%9C%A7%E5%B3%B0%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/asia-modern-museum/SHA256SUMS)與[前次凍結紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/f1c33922b9cdd91992147061e548bc8fd1fcd1b9/%E4%BA%9E%E6%B4%B2%E5%A4%A7%E5%AD%B8/%E9%9C%A7%E5%B3%B0%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/asia-modern-museum/FREEZE-MANIFEST.json)僅屬歷史，不能替代現行驗證。舊測試畫面及舊材色流程留在該固定提交，不是現行展示。
+
+## 歷史 PNG 驗證
+
+現行交付沿用本頁的 `SHA256SUMS` 校驗。舊版 `validate_model.py` 還需要 `render-manifest.json` 與清單指定的原始 PNG。已確認上方歷史提交存在，仍未核實其中有可完整重跑的原始套件。本機發布固定版本也沒有這組輸入。
+
+取得原 PNG 和清單完整且 SHA-256 已驗證的歷史封存後，在儲存庫根目錄設定 `QA_ARCHIVE` 為檔案路徑並設定 `QA_ARCHIVE_SHA256`，即可在隔離目錄執行舊驗證。
+
+```sh
+python3 tools/run_historical_qa.py '大專校院/亞洲大學/霧峰校本部/buildings/asia-modern-museum' --archive "$QA_ARCHIVE" --archive-sha256 "$QA_ARCHIVE_SHA256" -- python3 validate_model.py
+```

@@ -4,7 +4,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正側斜視<br>![由交付STL渲染的正側斜視](previews/front.png) | 反側斜視<br>![由交付STL渲染的反側斜視](previews/rear.png) |  |
+| 正側斜視<br>![由交付STL渲染的正側斜視](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%8B%A4%E7%9B%8A%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E5%A4%AA%E5%B9%B3%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ncut-yanghao-dormitory/previews/front.png) | 反側斜視<br>![由交付STL渲染的反側斜視](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%8B%A4%E7%9B%8A%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E5%A4%AA%E5%B9%B3%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ncut-yanghao-dormitory/previews/rear.png) |  |
 
 太平校本部新校區（原坪林營區）的照片導向外觀近似模型。養浩學舍又稱第二學生宿舍，C、D 棟由交誼廳連接，本件將兩翼與中央連接部視為**一件 Z 形整體群模型**；不拆成兩件計數，也不包括鄰近的勤益學舍 A、B 棟。
 
@@ -13,11 +13,11 @@
 ## 實際 STL 預覽
 
 
-[正側正立面](previews/elevation.png) · [反側正立面](previews/back_elevation.png) · [Z 形平面與屋頂頂視](previews/top.png)
+[正側正立面](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%8B%A4%E7%9B%8A%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E5%A4%AA%E5%B9%B3%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ncut-yanghao-dormitory/previews/elevation.png) · [反側正立面](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%8B%A4%E7%9B%8A%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E5%A4%AA%E5%B9%B3%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ncut-yanghao-dormitory/previews/back_elevation.png) · [Z 形平面與屋頂頂視](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%8B%A4%E7%9B%8A%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E5%A4%AA%E5%B9%B3%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ncut-yanghao-dormitory/previews/top.png)
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正側正立面<br>![正側正立面](previews/elevation.png) | 反側正立面<br>![反側正立面](previews/back_elevation.png) | Z 形平面與屋頂頂視<br>![Z 形平面與屋頂頂視](previews/top.png) |
+| 正側正立面<br>![正側正立面](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%8B%A4%E7%9B%8A%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E5%A4%AA%E5%B9%B3%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ncut-yanghao-dormitory/previews/elevation.png) | 反側正立面<br>![反側正立面](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%8B%A4%E7%9B%8A%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E5%A4%AA%E5%B9%B3%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ncut-yanghao-dormitory/previews/back_elevation.png) | Z 形平面與屋頂頂視<br>![Z 形平面與屋頂頂視](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%8B%A4%E7%9B%8A%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E5%A4%AA%E5%B9%B3%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ncut-yanghao-dormitory/previews/top.png) |
 
 預覽由本資料夾的實際 STL 匯入渲染。正背名稱只是相機視角，未主張經測量的地理方位。頂視高度色階用於辨識屋面與開放空間；窗槽的深灰與外端玻璃凹面的局部藍色也是預覽材質，僅標示實際幾何中的凹面。這些色彩不代表建築完整實景配色，STL 本身無色。
 

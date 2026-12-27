@@ -19,7 +19,7 @@
 - fixture-rebuild/：小型私人 PNG fixtures 的實際 byte reconstruction 證據；其他 cache/state reconstruction 證據保留在相應工具目錄
 - DUAL-MODE-SEAL-PROOF.json：normal 與 optimized 小型 recipe/map/projection seal 的真實執行與完全相同輸出
 
-restore_scientific_layout.py 與 roster_primitives.py 保持既驗證原 bytes。復原工具只依精確 map 建立 logical layout，不解壓、修補或重寫科學資料。metadata-projection aliases 復原的是已明列投影的公開 JSON；其私人原始 bytes 不在公開範圍。
+完整邏輯還原使用[固定版本的控制封包](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%95%B7%E5%BA%9A%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%9E%97%E5%8F%A3%E6%A0%A1%E5%8D%80/buildings/cgust-linkou-gym/qa/controls-history/controls.tar.xz)與原公開對照表。實際還原入口見[固定版本與還原方法](independent/public-restore-v10/README.md#self-contained-public-restore)。restore_scientific_layout.py 與 roster_primitives.py 保持既驗證原 bytes。復原工具只依精確 map 建立 logical layout，不解壓、修補或重寫科學資料。metadata-projection aliases 復原的是已明列投影的公開 JSON；其私人原始 bytes 不在公開範圍。
 
 兩個 scene-state canonical 保持原 bytes；原 saved state 與 constructed-memory state 不被宣稱相同。來源照片、PDF、研究原件、raw PNG private metadata、private API inventory、原 runtime captures 及私人編排檔不在公開 payload。clean9 PNG 只代表已證實的 metadata-only cleanup。
 

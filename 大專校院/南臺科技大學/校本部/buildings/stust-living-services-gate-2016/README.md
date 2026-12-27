@@ -41,3 +41,12 @@
 
 ## English scope
 Bounded source-gap variant,not monochrome discovery:60 complete curved upper-gate outer fascia triangles palegray;5270 neutral.43originalfiles/5330triangles unchanged,noOBJ. Original3displaymaterials/history and the original designated homepage-three-quarter.png are preserved as historical evidence. Current indexes reuse the same camera with the current color model; seven full-model and three detail QA views are shown separately.6posts150crosslayersamples/1163shortfirstchords/v1HOLD/v2finiteexceptions preserved,not global minimumwall/physicalprint certification. Sameitem/count0/no geometry repair;date/capture unverified.
+
+## 現行 WebP 校驗與歷史 QA
+
+請在儲存庫根目錄執行。第一個命令核對本套件的現行 WebP。歷史 QA 會在暫存目錄還原固定版本的 PNG，再執行原有的驗證程式。請先備妥本套件所列的依賴。
+
+```sh
+python3 tools/verify_webp_publication.py --package '大專校院/南臺科技大學/校本部/buildings/stust-living-services-gate-2016'
+python3 tools/run_historical_qa.py '大專校院/南臺科技大學/校本部/buildings/stust-living-services-gate-2016' --ref a869584a4471594662703eb3fbfd2ce671f7b948 -- python3 validate_model.py
+```

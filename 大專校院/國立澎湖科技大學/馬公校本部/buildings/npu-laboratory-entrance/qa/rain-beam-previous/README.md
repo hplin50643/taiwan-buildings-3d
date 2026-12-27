@@ -5,9 +5,9 @@
 
 | 新彩色斜前 | 新彩色同來源低視角 | 新彩色正面 |
 | :---: | :---: | :---: |
-| ![新彩色斜前](appearance/front.png) | ![新彩色低視角](appearance/source-angle.png) | ![新彩色正立面](appearance/elevation.png) |
+| ![新彩色斜前](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%BE%8E%E6%B9%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E5%85%AC%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npu-laboratory-entrance/qa/rain-beam-previous/appearance/front.png) | ![新彩色低視角](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%BE%8E%E6%B9%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E5%85%AC%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npu-laboratory-entrance/qa/rain-beam-previous/appearance/source-angle.png) | ![新彩色正立面](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%BE%8E%E6%B9%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E5%85%AC%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npu-laboratory-entrance/qa/rain-beam-previous/appearance/elevation.png) |
 | 新彩色背面（人工終止面） | 新彩色上視（非全館屋頂） | 彩色下載 |
-| ![新彩色背面](appearance/rear.png) | ![新彩色上視](appearance/top.png) | [彩色 3MF](appearance.3mf) · [彩色 Blender](appearance.blend) |
+| ![新彩色背面](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%BE%8E%E6%B9%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E5%85%AC%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npu-laboratory-entrance/qa/rain-beam-previous/appearance/rear.png) | ![新彩色上視](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%BE%8E%E6%B9%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E5%85%AC%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npu-laboratory-entrance/qa/rain-beam-previous/appearance/top.png) | [彩色 3MF](appearance.3mf) · [彩色 Blender](appearance.blend) |
 
 ### v2：補回真實階梯端面的同材質
 
@@ -15,7 +15,7 @@
 
 45 個中性面保留：33 個底座面與 12 個真正人工側／背／頂封口面，未當成真實立面補色。原門窗均保留，無增窗或補字。
 
-[左側](appearance/left.png) · [右側](appearance/right.png) · [來源與限制](APPEARANCE.md) · [九圖審核](appearance-review-v2/color-continuity-review.json) · [數位 QA 重跑](appearance-review-v2/original-qa-rerun-summary.json)
+[左側](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%BE%8E%E6%B9%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E5%85%AC%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npu-laboratory-entrance/qa/rain-beam-previous/appearance/left.png) · [右側](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%BE%8E%E6%B9%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E5%85%AC%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npu-laboratory-entrance/qa/rain-beam-previous/appearance/right.png) · [來源與限制](APPEARANCE.md) · [九圖審核](appearance-review-v2/color-continuity-review.json) · [數位 QA 重跑](appearance-review-v2/original-qa-rerun-summary.json)
 
 原 scene.blend、STL、五張 previews 與歷史 QA 保留。本輪重新下載並親看官方入口近照，拍攝日未知，不稱 2026 現況；其餘舊來源未重讀。只在本機準備，尚未發布，最新 HEAD 未重查。
 

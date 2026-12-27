@@ -29,18 +29,28 @@ Blend和3MF保留逐面材質分派；STL無色。單一網格仍可編輯頂點
 ## 重建與檢查
 依[requirements.txt](requirements.txt)裝Python依賴，另需Blender4.3.2。無外部貼圖、字型、原圖或下載步驟。
 
-```bash
-python build_model.py
-blender -b -t 4 --python-exit-code 1 --python render_model.py
-python qa_model.py
-python check_features.py
-python verify_exchange.py
-blender -b -t 4 --python-exit-code 1 --python verify_scene.py
-blender -b -t 4 --python-exit-code 1 --python verify_render.py
-python rebuild.py --output ../new-clean-rebuild --blender blender --threads 4
-python verify_identity.py
-python verify_package.py
+原重建使用相同版本的 PNG 與校驗紀錄。從儲存庫根目錄依[歷史 QA 操作方式](../../../../../tools/README.md#歷史-qa)執行固定版本暫存重建。
+
+```sh
+python tools/run_historical_qa.py \
+  "大專校院/淡江大學/淡水校本部/buildings/tku-scroll-square-monument" \
+  --ref a869584a4471594662703eb3fbfd2ce671f7b948 \
+  -- sh -ec '
+    export PYTHONDONTWRITEBYTECODE=1
+    python build_model.py
+    blender -b -t 4 --python-exit-code 1 --python render_model.py
+    python qa_model.py
+    python check_features.py
+    python verify_exchange.py
+    blender -b -t 4 --python-exit-code 1 --python verify_scene.py
+    blender -b -t 4 --python-exit-code 1 --python verify_render.py
+    python rebuild.py --output ../new-clean-rebuild --blender blender --threads 4
+    python verify_identity.py
+    python verify_package.py
+'
 ```
+
+現行預覽依[WebP 發布與校驗](../../../../../tools/README.md#webp-預覽發布與校驗)校驗。
 
 `rebuild.py`只接受新空目錄，檢查4核心檔與5PNG共9檔byte一致。套件／Blender版本改變可能改變布林或渲染輸出。`verify_exchange.py`可用`BUILD_PYTHON`指定含建模依賴的Python。完整雜湊見`SHA256SUMS`，它不包含自身。
 

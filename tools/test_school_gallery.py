@@ -173,8 +173,15 @@ class GalleryTests(unittest.TestCase):
         text=TABLE([CARD('a'),CARD('b'),''])+'\n## 新增A限定覆核\n[A QA](buildings/a/README.md)\n\n## 新增館舍與建築群\n<details>\n'+CARD('a')+'\n</details>'
         self.assertEqual(self.run_audit(text)['errors'],[])
     def test_stale_appearance_detected(self):
-        text=TABLE([CARD('a'),CARD('b'),'']);fs={R1+'/previews/front.png',R1+'/appearance/previews/front.png',R1+'/README.md',R2+'/previews/front.png',R2+'/README.md'}
+        text=TABLE([CARD('a'),CARD('b'),'']);fs={R1+'/previews/front.png',R1+'/appearance/previews/front.webp',R1+'/README.md',R2+'/previews/front.png',R2+'/README.md'}
         with patch.object(g,'read',return_value=text),patch.object(g,'FILES',fs):self.assertIn('stale_preview',g.audit(PAGE,[R1,R2])['errors'])
+    def test_appearance_substitution_keeps_the_selected_angle_and_requires_webp(self):
+        rear = R1 + '/previews/rear.webp'
+        files = {R1 + '/appearance/previews/rear.png', R1 + '/appearance/previews/front.webp'}
+        with patch.object(g, 'FILES', files):
+            self.assertIsNone(g.appearance_webp(rear, R1))
+            files.add(R1 + '/appearance/previews/rear.webp')
+            self.assertEqual(g.appearance_webp(rear, R1), R1 + '/appearance/previews/rear.webp')
     def test_sync_fills_existing_row_and_preserves_full_card_and_footer(self):
         first=CARD('a')+'<br>**標題 A**<br>[下載](buildings/a/model.stl) · [來源](buildings/a/sources.md) · 外觀近似'
         footer='\n## 限制\n原有來源與說明不刪除。\n'
@@ -296,24 +303,27 @@ class GalleryTests(unittest.TestCase):
         before=TABLE([CARD('a'),CARD('b'),''])
         self.assertEqual(g.normalize_mixed_preview_widths(before,PAGE,[R1,R2]),before)
     def test_new_cards_always_have_bounded_width_and_no_height(self):
-        fs={R1+'/README.md',R1+'/previews/front.png'}
+        fs={R1+'/README.md',R1+'/previews/front.webp'}
         with patch.object(g,'FILES',fs),patch.object(g,'read',return_value='# A\n'):
             card=g.new_card(R1,PAGE)
         self.assertIn('width="220"',card);self.assertNotIn('height=',card)
-    def test_new_cards_prefer_webp_within_the_selected_appearance_tier(self):
+    def test_new_cards_keep_appearance_priority_without_png_fallbacks(self):
         front_views = (
             'appearance/previews/front.webp',
-            'appearance/previews/front.png',
             'previews/front.webp',
-            'previews/front.png',
         )
         for index, preferred in enumerate(front_views):
             with self.subTest(preferred=preferred):
                 files = {R1 + '/' + view for view in front_views[index:]}
-                files.add(R1 + '/README.md')
+                files.update(R1 + '/' + path for path in ('README.md', 'appearance/previews/front.png', 'previews/front.png'))
                 with patch.object(g, 'FILES', files), patch.object(g, 'read', return_value='# A\n'):
                     card = g.new_card(R1, PAGE)
                 self.assertEqual(g.preview_images(card)[0]['src'], 'buildings/a/' + preferred)
+    def test_new_cards_reject_png_links_as_fallbacks(self):
+        files = {R1 + '/README.md', R1 + '/previews/front.png', R1 + '/previews/rear.png'}
+        with patch.object(g, 'FILES', files), patch.object(g, 'read', return_value='![Back](previews/rear.png)'):
+            with self.assertRaisesRegex(ValueError, 'No existing WebP or JPEG preview'):
+                g.new_card(R1, PAGE)
     def test_legacy_preview_paths_accept_webp_without_accepting_source_images(self):
         for path in ('front.webp', 'output/preview-rear.webp', 'front.png', 'output/preview-rear.png'):
             with self.subTest(path=path):
@@ -403,7 +413,7 @@ class SingleImageOverviewTests(unittest.TestCase):
             self.assertIn('## QA\n[Evidence](buildings/a/README.md)',p.read_text())
             groups=g.overview_preview_groups(p.read_text(),PAGE,[R1,R2]);self.assertEqual([len(x) for x in groups.values()],[1,1])
     def test_new_card_has_exactly_one_preview(self):
-        fs={R1+'/README.md',R1+'/previews/front.png',R1+'/previews/rear.png'}
+        fs={R1+'/README.md',R1+'/previews/front.webp',R1+'/previews/rear.webp'}
         with patch.object(g,'FILES',fs),patch.object(g,'read',return_value='# Example\n'):
             self.assertEqual(len(g.preview_images(g.new_card(R1,PAGE))),1)
 
@@ -557,18 +567,20 @@ class CollegeSubdirectoryTests(unittest.TestCase):
 
 
 class WzuAdministrationLosslessFront(unittest.TestCase):
-    def test_only_missing_current_admin_png_selects_equivalent_webp(self):
+    def test_approved_current_admin_webp_precedes_monochrome(self):
         root='大專校院/文藻外語大學/校本部/buildings/wzu-administration'
         other=root+'-other'
         pages={r+'/README.md' for r in (root,other)}
-        images={r+s for r in (root,other) for s in ('/appearance/display/full/front.webp','/previews/front.png')}
+        images={r+s for r in (root,other) for s in ('/appearance/display/full/front.webp','/previews/front.webp')}
         with patch.object(g,'FILES',pages|images), patch.object(g,'read',return_value='# 行政大樓'):
             page=root.rsplit('/buildings/',1)[0]+'/README.md'
             self.assertIn('wzu-administration/appearance/display/full/front.webp',g.new_card(root,page))
-            self.assertIn('wzu-administration-other/previews/front.png',g.new_card(other,page))
+            self.assertIn('wzu-administration-other/previews/front.webp',g.new_card(other,page))
             self.assertIn('wzu-administration/README.md',g.new_card(root,page))
             g.FILES.add(root+'/appearance/previews/front.png')
-            self.assertIn('wzu-administration/appearance/previews/front.png',g.new_card(root,page))
+            self.assertIn('wzu-administration/appearance/display/full/front.webp',g.new_card(root,page))
+            g.FILES.add(root+'/appearance/previews/front.webp')
+            self.assertIn('wzu-administration/appearance/previews/front.webp',g.new_card(root,page))
 
 if __name__ == '__main__':
     unittest.main()

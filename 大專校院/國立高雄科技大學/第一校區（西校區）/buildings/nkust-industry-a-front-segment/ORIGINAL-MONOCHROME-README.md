@@ -4,7 +4,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>![實際STL正面](previews/front.png) | 背面<br>![實際STL背面](previews/rear.png) |  |
+| 正面<br>![實際STL正面](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E7%AC%AC%E4%B8%80%E6%A0%A1%E5%8D%80%EF%BC%88%E8%A5%BF%E6%A0%A1%E5%8D%80%EF%BC%89/buildings/nkust-industry-a-front-segment/previews/front.png) | 背面<br>![實際STL背面](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E7%AC%AC%E4%B8%80%E6%A0%A1%E5%8D%80%EF%BC%88%E8%A5%BF%E6%A0%A1%E5%8D%80%EF%BC%89/buildings/nkust-industry-a-front-segment/previews/rear.png) |  |
 
 校區：第一校區（西校區）。建築實體：產業創新園區A棟。
 
@@ -13,11 +13,11 @@
 ## 實際 STL 外觀
 
 
-[正立面](previews/elevation.png)｜[頂視圖](previews/top.png)
+[正立面](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E7%AC%AC%E4%B8%80%E6%A0%A1%E5%8D%80%EF%BC%88%E8%A5%BF%E6%A0%A1%E5%8D%80%EF%BC%89/buildings/nkust-industry-a-front-segment/previews/elevation.png)｜[頂視圖](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E7%AC%AC%E4%B8%80%E6%A0%A1%E5%8D%80%EF%BC%88%E8%A5%BF%E6%A0%A1%E5%8D%80%EF%BC%89/buildings/nkust-industry-a-front-segment/previews/top.png)
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正立面<br>![正立面](previews/elevation.png) | 頂視圖<br>![頂視圖](previews/top.png) |  |
+| 正立面<br>![正立面](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E7%AC%AC%E4%B8%80%E6%A0%A1%E5%8D%80%EF%BC%88%E8%A5%BF%E6%A0%A1%E5%8D%80%EF%BC%89/buildings/nkust-industry-a-front-segment/previews/elevation.png) | 頂視圖<br>![頂視圖](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E7%AC%AC%E4%B8%80%E6%A0%A1%E5%8D%80%EF%BC%88%E8%A5%BF%E6%A0%A1%E5%8D%80%EF%BC%89/buildings/nkust-industry-a-front-segment/previews/top.png) |  |
 
 ## 下載與比例
 

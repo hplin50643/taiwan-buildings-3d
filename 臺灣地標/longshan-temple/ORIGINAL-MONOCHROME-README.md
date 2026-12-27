@@ -6,7 +6,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>![正面](previews/front.png) | 背面<br>![背面](previews/rear.png) |  |
+| 正面<br>![正面](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/longshan-temple/previews/front.png) | 背面<br>![背面](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/longshan-temple/previews/rear.png) |  |
 
 ## 檔案與尺寸
 

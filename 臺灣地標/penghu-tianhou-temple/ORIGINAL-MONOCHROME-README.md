@@ -8,7 +8,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>![正面](previews/front.png) | 背面<br>![背面](previews/rear.png) |  |
+| 正面<br>![正面](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/penghu-tianhou-temple/previews/front.png) | 背面<br>![背面](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/penghu-tianhou-temple/previews/rear.png) |  |
 
 ## 建模範圍與辨識特徵
 保留三川殿、正殿與二層清風閣所形成的三殿二院，以及兩側護龍／廊道、前低後高的地勢、多角形前階。正面依官方照片辨識三開間門面、中央與兩側分段翹脊、低側翼、方柱與側門；未以單棟普通廟屋替代整體配置。

@@ -65,7 +65,7 @@
 
 ## 重建與數位QA
 
-Python安裝requirements後執行build_model.py，再以Blender執行render_preview.py，最後執行run_all_checks.py。檢查原始STL單一水密表面、每邊二面、vertex-link單環、法向與繞序、正體積、重建SHA、Blend幾何、重繪PNG及所有0.2mm截面。原Polygon逐一erosion/opening須零消失零分裂；invalid直接失敗，沒有repair fallback。完整數值見QA檔；面積損失不得替代逐構件連通檢查。416層、800個原Polygon均無消失或分裂；52整層與436個跨層原Polygon樣本opening損失超過1%，包含四角柱與十字架。此警告不是零，也不能全歸為四角；詳下方補充與 [細件說明](thin-feature-review.json)。
+Python安裝requirements後執行build_model.py，再以Blender執行render_preview.py。完整 QA 請在下方固定版本中執行。檢查原始STL單一水密表面、每邊二面、vertex-link單環、法向與繞序、正體積、重建SHA、Blend幾何、重繪PNG及所有0.2mm截面。原Polygon逐一erosion/opening須零消失零分裂；invalid直接失敗，沒有repair fallback。完整數值見QA檔；面積損失不得替代逐構件連通檢查。416層、800個原Polygon均無消失或分裂；52整層與436個跨層原Polygon樣本opening損失超過1%，包含四角柱與十字架。此警告不是零，也不能全歸為四角；詳下方補充與 [細件說明](thin-feature-review.json)。
 
 **原 v1 凍結驗證紀錄（歷史狀態，非本配色層目前狀態）：** 外觀已於2026-10-14核准，作者數位QA通過並凍結v1；獨立硬性幾何與9張PNG重現檢查通過；薄損具體例外已核准，本說明補充仍待最終文件核對，尚未發布。
 
@@ -80,4 +80,13 @@ Python安裝requirements後執行build_model.py，再以Blender執行render_prev
 - 浮點、截面量化、GEOS版本與buffer圓弧離散可能令末位數值微變。保留完整原值，不修復invalid，不吞小構件或更改閾值。
 - 不得任意縮小；縮放後需全QA重跑。屋簷、門廊及十架仍須實際切片評估支撐，未實體試印，無工具路徑或免支撐保證。
 
-證據：[逐構件完整數據](detailed-component-check.json)、[局部caliper與根射線](local-caliper-root-check.json)。在模型同目錄依序執行 [check_detailed_components.py](check_detailed_components.py) 及 [check_local_calipers_roots.py](check_local_calipers_roots.py) 可重現，均自包含相對路徑，不依賴其他學校資料。原hardQA仍依run_all_checks.py執行；本補充只解釋非零形態警告，不替代硬性檢查。
+證據：[逐構件完整數據](detailed-component-check.json)、[局部caliper與根射線](local-caliper-root-check.json)。在模型同目錄依序執行 [check_detailed_components.py](check_detailed_components.py) 及 [check_local_calipers_roots.py](check_local_calipers_roots.py) 可重現，均自包含相對路徑，不依賴其他學校資料。原硬性 QA 仍由下方固定版本中的 `run_all_checks.py` 執行；本補充只解釋非零形態警告，不替代硬性檢查。
+
+## 現行 WebP 校驗與歷史 QA
+
+請在儲存庫根目錄執行。第一個命令核對本套件的現行 WebP。歷史 QA 會在暫存目錄還原固定版本的 PNG，再執行原有的驗證程式。請先備妥本套件所列的依賴。
+
+```sh
+python3 tools/verify_webp_publication.py --package '大專校院/聖約翰科技大學/淡水校區/buildings/sju-advent-church'
+python3 tools/run_historical_qa.py '大專校院/聖約翰科技大學/淡水校區/buildings/sju-advent-church' --ref a869584a4471594662703eb3fbfd2ce671f7b948 -- python run_all_checks.py
+```

@@ -4,7 +4,7 @@
 
 | 原代表角度總覽 | 另一側斜視（此次補色面） | 屋頂十字局部 |
 | :---: | :---: | :---: |
-| [![原代表角度總覽](display/cross-back-preview.webp)](preview.png) | [![另一側斜視（此次補色面）](display/cross-back-rear.webp)](rear.png) | [![屋頂十字局部](display/cross-back-roof-detail.webp)](roof-detail.png) |
+| [![原代表角度總覽](display/cross-back-preview.webp)](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%95%B7%E6%A6%AE%E5%A4%A7%E5%AD%B8/%E6%AD%B8%E4%BB%81%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cjcu-administration/preview.png) | [![另一側斜視（此次補色面）](display/cross-back-rear.webp)](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%95%B7%E6%A6%AE%E5%A4%A7%E5%AD%B8/%E6%AD%B8%E4%BB%81%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cjcu-administration/rear.png) | [![屋頂十字局部](display/cross-back-roof-detail.webp)](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%95%B7%E6%A6%AE%E5%A4%A7%E5%AD%B8/%E6%AD%B8%E4%BB%81%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cjcu-administration/roof-detail.png) |
 
 三張皆為同一份已發布的屋頂十字反面補色模型（原三角面 5,500），不是舊版模型或照片；點圖可開啟同版原始 PNG。總覽保留首頁既有代表角度；另一側斜視呈現此次補色面，局部圖顯示同版保留的十字範圍。
 

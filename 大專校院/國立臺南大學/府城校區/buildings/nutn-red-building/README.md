@@ -53,7 +53,7 @@
 
 府城校區／紅樓，含兩端後翼的公開外觀近似。逐件獨立縮放，含底座最長150mm；非各館同一比例。尺寸：150.00 × 86.00 × 48.00 mm。
 
-[歷史單色 STL 頂視（下載）](previews/top.png)
+[歷史單色 STL 頂視（下載）](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8D%97%E5%A4%A7%E5%AD%B8/%E5%BA%9C%E5%9F%8E%E6%A0%A1%E5%8D%80/buildings/nutn-red-building/previews/top.png)
 
 
 ## 外觀與模型範圍

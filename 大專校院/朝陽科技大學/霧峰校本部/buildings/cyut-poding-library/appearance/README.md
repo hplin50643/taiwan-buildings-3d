@@ -5,7 +5,22 @@
 - [彩色3MF](cyut-poding-library-appearance.3mf)：單網格、每面原頂點可編輯、三個可獨立改色材質。
 - [Blender原生可編輯檔](scene.blend)：保存全部原三角面；材質及頂點實際修改／保存／重開驗證。
 - [正面](previews/front.webp)・[左側](previews/left.webp)・[右側](previews/right.webp)・[背面](previews/rear.webp)・[俯視](previews/top.webp)
-- [重建原始碼ZIP](rebuild-source.zip)；Python numpy、lib3mf 2.5.0，Blender 4.3.2。解壓後依序執行 source/build_appearance.py、verify_exchange.py，再以 Blender --background --python 執行 render_appearance.py、verify_scene.py。
+- [重建原始碼ZIP](rebuild-source.zip)；Python numpy、lib3mf 2.5.0，Blender 4.3.2。原外觀重建在固定版本暫存目錄執行，場景驗證會讀取原始正面 PNG。安裝套件後，從儲存庫根目錄依[歷史 QA 操作方式](../../../../../../tools/README.md#歷史-qa)執行。
+
+```sh
+python tools/run_historical_qa.py \
+  "大專校院/朝陽科技大學/霧峰校本部/buildings/cyut-poding-library" \
+  --ref a869584a4471594662703eb3fbfd2ce671f7b948 \
+  --cwd "大專校院/朝陽科技大學/霧峰校本部/buildings/cyut-poding-library/appearance" \
+  -- sh -ec '
+    python source/build_appearance.py
+    python source/verify_exchange.py
+    blender --background --python source/render_appearance.py
+    blender --background --python source/verify_scene.py
+'
+```
+
+現行預覽依[WebP 發布與校驗](../../../../../../tools/README.md#webp-預覽發布與校驗)校驗。
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |

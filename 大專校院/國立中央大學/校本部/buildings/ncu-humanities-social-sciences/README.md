@@ -14,7 +14,7 @@
 
 本次實看九典建築師五張外觀照片；劇場內景另行排除。119個原中性面沿原構件延伸既有材料：低翼赭黃、塔殼粗灰、高翼／後翼淺米灰及院面原槽側壁；所有原彩面與原RGBA／roughness不變，不增加窗格或幾何。右低翼近前外牆有實照支持，遠段及其餘外側／後回折是明列的同構件推估，未證實完整後立面或2026現況。混合凹槽背板、屋頂、底座與未辨識面保留。詳[來源與限制](APPEARANCE.md)。
 
-[原版／本版同相機審核比較](appearance-review-v2/comparison.png)（每列左為原版，右為本版）。原始中性 STL／OBJ／Blender、尺寸及原始列印 QA 不變。
+[原版／本版同相機審核比較](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ncu-humanities-social-sciences/appearance-review-v2/comparison.png)（每列左為原版，右為本版）。原始中性 STL／OBJ／Blender、尺寸及原始列印 QA 不變。
 
 此為公開外觀資料研究模型，非測繪、施工或正式切片檔。每棟獨立縮尺，含底座最長150 mm，不能直接當作同一比例校園拼圖。本檔尺寸約 150 × 146 × 88.8 mm。
 

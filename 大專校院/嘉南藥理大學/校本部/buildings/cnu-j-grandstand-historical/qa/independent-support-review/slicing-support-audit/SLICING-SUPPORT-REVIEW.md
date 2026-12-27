@@ -57,4 +57,4 @@
 
 `raw-reslice-private/` 內 G-code 只供本機審查，不建議納入對外證據 ZIP。其雜湊已記錄；可由固定 STL 與 profile 重建。此資料未被送至任何印表機。
 
-![獨立實際路徑與有限外通路證據](independent-path-evidence.png)
+![獨立實際路徑與有限外通路證據](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%98%89%E5%8D%97%E8%97%A5%E7%90%86%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cnu-j-grandstand-historical/qa/independent-support-review/slicing-support-audit/independent-path-evidence.png)

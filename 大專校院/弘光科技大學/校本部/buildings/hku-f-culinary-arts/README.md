@@ -25,7 +25,21 @@
 
 舊 QA、來源、原建模／補色入口及舊校驗表保留原 bytes。新版 QA 為 `qa-continuous-walls/`，校驗為 `CONTINUOUS-FRAMES-SHA256SUMS`。root scene 與十視角 PNG 更新為本輪配色；下方舊文件的 12 白面及「只前面」限制屬歷史範圍。新版 3MF 完整保留原 float 座標，lib3mf strict 讀入精確對回 STL；臨時材質編輯重存精度另記，不替代交付幾何。
 
-`rebuild-continuous-frames.zip` 含固定 SHA 的原公開 baseline NPZ、STL、面域與新腳本，不含照片。新版入口 `python build_continuous_frames.py`、`python verify_continuous_exchange.py`；Blender 執行 `render_continuous_frames.py`、`verify_continuous_scene.py`。原 `colorize_model.py`／`export_appearance.py` 是歷史入口，不用於新版；所有原製造限制保留。
+`rebuild-continuous-frames.zip` 含固定 SHA 的原公開 baseline NPZ、STL、面域與新腳本，不含照片。新版入口 `python build_continuous_frames.py`、`python verify_continuous_exchange.py`；Blender 原圖位元組核對見下方的歷史 QA。原 `colorize_model.py`／`export_appearance.py` 是歷史入口，不用於新版；所有原製造限制保留。
+
+以固定版本的原始 PNG 做重渲染位元組核對。安裝套件後，從儲存庫根目錄依[歷史 QA 操作方式](../../../../../tools/README.md#歷史-qa)執行。
+
+```sh
+python tools/run_historical_qa.py \
+  "大專校院/弘光科技大學/校本部/buildings/hku-f-culinary-arts" \
+  --ref a869584a4471594662703eb3fbfd2ce671f7b948 \
+  -- sh -ec '
+    blender -b --python-exit-code 1 --python render_continuous_frames.py
+    blender -b --python-exit-code 1 --python verify_continuous_scene.py
+'
+```
+
+現行預覽依[WebP 發布與校驗](../../../../../tools/README.md#webp-預覽發布與校驗)校驗。
 
 場景僅同步更新 source_mesh_sha256 以對應本次含材質指派的 color-mesh.npz，並更新 scope，明示六豎框左右側返同淺白推論、原 12 正面白面保留，混色百葉、字牆、紅雨棚及頂帽未改，模型身份是 F 棟而非 L／D 棟。原簡化幾何、未知建築後側中性，以及非現況、未實印的限制仍保留；非遮蔽面獨立照片證實；其餘原屬性、全部材質定義與幾何不變。兩槽 palette.json 原 bytes 完全保留，既有槽名只描述原正面觀察，不表示側返也有逐面直接證據。
 

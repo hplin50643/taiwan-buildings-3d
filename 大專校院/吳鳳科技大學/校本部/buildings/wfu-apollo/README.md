@@ -22,16 +22,21 @@
 
 ## 重現與列印
 
-Python 3.13 下安裝 [requirements.txt](requirements.txt)，在本套件目錄執行：
+Python 3.13 下安裝 [requirements.txt](requirements.txt)。原始渲染的重現 QA 要讀取交付 PNG，請從儲存庫根目錄依[歷史 QA 操作方式](../../../../../tools/README.md#歷史-qa)執行。
 
-```text
-python source/build_model.py --output-dir /a/new/output/directory
-python source/render_preview.py
-python qa/verify_reproducibility.py
-python qa/independent_geometry_qa.py models/v1/model.stl --json /a/new/qa-report.json --negative-controls
+```sh
+python tools/run_historical_qa.py \
+  "大專校院/吳鳳科技大學/校本部/buildings/wfu-apollo" \
+  --ref 890dca94c1eb400f9c280ab36e01c262c56120a6 \
+  -- sh -ec '
+    python source/build_model.py --output-dir historical-rebuild
+    python source/render_preview.py
+    python qa/verify_reproducibility.py
+    python qa/independent_geometry_qa.py models/v1/model.stl --json historical-qa-report.json --negative-controls
+'
 ```
 
-生成器不需要參考照片或 PDF；原創幾何、參數與材質均在套件中。預覽程式也可由 Blender 5.2.2 執行 `blender -b --python source/render_preview.py`，會更新本套件的場景與五張預覽，請在工作副本操作。實測環境見 [toolchain.json](toolchain.json)。
+生成器不需要參考照片或 PDF；原創幾何、參數與材質均在套件中。預覽程式也可由 Blender 5.2.2 執行 `blender -b --python source/render_preview.py`，在上述暫存副本更新重建場景與五張原格式預覽。實測環境見 [toolchain.json](toolchain.json)。
 
 以底座平面貼床、Z 軸向上列印。190 × 88 mm 未計 brim、skirt 與印床邊界。幾何及逐層支撐分析見 QA；**尚未以實體機器試印，沒有機器設定的實際切片 G-code 驗證**。0.4 mm 噴嘴、0.2 mm 層高僅為數位評估基準，仍須自行檢查首層、支撐、材料、冷卻及縮放後的細節。淺凹與脊線可因切片線寬消失；模型沒有宣稱任意縮放都可印。不要將截層抽查或網格通過當作試印成功。
 

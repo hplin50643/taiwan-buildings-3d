@@ -62,7 +62,7 @@
 
 ## 外牆連續補色 v2
 
-[修補前左側](appearance-review-v2/before-left.png) · [修補前背側](appearance-review-v2/before-rear.png) · [幾何、逐面與材質檢核](appearance-review-v2/model-verification.json) · [乾淨重建](appearance-review-v2/clean-rebuild-equality.json)
+[修補前左側](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-zhishan/appearance-review-v2/before-left.png) · [修補前背側](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-zhishan/appearance-review-v2/before-rear.png) · [幾何、逐面與材質檢核](appearance-review-v2/model-verification.json) · [乾淨重建](appearance-review-v2/clean-rebuild-equality.json)
 
 沿用原磚色 #A56C59、roughness 0.86。只改原中性面的材質索引，不改尺寸、幾何、transform 或任何原已著色面。補色面是合理連續推估，非新增實測證據。七角度圖為實網格渲染，無圖內文字或stamp。第三方照片不收入公開包。原六張 previews 及代表圖選擇不變。
 

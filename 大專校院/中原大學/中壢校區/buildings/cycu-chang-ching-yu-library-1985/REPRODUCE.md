@@ -20,7 +20,6 @@ python3 -c "from PIL import ImageFont; print(ImageFont.truetype('/usr/share/font
 python3 build_model.py
 blender -b -t 3 --python render_preview.py
 blender --disable-autoexec --background --factory-startup -t 3 --python-exit-code 1 --python render_homepage_preview.py
-python3 validate_model.py
 python3 check_layer_components.py
 python3 check_feature_losses.py
 python3 check_feature_roots.py
@@ -41,3 +40,12 @@ python3 check_thin_features.py
 原八張1100×900預覽與原相機不變。新增 `previews/homepage-three-quarter.png` 為1200×1200正交南入口三分之四圖，含完整底座及相同兩行限制字幕；不是用新圖覆蓋原 `front.png`。完整重建順序須先執行原 `render_preview.py`，再執行 `render_homepage_preview.py`：後者會將封面雜湊加入原 manifest，`validate_model.py` 在臨時目錄以同樣順序重建並核對九張圖及完整 manifest。所有既有幾何檢查仍保留。
 
 只重渲染封面可單獨執行上述 `render_homepage_preview.py` 命令；加 `-- --out /path/to/output` 可另存，不修改原場景及原八張圖。本次相機修訂的驗證範圍與歷史幾何審查分界，見 `qa/homepage-cover-verification.json` 及 README；未重新宣稱全面自交、最小壁厚或實體試印通過。
+
+## 現行 WebP 校驗與歷史 QA
+
+請在儲存庫根目錄執行。第一個命令核對本套件的現行 WebP。歷史 QA 會在暫存目錄還原固定版本的 PNG，再執行原有的驗證程式。請先備妥本套件所列的依賴。
+
+```sh
+python3 tools/verify_webp_publication.py --package '大專校院/中原大學/中壢校區/buildings/cycu-chang-ching-yu-library-1985'
+python3 tools/run_historical_qa.py '大專校院/中原大學/中壢校區/buildings/cycu-chang-ching-yu-library-1985' --ref a869584a4471594662703eb3fbfd2ce671f7b948 -- python3 validate_model.py
+```

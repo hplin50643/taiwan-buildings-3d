@@ -19,7 +19,22 @@
 原 strict 幾何QA仍為 false；保留693個 corner-loss polygons，以及作者76／獨立審查311條短 near-corner chords 的不同統計結果。外觀交換格式與材質檢核通過，不代表原模型全部QA通過、細節全準確、免支撐或可直接列印。沒有物理列印驗證。原始幾何、QA報告與例外保持不變。五地上層／兩地下層、T形抬高量體、柱墩、西側半圓、樓梯核心與北弧沿用既有模型；名義高度、北面開口、露臺及基地高程仍近似，不新增後側與屋頂來源閉合主張。
 
 ## 重建
-在appearance上層保留原model.stl，安裝source/requirements.txt；執行 `python source/build_appearance.py`、`python source/verify_exchange.py`，再用 Blender 執行 `source/render_appearance.py` 與 `source/verify_scene.py`。固定 Cycles CPU/種子生成五圖，PNG移除時間metadata；3MF/map/palette及五圖以獨立乾淨重建比較bytes，Blend比較真正頂點與材質語義而非二進位一致。
+原重建需要上層目錄的 `model.stl` 與 `source/requirements.txt` 的套件。`source/verify_scene.py` 會以原始正面 PNG 的位元組核對 Blender 存檔重開的渲染。從儲存庫根目錄依[歷史 QA 操作方式](../../../../../../tools/README.md#歷史-qa)在固定版本暫存副本執行。
+
+```sh
+python tools/run_historical_qa.py \
+  "大專校院/健行科技大學/校本部/buildings/uch-library" \
+  --ref 890dca94c1eb400f9c280ab36e01c262c56120a6 \
+  --cwd "大專校院/健行科技大學/校本部/buildings/uch-library/appearance" \
+  -- sh -ec '
+    python source/build_appearance.py
+    python source/verify_exchange.py
+    blender -b -P source/render_appearance.py
+    blender -b -P source/verify_scene.py
+'
+```
+
+五張歷史圖採固定 Cycles CPU／種子。原重建證據核對 3MF、面材對照、色表及五圖位元組，場景另核對頂點與材質。現行圖像依[WebP 發布與校驗](../../../../../../tools/README.md#webp-預覽發布與校驗)校驗。
 
 
 ## 2026-11-13 有限外觀修正｜模型交付版

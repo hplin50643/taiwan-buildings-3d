@@ -41,7 +41,7 @@
 
 成品含底150.000×120.968×97.565mm，底2mm，毫米單位。9張預覽全部由交付STL實際匯入單灰渲染；不是色塊代替幾何。source重建STL與9PNG逐byte對應；保存Blend原有向幾何精確一致。
 
-環境：Python及requirements.txt所列版本；外部Blender4.3.2、g++ C++17。模型目錄執行 `python run_all_checks.py` 可重跑；`--bind-existing` 僅檢現有報告與檔案綁定，不冒稱重新執行。
+環境：Python及requirements.txt所列版本；外部Blender4.3.2、g++ C++17。完整重跑請用下方的固定版本命令。`--bind-existing` 僅檢現有報告與檔案綁定，不冒稱重新執行。
 
 ## 列印限制與局部例外
 0.2mm逐層原Polygon侵蝕／開運算不消失、不分裂；這不是噴嘴路徑或試印保證。西南端飾帶39截面損失1.87321599–2.04675525%，完整矩形caliper 2.17742157×3.38709641mm。0.41mm真矩形角鄰域外損失最大0.00970057454mm²（原截面0.13153077%），非零，不能稱全部純四角。原法向與到底連續根另驗。
@@ -64,3 +64,17 @@ front-low（歷史檔案留存，不作本頁預覽） · rear-low（歷史檔�
 
 [三材質3MF、可編輯Blend與五視角預覽](appearance/README.md)：僅162面東低翼粉外皮及288面南／東暗窗背，其餘3646面中性；主南粉牆因跨白帶整片不染。原39局部損失、1054作者短段與2331密樣短段等製造限制不變，非全樓全彩或2026現況復原。
 
+## 現行 WebP 校驗與歷史 QA
+
+請在儲存庫根目錄執行。第一個命令核對本套件的現行 WebP。歷史 QA 會在暫存目錄還原固定版本的 PNG，再執行原有的驗證程式。請先備妥本套件所列的依賴。
+
+```sh
+python3 tools/verify_webp_publication.py --package '大專校院/大仁科技大學/校本部/buildings/tajen-admin-library'
+python3 tools/run_historical_qa.py '大專校院/大仁科技大學/校本部/buildings/tajen-admin-library' --ref a869584a4471594662703eb3fbfd2ce671f7b948 -- python run_all_checks.py
+```
+
+如需核對本次報告的綁定，須在同一暫存副本先完整重跑，再執行原腳本的 `--bind-existing`。從 Git 還原的報告不含原來的修改時間。
+
+```sh
+python3 tools/run_historical_qa.py '大專校院/大仁科技大學/校本部/buildings/tajen-admin-library' --ref a869584a4471594662703eb3fbfd2ce671f7b948 -- sh -c 'python run_all_checks.py && python run_all_checks.py --bind-existing'
+```

@@ -275,7 +275,9 @@ def rebuild(
             staged_package = scratch / "package"
             shutil.copytree(package, staged_package, ignore=skip_repository_files)
         for relative in previews:
-            package_file(staged_package, relative).unlink(missing_ok=True)
+            preview = package_file(staged_package, relative)
+            preview.parent.mkdir(parents=True, exist_ok=True)
+            preview.unlink(missing_ok=True)
         subprocess.run(command, cwd=staged_package, stdin=subprocess.DEVNULL, check=True)
 
         records = []

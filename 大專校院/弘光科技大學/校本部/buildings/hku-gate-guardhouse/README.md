@@ -25,7 +25,21 @@
 
 新版QA在 `qa-continuous-walls/`，校驗表 `CONTINUOUS-RIBBON-SHA256SUMS`；root scene與十視角更新。下方114灰／更早98灰限制屬歷史範圍。full-float 3MF strict讀回精確對原STL，隔離材色往返、Blender材質／頂點改存重開及preview逐bytes重渲染另有QA。
 
-新版入口 `python build_continuous_ribbon.py`、`python verify_continuous_exchange.py`；Blender執行 `render_continuous_ribbon.py`、`verify_continuous_scene.py`。`rebuild-continuous-ribbon.zip` 含固定SHA的current114 baseline、STL、有限域及新腳本，隔離解壓精確重建NPZ／3MF／palette，不含原照。舊 `colorize_model.py` 等保留歷史，不用於新版，避免回退既有色。
+新版入口 `python build_continuous_ribbon.py`、`python verify_continuous_exchange.py`；Blender 原圖位元組核對見下方的歷史 QA。`rebuild-continuous-ribbon.zip` 含固定SHA的current114 baseline、STL、有限域及新腳本，隔離解壓精確重建NPZ／3MF／palette，不含原照。舊 `colorize_model.py` 等保留歷史，不用於新版，避免回退既有色。
+
+以固定版本的原始 PNG 做重渲染位元組核對。安裝套件後，從儲存庫根目錄依[歷史 QA 操作方式](../../../../../tools/README.md#歷史-qa)執行。
+
+```sh
+python tools/run_historical_qa.py \
+  "大專校院/弘光科技大學/校本部/buildings/hku-gate-guardhouse" \
+  --ref a869584a4471594662703eb3fbfd2ce671f7b948 \
+  -- sh -ec '
+    blender -b --python-exit-code 1 --python render_continuous_ribbon.py
+    blender -b --python-exit-code 1 --python verify_continuous_scene.py
+'
+```
+
+現行預覽依[WebP 發布與校驗](../../../../../tools/README.md#webp-預覽發布與校驗)校驗。
 
 場景僅同步更新 source_mesh_sha256 以對應本次含 16 面材質指派變更的 color-mesh.npz；原 scope 與全部其他原屬性、全部材質定義及幾何不變。固定遠端原 114 灰面全部保留，不回退歷史 98 面。原等高傾斜橢圓帶近似、未知後側中性與未選域、來源 pending 歷史、攝影日期未獨驗及未實印等限制完整保留；新增外弧有限段為同構件材料延續推論，不是逐 facet 實測對位。palette.json 原 bytes 完全保留，原前弧材名仍為歷史標籤。
 

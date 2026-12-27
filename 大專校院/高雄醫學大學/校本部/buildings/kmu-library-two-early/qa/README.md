@@ -9,7 +9,7 @@
 - `independent/geometry/{normal,optimized}/`：獨立同範圍完整原科學資料；`exact-recorded-rays/` 為各次原 flag 的精確補證。
 - `author-source-render/`、`independent/scene-state/`：完整原場景狀態 JSON；重建、重渲報告與來源綁定見 `independent/`。
 - `preview-binding/` 與 `../previews/v5-public/`：九圖 PNG 原／清理 hash、RGBA、保留 metadata、IDAT 清理證明。
-- `controls/controls.tar.xz`、`controls-index.json`、`replay-verification.json`：完整合成控制、逐成員 hash 與安全重建結果。
+- [固定版本的控制封包](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%AB%98%E9%9B%84%E9%86%AB%E5%AD%B8%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/kmu-library-two-early/qa/controls/controls.tar.xz)、`controls-index.json`、`replay-verification.json`：完整合成控制、逐成員 hash 與安全重建結果。
 - `EVIDENCE-COVERAGE.json`：正式幾何 run 每一檔的公開原 bytes／archive／私人 routine 記錄分類。
 - `PUBLICATION-BINDING.json`：精確來源→公開檔案映射與私人省略 hash。原作者 freeze 是完整私有封存的 hash 清單，並不表示全部 830 檔公開。
 
@@ -17,16 +17,25 @@
 
 ## 安全驗證與控制重現
 
-以下從模型根目錄執行，Python 3.11+、C++ compiler、NumPy／Shapely／Trimesh 等版本依模型的 `REPRODUCE.md`。重渲使用 Blender 4.3.2。所有 NEW 路徑必須不存在，勿覆寫已有證據。為減少平行資源差異，令 OMP、OPENBLAS、MKL、NUMEXPR 執行緒數均為 1。
+以下控制重現在固定版本的模型根目錄執行，Python 3.11+、C++ compiler、NumPy／Shapely／Trimesh 等版本依模型的 `REPRODUCE.md`。重渲使用 Blender 4.3.2。所有 NEW 路徑必須不存在，勿覆寫已有證據。為減少平行資源差異，令 OMP、OPENBLAS、MKL、NUMEXPR 執行緒數均為 1。
 
 1. 先核可信 index 的 SHA-256 與公開綁定，再使用受限 USTAR/XZ 驗證器；只有全部 member、path、hash、size、格式均通過才開始解包。輸出父目錄需使用者擁有且不可讓 group/other 寫入。不要用不受限的 tar 自動解包未知 archive。
 
+請從儲存庫根目錄依[歷史 QA 操作方式](../../../../../../tools/README.md#歷史-qa)還原固定版本，將原封包和對應索引一起驗證。
+
 ```sh
-python -B qa/tools/archive_verify.py --archive qa/controls/controls.tar.xz --index qa/controls/controls-index.json --out NEW_SAFE_CONTROLS
-python -B qa/tools/build_controls_archive.py --root NEW_SAFE_CONTROLS --index qa/controls/controls-index.json --out NEW_REBUILT_CONTROLS.tar.xz
-python -B -O qa/tools/archive_verify.py --archive qa/controls/controls.tar.xz --index qa/controls/controls-index.json --out NEW_SAFE_CONTROLS_O
-python -B -O qa/tools/build_controls_archive.py --root NEW_SAFE_CONTROLS_O --index qa/controls/controls-index.json --out NEW_REBUILT_CONTROLS_O.tar.xz
+python tools/run_historical_qa.py \
+  "大專校院/高雄醫學大學/校本部/buildings/kmu-library-two-early" \
+  --ref a869584a4471594662703eb3fbfd2ce671f7b948 \
+  -- sh -ec '
+    python -B qa/tools/archive_verify.py --archive qa/controls/controls.tar.xz --index qa/controls/controls-index.json --out NEW_SAFE_CONTROLS
+    python -B qa/tools/build_controls_archive.py --root NEW_SAFE_CONTROLS --index qa/controls/controls-index.json --out NEW_REBUILT_CONTROLS.tar.xz
+    python -B -O qa/tools/archive_verify.py --archive qa/controls/controls.tar.xz --index qa/controls/controls-index.json --out NEW_SAFE_CONTROLS_O
+    python -B -O qa/tools/build_controls_archive.py --root NEW_SAFE_CONTROLS_O --index qa/controls/controls-index.json --out NEW_REBUILT_CONTROLS_O.tar.xz
+'
 ```
+
+這次執行的解包輸出位於暫存副本；需要逐項檢視時，可在同一次執行中讀取輸出，或在另建的固定版本副本重現。
 
 2. 解包後 `ARCHIVE-SCOPE.json` 列出完整成員選擇、刻意損壞的拒絕 fixture、routine／symlink 排除描述與重現方式。`observed-author` 是沿用的封裝欄位名，內容是本件獨立 fresh 控制，不是其他建築的驗證。`final-v5/`、`independent/geometry/`、`author-render/`、`author-render-tool-update/` 分別含正式控制。不要把預期被拒絕的 fixture 解讀成模型失敗。
 

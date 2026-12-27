@@ -51,7 +51,7 @@
 
 ## 重現
 
-安裝[requirements](requirements.txt)，執行build_model.py；使用Blender背景模式執行render_preview.py。再執行validate_model.py、check_thin_features.py、check_all_layers.py、check_layer_components.py、check_feature_losses.py、check_architectural_rays.py、check_corner_skin.py。後兩支檢查依據前一支生成的原Polygon結果。所有原來源圖片／PDF僅私用核圖，不附在本包。
+安裝[requirements](requirements.txt)，執行build_model.py；使用Blender背景模式執行render_preview.py。其餘幾何檢查依序執行check_thin_features.py、check_all_layers.py、check_layer_components.py、check_feature_losses.py、check_architectural_rays.py、check_corner_skin.py。後兩支檢查依據前一支生成的原Polygon結果。所有原來源圖片／PDF僅私用核圖，不附在本包。
 
 ## 續作
 
@@ -66,3 +66,11 @@
 
 [3MF、可編輯Blend與五視角](appearance/README.md)：只染228完整原面（北前三facet160＋南上長窗68），458.74519952540334 mm²，81有限域全3頂點與實法向。8412中性與84底座面／原native材料保留；不是全包mono。8724三角4348頂點exact、full36原件備份。北內縮是保守證據界而非精準攝影測繪或材料縫；最後兩北facet/東端/D/E/低實腹/框不染。純色proxy非全樓復原，不附照片。原QA true／歷史pending／後來248柱角有限例外、0.390625背靠浮雕與未實印限制照留。
 
+## 現行 WebP 校驗與歷史 QA
+
+請在儲存庫根目錄執行。第一個命令核對本套件的現行 WebP。歷史 QA 會在暫存目錄還原固定版本的 PNG，再執行原有的驗證程式。請先備妥本套件所列的依賴。
+
+```sh
+python3 tools/verify_webp_publication.py --package '大專校院/慈濟大學/介仁校區/buildings/tcu-hexin-library-2001'
+python3 tools/run_historical_qa.py '大專校院/慈濟大學/介仁校區/buildings/tcu-hexin-library-2001' --ref a869584a4471594662703eb3fbfd2ce671f7b948 -- python3 validate_model.py
+```

@@ -29,7 +29,7 @@
 
 ## 重現與檔案
 
-以 requirements.txt 所列環境及 Blender 執行 `python build_model.py`、`blender -b --python render_preview.py`，再執行 `python run_all_checks.py`。原創 CSG 在布林前加入 0.003m 交疊，來源實體簡化公差 0.00005mm，以避免共面數值退化；驗證讀取原 STL，沒有修網、補洞或自動重算法向。
+以 requirements.txt 所列環境及 Blender 執行 `python build_model.py`、`blender -b --python render_preview.py`。完整 QA 請在下方固定版本中執行。原創 CSG 在布林前加入 0.003m 交疊，來源實體簡化公差 0.00005mm，以避免共面數值退化；驗證讀取原 STL，沒有修網、補洞或自動重算法向。
 
 - [STL](model.stl)、[Blender](scene.blend)、[參數源](build_model.py)
 - [完整 QA](qa-summary.json)、[原網格與重現](validation.json)、[逐層](layer-opening-check.json)、[逐構件](detailed-component-check.json)
@@ -41,3 +41,12 @@
 ## 獨立補充數值
 原STL全部342層3641原Polygon零侵蝕／opening消失或分裂。15整層超過1%，整層最大3.95862968487%；3184個跨層警告截面樣本不是3184根實體柱。單構件最大4.09773249159%、保留95.9022675084%。警告截面均為凸矩形，指定原三角面法線厚度最小1.8107986mm，全部射線起點在原實體內。102屋框柱、60椽、14門廊柱、8窗格根接與54透空射線獨立重現，未見薄頸或封閉薄皮。
 原截面頂點0.41mm鄰域外損失最高0.001054324092mm²、占原構件比例最高0.02924663558%；只為定位轉角去除0.00001mm內共線細分點後，真正轉角mask外損失最高0.001054594230mm²（最高比例0.02925412914%）。兩種定位口徑均保留原始opening結果，不能概稱純角或零角外損失。這些是限定位置量測與例外，並非全域／全方向最小壁厚、全面強度或支撐分析；挑簷及框架仍須切片確認支撐與拆除風險，不得任意縮小，未實體試印，不保證無支撐可印。
+
+## 現行 WebP 校驗與歷史 QA
+
+請在儲存庫根目錄執行。第一個命令核對本套件的現行 WebP。歷史 QA 會在暫存目錄還原固定版本的 PNG，再執行原有的驗證程式。請先備妥本套件所列的依賴。
+
+```sh
+python3 tools/verify_webp_publication.py --package '大專校院/開南大學/桃園校區/buildings/knu-library'
+python3 tools/run_historical_qa.py '大專校院/開南大學/桃園校區/buildings/knu-library' --ref a869584a4471594662703eb3fbfd2ce671f7b948 -- python run_all_checks.py
+```

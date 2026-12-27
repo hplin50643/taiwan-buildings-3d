@@ -42,7 +42,23 @@
 - requirements.txt 與驗證腳本可在模型目錄重跑。Blender 4.3.2 為預覽重現基準。詳見 [QA](QA.md)、[來源](sources.md) 及 sources.json。
 - 公開包只含原創模型與實際 STL 圖，不附第三方來源照片、整篇 PDF、私人對照或未准舊候選。
 
+原單色可見邊頂圖可在暫存副本先渲染，再用剛產生的頂圖繪製可見邊。從儲存庫根目錄執行，輸出為核對過像素的 WebP 與校驗紀錄。
+
+```sh
+pkg='大專校院/僑光科技大學/校本部/buildings/ocu-library-information'
+python3 tools/rebuild_webp_previews.py "$pkg" --preview previews/top-lines.png \
+  --publication-manifest tools/webp-publication.json --output-dir ocu-top-lines-webp \
+  -- sh -c 'blender -b -t 4 -P render_preview.py && python3 render_top_edges.py'
+```
+
+要重跑原單色 PNG 的檔案位元組校驗，請使用 [歷史 QA](../../../../../tools/README.md#歷史-qa)。
+
+```sh
+python3 tools/run_historical_qa.py "$pkg" \
+  --ref a869584a4471594662703eb3fbfd2ce671f7b948 --scratch-parent /tmp \
+  -- python3 check_render_rebuild.py
+```
 
 ## 獨立審核完成
 
-本次限定例外已核可，原 strict false／exit1 如實保留。完整數字、根接範圍及六旗標更正見 [獨立補充](independent-review.md)。frontfit.png 是輔助配景局部圖；主要正背圖完整含底。
+本次限定例外已核可，原 strict false／exit1 如實保留。完整數字、根接範圍及六旗標更正見 [獨立補充](independent-review.md)。[輔助配景局部圖](previews/frontfit.webp)供對照，主要正背圖完整含底。

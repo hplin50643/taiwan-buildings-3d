@@ -23,7 +23,21 @@
 
 仍是局部補色未完成，非施工圖／測繪模型、未實印或驗證多料切片，STL 無色。原參考圖片私人研究，不入公開包、不作貼圖，不推定再散布或商用權利。原 pending 來源、QA、建模／舊補色程式和校驗表皆保持原 bytes；下方 8 灰／更早 2 灰限制是歷史範圍。新版 QA 為 `qa-continuous-walls/`，校驗表 `CONTINUOUS-ROOFCAPENDS-SHA256SUMS`；root scene 與十視角更新。
 
-full-float 3MF strict 讀回精確對原 STL，隔離材色編輯往返、Blender 材質／頂點改存重開及 preview 逐 bytes 重渲染另有 QA。新版入口 `python build_continuous_roofcapends.py`、`python verify_continuous_exchange.py`；Blender 使用 `render_continuous_roofcapends.py`、`verify_continuous_scene.py`。`rebuild-continuous-roofcapends.zip` 含固定 SHA 的 current8 baseline、STL、面域與新腳本，隔離解壓精確重建 NPZ／3MF／palette，不含照片；舊入口只供歷史，不可用來回退已有色。
+full-float 3MF strict 讀回精確對原 STL，隔離材色編輯往返、Blender 材質／頂點改存重開及 preview 逐 bytes 重渲染另有 QA。新版入口 `python build_continuous_roofcapends.py`、`python verify_continuous_exchange.py`；Blender 原圖位元組核對見下方的歷史 QA。`rebuild-continuous-roofcapends.zip` 含固定 SHA 的 current8 baseline、STL、面域與新腳本，隔離解壓精確重建 NPZ／3MF／palette，不含照片；舊入口只供歷史，不可用來回退已有色。
+
+以固定版本的原始 PNG 做重渲染位元組核對。安裝套件後，從儲存庫根目錄依[歷史 QA 操作方式](../../../../../tools/README.md#歷史-qa)執行。
+
+```sh
+python tools/run_historical_qa.py \
+  "大專校院/弘光科技大學/校本部/buildings/hku-d-food-science" \
+  --ref a869584a4471594662703eb3fbfd2ce671f7b948 \
+  -- sh -ec '
+    blender -b --python-exit-code 1 --python render_continuous_roofcapends.py
+    blender -b --python-exit-code 1 --python verify_continuous_scene.py
+'
+```
+
+現行預覽依[WebP 發布與校驗](../../../../../tools/README.md#webp-預覽發布與校驗)校驗。
 
 場景僅同步更新 source_mesh_sha256 以對應本次含四面材質指派變更的 color-mesh.npz；原 scope 與全部其他原屬性、全部材質定義及幾何不變。固定遠端原 8 灰面全部保留，包含入口右返 6 面，不回退歷史 2 面。原粗化屋帽、未知側背中性、來源 pending 歷史、攝影日期未知及未實印等限制完整保留；新增兩側端為同構件材料延續推論，非完整側面獨立照片證實。palette.json 原 bytes 完全保留，既有槽名不代表新域的獨立實測色票。
 

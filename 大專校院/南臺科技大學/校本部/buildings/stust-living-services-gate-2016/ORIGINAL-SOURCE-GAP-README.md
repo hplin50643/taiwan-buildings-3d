@@ -4,7 +4,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 校園側完整全景<br>![校園側](previews/campus.png) | 背側完整全景（未知窗省略）<br>![背側](previews/rear.png) |  |
+| 校園側完整全景<br>![校園側](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%8D%97%E8%87%BA%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/stust-living-services-gate-2016/previews/campus.png) | 背側完整全景（未知窗省略）<br>![背側](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%8D%97%E8%87%BA%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/stust-living-services-gate-2016/previews/rear.png) |  |
 
 現稱 W 棟「磅礡館」。本件是單一館舍與其一體校門的**來源限定、有界外觀近似**，不含西鄰 T 棟，不代表全校建築已完成。
 
@@ -43,7 +43,7 @@
 
 ## 首頁與圖鑑代表角度
 
-![生活機能館暨一體校門校園正面三分之四代表圖](previews/homepage-three-quarter.png)
+![生活機能館暨一體校門校園正面三分之四代表圖](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%8D%97%E8%87%BA%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/stust-living-services-gate-2016/previews/homepage-three-quarter.png)
 
 首頁、校級與校區圖鑑仍選用**同一座生活機能館暨一體校門**，不改成新風雨球場，也不增加模型件數。以聯大八甲北大門代表圖為基準：相對校園正面偏轉約 **36.87°**、俯視 **23.43°**，採正交投影、1200 × 1200 畫布與完整底座。`build_model.py` 中 `NW→NE` 的20格三角立面才是本模型的校園正面；其外法向約為 `(-0.17159, 0.98517, 0)`，因此相機方向由此立面基底換算，並非直接複製其他模型的 XYZ 座標。
 
@@ -60,14 +60,14 @@ blender --disable-autoexec --background --factory-startup --python-exit-code 1 -
 ## 檔案與重建
 
 - [model.stl](model.stl)、[scene.blend](scene.blend)、[原創參數](build_model.py)、[依賴](requirements.txt)
-- [頂圖](previews/top.png)、[洞底近圖](previews/atrium.png)、[道路全景](previews/road.png)、[校園近圖](previews/campus-detail.png)、[道路近圖](previews/road-detail.png)。近圖可局部取景，前兩主圖保留完整館與門頂。
+- [頂圖](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%8D%97%E8%87%BA%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/stust-living-services-gate-2016/previews/top.png)、[洞底近圖](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%8D%97%E8%87%BA%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/stust-living-services-gate-2016/previews/atrium.png)、[道路全景](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%8D%97%E8%87%BA%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/stust-living-services-gate-2016/previews/road.png)、[校園近圖](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%8D%97%E8%87%BA%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/stust-living-services-gate-2016/previews/campus-detail.png)、[道路近圖](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%8D%97%E8%87%BA%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/stust-living-services-gate-2016/previews/road-detail.png)。近圖可局部取景，前兩主圖保留完整館與門頂。
 - Python安裝requirements後執行build_model.py；Blender4.3+執行render_preview.py。繁中圖說使用系統NotoSansCJK-Regular.ttc第3字型、16px；沒有可用字型時應安裝同字型再重建，不能把缺字圖當通過。
 - 依序執行validate_model.py、check_thin_features.py、check_all_layers.py、check_layer_components.py、check_feature_losses.py、check_architectural_rays.py、check_dense_first_chords.py、check_v2_dense_region.py、check_dense_parity.py。原照片/PDF沒有放入公開包。
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 頂圖<br>![頂圖](previews/top.png) | 洞底近圖<br>![洞底近圖](previews/atrium.png) | 道路全景<br>![道路全景](previews/road.png) |
-| 校園近圖<br>![校園近圖](previews/campus-detail.png) | 道路近圖<br>![道路近圖](previews/road-detail.png) |  |
+| 頂圖<br>![頂圖](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%8D%97%E8%87%BA%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/stust-living-services-gate-2016/previews/top.png) | 洞底近圖<br>![洞底近圖](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%8D%97%E8%87%BA%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/stust-living-services-gate-2016/previews/atrium.png) | 道路全景<br>![道路全景](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%8D%97%E8%87%BA%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/stust-living-services-gate-2016/previews/road.png) |
+| 校園近圖<br>![校園近圖](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%8D%97%E8%87%BA%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/stust-living-services-gate-2016/previews/campus-detail.png) | 道路近圖<br>![道路近圖](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%8D%97%E8%87%BA%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/stust-living-services-gate-2016/previews/road-detail.png) |  |
 
 ### v2 原首段內外控制
 

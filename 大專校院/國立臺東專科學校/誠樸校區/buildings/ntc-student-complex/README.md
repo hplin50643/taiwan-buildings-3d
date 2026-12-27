@@ -41,11 +41,10 @@
 - [independent-validation.json](independent-validation.json)：獨立審核；[source-reference-index.json](source-reference-index.json)：來源下載網址與原檔校驗（不含影像）。
 - [run_all_checks.py](run_all_checks.py)：完整數位驗證；[validation.json](validation.json)、[qa-summary.json](qa-summary.json)、[SHA256SUMS](SHA256SUMS)
 
-以Python 3.12安裝requirements後執行：
+以 Python 3.12 安裝 requirements 後，在模型目錄的暫存副本執行重建。
 
     python build_model.py
     blender -b -t 3 -P render_preview.py
-    python run_all_checks.py
 
 預覽的屋面與底座對比色僅輔助看圖，STL本身不含材質。
 
@@ -72,3 +71,12 @@
 0.2 mm逐層（固定z起點0.071 mm）檢查degree2閉合、每個Polygon及合成輪廓有效；每個原Polygon做0.4 mm erosion及opening須零消失、零分裂。使用既核canonical v3，沒有buffer(0)或make_valid修補fallback。入口與陽台通空以原STL射線另核。
 
 這不是Cura／Prusa實際工具路徑、全面自交證明或實體試印。原創幾何可修改；公開来源影像版权属各來源。凍結記錄見 [freeze-record.json](freeze-record.json)。[展示更新前的 v1 檔案及校驗](https://github.com/hplin50643/taiwan-buildings-3d/tree/44d0526cbd1d4e523f8ec4c5e6a20733f6e0438e/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E6%9D%B1%E5%B0%88%E7%A7%91%E5%AD%B8%E6%A0%A1/%E8%AA%A0%E6%A8%B8%E6%A0%A1%E5%8D%80/buildings/ntc-student-complex) 可供重現；本次未覆寫凍結的模型、渲染、PNG 或 QA。往後模型修改仍須另開新版。
+
+## 現行 WebP 校驗與歷史 QA
+
+請在儲存庫根目錄執行。第一個命令核對本套件的現行 WebP。歷史 QA 會在暫存目錄還原固定版本的 PNG，再執行原有的驗證程式。請先備妥本套件所列的依賴。
+
+```sh
+python3 tools/verify_webp_publication.py --package '大專校院/國立臺東專科學校/誠樸校區/buildings/ntc-student-complex'
+python3 tools/run_historical_qa.py '大專校院/國立臺東專科學校/誠樸校區/buildings/ntc-student-complex' --ref a869584a4471594662703eb3fbfd2ce671f7b948 -- python run_all_checks.py
+```

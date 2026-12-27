@@ -27,8 +27,17 @@ python qa_model.py
 python check_features.py
 blender -b -t 4 --python-exit-code 1 --python render_model.py
 blender -b -t 4 --python-exit-code 1 --python verify_scene.py
-blender -b -t 4 --python-exit-code 1 --python verify_render.py
 ```
 `verify_exchange.py` 另需 lib3mf Python SDK，並以 `BUILD_PYTHON` 指定有 manifold3d 的解譯器。彩色材質不是印表機擠出頭對應；STL 不支援顏色。
 
 **未實際試印，也不保證免支撐。** 屋頂下緣、懸挑平台、座椅及欄件需切片支撐與方向規劃。灰色連接底和陸側隱藏基礎是明示人工近似，不是水岸地形。
+
+## 固定版本的 PNG 渲染校驗
+
+從儲存庫根目錄執行。歷史 QA 在暫存副本中還原已交付的 PNG，再比對原腳本指定的位元組。
+現行 WebP 另以套件發布清單核對。
+
+```sh
+python3 tools/run_historical_qa.py '大專校院/國立清華大學/校本部/buildings/nthu-yuning-island-pavilion-2023' --ref a869584a4471594662703eb3fbfd2ce671f7b948 -- blender -b -t 4 --python-exit-code 1 --python verify_render.py
+python3 tools/verify_webp_publication.py --package '大專校院/國立清華大學/校本部/buildings/nthu-yuning-island-pavilion-2023'
+```

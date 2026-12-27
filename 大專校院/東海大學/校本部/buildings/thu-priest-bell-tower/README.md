@@ -29,14 +29,24 @@
 
 ## 重建與驗證
 Python依賴見requirements.txt；驗證另需lib3mf官方SDK、Blender4.3.2。
+原重建使用相同版本的 PNG 與校驗紀錄。從儲存庫根目錄依[歷史 QA 操作方式](../../../../../tools/README.md#歷史-qa)執行固定版本暫存重建。
+
 ```sh
-python build_model.py
-python qa_model.py
-PYTHONDONTWRITEBYTECODE=1 python check_features.py
-BUILD_PYTHON=/path/to/model/python /path/to/lib3mf/python verify_exchange.py
-blender -b --python-exit-code 1 --python render_model.py
-blender -b --python-exit-code 1 --python verify_scene.py
-blender -b --python-exit-code 1 --python verify_render.py
-python verify_package.py
+python tools/run_historical_qa.py \
+  "大專校院/東海大學/校本部/buildings/thu-priest-bell-tower" \
+  --ref a869584a4471594662703eb3fbfd2ce671f7b948 \
+  -- sh -ec '
+    export PYTHONDONTWRITEBYTECODE=1
+    python build_model.py
+    python qa_model.py
+    PYTHONDONTWRITEBYTECODE=1 python check_features.py
+    BUILD_PYTHON=/path/to/model/python /path/to/lib3mf/python verify_exchange.py
+    blender -b --python-exit-code 1 --python render_model.py
+    blender -b --python-exit-code 1 --python verify_scene.py
+    blender -b --python-exit-code 1 --python verify_render.py
+    python verify_package.py
+'
 ```
+
+現行預覽依[WebP 發布與校驗](../../../../../tools/README.md#webp-預覽發布與校驗)校驗。
 獨立重建比對 STL、3MF、mesh、palette 與全部五張 PNG；若改動模型，必須重新驗證，不能沿用舊 QA 當作新結果。

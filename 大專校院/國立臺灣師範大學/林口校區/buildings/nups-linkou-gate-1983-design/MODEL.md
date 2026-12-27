@@ -1,6 +1,6 @@
 # 國立僑生大學先修班林口大門｜1983年5–6月原設計圖版
 
-![原設計模型實際渲染](preview.png)
+![原設計模型實際渲染](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E6%9E%97%E5%8F%A3%E6%A0%A1%E5%8D%80/buildings/nups-linkou-gate-1983-design/preview.png)
 
 依陳其寛／陳其寛建築師事務所「國立僑生大學先修班大門新建工程」CCCK257 圖組重建。**這是歷史原設計，不是竣工測繪，也不是2026年師大林口校區現況。** 原圖 A1–5、A7–10 為1983年5月，A6銘牌詳圖為6月。師大2023年官方照片可支持巨大頂棚、八柱與兩側磚造門房的建築身分，不證明每個設計細節均照建；現今校名與後加設施未混入歷史版。
 
@@ -33,14 +33,14 @@
 
 ## 其他實際渲染
 
-![背斜視](rear.png)
-![前立面](front.png)
-![背立面](back.png)
-![西側](west.png)
-![東側](east.png)
-![頂視](top.png)
-![井字頂棚局部低視角](coffer-detail.png)
-![門房拱廊局部](portal-detail.png)
+![背斜視](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E6%9E%97%E5%8F%A3%E6%A0%A1%E5%8D%80/buildings/nups-linkou-gate-1983-design/rear.png)
+![前立面](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E6%9E%97%E5%8F%A3%E6%A0%A1%E5%8D%80/buildings/nups-linkou-gate-1983-design/front.png)
+![背立面](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E6%9E%97%E5%8F%A3%E6%A0%A1%E5%8D%80/buildings/nups-linkou-gate-1983-design/back.png)
+![西側](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E6%9E%97%E5%8F%A3%E6%A0%A1%E5%8D%80/buildings/nups-linkou-gate-1983-design/west.png)
+![東側](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E6%9E%97%E5%8F%A3%E6%A0%A1%E5%8D%80/buildings/nups-linkou-gate-1983-design/east.png)
+![頂視](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E6%9E%97%E5%8F%A3%E6%A0%A1%E5%8D%80/buildings/nups-linkou-gate-1983-design/top.png)
+![井字頂棚局部低視角](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E6%9E%97%E5%8F%A3%E6%A0%A1%E5%8D%80/buildings/nups-linkou-gate-1983-design/coffer-detail.png)
+![門房拱廊局部](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E6%9E%97%E5%8F%A3%E6%A0%A1%E5%8D%80/buildings/nups-linkou-gate-1983-design/portal-detail.png)
 
 七張全模型視角經頂點投影邊界檢查；兩張 detail 是刻意裁切的局部圖，不冒稱全體取景。
 

@@ -14,7 +14,7 @@
 
 點縮圖可開啟無失真原尺寸 WebP。七個視角均核對現行彩色模型；未知側後與屋頂保持中性。
 
-審核用的[同相機原新對照](appearance-review-v2/comparison.png)；對照圖左為原版、右為本次限域補色，圖片內沒有文字。
+審核用的[同相機原新對照](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ncu-general-education/appearance-review-v2/comparison.png)；對照圖左為原版、右為本次限域補色，圖片內沒有文字。
 
 原三張中性幾何驗證圖、STL／OBJ／scene.blend、尺寸與首頁代表圖均不改；校級及校區展示保留原角度。照片日期未知，不稱1985原始塗裝或2026現況；詳[配色證據與限制](APPEARANCE.md)。
 

@@ -17,13 +17,22 @@
 
 **尚未實體試印，非免支撐。**拱廊、接口梁板、小雨庇與簷下需要按機器與方向規劃支撐。窗格約0.33mm、落水管約0.715mm、瓦紋約0.303mm；205個水平截層含0.8mm侵蝕檢查不存活小島，如實保留，不代表整體最小壁厚認證。
 
-重建依賴見 [工具版本](qa/toolchain.json)，預覽驗證另外需要 Pillow。`python verify_webp.py` 可核對五張外觀圖的 WebP 檔案、尺寸與解碼 RGBA。用 `python rebuild.py --output /尚未建立的外部暫存目錄` 可在儲存庫外重建，並核對暫存 PNG 的歷史 SHA256 以及與現行 WebP 一致的像素。上方均為同版模型渲染，點圖可開啟完整 WebP。[舊版外觀 PNG 與驗證](https://github.com/hplin50643/taiwan-buildings-3d/tree/bff881da942d3051f97dab980feb69d9f60087fd/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%8F%B0%E7%81%A3%E5%9F%BA%E7%9D%A3%E9%95%B7%E8%80%81%E6%95%99%E6%9C%83%E5%8D%97%E7%A5%9E%E7%A5%9E%E5%AD%B8%E9%99%A2/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ttcs-west-school-1957)仍保留於固定版本。下方兩張通道圖是技術 QA，保留原 PNG。
+重建依賴見[工具版本](qa/toolchain.json)，預覽驗證需要 Pillow。在本套件執行 `python -B verify_webp.py` 可核對五張現行外觀 WebP 的檔案與像素。完整重繪可用 `python rebuild.py --output /尚未建立的外部暫存目錄`，逐張核對暫存 PNG 的歷史 SHA-256 和現行 WebP 的 RGBA。[舊版外觀 PNG 與驗證](https://github.com/hplin50643/taiwan-buildings-3d/tree/bff881da942d3051f97dab980feb69d9f60087fd/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%8F%B0%E7%81%A3%E5%9F%BA%E7%9D%A3%E9%95%B7%E8%80%81%E6%95%99%E6%9C%83%E5%8D%97%E7%A5%9E%E7%A5%9E%E5%AD%B8%E9%99%A2/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ttcs-west-school-1957)可查原始外觀圖。下方兩張通道圖的點擊目標是固定版本中的技術 QA 原圖。
+
+需要完整重跑原場景、交換及渲染檢查時，在含 lib3mf 的 Python 環境下從儲存庫根目錄依[歷史 QA 操作方式](../../../../../tools/README.md#歷史-qa)執行原套件。
+
+```sh
+python tools/run_historical_qa.py \
+  "大專校院/台灣基督長老教會南神神學院/校本部/buildings/ttcs-west-school-1957" \
+  --ref a869584a4471594662703eb3fbfd2ce671f7b948 \
+  -- python run_all_checks.py --lib3mf-python "$(command -v python)"
+```
 
 ## 無切網格的通道補充視圖
 
 |  |  |  |
 | :---: | :---: | :---: |
-| [![從南廊口看長廊](previews/corridor-detail-current.webp)](qa/corridor-detail.png)<br>從南廊口看長廊 | [![中央東西貫通門廊](previews/passage-detail-current.webp)](qa/passage-detail.png)<br>中央東西貫通門廊 |  |
+| [![從南廊口看長廊](previews/corridor-detail-current.webp)](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%8F%B0%E7%81%A3%E5%9F%BA%E7%9D%A3%E9%95%B7%E8%80%81%E6%95%99%E6%9C%83%E5%8D%97%E7%A5%9E%E7%A5%9E%E5%AD%B8%E9%99%A2/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ttcs-west-school-1957/qa/corridor-detail.png)<br>從南廊口看長廊 | [![中央東西貫通門廊](previews/passage-detail-current.webp)](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%8F%B0%E7%81%A3%E5%9F%BA%E7%9D%A3%E9%95%B7%E8%80%81%E6%95%99%E6%9C%83%E5%8D%97%E7%A5%9E%E7%A5%9E%E5%AD%B8%E9%99%A2/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ttcs-west-school-1957/qa/passage-detail.png)<br>中央東西貫通門廊 |  |
 
 補充圖只改相機，不切網格、不隱藏牆或改材質。[核對展示圖與模型版本](display-proof.json)。
 

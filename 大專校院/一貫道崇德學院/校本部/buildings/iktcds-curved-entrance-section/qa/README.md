@@ -12,4 +12,22 @@
 
 ## 使用既有工具重建
 
-在具有所列依賴的 Python 環境執行 source/build_model.py、source/build_exchange.py；再以 Blender 4.3.2 執行 source/render_preview.py。對應 verify_geometry.py、verify_exchange.py、verify_rebuild.py 以 Python 執行，verify_scene.py 以 Blender 執行，sanitize_previews.py 僅清除PNG非像素metadata。工具版本由各報告記錄；不同工具版本不保證位元一致。來源原圖不參與重建，也不需要字型檔。
+使用原報告記錄的 Python 依賴與 Blender 4.3.2，從儲存庫根目錄依[歷史 QA 操作方式](../../../../../../tools/README.md#歷史-qa)執行。原 PNG 的中繼資料清理與原始位元組校驗均在固定版本的暫存副本進行。
+
+```sh
+python tools/run_historical_qa.py \
+  "大專校院/一貫道崇德學院/校本部/buildings/iktcds-curved-entrance-section" \
+  --ref a869584a4471594662703eb3fbfd2ce671f7b948 \
+  -- sh -ec '
+    python source/build_model.py
+    python source/build_exchange.py
+    blender -b -P source/render_preview.py
+    python source/sanitize_previews.py
+    python source/verify_geometry.py
+    python source/verify_exchange.py
+    python source/verify_rebuild.py
+    blender -b -P source/verify_scene.py
+'
+```
+
+不同工具版本可能產生不同位元組。公開原模型源碼可在沒有實景照片與字型檔的環境重建。現行圖像校驗見[WebP 發布與校驗](../../../../../../tools/README.md#webp-預覽發布與校驗)。

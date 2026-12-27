@@ -25,7 +25,7 @@
 
 本次獨立覆核只重渲染一次保存場景的前視，沒有重渲染全部八圖。原比較記錄為 1000 × 780 的 780,000 個解碼 RGBA 像素全部一致，差異像素 0，最大通道差 0。
 
-![一次獨立前視渲染，僅移除私人File文字metadata](scene-evidence/independent-front.png)
+![一次獨立前視渲染，僅移除私人File文字metadata](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/aeust-chengqin-2021/qa/release-review/scene-evidence/independent-front.png)
 
 ## 公開衍生與雜湊
 

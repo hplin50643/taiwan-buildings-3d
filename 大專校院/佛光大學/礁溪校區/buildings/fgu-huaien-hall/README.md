@@ -46,7 +46,7 @@
 
 上方三個視角由現行彩色模型渲染；原 STL 是列印幾何，根目錄的中性預覽留作原版驗證。
 
-安裝[requirements.txt](requirements.txt)後執行build_model.py，再以Blender執行[render_preview.py](render_preview.py)，最後執行[run_all_checks.py](run_all_checks.py)。[validation.json](validation.json)、[qa-summary.json](qa-summary.json)、[逐構件細檢](detailed-component-check.json)、[原STL根射線](root-ray-check.json)、[細件解釋](thin-feature-review.json)與[SHA256SUMS](SHA256SUMS)供查核。
+安裝[requirements.txt](requirements.txt)後執行build_model.py，再以Blender執行[render_preview.py](render_preview.py)。完整 QA 由下文命令執行 [run_all_checks.py](run_all_checks.py)。[validation.json](validation.json)、[qa-summary.json](qa-summary.json)、[逐構件細檢](detailed-component-check.json)、[原STL根射線](root-ray-check.json)、[細件解釋](thin-feature-review.json)與[SHA256SUMS](SHA256SUMS)供查核。
 
 屋簷、環廊與門廊有懸挑，須由實際切片判斷支撐。不得任意縮小；改比例後應重跑全QA並檢查切片。主柱模型約1.8mm、門廊柱1.9mm，但局部法向及根射線不是全方向最小壁厚、完整支撐分析或實體試印保證。膜頂中心起伏減弱、頂端削低0.10mm，外欄杆增厚為低緣牆，均是縮尺取捨。
 
@@ -72,3 +72,12 @@
 [可編修彩色 Blend](appearance/scene.blend) · [逐面材質 3MF](appearance/fgu-huaien-hall-materials.3mf) · [9 視角與來源／限制](appearance/README.md)
 
 原 STL、幾何來源、縮尺限制與既有數位 QA 均未更動；彩色版本不是新增切片或實體試印驗證。原根目錄 scene.blend / previews 仍為既有中性版本，彩色交付請用 appearance/。
+
+## 現行 WebP 校驗與歷史 QA
+
+請在儲存庫根目錄執行。第一個命令核對本套件的現行 WebP。歷史 QA 會在暫存目錄還原固定版本的 PNG，再執行原有的驗證程式。請先備妥本套件所列的依賴。
+
+```sh
+python3 tools/verify_webp_publication.py --package '大專校院/佛光大學/礁溪校區/buildings/fgu-huaien-hall'
+python3 tools/run_historical_qa.py '大專校院/佛光大學/礁溪校區/buildings/fgu-huaien-hall' --ref a869584a4471594662703eb3fbfd2ce671f7b948 -- python run_all_checks.py
+```

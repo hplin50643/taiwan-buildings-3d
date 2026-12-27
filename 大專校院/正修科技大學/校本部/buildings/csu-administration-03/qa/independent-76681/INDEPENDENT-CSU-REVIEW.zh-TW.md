@@ -53,7 +53,7 @@
 
 獨立實際載入 `scene.blend`：兩個print mesh的**精確局部三角形multiset**與body／roof STL相同，無modifier或縮放／旋轉，roof位移Z85；另有明確排除的studio ground，沒有照片、linked library或外部依賴。八視角加總覽九PNG與manifest逐一hash相符，renderer source也相符。另從固定場景渲染一張新front並實看，沒有重做九圖。見[場景核對](independent-scene-check.json)。
 
-![本輪獨立渲染](independent-front.png)
+![本輪獨立渲染](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%AD%A3%E4%BF%AE%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/csu-administration-03/qa/independent-76681/independent-front.png)
 
 ## 嚴格false、薄壁與實際切片的獨立判讀
 

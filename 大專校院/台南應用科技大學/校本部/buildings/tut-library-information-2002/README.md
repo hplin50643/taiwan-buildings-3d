@@ -50,7 +50,27 @@
 ## 重建與附件
 [來源URL](sources.json)、[參數及未知](draft-parameters.json)、[最終毫米與名義公尺分列](dimensional-evidence.json)、[QA摘要](qa-summary.json)、[完整驗證](validation.json)。原照片／PDF不在公開包。
 
-安裝requirements.txt，執行build_model.py；Blender執行render_preview.py；再依序validate_model.py、check_thin_features.py、check_all_layers.py、check_layer_components.py、check_feature_losses.py、check_dense_first_chords.py、check_feature_rays.py、check_dense_parity.py。原STL、Blend、PNG與所有結果必須同版。不等於切片器路徑或實體試印。
+安裝 [requirements.txt](requirements.txt) 所列套件及原渲染環境。歷史驗證會核對同一版本的 STL、Blend、PNG 與報告。請從儲存庫根目錄依[歷史 QA 操作方式](../../../../../tools/README.md#歷史-qa)執行。
+
+```sh
+python tools/run_historical_qa.py \
+  "大專校院/台南應用科技大學/校本部/buildings/tut-library-information-2002" \
+  --ref a869584a4471594662703eb3fbfd2ce671f7b948 \
+  -- sh -ec '
+    python build_model.py
+    blender -b -P render_preview.py
+    python validate_model.py
+    python check_thin_features.py
+    python check_all_layers.py
+    python check_layer_components.py
+    python check_feature_losses.py
+    python check_dense_first_chords.py
+    python check_feature_rays.py
+    python check_dense_parity.py
+'
+```
+
+現行圖像與獨立 WebP 重繪見[WebP 發布與校驗](../../../../../tools/README.md#webp-預覽發布與校驗)。這些數位檢查的適用範圍見上方 QA 摘要與列印限制。
 
 ## 獨立審核與metadata修訂
 

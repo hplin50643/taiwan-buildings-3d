@@ -48,7 +48,30 @@
 
 ## 重建
 
-安裝 [requirements.txt](requirements.txt) 所列Python套件，另需Blender4.3.2。依序執行 `python build_model.py`、`blender -b -t 4 -P render_preview.py`、`python run_all_checks.py`。所有檢查須exit0且checks全true；不可修補失敗輸入後沿用舊報告。Python源碼是參數來源，scene.blend是交付STL匯入的可編修單網格。
+安裝 [requirements.txt](requirements.txt) 所列套件，並使用 Blender 4.3.2。歷史檢查會重新渲染並讀取原始 PNG 位元組。從儲存庫根目錄依[歷史 QA 操作方式](../../../../../tools/README.md#歷史-qa)，在固定版本的暫存副本依序執行。
+
+```sh
+python tools/run_historical_qa.py \
+  "大專校院/馬偕醫學大學/校本部/buildings/mmu-multifunctional-2013" \
+  --ref a869584a4471594662703eb3fbfd2ce671f7b948 \
+  -- sh -ec '
+    python build_model.py
+    blender -b -t 4 -P render_preview.py
+    python run_all_checks.py
+'
+```
+
+以上各項檢查須以 0 結束且 `checks` 全為真。Python 原始碼提供參數，交付的 `scene.blend` 是由 STL 匯入的可編修單網格。
+
+現行圖像可依[WebP 發布與校驗](../../../../../tools/README.md#webp-預覽發布與校驗)核對。以下以正面為例，將暫存重繪轉為全尺寸無失真 WebP，並依發布清單核對像素。
+
+```sh
+python tools/rebuild_webp_previews.py \
+  "大專校院/馬偕醫學大學/校本部/buildings/mmu-multifunctional-2013" \
+  --publication-manifest tools/webp-publication.json \
+  --preview previews/front.png --output-dir mmu-front-webp \
+  -- blender -b -t 4 -P render_preview.py
+```
 
  
 歷史坡下正視（歷史檔案留存，不作本頁預覽） · 歷史側視一（歷史檔案留存，不作本頁預覽） · 歷史側視二（歷史檔案留存，不作本頁預覽）

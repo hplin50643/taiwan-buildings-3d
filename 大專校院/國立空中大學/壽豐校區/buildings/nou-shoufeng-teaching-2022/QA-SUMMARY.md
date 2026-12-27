@@ -14,7 +14,7 @@
 - 薄特徵掃描以 0.15 mm 間隔覆蓋全部 X／Y／Z 方向；四種不同 SHA 幾何共 7712 個獨立截面，按相同 SHA 套用九件共涵蓋 17293 個截面，另掃描 Z 方向連續實體段。截線開口／無效／修補均為零，簡化面積誤差最大約 1.565e-14 mm²。最終全件輸入 SHA 綁定通過。完整 1.6 × 1.6 mm 柱核心 proxy 的失敗缺損約 4.358057 mm³／上層幾何；1.6 × 1.3 mm 連續核心、樓板、欄牆和女兒牆指定核心補證缺損為零。形態學 opening 的數值退化與全部原旗標保留在 [首輪薄掃描](qa/history/thin-screening-v1-raw/)，不把補證說成原先零旗標。
 - **最終薄截面報告仍有 `unresolved_opening_residual_needs_review` 旗標**：按四種獨立 SHA 幾何，一樓 26、cap 1、上層 lower 892、roof 0；這些是 opening 殘差事件數，不是已證實的薄牆數，也不是全部已解釋。每項座標與面積仍在最終 JSON，待後續覆核／試印判讀；核心補證通過不能抹去這些殘差，也不能泛稱所有薄特徵已通過。
 - 共 280 個 0.2 mm 中層截面沒有新生孤島。八條側向通達線與八個向上通達稜柱皆清空；天花板安裝前，走廊可從上方接近。這是幾何可達證據，沒有實測工具操作或拆支撐。
-- [截面圖](qa/sections.png) 來自實際 STL；[四張多視圖](previews/) 來自實際九件網格。
+- [截面圖](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E7%A9%BA%E4%B8%AD%E5%A4%A7%E5%AD%B8/%E5%A3%BD%E8%B1%90%E6%A0%A1%E5%8D%80/buildings/nou-shoufeng-teaching-2022/qa/sections.png) 來自實際 STL；[四張多視圖](previews/) 來自實際九件網格。
 - [獨立場景檢查](qa/scene-independent-report.json)：重開 Blender 檔為 METRIC、0.001 m/BU、MILLIMETERS。以 `world BU × m/BU × 1000` 換算真實毫米；九件網格的座標、三角形與 STL 組裝變換吻合，最大差約 0.00000836 mm。建物實體尺寸約 156.0000074 × 126.0000060 × 48.0000023 mm。
 - [視覺覆核](qa/scene-visual-review.md) 已實看四張最終預覽及四張私人來源，保留黃色欄板規整化、轉角拱細節省略、屋頂／背面估計等界線。
 

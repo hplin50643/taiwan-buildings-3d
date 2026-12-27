@@ -53,7 +53,7 @@
 
 數位檢查中發現的10F外簷薄唇、塔窗間薄帶、翼頂圓孔覆帽與四採光井薄唇已由參數源修正；舊候選不隨本包提供。採光井內側邊有約0.4m有界讓位以保留厚根，保留四開口及實底。此處不代表完成實體列印。
 
-[整包硬檢查綁定](qa-summary.json) · [現行檔案校驗](SHA256SUMS.txt) · [原圖與重繪校驗說明](CHECKSUM-SCOPE.md)。以 `python run_all_checks.py` 完整重驗；`--bind-existing` 僅綁定當前SHA且較新的已完成報告，不能跳過失敗或使用舊SHA。
+[整包硬檢查綁定](qa-summary.json) · [現行檔案校驗](SHA256SUMS.txt) · [原圖與重繪校驗說明](CHECKSUM-SCOPE.md)。完整重驗請用下方的固定版本命令。`--bind-existing` 僅綁定當前SHA且較新的已完成報告，不能跳過失敗或使用舊SHA。
 
 ## 獨立核驗補充（2026-10-15）
 [獨立摘要](independent-audit-summary.json)與[未round原WKT警告](independent-unrounded-warnings.json)與[作者round6口徑的獨立WKT重算](independent-rounded-warnings.json)保留原開運算，沒有用理想矩形替換結果。作者原報告與原檢查狀態不改。316為跨層截面樣本，不是316支實體構件。
@@ -65,3 +65,18 @@
 - 作者每面7點161350／10364短段／9912背接與452二面角子集已重現；獨立新增樣本不以作者挑選範圍代替。2個原指定背向失敗樣本仍保留，再以實際原入／出面角根檢驗，不能隱藏失敗或任選穿過空氣的長方向。
 - 另772首實段、373根及9穿堂射線／4井實底覆核通過。穿堂6條全射線清空，另3條先行100.56818355mm空氣才碰到遠面；不是9條向無限遠都無遮擋。
 - 核可只限此STL的原截面數值損失與指定有限根接證據，不等於每個方向法向厚度≥0.8mm或已實印。保留半層階梯、來源高度／後側未知的近似說明；棚、外簷與廊下仍需試切片及支撐，不宜任意縮小。
+
+## 現行 WebP 校驗與歷史 QA
+
+請在儲存庫根目錄執行。第一個命令核對本套件的現行 WebP。歷史 QA 會在暫存目錄還原固定版本的 PNG，再執行原有的驗證程式。請先備妥本套件所列的依賴。
+
+```sh
+python3 tools/verify_webp_publication.py --package '大專校院/中臺科技大學/校本部/buildings/ctust-tianji'
+python3 tools/run_historical_qa.py '大專校院/中臺科技大學/校本部/buildings/ctust-tianji' --ref a869584a4471594662703eb3fbfd2ce671f7b948 -- python run_all_checks.py
+```
+
+如需核對本次報告的綁定，須在同一暫存副本先完整重跑，再執行原腳本的 `--bind-existing`。從 Git 還原的報告不含原來的修改時間。
+
+```sh
+python3 tools/run_historical_qa.py '大專校院/中臺科技大學/校本部/buildings/ctust-tianji' --ref a869584a4471594662703eb3fbfd2ce671f7b948 -- sh -c 'python run_all_checks.py && python run_all_checks.py --bind-existing'
+```

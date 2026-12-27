@@ -5,7 +5,7 @@
 
 | 屋面族別正面示意 | 屋面族別俯視示意 | 屋面後斜視示意 |
 | :---: | :---: | :---: |
-| ![任選中性屋面族別標記，非實際配色](appearance/previews/front.png) | ![採光罩與其他面沿用原預覽](appearance/previews/top.png) | ![僅桶拱屋面標記，不推定背牆色彩](appearance/previews/rear-roof.png) |
+| ![任選中性屋面族別標記，非實際配色](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%95%B7%E6%A6%AE%E5%A4%A7%E5%AD%B8/%E6%AD%B8%E4%BB%81%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cjcu-gymnasium/appearance/previews/front.png) | ![採光罩與其他面沿用原預覽](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%95%B7%E6%A6%AE%E5%A4%A7%E5%AD%B8/%E6%AD%B8%E4%BB%81%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cjcu-gymnasium/appearance/previews/top.png) | ![僅桶拱屋面標記，不推定背牆色彩](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%95%B7%E6%A6%AE%E5%A4%A7%E5%AD%B8/%E6%AD%B8%E4%BB%81%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cjcu-gymnasium/appearance/previews/rear-roof.png) |
 
 [學校目錄](../../../README.md) · [校區目錄](../../README.md)
 

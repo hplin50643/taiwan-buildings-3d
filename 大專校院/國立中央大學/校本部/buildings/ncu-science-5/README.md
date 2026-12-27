@@ -70,6 +70,6 @@ SHA256SUMS含可發布檔案雜湊。尚未實體試印。此為全校持續研�
 
 ## 側背補色審核（color-v2）
 
-[同鏡位原正面](appearance-review-v2/original-front.png) · [同鏡位原背面](appearance-review-v2/original-rear.png) · [完整材料／幾何／邊界審核](appearance-review-v2/color-continuity-review.json)
+[同鏡位原正面](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ncu-science-5/appearance-review-v2/original-front.png) · [同鏡位原背面](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ncu-science-5/appearance-review-v2/original-rear.png) · [完整材料／幾何／邊界審核](appearance-review-v2/color-continuity-review.json)
 
 原尺寸、1509 頂點／3246 三角面、transform、所有已彩面與每個材料 RGBA／roughness 不變。原三張 previews、STL／OBJ／scene、建模腳本、原幾何 QA 與首頁代表圖均不替換；校級卡片保留原角度。本頁七個視角以 Cycles CPU、96 samples、900 × 800、單執行緒、無降噪；兩張原版對照僅恢復原面材料，使用相同相機與光照。仍須檢查支撐與橋接，尚未實體試印。

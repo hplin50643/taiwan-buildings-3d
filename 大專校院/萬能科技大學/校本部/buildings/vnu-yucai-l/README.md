@@ -14,7 +14,7 @@
 
 只把模型右端塔體的一片外牆補為近似磚紅 `#AF775D`。原網格上此牆恰為 2 個三角，位於 `x=+67.5 mm`、`y=−14.5…31 mm`、`z=3…126 mm`，外法向為 +X，原面積 5,596.5 mm²。其餘 2,946 面仍是原暖石展示色，不是實物已驗證材色，亦非全棟完成分色。原 2,948 三角、STL、底板與三張預覽皆不變。
 
-技術留存：[右端補色驗證總覽](qa-side-20261120/right-overview.png) · [右端牆驗證近照](qa-side-20261120/right-end-detail.png)。
+技術留存：[右端補色驗證總覽](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%90%AC%E8%83%BD%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/vnu-yucai-l/qa-side-20261120/right-overview.png) · [右端牆驗證近照](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%90%AC%E8%83%BD%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/vnu-yucai-l/qa-side-20261120/right-end-detail.png)。
 
 校方 190×143 像素照片可辨右端磚紅大面，細淺橫條沒有獨立原面，未切網格或加紋理；整個矩形只代表主牆色族。照片未涵蓋整座牆的上下緣，延續部分為同一牆面推估。相鄰前側淺色窄面、正面、屋頂、底板及後側都不延伸補色。拍攝年月未知，顏色未校準，不代表 2026 現況，不附原照片。
 

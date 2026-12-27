@@ -2,12 +2,16 @@
 
 **局部補色未完成：只右低柱廊前簷2原三角灰；雙翼共享廳同群／其他材色未完成。** partial_color_incomplete=true、fully_colored_exterior=false。同項hku-jk-technology-gymnasium／count_delta=0，弘光科技大學校本部。英文身份為 HKU JK Technology Gymnasium partial color。J/K雙翼與共享低廳同一原群，不拆成兩套。
 
+## 模型預覽
+
+此頁記錄前版局部補色。十張預覽與[原始文件](https://github.com/hplin50643/taiwan-buildings-3d/blob/674522dfcab9ee414f47d5679a5c12cebdc001c3/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/README.zh-TW.md)皆指向同一固定歷史版本。
+
 | 前斜視 | 後斜視 | 正面 |
 |---|---|---|
-| ![前斜視](preview.png) | ![後斜視](rear.png) | ![正面](front.png) |
-| ![背面](back.png) | ![西側](west.png) | ![東側](east.png) |
-| ![頂視](top.png) | ![右低廊前簷](entry-detail.png) | ![完整窄灰邊](facade-detail.png) |
-| ![中性雙翼與共享廳](roof-detail.png) | | |
+| ![前斜視](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/674522dfcab9ee414f47d5679a5c12cebdc001c3/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/preview.png) | ![後斜視](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/674522dfcab9ee414f47d5679a5c12cebdc001c3/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/rear.png) | ![正面](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/674522dfcab9ee414f47d5679a5c12cebdc001c3/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/front.png) |
+| ![背面](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/674522dfcab9ee414f47d5679a5c12cebdc001c3/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/back.png) | ![西側](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/674522dfcab9ee414f47d5679a5c12cebdc001c3/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/west.png) | ![東側](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/674522dfcab9ee414f47d5679a5c12cebdc001c3/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/east.png) |
+| ![頂視](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/674522dfcab9ee414f47d5679a5c12cebdc001c3/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/top.png) | ![右低廊前簷](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/674522dfcab9ee414f47d5679a5c12cebdc001c3/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/entry-detail.png) | ![完整窄灰邊](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/674522dfcab9ee414f47d5679a5c12cebdc001c3/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/facade-detail.png) |
+| ![中性雙翼與共享廳](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/674522dfcab9ee414f47d5679a5c12cebdc001c3/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/roof-detail.png) | | |
 
 ## 材色範圍
 

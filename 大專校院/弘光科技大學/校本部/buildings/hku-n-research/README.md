@@ -25,7 +25,21 @@
 
 來源圖片只私人研究，不入公開包、不作貼圖，不推定再散布或商用許可。歷史來源 pending、原 QA、原建模／補色程式及校驗表保留原 bytes；下方 14 灰及更早 12 灰說明是歷史版本範圍。新版 QA 在 `qa-continuous-walls/`，校驗表 `CONTINUOUS-CAPEND-SHA256SUMS`，root scene 與十視角更新。3MF full-float 保留原座標，strict 讀回精確對原 STL；隔離材色往返與 Blender 材質／頂點編輯重開及 preview bytes 重渲染另有 QA。
 
-新版入口 `python build_continuous_capend.py`、`python verify_continuous_exchange.py`；Blender 使用 `render_continuous_capend.py`、`verify_continuous_scene.py`。`rebuild-continuous-capend.zip` 含固定 SHA 的 current14 baseline、STL、面域及新腳本，隔離解壓精確重建 NPZ／3MF／palette，不含圖片。舊 `colorize_model.py` 等歷史入口不得用於新版，避免回退已有色。
+新版入口 `python build_continuous_capend.py`、`python verify_continuous_exchange.py`；Blender 原圖位元組核對見下方的歷史 QA。`rebuild-continuous-capend.zip` 含固定 SHA 的 current14 baseline、STL、面域及新腳本，隔離解壓精確重建 NPZ／3MF／palette，不含圖片。舊 `colorize_model.py` 等歷史入口不得用於新版，避免回退已有色。
+
+以固定版本的原始 PNG 做重渲染位元組核對。安裝套件後，從儲存庫根目錄依[歷史 QA 操作方式](../../../../../tools/README.md#歷史-qa)執行。
+
+```sh
+python tools/run_historical_qa.py \
+  "大專校院/弘光科技大學/校本部/buildings/hku-n-research" \
+  --ref a869584a4471594662703eb3fbfd2ce671f7b948 \
+  -- sh -ec '
+    blender -b --python-exit-code 1 --python render_continuous_capend.py
+    blender -b --python-exit-code 1 --python verify_continuous_scene.py
+'
+```
+
+現行預覽依[WebP 發布與校驗](../../../../../tools/README.md#webp-預覽發布與校驗)校驗。
 
 場景僅同步更新 source_mesh_sha256 以對應本次含兩面材質指派變更的 color-mesh.npz；原 scope 與全部其他原屬性、全部材質定義及幾何不變。固定遠端原 14 灰面全部保留，不回退成歷史 12 面。原粗化屋 cap、未知建築後側中性、雕塑遮擋、來源 pending 歷史、攝影日期未知及未實印等限制完整保留；新增左端為同構件材料延續推論，非完整側面獨立照片證實。palette.json 原 bytes 完全保留，既有最高陽台槽名不代表新域的獨立實測色票。
 

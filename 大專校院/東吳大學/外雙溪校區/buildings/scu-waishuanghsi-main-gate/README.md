@@ -30,18 +30,28 @@
 
 ## 重建
 已驗證Python3.12.14、`requirements.txt`套件和Blender4.3.2。完全重建不需網路或原始照片。
+原重建使用相同版本的 PNG 與校驗紀錄。從儲存庫根目錄依[歷史 QA 操作方式](../../../../../tools/README.md#歷史-qa)執行固定版本暫存重建。
+
 ```sh
-python -m pip install -r requirements.txt
-python build_model.py
-blender -b -t 8 --python-exit-code 1 --python render_model.py
-python qa_model.py
-python check_features.py
-python verify_exchange.py
-blender -b -t 8 --python-exit-code 1 --python verify_scene.py
-blender -b -t 8 --python-exit-code 1 --python verify_render.py
-python rebuild.py --output ../rebuilt-scu-gate
-python verify_package.py
+python tools/run_historical_qa.py \
+  "大專校院/東吳大學/外雙溪校區/buildings/scu-waishuanghsi-main-gate" \
+  --ref a869584a4471594662703eb3fbfd2ce671f7b948 \
+  -- sh -ec '
+    export PYTHONDONTWRITEBYTECODE=1
+    python -m pip install -r requirements.txt
+    python build_model.py
+    blender -b -t 8 --python-exit-code 1 --python render_model.py
+    python qa_model.py
+    python check_features.py
+    python verify_exchange.py
+    blender -b -t 8 --python-exit-code 1 --python verify_scene.py
+    blender -b -t 8 --python-exit-code 1 --python verify_render.py
+    python rebuild.py --output ../rebuilt-scu-gate
+    python verify_package.py
+'
 ```
+
+現行預覽依[WebP 發布與校驗](../../../../../tools/README.md#webp-預覽發布與校驗)校驗。
 `rebuild.py`要求全新空輸出位置，核對STL、3MF、mesh/palette和全部五PNG bytes相同。Blend檔本身不要求每次容器bytes相同，但原座標、面順序、材質、變換、材質編輯重存重開與確定性重新渲染皆已驗證。`prepare_glyphs.py`僅供另有fontTools及指定Noto字型時重新擷取輪廓，常規重建不執行。
 
 本包先經隔離建模及獨立審查，再納入校園模型圖鑑。正式分類為`東吳大學/外雙溪校區/buildings/scu-waishuanghsi-main-gate`，去重詳`qa/deduplication.json`。變更模型後必須重做QA及來源hash終審，不可沿用本版證據。

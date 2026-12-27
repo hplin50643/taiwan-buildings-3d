@@ -16,7 +16,7 @@
 本輪親看校方60週年「時光走廊」標示「2007光寰與光瀚樓」照片，依原構件與內院已彩材料，將完整L／H外牆、入口側牆、垂直屋簷、樓梯核及橢圓端體背側延伸原米灰，L外弧既有凹窗背延伸原灰綠。這是同棟材料連續性推估，不是四面實照核對；原彩面及材料值完整保留。寬屋頂、人工基座／前院／坡地與未分界混合凹窗側面仍中性，不新增光電、窗或幾何。2022報告及舊內院JPEG本輪HTTP503，舊版讀圖紀錄不當本輪重讀證據。校史頁2007是項目標年，未明載攝影日；原2008年院訊目錄另記民國96年11月8日落成，不將來源頁日期與拍攝日期混為一談。
 
 
-上述七張展示圖均來自最新入口階梯補色版；原工程 QA 圖、幾何／尺寸／STL／scene／配準矩陣不變。[同相機原版正面](appearance-review-v2/original-front.png)／[背面](appearance-review-v2/original-rear.png)與[本輪審核](appearance-review-v2/)可對照。詳[來源與重建限制](APPEARANCE.md)。
+上述七張展示圖均來自最新入口階梯補色版；原工程 QA 圖、幾何／尺寸／STL／scene／配準矩陣不變。[同相機原版正面](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%85%83%E5%9F%B9%E9%86%AB%E4%BA%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%96%B0%E7%AB%B9%E6%A0%A1%E5%8D%80/buildings/ypu-guanghan-guanghuan-complex/appearance-review-v2/original-front.png)／[背面](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%85%83%E5%9F%B9%E9%86%AB%E4%BA%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%96%B0%E7%AB%B9%E6%A0%A1%E5%8D%80/buildings/ypu-guanghan-guanghuan-complex/appearance-review-v2/original-rear.png)與[本輪審核](appearance-review-v2/)可對照。詳[來源與重建限制](APPEARANCE.md)。
 
 依官方平面、跨年正射、校方正面與斜空照片自建的有界外觀近似。不是精準測繪或特定年份完整復原。
 

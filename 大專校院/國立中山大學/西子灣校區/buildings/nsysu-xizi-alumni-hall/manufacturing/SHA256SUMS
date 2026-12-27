@@ -1,4 +1,4 @@
-0633476b698ae89aa70bc82a72e8892c49215ff876ad1e94e503710d5990b746  README.md
+870e07cd81f502dbd695896abfd14aa25129e9dcab5ff28710a5f701c9c4f961  README.md
 2b85269928d26da7e9b3aad695c93fa1e20ed7c6433c1341c5a497a365b9e5a4  v1/qa/attempt-01/A-failed.stl
 d37d72cf727683df8a701eabc6df30b2743da7f87e5cca7da63b7f67ffc7d52c  v1/qa/attempt-01/build.stderr.log
 aeca3b1b1278a5d1f4a60469c377c1c9689d73a437272c5f735d247b0a036762  v1/qa/attempt-01/build_print_parts.py
@@ -19,9 +19,9 @@ c2527780d644eef28a4a5431a40b6027541123d9c29eef0dc60be83da615b8ea  v2/models/06-f
 b7c78d7447493858b770362b40e3d06c55c4e10000733cbc4ccab7bfab2b3b49  v2/models/build-report.json
 6ba824a950f00f042a438aea1c3fd8d35565f4218e13a4237af36ed29dddb115  v2/models/SHA256SUMS
 3481766469967a368572132a76386238971b8bc6666e2d50b291c3a4b9ec8686  v2/parameters.json
-1206947b6d294b5f1f8d0a43d1fe4a1b96e9c41b6fecca8825bdacd714769f22  v2/previews/assembled.png
-352b8c9dc9828ebbb810b67c8baea3b5342c019a5a7d57436b84cb287cfb5e23  v2/previews/exploded.png
-f17f75a85b633e6609823327ff89892095a52b4254ad4a17fad81f046f19bacb  v2/previews/print-orientations.png
+7b02c4abe1bf11b0b67cbbd545ec22839091f777e614fa85968fa1deadf80b47  v2/previews/assembled.webp
+34fe387c22d5dab9e0282933433be8f1a76dfba3bdf048d30b7b3764415993da  v2/previews/exploded.webp
+305dcead6e05ed28eb456276de7933a68e9a4952cccb2f3fd99cdd141a5377e6  v2/previews/print-orientations.webp
 9ac48e6ee5b2a001c4c4a3a48825d4a66bdb1dcdd8e4e7af015707a5c53bd294  v2/previews/render-manifest.json
 13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354  v2/qa/bounded-check/01-base-floor1-upright/flag-diagnosis.exit-status.txt
 b42bcc88fbf27abdf5f08320cd1c56318bd4ddabad3ff1dee0be7412fd28162e  v2/qa/bounded-check/01-base-floor1-upright/flag-diagnosis.json
@@ -161,7 +161,7 @@ ffa0e0f86abd01edf4db72bb5ef264e2950d5c5789d4c94c80b081d04dfcbce9  v2/scene.blend
 7fa667862fc365ec8af791299b3155f899eec1d595d4c3fdd41ed662cd85a4ad  v2/slicing/gyroid15-exploration/01-base-floor1-upright/audit.stdout.log
 b0ab3011956897ed563a43e224ae3fe53ec9c0016414169666e6f588aec5f26c  v2/slicing/gyroid15-exploration/01-base-floor1-upright/bridge-location-diagnosis.json
 504d70f3d61c7a9237bd97b0d853f309c2d15a006ba30d34b689a62b9c4aa3fa  v2/slicing/gyroid15-exploration/01-base-floor1-upright/commands-and-result.json
-32462757a9eb654e1565daeb18b0ec3be83aefd0cda288639646946951bac2f6  v2/slicing/gyroid15-exploration/01-base-floor1-upright/first-layer-toolpaths.png
+f4b15711d98aff6fa167aa66e8d3d39c35405d191f426f43a104b596e5665d58  v2/slicing/gyroid15-exploration/01-base-floor1-upright/first-layer-toolpaths.webp
 e05b9425028534561cd885ad26f6567b378ea9ec191a817e1cf7f9a9d6652eae  v2/slicing/gyroid15-exploration/01-base-floor1-upright/gcode-audit.json
 6ccf938f28711e590e31d65f22d5c9385e99b3e36fc83f66ab80aa7d12916bd9  v2/slicing/gyroid15-exploration/01-base-floor1-upright/geometry-review-NOT-MACHINE-READY.gcode
 f60c7b8a58ffb250a002734427729ba7bcf48f4a9d062524e582b0a759f868cc  v2/slicing/gyroid15-exploration/01-base-floor1-upright/info.stdout.log
@@ -169,7 +169,7 @@ f60c7b8a58ffb250a002734427729ba7bcf48f4a9d062524e582b0a759f868cc  v2/slicing/gyr
 1d1eafdb2af38bdf6a5469382f30a2c1f9df61d69aa700c44e0929c55a3b5684  v2/slicing/gyroid15-exploration/02-floor2-slab-inverted/audit.stdout.log
 3e17d90ea09d879fcbe43e8301959aa424dd4a21b49b891329f99d037d46ffeb  v2/slicing/gyroid15-exploration/02-floor2-slab-inverted/bridge-location-diagnosis.json
 8e8967c06aca27251a8743d420f8c8298e322ef862fbc4f0ff04e9385a7b3d70  v2/slicing/gyroid15-exploration/02-floor2-slab-inverted/commands-and-result.json
-36d0e3aaa8fde8d879d67dad48a49f4e686ec3fafe4444958157b78c1bf839ac  v2/slicing/gyroid15-exploration/02-floor2-slab-inverted/first-layer-toolpaths.png
+b7b17dc3e330a5cbfcdd41e00074d4a3fbf6937c802838daf8a6d8f4c3b65f31  v2/slicing/gyroid15-exploration/02-floor2-slab-inverted/first-layer-toolpaths.webp
 38324cc6c745dade5330fb476c7a326a9de774815a72081e72a66b2aa7c6a165  v2/slicing/gyroid15-exploration/02-floor2-slab-inverted/gcode-audit.json
 4c5805e81db91bd214ab417e0b8f25a3572e3d3b671f0c0820782b719c2d4996  v2/slicing/gyroid15-exploration/02-floor2-slab-inverted/geometry-review-NOT-MACHINE-READY.gcode
 0423bf61a3296bc01ae93c7ebd77b54ba803e5318fd8250a9975d989c4498c15  v2/slicing/gyroid15-exploration/02-floor2-slab-inverted/info.stdout.log
@@ -177,7 +177,7 @@ d488674da2c88e92fdaf698a26a86be40ae3b9a24e09b3a39ad5c2808897db30  v2/slicing/gyr
 8c0a68cb00cfe05d5847924d72df7260b8584852cb8137312109046f1bd55f9f  v2/slicing/gyroid15-exploration/03-floor2-upper-upright/audit.stdout.log
 dd01c79a1f9a8e602d67ac651f5cdaae9743ed724e0561a9504e0b2b1087fcef  v2/slicing/gyroid15-exploration/03-floor2-upper-upright/bridge-location-diagnosis.json
 4c9094ba1e2905e71531ca08e74d3897bafc61fd84aec708e56e599edf85c16f  v2/slicing/gyroid15-exploration/03-floor2-upper-upright/commands-and-result.json
-e8e2a35245367be8e903959e5ae5219d1a9971e3489497f29a060ecb5af1d792  v2/slicing/gyroid15-exploration/03-floor2-upper-upright/first-layer-toolpaths.png
+98d8b2666199048cbae9bce92e55aedf56f61b57c1693cef2de31cad5d22a70c  v2/slicing/gyroid15-exploration/03-floor2-upper-upright/first-layer-toolpaths.webp
 7dcf49fbfeaff8632faff515b9b8e03038912d24287e7f833cf909017d75f06e  v2/slicing/gyroid15-exploration/03-floor2-upper-upright/gcode-audit.json
 94826f18b871e4358a9313721f96a6ceb9c52f1c45938babd0e766eec8c1a7b2  v2/slicing/gyroid15-exploration/03-floor2-upper-upright/geometry-review-NOT-MACHINE-READY.gcode
 d06bb21bde67146302e5dd92d6e58f1da9b5cbac1f183e733cca87a8b67b019d  v2/slicing/gyroid15-exploration/03-floor2-upper-upright/info.stdout.log
@@ -185,7 +185,7 @@ a3ed6efe90d5aa627364defde36e5f7d992de884c17b7f2dc1031a659dcf07c4  v2/slicing/gyr
 aee73a900b92bc4b6ae6c24fcffd0ea2627ec1998d9c15fa8e58e9bd058a8dce  v2/slicing/gyroid15-exploration/04-floor3-slab-inverted/audit.stdout.log
 6ecff67cce9c0b4d8536b85f19ada04a231fbe4163e6a4eac6659465e6c02745  v2/slicing/gyroid15-exploration/04-floor3-slab-inverted/bridge-location-diagnosis.json
 85228e0d4e9502db2879fc0bc0fce1fc5575c1a1ecba47c6dc337b090dd6d360  v2/slicing/gyroid15-exploration/04-floor3-slab-inverted/commands-and-result.json
-07db526c4eb8e4a489b26fc9aa3cdd54bc3126a3c101c94ec30a4956ac3ff543  v2/slicing/gyroid15-exploration/04-floor3-slab-inverted/first-layer-toolpaths.png
+b024e1182b622fe13f0b28c54bc51015ef26419311002965058d3d91a36a211c  v2/slicing/gyroid15-exploration/04-floor3-slab-inverted/first-layer-toolpaths.webp
 55cad6a3870903d76b51f0b857d5a6f250fd6ca670a4fb5aaf5d7b026054e7f9  v2/slicing/gyroid15-exploration/04-floor3-slab-inverted/gcode-audit.json
 266b48b1762be32c0d350e6aa71c242343d1aae1d503c50c229d53c18b0e8c47  v2/slicing/gyroid15-exploration/04-floor3-slab-inverted/geometry-review-NOT-MACHINE-READY.gcode
 d82920fa9d98fd4d9facba1308e1f49848222271989d29e8ac1f2234fc9c550e  v2/slicing/gyroid15-exploration/04-floor3-slab-inverted/info.stdout.log
@@ -193,7 +193,7 @@ a2816ac75273a6889c3f492f3b3a3de9be4c6a83a1847cb75802a58a7f60b940  v2/slicing/gyr
 28e6b7f73f98985a7b41b787c0c1d0ff219710a2dbdbaff772299d87c8aa1d9f  v2/slicing/gyroid15-exploration/05-floor3-main-and-tower-upright/audit.stdout.log
 0c9bf796a44ceed8c9292e2aa5d5aaa1b873a53fd92426386b153da9d3d7791c  v2/slicing/gyroid15-exploration/05-floor3-main-and-tower-upright/bridge-location-diagnosis.json
 d285615f03180e7fdbd7d9aa20cd841b11bbb09f7aeb4e3c51b4025caa465470  v2/slicing/gyroid15-exploration/05-floor3-main-and-tower-upright/commands-and-result.json
-ff5358f60bb7406f0d83e9e7c4bf5f427aa2db19f3d9aed3dd3ad0607fb7de27  v2/slicing/gyroid15-exploration/05-floor3-main-and-tower-upright/first-layer-toolpaths.png
+ba2d914c08f47b56ab41e24501dc4f6131834ebbb24c0a56f12c55a5eea60197  v2/slicing/gyroid15-exploration/05-floor3-main-and-tower-upright/first-layer-toolpaths.webp
 4ecebddbbea318d37a3422db08399aa34b7bc8c566b7453045074b369c8694b2  v2/slicing/gyroid15-exploration/05-floor3-main-and-tower-upright/gcode-audit.json
 2461fc1185b9ea0f5645fd0d39d7a8213d30d8a29fb5c5eba4bee96a2632c0c1  v2/slicing/gyroid15-exploration/05-floor3-main-and-tower-upright/geometry-review-NOT-MACHINE-READY.gcode
 8f8aad440f03e7cce8b59b26e0b40e7bc248b3a7f3c9d25f79d7f893565ed655  v2/slicing/gyroid15-exploration/05-floor3-main-and-tower-upright/info.stdout.log
@@ -201,12 +201,12 @@ ff5358f60bb7406f0d83e9e7c4bf5f427aa2db19f3d9aed3dd3ad0607fb7de27  v2/slicing/gyr
 9852fb7fe3090cc356da7dc572626810f2e555f5b9201af46de463f8b2408539  v2/slicing/gyroid15-exploration/06-floor3-diagonal-rail-upright/audit.stdout.log
 cd734ca5a67013fd96ad21365f580cea39804eefdbff336de4093c90e29f815f  v2/slicing/gyroid15-exploration/06-floor3-diagonal-rail-upright/bridge-location-diagnosis.json
 f4720adf631f4783425c7f58e973773526c29f9f40ce36c54ca8d0c90473bfbc  v2/slicing/gyroid15-exploration/06-floor3-diagonal-rail-upright/commands-and-result.json
-f1b337d654b27f6935107f31d106d47319f43368a20f4eca872f71f361048441  v2/slicing/gyroid15-exploration/06-floor3-diagonal-rail-upright/first-layer-toolpaths.png
+06638f4b004a11d522775049bf5aa92fa7229a711b434fe32afca847cb4a994c  v2/slicing/gyroid15-exploration/06-floor3-diagonal-rail-upright/first-layer-toolpaths.webp
 aeab9541c169d0f287b3b7406cbf0276aca97115c2a29cfb2c341884932a5468  v2/slicing/gyroid15-exploration/06-floor3-diagonal-rail-upright/gcode-audit.json
 376b79af31232e1a8cc56192054e8bec03133f150f32139f3904cbaa16428b6a  v2/slicing/gyroid15-exploration/06-floor3-diagonal-rail-upright/geometry-review-NOT-MACHINE-READY.gcode
 8681e525d218cfe2534009ca2d6f092baa36870801807c2abfc8e7c4024a4d5b  v2/slicing/gyroid15-exploration/06-floor3-diagonal-rail-upright/info.stdout.log
 cf057ea03968247d004d402f3584b3e265bfdfa52f66ce5bbb37f8de2c1771f2  v2/slicing/gyroid15-exploration/06-floor3-diagonal-rail-upright/slice.stdout.log
-61dacc6fef8060a3d4ce8b6629b811263cc8db4f013115fcc68635f859f055fa  v2/slicing/gyroid15-exploration/audit-parser-fixture/first-layer-toolpaths.png
+7507ade54ebd23dc0e72e836ecec0e7199acbba29c13285b12dd45d0dbc42849  v2/slicing/gyroid15-exploration/audit-parser-fixture/first-layer-toolpaths.webp
 653ac69361556fdad4480eaf3d688de36eb3baa3655e9590aa3d134d9b966b84  v2/slicing/gyroid15-exploration/audit-parser-fixture/gcode-audit.json
 3e6ee05efa54ec867b3ae68b1ff956e4ef347266c363d4b716d6044c958e3aaf  v2/slicing/gyroid15-exploration/audit-parser-fixture/SYNTHETIC-NOT-SLICER-OUTPUT.gcode
 5b5fa4ece2d1cdb609b43a3d2572c824a419594b298518553192a68e1b1788ee  v2/slicing/gyroid15-exploration/audit-parser-self-check.json
@@ -225,8 +225,8 @@ af909dd73d1f5e93e5f6bfd8d46f6a9ca864d23d3b22be75c32ebcd262e9ba63  v2/slicing/gyr
 dae08e3dda4ece789b399eac4b0004d36dca12fe73b29ea79d3072152869714d  v2/slicing/gyroid15-exploration/prusa-help.txt
 b5485dff68b18c628f083cef42a529231d0874ea58af43a068bf1fc57896a658  v2/slicing/gyroid15-exploration/prusa-version.txt
 4ab995586a183de365fca017833d1e4ff6fd533c2661480632f5647af9939ca2  v2/slicing/gyroid15-exploration/run_review_slices.py
-483ebc558565caa6563a684665ef7fa8cdd3e8e1a8f1e700653e55d1a1ae7fcd  v2/slicing/gyroid15-exploration/SHA256SUMS
-9ae87f71f324649455072428ef52e9238528ec189ebc77430290d6167f899cac  v2/slicing/gyroid15-exploration/six-parts-first-layer-contact-sheet.png
+a0f8a18b704f2b9e4cdc96f85cb678ee3cc5f1aadf1434c2d325f8f49a8ae322  v2/slicing/gyroid15-exploration/SHA256SUMS
+e2770876a2f60efce89df839b4b355b6eddba21adb52559b38b93f3c9bc57a8c  v2/slicing/gyroid15-exploration/six-parts-first-layer-contact-sheet.webp
 2f5b6b856e90f10bc62367c978b990c01f4f6de2a3484572d144d27310ecf56e  v2/slicing/gyroid15-exploration/SLICE-REVIEW.md
 ad9c58c9fbf1436189fc37aa197642ec2b54cd2042aae36e7fe430e866ccd81f  v2/slicing/gyroid15-exploration/slicer-run-summary.json
 e7fa086a52ac7ab33cb33158ffde00aa6b40b3a3618059a98dfe8df89ce86178  v2/slicing/gyroid15-exploration/STAGING-MANIFEST.json
@@ -235,7 +235,7 @@ f63d22e899be9ce9232f9fb1230df9116ebe4f556c9e31620c6c30a6c9f6b85d  v2/slicing/gyr
 2e256b04fd30a821d25e737e2399123653dc081b42c49db43cfb15841360dddb  v2/slicing/solid100-confirmed/01-base-floor1-upright/audit.stdout.log
 0ccc7b417c6dd2ad6ec12e9c8c32489138b6b4c79174fcf71516e0d5112b0ca0  v2/slicing/solid100-confirmed/01-base-floor1-upright/bridge-location-diagnosis.json
 d50b84def53743572c16bacbc1eb2adb5a93e191c83f239a56a4a1e33ce18ad0  v2/slicing/solid100-confirmed/01-base-floor1-upright/commands-and-result.json
-32462757a9eb654e1565daeb18b0ec3be83aefd0cda288639646946951bac2f6  v2/slicing/solid100-confirmed/01-base-floor1-upright/first-layer-toolpaths.png
+f4b15711d98aff6fa167aa66e8d3d39c35405d191f426f43a104b596e5665d58  v2/slicing/solid100-confirmed/01-base-floor1-upright/first-layer-toolpaths.webp
 2045ae1034df43803b902e9a351eee428c471824121b78180a7c8d672ac5939d  v2/slicing/solid100-confirmed/01-base-floor1-upright/gcode-audit.json
 d454e64e6abfec6fccd2b8c16e8cd384fd4700d6766e83e66704faa81d1ec7e9  v2/slicing/solid100-confirmed/01-base-floor1-upright/geometry-review-NOT-MACHINE-READY.gcode
 f60c7b8a58ffb250a002734427729ba7bcf48f4a9d062524e582b0a759f868cc  v2/slicing/solid100-confirmed/01-base-floor1-upright/info.stdout.log
@@ -243,7 +243,7 @@ e7dcc6c712c2adbbe15b5532b36899d9c89dfd3cd891d872a6b06b93c4f2e172  v2/slicing/sol
 63dbfaf7a0f1a46427dab05eae992dc475c7c186719ddb4bea8609751ba2e2cb  v2/slicing/solid100-confirmed/02-floor2-slab-inverted/audit.stdout.log
 cebb6a1eed3ffbdd8186da22dfd5a0bbf8403e0f556b6b72a661ea3afaec25d0  v2/slicing/solid100-confirmed/02-floor2-slab-inverted/bridge-location-diagnosis.json
 093c324f48a8b25ea7935b4a750d999a84d106005b889c06792cb5505f6a26f2  v2/slicing/solid100-confirmed/02-floor2-slab-inverted/commands-and-result.json
-36d0e3aaa8fde8d879d67dad48a49f4e686ec3fafe4444958157b78c1bf839ac  v2/slicing/solid100-confirmed/02-floor2-slab-inverted/first-layer-toolpaths.png
+b7b17dc3e330a5cbfcdd41e00074d4a3fbf6937c802838daf8a6d8f4c3b65f31  v2/slicing/solid100-confirmed/02-floor2-slab-inverted/first-layer-toolpaths.webp
 68458868e95176195f533cdc5953513d0465edc29f6752d577a9ab08d3819e5a  v2/slicing/solid100-confirmed/02-floor2-slab-inverted/gcode-audit.json
 2701688837f769b06efb45e9a363003e8d4db0a6b5e3878156d0f97eda97180f  v2/slicing/solid100-confirmed/02-floor2-slab-inverted/geometry-review-NOT-MACHINE-READY.gcode
 0423bf61a3296bc01ae93c7ebd77b54ba803e5318fd8250a9975d989c4498c15  v2/slicing/solid100-confirmed/02-floor2-slab-inverted/info.stdout.log
@@ -251,7 +251,7 @@ e9cf3e7cdc3ca4f984c1bbe94eadfc3e1c7229f918205dc41e0187b86868c4ad  v2/slicing/sol
 a9b82e5771721dfbd8c93cf61ddb0d37cdf8d16e3b5eadb1469ea988ab9040ed  v2/slicing/solid100-confirmed/03-floor2-upper-upright/audit.stdout.log
 9254fe51694afed8dd270884bf04edaab33563f247522d10d66f33e268bbcd44  v2/slicing/solid100-confirmed/03-floor2-upper-upright/bridge-location-diagnosis.json
 59821a902d06727c074c315328f64b4642bce9c34431d3adbe65ff1a09a44766  v2/slicing/solid100-confirmed/03-floor2-upper-upright/commands-and-result.json
-e8e2a35245367be8e903959e5ae5219d1a9971e3489497f29a060ecb5af1d792  v2/slicing/solid100-confirmed/03-floor2-upper-upright/first-layer-toolpaths.png
+98d8b2666199048cbae9bce92e55aedf56f61b57c1693cef2de31cad5d22a70c  v2/slicing/solid100-confirmed/03-floor2-upper-upright/first-layer-toolpaths.webp
 dd4ecb5844745832c63a82877c259e41f46bb872786f40406cebad1091f00091  v2/slicing/solid100-confirmed/03-floor2-upper-upright/gcode-audit.json
 5e795c4d2749c5ab83a6933f8be8b13de32ede875e9dc145385bcff96d698387  v2/slicing/solid100-confirmed/03-floor2-upper-upright/geometry-review-NOT-MACHINE-READY.gcode
 d06bb21bde67146302e5dd92d6e58f1da9b5cbac1f183e733cca87a8b67b019d  v2/slicing/solid100-confirmed/03-floor2-upper-upright/info.stdout.log
@@ -259,7 +259,7 @@ d06bb21bde67146302e5dd92d6e58f1da9b5cbac1f183e733cca87a8b67b019d  v2/slicing/sol
 e557469b6a94be467a358b2bc9b4e7392f40d5fa2de5318ad23d912fc2baa3b9  v2/slicing/solid100-confirmed/04-floor3-slab-inverted/audit.stdout.log
 108235bc3e4e0f9781c6ce0b3bcbbf58a721d1cc0a7b11b95685512b322e2875  v2/slicing/solid100-confirmed/04-floor3-slab-inverted/bridge-location-diagnosis.json
 0d73023af9bbc96bcf0638953baa3f95ab5059b029de0de80688b3b6480754d5  v2/slicing/solid100-confirmed/04-floor3-slab-inverted/commands-and-result.json
-07db526c4eb8e4a489b26fc9aa3cdd54bc3126a3c101c94ec30a4956ac3ff543  v2/slicing/solid100-confirmed/04-floor3-slab-inverted/first-layer-toolpaths.png
+b024e1182b622fe13f0b28c54bc51015ef26419311002965058d3d91a36a211c  v2/slicing/solid100-confirmed/04-floor3-slab-inverted/first-layer-toolpaths.webp
 e80f7af9d43427536f3cb0dd457fe49d37d95af302233d0e55144358286e90c7  v2/slicing/solid100-confirmed/04-floor3-slab-inverted/gcode-audit.json
 cfd8c02f818ba976d5d4b21c204b87a41aeb205abe36625e46e058662d56e43d  v2/slicing/solid100-confirmed/04-floor3-slab-inverted/geometry-review-NOT-MACHINE-READY.gcode
 d82920fa9d98fd4d9facba1308e1f49848222271989d29e8ac1f2234fc9c550e  v2/slicing/solid100-confirmed/04-floor3-slab-inverted/info.stdout.log
@@ -267,7 +267,7 @@ b957976854e2ef981b06a0b475bd82b8a545a256ade85e9dff0076f08fac4302  v2/slicing/sol
 28ab0e75723c17122c4e26a43761b058cf3eff8cac078cfe02799c5a61a9db25  v2/slicing/solid100-confirmed/05-floor3-main-and-tower-upright/audit.stdout.log
 bc1ccd541ee9feda10d44d5d9c7c29ad36b5a74d11f62072f8a64558ed966362  v2/slicing/solid100-confirmed/05-floor3-main-and-tower-upright/bridge-location-diagnosis.json
 db5ddeea0d285518410899253b662ab0ba9e7fc0de2dc77a8bf4860c206db53e  v2/slicing/solid100-confirmed/05-floor3-main-and-tower-upright/commands-and-result.json
-ff5358f60bb7406f0d83e9e7c4bf5f427aa2db19f3d9aed3dd3ad0607fb7de27  v2/slicing/solid100-confirmed/05-floor3-main-and-tower-upright/first-layer-toolpaths.png
+ba2d914c08f47b56ab41e24501dc4f6131834ebbb24c0a56f12c55a5eea60197  v2/slicing/solid100-confirmed/05-floor3-main-and-tower-upright/first-layer-toolpaths.webp
 4da6b2fd03c1f901033b2d95f1b534bc81d6921fd0fc14c8793992650451ca19  v2/slicing/solid100-confirmed/05-floor3-main-and-tower-upright/gcode-audit.json
 ae6dd4de2530f2eb1c1df740c42caca60a950c7c432d770107d35ce87c91abc9  v2/slicing/solid100-confirmed/05-floor3-main-and-tower-upright/geometry-review-NOT-MACHINE-READY.gcode
 8f8aad440f03e7cce8b59b26e0b40e7bc248b3a7f3c9d25f79d7f893565ed655  v2/slicing/solid100-confirmed/05-floor3-main-and-tower-upright/info.stdout.log
@@ -275,7 +275,7 @@ ae6dd4de2530f2eb1c1df740c42caca60a950c7c432d770107d35ce87c91abc9  v2/slicing/sol
 f1ad0a2a88f0b121412f2fa6ab6c419bea9c626653a38e32aa1961628ce5aaca  v2/slicing/solid100-confirmed/06-floor3-diagonal-rail-upright/audit.stdout.log
 d2def65367a2031cda7403a80e0da975c53fb20b304129d727c8966f9e958291  v2/slicing/solid100-confirmed/06-floor3-diagonal-rail-upright/bridge-location-diagnosis.json
 738683e3ada11b27e776e7be1de8897b1df592c54a7d8933890b2198c45e3c25  v2/slicing/solid100-confirmed/06-floor3-diagonal-rail-upright/commands-and-result.json
-f1b337d654b27f6935107f31d106d47319f43368a20f4eca872f71f361048441  v2/slicing/solid100-confirmed/06-floor3-diagonal-rail-upright/first-layer-toolpaths.png
+06638f4b004a11d522775049bf5aa92fa7229a711b434fe32afca847cb4a994c  v2/slicing/solid100-confirmed/06-floor3-diagonal-rail-upright/first-layer-toolpaths.webp
 c76c8e4c64e0c2868560c502fc11814778eecb9b1ff02f7858513bcd6fc16ed2  v2/slicing/solid100-confirmed/06-floor3-diagonal-rail-upright/gcode-audit.json
 8e9c06872e7e3c16b605cb4664f0a3d28537aed55844f9f2d16192a5056f830d  v2/slicing/solid100-confirmed/06-floor3-diagonal-rail-upright/geometry-review-NOT-MACHINE-READY.gcode
 8681e525d218cfe2534009ca2d6f092baa36870801807c2abfc8e7c4024a4d5b  v2/slicing/solid100-confirmed/06-floor3-diagonal-rail-upright/info.stdout.log
@@ -299,8 +299,8 @@ af909dd73d1f5e93e5f6bfd8d46f6a9ca864d23d3b22be75c32ebcd262e9ba63  v2/slicing/sol
 dae08e3dda4ece789b399eac4b0004d36dca12fe73b29ea79d3072152869714d  v2/slicing/solid100-confirmed/prusa-help.txt
 b5485dff68b18c628f083cef42a529231d0874ea58af43a068bf1fc57896a658  v2/slicing/solid100-confirmed/prusa-version.txt
 9457e9bf172058ffab2da3e9992186c83cd1d23cb08d038ab1b0310364d6e34e  v2/slicing/solid100-confirmed/run_review_slices.py
-4822aac48bde14729ca21239409dfedc25921836cf0185ca7dd7a27d32bfe0c4  v2/slicing/solid100-confirmed/SHA256SUMS
-9ae87f71f324649455072428ef52e9238528ec189ebc77430290d6167f899cac  v2/slicing/solid100-confirmed/six-parts-first-layer-contact-sheet.png
+7dae6a049f49889f025ff12dd6cfcfa4c9287bd396f55a62b00b443e592feb7d  v2/slicing/solid100-confirmed/SHA256SUMS
+e2770876a2f60efce89df839b4b355b6eddba21adb52559b38b93f3c9bc57a8c  v2/slicing/solid100-confirmed/six-parts-first-layer-contact-sheet.webp
 1b8ea4e045ef01465462b6525ea59aabe39cc22f61d19b74693dad206c080ffd  v2/slicing/solid100-confirmed/SLICE-REVIEW.md
 ea7f6ffa26c3f185b9bb9b0577b565cfef2f3d3673159931de18c4209f6673e8  v2/slicing/solid100-confirmed/slicer-run-summary.json
 81d2cec7d8ca76f6e0d50ebfdc20be4ae5b790e4d1cd9f50fc2ca41c408418d9  v2/slicing/solid100-confirmed/STAGING-MANIFEST.json

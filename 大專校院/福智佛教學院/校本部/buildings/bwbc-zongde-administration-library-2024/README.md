@@ -37,12 +37,31 @@
 
 公開PNG僅移除明確白名單的File及時間／性能文字metadata。原IDAT、RGBA像素、色彩metadata和所有保留chunk完全不變；未重壓縮或改畫面。`render-manifest.json` 及 `metadata-cleanup-binding.json` 分別記錄公開圖與原圖的不同hash。原PNG的日期和耗時會隨執行改變，不能聲稱原PNG整檔bytes重現；獨立重渲另核像素／非變動metadata，以及相同清理後的公開PNG bytes。
 
-原碼在 `source/`，參數為 `parameters.json`；`models/v17/` 內有同hash源碼快照。先備妥Python3.12、requirements.txt套件、Blender4.3.2及g++，實際環境版本見 `toolchain.json`。從本資料夾執行，輸出使用全新目錄：
+原碼在 `source/`，參數為 `parameters.json`。`models/v17/` 內保存對應源碼快照。依 [toolchain.json](toolchain.json) 備妥 Python 3.12、requirements.txt 所列套件、Blender 4.3.2 及 g++。請從儲存庫根目錄依[歷史 QA 操作方式](../../../../../tools/README.md#歷史-qa)重現原渲染與套件驗證。
 
+```sh
+python tools/run_historical_qa.py \
+  "大專校院/福智佛教學院/校本部/buildings/bwbc-zongde-administration-library-2024" \
+  --ref a869584a4471594662703eb3fbfd2ce671f7b948 \
+  -- sh -ec '
     OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python source/build_model.py --output-dir models/rebuilt
     OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 blender -b -t 1 --python source/render_preview.py -- rebuilt
+'
+```
 
-上述渲染產生原始PNG；公開metadata整理及完整驗證重現入口見 `qa/README.md`。已驗證的bitwise重現範圍以本次實際工具鏈為限，不承諾不同Blender版本或硬體輸出相同bytes。
+原套件的 122 筆檔案、原始 PNG 及縮圖派生關係另以固定版本驗證。
+
+```sh
+python tools/run_historical_qa.py \
+  "大專校院/福智佛教學院/校本部/buildings/bwbc-zongde-administration-library-2024" \
+  --ref a869584a4471594662703eb3fbfd2ce671f7b948 \
+  --dependency "docs/display/bwbc/bwbc-zongde-administration-library-2024" \
+  --dependency "docs/display/catalog/70b63f6a79ced66a6876133b-640.webp" \
+  --cwd "docs/display/bwbc/bwbc-zongde-administration-library-2024" \
+  -- python -B verify.py
+```
+
+這些渲染在暫存副本產生原 PNG。原中繼資料整理與科學驗證見 [qa/README.md](qa/README.md)，逐位元重現的範圍以證據記錄的工具鏈為準。現行 WebP 可依[WebP 發布與校驗](../../../../../tools/README.md#webp-預覽發布與校驗)校驗。
 
 ## 數位檢查與限制
 

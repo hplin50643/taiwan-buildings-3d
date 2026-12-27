@@ -23,7 +23,7 @@
 
 現版核對根 color-mesh.npz、appearance.3mf、scene.blend 與十張 PNG；新 QA 在 qa-continuous-column/，現 hashes 為 CONTINUATION-SHA256SUMS。原 source、QA、checksum、manifest、ORIGINAL-PREVIEW 與下方歷史文字皆保留；其 96 面及前四分之一數量是舊版本，不作現版配色統計。新 3MF 使用精確原 float32 座標十進位與合法預設材料欄位，strict 零警告不等於製造保證。Blender 保留一個建築網格及原隱藏說明／背板（非列印幾何）。
 
-重建 python continuous-column-source/build_continuous.py；交換驗證 verify_exchange.py；Blender 執行 render_continuous.py，再執行 strip_previews.py 及 Blender verify_scene.py。rebuild-continuous-source.zip 隔離重建 NPZ／3MF／原色盤完全一致，不含私人照片。此為本地交付準備，不聲稱已上傳。
+重建 python continuous-column-source/build_continuous.py；交換驗證 verify_exchange.py；Blender 執行 render_continuous.py，再執行 strip_previews.py。原 PNG 的位元組驗證請用下方固定版本的命令。rebuild-continuous-source.zip 隔離重建 NPZ／3MF／原色盤完全一致，不含私人照片。此為本地交付準備，不聲稱已上傳。
 
 場景同步更新三項原屬性：source_mesh_sha256 對應新材質指派檔、scope 說明原 96 面保留與新增 144 柱身面推論，以及 scale 文字勘誤。原 build_model.py 第 115 行明確以 1.75 mm／名義公尺輸出，draft-parameters.json 同載此尺度；原 STL 實際 105×95.8999977112×130.1125030518 mm，原 independent-review.md 已明示規格為最大邊≤150 mm、沒有為湊150縮放。因此將含糊 independent150mm 標籤改為原作者尺度說明，不變換座標、不重新標尺、不宣稱實測比例。其餘原屬性、全部材質定義與幾何不變，palette.json 原 bytes 保留。未知建築後側中性與所有原嚴格工程例外仍有效；component／surface false 不因補色改寫。
 
@@ -57,3 +57,13 @@
 CTU Library Humanities 2002 partial color. Only the front quarter of four existing 48-gon entrance shafts receives nominal pink stone: 96 original triangles; 11322 unknown neutral. Original 11418 triangles and all 42 immutable files remain unchanged, no original OBJ exists. No fluting or geometric repair is added.
 
 SOURCE-COLOR APPROVAL ONLY. Format and unchanged-geometry identity checks do not certify all original geometry or printability. Original component/surface strict false values, downward crown-foot control 1.4874984741mm versus required 1.75mm, author83/independent215 short first chords, and 24 first segments of0.7424642782mm followed by a real0.0048272640mm air gap remain unchanged.328 means cross-layer samples, not structures. Original finite-root exceptions do not establish global minimum thickness or support-free printing. Retain flattened lantern/crown/gable approximations and no physical-print limitation. Consult unchanged independent-review.md and original structured QA. No2026/single-date survey claim; no public source photos; count_delta=0.
+
+## 固定版本的 PNG 渲染校驗
+
+從儲存庫根目錄執行。歷史 QA 在暫存副本中還原已交付的 PNG，再比對原腳本指定的位元組。
+現行 WebP 另以套件發布清單核對。
+
+```sh
+python3 tools/run_historical_qa.py '大專校院/建國科技大學/校本部/buildings/ctu-library-humanities-2002' --ref a869584a4471594662703eb3fbfd2ce671f7b948 -- blender -b --python-exit-code 1 --python continuous-column-source/verify_scene.py
+python3 tools/verify_webp_publication.py --package '大專校院/建國科技大學/校本部/buildings/ctu-library-humanities-2002'
+```

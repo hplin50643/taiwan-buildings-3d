@@ -27,7 +27,7 @@
 
 現版提供 [STL](model.stl)、[彩色 3MF](appearance.3mf)、[Blender 場景](scene.blend)與 `color-mesh.npz`；十視角校驗 PNG 原檔保留。現版模型的驗證在 `qa-continuous-caprim/`，現行校驗使用 [CONTINUATION-SHA256SUMS](CONTINUATION-SHA256SUMS)，[舊版校驗範圍](CHECKSUM-SCOPE.md)僅供歷史參照。3MF 使用原 float32 精確座標與合法物件材料預設，零 strict 警告。Blender 保留一個建築網格及原隱藏說明／背板（非列印幾何）。原 `COLOR-*`、`REAR-TOWER-*`、`appearance-materials.json`、source、舊 checksum/manifest 及下面舊說明全為歷史記錄，包含較早只有 260 屋頂面版本的過時數量，不作現版配色判定，沒有覆寫。
 
-重建 `python continuous-caprim-source/build_continuous.py`，交換驗證 `verify_exchange.py`；Blender 執行 `render_continuous.py`，再執行 `strip_previews.py` 和 Blender `verify_scene.py`。`rebuild-continuous-source.zip` 可隔離精確重建網格、3MF、原色盤且重新交換驗證，不含私人照片。先前局部材色延續不因本次預覽格式更新而改變。
+重建 `python continuous-caprim-source/build_continuous.py`，交換驗證 `verify_exchange.py`；Blender 執行 `render_continuous.py`，再執行 `strip_previews.py`。原 PNG 的位元組驗證請用下方固定版本的命令。`rebuild-continuous-source.zip` 可隔離精確重建網格、3MF、原色盤且重新交換驗證，不含私人照片。先前局部材色延續不因本次預覽格式更新而改變。
 
 場景僅同步更新 source_mesh_sha256 以對應本次含材質指派的 color-mesh.npz，並更新 scope，明示保留原 536 色面、160 外帽垂直環邊面同乳白推論，水平屋頂與內邊不變。原照片近似／簡化幾何與未知建築後側中性限制保留；不代表整頂染白、逐面照片證實、2026 現況或實體試印保證；其餘原屬性、全部材質定義與幾何不變。三槽 palette.json 原 bytes 完全保留。
 
@@ -71,3 +71,13 @@
 Partial roof-and-rear-tower update:260original upper-skin triangles (130 per factory) nominal gray metal;276 original rear round tower side faces nominal offwhite; 9126 neutral. Unseen cylindrical-wall continuity inferred. Inverse original +/-18-degree transforms and all-vertex finite 48-chord roof-facet tests; no centroid selection or infinite-plane extension. Original Boolean clipping retained. Thick eaves, vertical ends, undersides, mixed yellow/white teaching walls and gray bases, window backs mixing mullions/reflections, other towers, solid canopy proxies and unknown surfaces neutral. Neutral is not observed gray; evidence boundaries are not real material seams. One connected teaching/factory group, not three deliveries.9662originaltriangles, STL/build bytes and dimensions unchanged/count_delta0. No immutable OBJ exists. Four actual reference photographs viewed privately; capture dates unknown, no2026current or surveyed accuracy claim. No photo textures/public source images/commercial rights assumption. Not test-printed; three display materials are not a validated four-filament project.
 
 > 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%8B%A4%E7%9B%8A%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E5%A4%AA%E5%B9%B3%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ncut-machine-tool-complex/README.md)。
+
+## 固定版本的 PNG 渲染校驗
+
+從儲存庫根目錄執行。歷史 QA 在暫存副本中還原已交付的 PNG，再比對原腳本指定的位元組。
+現行 WebP 另以套件發布清單核對。
+
+```sh
+python3 tools/run_historical_qa.py '大專校院/國立勤益科技大學/太平校本部/buildings/ncut-machine-tool-complex' --ref a869584a4471594662703eb3fbfd2ce671f7b948 -- blender -b --python-exit-code 1 --python continuous-caprim-source/verify_scene.py
+python3 tools/verify_webp_publication.py --package '大專校院/國立勤益科技大學/太平校本部/buildings/ncut-machine-tool-complex'
+```

@@ -44,7 +44,7 @@
 
 一般／`-O` 各有 aggregate 26、原描述與 flag 30、archive 65、PNG 10、本件 mapping 32、固定案例後檢 24 項控制。幾何正負控制與相交廣相對照另附完整結構化輸入／輸出。改色、位置、插值、mapping、socket 或連線等變造必須被拒絕。固定案例後檢的政策控制不代替真幾何執行。
 
-所有本件 fresh 與正式作者／獨立 run 所引用的合成控制，以 `controls/controls.tar.xz` 和逐成員 index 集中保存，安全驗證／解包／逐 byte 重建均經一般與 `-O` 驗證。刻意損壞的壓縮拒絕 fixture 保留原 bytes；symlink 提取負例不跟隨、只記錄描述與生成方式。routine stdout/stderr 保留私人 hash，不散佈數千個 fixture。
+所有本件 fresh 與正式作者／獨立 run 所引用的合成控制，以 [固定版本的控制封包](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%AB%98%E9%9B%84%E9%86%AB%E5%AD%B8%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/kmu-library-two-early/qa/controls/controls.tar.xz) 和逐成員 index 集中保存，安全驗證／解包／逐 byte 重建均經一般與 `-O` 驗證。刻意損壞的壓縮拒絕 fixture 保留原 bytes；symlink 提取負例不跟隨、只記錄描述與生成方式。routine stdout/stderr 保留私人 hash，不散佈數千個 fixture。
 
 ## 歷史與製造限制
 

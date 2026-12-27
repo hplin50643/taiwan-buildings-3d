@@ -21,9 +21,21 @@ STL SHA-256：`f93ed0ab95e13707d390f480174f63e31086b48041fc7a7a873975cad8892a8c`
 - 獨立 normal / optimized：[independent/geometry/](independent/geometry/)
 - 場景與九圖：[independent/source-scene-audit.json](independent/source-scene-audit.json)、[independent/blend-rerender-audit.json](independent/blend-rerender-audit.json)
 - 完整科學 producer JSON、CSV、逐 Polygon 詳情與精確事件均保留原 byte；公開複製清單見 [PUBLICATION-BINDING.json](PUBLICATION-BINDING.json)。
-- 完整最終 synthetic 證據壓在 [controls/controls.tar.xz](controls/controls.tar.xz)，搭配 [controls/controls-index.json](controls/controls-index.json)，不把數千 fixture 散放。封包已在 normal/-O 驗證，安全解包，兩模式重建 bytes 一致。
+- 完整最終 synthetic 證據壓在 [controls/controls.tar.xz](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E5%B8%82%E7%AB%8B%E5%A4%A7%E5%AD%B8/%E5%A4%A9%E6%AF%8D%E6%A0%A1%E5%8D%80/buildings/utaipei-tianmu-gymnasium-a-2012/qa/controls/controls.tar.xz)，搭配 [controls/controls-index.json](controls/controls-index.json)，不把數千 fixture 散放。封包已在 normal/-O 驗證，安全解包，兩模式重建 bytes 一致。
 
-在 qa 目錄執行 `python -B tools/archive_verify.py --archive controls/controls.tar.xz --index controls/controls-index.json --out NEW_CONTROL_TREE`，輸出路徑須全新且父目錄由使用者擁有、非群組或其他人可寫。其後可依封包的 ARCHIVE-SCOPE.json 重播工具正負控制；解包樹保留作者 final-v6 與獨立 independent/geometry 的完整 run controls。聚合、CSV旗標、封包、PNG 每模式分別 26、30、65、10 項皆過。各模型模式另含 12 個通用 fixture／30 次 gate 子執行，以及 2,736 個精確 predicate、36 個 AABB 暴力比對與48個相交子程序控制。
+請從儲存庫根目錄依[歷史 QA 操作方式](../../../../../../tools/README.md#歷史-qa)還原固定版本，將原封包和對應索引一起驗證。
+
+```sh
+python tools/run_historical_qa.py \
+  "大專校院/臺北市立大學/天母校區/buildings/utaipei-tianmu-gymnasium-a-2012" \
+  --ref a869584a4471594662703eb3fbfd2ce671f7b948 \
+  --cwd "大專校院/臺北市立大學/天母校區/buildings/utaipei-tianmu-gymnasium-a-2012/qa" \
+  -- python -B tools/archive_verify.py --archive controls/controls.tar.xz --index controls/controls-index.json --out NEW_CONTROL_TREE
+```
+
+這次執行的解包輸出位於暫存副本；需要逐項檢視時，可在同一次執行中讀取輸出，或在另建的固定版本副本重現。
+
+輸出路徑須全新且父目錄由使用者擁有、非群組或其他人可寫。其後可依封包的 ARCHIVE-SCOPE.json 重播工具正負控制；解包樹保留作者 final-v6 與獨立 independent/geometry 的完整 run controls。聚合、CSV旗標、封包、PNG 每模式分別 26、30、65、10 項皆過。各模型模式另含 12 個通用 fixture／30 次 gate 子執行，以及 2,736 個精確 predicate、36 個 AABB 暴力比對與48個相交子程序控制。
 
 ## 必須保留的限制
 

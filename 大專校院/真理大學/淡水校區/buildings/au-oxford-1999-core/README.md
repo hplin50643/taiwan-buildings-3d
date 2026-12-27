@@ -50,7 +50,7 @@
 - [render_preview.py](render_preview.py)：直接讀交付STL，生成7張PNG與Blend；[preview-provenance.json](preview-provenance.json) 綁定STL及PNG雜湊。
 - [sources.json](sources.json)：官方URL、年代、頁次、各特徵依據與未知範圍。原報告及照片不隨公開包散布。
 - [validation.json](validation.json)、[layer-component-check.json](layer-component-check.json)、[thin-feature-check.json](thin-feature-check.json)、[void-check.json](void-check.json)：完整數值檢查。
-- [qa-summary.json](qa-summary.json)、[THIN-FEATURES.md](THIN-FEATURES.md)、[實測尖塔截面](qa/ornament-sections.png)、[端飾連接／寬度射線](ornament-check.json)、[SHA256SUMS](SHA256SUMS)：驗收摘要、薄件注意及逐檔雜湊。
+- [qa-summary.json](qa-summary.json)、[THIN-FEATURES.md](THIN-FEATURES.md)、[實測尖塔截面](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%9C%9F%E7%90%86%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E5%8D%80/buildings/au-oxford-1999-core/qa/ornament-sections.png)、[端飾連接／寬度射線](ornament-check.json)、[SHA256SUMS](SHA256SUMS)：驗收摘要、薄件注意及逐檔雜湊。
 
 重建及重新驗證須在工作副本進行，不覆寫凍結版本。安裝requirements.txt後執行 `python build_model.py`；使用Blender 4.3.2執行 `blender -b -t 4 -P render_preview.py`。再依序執行 `python validate_model.py`、`python check_thin_features.py`、`python check_layer_components.py`、`python check_voids.py`、`python check_ornaments.py`、`python render_sections.py`、`python test_fail_closed.py`、`python verify_package.py`。亦可用 `python run_all_checks.py` 一次重跑主要數位QA。截面圖程式使用Noto Sans CJK字型（Linux常用fonts-noto-cjk套件）。校驗採原STL，不修補後掩蓋失敗。
 

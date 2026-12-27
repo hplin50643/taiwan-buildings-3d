@@ -34,6 +34,6 @@
 
 ## 對實際網格的補充驗證
 
-[指定截面圖](qa/ornament-sections.png)由交付STL直接抽取，沒有把源參數方形當成檢測結果。翼端飾z50.271mm實測1.176096×1.176093mm；中央十字桿z63.071mm實測1.200000×1.199999mm。
+[指定截面圖](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%9C%9F%E7%90%86%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E5%8D%80/buildings/au-oxford-1999-core/qa/ornament-sections.png)由交付STL直接抽取，沒有把源參數方形當成檢測結果。翼端飾z50.271mm實測1.176096×1.176093mm；中央十字桿z63.071mm實測1.200000×1.199999mm。
 
 [ornament-check.json](ornament-check.json)另量6支屋脊端飾及中央尖塔：在閉合頂面下0.001mm處，以正負X／Y射線取得實際寬度，端飾最小約1.15014mm、中央桿約1.2mm。7支構件根部向頂端的軸向射線均連續，無中途空隙；整體仍以單一連通表面與vertex-link檢查排除分離殼。這是指定位置與方向的測試，不能擴張成全表面最小厚度保證。

@@ -72,7 +72,7 @@ web 實訪官方平面／命名／樓層頁成功。官方 JPEG 直連未由 web
 
 另外只執行渲染原碼的 `create_scene()`，不呼叫它的 save/render main，比對實際物件／世界變換、單位、完整逐面材質、shader 顏色、相機、燈光、world、渲染及顯示設定；與保存場景完全一致。原碼的八個 literal view 定義也與 manifest 完全相同。八 PNG、scene／STL manifest SHA 全匹配。
 
-僅用已存前視相機與設定獨立重渲 **一張**，1000×780 解碼 RGBA 共 780,000 像素與候選完全相同，差異像素 0、最大通道差 0。PNG bytes 因 Date／File／RenderTime metadata 不同而不同；未把這說成八圖全部重渲染或 Blender byte 重建。見 [場景／重建結果](scene-evidence/rebuild-scene.json)、[像素比較](scene-evidence/independent-front-pixel-comparison.json)、[獨立前視](scene-evidence/independent-front.png)。
+僅用已存前視相機與設定獨立重渲 **一張**，1000×780 解碼 RGBA 共 780,000 像素與候選完全相同，差異像素 0、最大通道差 0。PNG bytes 因 Date／File／RenderTime metadata 不同而不同；未把這說成八圖全部重渲染或 Blender byte 重建。見 [場景／重建結果](scene-evidence/rebuild-scene.json)、[像素比較](scene-evidence/independent-front-pixel-comparison.json)、[獨立前視](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/aeust-chengqin-2021/qa/release-review/scene-evidence/independent-front.png)。
 
 ## 失敗留存、交付與決定
 

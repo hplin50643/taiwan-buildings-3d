@@ -15,7 +15,7 @@
 | 背向 | 上視 | 外觀檔案 |
 | ![背向](appearance/rear.webp) | ![上視](appearance/top.webp) | [3MF](appearance.3mf) · [Blender](appearance.blend) |
 
-[左側檢查](appearance/left.png) · [右側檢查](appearance/right.png) · [同相機原正面](appearance-review-v2/original-front.png) · [同相機原背面](appearance-review-v2/original-rear.png)
+[左側檢查](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-wenhui/appearance/left.png) · [右側檢查](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-wenhui/appearance/right.png) · [同相機原正面](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-wenhui/appearance-review-v2/original-front.png) · [同相機原背面](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-wenhui/appearance-review-v2/original-rear.png)
 
 [本版面域與外觀審核](appearance-review-v2/color-continuity-review.json)。[來源與範圍](APPEARANCE.md)。原四張模型圖保留檔案、不再放於 README；原幾何及列印警告不變。
 

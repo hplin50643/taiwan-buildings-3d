@@ -21,7 +21,7 @@
 
 2672面仍中性：磚牆、窗玻璃代理、北側金屬斜遮陽片、屋頂、耳狀外框、梁板與其他面不變。原柱數/形狀/間距的規則化近似保留，不追認精確實物。正確物件名 NTUE MoNTUE partial color，既有 VERSION-2-OBJECT-NAME-ERRATUM.json 原樣保留，不回退舊誤名。所有歷史QA/source/checksum原字節保留，以下原文/舊288面數據為歷史快照。
 
-原68採樣層、最大0.8mm開運算損失0.0008822712874171544、零超1%層等工程限制原樣保留，不升級為薄壁、耗材、切片、支撐或實體試印保證。新 qa-continuous-column 含兩份獨審、strict3MF零警告與材料往返、Blender材質與頂點編輯存檔重開、原scene重渲染精確、ZIP孤立重建、歷史保護及10圖親看。重建 python continuous-column-source/build_continuous.py，交換verify_exchange.py，Blender render_continuous.py、strip_previews.py、Blender verify_scene.py。原色盤名稱的outward是歷史標籤不改字節，本次範圍見新域。此是本地交付包，不代表已上傳。
+原68採樣層、最大0.8mm開運算損失0.0008822712874171544、零超1%層等工程限制原樣保留，不升級為薄壁、耗材、切片、支撐或實體試印保證。新 qa-continuous-column 含兩份獨審、strict3MF零警告與材料往返、Blender材質與頂點編輯存檔重開、原scene重渲染精確、ZIP孤立重建、歷史保護及10圖親看。重建 python continuous-column-source/build_continuous.py，交換verify_exchange.py，Blender 執行 render_continuous.py，再執行 strip_previews.py。原 PNG 的位元組驗證請用下方固定版本的命令。原色盤名稱的outward是歷史標籤不改字節，本次範圍見新域。此是本地交付包，不代表已上傳。
 
 ---
 ## 原版歷史文件（原色數288面）
@@ -62,3 +62,13 @@ Partial only:288 complete outward original24gon column faces mediumgray;2960 unv
 ## 版本 2 名稱勘誤
 
 3MF 與 Blender 物件顯示名稱統一更正為「NTUE MoNTUE partial color」，並同步匯出、渲染與驗證程式的名稱。場景重新開啟與保存後，除物件名稱及非渲染執行期記錄外，網格、材質、變換、相機、燈光與字幕語義完全相同；場景檔案雜湊因此更新。原 STL、材色陣列與十張預覽位元不變，未重新渲染。原有局部補色及未試印限制不變。
+
+## 固定版本的 PNG 渲染校驗
+
+從儲存庫根目錄執行。歷史 QA 在暫存副本中還原已交付的 PNG，再比對原腳本指定的位元組。
+現行 WebP 另以套件發布清單核對。
+
+```sh
+python3 tools/run_historical_qa.py '大專校院/國立臺北教育大學/臺北校區/buildings/ntue-montue' --ref a869584a4471594662703eb3fbfd2ce671f7b948 -- blender -b --python-exit-code 1 --python continuous-column-source/verify_scene.py
+python3 tools/verify_webp_publication.py --package '大專校院/國立臺北教育大學/臺北校區/buildings/ntue-montue'
+```

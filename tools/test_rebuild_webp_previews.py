@@ -105,6 +105,15 @@ class WebPRebuildTest(unittest.TestCase):
             migration.rebuild(self.package, [VIEW], self.output, self.command, publication=records)
         self.assertFalse(self.output.exists())
 
+    def test_creates_missing_output_parent_only_in_scratch(self):
+        (self.package / VIEW).unlink()
+        self.views.rmdir()
+
+        migration.rebuild(self.package, [VIEW], self.output, self.command)
+
+        self.assertTrue((self.output / VIEW.with_suffix(".webp")).is_file())
+        self.assertFalse(self.views.exists())
+
     def test_existing_output_and_failed_command_are_safe(self):
         self.output.mkdir()
         sentinel = self.output / "keep.txt"

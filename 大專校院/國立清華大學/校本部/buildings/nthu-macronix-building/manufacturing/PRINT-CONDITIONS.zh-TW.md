@@ -14,7 +14,7 @@
 
 先儲存一份 3MF 工作檔，記錄切片器版本、模型 SHA、原／變體、尺寸、方向、設備、噴嘴、主材料、支撐材料與所用設定檔。從實際設備及材料已校準設定出發；本文沒有經驗證的通用溫度、速度、層高、橋接長度或支撐間隙。
 
-![A-G region map](region-map.png)
+![A-G region map](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-macronix-building/manufacturing/region-map.png)
 
 圖中琥珀色外框是待檢視區，藍色 G 是連續路徑檢查區；紅色 F 是各路線均禁支撐的微縫。C 細部圖的紅斜線代表新增實心填料，不代表整個 C 區禁止支撐。原版 C 只有背槽受上述硬支撐限制。
 

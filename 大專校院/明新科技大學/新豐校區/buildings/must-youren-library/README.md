@@ -62,7 +62,7 @@ NW後長帶21×5m、NE側短塊13.4×2.7m依同圖端點量級放置在相鄰近
 
 ## 重現與檔案
 
-依requirements.txt安裝環境及Blender 4.3.2，執行`python build_model.py`、`blender -b -t 4 -P render_preview.py`及`python run_all_checks.py`。預覽文字只標示來源限制，不改STL幾何。
+依requirements.txt安裝環境及Blender 4.3.2，執行`python build_model.py`、`blender -b -t 4 -P render_preview.py`。舊版全套 QA 的輸入條件見下方。預覽文字只標示來源限制，不改STL幾何。
 
 - [STL](model.stl)、[Blend](scene.blend)、[原創參數](build_model.py)
 - [原網格／重建／PNG驗證](validation.json)、[逐層](layer-opening-check.json)、[逐原Polygon](detailed-component-check.json)
@@ -77,3 +77,19 @@ NW後長帶21×5m、NE側短塊13.4×2.7m依同圖端點量級放置在相鄰近
 原頂點0.41mm區外損失最高0.000511942012mm²；只為辨識真轉角而去除0.00001mm內共線細分點後，同樣0.41mm區外最高0.001187490485mm²／原構件0.03011838706%，保留兩種口徑，不能概稱純角零損。這是指定有限薄細節與根證據的特例，非全方向壁厚、強度或印製保證；細拱、窗框、門格和懸挑需實際切片、支撐與拆除評估，不得任意縮小，未實體試印。
 
 > 現行預覽請依 [WebP 校驗](../../../../../tools/README.md) 核對。涉及原始 PNG 或舊文件的 QA，請沿用各紀錄指定的固定版本。[本頁遷移前版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E6%96%B0%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%96%B0%E8%B1%90%E6%A0%A1%E5%8D%80/buildings/must-youren-library/README.md)。
+
+## 現行 WebP 校驗與歷史 QA
+
+請在儲存庫根目錄核對本套件的現行 WebP。
+
+```sh
+python3 tools/verify_webp_publication.py --package '大專校院/明新科技大學/新豐校區/buildings/must-youren-library'
+```
+
+舊版 `run_all_checks.py` 逐檔核對原始 PNG。可讀的固定版本 `a869584a` 中，`previews/rear.png` 與 `previews/top.png` 的 SHA-256 已和原 `render-manifest.json` 的紀錄不符。這項差異在遷移前的 `cd2d74ae` 已存在，目前未核實可完整重跑的原始封存。
+
+如取得含完整套件且原 PNG 與清單一致的封存，請以可信的封存 SHA-256 設定 `QA_ARCHIVE_SHA256`，並以封存路徑設定 `QA_ARCHIVE`，再從儲存庫根目錄執行原命令。
+
+```sh
+python3 tools/run_historical_qa.py '大專校院/明新科技大學/新豐校區/buildings/must-youren-library' --archive "$QA_ARCHIVE" --archive-sha256 "$QA_ARCHIVE_SHA256" -- python run_all_checks.py
+```

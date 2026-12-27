@@ -43,7 +43,7 @@ python -B qa/render-tools/run_source_render_verification.py \
   --out "$PWD/qa/render-check/fresh" --rerender
 ```
 
-工具有本件兩個院內視圖名稱與固定 projection/lens 的最小適配。原／新 hash 綁定保留於 qa/render-adaptation/ADAPTATION-BINDING.json；原工具與完整 diff 以原 byte 收在 qa/controls/controls.tar.xz 的 author-render-tool-update/。它不接受任意相機值；projection、lens、缺圖、多圖變造控制須拒絕。已驗 Noise mapping／ColorMapping、內建色帶集合狀態保留，雖然此件僅用純色 Principled。
+工具有本件兩個院內視圖名稱與固定 projection/lens 的最小適配。原／新 hash 綁定保留於 qa/render-adaptation/ADAPTATION-BINDING.json；原工具與完整 diff 以原 byte 收在[固定版本的控制封包](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%AE%8F%E5%9C%8B%E5%BE%B7%E9%9C%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hdut-hanjian-building/qa/controls/controls.tar.xz)的 `author-render-tool-update/` 目錄。它不接受任意相機值；projection、lens、缺圖、多圖變造控制須拒絕。已驗 Noise mapping／ColorMapping、內建色帶集合狀態保留，雖然此件僅用純色 Principled。
 
 公開 PNG 以 qa/render-tools/sanitize_png_previews.py 的白名單處理，不能轉檔、重壓、改 gamma、RGBA 或其他色彩 chunks。metadata-cleanup-binding.json 保留原／公開 hash 及逐圖視覺資料不變證據。
 
@@ -53,4 +53,4 @@ python -B qa/render-tools/run_source_render_verification.py \
 
 ## 完整控制證據封裝
 
-大量控制 fixture 與觀測以無損 controls.tar.xz 提供，包含作者與獨立檢查的正／負例，不以摘要取代原數據。qa/controls 的 index、packaging-result 與 author-archive-coverage-v14.json 逐檔列出邏輯來源、member、bytes／SHA256；作者另以 qa/publication/AUTHOR-ARCHIVE-COVERAGE-VERIFICATION.json 核對 413 份原件與 archive member 完全同 byte。控制摘要保留直接檔案；正式原模型的 raw、每層 Polygon、dense CSV、flags、exact contact、原 hex 補證則直接保留在原路徑。需讀取封裝內容時，使用隨包已驗的安全解包工具與 index，勿未檢驗就直接展開任意 tar。
+大量控制 fixture 與觀測保存於[固定版本的控制封包](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%AE%8F%E5%9C%8B%E5%BE%B7%E9%9C%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hdut-hanjian-building/qa/controls/controls.tar.xz)，包含作者與獨立檢查的正／負例，不以摘要取代原數據。qa/controls 的 index、packaging-result 與 author-archive-coverage-v14.json 逐檔列出邏輯來源、member、bytes／SHA256；作者另以 qa/publication/AUTHOR-ARCHIVE-COVERAGE-VERIFICATION.json 核對 413 份原件與 archive member 完全同 byte。控制摘要保留直接檔案；正式原模型的 raw、每層 Polygon、dense CSV、flags、exact contact、原 hex 補證則直接保留在原路徑。需讀取封裝內容時，使用隨包已驗的安全解包工具與 index，勿未檢驗就直接展開任意 tar。

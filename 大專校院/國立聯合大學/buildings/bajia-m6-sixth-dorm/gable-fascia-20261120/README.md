@@ -8,7 +8,7 @@
 
 兩張局部 WebP 與原 1100 × 800 PNG 的解碼 RGBA 像素完全相同。原 PNG 保留供位元組校驗與配對重建。
 
-[校正前局部 PNG](before-eave-detail.png?raw=true) · [校正後局部 PNG](after-eave-detail.png?raw=true) · [校正前整體](before-overview.png) · [校正後整體](after-overview.png) · [色彩 3MF](model-colored.3mf) · [可編輯 Blender](scene.blend) · [原 STL](../model.stl) · [新檔校驗](SHA256SUMS)
+[校正前局部 PNG](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%81%AF%E5%90%88%E5%A4%A7%E5%AD%B8/buildings/bajia-m6-sixth-dorm/gable-fascia-20261120/before-eave-detail.png?raw=true) · [校正後局部 PNG](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%81%AF%E5%90%88%E5%A4%A7%E5%AD%B8/buildings/bajia-m6-sixth-dorm/gable-fascia-20261120/after-eave-detail.png?raw=true) · [校正前整體](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%81%AF%E5%90%88%E5%A4%A7%E5%AD%B8/buildings/bajia-m6-sixth-dorm/gable-fascia-20261120/before-overview.png) · [校正後整體](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%81%AF%E5%90%88%E5%A4%A7%E5%AD%B8/buildings/bajia-m6-sixth-dorm/gable-fascia-20261120/after-overview.png) · [色彩 3MF](model-colored.3mf) · [可編輯 Blender](scene.blend) · [原 STL](../model.stl) · [新檔校驗](SHA256SUMS)
 
 ## 對位及未改範圍
 

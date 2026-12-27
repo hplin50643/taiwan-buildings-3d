@@ -6,6 +6,6 @@ v3 的有限範圍獨立驗證完成；原每模式 1 旗標與 strict false 保
 - [結果 JSON](independent/QA-RESULT.json)
 - [公開原 byte 與省略 hash 清單](PUBLICATION-BINDING.json)
 - [全部終端證據覆蓋](EVIDENCE-COVERAGE.json)
-- [controls archive](controls/controls.tar.xz)、[索引](controls/controls-index.json)
+- [controls archive](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E9%86%AB%E5%AD%B8%E5%A4%A7%E5%AD%B8/%E4%BF%A1%E7%BE%A9%E6%A0%A1%E5%8D%80/buildings/tmu-teaching-building-restored/qa/controls/controls.tar.xz)、[索引](controls/controls-index.json)
 
 公開的 producer JSON/CSV/逐 Polygon/精確事件為原 bytes。數千控制 fixture 集中在可安全重播封包；只省略例行 log/非一般檔控制產物並明列 hash。原 freeze 的私人來源 hash 僅作綁定，不代表所有原始檔隨包。正式發布的九張 PNG 與作者清理版逐 byte 相同，原 Blend 九圖各只獨立重渲一次。

@@ -30,7 +30,7 @@
 
 原4346頂點、8688三角面及含底座150×110×47.70mm保留，詳見[逐頂點與逐面驗證](appearance-review-v2/model-verification.json)。3MF與Blender逐頂點、逐三角及逐面材質相符；[乾淨重建檢查](appearance-review-v2/clean-rebuild-equality.json)。原model.stl、scene.blend、build_model.py、previews及歷史幾何QA不改。
 
-七張appearance圖片由交付實網格渲染，無圖內文字、文字物件或stamp。前後對照見[原正面](appearance-review-v2/before-front.png)、[原背面](appearance-review-v2/before-rear.png)，與新版同視角比較。舊appearance-review為歷史v1審核，不冒充本輪。
+七張appearance圖片由交付實網格渲染，無圖內文字、文字物件或stamp。前後對照見[原正面](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E6%9D%B1%E5%A4%A7%E5%AD%B8/%E7%9F%A5%E6%9C%AC%E6%A0%A1%E5%8D%80/buildings/zhiben-first-dormitory/appearance-review-v2/before-front.png)、[原背面](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E6%9D%B1%E5%A4%A7%E5%AD%B8/%E7%9F%A5%E6%9C%AC%E6%A0%A1%E5%8D%80/buildings/zhiben-first-dormitory/appearance-review-v2/before-rear.png)，與新版同視角比較。舊appearance-review為歷史v1審核，不冒充本輪。
 
 重建：把原scene.blend、model.stl與build_appearance.py放同目錄，執行 `blender -b -t 1 --python-exit-code 1 -P build_appearance.py`；加 `-- --skip-render` 可只重建模型。使用Blender4.3.2、96samples、單線程、關閉denoise。
 
