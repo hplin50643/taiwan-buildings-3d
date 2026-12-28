@@ -4,8 +4,8 @@
 
 | 實際模型 | 實際模型 | 實際模型 |
 | :---: | :---: | :---: |
-| [![主視角](../../../../../docs/display/catalog/91ef9ea1d76d29a6fde71732-640.webp)](previews/front.webp?raw=true)<br>主視角 | [![主入口立面](previews/readme-front_elevation-640.webp)](previews/front_elevation.webp?raw=true)<br>主入口立面 | [![推定另一短端局部](previews/readme-inferred_rear-640.webp)](previews/inferred_rear.webp?raw=true)<br>推定另一短端局部 |
-| [![遮蔽長側中性處理](previews/readme-neutral_long_side-640.webp)](previews/neutral_long_side.webp?raw=true)<br>遮蔽長側中性處理 | [![頂視圖](previews/top.webp)](previews/top.webp?raw=true)<br>頂視圖 | [![方罩細節](previews/roof_detail.webp)](previews/roof_detail.webp?raw=true)<br>方罩細節 |
+| [<img src="../../../../../docs/display/catalog/91ef9ea1d76d29a6fde71732-640.webp" alt="主視角" width="240">](previews/front.webp?raw=true)<br>主視角 | [<img src="previews/readme-front_elevation-640.webp" alt="主入口立面" width="240">](previews/front_elevation.webp?raw=true)<br>主入口立面 | [<img src="previews/readme-inferred_rear-640.webp" alt="推定另一短端局部" width="240">](previews/inferred_rear.webp?raw=true)<br>推定另一短端局部 |
+| [<img src="previews/readme-neutral_long_side-640.webp" alt="遮蔽長側中性處理" width="240">](previews/neutral_long_side.webp?raw=true)<br>遮蔽長側中性處理 | [<img src="previews/top.webp" alt="頂視圖" width="240">](previews/top.webp?raw=true)<br>頂視圖 | [<img src="previews/roof_detail.webp" alt="方罩細節" width="240">](previews/roof_detail.webp?raw=true)<br>方罩細節 |
 
 其中 4 張改用最長邊 640 像素的 WebP 縮圖。點圖可開啟對應的原尺寸檔；無損 WebP 保留原 PNG 的完整 RGBA 像素。[替換前的預覽目錄](https://github.com/hplin50643/taiwan-buildings-3d/tree/2eea19f8bec17c09e5e8536375716b59ee54bcec/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E5%A4%A7%E5%AD%B8/%E6%A5%A0%E6%A2%93%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nuk-sewage-main/previews)可供核對原檔。
 

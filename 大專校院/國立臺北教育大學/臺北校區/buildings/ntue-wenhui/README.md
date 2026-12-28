@@ -11,9 +11,9 @@
 
 | 正斜視 | 來源角度 | 正立面 |
 | :---: | :---: | :---: |
-| ![彩色正斜視](appearance/front.webp) | ![彩色斜視](appearance/source-angle.webp) | ![彩色正立面](appearance/elevation.webp) |
+| <img src="appearance/front.webp" alt="彩色正斜視" width="240"> | <img src="appearance/source-angle.webp" alt="彩色斜視" width="240"> | <img src="appearance/elevation.webp" alt="彩色正立面" width="240"> |
 | 背向 | 上視 | 外觀檔案 |
-| ![背向](appearance/rear.webp) | ![上視](appearance/top.webp) | [3MF](appearance.3mf) · [Blender](appearance.blend) |
+| <img src="appearance/rear.webp" alt="背向" width="240"> | <img src="appearance/top.webp" alt="上視" width="240"> | [3MF](appearance.3mf) · [Blender](appearance.blend) |
 
 [左側檢查](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-wenhui/appearance/left.png) · [右側檢查](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-wenhui/appearance/right.png) · [同相機原正面](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-wenhui/appearance-review-v2/original-front.png) · [同相機原背面](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-wenhui/appearance-review-v2/original-rear.png)
 

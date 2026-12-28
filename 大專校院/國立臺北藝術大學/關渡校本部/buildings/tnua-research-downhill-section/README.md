@@ -8,9 +8,9 @@
 
 |  |  |  |
 | :---: | :---: | :---: |
-| [![交付 STL 正面](../../../../../docs/display/catalog/08a6d4519e69ada393440e8e-640.webp)](previews/front.webp) | [![交付 STL 背面](previews/display/rear-640.webp)](previews/rear.webp) | [![正立面](previews/display/elevation-640.webp)](previews/elevation.webp) |
+| [<img src="../../../../../docs/display/catalog/08a6d4519e69ada393440e8e-640.webp" alt="交付 STL 正面" width="240">](previews/front.webp) | [<img src="previews/display/rear-640.webp" alt="交付 STL 背面" width="240">](previews/rear.webp) | [<img src="previews/display/elevation-640.webp" alt="正立面" width="240">](previews/elevation.webp) |
 | 交付 STL 正面 | 交付 STL 背面 | 正立面 |
-| [![頂面](previews/display/top-640.webp)](previews/top.webp) |  |  |
+| [<img src="previews/display/top-640.webp" alt="頂面" width="240">](previews/top.webp) |  |  |
 | 頂面 |  |  |
 
 點圖可查看 1000 × 800 的無損 WebP。四張縮圖均由本版交付 STL 的重繪結果製作。[縮圖與原圖對照校驗](previews/display/preview-proof.json)。

@@ -1,15 +1,18 @@
 # 國立澎湖科技大學｜實驗大樓入口門廊暨前兩層立面段
 
+## 模型預覽
+
+| 現行模型預覽 | 現行模型預覽 | 現行模型預覽 |
+| :---: | :---: | :---: |
+| [<img src="display/front-640.webp" alt="正面斜視" width="240">](appearance/front.webp)<br>正面斜視 | [<img src="display/source-angle-640.webp" alt="低視角" width="240">](appearance/source-angle.webp)<br>低視角 | [<img src="display/elevation-640.webp" alt="正立面" width="240">](appearance/elevation.webp)<br>正立面 |
+| [<img src="display/rear-640.webp" alt="背面（人工截斷）" width="240">](appearance/rear.webp)<br>背面（人工截斷） | [<img src="display/top-640.webp" alt="俯視（局部）" width="240">](appearance/top.webp)<br>俯視（局部） | [<img src="display/left-640.webp" alt="左側" width="240">](appearance/left.webp)<br>左側 |
+| [<img src="display/right-640.webp" alt="右側" width="240">](appearance/right.webp)<br>右側 |  |  |
+
 ## 現行彩色模型
 這是實驗大樓入口門廊暨前兩層立面的局部模型，不是全館。後方、左右與頂端是人工裁切，不代表實景背立面或屋頂。
 
 [彩色 3MF](appearance.3mf) · [彩色 Blender](appearance.blend) · [原幾何 STL](model.stl) · [原幾何 Blender](scene.blend)
 
-| 現行模型預覽 | 現行模型預覽 | 現行模型預覽 |
-| :---: | :---: | :---: |
-| [![正面斜視](display/front-640.webp)](appearance/front.webp)<br>正面斜視 | [![低視角](display/source-angle-640.webp)](appearance/source-angle.webp)<br>低視角 | [![正立面](display/elevation-640.webp)](appearance/elevation.webp)<br>正立面 |
-| [![背面（人工截斷）](display/rear-640.webp)](appearance/rear.webp)<br>背面（人工截斷） | [![俯視（局部）](display/top-640.webp)](appearance/top.webp)<br>俯視（局部） | [![左側](display/left-640.webp)](appearance/left.webp)<br>左側 |
-| [![右側](display/right-640.webp)](appearance/right.webp)<br>右側 |  |  |
 
 點縮圖可看無失真大圖。七個視角均由同版彩色模型重新渲染，WebP 大圖與原 PNG 的解碼 RGBA 像素及尺寸相同。[現行檔案校驗](SHA256SUMS) · [圖片校驗與固定版原 PNG](display/preview-proof.json) · [歷史證據與重繪方法](CHECKSUM-SCOPE.md)。
 

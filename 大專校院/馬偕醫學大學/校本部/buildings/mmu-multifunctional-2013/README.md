@@ -4,8 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![坡下長玻璃面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>坡下長玻璃面 | [![坡上入口與教室翼：未確認面中性](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>坡上入口與教室翼：未確認面中性 | [![坡下正立面](appearance/display/elevation-640.webp)](appearance/previews/elevation.webp)<br>坡下正立面 |
-| [![屋頂：未確認中性](appearance/display/top-640.webp)](appearance/previews/top.webp)<br>屋頂：未確認中性 |  |  |
+| [<img src="appearance/display/front-640.webp" alt="坡下長玻璃面" width="240">](appearance/previews/front.webp)<br>坡下長玻璃面 | [<img src="appearance/display/rear-640.webp" alt="坡上入口與教室翼：未確認面中性" width="240">](appearance/previews/rear.webp)<br>坡上入口與教室翼：未確認面中性 | [<img src="appearance/display/elevation-640.webp" alt="坡下正立面" width="240">](appearance/previews/elevation.webp)<br>坡下正立面 |
+| [<img src="appearance/display/top-640.webp" alt="屋頂：未確認中性" width="240">](appearance/previews/top.webp)<br>屋頂：未確認中性 |  |  |
 
 可點縮圖開啟無失真大圖。[現行渲染與像素校驗](appearance/display/preview-proof.json)。
 

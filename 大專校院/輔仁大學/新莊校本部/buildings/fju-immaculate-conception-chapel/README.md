@@ -4,7 +4,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![前斜：白柱和柱帽前臉](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>前斜：白柱和柱帽前臉 |  |  |
+| [<img src="appearance/display/front-640.webp" alt="前斜：白柱和柱帽前臉" width="240">](appearance/previews/front.webp)<br>前斜：白柱和柱帽前臉 |  |  |
 
 可點縮圖開啟無失真大圖。[現行渲染與像素校驗](appearance/display/preview-proof.json)。
 

@@ -7,7 +7,7 @@
 | [![限定範圍斜前](display/front-640.webp)](previews/front.webp) | [![限定範圍南側](display/front_elevation-640.webp)](previews/front_elevation.webp) | [![研究截界後側](display/rear-640.webp)](previews/rear.webp) |
 | :---: | :---: | :---: |
 | 斜前全景（限定範圍） | 南側全景（限定範圍） | 後側／灰截界（限定範圍） |
-| [![限定範圍東側](display/left_end-640.webp)](previews/left_end.webp) | [![限定範圍頂視](display/top-640.webp)](previews/top.webp) | [![入口局部細節](display/entry_detail-640.webp)](previews/entry_detail.webp) |
+| [<img src="display/left_end-640.webp" alt="限定範圍東側" width="240">](previews/left_end.webp) | [<img src="display/top-640.webp" alt="限定範圍頂視" width="240">](previews/top.webp) | [<img src="display/entry_detail-640.webp" alt="入口局部細節" width="240">](previews/entry_detail.webp) |
 | 東側全景（限定範圍） | 頂視／雙翼錯位（限定範圍） | 入口細節（刻意局部） |
 
 ## 2. 研究邊界

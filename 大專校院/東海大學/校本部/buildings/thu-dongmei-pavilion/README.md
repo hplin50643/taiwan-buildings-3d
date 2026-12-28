@@ -6,8 +6,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![真實最終網格前斜視](../../../../../docs/display/catalog/6f4a091941e7804733707fa7-640.webp)](previews/front.webp)<br>真實最終網格前斜視 | [![後方透視](display/rear-640.webp)](previews/rear.webp)<br>後方透視 | [![開放長邊立面](display/elevation-640.webp)](previews/elevation.webp)<br>開放長邊立面 |
-| [![屋頂俯視](display/top-640.webp)](previews/top.webp)<br>屋頂俯視 | [![短邊月洞正立面](display/left_oblique-640.webp)](previews/left_oblique.webp)<br>短邊月洞正立面 |  |
+| [<img src="../../../../../docs/display/catalog/6f4a091941e7804733707fa7-640.webp" alt="真實最終網格前斜視" width="240">](previews/front.webp)<br>真實最終網格前斜視 | [<img src="display/rear-640.webp" alt="後方透視" width="240">](previews/rear.webp)<br>後方透視 | [<img src="display/elevation-640.webp" alt="開放長邊立面" width="240">](previews/elevation.webp)<br>開放長邊立面 |
+| [<img src="display/top-640.webp" alt="屋頂俯視" width="240">](previews/top.webp)<br>屋頂俯視 | [<img src="display/left_oblique-640.webp" alt="短邊月洞正立面" width="240">](previews/left_oblique.webp)<br>短邊月洞正立面 |  |
 
 以東海大學官方牧場相簿與兩位獨立攝影者的2017–2019照片，建立東海湖旁的**完整東美亭外觀**，不是金門同名八角亭，也不是東海兩座鐘樓。校區沿用既有圖鑑「校本部」分類；活動頁亦稱二校東美亭。
 

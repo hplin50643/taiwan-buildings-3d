@@ -4,11 +4,11 @@
 
 |  |  |  |
 | :---: | :---: | :---: |
-| [![正面斜視](../../../../../docs/display/catalog/f54054b20f9397edbfbbc698-640.webp)](display/full/front.webp) | [![背面斜視](display/rear-640.webp)](display/full/rear.webp) | [![正立面](display/elevation-640.webp)](display/full/elevation.webp) |
+| [<img src="../../../../../docs/display/catalog/f54054b20f9397edbfbbc698-640.webp" alt="正面斜視" width="240">](display/full/front.webp) | [<img src="display/rear-640.webp" alt="背面斜視" width="240">](display/full/rear.webp) | [<img src="display/elevation-640.webp" alt="正立面" width="240">](display/full/elevation.webp) |
 | 正面斜視 | 背面斜視 | 正立面 |
-| [![來源角度](display/source-angle-640.webp)](display/full/source-angle.webp) | [![左側](display/left-640.webp)](display/full/left.webp) | [![右側](display/right-640.webp)](display/full/right.webp) |
+| [<img src="display/source-angle-640.webp" alt="來源角度" width="240">](display/full/source-angle.webp) | [<img src="display/left-640.webp" alt="左側" width="240">](display/full/left.webp) | [<img src="display/right-640.webp" alt="右側" width="240">](display/full/right.webp) |
 | 來源角度 | 左側 | 右側 |
-| [![俯視](display/top-640.webp)](display/full/top.webp) |  |  |
+| [<img src="display/top-640.webp" alt="俯視" width="240">](display/full/top.webp) |  |  |
 | 俯視 |  |  |
 
 七張均為同一現行灰瓦補色模型。點圖可查看同一視角的原尺寸無損 WebP。[本版七張原始 PNG](https://github.com/hplin50643/taiwan-buildings-3d/tree/025e3d2cc54605a778df12f9d19b5a65fec44531/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-bell-tower/appearance)可供比對；[灰瓦原始交付](https://github.com/hplin50643/taiwan-buildings-3d/tree/346411ddcc58139dbd65c5c7c8926632e44cde16/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-bell-tower)與[更早補色版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/231817482be2109a327614f18932050eb875d173/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-bell-tower)分別留存。[縮圖來源與校驗](display/preview-proof.json)。

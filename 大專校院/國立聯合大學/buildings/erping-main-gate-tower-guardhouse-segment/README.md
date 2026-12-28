@@ -4,10 +4,10 @@
 
 <a name="五視角"></a>
 
-| [![實際交付網格前右視角](previews/front-640.webp)](previews/front.webp) | [![正面](previews/elevation-640.webp)](previews/elevation.webp) | [![後側簡化封閉](previews/rear-640.webp)](previews/rear.webp) |
+| [<img src="previews/front-640.webp" alt="實際交付網格前右視角" width="240">](previews/front.webp) | [<img src="previews/elevation-640.webp" alt="正面" width="240">](previews/elevation.webp) | [<img src="previews/rear-640.webp" alt="後側簡化封閉" width="240">](previews/rear.webp) |
 | :---: | :---: | :---: |
 | 前右 | 正面 | 後側簡化封閉 |
-| [![頂面近似](previews/top-640.webp)](previews/top.webp) | [![前左](previews/left_oblique-640.webp)](previews/left_oblique.webp) |  |
+| [<img src="previews/top-640.webp" alt="頂面近似" width="240">](previews/top.webp) | [<img src="previews/left_oblique-640.webp" alt="前左" width="240">](previews/left_oblique.webp) |  |
 | 頂面近似 | 前左 |  |
 
 NUU Erping Shan central gate-name tower and attached guard booth, approximate exterior segment.

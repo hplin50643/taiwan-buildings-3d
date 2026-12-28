@@ -4,7 +4,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正向](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正向 | [![反向](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>反向 |  |
+| [<img src="appearance/display/front-640.webp" alt="正向" width="240">](appearance/previews/front.webp)<br>正向 | [<img src="appearance/display/rear-640.webp" alt="反向" width="240">](appearance/previews/rear.webp)<br>反向 |  |
 
 點縮圖可開啟無失真大圖。[現行模型與圖片校驗](appearance/display/preview-proof.json)。
 

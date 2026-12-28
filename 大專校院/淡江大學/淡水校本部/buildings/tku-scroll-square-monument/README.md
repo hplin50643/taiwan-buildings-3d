@@ -6,8 +6,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面](../../../../../docs/display/catalog/25071289dbb9f5784c8cbc99-640.webp)](previews/front.webp)<br>正面斜視 | [![反面](../../display/tku-scroll-square-monument/rear-640.webp)](previews/rear.webp)<br>反面斜視 | [![立面](../../display/tku-scroll-square-monument/elevation-640.webp)](previews/elevation.webp)<br>立面 |
-| [![俯視](../../display/tku-scroll-square-monument/top-640.webp)](previews/top.webp)<br>俯視四片分離曲線 | [![側高斜](../../display/tku-scroll-square-monument/left_oblique-640.webp)](previews/left_oblique.webp)<br>側高斜視 |  |
+| [<img src="../../../../../docs/display/catalog/25071289dbb9f5784c8cbc99-640.webp" alt="正面" width="240">](previews/front.webp)<br>正面斜視 | [<img src="../../display/tku-scroll-square-monument/rear-640.webp" alt="反面" width="240">](previews/rear.webp)<br>反面斜視 | [<img src="../../display/tku-scroll-square-monument/elevation-640.webp" alt="立面" width="240">](previews/elevation.webp)<br>立面 |
+| [<img src="../../display/tku-scroll-square-monument/top-640.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視四片分離曲線 | [<img src="../../display/tku-scroll-square-monument/left_oblique-640.webp" alt="側高斜" width="240">](previews/left_oblique.webp)<br>側高斜視 |  |
 
 **完整單一地標外觀近似；不是整座廣場、不是測繪、不是2026現況。** 林貴榮設計、1986年竣工；依原拍日期未知的官方照片，選擇完整舊圈階版本，**不混入2025景觀改造新步道**。
 

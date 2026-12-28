@@ -16,9 +16,9 @@
 
 | 新正斜視 | 新來源角度 | 新立面 |
 | :---: | :---: | :---: |
-| ![彩色正斜視](appearance/front.webp) | ![彩色來源角度](appearance/source-angle.webp) | ![彩色立面](appearance/elevation.webp) |
+| <img src="appearance/front.webp" alt="彩色正斜視" width="240"> | <img src="appearance/source-angle.webp" alt="彩色來源角度" width="240"> | <img src="appearance/elevation.webp" alt="彩色立面" width="240"> |
 | 新背向 | 新上視 | 新外觀下載 |
-| ![彩色背向](appearance/rear.webp) | ![彩色上視](appearance/top.webp) | [3MF](appearance.3mf) · [Blender](appearance.blend) |
+| <img src="appearance/rear.webp" alt="彩色背向" width="240"> | <img src="appearance/top.webp" alt="彩色上視" width="240"> | [3MF](appearance.3mf) · [Blender](appearance.blend) |
 
 | 新左側 | 新右側 | 同相機原圖 |
 | :---: | :---: | :---: |

@@ -5,7 +5,7 @@
 | [![雙併核心與東南畫室限定研究](display/front-640.webp)](previews/front.webp) | [![調查期主體南側，非全館現況](display/front_elevation-640.webp)](previews/front_elevation.webp) | [![人工封閉研究截界，不代表原建築後立面](display/rear-640.webp)](previews/rear.webp) |
 | :---: | :---: | :---: |
 | 調查主體截取 | 南側主體截取 | 北研究截界（非既有後牆） |
-| [![西端部分依調查圖推定](display/left_end-640.webp)](previews/left_end.webp) | [![主體截取屋頂，不含未核附屋](display/top-640.webp)](previews/top.webp) | [![西側入口研究細節](display/entry_detail-640.webp)](previews/entry_detail.webp) |
+| [<img src="display/left_end-640.webp" alt="西端部分依調查圖推定" width="240">](previews/left_end.webp) | [<img src="display/top-640.webp" alt="主體截取屋頂，不含未核附屋" width="240">](previews/top.webp) | [<img src="display/entry_detail-640.webp" alt="西側入口研究細節" width="240">](previews/entry_detail.webp) |
 | 西端與服務翼截取 | 主體屋頂研究 | 西玄關與窗局部 |
 
 ## 2. 範圍與時相

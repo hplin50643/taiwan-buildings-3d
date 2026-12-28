@@ -5,14 +5,14 @@
 十張展示縮圖使用 640 像素 WebP；點選仍可開啟同一角度原始 1200 × 900 原尺寸 WebP。原始 PNG 亦供原有重建校驗與歷史頁面使用，仍保留；[展示圖校驗清單](display/preview-proof.json)列出來源、尺寸與像素雜湊。
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
-|---|---|---|
-| [![前斜視](display/preview-640.webp)](preview.webp) | [![後斜視](display/rear-640.webp)](rear.webp) | [![正面](display/front-640.webp)](front.webp) |
+| --- | --- | --- |
+| [<img src="display/preview-640.webp" alt="前斜視" width="240">](preview.webp) | [<img src="display/rear-640.webp" alt="後斜視" width="240">](rear.webp) | [<img src="display/front-640.webp" alt="正面" width="240">](front.webp) |
 | 前斜視 | 後斜視 | 正面 |
-| [![背面](display/back-640.webp)](back.webp) | [![西側](display/west-640.webp)](west.webp) | [![東側](display/east-640.webp)](east.webp) |
+| [<img src="display/back-640.webp" alt="背面" width="240">](back.webp) | [<img src="display/west-640.webp" alt="西側" width="240">](west.webp) | [<img src="display/east-640.webp" alt="東側" width="240">](east.webp) |
 | 背面 | 西側 | 東側 |
-| [![頂視](display/top-640.webp)](top.webp) | [![西廠房弧屋](display/entry-detail-640.webp)](entry-detail.webp) | [![東廠房屋檐界線](display/facade-detail-640.webp)](facade-detail.webp) |
+| [<img src="display/top-640.webp" alt="頂視" width="240">](top.webp) | [<img src="display/entry-detail-640.webp" alt="西廠房弧屋" width="240">](entry-detail.webp) | [<img src="display/facade-detail-640.webp" alt="東廠房屋檐界線" width="240">](facade-detail.webp) |
 | 頂視 | 西廠房弧屋 | 東廠房屋檐界線 |
-| [![兩屋上皮與中性院落](display/roof-detail-640.webp)](roof-detail.webp) | | |
+| [<img src="display/roof-detail-640.webp" alt="兩屋上皮與中性院落" width="240">](roof-detail.webp) |  |  |
 | 兩屋上皮與中性院落 |  |  |
 
 ## 本次後圓塔帽外側垂直環邊同材質延續

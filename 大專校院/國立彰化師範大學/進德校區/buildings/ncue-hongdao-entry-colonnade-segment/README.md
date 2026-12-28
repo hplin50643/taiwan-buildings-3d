@@ -6,7 +6,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面](../../../../../docs/display/catalog/c0f2cf534a921f492c5fd7e8-640.webp)](previews/front.webp) |  |  |
+| [<img src="../../../../../docs/display/catalog/c0f2cf534a921f492c5fd7e8-640.webp" alt="正面" width="240">](previews/front.webp) |  |  |
 
 [正面](previews/front.webp) · [正立面](previews/elevation.webp) · [入口斜視](previews/entrance.webp) · [截斷後方](previews/rear.webp) · [俯視](previews/top.webp)（1200 × 1200 無失真 WebP）
 

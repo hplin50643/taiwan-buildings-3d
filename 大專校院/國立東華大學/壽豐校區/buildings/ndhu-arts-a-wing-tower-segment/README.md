@@ -4,7 +4,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![詩經花園側正面](display/front-640.webp)](previews/front.webp)<br>詩經花園側正面 | [![中庭側背面](display/rear-640.webp)](previews/rear.webp)<br>中庭側背面 | [![頂視](display/top-640.webp)](previews/top.webp)<br>頂視 |
+| [<img src="display/front-640.webp" alt="詩經花園側正面" width="240">](previews/front.webp)<br>詩經花園側正面 | [<img src="display/rear-640.webp" alt="中庭側背面" width="240">](previews/rear.webp)<br>中庭側背面 | [<img src="display/top-640.webp" alt="頂視" width="240">](previews/top.webp)<br>頂視 |
 
 國立東華大學壽豐校區。以公開實拍和官方A棟樓層導引圖，自行編寫參數幾何的外觀近似模型；沒有擷取現成3D mesh。
 

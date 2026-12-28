@@ -4,13 +4,13 @@
 
 |  |  |  |
 | :---: | :---: | :---: |
-| [![總覽](../../../../../docs/display/catalog/d7861b63724b0128ef29e87b-640.webp)](display/preview.webp) | [![背側](display/rear-640.webp)](display/rear.webp) | [![正面](display/front-640.webp)](display/front.webp) |
+| [<img src="../../../../../docs/display/catalog/d7861b63724b0128ef29e87b-640.webp" alt="總覽" width="240">](display/preview.webp) | [<img src="display/rear-640.webp" alt="背側" width="240">](display/rear.webp) | [<img src="display/front-640.webp" alt="正面" width="240">](display/front.webp) |
 | 總覽 | 背側 | 正面 |
-| [![背面](display/back-640.webp)](display/back.webp) | [![西側](display/west-640.webp)](display/west.webp) | [![東側](display/east-640.webp)](display/east.webp) |
+| [<img src="display/back-640.webp" alt="背面" width="240">](display/back.webp) | [<img src="display/west-640.webp" alt="西側" width="240">](display/west.webp) | [<img src="display/east-640.webp" alt="東側" width="240">](display/east.webp) |
 | 背面 | 西側 | 東側 |
-| [![頂面](display/top-640.webp)](display/top.webp) | [![入口兩柱](display/entry-detail-640.webp)](display/entry-detail.webp) | [![左柱](display/facade-detail-640.webp)](display/facade-detail.webp) |
+| [<img src="display/top-640.webp" alt="頂面" width="240">](display/top.webp) | [<img src="display/entry-detail-640.webp" alt="入口兩柱" width="240">](display/entry-detail.webp) | [<img src="display/facade-detail-640.webp" alt="左柱" width="240">](display/facade-detail.webp) |
 | 頂面 | 入口兩柱 | 左柱 |
-| [![右柱與柱帽交接](display/roof-detail-640.webp)](display/roof-detail.webp) |  |  |
+| [<img src="display/roof-detail-640.webp" alt="右柱與柱帽交接" width="240">](display/roof-detail.webp) |  |  |
 | 右柱與柱帽交接 |  |  |
 
 點圖查看 1200 × 900 無損 WebP；縮圖和大圖均來自同一版入口模型，最後三張為局部近照。

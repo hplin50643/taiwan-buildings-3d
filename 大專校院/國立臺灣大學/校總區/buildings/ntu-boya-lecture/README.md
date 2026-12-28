@@ -2,6 +2,19 @@
 
 局部補色未完成。本次不是新增磚色：只將上15窗左右垂直返面60原三角（30完整共面域）從原metal index4撤回未知中性index6。原846配色降為786，原246中性增為306，1092原三角、STL／OBJ／build與七材色票不變。窗背、水平返面、陽台、主前149中性面及其餘索引全部不動。
 
+## 模型預覽
+
+### 彩色模型預覽
+
+**同一項目材色更新（count_delta = 0），原 1092 三角面不變。照片雖證主前牆上部為磚，原大三角跨上磚／下框界線，故主前平面整面保中性，避免假斜色；僅可分的前緣返面保磚色。不是全館精確實景色復原。**
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [<img src="display/preview-640.webp" alt="正面斜視" width="240">](preview.webp)<br>正面斜視 | [<img src="display/rear-640.webp" alt="背面斜視" width="240">](rear.webp)<br>背面斜視 | [<img src="display/front-640.webp" alt="正面" width="240">](front.webp)<br>正面 |
+| [<img src="display/back-640.webp" alt="背面" width="240">](back.webp)<br>背面 | [<img src="display/west-640.webp" alt="西側" width="240">](west.webp)<br>西側 | [<img src="display/east-640.webp" alt="東側" width="240">](east.webp)<br>東側 |
+| [<img src="display/top-640.webp" alt="俯視" width="240">](top.webp)<br>俯視 | [<img src="display/entry-detail-640.webp" alt="入口細節" width="240">](entry-detail.webp)<br>入口細節 | [<img src="display/facade-detail-640.webp" alt="立面細節" width="240">](facade-detail.webp)<br>立面細節 |
+| [<img src="display/roof-detail-640.webp" alt="後坡細節" width="240">](roof-detail.webp)<br>後坡細節 |  |  |
+
 ## 證據與撤回理由
 原Harvard正面照可辨各窗另有凸出水平遮陽板；境向設計者新查得公開側立面近照designer-02能區分磚側壁與遮陽板。後者是不同立面構件的情境旁證，不是把側照紅磚移到原正面。撤回理由是原60垂直返面一律metal的依據不足，不是逐面證明全為磚或全錯；部分遮擋亦不沿用同一不足假設。不把原粗矩形凹孔當作已建精確遮陽板。
 
@@ -11,17 +24,6 @@
 所有頂點必須落在原上15窗(x=-8,6,20,34,48；z=29,39,49)側平面 x±2.9、y[-27,-26.1]、z至z+6，法向向洞內。全30完整共面域不拆三角。原兩個混材共面域的面集合與逐面索引精確保持，僅聲稱無新增混域，不宣稱全館零混域。
 
 REVEAL-WITHDRAWAL-SOURCE-QA固定pending-final來源快照；最終獨審另檔。原文件及QA原字節存qa/reveal-withdrawal-previous，舊統計與舊放行不代表本次。3MF、隔離重建、十圖與scene為本次QA，七展示材非已驗多料切片；原工程/列印/近似限制全保留，未實體試印。
-
-## 彩色模型預覽
-
-**同一項目材色更新（count_delta = 0），原 1092 三角面不變。照片雖證主前牆上部為磚，原大三角跨上磚／下框界線，故主前平面整面保中性，避免假斜色；僅可分的前緣返面保磚色。不是全館精確實景色復原。**
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正面斜視](display/preview-640.webp)](preview.webp)<br>正面斜視 | [![背面斜視](display/rear-640.webp)](rear.webp)<br>背面斜視 | [![正面](display/front-640.webp)](front.webp)<br>正面 |
-| [![背面](display/back-640.webp)](back.webp)<br>背面 | [![西側](display/west-640.webp)](west.webp)<br>西側 | [![東側](display/east-640.webp)](east.webp)<br>東側 |
-| [![俯視](display/top-640.webp)](top.webp)<br>俯視 | [![入口細節](display/entry-detail-640.webp)](entry-detail.webp)<br>入口細節 | [![立面細節](display/facade-detail-640.webp)](facade-detail.webp)<br>立面細節 |
-| [![後坡細節](display/roof-detail-640.webp)](roof-detail.webp)<br>後坡細節 |  |  |
 
 ## 材色範圍與限制
 

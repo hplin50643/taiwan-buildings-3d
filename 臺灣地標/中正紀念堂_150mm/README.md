@@ -4,9 +4,9 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| ![正前斜視](previews/front.webp)<br>正前斜視 | ![後斜視](previews/rear.webp)<br>後斜視 | ![正立面](previews/elevation.webp)<br>正立面 |
+| <img src="previews/front.webp" alt="正前斜視" width="240"><br>正前斜視 | <img src="previews/rear.webp" alt="後斜視" width="240"><br>後斜視 | <img src="previews/elevation.webp" alt="正立面" width="240"><br>正立面 |
 
 三張預覽保留原角度。Blender 將原 ASCII STL 匯入為單精度時，有 8 個極小三角面因頂點重合而省略；原 8,802 面 ASCII STL 未改，切片請用 STL。白牆、藍瓦與金色寶頂只用於場景展示，不代表 STL 含色。
 

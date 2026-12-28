@@ -1,18 +1,20 @@
 # 成大雲平東棟｜原模型有界補彩
 
-## 彩色模型預覽
+## 模型預覽
+
+### 彩色模型預覽
 
 原 **6576 三角形、STL 與建模程式不變；同 slug 更新，count_delta = 0**。只為既有 C 形近似外觀補色，不與雲平西棟拼接或重新計數。照片來源有證面分色，未見面中性；不宣稱精確現況或修復色號。
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![整體](display/preview-640.webp)](display/preview.webp) | [![背斜](display/rear-640.webp)](rear.webp) | [![正面](display/front-640.webp)](front.webp) |
+| [<img src="display/preview-640.webp" alt="整體" width="240">](display/preview.webp) | [<img src="display/rear-640.webp" alt="背斜" width="240">](rear.webp) | [<img src="display/front-640.webp" alt="正面" width="240">](front.webp) |
 | 整體 | 背斜 | 正面 |
-| [![背面](display/back-640.webp)](back.webp) | [![左側](display/west-640.webp)](west.webp) | [![右側](display/east-640.webp)](east.webp) |
+| [<img src="display/back-640.webp" alt="背面" width="240">](back.webp) | [<img src="display/west-640.webp" alt="左側" width="240">](west.webp) | [<img src="display/east-640.webp" alt="右側" width="240">](east.webp) |
 | 背面 | 左側 | 右側 |
-| [![頂面](display/top-640.webp)](top.webp) | [![入口](display/entry-detail-640.webp)](entry-detail.webp) | [![立面](display/facade-detail-640.webp)](facade-detail.webp) |
+| [<img src="display/top-640.webp" alt="頂面" width="240">](top.webp) | [<img src="display/entry-detail-640.webp" alt="入口" width="240">](entry-detail.webp) | [<img src="display/facade-detail-640.webp" alt="立面" width="240">](facade-detail.webp) |
 | 頂面 | 入口 | 立面 |
-| [![屋面](display/roof-detail-640.webp)](roof-detail.webp) |  |  |
+| [<img src="display/roof-detail-640.webp" alt="屋面" width="240">](roof-detail.webp) |  |  |
 | 屋面 |  |  |
 
 [圖片校驗與重繪](display/README.md)記錄目前彩色預覽及其來源。點擊上方縮圖可開啟原尺寸預覽。

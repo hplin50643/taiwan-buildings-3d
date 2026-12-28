@@ -4,8 +4,8 @@
 
 | 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| [![主館斜視（已見長立面一側）](../../../../../docs/display/catalog/a86caa4f620866f2563d619f-640.webp)](previews/v1/front.webp)<br>主館斜視（已見長立面一側） | [![另一側斜視與短端](display-v1/rear-640.webp)](previews/v1/rear.webp)<br>另一側斜視與短端 | [![已見長立面正視](display-v1/long-front-640.webp)](previews/v1/long-front.webp)<br>已見長立面正視 |
-| [![短端正視](display-v1/end-640.webp)](previews/v1/end.webp)<br>短端正視 | [![俯視](display-v1/top-640.webp)](previews/v1/top.webp)<br>俯視 |  |
+| [<img src="../../../../../docs/display/catalog/a86caa4f620866f2563d619f-640.webp" alt="主館斜視（已見長立面一側）" width="240">](previews/v1/front.webp)<br>主館斜視（已見長立面一側） | [<img src="display-v1/rear-640.webp" alt="另一側斜視與短端" width="240">](previews/v1/rear.webp)<br>另一側斜視與短端 | [<img src="display-v1/long-front-640.webp" alt="已見長立面正視" width="240">](previews/v1/long-front.webp)<br>已見長立面正視 |
+| [<img src="display-v1/end-640.webp" alt="短端正視" width="240">](previews/v1/end.webp)<br>短端正視 | [<img src="display-v1/top-640.webp" alt="俯視" width="240">](previews/v1/top.webp)<br>俯視 |  |
 
 點圖可看同一份已發布模型的原尺寸 WebP。視圖的 front／rear 為模型工作方向，不表示地理方位。 [圖片來源校驗](display-v1/render-proof.json) · [展示交付校驗](display-v1/DELIVERY-MANIFEST.json)
 

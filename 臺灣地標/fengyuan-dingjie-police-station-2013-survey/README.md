@@ -5,9 +5,9 @@
 | [![西北整體](display/front-640.webp)](previews/front.webp) | [![東南整體](display/rear-640.webp)](previews/rear.webp) | [![西向](display/west_elevation-640.webp)](previews/west_elevation.webp) |
 | :---: | :---: | :---: |
 | 西北街角整體 | 東南附建整體 | 西向立面 |
-| [![東向](display/east_elevation-640.webp)](previews/east_elevation.webp) | [![北向](display/north_elevation-640.webp)](previews/north_elevation.webp) | [![南向](display/south_elevation-640.webp)](previews/south_elevation.webp) |
+| [<img src="display/east_elevation-640.webp" alt="東向" width="240">](previews/east_elevation.webp) | [<img src="display/north_elevation-640.webp" alt="北向" width="240">](previews/north_elevation.webp) | [<img src="display/south_elevation-640.webp" alt="南向" width="240">](previews/south_elevation.webp) |
 | 東向立面 | 北向立面 | 南向立面 |
-| [![俯視](display/top-640.webp)](previews/top.webp) | [![入口細節](display/entrance_detail-640.webp)](previews/entrance_detail.webp) | [![附建細節](display/annex_detail-640.webp)](previews/annex_detail.webp) |
+| [<img src="display/top-640.webp" alt="俯視" width="240">](previews/top.webp) | [<img src="display/entrance_detail-640.webp" alt="入口細節" width="240">](previews/entrance_detail.webp) | [<img src="display/annex_detail-640.webp" alt="附建細節" width="240">](previews/annex_detail.webp) |
 | 全屋頂俯視 | 斜入口局部（刻意裁切） | 東附建／梯間局部（刻意裁切） |
 
 ## 時期與範圍

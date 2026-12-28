@@ -2,10 +2,12 @@
 
 [彩色3MF](nsysu-yatsen-hall-appearance.3mf) · [可編輯Blend](scene.blend) · [面材質對照](face-materials.json) · [色盤](palette.json) · [來源](SOURCES.md) · [重建原始碼包](rebuild-source.zip)
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+## 模型預覽
+
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| [![正面](display/front-640.webp)](previews/front.webp)<br>正面 | [![背面](display/rear-640.webp)](previews/rear.webp)<br>背面 |  |
-| [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 | [![側面](display/side-640.webp)](previews/side.webp)<br>側面 | [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 |
+| [<img src="display/front-640.webp" alt="正面" width="240">](previews/front.webp)<br>正面 | [<img src="display/rear-640.webp" alt="背面" width="240">](previews/rear.webp)<br>背面 |  |
+| [<img src="display/elevation-640.webp" alt="正立面" width="240">](previews/elevation.webp)<br>正立面 | [<img src="display/side-640.webp" alt="側面" width="240">](previews/side.webp)<br>側面 | [<img src="display/top-640.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視 |
 
 ## 範圍與限制
 官方未標年的完整實拍2、3支持正面上部磚牆51面與門廊前磚欄板2面，合計53個原完整三角採低飽和磚紅 #AE6C58；其餘3057面保持中性 #AAA79F。此為模型既有**磚牆主平面粗外觀代理**，不是細外皮精密還原。窄灰壓頂、字樣、磚縫及污漬未建，沒有切面造色條；屋頂水平面仍為中性。弧洞內表面、側背、白梁柱、玻璃陰影、底座均不擴染；側牆灰裙基界面不清，整片不選。

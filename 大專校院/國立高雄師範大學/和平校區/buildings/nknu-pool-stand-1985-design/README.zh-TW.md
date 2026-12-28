@@ -5,11 +5,11 @@
 ## 模型預覽
 
 | 總覽 | 背側 | 正面 |
-|---|---|---|
-|[![總覽](display/preview.webp)](display/preview.webp)|[![背側](display/rear.webp)](display/rear.webp)|[![正面](display/front.webp)](display/front.webp)|
-|[![背面](display/back.webp)](display/back.webp)|[![西側](display/west.webp)](display/west.webp)|[![東側](display/east.webp)](display/east.webp)|
-|[![頂面](display/top.webp)](display/top.webp)|[![完整乾池底](display/entry-detail.webp)](display/entry-detail.webp)|[![左端設計色](display/facade-detail.webp)](display/facade-detail.webp)|
-|[![右端設計色](display/roof-detail.webp)](display/roof-detail.webp) | | |
+| --- | --- | --- |
+| [<img src="display/preview.webp" alt="總覽" width="240">](display/preview.webp) | [<img src="display/rear.webp" alt="背側" width="240">](display/rear.webp) | [<img src="display/front.webp" alt="正面" width="240">](display/front.webp) |
+| [<img src="display/back.webp" alt="背面" width="240">](display/back.webp) | [<img src="display/west.webp" alt="西側" width="240">](display/west.webp) | [<img src="display/east.webp" alt="東側" width="240">](display/east.webp) |
+| [<img src="display/top.webp" alt="頂面" width="240">](display/top.webp) | [<img src="display/entry-detail.webp" alt="完整乾池底" width="240">](display/entry-detail.webp) | [<img src="display/facade-detail.webp" alt="左端設計色" width="240">](display/facade-detail.webp) |
+| [<img src="display/roof-detail.webp" alt="右端設計色" width="240">](display/roof-detail.webp) |  |  |
 
 ## 材色範圍
 同 nknu-pool-stand-1985-design 原群，same-item/count_delta=0，18548原三角不改。原包無OBJ，不新增OBJ。只分析平面z+(0.18/50.1)x=2.84、x±100.2、y−24.9..75.5全三頂點有限域，144面單一完整共面連通域，包括細小Boolean裁切片。十泳道凸線、20端標與起跳台、池壁、爬梯、看台、更衣室、池緣均中性；不補磁磚分縫或水面。

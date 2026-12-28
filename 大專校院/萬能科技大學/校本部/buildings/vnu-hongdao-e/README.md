@@ -2,12 +2,15 @@
 
 **局部補色未完成：只中央高帽完整前緣2原三角名義灰棕；柱牆、窗背、門廊、屋面與其他材色未完成。** partial_color_incomplete=true、fully_colored_exterior=false。同項 vnu-hongdao-e／count_delta=0，萬能科技大學校本部。英文身份 VNU Hongdao E partial color。原README稱弘道館，來源稱弘道樓，均E同棟，不另新增模型。
 
+## 模型預覽
+
 | 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| ![前斜視](preview.webp) | ![後斜視](rear.webp) | ![正面](front.webp) |
-| ![背面](back.webp) | ![西側](west.webp) | ![東側](east.webp) |
-| ![頂視](top.webp) | ![高帽位置](entry-detail.webp) | ![完整高帽前緣](facade-detail.webp) |
-| ![中性屋上](roof-detail.webp) | | |
+| --- | --- | --- |
+| <img src="preview.webp" alt="前斜視" width="240"> | <img src="rear.webp" alt="後斜視" width="240"> | <img src="front.webp" alt="正面" width="240"> |
+| <img src="back.webp" alt="背面" width="240"> | <img src="west.webp" alt="西側" width="240"> | <img src="east.webp" alt="東側" width="240"> |
+| <img src="top.webp" alt="頂視" width="240"> | <img src="entry-detail.webp" alt="高帽位置" width="240"> | <img src="facade-detail.webp" alt="完整高帽前緣" width="240"> |
+| <img src="roof-detail.webp" alt="中性屋上" width="240"> |  |  |
+
 
 ## 材色範圍
 

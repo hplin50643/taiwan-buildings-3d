@@ -5,10 +5,10 @@
 以下九張均由現行模型渲染，並非來源照片。點選 WebP 縮圖可開啟原尺寸無損 WebP。 / Click a thumbnail to open the original-size lossless WebP. [檔案校驗碼](SHA256SUMS)。
 
 | 視角 1 | 視角 2 | 視角 3 |
-| --- | --- | --- |
-| [![入口斜視 / Entrance oblique](../../docs/display/catalog/968c36ef5a64acb8ed6f3dd8-640.webp)](display/full/front.webp)<br>入口斜視 / Entrance oblique | [![背面斜視 / Rear oblique](display/oblique-640.webp)](display/full/oblique.webp)<br>背面斜視 / Rear oblique | [![屋頂斜視 / Roof oblique](display/roof-oblique-640.webp)](display/full/roof-oblique.webp)<br>屋頂斜視 / Roof oblique |
-| [![東南正立面 / SE front](display/front-elevation-640.webp)](display/full/front-elevation.webp)<br>東南正立面 / SE front | [![西北背立面 / NW rear](display/rear-elevation-640.webp)](display/full/rear-elevation.webp)<br>西北背立面 / NW rear | [![西南側立面 / SW side](display/southwest-elevation-640.webp)](display/full/southwest-elevation.webp)<br>西南側立面 / SW side |
-| [![東北側立面 / NE side](display/northeast-elevation-640.webp)](display/full/northeast-elevation.webp)<br>東北側立面 / NE side | [![俯視 / Top](display/top-640.webp)](display/full/top.webp)<br>俯視 / Top | [![30 mm水平剖面 / Horizontal cut](display/ground-plan-640.webp)](display/full/ground-plan.webp)<br>30 mm水平剖面 / Horizontal cut |
+| :---: | :---: | :---: |
+| [<img src="../../docs/display/catalog/968c36ef5a64acb8ed6f3dd8-640.webp" alt="入口斜視 / Entrance oblique" width="240">](display/full/front.webp)<br>入口斜視 / Entrance oblique | [<img src="display/oblique-640.webp" alt="背面斜視 / Rear oblique" width="240">](display/full/oblique.webp)<br>背面斜視 / Rear oblique | [<img src="display/roof-oblique-640.webp" alt="屋頂斜視 / Roof oblique" width="240">](display/full/roof-oblique.webp)<br>屋頂斜視 / Roof oblique |
+| [<img src="display/front-elevation-640.webp" alt="東南正立面 / SE front" width="240">](display/full/front-elevation.webp)<br>東南正立面 / SE front | [<img src="display/rear-elevation-640.webp" alt="西北背立面 / NW rear" width="240">](display/full/rear-elevation.webp)<br>西北背立面 / NW rear | [<img src="display/southwest-elevation-640.webp" alt="西南側立面 / SW side" width="240">](display/full/southwest-elevation.webp)<br>西南側立面 / SW side |
+| [<img src="display/northeast-elevation-640.webp" alt="東北側立面 / NE side" width="240">](display/full/northeast-elevation.webp)<br>東北側立面 / NE side | [<img src="display/top-640.webp" alt="俯視 / Top" width="240">](display/full/top.webp)<br>俯視 / Top | [<img src="display/ground-plan-640.webp" alt="30 mm水平剖面 / Horizontal cut" width="240">](display/full/ground-plan.webp)<br>30 mm水平剖面 / Horizontal cut |
 
 Original, source-bounded exterior approximation of **one complete connected building**: the octagonal lighthouse tower, short linking neck, and entire one-storey office/exhibition wing. It is **not a tower-only fragment, full precinct, current-2026 survey, complete interior or physically print-certified object**.
 

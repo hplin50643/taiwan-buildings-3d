@@ -7,11 +7,11 @@
 以下十張為現行局部材色模型的渲染圖。點圖可開啟 1200 × 900 無失真 WebP，與已校驗的 PNG 解碼像素完全一致。 [現行校驗與歷史版本](CHECKSUM-SCOPE.md) · [檔案 SHA-256](SHA256SUMS) · [全尺寸逐張證據](display/lossless-proof.json)。
 
 | 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| [![前斜視](../../../../../docs/display/catalog/7adf85a387aedf2a5036c2c2-640.webp)](display/full/preview.webp) | [![後斜視](display/rear-640.webp)](display/full/rear.webp) | [![正面](display/front-640.webp)](display/full/front.webp) |
-| [![背面](display/back-640.webp)](display/full/back.webp) | [![西側](display/west-640.webp)](display/full/west.webp) | [![東側](display/east-640.webp)](display/full/east.webp) |
-| [![頂視](display/top-640.webp)](display/full/top.webp) | [![上冠窗格](display/entry-detail-640.webp)](display/full/entry-detail.webp) | [![冠側細景](display/facade-detail-640.webp)](display/full/facade-detail.webp) |
-| [![十字細景](display/roof-detail-640.webp)](display/full/roof-detail.webp) | | |
+| --- | --- | --- |
+| [<img src="../../../../../docs/display/catalog/7adf85a387aedf2a5036c2c2-640.webp" alt="前斜視" width="240">](display/full/preview.webp) | [<img src="display/rear-640.webp" alt="後斜視" width="240">](display/full/rear.webp) | [<img src="display/front-640.webp" alt="正面" width="240">](display/full/front.webp) |
+| [<img src="display/back-640.webp" alt="背面" width="240">](display/full/back.webp) | [<img src="display/west-640.webp" alt="西側" width="240">](display/full/west.webp) | [<img src="display/east-640.webp" alt="東側" width="240">](display/full/east.webp) |
+| [<img src="display/top-640.webp" alt="頂視" width="240">](display/full/top.webp) | [<img src="display/entry-detail-640.webp" alt="上冠窗格" width="240">](display/full/entry-detail.webp) | [<img src="display/facade-detail-640.webp" alt="冠側細景" width="240">](display/full/facade-detail.webp) |
+| [<img src="display/roof-detail-640.webp" alt="十字細景" width="240">](display/full/roof-detail.webp) |  |  |
 
 ## 材色範圍
 

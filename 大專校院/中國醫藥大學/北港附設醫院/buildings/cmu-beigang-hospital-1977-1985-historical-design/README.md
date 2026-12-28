@@ -1,6 +1,8 @@
 # 中國醫藥學院北港附院｜1977–1985 續建修訂歷史外觀
 
-## 1. 模型實際渲染
+## 模型預覽
+
+### 1. 模型實際渲染
 
 **依逐張修訂圖協調的歷史設計重建，非現況測繪、非完整竣工實錄；未實際列印。** 一個連通主館含裙房、講堂、錯位住院翼與屋塔，不將不同院名拆成多棟。僅外觀，不呈現病人、醫療設備、內部配置或安全設施。
 
@@ -8,13 +10,13 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![總覽](../../../../../docs/display/catalog/fa2b0851cececab673391599-640.webp)](display/preview.webp) | [![後側總覽](display/rear-640.webp)](display/rear.webp) | [![南向](display/front-640.webp)](display/front.webp) |
+| [<img src="../../../../../docs/display/catalog/fa2b0851cececab673391599-640.webp" alt="總覽" width="240">](display/preview.webp) | [<img src="display/rear-640.webp" alt="後側總覽" width="240">](display/rear.webp) | [<img src="display/front-640.webp" alt="南向" width="240">](display/front.webp) |
 | 總覽 | 後側總覽 | 南向 |
-| [![北向](display/back-640.webp)](display/back.webp) | [![西向](display/west-640.webp)](display/west.webp) | [![東向](display/east-640.webp)](display/east.webp) |
+| [<img src="display/back-640.webp" alt="北向" width="240">](display/back.webp) | [<img src="display/west-640.webp" alt="西向" width="240">](display/west.webp) | [<img src="display/east-640.webp" alt="東向" width="240">](display/east.webp) |
 | 北向 | 西向 | 東向 |
-| [![俯視](display/top-640.webp)](display/top.webp) | [![裙房細節](display/podium-detail-640.webp)](display/podium-detail.webp) | [![40座採光罩](display/rooflights-detail-640.webp)](display/rooflights-detail.webp) |
+| [<img src="display/top-640.webp" alt="俯視" width="240">](display/top.webp) | [<img src="display/podium-detail-640.webp" alt="裙房細節" width="240">](display/podium-detail.webp) | [<img src="display/rooflights-detail-640.webp" alt="40座採光罩" width="240">](display/rooflights-detail.webp) |
 | 俯視 | 裙房細節 | 40座採光罩 |
-| [![屋塔細節](display/tower-detail-640.webp)](display/tower-detail.webp) |  |  |
+| [<img src="display/tower-detail-640.webp" alt="屋塔細節" width="240">](display/tower-detail.webp) |  |  |
 | 屋塔細節 |  |  |
 
 ## 2. 檔案與重建

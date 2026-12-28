@@ -4,10 +4,12 @@
 
 沿用原 **24,716 三角面／12,288 頂點**，不改原 STL 位元、座標、面序或幾何；這是既有模型外觀改版，不增加模型包數。
 
-|  |  |  |
-|---|---|---|
-| [![正面與來源支持區域](../../../../../../docs/display/catalog/2c9fe751999c176127672f5c-640.webp)](display/full/front.webp?raw=true)<br>**正面與來源支持區域** | [![背面與未註冊中性牆面](display/rear-640.webp)](display/full/rear.webp?raw=true)<br>**背面與未註冊中性牆面** | [![正立面](display/elevation-640.webp)](display/full/elevation.webp?raw=true)<br>**正立面** |
-| [![頂視](display/top-640.webp)](display/full/top.webp?raw=true)<br>**頂視** |  |  |
+## 模型預覽
+
+| 視角 | 視角 | 視角 |
+| :---: | :---: | :---: |
+| [<img src="../../../../../../docs/display/catalog/2c9fe751999c176127672f5c-640.webp" alt="正面與來源支持區域" width="240">](display/full/front.webp?raw=true)<br>**正面與來源支持區域** | [<img src="display/rear-640.webp" alt="背面與未註冊中性牆面" width="240">](display/full/rear.webp?raw=true)<br>**背面與未註冊中性牆面** | [<img src="display/elevation-640.webp" alt="正立面" width="240">](display/full/elevation.webp?raw=true)<br>**正立面** |
+| [<img src="display/top-640.webp" alt="頂視" width="240">](display/full/top.webp?raw=true)<br>**頂視** |  |  |
 
 [表面色 3MF](oculib-appearance.3mf) · [可編輯 Blender](scene.blend) · [材質色表](palette.json) · [逐面指派與依據](face-materials.json) · [原 STL](../model.stl)
 

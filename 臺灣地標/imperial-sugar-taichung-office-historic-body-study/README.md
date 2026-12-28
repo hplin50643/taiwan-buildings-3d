@@ -5,7 +5,7 @@
 | [![歷史主體正面](display/front-640.webp)](previews/front.webp) | [![歷史主體正立面](display/front_elevation-640.webp)](previews/front_elevation.webp) | [![歷史主體背面；不含新增南棚](display/rear-640.webp)](previews/rear.webp) |
 | :---: | :---: | :---: |
 | 正面主體 | 正立面 | 背面主體 |
-| [![歷史主體西端](display/left_end-640.webp)](previews/left_end.webp) | [![歷史主體屋頂](display/top-640.webp)](previews/top.webp) | [![主入口局部](display/entry_detail-640.webp)](previews/entry_detail.webp) |
+| [<img src="display/left_end-640.webp" alt="歷史主體西端" width="240">](previews/left_end.webp) | [<img src="display/top-640.webp" alt="歷史主體屋頂" width="240">](previews/top.webp) | [<img src="display/entry_detail-640.webp" alt="主入口局部" width="240">](previews/entry_detail.webp) |
 | 西端主體 | 屋頂與範圍 | 入口局部 |
 
 ## 2. 範圍與證據

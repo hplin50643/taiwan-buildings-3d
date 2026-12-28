@@ -4,7 +4,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![牛津學堂有限材料示意](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>牛津學堂有限材料示意 | [![牛津學堂材料示意正立面](appearance/display/elevation-640.webp)](appearance/previews/elevation.webp)<br>牛津學堂材料示意正立面 | [![牛津學堂背面未知中性](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>牛津學堂背面未知中性 |
+| [<img src="appearance/display/front-640.webp" alt="牛津學堂有限材料示意" width="240">](appearance/previews/front.webp)<br>牛津學堂有限材料示意 | [<img src="appearance/display/elevation-640.webp" alt="牛津學堂材料示意正立面" width="240">](appearance/previews/elevation.webp)<br>牛津學堂材料示意正立面 | [<img src="appearance/display/rear-640.webp" alt="牛津學堂背面未知中性" width="240">](appearance/previews/rear.webp)<br>牛津學堂背面未知中性 |
 
 點縮圖可開啟無失真原尺寸 WebP。[現行模型和圖片校驗](appearance/display/preview-proof.json)。
 

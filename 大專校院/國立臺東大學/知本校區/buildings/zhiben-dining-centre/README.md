@@ -2,16 +2,19 @@
 
 **局部補色未完成：僅主弧屋與頂帽上皮160原三角淺灰；牆窗與屋端底面未完成／非全色。** partial_color_incomplete=true、fully_colored_exterior=false。同項 zhiben-dining-centre，count_delta=0。保留原單一獨立餐飲中心外觀近似，不是宿舍低翼、體育館或2026現況測繪。
 
+## 模型預覽
+
 |  |  |  |
 | :---: | :---: | :---: |
-| [![前斜視](../../../../../docs/display/catalog/b151fb2154dc7131b77991dc-640.webp)](display/preview.webp) | [![後斜視](display/rear-640.webp)](display/rear.webp) | [![正面](display/front-640.webp)](display/front.webp) |
+| [<img src="../../../../../docs/display/catalog/b151fb2154dc7131b77991dc-640.webp" alt="前斜視" width="240">](display/preview.webp) | [<img src="display/rear-640.webp" alt="後斜視" width="240">](display/rear.webp) | [<img src="display/front-640.webp" alt="正面" width="240">](display/front.webp) |
 | 前斜視 | 後斜視 | 正面 |
-| [![背面](display/back-640.webp)](display/back.webp) | [![西側](display/west-640.webp)](display/west.webp) | [![東側](display/east-640.webp)](display/east.webp) |
+| [<img src="display/back-640.webp" alt="背面" width="240">](display/back.webp) | [<img src="display/west-640.webp" alt="西側" width="240">](display/west.webp) | [<img src="display/east-640.webp" alt="東側" width="240">](display/east.webp) |
 | 背面 | 西側 | 東側 |
-| [![頂視](display/top-640.webp)](display/top.webp) | [![屋端與入口](display/entry-detail-640.webp)](display/entry-detail.webp) | [![上帽與主皮](display/facade-detail-640.webp)](display/facade-detail.webp) |
+| [<img src="display/top-640.webp" alt="頂視" width="240">](display/top.webp) | [<img src="display/entry-detail-640.webp" alt="屋端與入口" width="240">](display/entry-detail.webp) | [<img src="display/facade-detail-640.webp" alt="上帽與主皮" width="240">](display/facade-detail.webp) |
 | 頂視 | 屋端與入口 | 上帽與主皮 |
-| [![兩上皮](display/roof-detail-640.webp)](display/roof-detail.webp) |  |  |
+| [<img src="display/roof-detail-640.webp" alt="兩上皮" width="240">](display/roof-detail.webp) |  |  |
 | 兩上皮 |  |  |
+
 
 點圖查看 1200 × 900 無損 WebP。最後三張為局部近照。
 

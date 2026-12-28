@@ -2,10 +2,10 @@
 
 ## 模型預覽
 
-| ![正面斜視](previews/front.webp) | ![背面斜視](previews/rear.webp) | ![正面立視](previews/elevation.webp) |
+| <img src="previews/front.webp" alt="正面斜視" width="240"> | <img src="previews/rear.webp" alt="背面斜視" width="240"> | <img src="previews/elevation.webp" alt="正面立視" width="240"> |
 | :---: | :---: | :---: |
 | 正面斜視 | 背面斜視 | 正面立視 |
-| ![頂視](previews/top.webp) | ![另一側斜視](previews/left_oblique.webp) |  |
+| <img src="previews/top.webp" alt="頂視" width="240"> | <img src="previews/left_oblique.webp" alt="另一側斜視" width="240"> |  |
 | 頂視 | 另一側斜視 |  |
 
 [山下校區圖鑑](../../README.md) · [政大圖鑑](../../../README.md) · [全部模型](../../../../../README.md)

@@ -2,17 +2,19 @@
 
 **欄代實板、窗背、混材主牆與屋頂未完成分色。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。只在上部可證的原陽臺板前緣補灰，不是整棟全色完成。
 
-## 現行彩色模型預覽
+## 模型預覽
+
+### 現行彩色模型預覽
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![總覽](display/preview-640.webp)](display/preview.webp) | [![背側](display/rear-640.webp)](display/rear.webp) | [![正面](display/front-640.webp)](display/front.webp) |
+| [<img src="display/preview-640.webp" alt="總覽" width="240">](display/preview.webp) | [<img src="display/rear-640.webp" alt="背側" width="240">](display/rear.webp) | [<img src="display/front-640.webp" alt="正面" width="240">](display/front.webp) |
 | 總覽 | 背側 | 正面 |
-| [![背面](display/back-640.webp)](display/back.webp) | [![西側](display/west-640.webp)](display/west.webp) | [![東側](display/east-640.webp)](display/east.webp) |
+| [<img src="display/back-640.webp" alt="背面" width="240">](display/back.webp) | [<img src="display/west-640.webp" alt="西側" width="240">](display/west.webp) | [<img src="display/east-640.webp" alt="東側" width="240">](display/east.webp) |
 | 背面 | 西側 | 東側 |
-| [![頂面](display/top-640.webp)](display/top.webp) | [![入口與下層](display/entry-detail-640.webp)](entry-detail.webp) | [![上部板緣](display/facade-detail-640.webp)](facade-detail.webp) |
+| [<img src="display/top-640.webp" alt="頂面" width="240">](display/top.webp) | [<img src="display/entry-detail-640.webp" alt="入口與下層" width="240">](entry-detail.webp) | [<img src="display/facade-detail-640.webp" alt="上部板緣" width="240">](facade-detail.webp) |
 | 頂面 | 入口與下層 | 上部板緣 |
-| [![屋部](display/roof-detail-640.webp)](roof-detail.webp) |  |  |
+| [<img src="display/roof-detail-640.webp" alt="屋部" width="240">](roof-detail.webp) |  |  |
 | 屋部 |  |  |
 
 縮圖來自現行模型，點圖可開原尺寸圖。見[來源與校驗](display/README.md)。

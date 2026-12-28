@@ -4,9 +4,9 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![彩色正面斜視](appearance/front-640.webp)](appearance/front.webp)<br>彩色正面斜視 | [![彩色來源角度](appearance/source-angle-640.webp)](appearance/source-angle.webp)<br>彩色來源角度 | [![彩色正立面](appearance/elevation-640.webp)](appearance/elevation.webp)<br>彩色正立面 |
-| [![彩色背面](appearance/rear-640.webp)](appearance/rear.webp)<br>彩色背面 | [![彩色左側](appearance/left-640.webp)](appearance/left.webp)<br>彩色左側 | [![彩色右側](appearance/right-640.webp)](appearance/right.webp)<br>彩色右側 |
-| [![彩色頂視](appearance/top-640.webp)](appearance/top.webp)<br>彩色頂視 |  |  |
+| [<img src="appearance/front-640.webp" alt="彩色正面斜視" width="240">](appearance/front.webp)<br>彩色正面斜視 | [<img src="appearance/source-angle-640.webp" alt="彩色來源角度" width="240">](appearance/source-angle.webp)<br>彩色來源角度 | [<img src="appearance/elevation-640.webp" alt="彩色正立面" width="240">](appearance/elevation.webp)<br>彩色正立面 |
+| [<img src="appearance/rear-640.webp" alt="彩色背面" width="240">](appearance/rear.webp)<br>彩色背面 | [<img src="appearance/left-640.webp" alt="彩色左側" width="240">](appearance/left.webp)<br>彩色左側 | [<img src="appearance/right-640.webp" alt="彩色右側" width="240">](appearance/right.webp)<br>彩色右側 |
+| [<img src="appearance/top-640.webp" alt="彩色頂視" width="240">](appearance/top.webp)<br>彩色頂視 |  |  |
 
 點圖可看無失真大圖。七張皆為目前的彩色模型。
 

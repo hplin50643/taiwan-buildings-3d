@@ -5,8 +5,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面](display/front-640.webp)](display/front.webp)<br>正面 | [![背面](display/rear-640.webp)](display/rear.webp)<br>背面 | [![正立面](display/elevation-640.webp)](display/elevation.webp)<br>正立面 |
-| [![頂視](display/top-640.webp)](display/top.webp)<br>頂視 |  |  |
+| [<img src="display/front-640.webp" alt="正面" width="240">](display/front.webp)<br>正面 | [<img src="display/rear-640.webp" alt="背面" width="240">](display/rear.webp)<br>背面 | [<img src="display/elevation-640.webp" alt="正立面" width="240">](display/elevation.webp)<br>正立面 |
+| [<img src="display/top-640.webp" alt="頂視" width="240">](display/top.webp)<br>頂視 |  |  |
 
 ## 5 材質外觀版（2026-10-21）
 

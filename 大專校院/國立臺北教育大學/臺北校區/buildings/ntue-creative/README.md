@@ -4,13 +4,13 @@
 
 |  |  |  |
 | :---: | :---: | :---: |
-| [![總覽](appearance/display/preview-640.webp)](appearance/preview.webp) | [![背側](appearance/display/rear-640.webp)](appearance/rear.webp) | [![正面](appearance/display/front-640.webp)](appearance/front.webp) |
+| [<img src="appearance/display/preview-640.webp" alt="總覽" width="240">](appearance/preview.webp) | [<img src="appearance/display/rear-640.webp" alt="背側" width="240">](appearance/rear.webp) | [<img src="appearance/display/front-640.webp" alt="正面" width="240">](appearance/front.webp) |
 | 總覽 | 背側 | 正面 |
-| [![背面](appearance/display/back-640.webp)](appearance/back.webp) | [![西側](appearance/display/west-640.webp)](appearance/west.webp) | [![東側](appearance/display/east-640.webp)](appearance/east.webp) |
+| [<img src="appearance/display/back-640.webp" alt="背面" width="240">](appearance/back.webp) | [<img src="appearance/display/west-640.webp" alt="西側" width="240">](appearance/west.webp) | [<img src="appearance/display/east-640.webp" alt="東側" width="240">](appearance/east.webp) |
 | 背面 | 西側 | 東側 |
-| [![頂面](appearance/display/top-640.webp)](appearance/top.webp) | [![下廊柱側背含推論](appearance/display/entry-detail-640.webp)](appearance/entry-detail.webp) | [![上百葉前端](appearance/display/facade-detail-640.webp)](appearance/facade-detail.webp) |
+| [<img src="appearance/display/top-640.webp" alt="頂面" width="240">](appearance/top.webp) | [<img src="appearance/display/entry-detail-640.webp" alt="下廊柱側背含推論" width="240">](appearance/entry-detail.webp) | [<img src="appearance/display/facade-detail-640.webp" alt="上百葉前端" width="240">](appearance/facade-detail.webp) |
 | 頂面 | 下廊柱側背含推論 | 上百葉前端 |
-| [![原屋頂與側面](appearance/display/roof-detail-640.webp)](appearance/roof-detail.webp) |  |  |
+| [<img src="appearance/display/roof-detail-640.webp" alt="原屋頂與側面" width="240">](appearance/roof-detail.webp) |  |  |
 | 原屋頂與側面 |  |  |
 
 點圖可查看無失真的全尺寸 WebP。[現行圖檔與校驗說明](CHECKSUM-SCOPE.md)。

@@ -5,8 +5,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![前庭左斜](display/front-640.webp)](display/front.webp)<br>前庭左斜 | [![背面](display/rear-640.webp)](display/rear.webp)<br>背面 | [![正立面](display/elevation-640.webp)](display/elevation.webp)<br>正立面 |
-| [![前庭右斜](display/opposite-640.webp)](display/opposite.webp)<br>前庭右斜 | [![頂視](display/top-640.webp)](display/top.webp)<br>頂視 |  |
+| [<img src="display/front-640.webp" alt="前庭左斜" width="240">](display/front.webp)<br>前庭左斜 | [<img src="display/rear-640.webp" alt="背面" width="240">](display/rear.webp)<br>背面 | [<img src="display/elevation-640.webp" alt="正立面" width="240">](display/elevation.webp)<br>正立面 |
+| [<img src="display/opposite-640.webp" alt="前庭右斜" width="240">](display/opposite.webp)<br>前庭右斜 | [<img src="display/top-640.webp" alt="頂視" width="240">](display/top.webp)<br>頂視 |  |
 
 按現行 3MF，白色牆面與柱共 1,588 面、灰色雨棚立邊 9 面、中性 4,579 面。最近一輪延伸至主外弧及端牆的 189 面為材料連續性推估，並非新照片證據。
 

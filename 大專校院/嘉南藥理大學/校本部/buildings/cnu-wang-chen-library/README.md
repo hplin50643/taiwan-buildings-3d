@@ -2,7 +2,7 @@
 
 ## 模型預覽
 
-| [![現行模型首頁視角](homepage-current-640.webp)](homepage-current.webp) | [![現行模型校級圖冊視角](school-current-640.webp)](school-current.webp) | [![現行模型後斜視](rear-current-640.webp)](rear-current.webp) |
+| [<img src="homepage-current-640.webp" alt="現行模型首頁視角" width="240">](homepage-current.webp) | [<img src="school-current-640.webp" alt="現行模型校級圖冊視角" width="240">](school-current.webp) | [<img src="rear-current-640.webp" alt="現行模型後斜視" width="240">](rear-current.webp) |
 | :---: | :---: | :---: |
 | 首頁代表視角 | 校級圖冊視角 | 背側 |
 

@@ -6,10 +6,10 @@
 
 ## 模型預覽
 
-| [![正面](previews/front-640.webp)](previews/front.webp) | [![背面](previews/rear-640.webp)](previews/rear.webp) | [![正立面](previews/elevation-640.webp)](previews/elevation.webp) |
+| [<img src="previews/front-640.webp" alt="正面" width="240">](previews/front.webp) | [<img src="previews/rear-640.webp" alt="背面" width="240">](previews/rear.webp) | [<img src="previews/elevation-640.webp" alt="正立面" width="240">](previews/elevation.webp) |
 | :---: | :---: | :---: |
 | 正面 | 背面 | 正立面 |
-| [![左斜視](previews/left_oblique-640.webp)](previews/left_oblique.webp) | [![俯視](previews/top-640.webp)](previews/top.webp) |  |
+| [<img src="previews/left_oblique-640.webp" alt="左斜視" width="240">](previews/left_oblique.webp) | [<img src="previews/top-640.webp" alt="俯視" width="240">](previews/top.webp) |  |
 | 左斜視 | 俯視 |  |
 
 ## 可編輯檔案

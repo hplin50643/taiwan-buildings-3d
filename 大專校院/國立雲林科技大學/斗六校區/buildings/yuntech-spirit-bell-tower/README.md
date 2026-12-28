@@ -2,10 +2,10 @@
 
 ## 模型預覽
 
-| [![實際模型正面斜視](previews/front-640.webp)](previews/front.webp) | [![背斜視](previews/rear-640.webp)](previews/rear.webp) | [![正立面](previews/elevation-640.webp)](previews/elevation.webp) |
+| [<img src="previews/front-640.webp" alt="實際模型正面斜視" width="240">](previews/front.webp) | [<img src="previews/rear-640.webp" alt="背斜視" width="240">](previews/rear.webp) | [<img src="previews/elevation-640.webp" alt="正立面" width="240">](previews/elevation.webp) |
 | :---: | :---: | :---: |
 | 正面斜視 | 背斜視 | 正立面 |
-| [![頂視](previews/top-640.webp)](previews/top.webp) | [![左斜視](previews/left_oblique-640.webp)](previews/left_oblique.webp) |  |
+| [<img src="previews/top-640.webp" alt="頂視" width="240">](previews/top.webp) | [<img src="previews/left_oblique-640.webp" alt="左斜視" width="240">](previews/left_oblique.webp) |  |
 | 頂視 | 左斜視 |  |
 
 斗六校區，雲泰表演廳旁獨立鐘塔。完整地上主體的公開照片近似模型，非實測復原；2017、2018、2020校方照片外觀，不宣稱目前狀況。

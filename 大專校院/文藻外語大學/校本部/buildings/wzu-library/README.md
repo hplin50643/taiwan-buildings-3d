@@ -4,7 +4,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面，可見正面配色與中性側牆](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面，可見正面配色與中性側牆 | [![背面，僅外簷邊緣依同構件推估米白](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面，僅外簷邊緣依同構件推估米白 |  |
+| [<img src="appearance/display/front-640.webp" alt="正面，可見正面配色與中性側牆" width="240">](appearance/previews/front.webp)<br>正面，可見正面配色與中性側牆 | [<img src="appearance/display/rear-640.webp" alt="背面，僅外簷邊緣依同構件推估米白" width="240">](appearance/previews/rear.webp)<br>背面，僅外簷邊緣依同構件推估米白 |  |
 
 點縮圖可開無失真原尺寸 WebP。[現行圖片校驗](appearance/display/preview-proof.json)。
 

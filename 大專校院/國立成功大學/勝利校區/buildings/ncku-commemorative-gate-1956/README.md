@@ -4,9 +4,9 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![西面斜視](previews/front-640.webp)](previews/front.webp) | [![東面](previews/rear-640.webp)](previews/rear.webp) | [![立面](previews/elevation-640.webp)](previews/elevation.webp) |
+| [<img src="previews/front-640.webp" alt="西面斜視" width="240">](previews/front.webp) | [<img src="previews/rear-640.webp" alt="東面" width="240">](previews/rear.webp) | [<img src="previews/elevation-640.webp" alt="立面" width="240">](previews/elevation.webp) |
 | 西面斜視 | 東面 | 立面 |
-| [![頂面](previews/top-640.webp)](previews/top.webp) | [![另一斜視](previews/left_oblique-640.webp)](previews/left_oblique.webp) |  |
+| [<img src="previews/top-640.webp" alt="頂面" width="240">](previews/top.webp) | [<img src="previews/left_oblique-640.webp" alt="另一斜視" width="240">](previews/left_oblique.webp) |  |
 | 頂面 | 另一斜視 |  |
 
 1956 年紀念校門的**地上整體外觀近似模型**；不是測繪、修復或結構圖。官方虛擬校園將本項列在「勝利校區」，但實際位於大學路／勝利路交叉口，不是圍合校區內的一座門。

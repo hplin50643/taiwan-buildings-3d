@@ -6,9 +6,9 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正斜視](../../../../../docs/display/catalog/e8ffd8160bf63652d9a3b2ed-640.webp)](appearance/front.webp)<br>正斜視 | [![來源角度](display/source-angle-640.webp)](appearance/source-angle.webp)<br>來源角度 | [![立面](display/elevation-640.webp)](appearance/elevation.webp)<br>立面 |
-| [![背向](display/rear-640.webp)](appearance/rear.webp)<br>背向 | [![上視](display/top-640.webp)](appearance/top.webp)<br>上視 |  [![左側](display/left-640.webp)](appearance/left.webp)<br>左側 |
-| [![右側](display/right-640.webp)](appearance/right.webp)<br>右側 | | |
+| [<img src="../../../../../docs/display/catalog/e8ffd8160bf63652d9a3b2ed-640.webp" alt="正斜視" width="240">](appearance/front.webp)<br>正斜視 | [<img src="display/source-angle-640.webp" alt="來源角度" width="240">](appearance/source-angle.webp)<br>來源角度 | [<img src="display/elevation-640.webp" alt="立面" width="240">](appearance/elevation.webp)<br>立面 |
+| [<img src="display/rear-640.webp" alt="背向" width="240">](appearance/rear.webp)<br>背向 | [<img src="display/top-640.webp" alt="上視" width="240">](appearance/top.webp)<br>上視 | [<img src="display/left-640.webp" alt="左側" width="240">](appearance/left.webp)<br>左側 |
+| [<img src="display/right-640.webp" alt="右側" width="240">](appearance/right.webp)<br>右側 |  |  |
 
 
 校本部公開外觀近似模型，局部建築段。含底座尺寸 150.00 × 62.00 × 66.30 mm，最長150mm。各件獨立縮放，不能直接組成等比例校園。

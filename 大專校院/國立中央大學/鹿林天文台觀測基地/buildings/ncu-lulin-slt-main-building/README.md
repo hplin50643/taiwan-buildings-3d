@@ -4,10 +4,10 @@
 
 五張圖使用 640 px WebP 縮圖，可點選全尺寸無失真 WebP。[圖檔及重繪校驗](qa/preview-webp.json) · [縮圖校驗](previews/thumbnail-proof.json)
 
-| [![SLT主樓完整外觀近似，最終網格正面斜視](previews/front-640.webp)](previews/front.webp) | [![後斜視](previews/rear-640.webp)](previews/rear.webp) | [![正立面](previews/elevation-640.webp)](previews/elevation.webp) |
+| [<img src="previews/front-640.webp" alt="SLT主樓完整外觀近似，最終網格正面斜視" width="240">](previews/front.webp) | [<img src="previews/rear-640.webp" alt="後斜視" width="240">](previews/rear.webp) | [<img src="previews/elevation-640.webp" alt="正立面" width="240">](previews/elevation.webp) |
 | :---: | :---: | :---: |
 | 正面斜視 | 後斜視 | 正立面 |
-| [![俯視](previews/top-640.webp)](previews/top.webp) | [![左前斜視](previews/left_oblique-640.webp)](previews/left_oblique.webp) |  |
+| [<img src="previews/top-640.webp" alt="俯視" width="240">](previews/top.webp) | [<img src="previews/left_oblique-640.webp" alt="左前斜視" width="240">](previews/left_oblique.webp) |  |
 | 俯視 | 左前斜視 |  |
 
 **校外「鹿林天文台觀測基地」的白色 SLT 單棟完整外觀近似，不是桃園校本部、粉紅色 LOT 控制中心或整座天文台。** 建築於1999年1月完工啟用；本模型以2022正面及2023反側照片可見的白色狀態為主要依據，**不宣稱2026現況**。不是測繪、BIM、施工圖或可操作觀測機構。

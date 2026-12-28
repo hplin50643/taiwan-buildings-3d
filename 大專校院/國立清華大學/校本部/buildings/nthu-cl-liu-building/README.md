@@ -1,3 +1,13 @@
+# 國立清華大學｜劉炯朗館（原資電館）
+
+## 模型預覽
+
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [<img src="appearance/display/front-640.webp" alt="正面" width="240">](appearance/previews/front.webp)<br>正面 | [<img src="appearance/display/rear-640.webp" alt="背面（四片後側牆面為同構件推估）" width="240">](appearance/previews/rear.webp)<br>背面（四片後側牆面為同構件推估） | [<img src="appearance/display/elevation-640.webp" alt="正立面" width="240">](appearance/previews/elevation.webp)<br>正立面 |
+| [<img src="appearance/display/top-640.webp" alt="頂視" width="240">](appearance/previews/top.webp)<br>頂視 |  |  |
+
 ## 本次後側完整牆面補色（同構件推估）
 
 本版僅將 8 個原中性三角面延伸既有暖白色：後連棟整片背牆、左右兩翼露出後端、低翼以上後連棟露出左側，各 2 面。全部頂點受精確原垂直平面與量體邊界限制，不重切原面。
@@ -6,15 +16,6 @@
 
 現版 QA 位於 `qa-continuous-walls/`，原 `qa/` 保留為歷史紀錄。下方舊版遠背中性限制僅更新本節四片牆，其餘仍適用。重建：`python appearance/source/build_continuous_walls.py`；交換核驗：`python appearance/source/verify_continuous_exchange.py`；渲染：`blender -b --python appearance/source/render_continuous_walls.py`；場景回讀：`blender -b --python appearance/source/verify_continuous_scene.py`。歷史分類器會回復舊配色，請使用以上現行命令。來源 ZIP 不含第三方照片，未實體試印。
 
-# 國立清華大學｜劉炯朗館（原資電館）
-
-## 模型預覽
-
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面 | [![背面（四片後側牆面為同構件推估）](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面（四片後側牆面為同構件推估） | [![正立面](appearance/display/elevation-640.webp)](appearance/previews/elevation.webp)<br>正立面 |
-| [![頂視](appearance/display/top-640.webp)](appearance/previews/top.webp)<br>頂視 |  |  |
 
 ## 6 材質外觀版（2026-10-21）
 

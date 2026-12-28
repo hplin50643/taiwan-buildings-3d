@@ -4,7 +4,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面與來源支持區域](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面與來源支持區域 | [![來源支持外長牆／未知頂面中性](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>來源支持外長牆／未知頂面中性 |  |
+| [<img src="appearance/display/front-640.webp" alt="正面與來源支持區域" width="240">](appearance/previews/front.webp)<br>正面與來源支持區域 | [<img src="appearance/display/rear-640.webp" alt="來源支持外長牆／未知頂面中性" width="240">](appearance/previews/rear.webp)<br>來源支持外長牆／未知頂面中性 |  |
 
 可點縮圖開啟無失真大圖。[現行重繪與像素校驗](appearance/display/preview-proof.json)。
 

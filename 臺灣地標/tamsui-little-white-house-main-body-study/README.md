@@ -5,7 +5,7 @@
 | [![主體正側](display/front-640.webp)](previews/front.webp) | [![正立面](display/front_elevation-640.webp)](previews/front_elevation.webp) | [![後側與附屋截界](display/rear-640.webp)](previews/rear.webp) |
 | :---: | :---: | :---: |
 | 主體正側 | 正立面 | 後側與附屋截界 |
-| [![側廊](display/left_end-640.webp)](previews/left_end.webp) | [![屋頂俯視](display/top-640.webp)](previews/top.webp) | [![正面入口細節](display/entry_detail-640.webp)](previews/entry_detail.webp) |
+| [<img src="display/left_end-640.webp" alt="側廊" width="240">](previews/left_end.webp) | [<img src="display/top-640.webp" alt="屋頂俯視" width="240">](previews/top.webp) | [<img src="display/entry_detail-640.webp" alt="正面入口細節" width="240">](previews/entry_detail.webp) |
 | 側廊 | 屋頂俯視 | 正面入口細節 |
 
 ## 範圍與依據

@@ -2,9 +2,12 @@
 
 **這是單張歷史照片的投影形狀淺浮雕研究模型，不是完整建築、實測立面或修復後現況。** 僅正面上部範圍經來源獨審；示意色不等於實景材色認證，數位網格檢查不等於試印成功。
 
+## 模型預覽
+
 | 正面研究截段 | 斜視／人工厚度 | 人工背封與切界 |
 | :---: | :---: | :---: |
-| ![正面](previews/front.webp) | ![斜視](previews/oblique.webp) | ![人工背面](previews/artificial-back.webp) |
+| <img src="previews/front.webp" alt="正面" width="240"> | <img src="previews/oblique.webp" alt="斜視" width="240"> | <img src="previews/artificial-back.webp" alt="人工背面" width="240"> |
+
 
 [二進位 STL](model.stl) · [毫米單位 3MF](model.3mf) · [Blender 場景](scene.blend) · [檢查結果](validation.json) · [來源與限制](sources.md)
 

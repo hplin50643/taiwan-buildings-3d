@@ -4,9 +4,9 @@
 
 | 新彩色正斜視 | 新彩色來源角度 | 新彩色立面 |
 | :---: | :---: | :---: |
-| [![正斜視](../../../../../docs/display/catalog/80c89180ce7815c98ab4bea3-640.webp)](display/full/front.webp) | [![來源角度](display/source-angle-640.webp)](display/full/source-angle.webp) | [![立面](display/elevation-640.webp)](display/full/elevation.webp) |
+| [<img src="../../../../../docs/display/catalog/80c89180ce7815c98ab4bea3-640.webp" alt="正斜視" width="240">](display/full/front.webp) | [<img src="display/source-angle-640.webp" alt="來源角度" width="240">](display/full/source-angle.webp) | [<img src="display/elevation-640.webp" alt="立面" width="240">](display/full/elevation.webp) |
 | 新彩色背向 | 新彩色上視 | 彩色下載 |
-| [![背向](display/rear-640.webp)](display/full/rear.webp) | [![上視](display/top-640.webp)](display/full/top.webp) | [彩色3MF](appearance.3mf) · [Blender](appearance.blend) |
+| [<img src="display/rear-640.webp" alt="背向" width="240">](display/full/rear.webp) | [<img src="display/top-640.webp" alt="上視" width="240">](display/full/top.webp) | [彩色3MF](appearance.3mf) · [Blender](appearance.blend) |
 
 展示使用目前補色模型的 WebP 縮圖，點圖可開啟同一視角的原尺寸無損 WebP。[全尺寸驗證](display/lossless-proof.json) · [凍結前原尺寸 PNG](https://github.com/hplin50643/taiwan-buildings-3d/tree/248d0f26bf5866b9cc7b4c89af0c8a5be026cbbb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-main-gate/appearance)。[縮圖來源與校驗](display/preview-proof.json)。
 

@@ -11,11 +11,11 @@ REAR-SOFFIT-SOURCE-QA為固定來源階段快照，最終審核另檔；qa/rear-
 ## 模型預覽
 
 | 總覽 | 背側 | 正面 |
-|---|---|---|
-|[![總覽](display/preview.webp)](display/preview.webp)|[![背側](display/rear.webp)](display/rear.webp)|[![正面](display/front.webp)](display/front.webp)|
-|[![背面](display/back.webp)](display/back.webp)|[![西側](display/west.webp)](display/west.webp)|[![東側](display/east.webp)](display/east.webp)|
-|[![頂面](display/top.webp)](display/top.webp)|[![六戶列庇底](display/entry-detail.webp)](display/entry-detail.webp)|[![四戶列庇底](display/facade-detail.webp)](display/facade-detail.webp)|
-|[![前庇底端部](display/roof-detail.webp)](display/roof-detail.webp) | | |
+| --- | --- | --- |
+| [<img src="display/preview.webp" alt="總覽" width="240">](display/preview.webp) | [<img src="display/rear.webp" alt="背側" width="240">](display/rear.webp) | [<img src="display/front.webp" alt="正面" width="240">](display/front.webp) |
+| [<img src="display/back.webp" alt="背面" width="240">](display/back.webp) | [<img src="display/west.webp" alt="西側" width="240">](display/west.webp) | [<img src="display/east.webp" alt="東側" width="240">](display/east.webp) |
+| [<img src="display/top.webp" alt="頂面" width="240">](display/top.webp) | [<img src="display/entry-detail.webp" alt="六戶列庇底" width="240">](display/entry-detail.webp) | [<img src="display/facade-detail.webp" alt="四戶列庇底" width="240">](display/facade-detail.webp) |
+| [<img src="display/roof-detail.webp" alt="前庇底端部" width="240">](display/roof-detail.webp) |  |  |
 
 [現版 STL](model.stl) · [現版材色 3MF](appearance.3mf) · [現版 Blender](scene.blend) · [現版校驗](PUBLIC-MODEL-SHA256SUMS) · [渲染驗證](render-proof.json) · [歷史原檔校驗範圍](CHECKSUM-SCOPE.md)
 

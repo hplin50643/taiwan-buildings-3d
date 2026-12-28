@@ -11,12 +11,15 @@
 
 縮圖採用 WebP，點圖可開啟同角度的原尺寸 WebP。
 
+## 模型預覽
+
 | 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| [![前斜視](../../../../../docs/display/catalog/c55dabf9beb20fef6897c1da-640.webp)](preview.webp?raw=true) | [![後斜視](../../display/ntust-international-plaza/thumbs/rear-640.webp)](rear.webp?raw=true) | [![正面](../../display/ntust-international-plaza/thumbs/front-640.webp)](front.webp?raw=true) |
-| [![背面](../../display/ntust-international-plaza/thumbs/back-640.webp)](back.webp?raw=true) | [![西側](../../display/ntust-international-plaza/thumbs/west-640.webp)](west.webp?raw=true) | [![東側](../../display/ntust-international-plaza/thumbs/east-640.webp)](east.webp?raw=true) |
-| [![頂視](../../display/ntust-international-plaza/thumbs/top-640.webp)](top.webp?raw=true) | [![廊柱](../../display/ntust-international-plaza/thumbs/entry-detail-640.webp)](entry-detail.webp?raw=true) | [![遮陽](../../display/ntust-international-plaza/thumbs/facade-detail-640.webp)](facade-detail.webp?raw=true) |
-| [![未知屋面](../../display/ntust-international-plaza/thumbs/roof-detail-640.webp)](roof-detail.webp?raw=true) | | |
+| --- | --- | --- |
+| [<img src="../../../../../docs/display/catalog/c55dabf9beb20fef6897c1da-640.webp" alt="前斜視" width="240">](preview.webp?raw=true) | [<img src="../../display/ntust-international-plaza/thumbs/rear-640.webp" alt="後斜視" width="240">](rear.webp?raw=true) | [<img src="../../display/ntust-international-plaza/thumbs/front-640.webp" alt="正面" width="240">](front.webp?raw=true) |
+| [<img src="../../display/ntust-international-plaza/thumbs/back-640.webp" alt="背面" width="240">](back.webp?raw=true) | [<img src="../../display/ntust-international-plaza/thumbs/west-640.webp" alt="西側" width="240">](west.webp?raw=true) | [<img src="../../display/ntust-international-plaza/thumbs/east-640.webp" alt="東側" width="240">](east.webp?raw=true) |
+| [<img src="../../display/ntust-international-plaza/thumbs/top-640.webp" alt="頂視" width="240">](top.webp?raw=true) | [<img src="../../display/ntust-international-plaza/thumbs/entry-detail-640.webp" alt="廊柱" width="240">](entry-detail.webp?raw=true) | [<img src="../../display/ntust-international-plaza/thumbs/facade-detail-640.webp" alt="遮陽" width="240">](facade-detail.webp?raw=true) |
+| [<img src="../../display/ntust-international-plaza/thumbs/roof-detail-640.webp" alt="未知屋面" width="240">](roof-detail.webp?raw=true) |  |  |
+
 
 ## 材色範圍
 

@@ -2,10 +2,10 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| ![圓角與街側](previews/front.webp)<br>圓角與街側 | ![長街面](previews/front_elevation.webp)<br>長街面 | ![內院與露台](previews/rear.webp)<br>內院與露台 |
-| ![短街面](previews/left_end.webp)<br>短街面 | ![屋頂俯視](previews/top.webp)<br>屋頂俯視 | ![主入口細節（裁切視角）](previews/entry_detail.webp)<br>主入口細節（裁切視角） |
+| <img src="previews/front.webp" alt="圓角與街側" width="240"><br>圓角與街側 | <img src="previews/front_elevation.webp" alt="長街面" width="240"><br>長街面 | <img src="previews/rear.webp" alt="內院與露台" width="240"><br>內院與露台 |
+| <img src="previews/left_end.webp" alt="短街面" width="240"><br>短街面 | <img src="previews/top.webp" alt="屋頂俯視" width="240"><br>屋頂俯視 | <img src="previews/entry_detail.webp" alt="主入口細節（裁切視角）" width="240"><br>主入口細節（裁切視角） |
 
 ## 範圍
 

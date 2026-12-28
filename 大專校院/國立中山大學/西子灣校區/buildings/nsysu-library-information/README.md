@@ -8,11 +8,11 @@
 ## 模型預覽
 
 | 前斜視 | 後斜視 | 南短面 |
-|---|---|---|
-| [![前斜視](display/preview.webp)](display/preview.webp) | [![後斜視](display/rear.webp)](display/rear.webp) | [![南短面](display/front.webp)](display/front.webp) |
-| [![北短面](display/back.webp)](display/back.webp) | [![西長面](display/west.webp)](display/west.webp) | [![東長面](display/east.webp)](display/east.webp) |
-| [![屋頂](display/top.webp)](display/top.webp) | [![完整冠框](display/entry-detail.webp)](display/entry-detail.webp) | [![左冠端](display/facade-detail.webp)](display/facade-detail.webp) |
-| [![右冠端](display/roof-detail.webp)](display/roof-detail.webp) | | |
+| --- | --- | --- |
+| [<img src="display/preview.webp" alt="前斜視" width="240">](display/preview.webp) | [<img src="display/rear.webp" alt="後斜視" width="240">](display/rear.webp) | [<img src="display/front.webp" alt="南短面" width="240">](display/front.webp) |
+| [<img src="display/back.webp" alt="北短面" width="240">](display/back.webp) | [<img src="display/west.webp" alt="西長面" width="240">](display/west.webp) | [<img src="display/east.webp" alt="東長面" width="240">](display/east.webp) |
+| [<img src="display/top.webp" alt="屋頂" width="240">](display/top.webp) | [<img src="display/entry-detail.webp" alt="完整冠框" width="240">](display/entry-detail.webp) | [<img src="display/facade-detail.webp" alt="左冠端" width="240">](display/facade-detail.webp) |
+| [<img src="display/roof-detail.webp" alt="右冠端" width="240">](display/roof-detail.webp) |  |  |
 
 [STL](model.stl) · [材色 3MF](appearance.3mf) · [Blender](scene.blend)
 

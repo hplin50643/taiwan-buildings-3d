@@ -4,7 +4,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![正面](previews/front.webp) | ![背面](previews/rear.webp) | ![俯視](previews/top.webp) |
+| <img src="previews/front.webp" alt="正面" width="240"> | <img src="previews/rear.webp" alt="背面" width="240"> | <img src="previews/top.webp" alt="俯視" width="240"> |
 
 ## 模型範圍
 

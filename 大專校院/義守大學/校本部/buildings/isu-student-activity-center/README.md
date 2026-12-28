@@ -4,8 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![入口正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>入口正面 | [![花園側](appearance/display/left-640.webp)](appearance/previews/left.webp)<br>花園側 | [![東側](appearance/display/right-640.webp)](appearance/previews/right.webp)<br>東側 |
-| [![背面](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面 | [![俯視](appearance/display/top-640.webp)](appearance/previews/top.webp)<br>俯視 |  |
+| [<img src="appearance/display/front-640.webp" alt="入口正面" width="240">](appearance/previews/front.webp)<br>入口正面 | [<img src="appearance/display/left-640.webp" alt="花園側" width="240">](appearance/previews/left.webp)<br>花園側 | [<img src="appearance/display/right-640.webp" alt="東側" width="240">](appearance/previews/right.webp)<br>東側 |
+| [<img src="appearance/display/rear-640.webp" alt="背面" width="240">](appearance/previews/rear.webp)<br>背面 | [<img src="appearance/display/top-640.webp" alt="俯視" width="240">](appearance/previews/top.webp)<br>俯視 |  |
 
 可點縮圖開啟無失真大圖。[現行重繪與像素校驗](appearance/display/preview-proof.json)。
 

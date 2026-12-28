@@ -6,9 +6,9 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正斜視](../../../../../docs/display/catalog/6ee2e5b93a3e74d97f4f44e8-640.webp)](appearance/front.webp)<br>正斜視 | [![來源角度](appearance/source-angle-640.webp)](appearance/source-angle.webp)<br>來源角度 | [![立面](appearance/elevation-640.webp)](appearance/elevation.webp)<br>立面 |
-| [![背向](appearance/rear-640.webp)](appearance/rear.webp)<br>背向 | [![上視](appearance/top-640.webp)](appearance/top.webp)<br>上視 | [![左側](appearance/left-640.webp)](appearance/left.webp)<br>左側 |
-| [![右側](appearance/right-640.webp)](appearance/right.webp)<br>右側 |  |  |
+| [<img src="../../../../../docs/display/catalog/6ee2e5b93a3e74d97f4f44e8-640.webp" alt="正斜視" width="240">](appearance/front.webp)<br>正斜視 | [<img src="appearance/source-angle-640.webp" alt="來源角度" width="240">](appearance/source-angle.webp)<br>來源角度 | [<img src="appearance/elevation-640.webp" alt="立面" width="240">](appearance/elevation.webp)<br>立面 |
+| [<img src="appearance/rear-640.webp" alt="背向" width="240">](appearance/rear.webp)<br>背向 | [<img src="appearance/top-640.webp" alt="上視" width="240">](appearance/top.webp)<br>上視 | [<img src="appearance/left-640.webp" alt="左側" width="240">](appearance/left.webp)<br>左側 |
+| [<img src="appearance/right-640.webp" alt="右側" width="240">](appearance/right.webp)<br>右側 |  |  |
 
 點圖可看全尺寸無失真 WebP。七張均以現行彩色模型重繪核對。舊工程圖與比較圖仍供查核，不列入目前展示。
 

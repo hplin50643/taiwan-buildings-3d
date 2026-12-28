@@ -2,6 +2,15 @@
 
 局部補色未完成。保留原上層兩陽台前緣4面，新補兩層外露板底87面，共91面銀白、5901面未知中性。5992原三角、STL及build字節保持，不切面、不增加模型幾何。原包無OBJ。
 
+## 模型預覽
+
+| 前斜 | 後斜 | 正面 |
+| --- | --- | --- |
+| <img src="preview.webp" alt="前斜" width="240"> | <img src="rear.webp" alt="後斜" width="240"> | <img src="front.webp" alt="正面" width="240"> |
+| <img src="back.webp" alt="背面" width="240"> | <img src="west.webp" alt="西側" width="240"> | <img src="east.webp" alt="東側" width="240"> |
+| <img src="top.webp" alt="頂" width="240"> | <img src="entry-detail.webp" alt="入口" width="240"> | <img src="facade-detail.webp" alt="詳1" width="240"> |
+| <img src="roof-detail.webp" alt="詳2" width="240"> |  |  |
+
 ## 來源與界限
 重新實看原官方近照及營造商照片，不是新影像。官方照清楚可見兩層底板淺銀白色族、細板縫及小嵌燈。陰影不是黑色材料，名義色不是校準色票。原板底為省略板縫及燈具的平面代理，完整底面均質映射含有限推定，不等於逐像素或逐頂點材料測量。
 
@@ -10,12 +19,6 @@
 原估測深度及接合不因補色成為精測；小嵌燈未另建或染色。拍攝日未知，不代表2026現況。原照和裁圖只私人留存，不公開照片或貼圖，不推定商用權利。未實體試印或驗多料切片，STL本身無色。
 
 ## 十視角
-|前斜|後斜|正面|
-|---|---|---|
-|![前斜](preview.webp)|![後斜](rear.webp)|![正面](front.webp)|
-|![背面](back.webp)|![西側](west.webp)|![東側](east.webp)|
-|![頂](top.webp)|![入口](entry-detail.webp)|![詳1](facade-detail.webp)|
-|![詳2](roof-detail.webp)|||
 
 ## 檢核範圍
 本次SOFFIT-SOURCE-QA、COLOR-ASSIGNMENT、COLOR-FORMAT-GEOMETRY、SCENE及SOFFIT-SCENE-QA對應新候選。舊文件及QA保存在qa/soffit-previous；舊FREEZE、獨審及預覽歷史不作本次放行。來源狀態固定為SOURCE_SCOPE_SUPPORTED_PENDING_FINAL_MODEL_REVIEW，最終獨審另檔記錄，不回寫來源快照。私人低仰補光圖僅為模型檢查，不是照片、非正式十圖，未改保存scene。尚待最終獨審及凍結，未發布。

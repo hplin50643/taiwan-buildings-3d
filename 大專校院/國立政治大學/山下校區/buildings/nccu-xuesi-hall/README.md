@@ -2,7 +2,7 @@
 
 ## 模型預覽
 
-| ![學思樓彩色模型](previews/front.webp) | ![背面](previews/rear.webp) | ![頂視](previews/top.webp) |
+| <img src="previews/front.webp" alt="學思樓彩色模型" width="240"> | <img src="previews/rear.webp" alt="背面" width="240"> | <img src="previews/top.webp" alt="頂視" width="240"> |
 | :---: | :---: | :---: |
 | 學思樓彩色模型 | 背面 | 頂視 |
 

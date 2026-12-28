@@ -2,12 +2,15 @@
 
 **屋面、柱牆、山牆與玻璃等尚未完成分色。** partial_color_incomplete=true、fully_colored_exterior=false。僅雨庇弧形及兩直前緣64面名義淺暖棕，非全館完整補色。
 
+## 模型預覽
+
 | 總覽 | 背側 | 正面 |
-|---|---|---|
-|![總覽](preview.webp)|![背側](rear.webp)|![正面](front.webp)|
-|![背面](back.webp)|![西側](west.webp)|![東側](east.webp)|
-|![頂面](top.webp)|![入口雨庇](entry-detail.webp)|![左接縫](facade-detail.webp)|
-|![右接縫](roof-detail.webp)|||
+| --- | --- | --- |
+| <img src="preview.webp" alt="總覽" width="240"> | <img src="rear.webp" alt="背側" width="240"> | <img src="front.webp" alt="正面" width="240"> |
+| <img src="back.webp" alt="背面" width="240"> | <img src="west.webp" alt="西側" width="240"> | <img src="east.webp" alt="東側" width="240"> |
+| <img src="top.webp" alt="頂面" width="240"> | <img src="entry-detail.webp" alt="入口雨庇" width="240"> | <img src="facade-detail.webp" alt="左接縫" width="240"> |
+| <img src="roof-detail.webp" alt="右接縫" width="240"> |  |  |
+
 
 ## 材色範圍
 同 just-abc-complex 原項目，same-item、count_delta=0。景文科技大學校本部ABC連體群維持一群，不拆為三棟。2798原三角及STL/build_model.py字節不變，18原件無OBJ；原code可輸出重建OBJ不代表有原件。

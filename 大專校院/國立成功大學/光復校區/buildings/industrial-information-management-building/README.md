@@ -1,15 +1,17 @@
 # 成大工業與資訊管理系館 A039｜有證入口面補彩
 
-## 彩色模型預覽
+## 模型預覽
+
+### 彩色模型預覽
 
 **同項目 count_delta = 0；原1394三角形、STL及建模程式不變。** 僅入口長面依照片分色，未證短端、外側、背面及屋頂保持中性；不包含相鄰A040管院或A038會計棟，不稱全館精確現況復原。
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![整體斜視](display/preview-640.webp)](display/preview.webp)<br>整體斜視 | [![背面斜視](display/rear-640.webp)](display/rear.webp)<br>背面斜視 | [![正面](display/front-640.webp)](display/front.webp)<br>正面 |
-| [![背面](display/back-640.webp)](display/back.webp)<br>背面 | [![西面](display/west-640.webp)](display/west.webp)<br>西面 | [![東面](display/east-640.webp)](east.webp)<br>東面 |
-| [![頂面](display/top-640.webp)](display/top.webp)<br>頂面 | [![入口細節](display/entry-detail-640.webp)](entry-detail.webp)<br>入口細節 | [![外牆細節](display/facade-detail-640.webp)](facade-detail.webp)<br>外牆細節 |
-| [![屋面細節](display/roof-detail-640.webp)](roof-detail.webp)<br>屋面細節 |  |  |
+| [<img src="display/preview-640.webp" alt="整體斜視" width="240">](display/preview.webp)<br>整體斜視 | [<img src="display/rear-640.webp" alt="背面斜視" width="240">](display/rear.webp)<br>背面斜視 | [<img src="display/front-640.webp" alt="正面" width="240">](display/front.webp)<br>正面 |
+| [<img src="display/back-640.webp" alt="背面" width="240">](display/back.webp)<br>背面 | [<img src="display/west-640.webp" alt="西面" width="240">](display/west.webp)<br>西面 | [<img src="display/east-640.webp" alt="東面" width="240">](east.webp)<br>東面 |
+| [<img src="display/top-640.webp" alt="頂面" width="240">](display/top.webp)<br>頂面 | [<img src="display/entry-detail-640.webp" alt="入口細節" width="240">](entry-detail.webp)<br>入口細節 | [<img src="display/facade-detail-640.webp" alt="外牆細節" width="240">](facade-detail.webp)<br>外牆細節 |
+| [<img src="display/roof-detail-640.webp" alt="屋面細節" width="240">](roof-detail.webp)<br>屋面細節 |  |  |
 
 ## 材色範圍
 

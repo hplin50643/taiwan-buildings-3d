@@ -2,12 +2,15 @@
 
 **局部補色未完成：只兩前段長太陽能桌面藍灰；屋面、短後桌與窗牆未完成。非全色或2026現況。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。同項目`nknu-administration-complex`／`count_delta=0`，不新增套數，沿和平校區原包。
 
+## 模型預覽
+
 | 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| ![前斜視](preview.webp) | ![後斜視](rear.webp) | ![正面](front.webp) |
-| ![背面](back.webp) | ![西側](west.webp) | ![東側](east.webp) |
-| ![頂視](top.webp) | ![左前桌](entry-detail.webp) | ![右前桌](facade-detail.webp) |
-| ![未證短後桌](roof-detail.webp) | | |
+| --- | --- | --- |
+| <img src="preview.webp" alt="前斜視" width="240"> | <img src="rear.webp" alt="後斜視" width="240"> | <img src="front.webp" alt="正面" width="240"> |
+| <img src="back.webp" alt="背面" width="240"> | <img src="west.webp" alt="西側" width="240"> | <img src="east.webp" alt="東側" width="240"> |
+| <img src="top.webp" alt="頂視" width="240"> | <img src="entry-detail.webp" alt="左前桌" width="240"> | <img src="facade-detail.webp" alt="右前桌" width="240"> |
+| <img src="roof-detail.webp" alt="未證短後桌" width="240"> |  |  |
+
 
 ## 材色範圍
 

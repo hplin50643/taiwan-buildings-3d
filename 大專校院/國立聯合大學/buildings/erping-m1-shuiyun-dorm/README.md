@@ -5,8 +5,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面與來源支持區域](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面與來源支持區域 | [![背面（背牆與主屋頂保留中性色）](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面（背牆與主屋頂保留中性色） | [![正立面](appearance/display/elevation-640.webp)](appearance/previews/elevation.webp)<br>正立面 |
-| [![頂視](appearance/display/top-640.webp)](appearance/previews/top.webp)<br>頂視 |  |  |
+| [<img src="appearance/display/front-640.webp" alt="正面與來源支持區域" width="240">](appearance/previews/front.webp)<br>正面與來源支持區域 | [<img src="appearance/display/rear-640.webp" alt="背面（背牆與主屋頂保留中性色）" width="240">](appearance/previews/rear.webp)<br>背面（背牆與主屋頂保留中性色） | [<img src="appearance/display/elevation-640.webp" alt="正立面" width="240">](appearance/previews/elevation.webp)<br>正立面 |
+| [<img src="appearance/display/top-640.webp" alt="頂視" width="240">](appearance/previews/top.webp)<br>頂視 |  |  |
 
 ## 6 材質外觀版（2026-10-21）
 

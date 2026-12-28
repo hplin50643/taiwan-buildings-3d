@@ -4,7 +4,7 @@
 
 | 前斜視 | 右短翼正視 |  |
 | :---: | :---: | :---: |
-| [![右短翼補色版：前斜視](display/brick-side-20261120-front.webp)](brick-side-20261120/previews/front.webp) | [![右短翼補色版：右短翼正視](display/brick-side-20261120-right-side.webp)](brick-side-20261120/previews/right-side.webp) |  |
+| [<img src="display/brick-side-20261120-front.webp" alt="右短翼補色版：前斜視" width="240">](brick-side-20261120/previews/front.webp) | [<img src="display/brick-side-20261120-right-side.webp" alt="右短翼補色版：右短翼正視" width="240">](brick-side-20261120/previews/right-side.webp) |  |
 
 點圖可開啟當版原尺寸 WebP。兩張皆為同一份 `brick-side-20261120` 補色模型的實際渲染，並非來源照片。
 

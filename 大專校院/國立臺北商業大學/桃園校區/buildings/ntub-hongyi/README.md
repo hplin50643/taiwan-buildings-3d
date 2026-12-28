@@ -4,13 +4,13 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![前斜視](../../../../../docs/display/catalog/e2edf71f380b239dab1d4491-640.webp)](preview.webp) | [![後斜視](display/rear-640.webp)](rear.webp) | [![正面](display/front-640.webp)](front.webp) |
+| [<img src="../../../../../docs/display/catalog/e2edf71f380b239dab1d4491-640.webp" alt="前斜視" width="240">](preview.webp) | [<img src="display/rear-640.webp" alt="後斜視" width="240">](rear.webp) | [<img src="display/front-640.webp" alt="正面" width="240">](front.webp) |
 | 前斜視 | 後斜視 | 正面 |
-| [![背面](display/back-640.webp)](back.webp) | [![西側](display/west-640.webp)](west.webp) | [![東側](display/east-640.webp)](east.webp) |
+| [<img src="display/back-640.webp" alt="背面" width="240">](back.webp) | [<img src="display/west-640.webp" alt="西側" width="240">](west.webp) | [<img src="display/east-640.webp" alt="東側" width="240">](east.webp) |
 | 背面 | 西側 | 東側 |
-| [![頂視](display/top-640.webp)](top.webp) | [![兩塔位置](display/entry-detail-640.webp)](entry-detail.webp) | [![左塔帽（側緣含推論）](display/facade-detail-640.webp)](facade-detail.webp) |
+| [<img src="display/top-640.webp" alt="頂視" width="240">](top.webp) | [<img src="display/entry-detail-640.webp" alt="兩塔位置" width="240">](entry-detail.webp) | [<img src="display/facade-detail-640.webp" alt="左塔帽（側緣含推論）" width="240">](facade-detail.webp) |
 | 頂視 | 兩塔位置 | 左塔帽（側緣含推論） |
-| [![右塔帽（側緣含推論）](display/roof-detail-640.webp)](roof-detail.webp) |  |  |
+| [<img src="display/roof-detail-640.webp" alt="右塔帽（側緣含推論）" width="240">](roof-detail.webp) |  |  |
 | 右塔帽（側緣含推論） |  |  |
 
 展示用 WebP；點圖可看原尺寸 WebP。原 PNG 保留供現行重建校驗。參閱[展示圖與校驗範圍](WEBP-CHECKSUM-SCOPE.md)及[現行校驗表](CONTINUOUS-CAPS-SHA256SUMS)。

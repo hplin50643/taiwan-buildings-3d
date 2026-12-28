@@ -8,8 +8,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面](../../../../../docs/display/catalog/f82cb719a5b85e9f4625598b-640.webp)](previews/front.webp?raw=true)<br>**正面** | [![背面](display/rear-640.webp)](previews/rear.webp?raw=true)<br>**背面** | [![正立面](display/elevation-640.webp)](previews/elevation.webp?raw=true)<br>**正立面** |
-| [![左斜視](display/left_oblique-640.webp)](previews/left_oblique.webp?raw=true)<br>**左斜視** | [![俯視](display/top-640.webp)](previews/top.webp?raw=true)<br>**俯視** |  |
+| [<img src="../../../../../docs/display/catalog/f82cb719a5b85e9f4625598b-640.webp" alt="正面" width="240">](previews/front.webp?raw=true)<br>**正面** | [<img src="display/rear-640.webp" alt="背面" width="240">](previews/rear.webp?raw=true)<br>**背面** | [<img src="display/elevation-640.webp" alt="正立面" width="240">](previews/elevation.webp?raw=true)<br>**正立面** |
+| [<img src="display/left_oblique-640.webp" alt="左斜視" width="240">](previews/left_oblique.webp?raw=true)<br>**左斜視** | [<img src="display/top-640.webp" alt="俯視" width="240">](previews/top.webp?raw=true)<br>**俯視** |  |
 
 ## 檔案
 - [`scene.blend`](scene.blend)：可編輯三角mesh，8組實材質；不是只有貼圖或不可編輯預覽。

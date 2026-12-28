@@ -5,8 +5,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![前庭斜視](display/front-640.webp)](display/front.webp)<br>前庭斜視 | [![背視](display/rear-640.webp)](display/rear.webp)<br>背視 | [![正立面](display/elevation-640.webp)](display/elevation.webp)<br>正立面 |
-| [![側視](display/side-640.webp)](display/side.webp)<br>側視 | [![頂視](display/top-640.webp)](display/top.webp)<br>頂視 |  |
+| [<img src="display/front-640.webp" alt="前庭斜視" width="240">](display/front.webp)<br>前庭斜視 | [<img src="display/rear-640.webp" alt="背視" width="240">](display/rear.webp)<br>背視 | [<img src="display/elevation-640.webp" alt="正立面" width="240">](display/elevation.webp)<br>正立面 |
+| [<img src="display/side-640.webp" alt="側視" width="240">](display/side.webp)<br>側視 | [<img src="display/top-640.webp" alt="頂視" width="240">](display/top.webp)<br>頂視 |  |
 
 ## 現行限域配色
 

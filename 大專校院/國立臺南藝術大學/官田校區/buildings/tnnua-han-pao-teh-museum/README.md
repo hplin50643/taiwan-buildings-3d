@@ -6,8 +6,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![凸盒正面與右鄰陽臺](facade-layout-v2/previews/front.webp)<br>凸盒正面與右鄰陽臺 | ![左側外梯](facade-layout-v2/previews/stairs.webp)<br>左側外梯向模型正面上升 | ![外梯上端門](facade-layout-v2/previews/stair-door.webp)<br>外梯上端門板 |
-| ![後面](facade-layout-v2/previews/rear.webp)<br>後面 | ![頂視](facade-layout-v2/previews/top.webp)<br>頂視 | |
+| <img src="facade-layout-v2/previews/front.webp" alt="凸盒正面與右鄰陽臺" width="240"><br>凸盒正面與右鄰陽臺 | <img src="facade-layout-v2/previews/stairs.webp" alt="左側外梯" width="240"><br>左側外梯向模型正面上升 | <img src="facade-layout-v2/previews/stair-door.webp" alt="外梯上端門" width="240"><br>外梯上端門板 |
+| <img src="facade-layout-v2/previews/rear.webp" alt="後面" width="240"><br>後面 | <img src="facade-layout-v2/previews/top.webp" alt="頂視" width="240"><br>頂視 |  |
 
 [STL](facade-layout-v2/model-v2.stl) · [彩色 3MF](facade-layout-v2/model.3mf) · [可編輯 Blender](facade-layout-v2/scene.blend) · [範圍、驗證與重建](facade-layout-v2/README.md) · [原公開來源記錄](sources.json)
 

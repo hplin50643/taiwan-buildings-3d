@@ -1,6 +1,8 @@
 # 屏農專 D 棟宿舍｜1987 歷史分期圖示外觀
 
-## 模型預覽與範圍
+## 模型預覽
+
+### 模型預覽與範圍
 
 **國立屏東農業專科學校 D 棟宿舍的歷史外觀重建，不是現況測繪或竣工認證。** 採 D 專屬平立剖與明確修訂，保留中央入口、三處端門階及 1987 年東側增建。不是把 E／F 棟鏡製；中央共用廣場、地下道與其他棟不納入。未試印。
 
@@ -8,13 +10,13 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![南西鳥瞰](display/preview-640.webp)](display/preview.webp) | [![北東鳥瞰](display/rear-640.webp)](display/rear.webp) | [![南立面](display/south-640.webp)](display/south.webp) |
+| [<img src="display/preview-640.webp" alt="南西鳥瞰" width="240">](display/preview.webp) | [<img src="display/rear-640.webp" alt="北東鳥瞰" width="240">](display/rear.webp) | [<img src="display/south-640.webp" alt="南立面" width="240">](display/south.webp) |
 | 南西鳥瞰 | 北東鳥瞰 | 南立面 |
-| [![北立面](display/north-640.webp)](display/north.webp) | [![西立面](display/west-640.webp)](display/west.webp) | [![東立面](display/east-640.webp)](display/east.webp) |
+| [<img src="display/north-640.webp" alt="北立面" width="240">](display/north.webp) | [<img src="display/west-640.webp" alt="西立面" width="240">](display/west.webp) | [<img src="display/east-640.webp" alt="東立面" width="240">](display/east.webp) |
 | 北立面 | 西立面 | 東立面 |
-| [![俯視](display/top-640.webp)](display/top.webp) | [![屋頂細節](display/roof-detail-640.webp)](display/roof-detail.webp) | [![入口細節](display/entrance-detail-640.webp)](display/entrance-detail.webp) |
+| [<img src="display/top-640.webp" alt="俯視" width="240">](display/top.webp) | [<img src="display/roof-detail-640.webp" alt="屋頂細節" width="240">](display/roof-detail.webp) | [<img src="display/entrance-detail-640.webp" alt="入口細節" width="240">](display/entrance-detail.webp) |
 | 俯視 | 錯脊及排水槽 | 中央入口 |
-| [![增建細節](display/annex-detail-640.webp)](display/annex-detail.webp) |  |  |
+| [<img src="display/annex-detail-640.webp" alt="增建細節" width="240">](display/annex-detail.webp) |  |  |
 | 東側增建 |  |  |
 
 東側增建欄頂 140／145 cm 的差異保留，詳剖優先，不造 5 cm 抬台消差；原圖不公開。

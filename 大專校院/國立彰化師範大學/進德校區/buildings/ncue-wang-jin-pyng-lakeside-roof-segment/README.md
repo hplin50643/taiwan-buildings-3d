@@ -6,7 +6,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![湖面右前視角](../../../../../docs/display/catalog/27949d369603fd054c905bd3-640.webp)](previews/lake_right.webp) |  |  |
+| [<img src="../../../../../docs/display/catalog/27949d369603fd054c905bd3-640.webp" alt="湖面右前視角" width="240">](previews/lake_right.webp) |  |  |
 
 **新建、七色、來源限定的局部展示模型，不是全棟復原或測繪模型。**
 

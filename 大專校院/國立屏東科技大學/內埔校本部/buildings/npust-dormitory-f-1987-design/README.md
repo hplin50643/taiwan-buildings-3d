@@ -1,18 +1,20 @@
 # 屏東農專 F 棟宿舍｜1987 歷史設計外殼
 
-## 模型圖片（實際三維渲染）
+## 模型預覽
+
+### 模型圖片（實際三維渲染）
 
 下列十張無字展示圖由現行模型重繪並核對；點擊縮圖可開啟全尺寸無失真 WebP。
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![歷史外殼預覽](display/preview-640.webp)](display/preview.webp) | [![背面全景](display/rear-640.webp)](display/rear.webp) | [![屋頂](display/top-640.webp)](display/top.webp) |
+| [<img src="display/preview-640.webp" alt="歷史外殼預覽" width="240">](display/preview.webp) | [<img src="display/rear-640.webp" alt="背面全景" width="240">](display/rear.webp) | [<img src="display/top-640.webp" alt="屋頂" width="240">](display/top.webp) |
 | 歷史外殼預覽 | 背面全景 | 屋頂 |
-| [![正向立面](display/south-640.webp)](display/south.webp) | [![背向立面](display/north-640.webp)](display/north.webp) | [![左側](display/west-640.webp)](display/west.webp) |
+| [<img src="display/south-640.webp" alt="正向立面" width="240">](display/south.webp) | [<img src="display/north-640.webp" alt="背向立面" width="240">](display/north.webp) | [<img src="display/west-640.webp" alt="左側" width="240">](display/west.webp) |
 | 正向立面 | 背向立面 | 左側 |
-| [![右側](display/east-640.webp)](display/east.webp) | [![可見入口](display/entrance-detail-640.webp)](display/entrance-detail.webp) | [![相向錯階屋頂](display/stepped-roof-detail-640.webp)](display/stepped-roof-detail.webp) |
+| [<img src="display/east-640.webp" alt="右側" width="240">](display/east.webp) | [<img src="display/entrance-detail-640.webp" alt="可見入口" width="240">](display/entrance-detail.webp) | [<img src="display/stepped-roof-detail-640.webp" alt="相向錯階屋頂" width="240">](display/stepped-roof-detail.webp) |
 | 右側 | 可見入口 | 相向錯階屋頂 |
-| [![浴廁翼立面](display/bathing-facade-detail-640.webp)](display/bathing-facade-detail.webp) |  |  |
+| [<img src="display/bathing-facade-detail-640.webp" alt="浴廁翼立面" width="240">](display/bathing-facade-detail.webp) |  |  |
 | 浴廁翼立面 |  |  |
 
 ## 範圍與來源

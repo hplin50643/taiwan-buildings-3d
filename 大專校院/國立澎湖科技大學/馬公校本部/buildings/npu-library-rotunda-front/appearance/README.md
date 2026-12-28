@@ -1,11 +1,13 @@
 # 國立澎湖科技大學｜圖書資訊大樓圓弧入口前段有限配色
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+## 模型預覽
+
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| [![正面斜視](display/front-640.webp)](previews/front.webp)<br>正面斜視 | [![後斜視（人為截斷面）](display/rear-640.webp)](previews/rear.webp)<br>後斜視（人為截斷面） | [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |
-| [![左側](display/left-640.webp)](previews/left.webp)<br>左側 | [![側視](display/side-640.webp)](previews/side.webp)<br>側視 | [![背立面（人為截斷面）](display/back-elevation-640.webp)](previews/back-elevation.webp)<br>背立面（人為截斷面） |
-| [![左柱廊](display/arcade-left-640.webp)](previews/arcade-left.webp)<br>左柱廊 | [![右柱廊](display/arcade-right-640.webp)](previews/arcade-right.webp)<br>右柱廊 | [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 |
-| [![底視](display/underside-640.webp)](previews/underside.webp)<br>底視 |  |  |
+| [<img src="display/front-640.webp" alt="正面斜視" width="240">](previews/front.webp)<br>正面斜視 | [<img src="display/rear-640.webp" alt="後斜視（人為截斷面）" width="240">](previews/rear.webp)<br>後斜視（人為截斷面） | [<img src="display/elevation-640.webp" alt="正立面" width="240">](previews/elevation.webp)<br>正立面 |
+| [<img src="display/left-640.webp" alt="左側" width="240">](previews/left.webp)<br>左側 | [<img src="display/side-640.webp" alt="側視" width="240">](previews/side.webp)<br>側視 | [<img src="display/back-elevation-640.webp" alt="背立面（人為截斷面）" width="240">](previews/back-elevation.webp)<br>背立面（人為截斷面） |
+| [<img src="display/arcade-left-640.webp" alt="左柱廊" width="240">](previews/arcade-left.webp)<br>左柱廊 | [<img src="display/arcade-right-640.webp" alt="右柱廊" width="240">](previews/arcade-right.webp)<br>右柱廊 | [<img src="display/top-640.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視 |
+| [<img src="display/underside-640.webp" alt="底視" width="240">](previews/underside.webp)<br>底視 |  |  |
 
 可點縮圖放大。現行無失真 WebP 的 RGBA 像素及尺寸與同一版模型重繪一致。[校驗與原 PNG 固定版本](display/preview-proof.json)。 [原渲染紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/c7ae07e03e569d525d82c1d7e3ffc373324f8a5d/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%BE%8E%E6%B9%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E5%85%AC%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npu-library-rotunda-front/appearance/qa-continuous-plinth/render-manifest.json)以 PNG 為記錄；現行完整性用 WebP。重繪請在暫存副本執行原渲染程式，然後由現行外觀目錄執行 `python verify_display.py --replay <暫存的appearance目錄>`（需 Pillow）。暫存 PNG 不提交。
 

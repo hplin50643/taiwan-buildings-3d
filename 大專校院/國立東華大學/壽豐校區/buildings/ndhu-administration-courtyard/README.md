@@ -4,7 +4,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![主要入口](display/front-640.webp)](previews/front.webp)<br>主要入口 | [![北側院落與灰色廊亭屋頂](display/rear-640.webp)](previews/rear.webp)<br>北側院落與灰色廊亭屋頂 | [![頂視](display/top-640.webp)](previews/top.webp)<br>頂視 |
+| [<img src="display/front-640.webp" alt="主要入口" width="240">](previews/front.webp)<br>主要入口 | [<img src="display/rear-640.webp" alt="北側院落與灰色廊亭屋頂" width="240">](previews/rear.webp)<br>北側院落與灰色廊亭屋頂 | [<img src="display/top-640.webp" alt="頂視" width="240">](previews/top.webp)<br>頂視 |
 
 國立東華大學壽豐校區。依公開照片及官方平面，自行編寫參數式外觀近似模型，未擷取現成3D mesh。全校及全國仍未完成。
 

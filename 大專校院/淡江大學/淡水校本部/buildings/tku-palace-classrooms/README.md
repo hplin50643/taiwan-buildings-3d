@@ -5,7 +5,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正向 actual STL](../../display/tku-palace-classrooms/front-640.webp)](appearance/display/front.webp?raw=true)<br>西南西端正向 | [![反向 actual STL](appearance/display/rear-640.webp)](appearance/display/rear.webp?raw=true)<br>東北東端反向 |  |
+| [<img src="../../display/tku-palace-classrooms/front-640.webp" alt="正向 actual STL" width="240">](appearance/display/front.webp?raw=true)<br>西南西端正向 | [<img src="appearance/display/rear-640.webp" alt="反向 actual STL" width="240">](appearance/display/rear.webp?raw=true)<br>東北東端反向 |  |
 
 點圖可看同角度的原尺寸無失真 WebP；[其餘視圖及校驗說明](appearance/README.md)。
 

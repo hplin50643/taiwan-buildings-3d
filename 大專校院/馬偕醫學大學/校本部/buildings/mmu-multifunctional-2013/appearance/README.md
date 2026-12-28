@@ -2,10 +2,12 @@
 
 依既有來源索引的建築師實照，補上原模型未使用的紅褐磚色，區分坡下低層／右端、白框、深玻璃與細框。**保留原 STL 位元、外包絡與空間結構；只為右端磚白色界作共面細分，交換網格由 2,872 頂點／5,760 面變為 2,881 頂點／5,778 面，面序不再相同。** 六個具名可編輯材質，不限四色。仍為原 K 棟 2013 落成版本的一個模型包。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+## 模型預覽
+
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| [![坡下長玻璃面](display/front-640.webp)](previews/front.webp)<br>坡下長玻璃面 | [![坡上入口與教室翼：未確認面中性](display/rear-640.webp)](previews/rear.webp)<br>坡上入口與教室翼：未確認面中性 | [![坡下正立面](display/elevation-640.webp)](previews/elevation.webp)<br>坡下正立面 |
-| [![屋頂：未確認中性](display/top-640.webp)](previews/top.webp)<br>屋頂：未確認中性 |  |  |
+| [<img src="display/front-640.webp" alt="坡下長玻璃面" width="240">](previews/front.webp)<br>坡下長玻璃面 | [<img src="display/rear-640.webp" alt="坡上入口與教室翼：未確認面中性" width="240">](previews/rear.webp)<br>坡上入口與教室翼：未確認面中性 | [<img src="display/elevation-640.webp" alt="坡下正立面" width="240">](previews/elevation.webp)<br>坡下正立面 |
+| [<img src="display/top-640.webp" alt="屋頂：未確認中性" width="240">](previews/top.webp)<br>屋頂：未確認中性 |  |  |
 
 可點縮圖開啟無失真大圖。[現行渲染與像素校驗](display/preview-proof.json)。
 

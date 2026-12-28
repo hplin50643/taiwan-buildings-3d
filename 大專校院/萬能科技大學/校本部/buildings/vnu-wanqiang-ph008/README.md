@@ -8,7 +8,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![萬強館右側總覽](../../../../../docs/display/catalog/vnu-current/vnu-wanqiang-ph008-640.webp)](display/right-overview.webp)<br>右側總覽，含完整底座 | [![萬強館右端柱細節](display/right-wall-detail-640.webp)](display/right-wall-detail.webp)<br>右端柱細節，遠端柱維持原色 | |
+| [<img src="../../../../../docs/display/catalog/vnu-current/vnu-wanqiang-ph008-640.webp" alt="萬強館右側總覽" width="240">](display/right-overview.webp)<br>右側總覽，含完整底座 | [<img src="display/right-wall-detail-640.webp" alt="萬強館右端柱細節" width="240">](display/right-wall-detail.webp)<br>右端柱細節，遠端柱維持原色 |  |
 
 兩張預覽均由上方連結的現行 Blender 補色場景重繪。點圖可開啟 1000 × 800 無損 WebP，其像素與原補色後驗證圖完全相同。[渲染核對](display/render-proof.json)記錄來源與校驗。[展示圖 SHA256](display/SHA256SUMS) 可核對 WebP。原中性代表圖與補色前對照不在此處重複展示。兩張補色後原 PNG 可從[固定歷史版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/ca6e3ba068677c1f3a98b2c6c269230122d9e57c/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%90%AC%E8%83%BD%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/vnu-wanqiang-ph008/side-color-20261120/SHA256SUMS)核對，現行版改以無損 WebP 校驗。
 

@@ -4,7 +4,7 @@
 
 | 正面斜視代表圖 | 背面斜視 | 背面蓮窗補色細節 |
 | :---: | :---: | :---: |
-| ![現行正面斜視](front-current.webp) | ![現行背面斜視](rear-current.webp) | ![現行背面蓮窗](rear-lotus.webp) |
+| <img src="front-current.webp" alt="現行正面斜視" width="240"> | <img src="rear-current.webp" alt="現行背面斜視" width="240"> | <img src="rear-lotus.webp" alt="現行背面蓮窗" width="240"> |
 
 [彩色 3MF](appearance.3mf) · [可編輯 Blender](scene.blend) · [STL（不含色）](model.stl) · [逐面驗證](verification.json) · [渲染來源與視角](render-proof.json) · [校驗版本](CHECKSUM-SCOPE.md)
 

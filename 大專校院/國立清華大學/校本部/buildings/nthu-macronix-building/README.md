@@ -4,8 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![原R2 00f6 正面](previews/display-webp/r2-00f6-front-640.webp)](previews/front.webp?raw=true)<br>正面 | [![原R2 00f6 屋面](previews/display-webp/r2-00f6-roof-640.webp)](previews/roof.webp?raw=true)<br>屋面高視角 | [![原R2 00f6 背面](previews/display-webp/r2-00f6-rear-640.webp)](previews/rear.webp?raw=true)<br>背面 |
-| [![原R2 00f6 立面](previews/display-webp/r2-00f6-elevation-640.webp)](previews/elevation.webp?raw=true)<br>正投影 |  |  |
+| [<img src="previews/display-webp/r2-00f6-front-640.webp" alt="原R2 00f6 正面" width="240">](previews/front.webp?raw=true)<br>正面 | [<img src="previews/display-webp/r2-00f6-roof-640.webp" alt="原R2 00f6 屋面" width="240">](previews/roof.webp?raw=true)<br>屋面高視角 | [<img src="previews/display-webp/r2-00f6-rear-640.webp" alt="原R2 00f6 背面" width="240">](previews/rear.webp?raw=true)<br>背面 |
+| [<img src="previews/display-webp/r2-00f6-elevation-640.webp" alt="原R2 00f6 立面" width="240">](previews/elevation.webp?raw=true)<br>正投影 |  |  |
 
 2026-10-18 改版。依公開來源改善前棟屋頂、退縮頂層與露台；涵蓋前後主要量體、入口翼與外梯，屬外觀近似的建築代表模型，非測繪模型。這是同一既有套件的改版，建築套數不增加；後棟尚未全面深化。
 

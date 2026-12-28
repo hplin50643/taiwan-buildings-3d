@@ -4,12 +4,15 @@
 
 **同一長榮堂既有外觀近似，主圓堂與低側附屬體保持原包；不另造教堂、鐘塔或鄰棚，原實心玻璃代理不宣稱透明室內或隱蔽竹構復原。**
 
+## 模型預覽
+
 | 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| ![前斜視](preview.webp) | ![後斜視](rear.webp) | ![正面](front.webp) |
-| ![背面](back.webp) | ![西側](west.webp) | ![東側](east.webp) |
-| ![頂視](top.webp) | ![主錐完整上皮](entry-detail.webp) | ![太子樓錐頂](facade-detail.webp) |
-| ![背向上皮與中性立簷](roof-detail.webp) | | |
+| --- | --- | --- |
+| <img src="preview.webp" alt="前斜視" width="240"> | <img src="rear.webp" alt="後斜視" width="240"> | <img src="front.webp" alt="正面" width="240"> |
+| <img src="back.webp" alt="背面" width="240"> | <img src="west.webp" alt="西側" width="240"> | <img src="east.webp" alt="東側" width="240"> |
+| <img src="top.webp" alt="頂視" width="240"> | <img src="entry-detail.webp" alt="主錐完整上皮" width="240"> | <img src="facade-detail.webp" alt="太子樓錐頂" width="240"> |
+| <img src="roof-detail.webp" alt="背向上皮與中性立簷" width="240"> |  |  |
+
 
 ## 完整原面材域
 

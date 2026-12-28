@@ -8,13 +8,13 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![總覽](display/preview-640.webp)](display/preview.webp) | [![背側斜視](display/rear-640.webp)](display/rear.webp) | [![正面](display/front-640.webp)](display/front.webp) |
+| [<img src="display/preview-640.webp" alt="總覽" width="240">](display/preview.webp) | [<img src="display/rear-640.webp" alt="背側斜視" width="240">](display/rear.webp) | [<img src="display/front-640.webp" alt="正面" width="240">](display/front.webp) |
 | 總覽 | 背側斜視 | 正面 |
-| [![背面切面](display/back-640.webp)](display/back.webp) | [![西側](display/west-640.webp)](display/west.webp) | [![東側](display/east-640.webp)](display/east.webp) |
+| [<img src="display/back-640.webp" alt="背面切面" width="240">](display/back.webp) | [<img src="display/west-640.webp" alt="西側" width="240">](display/west.webp) | [<img src="display/east-640.webp" alt="東側" width="240">](display/east.webp) |
 | 背面切面 | 西側 | 東側 |
-| [![頂面](display/top-640.webp)](display/top.webp) | [![兩雨遮](display/entry-detail-640.webp)](display/entry-detail.webp) | [![左前緣](display/facade-detail-640.webp)](display/facade-detail.webp) |
+| [<img src="display/top-640.webp" alt="頂面" width="240">](display/top.webp) | [<img src="display/entry-detail-640.webp" alt="兩雨遮" width="240">](display/entry-detail.webp) | [<img src="display/facade-detail-640.webp" alt="左前緣" width="240">](display/facade-detail.webp) |
 | 頂面 | 兩雨遮 | 左前緣 |
-| [![右前緣與上皮](display/roof-detail-640.webp)](display/roof-detail.webp) |  |  |
+| [<img src="display/roof-detail-640.webp" alt="右前緣與上皮" width="240">](display/roof-detail.webp) |  |  |
 | 右前緣與上皮 |  |  |
 
 ## 材色範圍

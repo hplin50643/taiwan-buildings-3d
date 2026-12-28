@@ -4,7 +4,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面](previews/front.webp)](previews/front.webp)<br>正面 | [![背面](previews/rear.webp)](previews/rear.webp)<br>背面 | [![立面圖](previews/elevation.webp)](previews/elevation.webp)<br>立面圖 |
+| [<img src="previews/front.webp" alt="正面" width="240">](previews/front.webp)<br>正面 | [<img src="previews/rear.webp" alt="背面" width="240">](previews/rear.webp)<br>背面 | [<img src="previews/elevation.webp" alt="立面圖" width="240">](previews/elevation.webp)<br>立面圖 |
 
 第十二批；勝利校區。校方GIS G015，財產校碼R1A-69-0。尺寸約 150 × 150 × 87 mm，含底座最長邊150 mm，各件獨立比例。
 

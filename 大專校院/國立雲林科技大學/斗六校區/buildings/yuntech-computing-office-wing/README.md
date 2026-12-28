@@ -4,8 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![交付STL正背視圖](previews/front-rear-640.webp)](previews/front-rear.webp?raw=true)<br>交付STL正背視圖 | ![頂視圖](previews/top.webp)<br>頂視圖 | [![正面大圖](../../../../../docs/display/catalog/yuntech-computing-office-wing-640.webp)](previews/front.webp?raw=true)<br>正面大圖 |
-| ![背面大圖](previews/rear.webp)<br>背面大圖 |  |  |
+| [<img src="previews/front-rear-640.webp" alt="交付STL正背視圖" width="240">](previews/front-rear.webp?raw=true)<br>交付STL正背視圖 | <img src="previews/top.webp" alt="頂視圖" width="240"><br>頂視圖 | [<img src="../../../../../docs/display/catalog/yuntech-computing-office-wing-640.webp" alt="正面大圖" width="240">](previews/front.webp?raw=true)<br>正面大圖 |
+| <img src="previews/rear.webp" alt="背面大圖" width="240"><br>背面大圖 |  |  |
 
 國立雲林科技大學／斗六校區。本件為公開來源推估的外觀縮模，不是測繪成果。涵蓋範圍：官方1F平面101–105及2F平面201–205所屬雙層辦公翼、玻璃磚端牆、相鄰入口雨棚與門廳局部；排除三層教室長翼、國際會議廳及其餘連廊。
 

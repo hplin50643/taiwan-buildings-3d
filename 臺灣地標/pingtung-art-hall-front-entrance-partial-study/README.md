@@ -7,7 +7,7 @@
 | [![前入口局部正側](display/front-640.webp)](previews/front.webp) | [![前入口局部正立面](display/front_elevation-640.webp)](previews/front_elevation.webp) | [![前入口局部人工截界，非既有後立面](display/rear-640.webp)](previews/rear.webp) |
 | :---: | :---: | :---: |
 | 前入口局部正側 | 前入口局部正立面 | 前入口局部人工截界 |
-| [![前入口局部側端](display/left_end-640.webp)](previews/left_end.webp) | [![前入口局部屋面](display/top-640.webp)](previews/top.webp) | [![前入口局部門與彩框細節](display/entry_detail-640.webp)](previews/entry_detail.webp) |
+| [<img src="display/left_end-640.webp" alt="前入口局部側端" width="240">](previews/left_end.webp) | [<img src="display/top-640.webp" alt="前入口局部屋面" width="240">](previews/top.webp) | [<img src="display/entry_detail-640.webp" alt="前入口局部門與彩框細節" width="240">](previews/entry_detail.webp) |
 | 前入口局部側端 | 前入口局部屋面 | 前入口局部門與彩框細節 |
 
 ## 前入口局部範圍

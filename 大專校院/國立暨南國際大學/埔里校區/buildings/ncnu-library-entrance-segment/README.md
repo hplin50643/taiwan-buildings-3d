@@ -4,9 +4,9 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![最新代表視圖](front-current.webp)<br>代表視角 | ![入口雨庇左側](canopy-return.webp)<br>最新補色細部 | ![背側斜視](rear-current.webp)<br>背側斜視 |
-| ![正面](elevation-current.webp)<br>正面 | ![背面](back-current.webp)<br>背面 | ![西面](west-current.webp)<br>西面 |
-| ![東面](east-current.webp)<br>東面 | ![頂視](top-current.webp)<br>頂視 | |
+| <img src="front-current.webp" alt="最新代表視圖" width="240"><br>代表視角 | <img src="canopy-return.webp" alt="入口雨庇左側" width="240"><br>最新補色細部 | <img src="rear-current.webp" alt="背側斜視" width="240"><br>背側斜視 |
+| <img src="elevation-current.webp" alt="正面" width="240"><br>正面 | <img src="back-current.webp" alt="背面" width="240"><br>背面 | <img src="west-current.webp" alt="西面" width="240"><br>西面 |
+| <img src="east-current.webp" alt="東面" width="240"><br>東面 | <img src="top-current.webp" alt="頂視" width="240"><br>頂視 |  |
 
 [現行彩色 3MF](appearance.3mf) · [現行 Blender](scene.blend) · [原幾何 STL（不含色）](model.stl) · [逐面驗證](verification.json) · [渲染證明](render-proof.json) · [SHA-256](SHA256SUMS)
 

@@ -22,8 +22,8 @@
 
 | 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| [![西側：低段磚色範圍](continuation/display/west-640.webp)](continuation/display/west.webp)<br>西側：低段磚色範圍 | [![俯斜視](continuation/display/aerial-640.webp)](continuation/display/aerial.webp)<br>俯斜視 | [![西側近地透視（輔助視角）](continuation/display/westfit-640.webp)](continuation/display/westfit.webp)<br>西側近地透視（輔助視角） |
-| [![正面](continuation/display/front-640.webp)](continuation/display/front.webp)<br>正面 | [![背面](continuation/display/rear-640.webp)](continuation/display/rear.webp)<br>背面 | [![東側](continuation/display/east-640.webp)](continuation/display/east.webp)<br>東側 |
+| [<img src="continuation/display/west-640.webp" alt="西側：低段磚色範圍" width="240">](continuation/display/west.webp)<br>西側：低段磚色範圍 | [<img src="continuation/display/aerial-640.webp" alt="俯斜視" width="240">](continuation/display/aerial.webp)<br>俯斜視 | [<img src="continuation/display/westfit-640.webp" alt="西側近地透視（輔助視角）" width="240">](continuation/display/westfit.webp)<br>西側近地透視（輔助視角） |
+| [<img src="continuation/display/front-640.webp" alt="正面" width="240">](continuation/display/front.webp)<br>正面 | [<img src="continuation/display/rear-640.webp" alt="背面" width="240">](continuation/display/rear.webp)<br>背面 | [<img src="continuation/display/east-640.webp" alt="東側" width="240">](continuation/display/east.webp)<br>東側 |
 
 ## 2026-11-20 局部來源補色（原代表圖保持不變）
 

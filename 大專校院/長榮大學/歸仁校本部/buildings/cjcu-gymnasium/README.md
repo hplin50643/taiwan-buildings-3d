@@ -3,11 +3,11 @@
 ## 模型預覽
 
 | 視角 1 | 視角 2 | 視角 3 |
-|---|---|---|
-| [![總覽](display/preview-640.webp)](display/preview.webp)<br>總覽 | [![背側](display/rear-640.webp)](display/rear.webp)<br>背側 | [![正面](display/front-640.webp)](display/front.webp)<br>正面 |
-| [![背面](display/back-640.webp)](display/back.webp)<br>背面 | [![西側](display/west-640.webp)](display/west.webp)<br>西側 | [![東側](display/east-640.webp)](display/east.webp)<br>東側 |
-| [![頂面](display/top-640.webp)](display/top.webp)<br>頂面 | [![兩柱同材質延續推估](display/entry-detail-640.webp)](display/entry-detail.webp)<br>兩柱同材質延續推估 | [![柱身細節](display/facade-detail-640.webp)](display/facade-detail.webp)<br>柱身細節 |
-| [![柱頂細節](display/roof-detail-640.webp)](display/roof-detail.webp)<br>柱頂細節 |  |  |
+| --- | --- | --- |
+| [<img src="display/preview-640.webp" alt="總覽" width="240">](display/preview.webp)<br>總覽 | [<img src="display/rear-640.webp" alt="背側" width="240">](display/rear.webp)<br>背側 | [<img src="display/front-640.webp" alt="正面" width="240">](display/front.webp)<br>正面 |
+| [<img src="display/back-640.webp" alt="背面" width="240">](display/back.webp)<br>背面 | [<img src="display/west-640.webp" alt="西側" width="240">](display/west.webp)<br>西側 | [<img src="display/east-640.webp" alt="東側" width="240">](display/east.webp)<br>東側 |
+| [<img src="display/top-640.webp" alt="頂面" width="240">](display/top.webp)<br>頂面 | [<img src="display/entry-detail-640.webp" alt="兩柱同材質延續推估" width="240">](display/entry-detail.webp)<br>兩柱同材質延續推估 | [<img src="display/facade-detail-640.webp" alt="柱身細節" width="240">](display/facade-detail.webp)<br>柱身細節 |
+| [<img src="display/roof-detail-640.webp" alt="柱頂細節" width="240">](display/roof-detail.webp)<br>柱頂細節 |  |  |
 
 ## 本次兩入口圓柱完整柱身材質延續
 

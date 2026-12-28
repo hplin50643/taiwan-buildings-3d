@@ -2,19 +2,21 @@
 
 **局部補色未完成：僅九真前百葉18原面炭灰；木折板、院落碗、混材牆與其餘域未完成。非全色或2026現況。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。同項`tnnua-chinese-music`／`count_delta=0`，官田校區單一相連群，不另拆套。
 
-## 現行模型預覽
+<a name="現行模型預覽"></a>
+
+## 模型預覽
 
 由同一國樂系館局部補色模型重繪核對。點圖可開啟 1200 × 900 無損 WebP。
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面斜視](../../../../../docs/display/catalog/5ad7bd6f242b7f969e87dc14-640.webp)](display/preview.webp) | [![背面斜視](display/rear-640.webp)](display/rear.webp) | [![正立面](display/front-640.webp)](display/front.webp) |
+| [<img src="../../../../../docs/display/catalog/5ad7bd6f242b7f969e87dc14-640.webp" alt="正面斜視" width="240">](display/preview.webp) | [<img src="display/rear-640.webp" alt="背面斜視" width="240">](display/rear.webp) | [<img src="display/front-640.webp" alt="正立面" width="240">](display/front.webp) |
 | 正面斜視 | 背面斜視 | 正立面 |
-| [![背立面](display/back-640.webp)](display/back.webp) | [![西側](display/west-640.webp)](display/west.webp) | [![東側](display/east-640.webp)](display/east.webp) |
+| [<img src="display/back-640.webp" alt="背立面" width="240">](display/back.webp) | [<img src="display/west-640.webp" alt="西側" width="240">](display/west.webp) | [<img src="display/east-640.webp" alt="東側" width="240">](display/east.webp) |
 | 背立面 | 西側 | 東側 |
-| [![頂視](display/top-640.webp)](display/top.webp) | [![九片百葉近景](display/entry-detail-640.webp)](display/entry-detail.webp) | [![百葉正面與中性側厚](display/facade-detail-640.webp)](display/facade-detail.webp) |
+| [<img src="display/top-640.webp" alt="頂視" width="240">](display/top.webp) | [<img src="display/entry-detail-640.webp" alt="九片百葉近景" width="240">](display/entry-detail.webp) | [<img src="display/facade-detail-640.webp" alt="百葉正面與中性側厚" width="240">](display/facade-detail.webp) |
 | 頂視 | 九片百葉近景 | 百葉正面與中性側厚 |
-| [![中性院落碗與屋面近景](display/roof-detail-640.webp)](display/roof-detail.webp) |  |  |
+| [<img src="display/roof-detail-640.webp" alt="中性院落碗與屋面近景" width="240">](display/roof-detail.webp) |  |  |
 | 中性院落碗與屋面近景 |  |  |
 
 ## 材色範圍

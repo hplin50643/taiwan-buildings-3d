@@ -12,8 +12,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![彩色斜前](display/front-640.webp)](display/front.webp)<br>彩色斜前 | [![彩色近來源角度](display/source-angle-640.webp)](display/source-angle.webp)<br>彩色近來源角度 | [![彩色正面](display/elevation-640.webp)](display/elevation.webp)<br>彩色正面 |
-| [![彩色背面（未確認區域保留中性）](display/rear-640.webp)](display/rear.webp)<br>彩色背面（未確認區域保留中性） | [![彩色俯視](display/top-640.webp)](display/top.webp)<br>彩色俯視 | &nbsp; |
+| [<img src="display/front-640.webp" alt="彩色斜前" width="240">](display/front.webp)<br>彩色斜前 | [<img src="display/source-angle-640.webp" alt="彩色近來源角度" width="240">](display/source-angle.webp)<br>彩色近來源角度 | [<img src="display/elevation-640.webp" alt="彩色正面" width="240">](display/elevation.webp)<br>彩色正面 |
+| [<img src="display/rear-640.webp" alt="彩色背面（未確認區域保留中性）" width="240">](display/rear.webp)<br>彩色背面（未確認區域保留中性） | [<img src="display/top-640.webp" alt="彩色俯視" width="240">](display/top.webp)<br>彩色俯視 | &nbsp; |
 
 點縮圖可開啟無失真原尺寸 WebP。五張均由現行 v4 彩色模型渲染。
 

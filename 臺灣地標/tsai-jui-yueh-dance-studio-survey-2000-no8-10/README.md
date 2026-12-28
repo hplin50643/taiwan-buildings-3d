@@ -5,7 +5,7 @@
 | [![8／10號推定前方](display/front-640.webp)](previews/front.webp) | [![調查北向立面](display/front_elevation-640.webp)](previews/front_elevation.webp) | [![調查南向後側](display/rear-640.webp)](previews/rear.webp) |
 | :---: | :---: | :---: |
 | 8／10號前方 | 來源北向街面 | 來源南向後側 |
-| [![8號側面研究](display/left_end-640.webp)](previews/left_end.webp) | [![報告推定屋頂研究](display/top-640.webp)](previews/top.webp) | [![10號入口局部](display/entry_detail-640.webp)](previews/entry_detail.webp) |
+| [<img src="display/left_end-640.webp" alt="8號側面研究" width="240">](previews/left_end.webp) | [<img src="display/top-640.webp" alt="報告推定屋頂研究" width="240">](previews/top.webp) | [<img src="display/entry_detail-640.webp" alt="10號入口局部" width="240">](previews/entry_detail.webp) |
 | 8號側面 | 推定屋頂 | 10號退入入口局部 |
 
 本包依官方調查報告的2000年4月30日附圖，研究**8／10號古蹟本體（1–5軸）**之外觀形制；相連12號、園景、圍牆、室內與家具不建。**完整屋頂含原報告以殘瓦及相鄰12號推知的形制，並非火災後完整實存證明；本包不是1999災後廢墟模型，也不是2007修後或2026現況。** 右端灰色封口是人為研究截界，不是現場東立面。[範圍圖](scope-plan.svg)

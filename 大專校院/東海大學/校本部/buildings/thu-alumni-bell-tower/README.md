@@ -2,10 +2,10 @@
 
 ## 模型預覽
 
-| [![校友鐘樓模型](previews/front-640.webp)](previews/front.webp) | [![背斜視](previews/rear-640.webp)](previews/rear.webp) | [![正立面](previews/elevation-640.webp)](previews/elevation.webp) |
+| [<img src="previews/front-640.webp" alt="校友鐘樓模型" width="240">](previews/front.webp) | [<img src="previews/rear-640.webp" alt="背斜視" width="240">](previews/rear.webp) | [<img src="previews/elevation-640.webp" alt="正立面" width="240">](previews/elevation.webp) |
 | :---: | :---: | :---: |
 | 校友鐘樓模型 | 背斜視 | 正立面 |
-| [![頂視](previews/top-640.webp)](previews/top.webp) | [![左斜視](previews/left_oblique-640.webp)](previews/left_oblique.webp) |  |
+| [<img src="previews/top-640.webp" alt="頂視" width="240">](previews/top.webp) | [<img src="previews/left_oblique-640.webp" alt="左斜視" width="240">](previews/left_oblique.webp) |  |
 | 頂視 | 左斜視 |  |
 
 **完整塔體外觀近似｜依2019官方相簿與2022攝影者照片近似；不是現場測繪，不宣稱2026現況。** 這是文理大道的校友鐘樓，並非教堂旁四牆式畢律斯鐘樓。

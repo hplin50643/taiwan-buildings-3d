@@ -8,10 +8,12 @@
 - [材質表](palette.json)、[逐面對照](face-materials.json)
 - [來源](SOURCES.md)、[權利](LICENSE-NOTICE.md)
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+## 模型預覽
+
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| [![正面](display/front-640.webp)](display/front.webp)<br>正面 | [![背面](display/rear-640.webp)](display/rear.webp)<br>背面 | [![立面](display/elevation-640.webp)](display/elevation.webp)<br>立面 |
-| [![側面](display/side-640.webp)](display/side.webp)<br>側面 | [![頂面](display/top-640.webp)](display/top.webp)<br>頂面 |  |
+| [<img src="display/front-640.webp" alt="正面" width="240">](display/front.webp)<br>正面 | [<img src="display/rear-640.webp" alt="背面" width="240">](display/rear.webp)<br>背面 | [<img src="display/elevation-640.webp" alt="立面" width="240">](display/elevation.webp)<br>立面 |
+| [<img src="display/side-640.webp" alt="側面" width="240">](display/side.webp)<br>側面 | [<img src="display/top-640.webp" alt="頂面" width="240">](display/top.webp)<br>頂面 |  |
 
 舊版窗背選面說明：原 STL bytes、三角面順序、每個頂點座標保持不變；native polygon IDs 已用精確三頂點集合雙射轉為 canonical STL IDs。選取必須全 3 頂點位於 y=-61.9 有限矩形且朝 -Y，總面積 1986.98958182 mm²。沒有 centroid 裁切、細分、加厚或新幾何。最高列 x=2 的下窗保留既有 4 面。
 

@@ -6,13 +6,13 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![北側透視](../../../../../docs/display/catalog/4428045613ee96de270dedd9-640.webp)](display/preview.webp) | [![南側透視](display/rear-640.webp)](display/rear.webp) | [![南](display/south-640.webp)](display/south.webp) |
+| [<img src="../../../../../docs/display/catalog/4428045613ee96de270dedd9-640.webp" alt="北側透視" width="240">](display/preview.webp) | [<img src="display/rear-640.webp" alt="南側透視" width="240">](display/rear.webp) | [<img src="display/south-640.webp" alt="南" width="240">](display/south.webp) |
 | 北側透視 | 南側透視 | 南立面 |
-| [![北](display/north-640.webp)](display/north.webp) | [![西](display/west-640.webp)](display/west.webp) | [![東](display/east-640.webp)](display/east.webp) |
+| [<img src="display/north-640.webp" alt="北" width="240">](display/north.webp) | [<img src="display/west-640.webp" alt="西" width="240">](display/west.webp) | [<img src="display/east-640.webp" alt="東" width="240">](display/east.webp) |
 | 北立面 | 西立面 | 東立面 |
-| [![俯視](display/top-640.webp)](display/top.webp) | [![南側窗](display/south-window-detail-640.webp)](display/south-window-detail.webp) | [![北外廊](display/north-corridor-detail-640.webp)](display/north-corridor-detail.webp) |
+| [<img src="display/top-640.webp" alt="俯視" width="240">](display/top.webp) | [<img src="display/south-window-detail-640.webp" alt="南側窗" width="240">](display/south-window-detail.webp) | [<img src="display/north-corridor-detail-640.webp" alt="北外廊" width="240">](display/north-corridor-detail.webp) |
 | 屋頂俯視 | 南側凸窗／窗台 | 北外廊 |
-| [![樓梯](display/stair-detail-640.webp)](display/stair-detail.webp) |  |  |
+| [<img src="display/stair-detail-640.webp" alt="樓梯" width="240">](display/stair-detail.webp) |  |  |
 | 端部樓梯 |  |  |
 
 ## 範圍與檔案

@@ -14,8 +14,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面](../../../../../docs/display/catalog/c054d0b32bc564ec0b920a04-640.webp)](previews/front.webp)<br>正面 | [![背面](display/rear-640.webp)](previews/rear.webp)<br>背面 | [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |
-| [![左斜視](display/left_oblique-640.webp)](previews/left_oblique.webp)<br>左斜視 | [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 |  |
+| [<img src="../../../../../docs/display/catalog/c054d0b32bc564ec0b920a04-640.webp" alt="正面" width="240">](previews/front.webp)<br>正面 | [<img src="display/rear-640.webp" alt="背面" width="240">](previews/rear.webp)<br>背面 | [<img src="display/elevation-640.webp" alt="正立面" width="240">](previews/elevation.webp)<br>正立面 |
+| [<img src="display/left_oblique-640.webp" alt="左斜視" width="240">](previews/left_oblique.webp)<br>左斜視 | [<img src="display/top-640.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視 |  |
 
 ## 重要範圍
 中央四級石面使用簡化分條材質，無逐塊石數承諾。動態水全部省略；中央最上平面及水面下水平封底為模型封閉展示處理，**不是測繪池底/真實池深/基礎/噴嘴復原**。仍保留外圈至中央的開放環槽負空間，沒有把池面填成高臺。顏色受光線影響；未知水下設施、周圍校舍與環境人物均不造。

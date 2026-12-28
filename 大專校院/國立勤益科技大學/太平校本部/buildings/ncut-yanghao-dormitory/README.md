@@ -6,13 +6,13 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![前斜視](display/preview-640.webp)](display/preview-lossless.webp) | [![後斜視](display/rear-640.webp)](display/rear-lossless.webp) | [![正面](display/front-640.webp)](display/front-lossless.webp) |
+| [<img src="display/preview-640.webp" alt="前斜視" width="240">](display/preview-lossless.webp) | [<img src="display/rear-640.webp" alt="後斜視" width="240">](display/rear-lossless.webp) | [<img src="display/front-640.webp" alt="正面" width="240">](display/front-lossless.webp) |
 | 前斜視 | 後斜視 | 正面 |
-| [![背面](display/back-640.webp)](display/back-lossless.webp) | [![西側](display/west-640.webp)](display/west-lossless.webp) | [![東側](display/east-640.webp)](display/east-lossless.webp) |
+| [<img src="display/back-640.webp" alt="背面" width="240">](display/back-lossless.webp) | [<img src="display/west-640.webp" alt="西側" width="240">](display/west-lossless.webp) | [<img src="display/east-640.webp" alt="東側" width="240">](display/east-lossless.webp) |
 | 背面 | 西側 | 東側 |
-| [![頂視](display/top-640.webp)](display/top-lossless.webp) | [![短翼外框（含內向面推論）](display/entry-detail-640.webp)](display/entry-detail-lossless.webp) | [![長翼外框（含內向面推論）](display/facade-detail-640.webp)](display/facade-detail-lossless.webp) |
+| [<img src="display/top-640.webp" alt="頂視" width="240">](display/top-lossless.webp) | [<img src="display/entry-detail-640.webp" alt="短翼外框（含內向面推論）" width="240">](display/entry-detail-lossless.webp) | [<img src="display/facade-detail-640.webp" alt="長翼外框（含內向面推論）" width="240">](display/facade-detail-lossless.webp) |
 | 頂視 | 短翼外框（含內向面推論） | 長翼外框（含內向面推論） |
-| [![短翼端白板](display/roof-detail-640.webp)](display/roof-detail-lossless.webp) |  |  |
+| [<img src="display/roof-detail-640.webp" alt="短翼端白板" width="240">](display/roof-detail-lossless.webp) |  |  |
 | 短翼端白板 |  |  |
 
 ## 本次兩外高橫梁內向面同材質延續

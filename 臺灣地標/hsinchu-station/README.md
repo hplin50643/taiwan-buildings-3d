@@ -4,9 +4,9 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| ![正面](previews/front.webp)<br>正面 | ![背面](previews/rear.webp)<br>背面 | ![正立面](previews/elevation.webp)<br>正立面 |
+| <img src="previews/front.webp" alt="正面" width="240"><br>正面 | <img src="previews/rear.webp" alt="背面" width="240"><br>背面 | <img src="previews/elevation.webp" alt="正立面" width="240"><br>正立面 |
 
 ## 保留的辨識特徵
 

@@ -4,12 +4,15 @@
 
 原雙翼與連接區塊/中庭/露台同一群體，不拆套；保原內院資料不足、橋/深度近似、遮陽端加粗/截平及實板欄代理。不是2026精測現況，不因補色追認原幾何精度。
 
+## 模型預覽
+
 | 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| ![前斜視](preview.webp) | ![後斜視](rear.webp) | ![正面](front.webp) |
-| ![背面](back.webp) | ![西側](west.webp) | ![東側](east.webp) |
-| ![頂視](top.webp) | ![最高簷全幅](entry-detail.webp) | ![左簷端](facade-detail.webp) |
-| ![右簷端](roof-detail.webp) | | |
+| --- | --- | --- |
+| <img src="preview.webp" alt="前斜視" width="240"> | <img src="rear.webp" alt="後斜視" width="240"> | <img src="front.webp" alt="正面" width="240"> |
+| <img src="back.webp" alt="背面" width="240"> | <img src="west.webp" alt="西側" width="240"> | <img src="east.webp" alt="東側" width="240"> |
+| <img src="top.webp" alt="頂視" width="240"> | <img src="entry-detail.webp" alt="最高簷全幅" width="240"> | <img src="facade-detail.webp" alt="左簷端" width="240"> |
+| <img src="roof-detail.webp" alt="右簷端" width="240"> |  |  |
+
 
 ## 材色範圍
 

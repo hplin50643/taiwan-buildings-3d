@@ -6,7 +6,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![前方](../../../../../docs/display/catalog/3dede60df88bd2596666c7ac-640.webp)](previews/front.webp)<br>**前方** |  |  |
+| [<img src="../../../../../docs/display/catalog/3dede60df88bd2596666c7ac-640.webp" alt="前方" width="240">](previews/front.webp)<br>**前方** |  |  |
 
 其他全尺寸視角：[正立面](previews/elevation.webp) · [俯視](previews/top.webp) · [低視角入口](previews/portal.webp) · [後側裁切面](previews/rear.webp)
 

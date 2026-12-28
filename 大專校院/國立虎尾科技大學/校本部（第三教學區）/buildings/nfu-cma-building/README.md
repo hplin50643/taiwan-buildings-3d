@@ -4,8 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![前側](../../../../../docs/display/catalog/44cb6bc185f2843fd54397d5-640.webp)](previews/front.webp?raw=true)<br>前側 | [![後側](previews/display-webp/rear-640.webp)](previews/rear.webp?raw=true)<br>後側 | [![正立面](previews/display-webp/elevation-640.webp)](previews/elevation.webp?raw=true)<br>正立面 |
-| [![俯視](previews/display-webp/top-640.webp)](previews/top.webp?raw=true)<br>俯視 | [![斜視](previews/display-webp/left_oblique-640.webp)](previews/left_oblique.webp?raw=true)<br>另一側斜視 |  |
+| [<img src="../../../../../docs/display/catalog/44cb6bc185f2843fd54397d5-640.webp" alt="前側" width="240">](previews/front.webp?raw=true)<br>前側 | [<img src="previews/display-webp/rear-640.webp" alt="後側" width="240">](previews/rear.webp?raw=true)<br>後側 | [<img src="previews/display-webp/elevation-640.webp" alt="正立面" width="240">](previews/elevation.webp?raw=true)<br>正立面 |
+| [<img src="previews/display-webp/top-640.webp" alt="俯視" width="240">](previews/top.webp?raw=true)<br>俯視 | [<img src="previews/display-webp/left_oblique-640.webp" alt="斜視" width="240">](previews/left_oblique.webp?raw=true)<br>另一側斜視 |  |
 
 點選 WebP 縮圖可開啟同一視角的 1200 × 1200 無失真 WebP，解碼後與原 PNG 的 RGBA 像素完全相同。
 

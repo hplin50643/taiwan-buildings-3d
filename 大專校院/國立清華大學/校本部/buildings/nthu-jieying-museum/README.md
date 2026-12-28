@@ -3,11 +3,11 @@
 ## 模型預覽
 
 | 視角一 | 視角二 | 視角三 |
-|---|---|---|
-| [![捷英文物館道路正面與右側三分之四代表圖](display/homepage-three-quarter-640.webp)](previews/homepage-three-quarter.webp)<br>捷英文物館道路正面與右側三分之四代表圖 | [![道路側](display/front-640.webp)](previews/front.webp)<br>道路側 | [![道路端斜視](display/oblique-640.webp)](previews/oblique.webp)<br>道路端斜視 |
-| [![庭院側及末端](display/east-640.webp)](previews/east.webp)<br>庭院側及末端 | [![主館端部](display/west-640.webp)](previews/west.webp)<br>主館端部 | [![展廊外側](display/south-640.webp)](previews/south.webp)<br>展廊外側 |
-| [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 | [![穿越通道近景](display/front-detail-640.webp)](previews/front-detail.webp)<br>穿越通道近景 | [![庭院及展廊斜視](display/rear-detail-640.webp)](previews/rear-detail.webp)<br>庭院及展廊斜視 |
-| [![屋頂及露臺斜視](display/roof-oblique-640.webp)](previews/roof-oblique.webp)<br>屋頂及露臺斜視 |  |  |
+| --- | --- | --- |
+| [<img src="display/homepage-three-quarter-640.webp" alt="捷英文物館道路正面與右側三分之四代表圖" width="240">](previews/homepage-three-quarter.webp)<br>捷英文物館道路正面與右側三分之四代表圖 | [<img src="display/front-640.webp" alt="道路側" width="240">](previews/front.webp)<br>道路側 | [<img src="display/oblique-640.webp" alt="道路端斜視" width="240">](previews/oblique.webp)<br>道路端斜視 |
+| [<img src="display/east-640.webp" alt="庭院側及末端" width="240">](previews/east.webp)<br>庭院側及末端 | [<img src="display/west-640.webp" alt="主館端部" width="240">](previews/west.webp)<br>主館端部 | [<img src="display/south-640.webp" alt="展廊外側" width="240">](previews/south.webp)<br>展廊外側 |
+| [<img src="display/top-640.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視 | [<img src="display/front-detail-640.webp" alt="穿越通道近景" width="240">](previews/front-detail.webp)<br>穿越通道近景 | [<img src="display/rear-detail-640.webp" alt="庭院及展廊斜視" width="240">](previews/rear-detail.webp)<br>庭院及展廊斜視 |
+| [<img src="display/roof-oblique-640.webp" alt="屋頂及露臺斜視" width="240">](previews/roof-oblique.webp)<br>屋頂及露臺斜視 |  |  |
 
 點縮圖可開無失真原尺寸 WebP。十張圖均由同一套現行模型重繪核對。
 

@@ -2,12 +2,15 @@
 
 **側翼、窗牆與其餘材域未完成分色。** partial_color_incomplete=true、fully_colored_exterior=false。僅中央綠色豎fin正面2原面，其他材域未完成，非全棟補色。
 
+## 模型預覽
+
 | 總覽 | 背側 | 正面 |
-|---|---|---|
-|![總覽](preview.webp)|![背側](rear.webp)|![正面](front.webp)|
-|![背面](back.webp)|![西側](west.webp)|![東側](east.webp)|
-|![頂面](top.webp)|![入口與fin](entry-detail.webp)|![中央豎fin](facade-detail.webp)|
-|![上部fin](roof-detail.webp)|||
+| --- | --- | --- |
+| <img src="preview.webp" alt="總覽" width="240"> | <img src="rear.webp" alt="背側" width="240"> | <img src="front.webp" alt="正面" width="240"> |
+| <img src="back.webp" alt="背面" width="240"> | <img src="west.webp" alt="西側" width="240"> | <img src="east.webp" alt="東側" width="240"> |
+| <img src="top.webp" alt="頂面" width="240"> | <img src="entry-detail.webp" alt="入口與fin" width="240"> | <img src="facade-detail.webp" alt="中央豎fin" width="240"> |
+| <img src="roof-detail.webp" alt="上部fin" width="240"> |  |  |
+
 
 ## 材色範圍
 同 ntsu-teaching-central-section 原項目，same-item、count_delta=0。1734原三角面、STL與build_model.py字節不變。國立體育大學（NTSU）桃園校區，僅六列可見樓帶的中央教研立面群及窄鄰翼，不是全棟／全翼／房間數復原。原公開包無OBJ，不假稱保存不存在的原件。

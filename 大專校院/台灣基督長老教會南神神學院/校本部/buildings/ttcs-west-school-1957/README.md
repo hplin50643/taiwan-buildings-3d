@@ -4,8 +4,8 @@
 
 |  |  |  |
 | :---: | :---: | :---: |
-| [![正面](previews/front-current.webp)](previews/front-current.webp)<br>正面斜視 | [![背面](previews/rear-current.webp)](previews/rear-current.webp)<br>背面斜視 | [![東立面](previews/elevation-current.webp)](previews/elevation-current.webp)<br>東立面 |
-| [![頂視](previews/top-current.webp)](previews/top-current.webp)<br>頂視 | [![左斜視](previews/left_oblique-current.webp)](previews/left_oblique-current.webp)<br>左斜視 |  |
+| [<img src="previews/front-current.webp" alt="正面" width="240">](previews/front-current.webp)<br>正面斜視 | [<img src="previews/rear-current.webp" alt="背面" width="240">](previews/rear-current.webp)<br>背面斜視 | [<img src="previews/elevation-current.webp" alt="東立面" width="240">](previews/elevation-current.webp)<br>東立面 |
+| [<img src="previews/top-current.webp" alt="頂視" width="240">](previews/top-current.webp)<br>頂視 | [<img src="previews/left_oblique-current.webp" alt="左斜視" width="240">](previews/left_oblique-current.webp)<br>左斜視 |  |
 
 台灣基督長老教會南神神學院／校本部。完整兩層長條西校舍：單長脊四坡灰水泥瓦頂、東一樓4拱＋中央平頂門廊＋4拱、中央東西真貫通、南廊端真拱口；北一跨短穿廊止於本館接縫，末端為**開放展示截斷，不是假外牆**。東上9大拱窗，西上8大拱窗＋北端3小矩窗，西下一排矩窗與中央出口，非鏡像正面。廊後牆依來源為南3門5窗／北2門3窗，深灰底帶分段不堵中央；北2F接本體有D2門與旁窗代理，室內省略。
 

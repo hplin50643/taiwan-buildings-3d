@@ -6,7 +6,9 @@
 
 六張 WebP 皆由已發布的同版本原圖縮製。點圖可看原尺寸 WebP。
 
+## 模型預覽
+
 | 視角 | 視角 | 視角 |
-|---|---|---|
-| [![前斜視／正面](color-front-640.webp)](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-science/previews/color-20261118/front.webp)<br>前斜視／正面 | [![後斜視](rear-640.webp)](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-science/previews/rear.webp)<br>後斜視 | [![立面](elevation-640.webp)](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-science/previews/elevation.webp)<br>立面 |
-| [![頂視](top-640.webp)](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-science/previews/top.webp)<br>頂視 | [![左側](left-640.webp)](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-science/previews/left.webp)<br>左側 | [![右側](right-640.webp)](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-science/previews/right.webp)<br>右側 |
+| :---: | :---: | :---: |
+| [<img src="color-front-640.webp" alt="前斜視／正面" width="240">](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-science/previews/color-20261118/front.webp)<br>前斜視／正面 | [<img src="rear-640.webp" alt="後斜視" width="240">](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-science/previews/rear.webp)<br>後斜視 | [<img src="elevation-640.webp" alt="立面" width="240">](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-science/previews/elevation.webp)<br>立面 |
+| [<img src="top-640.webp" alt="頂視" width="240">](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-science/previews/top.webp)<br>頂視 | [<img src="left-640.webp" alt="左側" width="240">](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-science/previews/left.webp)<br>左側 | [<img src="right-640.webp" alt="右側" width="240">](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-science/previews/right.webp)<br>右側 |

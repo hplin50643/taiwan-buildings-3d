@@ -5,12 +5,12 @@
 以下為現行模型渲染圖。以 WebP 顯示縮圖，點選可開啟原尺寸無失真 WebP。 [檔案校驗碼](SHA256SUMS)。
 
 | 前右斜視 | 後左斜視 | 整體屋頂 |
-|---|---|---|
-| [![前右斜視](../../docs/display/catalog/1033a7ffc1a7177457dae785-640.webp)](previews/front.webp) | [![後左斜視](display/oblique-640.webp)](previews/oblique.webp) | [![整體屋頂](display/top-640.webp)](previews/top.webp) |
+| :---: | :---: | :---: |
+| [<img src="../../docs/display/catalog/1033a7ffc1a7177457dae785-640.webp" alt="前右斜視" width="240">](previews/front.webp) | [<img src="display/oblique-640.webp" alt="後左斜視" width="240">](previews/oblique.webp) | [<img src="display/top-640.webp" alt="整體屋頂" width="240">](previews/top.webp) |
 | 正立面 | 背立面 | 右立面 |
-| [![正立面](display/front-elevation-640.webp)](previews/front-elevation.webp) | [![背立面](display/rear-elevation-640.webp)](previews/rear-elevation.webp) | [![右立面](display/right-elevation-640.webp)](previews/right-elevation.webp) |
+| [<img src="display/front-elevation-640.webp" alt="正立面" width="240">](previews/front-elevation.webp) | [<img src="display/rear-elevation-640.webp" alt="背立面" width="240">](previews/rear-elevation.webp) | [<img src="display/right-elevation-640.webp" alt="右立面" width="240">](previews/right-elevation.webp) |
 | 左立面 | 屋頂與入口 | 同一網格的水平切面 |
-| [![左立面](display/left-elevation-640.webp)](previews/left-elevation.webp) | [![屋頂與入口](display/roof-detail-640.webp)](previews/roof-detail.webp) | [![水平切面](display/ground-plan-640.webp)](previews/ground-plan.webp) |
+| [<img src="display/left-elevation-640.webp" alt="左立面" width="240">](previews/left-elevation.webp) | [<img src="display/roof-detail-640.webp" alt="屋頂與入口" width="240">](previews/roof-detail.webp) | [<img src="display/ground-plan-640.webp" alt="水平切面" width="240">](previews/ground-plan.webp) |
 
 **一棟完整主殿外觀的近似研究模型**。以 2014 年調查報告的照片、平面、屋頂、四向立面與剖面交叉核對，表達 2000–2001 年修復後、2016 年廊道重建前的主殿；**不是現今整個博物館園區，也不是未改動的 1935 年原貌。**
 

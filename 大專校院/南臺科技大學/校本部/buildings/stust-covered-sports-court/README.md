@@ -11,8 +11,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面](../../../../../docs/display/catalog/bfa55f76e83d21fc9087173b-640.webp)](previews/front.webp)<br>正面 | [![背面](previews/display/rear-640.webp)](previews/rear.webp)<br>背面 | [![正立面](previews/display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |
-| [![左斜視](previews/display/left_oblique-640.webp)](previews/left_oblique.webp)<br>左斜視 | [![俯視](previews/display/top-640.webp)](previews/top.webp)<br>俯視 |   |
+| [<img src="../../../../../docs/display/catalog/bfa55f76e83d21fc9087173b-640.webp" alt="正面" width="240">](previews/front.webp)<br>正面 | [<img src="previews/display/rear-640.webp" alt="背面" width="240">](previews/rear.webp)<br>背面 | [<img src="previews/display/elevation-640.webp" alt="正立面" width="240">](previews/elevation.webp)<br>正立面 |
+| [<img src="previews/display/left_oblique-640.webp" alt="左斜視" width="240">](previews/left_oblique.webp)<br>左斜視 | [<img src="previews/display/top-640.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視 |  |
 
 點圖可開啟無失真全尺寸 WebP。
 

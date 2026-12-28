@@ -4,8 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![同一交付網格的前斜視：低圓盤舞臺、七排格柵座臺與左側半階](display/front-640.webp)](previews/front.webp)<br>前斜視 | [![背殼斜視](display/rear-640.webp)](previews/rear.webp)<br>背殼斜視 | [![前立面](display/elevation-640.webp)](previews/elevation.webp)<br>前立面 |
-| [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 | [![左側斜視](display/left_oblique-640.webp)](previews/left_oblique.webp)<br>左側斜視 |  |
+| [<img src="display/front-640.webp" alt="同一交付網格的前斜視：低圓盤舞臺、七排格柵座臺與左側半階" width="240">](previews/front.webp)<br>前斜視 | [<img src="display/rear-640.webp" alt="背殼斜視" width="240">](previews/rear.webp)<br>背殼斜視 | [<img src="display/elevation-640.webp" alt="前立面" width="240">](previews/elevation.webp)<br>前立面 |
+| [<img src="display/top-640.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視 | [<img src="display/left_oblique-640.webp" alt="左側斜視" width="240">](previews/left_oblique.webp)<br>左側斜視 |  |
 
 頁面使用現行模型的 WebP 縮圖；點圖可查看同一視角的原尺寸無損 WebP。[縮圖來源與校驗](display/preview-proof.json)；[原尺寸像素校驗與歷史 PNG](qa/preview-webp.json)。原創模型渲染及其縮圖依[原授權](LICENSE)提供。
 

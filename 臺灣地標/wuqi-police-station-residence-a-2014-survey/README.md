@@ -4,13 +4,13 @@
 
 點縮圖可看 1800 × 950 無損 WebP。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| [![正面斜視](../../docs/display/catalog/ab085a338d3d0ed658035641-640.webp)](display/front.webp) | [![背面斜視](display/rear-640.webp)](display/rear.webp) | [![俯視](display/top-640.webp)](display/top.webp) |
+| [<img src="../../docs/display/catalog/ab085a338d3d0ed658035641-640.webp" alt="正面斜視" width="240">](display/front.webp) | [<img src="display/rear-640.webp" alt="背面斜視" width="240">](display/rear.webp) | [<img src="display/top-640.webp" alt="俯視" width="240">](display/top.webp) |
 | 正面斜視 | 背面斜視 | 俯視 |
-| [![正立面](display/front_elevation-640.webp)](display/front_elevation.webp) | [![背立面](display/rear_elevation-640.webp)](display/rear_elevation.webp) | [![左側](display/left_elevation-640.webp)](display/left_elevation.webp) |
+| [<img src="display/front_elevation-640.webp" alt="正立面" width="240">](display/front_elevation.webp) | [<img src="display/rear_elevation-640.webp" alt="背立面" width="240">](display/rear_elevation.webp) | [<img src="display/left_elevation-640.webp" alt="左側" width="240">](display/left_elevation.webp) |
 | 正立面 | 背立面 | 左側（局部座標 −x） |
-| [![右側](display/right_elevation-640.webp)](display/right_elevation.webp) | [![前入口局部](display/front_detail-640.webp)](display/front_detail.webp) | [![宿舍背面局部](display/rear_detail-640.webp)](display/rear_detail.webp) |
+| [<img src="display/right_elevation-640.webp" alt="右側" width="240">](display/right_elevation.webp) | [<img src="display/front_detail-640.webp" alt="前入口局部" width="240">](display/front_detail.webp) | [<img src="display/rear_detail-640.webp" alt="宿舍背面局部" width="240">](display/rear_detail.webp) |
 | 右側（局部座標 +x） | 前入口局部 | 宿舍背面局部 |
 
 最後兩張為刻意裁切的細節圖；其餘七張為完整模型。方位是模型座標，不是測量地理方位。

@@ -2,12 +2,15 @@
 
 **局部補色未完成：只十個完整陽台樓板前緣20原三角淺灰白；穿孔屏、實欄代理與其他材色未完成。** partial_color_incomplete=true、fully_colored_exterior=false。同項 hku-q-student-dormitory／count_delta=0，弘光科技大學校本部。英文身份 HKU Q Student Dormitory partial color。舊 hku-q-dormitory 僅收件slug誤稱，並非另一建築或新增模型。
 
+## 模型預覽
+
 | 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| ![前斜視](preview.webp) | ![後斜視](rear.webp) | ![正面](front.webp) |
-| ![背面](back.webp) | ![西側](west.webp) | ![東側](east.webp) |
-| ![頂視](top.webp) | ![入口與最低板](entry-detail.webp) | ![完整板前緣](facade-detail.webp) |
-| ![中性屋架與核心](roof-detail.webp) | | |
+| --- | --- | --- |
+| <img src="preview.webp" alt="前斜視" width="240"> | <img src="rear.webp" alt="後斜視" width="240"> | <img src="front.webp" alt="正面" width="240"> |
+| <img src="back.webp" alt="背面" width="240"> | <img src="west.webp" alt="西側" width="240"> | <img src="east.webp" alt="東側" width="240"> |
+| <img src="top.webp" alt="頂視" width="240"> | <img src="entry-detail.webp" alt="入口與最低板" width="240"> | <img src="facade-detail.webp" alt="完整板前緣" width="240"> |
+| <img src="roof-detail.webp" alt="中性屋架與核心" width="240"> |  |  |
+
 
 ## 材色範圍
 

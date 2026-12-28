@@ -4,8 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面斜視](previews/display/front-640.webp)](previews/front.webp)<br>正面斜視 | [![深度與橫向小拱](previews/display/side-640.webp)](previews/side.webp)<br>深度與橫向小拱 | [![背面斜視（同構延伸為推估）](previews/display/rear-640.webp)](previews/rear.webp)<br>背面斜視（同構延伸為推估） |
-| [![正立面](previews/display/elevation-640.webp)](previews/elevation.webp)<br>正立面 | [![俯視](previews/display/top-640.webp)](previews/top.webp)<br>俯視 |   |
+| [<img src="previews/display/front-640.webp" alt="正面斜視" width="240">](previews/front.webp)<br>正面斜視 | [<img src="previews/display/side-640.webp" alt="深度與橫向小拱" width="240">](previews/side.webp)<br>深度與橫向小拱 | [<img src="previews/display/rear-640.webp" alt="背面斜視（同構延伸為推估）" width="240">](previews/rear.webp)<br>背面斜視（同構延伸為推估） |
+| [<img src="previews/display/elevation-640.webp" alt="正立面" width="240">](previews/elevation.webp)<br>正立面 | [<img src="previews/display/top-640.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視 |  |
 
 點圖可開啟無失真全尺寸 WebP。
 

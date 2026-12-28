@@ -4,7 +4,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面斜視](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面斜視 | [![後斜視（人為截斷面）](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>後斜視（人為截斷面） |  |
+| [<img src="appearance/display/front-640.webp" alt="正面斜視" width="240">](appearance/previews/front.webp)<br>正面斜視 | [<img src="appearance/display/rear-640.webp" alt="後斜視（人為截斷面）" width="240">](appearance/previews/rear.webp)<br>後斜視（人為截斷面） |  |
 
 可點縮圖放大。現行無失真 WebP 的 RGBA 像素及尺寸與同一版模型重繪一致。[校驗與原 PNG 固定版本](appearance/display/preview-proof.json)。
 

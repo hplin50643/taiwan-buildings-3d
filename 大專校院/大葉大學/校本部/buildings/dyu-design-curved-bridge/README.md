@@ -1,11 +1,13 @@
 # 大葉大學｜設計曲橋（彩虹橋）上部橋體
 
-## 六視圖
+## 模型預覽
+
+### 六視圖
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![上部橋體](display/front-640.webp)](previews/front.webp)<br>上部橋體 | [![正立面](display/front_elevation-640.webp)](previews/front_elevation.webp)<br>正立面 | [![背面斜視](display/rear-640.webp)](previews/rear.webp)<br>背面斜視 |
-| [![端部](display/left_end-640.webp)](previews/left_end.webp)<br>端部 | [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 | [![入口細部](display/entry_detail-640.webp)](previews/entry_detail.webp)<br>入口細部 |
+| [<img src="display/front-640.webp" alt="上部橋體" width="240">](previews/front.webp)<br>上部橋體 | [<img src="display/front_elevation-640.webp" alt="正立面" width="240">](previews/front_elevation.webp)<br>正立面 | [<img src="display/rear-640.webp" alt="背面斜視" width="240">](previews/rear.webp)<br>背面斜視 |
+| [<img src="display/left_end-640.webp" alt="端部" width="240">](previews/left_end.webp)<br>端部 | [<img src="display/top-640.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視 | [<img src="display/entry_detail-640.webp" alt="入口細部" width="240">](previews/entry_detail.webp)<br>入口細部 |
 
 點選縮圖可開啟 1200 × 900 無失真 WebP。[現行像素校驗](PREVIEW-PIXELS.json) · [歷史原 PNG](https://github.com/hplin50643/taiwan-buildings-3d/tree/d402b006e74f0758866e93dff1c003e46e08a845/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%A4%A7%E8%91%89%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/dyu-design-curved-bridge/previews)。
 

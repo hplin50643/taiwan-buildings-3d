@@ -8,10 +8,10 @@
 以下九張都是此模型的實際渲染，不是來源照片或示意佔位圖。點圖可下載相同角度的原尺寸無失真 WebP。
 
 | 視角 | 視角 | 視角 |
-|---|---|---|
-| [![東入口正面](previews/front-640.webp)](previews/front.webp)<br>東入口正面 | [![東南斜視](previews/oblique-640.webp)](previews/oblique.webp)<br>東南斜視 | [![北面](previews/north-640.webp)](previews/north.webp)<br>北面 |
-| [![西面](previews/west-640.webp)](previews/west.webp)<br>西面：未知細節中性化 | [![南面](previews/south-640.webp)](previews/south.webp)<br>南面 | [![俯視](previews/top-640.webp)](previews/top.webp)<br>俯視 |
-| [![東入口細節](previews/front-detail-640.webp)](previews/front-detail.webp)<br>東入口細節 | [![東北斜視](previews/northeast-640.webp)](previews/northeast.webp)<br>東北斜視 | [![屋頂斜視](previews/roof-oblique-640.webp)](previews/roof-oblique.webp)<br>西南屋頂斜視 |
+| --- | --- | --- |
+| [<img src="previews/front-640.webp" alt="東入口正面" width="240">](previews/front.webp)<br>東入口正面 | [<img src="previews/oblique-640.webp" alt="東南斜視" width="240">](previews/oblique.webp)<br>東南斜視 | [<img src="previews/north-640.webp" alt="北面" width="240">](previews/north.webp)<br>北面 |
+| [<img src="previews/west-640.webp" alt="西面" width="240">](previews/west.webp)<br>西面：未知細節中性化 | [<img src="previews/south-640.webp" alt="南面" width="240">](previews/south.webp)<br>南面 | [<img src="previews/top-640.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視 |
+| [<img src="previews/front-detail-640.webp" alt="東入口細節" width="240">](previews/front-detail.webp)<br>東入口細節 | [<img src="previews/northeast-640.webp" alt="東北斜視" width="240">](previews/northeast.webp)<br>東北斜視 | [<img src="previews/roof-oblique-640.webp" alt="屋頂斜視" width="240">](previews/roof-oblique.webp)<br>西南屋頂斜視 |
 
 [現行 WebP 像素校驗](qa/current-webp.json) · [原始 PNG 與原發布校驗封存](https://github.com/hplin50643/taiwan-buildings-3d/tree/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E5%B8%82%E7%AB%8B%E5%A4%A7%E5%AD%B8/%E5%8D%9A%E6%84%9B%E6%A0%A1%E5%8D%80/buildings/utaipei-boai-library-2021)
 

@@ -2,10 +2,10 @@
 
 ## 模型預覽
 
-| [![正面立體預覽](previews/front-640.webp)](previews/front.webp) | [![背面（展示裁切）](previews/rear-640.webp)](previews/rear.webp) | [![側立面](previews/elevation-640.webp)](previews/elevation.webp) |
+| [<img src="previews/front-640.webp" alt="正面立體預覽" width="240">](previews/front.webp) | [<img src="previews/rear-640.webp" alt="背面（展示裁切）" width="240">](previews/rear.webp) | [<img src="previews/elevation-640.webp" alt="側立面" width="240">](previews/elevation.webp) |
 | :---: | :---: | :---: |
 | 正面 | 背面（展示裁切） | 側立面 |
-| [![俯視](previews/top-640.webp)](previews/top.webp) | [![斜視](previews/left_oblique-640.webp)](previews/left_oblique.webp) |  |
+| [<img src="previews/top-640.webp" alt="俯視" width="240">](previews/top.webp) | [<img src="previews/left_oblique-640.webp" alt="斜視" width="240">](previews/left_oblique.webp) |  |
 | 俯視 | 斜視 |  |
 
 **新幾何模型；不是整棟警衛室，也不是完整四柱校門。** 範圍為淺弧磚前牆、三個凹窗、中寬外窄、空白石匾、三階旗座、相鄰兩個穿透人行門及兩根內側石燈柱。

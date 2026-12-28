@@ -2,12 +2,15 @@
 
 **雨棚、窗背及其他混材未完成分色。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。原活動中心與附屬群體範圍保留，同slug不新增套數。
 
+## 模型預覽
+
 | 總覽 | 背側 | 南向 |
-|---|---|---|
-|![總覽](preview.webp)|![背側](rear.webp)|![南向](front.webp)|
-|![北向](back.webp)|![西側](west.webp)|![東側](east.webp)|
-|![頂面](top.webp)|![西柱近景](entry-detail.webp)|![東柱近景](facade-detail.webp)|
-|![柱列與雨棚](roof-detail.webp)|||
+| --- | --- | --- |
+| <img src="preview.webp" alt="總覽" width="240"> | <img src="rear.webp" alt="背側" width="240"> | <img src="front.webp" alt="南向" width="240"> |
+| <img src="back.webp" alt="北向" width="240"> | <img src="west.webp" alt="西側" width="240"> | <img src="east.webp" alt="東側" width="240"> |
+| <img src="top.webp" alt="頂面" width="240"> | <img src="entry-detail.webp" alt="西柱近景" width="240"> | <img src="facade-detail.webp" alt="東柱近景" width="240"> |
+| <img src="roof-detail.webp" alt="柱列與雨棚" width="240"> |  |  |
+
 
 ## 材色範圍
 同 `nkuht-student-health-center` 原項目，same-item、count_delta=0。**7854原三角面、STL與build_model.py字節不變**；不切面或補斜撐。原公開包無OBJ，不假稱保留。

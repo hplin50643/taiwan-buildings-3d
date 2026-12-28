@@ -2,12 +2,15 @@
 
 **含字曲牆、玻璃與其餘域尚未完成分色。** partial_color_incomplete=true、fully_colored_exterior=false。僅弧雨庇外側立邊128面名義淡藍綠，非整校門全色。
 
+## 模型預覽
+
 | 總覽 | 背側 | 正面 |
-|---|---|---|
-|![總覽](preview.webp)|![背側](rear.webp)|![正面](front.webp)|
-|![背面](back.webp)|![西側](west.webp)|![東側](east.webp)|
-|![頂面](top.webp)|![完整雨庇](entry-detail.webp)|![左外緣](facade-detail.webp)|
-|![右外緣](roof-detail.webp)|||
+| --- | --- | --- |
+| <img src="preview.webp" alt="總覽" width="240"> | <img src="rear.webp" alt="背側" width="240"> | <img src="front.webp" alt="正面" width="240"> |
+| <img src="back.webp" alt="背面" width="240"> | <img src="west.webp" alt="西側" width="240"> | <img src="east.webp" alt="東側" width="240"> |
+| <img src="top.webp" alt="頂面" width="240"> | <img src="entry-detail.webp" alt="完整雨庇" width="240"> | <img src="facade-detail.webp" alt="左外緣" width="240"> |
+| <img src="roof-detail.webp" alt="右外緣" width="240"> |  |  |
+
 
 ## 材色範圍
 同 nfu-main-gate 原項目，same-item、count_delta=0。國立虎尾科技大學校本部（第一教學區）既有校門與警衛室，非全廣場。原1720三角及STL/build_model.py字節不變，20原件無OBJ。

@@ -4,7 +4,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![南東側與圓形樓梯塔](display/front-640.webp)](previews/front.webp)<br>南東側與圓形樓梯塔 | [![北西側與背面（北牆簡化）](display/rear-640.webp)](previews/rear.webp)<br>北西側與背面（北牆簡化） | [![頂視](display/top-640.webp)](previews/top.webp)<br>頂視 |
+| [<img src="display/front-640.webp" alt="南東側與圓形樓梯塔" width="240">](previews/front.webp)<br>南東側與圓形樓梯塔 | [<img src="display/rear-640.webp" alt="北西側與背面（北牆簡化）" width="240">](previews/rear.webp)<br>北西側與背面（北牆簡化） | [<img src="display/top-640.webp" alt="頂視" width="240">](previews/top.webp)<br>頂視 |
 
 國立東華大學壽豐校區。手工參數化外觀近似，保留四翼、開放中庭、南側雙圓樓梯塔、北側高低方塔、分段坡屋頂與弧形講堂露臺。沒有擷取既有3D mesh。
 

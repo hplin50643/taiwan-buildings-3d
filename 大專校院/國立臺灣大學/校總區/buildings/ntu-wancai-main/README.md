@@ -8,14 +8,16 @@
 
 TOP-RIGHT-RETURN-SOURCE-QA是固定pending來源階段快照，最終獨審另檔；qa/top-right-return-previous保存原色QA。下列原版統計94等只對歷史版本。
 
-## 現行模型預覽
+<a name="現行模型預覽"></a>
+
+## 模型預覽
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![總覽](display/preview-current-640.webp)](display/preview-current.webp)<br>總覽 | [![背側](display/rear-current-640.webp)](display/rear-current.webp)<br>背側 | [![正面](display/front-current-640.webp)](display/front-current.webp)<br>正面 |
-| [![背面](display/back-current-640.webp)](display/back-current.webp)<br>背面 | [![西側](display/west-current-640.webp)](display/west-current.webp)<br>西側 | [![東側](display/east-current-640.webp)](display/east-current.webp)<br>東側 |
-| [![頂面](display/top-current-640.webp)](display/top-current.webp)<br>頂面 | [![入口階梯](display/entry-detail-current-640.webp)](display/entry-detail-current.webp)<br>入口階梯 | [![前帶](display/facade-detail-current-640.webp)](display/facade-detail-current.webp)<br>前帶 |
-| [![頂前緣](display/roof-detail-current-640.webp)](display/roof-detail-current.webp)<br>頂前緣 |  |  |
+| [<img src="display/preview-current-640.webp" alt="總覽" width="240">](display/preview-current.webp)<br>總覽 | [<img src="display/rear-current-640.webp" alt="背側" width="240">](display/rear-current.webp)<br>背側 | [<img src="display/front-current-640.webp" alt="正面" width="240">](display/front-current.webp)<br>正面 |
+| [<img src="display/back-current-640.webp" alt="背面" width="240">](display/back-current.webp)<br>背面 | [<img src="display/west-current-640.webp" alt="西側" width="240">](display/west-current.webp)<br>西側 | [<img src="display/east-current-640.webp" alt="東側" width="240">](display/east-current.webp)<br>東側 |
+| [<img src="display/top-current-640.webp" alt="頂面" width="240">](display/top-current.webp)<br>頂面 | [<img src="display/entry-detail-current-640.webp" alt="入口階梯" width="240">](display/entry-detail-current.webp)<br>入口階梯 | [<img src="display/facade-detail-current-640.webp" alt="前帶" width="240">](display/facade-detail-current.webp)<br>前帶 |
+| [<img src="display/roof-detail-current-640.webp" alt="頂前緣" width="240">](display/roof-detail-current.webp)<br>頂前緣 |  |  |
 
 點圖可看全解析度無損 WebP。
 

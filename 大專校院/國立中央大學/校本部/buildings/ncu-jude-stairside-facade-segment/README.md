@@ -8,9 +8,9 @@
 
 |  |  |  |
 | :---: | :---: | :---: |
-| [![正面斜視](display/front-640.webp)](display/front.webp?raw=true) | [![正立面](display/front-elevation-640.webp)](display/front-elevation.webp?raw=true) | [![模型背側（閉合面）](display/rear-640.webp)](display/rear.webp?raw=true) |
+| [<img src="display/front-640.webp" alt="正面斜視" width="240">](display/front.webp?raw=true) | [<img src="display/front-elevation-640.webp" alt="正立面" width="240">](display/front-elevation.webp?raw=true) | [<img src="display/rear-640.webp" alt="模型背側（閉合面）" width="240">](display/rear.webp?raw=true) |
 | 正面斜視 | 正立面 | 模型背側（閉合面） |
-| [![模型左端](display/left-end-640.webp)](display/left-end.webp?raw=true) | [![模型頂視](display/top-640.webp)](display/top.webp?raw=true) | [![高框與窗細節](display/entry-detail-640.webp)](display/entry-detail.webp?raw=true) |
+| [<img src="display/left-end-640.webp" alt="模型左端" width="240">](display/left-end.webp?raw=true) | [<img src="display/top-640.webp" alt="模型頂視" width="240">](display/top.webp?raw=true) | [<img src="display/entry-detail-640.webp" alt="高框與窗細節" width="240">](display/entry-detail.webp?raw=true) |
 | 模型左端 | 模型頂視 | 高框與窗細節 |
 
 點圖可開 1200×900 無失真 WebP；六張均與本版模型重新渲染的完整 RGBA 像素一致。[影像校驗與下載](display/README.md) · [遷移前固定版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/6858475abba4e5b8b1bb05f81563f20d1d3b06f8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ncu-jude-stairside-facade-segment)

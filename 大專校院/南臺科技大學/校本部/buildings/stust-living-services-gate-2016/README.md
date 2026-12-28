@@ -2,13 +2,15 @@
 
 **既有三材展示非單色；其餘未知域尚未完成分色。** partial_color_incomplete=true、fully_colored_exterior=false。僅曲門最高外立面60面淺灰，其他5270中性；原150柱角跨層樣本／1163短首弦、v1 HOLD與v2有限例外保留，不追認全域最薄壁或試印。
 
-## 最新模型外觀
+## 模型預覽
+
+### 最新模型外觀
 
 |  |  |  |
 | :---: | :---: | :---: |
-| [![校園三分之四代表圖](../../../../../docs/display/catalog/stust-living-services-gate-2016-current-640.webp)](previews/homepage-three-quarter-current.webp)<br>校園三分之四代表圖 | [![總覽](previews/display-current/preview.webp)](previews/display-current/preview.webp)<br>總覽 | [![背側](previews/display-current/rear.webp)](previews/display-current/rear.webp)<br>背側 |
-| [![正面](previews/display-current/front.webp)](previews/display-current/front.webp)<br>正面 | [![背面](previews/display-current/back.webp)](previews/display-current/back.webp)<br>背面 | [![西側](previews/display-current/west.webp)](previews/display-current/west.webp)<br>西側 |
-| [![東側](previews/display-current/east.webp)](previews/display-current/east.webp)<br>東側 | [![頂面](previews/display-current/top.webp)](previews/display-current/top.webp)<br>頂面 |  |
+| [<img src="../../../../../docs/display/catalog/stust-living-services-gate-2016-current-640.webp" alt="校園三分之四代表圖" width="240">](previews/homepage-three-quarter-current.webp)<br>校園三分之四代表圖 | [<img src="previews/display-current/preview.webp" alt="總覽" width="240">](previews/display-current/preview.webp)<br>總覽 | [<img src="previews/display-current/rear.webp" alt="背側" width="240">](previews/display-current/rear.webp)<br>背側 |
+| [<img src="previews/display-current/front.webp" alt="正面" width="240">](previews/display-current/front.webp)<br>正面 | [<img src="previews/display-current/back.webp" alt="背面" width="240">](previews/display-current/back.webp)<br>背面 | [<img src="previews/display-current/west.webp" alt="西側" width="240">](previews/display-current/west.webp)<br>西側 |
+| [<img src="previews/display-current/east.webp" alt="東側" width="240">](previews/display-current/east.webp)<br>東側 | [<img src="previews/display-current/top.webp" alt="頂面" width="240">](previews/display-current/top.webp)<br>頂面 |  |
 
 儲存庫首頁、學校與校區的代表圖採用上表第一張，從目前局部補色模型依原構圖（偏轉 36.87°、俯視 23.43°）重新渲染。其餘七張全景與下方三張局部圖是這套模型已核對的材色 QA 預覽，不代表全棟已上色。點七張全景圖可開啟完整無失真 WebP；代表圖及三張局部檢核圖仍可開啟各自的原始 PNG。
 

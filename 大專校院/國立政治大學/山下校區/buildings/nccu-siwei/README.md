@@ -14,9 +14,9 @@
 
 | 正斜視 | 來源角度 | 正立面 |
 | :---: | :---: | :---: |
-| ![彩色正斜視](appearance/front.webp) | ![彩色來源角度](appearance/source-angle.webp) | ![彩色正立面](appearance/elevation.webp) |
+| <img src="appearance/front.webp" alt="彩色正斜視" width="240"> | <img src="appearance/source-angle.webp" alt="彩色來源角度" width="240"> | <img src="appearance/elevation.webp" alt="彩色正立面" width="240"> |
 | 背向 | 俯視 | 新外觀下載 |
-| ![彩色背向](appearance/rear.webp) | ![彩色俯視](appearance/top.webp) | [3MF](appearance.3mf) · [Blender](appearance.blend) |
+| <img src="appearance/rear.webp" alt="彩色背向" width="240"> | <img src="appearance/top.webp" alt="彩色俯視" width="240"> | [3MF](appearance.3mf) · [Blender](appearance.blend) |
 
 | 左側 | 右側 | 原版比較 |
 | :---: | :---: | :---: |

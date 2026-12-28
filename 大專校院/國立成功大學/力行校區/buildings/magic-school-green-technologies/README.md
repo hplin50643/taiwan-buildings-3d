@@ -4,8 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面斜視](display/front-640.webp)](previews/front.webp)<br>正面斜視 | [![背面斜視](display/rear-640.webp)](previews/rear.webp)<br>背面斜視 | [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |
-| [![頂視](display/top-640.webp)](previews/top.webp)<br>頂視 | [![左側斜視](display/left_oblique-640.webp)](previews/left_oblique.webp)<br>左側斜視 |  |
+| [<img src="display/front-640.webp" alt="正面斜視" width="240">](previews/front.webp)<br>正面斜視 | [<img src="display/rear-640.webp" alt="背面斜視" width="240">](previews/rear.webp)<br>背面斜視 | [<img src="display/elevation-640.webp" alt="正立面" width="240">](previews/elevation.webp)<br>正立面 |
+| [<img src="display/top-640.webp" alt="頂視" width="240">](previews/top.webp)<br>頂視 | [<img src="display/left_oblique-640.webp" alt="左側斜視" width="240">](previews/left_oblique.webp)<br>左側斜視 |  |
 
 [學校總覽](../../../README.md) · [力行校區](../../README.md) · [全站](../../../../../README.md)
 

@@ -10,11 +10,11 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![成均館模型正面](display/front-640.webp)](display/front.webp) | [![成均館模型前右斜視](display/oblique-640.webp)](display/oblique.webp) | [![成均館模型來源照片對照斜視方向，非來源照片](display/model-source-angle-640.webp)](display/model-source-angle.webp) |
+| [<img src="display/front-640.webp" alt="成均館模型正面" width="240">](display/front.webp) | [<img src="display/oblique-640.webp" alt="成均館模型前右斜視" width="240">](display/oblique.webp) | [<img src="display/model-source-angle-640.webp" alt="成均館模型來源照片對照斜視方向，非來源照片" width="240">](display/model-source-angle.webp) |
 | 正面 | 前右斜視 | 來源照片對照方向（斜視） |
-| [![成均館模型右側凹廊](display/right-640.webp)](display/right.webp) | [![成均館模型左側中性簡化](display/left-640.webp)](display/left.webp) | [![成均館模型背面中性簡化](display/rear-640.webp)](display/rear.webp) |
+| [<img src="display/right-640.webp" alt="成均館模型右側凹廊" width="240">](display/right.webp) | [<img src="display/left-640.webp" alt="成均館模型左側中性簡化" width="240">](display/left.webp) | [<img src="display/rear-640.webp" alt="成均館模型背面中性簡化" width="240">](display/rear.webp) |
 | 右側（有來源支持的翼廊） | 左側（未見面中性簡化） | 背面（未見面中性簡化） |
-| [![成均館模型俯視](display/top-640.webp)](display/top.webp) | [![成均館模型入口細部](display/front-detail-640.webp)](display/front-detail.webp) |  |
+| [<img src="display/top-640.webp" alt="成均館模型俯視" width="240">](display/top.webp) | [<img src="display/front-detail-640.webp" alt="成均館模型入口細部" width="240">](display/front-detail.webp) |  |
 | 俯視（屋頂接點仍屬推論） | 入口細部 |  |
 
 ## 自繪平面關係圖（非測繪）

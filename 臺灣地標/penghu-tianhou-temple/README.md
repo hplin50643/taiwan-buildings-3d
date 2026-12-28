@@ -2,12 +2,14 @@
 
 **局部石材與陰影示意；屋瓦及細部彩繪未完成。不是完整彩色外觀復原。**
 
+## 模型預覽
+
 | 局部材色預覽 | 局部材色預覽 | 局部材色預覽 |
-|---|---|---|
-| ![前斜視](front-oblique.webp) | ![後斜視](rear-oblique.webp) | ![正面](front.webp) |
-| ![背面](back.webp) | ![左側](west.webp) | ![右側](east.webp) |
-| ![頂視](top.webp) | ![入口石階](entry-detail.webp) | ![前石框](facade-detail.webp) |
-| ![未完成屋瓦材色](roof-detail.webp) | | |
+| :---: | :---: | :---: |
+| <img src="front-oblique.webp" alt="前斜視" width="240"> | <img src="rear-oblique.webp" alt="後斜視" width="240"> | <img src="front.webp" alt="正面" width="240"> |
+| <img src="back.webp" alt="背面" width="240"> | <img src="west.webp" alt="左側" width="240"> | <img src="east.webp" alt="右側" width="240"> |
+| <img src="top.webp" alt="頂視" width="240"> | <img src="entry-detail.webp" alt="入口石階" width="240"> | <img src="facade-detail.webp" alt="前石框" width="240"> |
+| <img src="roof-detail.webp" alt="未完成屋瓦材色" width="240"> | | |
 
 十張無損 WebP 由同一局部材色場景渲染；其中三張細部圖為裁切視角。原 PNG 與凍結文件見[固定交付版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/cd2698cb09b3b73d7e4ce5ea46304c1f1f1d8ef6/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/penghu-tianhou-temple)。
 

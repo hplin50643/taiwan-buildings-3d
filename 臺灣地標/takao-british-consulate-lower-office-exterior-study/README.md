@@ -5,7 +5,7 @@
 | [![斜前方](display/front-640.webp)](previews/front.webp) | [![正面](display/front_elevation-640.webp)](previews/front_elevation.webp) | [![斜後方](display/rear-640.webp)](previews/rear.webp) |
 | :---: | :---: | :---: |
 | 斜前方 | 正面 | 斜後方 |
-| [![長側面](display/left_end-640.webp)](previews/left_end.webp) | [![俯視](display/top-640.webp)](previews/top.webp) | [![入口細節](display/entry_detail-640.webp)](previews/entry_detail.webp) |
+| [<img src="display/left_end-640.webp" alt="長側面" width="240">](previews/left_end.webp) | [<img src="display/top-640.webp" alt="俯視" width="240">](previews/top.webp) | [<img src="display/entry_detail-640.webp" alt="入口細節" width="240">](previews/entry_detail.webp) |
 | 長側面 | 俯視 | 入口細節 |
 
 以上均為實際模型網格渲染，非建築照片。入口圖刻意局部取景。

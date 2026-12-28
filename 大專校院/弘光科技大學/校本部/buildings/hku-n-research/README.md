@@ -6,10 +6,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![總覽](../../../../../docs/display/catalog/571db5ba3573ee9ff37c09b3-640.webp)](preview.webp?raw=true)<br>總覽 | [![背側](../../../../../docs/display/hku/hku-n-research/rear-640.webp)](rear.webp?raw=true)<br>背側 | [![正面](../../../../../docs/display/hku/hku-n-research/front-640.webp)](front.webp?raw=true)<br>正面 |
-| [![背面](../../../../../docs/display/hku/hku-n-research/back-640.webp)](back.webp?raw=true)<br>背面 | [![西側](../../../../../docs/display/hku/hku-n-research/west-640.webp)](west.webp?raw=true)<br>西側 | [![東側](../../../../../docs/display/hku/hku-n-research/east-640.webp)](east.webp?raw=true)<br>東側 |
-| [![頂面](../../../../../docs/display/hku/hku-n-research/top-640.webp)](top.webp?raw=true)<br>頂面 | [![最高陽台](../../../../../docs/display/hku/hku-n-research/entry-detail-640.webp)](entry-detail.webp?raw=true)<br>最高陽台 | [![原實欄](../../../../../docs/display/hku/hku-n-research/facade-detail-640.webp)](facade-detail.webp?raw=true)<br>原實欄 |
-| [![屋緣（含左端推論）近似](../../../../../docs/display/hku/hku-n-research/roof-detail-640.webp)](roof-detail.webp?raw=true)<br>屋緣（含左端推論）近似 |  |  |
+| [<img src="../../../../../docs/display/catalog/571db5ba3573ee9ff37c09b3-640.webp" alt="總覽" width="240">](preview.webp?raw=true)<br>總覽 | [<img src="../../../../../docs/display/hku/hku-n-research/rear-640.webp" alt="背側" width="240">](rear.webp?raw=true)<br>背側 | [<img src="../../../../../docs/display/hku/hku-n-research/front-640.webp" alt="正面" width="240">](front.webp?raw=true)<br>正面 |
+| [<img src="../../../../../docs/display/hku/hku-n-research/back-640.webp" alt="背面" width="240">](back.webp?raw=true)<br>背面 | [<img src="../../../../../docs/display/hku/hku-n-research/west-640.webp" alt="西側" width="240">](west.webp?raw=true)<br>西側 | [<img src="../../../../../docs/display/hku/hku-n-research/east-640.webp" alt="東側" width="240">](east.webp?raw=true)<br>東側 |
+| [<img src="../../../../../docs/display/hku/hku-n-research/top-640.webp" alt="頂面" width="240">](top.webp?raw=true)<br>頂面 | [<img src="../../../../../docs/display/hku/hku-n-research/entry-detail-640.webp" alt="最高陽台" width="240">](entry-detail.webp?raw=true)<br>最高陽台 | [<img src="../../../../../docs/display/hku/hku-n-research/facade-detail-640.webp" alt="原實欄" width="240">](facade-detail.webp?raw=true)<br>原實欄 |
+| [<img src="../../../../../docs/display/hku/hku-n-research/roof-detail-640.webp" alt="屋緣（含左端推論）近似" width="240">](roof-detail.webp?raw=true)<br>屋緣（含左端推論）近似 |  |  |
 
 ## 本次弘光 N 最高長屋簷左端補色
 

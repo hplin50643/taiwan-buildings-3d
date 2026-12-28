@@ -4,8 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![入口側服務翼節段，近似外觀](../../../../../docs/display/catalog/2924fab1296dba77b06dcd50-640.webp)](display/front-right.webp?raw=true)<br>入口側服務翼節段，近似外觀 | [![入口正面（非方位）](display/front-640.webp)](display/front.webp?raw=true)<br>入口正面（非方位） | [![池廳接合切面（非後立面）](display/rear-cut-640.webp)](display/rear-cut.webp?raw=true)<br>池廳接合切面（非後立面） |
-| [![頂視：中性簡化封閉蓋](display/top-640.webp)](display/top.webp?raw=true)<br>頂視：中性簡化封閉蓋 | [![照片可見短端／局部細節](display/right-end-640.webp)](display/right-end.webp?raw=true)<br>照片可見短端／局部細節 |  |
+| [<img src="../../../../../docs/display/catalog/2924fab1296dba77b06dcd50-640.webp" alt="入口側服務翼節段，近似外觀" width="240">](display/front-right.webp?raw=true)<br>入口側服務翼節段，近似外觀 | [<img src="display/front-640.webp" alt="入口正面（非方位）" width="240">](display/front.webp?raw=true)<br>入口正面（非方位） | [<img src="display/rear-cut-640.webp" alt="池廳接合切面（非後立面）" width="240">](display/rear-cut.webp?raw=true)<br>池廳接合切面（非後立面） |
+| [<img src="display/top-640.webp" alt="頂視：中性簡化封閉蓋" width="240">](display/top.webp?raw=true)<br>頂視：中性簡化封閉蓋 | [<img src="display/right-end-640.webp" alt="照片可見短端／局部細節" width="240">](display/right-end.webp?raw=true)<br>照片可見短端／局部細節 |  |
 
 點圖可開啟 1600 × 850 原尺寸無損 WebP。
 

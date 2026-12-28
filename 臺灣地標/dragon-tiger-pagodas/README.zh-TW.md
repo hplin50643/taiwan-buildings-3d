@@ -4,7 +4,7 @@
 
 | 正面代表視角 | 由湖面看雙塔側背主瓦坡 | |
 | :---: | :---: | :---: |
-| ![最新版正面斜視](front.webp) | ![最新版雙塔側背主瓦坡](side-rear-roofs.webp) | |
+| <img src="front.webp" alt="最新版正面斜視" width="240"> | <img src="side-rear-roofs.webp" alt="最新版雙塔側背主瓦坡" width="240"> | |
 
 [彩色 3MF](appearance.3mf) · [彩色 Blender](scene.blend) · [二進位 STL（6.69 MB）](compact/model-binary.stl) · [逐面驗證](verification.json) · [正面渲染驗證](front-render-proof.json) · [現行校驗碼](SHA256SUMS)
 

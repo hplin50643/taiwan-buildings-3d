@@ -4,7 +4,7 @@
 
 | 前斜視代表圖 | 後斜視 | 右側屋面補色細部 |
 | :---: | :---: | :---: |
-| ![現行前斜視](front-current.webp)<br>前斜視 | ![現行後斜視](rear-current.webp)<br>後斜視 | ![現行右側長翼外向低坡](right-roof-slope.webp)<br>補色細部 |
+| <img src="front-current.webp" alt="現行前斜視" width="240"><br>前斜視 | <img src="rear-current.webp" alt="現行後斜視" width="240"><br>後斜視 | <img src="right-roof-slope.webp" alt="現行右側長翼外向低坡" width="240"><br>補色細部 |
 
 [彩色 3MF](appearance.3mf) · [可編輯 Blender](scene.blend) · [原幾何 STL（不含色）](model.stl) · [逐面驗證](verification.json) · [渲染來源與視角](render-proof.json) · [校驗版本](CHECKSUM-SCOPE.md)
 

@@ -4,7 +4,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| ![STL斜前方](previews/front.webp) | ![STL斜後方](previews/rear.webp) |  |
+| <img src="previews/front.webp" alt="STL斜前方" width="240"> | <img src="previews/rear.webp" alt="STL斜後方" width="240"> |  |
 
 其他原尺寸視角：[正立面](previews/elevation.webp) · [頂視](previews/top.webp)。
 

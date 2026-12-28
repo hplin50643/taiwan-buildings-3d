@@ -8,9 +8,9 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面斜視](display/front-640.webp)](previews/front.webp)<br>正面斜視 | [![西側正立面](display/front_elevation-640.webp)](previews/front_elevation.webp)<br>西側正立面 | [![背面斜視](display/rear-640.webp)](previews/rear.webp)<br>背面斜視 |
-| [![北端斜視](display/north_end-640.webp)](previews/north_end.webp)<br>北端斜視 | [![南端立面](display/south_elevation-640.webp)](previews/south_elevation.webp)<br>南端立面 | [![頂視](display/top-640.webp)](previews/top.webp)<br>頂視 |
-| [![頂棚細部](display/canopy_detail-640.webp)](previews/canopy_detail.webp)<br>頂棚細部 |  |  |
+| [<img src="display/front-640.webp" alt="正面斜視" width="240">](previews/front.webp)<br>正面斜視 | [<img src="display/front_elevation-640.webp" alt="西側正立面" width="240">](previews/front_elevation.webp)<br>西側正立面 | [<img src="display/rear-640.webp" alt="背面斜視" width="240">](previews/rear.webp)<br>背面斜視 |
+| [<img src="display/north_end-640.webp" alt="北端斜視" width="240">](previews/north_end.webp)<br>北端斜視 | [<img src="display/south_elevation-640.webp" alt="南端立面" width="240">](previews/south_elevation.webp)<br>南端立面 | [<img src="display/top-640.webp" alt="頂視" width="240">](previews/top.webp)<br>頂視 |
+| [<img src="display/canopy_detail-640.webp" alt="頂棚細部" width="240">](previews/canopy_detail.webp)<br>頂棚細部 |  |  |
 
 
 [English documentation](README.en.md)。

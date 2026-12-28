@@ -2,12 +2,15 @@
 
 **局部補色未完成：僅高翼前凸橫帶與直柱暖灰；窗背、其他牆與未知面未完成。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。同項目`research-center-high-wing`／`count_delta=0`，不新增套數。**只高翼，不是完整研究中心，不含低翼、橋或共用曲面雨庇。**
 
+## 模型預覽
+
 | 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| [![前斜視](display/preview-640.webp)](display/preview.webp) | [![後斜視](display/rear-640.webp)](display/rear.webp) | [![正面](display/front-640.webp)](display/front.webp) |
-| [![背面](display/back-640.webp)](display/back.webp) | [![西側](display/west-640.webp)](display/west.webp) | [![東側](display/east-640.webp)](display/east.webp) |
-| [![頂視](display/top-640.webp)](display/top.webp) | [![前凸橫帶](display/entry-detail-640.webp)](entry-detail.webp) | [![原柱前面](display/facade-detail-640.webp)](facade-detail.webp) |
-| [![未完成屋面](display/roof-detail-640.webp)](roof-detail.webp) | | |
+| --- | --- | --- |
+| [<img src="display/preview-640.webp" alt="前斜視" width="240">](display/preview.webp) | [<img src="display/rear-640.webp" alt="後斜視" width="240">](display/rear.webp) | [<img src="display/front-640.webp" alt="正面" width="240">](display/front.webp) |
+| [<img src="display/back-640.webp" alt="背面" width="240">](display/back.webp) | [<img src="display/west-640.webp" alt="西側" width="240">](display/west.webp) | [<img src="display/east-640.webp" alt="東側" width="240">](display/east.webp) |
+| [<img src="display/top-640.webp" alt="頂視" width="240">](display/top.webp) | [<img src="display/entry-detail-640.webp" alt="前凸橫帶" width="240">](entry-detail.webp) | [<img src="display/facade-detail-640.webp" alt="原柱前面" width="240">](facade-detail.webp) |
+| [<img src="display/roof-detail-640.webp" alt="未完成屋面" width="240">](roof-detail.webp) |  |  |
+
 
 ## 材色範圍
 

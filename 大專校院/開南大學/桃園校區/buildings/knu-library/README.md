@@ -4,7 +4,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面](../../../../../docs/display/catalog/804a6e0c11b64200d225372c-640.webp)](display/front-full.webp)<br>正面 | [![背面](display/rear-640.webp)](display/rear-full.webp)<br>背面 |  |
+| [<img src="../../../../../docs/display/catalog/804a6e0c11b64200d225372c-640.webp" alt="正面" width="240">](display/front-full.webp)<br>正面 | [<img src="display/rear-640.webp" alt="背面" width="240">](display/rear-full.webp)<br>背面 |  |
 
 兩張預覽都由現行交付的 STL 渲染，點圖可開啟原尺寸無損 WebP。原始 [正面 WebP](previews/front.webp)、[背面 WebP](previews/rear.webp) 與其餘七視圖仍保留作位元組校驗。
 

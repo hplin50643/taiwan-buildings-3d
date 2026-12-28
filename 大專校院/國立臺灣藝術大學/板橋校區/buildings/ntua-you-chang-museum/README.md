@@ -5,9 +5,9 @@
 
 |  |  |  |
 | :---: | :---: | :---: |
-| [![正面](display/front-640.webp)](display/front.webp) | [![左側](display/left-640.webp)](display/left.webp) | [![右側](display/right-640.webp)](display/right.webp) |
+| [<img src="display/front-640.webp" alt="正面" width="240">](display/front.webp) | [<img src="display/left-640.webp" alt="左側" width="240">](display/left.webp) | [<img src="display/right-640.webp" alt="右側" width="240">](display/right.webp) |
 | 正面 | 左側 | 右側 |
-| [![水池側](display/rear-640.webp)](display/rear.webp) | [![頂視](display/top-640.webp)](display/top.webp) |  |
+| [<img src="display/rear-640.webp" alt="水池側" width="240">](display/rear.webp) | [<img src="display/top-640.webp" alt="頂視" width="240">](display/top.webp) |  |
 | 水池側 | 頂視 |  |
 
 點圖查看 1200 × 1200 無損 WebP；畫廊先載入 640 × 640 縮圖。五張圖沿用原相機，由現版 Blender 場景重繪核對。

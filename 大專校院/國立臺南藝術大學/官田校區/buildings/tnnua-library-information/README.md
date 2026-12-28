@@ -4,16 +4,19 @@
 
 十張圖沿用現有局部補色模型的視角。點縮圖可看 1200 × 900 無損 WebP。
 
+## 模型預覽
+
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![前斜視](../../../../../docs/display/catalog/c100f9df5890db3e119a7c66-640.webp)](display/preview.webp) | [![後斜視](display/rear-640.webp)](display/rear.webp) | [![正面](display/front-640.webp)](display/front.webp) |
+| [<img src="../../../../../docs/display/catalog/c100f9df5890db3e119a7c66-640.webp" alt="前斜視" width="240">](display/preview.webp) | [<img src="display/rear-640.webp" alt="後斜視" width="240">](display/rear.webp) | [<img src="display/front-640.webp" alt="正面" width="240">](display/front.webp) |
 | 前斜視 | 後斜視 | 正面 |
-| [![背面](display/back-640.webp)](display/back.webp) | [![西側](display/west-640.webp)](display/west.webp) | [![東側](display/east-640.webp)](display/east.webp) |
+| [<img src="display/back-640.webp" alt="背面" width="240">](display/back.webp) | [<img src="display/west-640.webp" alt="西側" width="240">](display/west.webp) | [<img src="display/east-640.webp" alt="東側" width="240">](display/east.webp) |
 | 背面 | 西側 | 東側 |
-| [![頂視](display/top-640.webp)](display/top.webp) | [![入口弧帶](display/entry-detail-640.webp)](display/entry-detail.webp) | [![雙鳥前面](display/facade-detail-640.webp)](display/facade-detail.webp) |
+| [<img src="display/top-640.webp" alt="頂視" width="240">](display/top.webp) | [<img src="display/entry-detail-640.webp" alt="入口弧帶" width="240">](display/entry-detail.webp) | [<img src="display/facade-detail-640.webp" alt="雙鳥前面" width="240">](display/facade-detail.webp) |
 | 頂視 | 入口弧帶 | 雙鳥前面 |
-| [![中性屋部](display/roof-detail-640.webp)](display/roof-detail.webp) |  |  |
+| [<img src="display/roof-detail-640.webp" alt="中性屋部" width="240">](display/roof-detail.webp) |  |  |
 | 中性屋部 |  |  |
+
 
 ## 材色範圍
 同 `tnnua-library-information` 原項目，same-item、count_delta=0。**5406原三角面、STL與build_model.py字節不變**，不切面、不新增鳥羽／喙／尾或其他幾何。原公開包沒有OBJ，不假稱保留。

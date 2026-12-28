@@ -4,8 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![完整薄殼主體模型](display/front-640.webp)](display/full/front.webp)<br>完整薄殼主體模型 | [![背斜視](display/rear-640.webp)](display/full/rear.webp)<br>背斜視 | [![立面](display/elevation-640.webp)](display/full/elevation.webp)<br>立面 |
-| [![頂視](display/top-640.webp)](display/full/top.webp)<br>頂視 | [![左斜視](display/left_oblique-640.webp)](display/full/left_oblique.webp)<br>左斜視 |  |
+| [<img src="display/front-640.webp" alt="完整薄殼主體模型" width="240">](display/full/front.webp)<br>完整薄殼主體模型 | [<img src="display/rear-640.webp" alt="背斜視" width="240">](display/full/rear.webp)<br>背斜視 | [<img src="display/elevation-640.webp" alt="立面" width="240">](display/full/elevation.webp)<br>立面 |
+| [<img src="display/top-640.webp" alt="頂視" width="240">](display/full/top.webp)<br>頂視 | [<img src="display/left_oblique-640.webp" alt="左斜視" width="240">](display/full/left_oblique.webp)<br>左斜視 |  |
 
 **新增幾何｜完整建築主體外觀近似，不是測繪復原。** 清華校本部梅園梅亭，亦稱機亭；不是月涵亭、月涵堂或寄梅亭。
 

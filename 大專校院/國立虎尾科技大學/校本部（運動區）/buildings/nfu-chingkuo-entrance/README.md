@@ -2,6 +2,15 @@
 
 局部補色未完成，非整館模型。保留原七短肋前端14面，僅新增中五肋底面10面及左右四肋朝中央可見側面8面，共32面米白、3406面未知中性。3438原三角、STL與build不變，無新幾何或切面。
 
+## 模型預覽
+
+| 前斜 | 後斜 | 正面 |
+| --- | --- | --- |
+| <img src="preview.webp" alt="前斜" width="240"> | <img src="rear.webp" alt="後斜" width="240"> | <img src="front.webp" alt="正面" width="240"> |
+| <img src="back.webp" alt="背面" width="240"> | <img src="west.webp" alt="西側" width="240"> | <img src="east.webp" alt="東側" width="240"> |
+| <img src="top.webp" alt="頂" width="240"> | <img src="entry-detail.webp" alt="入口" width="240"> | <img src="facade-detail.webp" alt="左詳" width="240"> |
+| <img src="roof-detail.webp" alt="右詳" width="240"> |  |  |
+
 ## 來源與界限
 重新實看原官方4032×3024正面照片的原像素，並非新增照片或不同角度。中五肋底及四朝中側可辨同米白色族；名義色非校準色票，陰影不當黑材。依原完整矩形面作有限映射，原深度與接合簡化仍是推定，非逐頂點測量。
 
@@ -12,12 +21,6 @@
 原20mm入口截深為展示近似，不是整館深度或後立面測繪，不因補色追認原估測及加厚。照片拍攝日未知，不代表2026現況；不公開原圖、裁切或貼圖，不推定商用權利。未試印或驗多料切片，STL本身無色。
 
 ## 十視角
-|前斜|後斜|正面|
-|---|---|---|
-|![前斜](preview.webp)|![後斜](rear.webp)|![正面](front.webp)|
-|![背面](back.webp)|![西側](west.webp)|![東側](east.webp)|
-|![頂](top.webp)|![入口](entry-detail.webp)|![左詳](facade-detail.webp)|
-|![右詳](roof-detail.webp)|||
 
 ## 本次與歷史QA
 本次RIB-RETURN-SOURCE-QA、COLOR-ASSIGNMENT、COLOR-FORMAT-GEOMETRY、SCENE及RIB-RETURN-SCENE-QA對應候選。本次以前的文件及QA原字節保存在qa/rib-return-previous；原FREEZE與獨審只對舊版有效，不作本次放行。原無OBJ，不新增或冒稱OBJ。獨立審核與凍結另行完成，未發布。

@@ -2,10 +2,12 @@
 
 本件仍是一件連體群，不是五件；G 食營系館排除。僅原 STL 東端截錐瓦帽朝東斜面 76 個完整三角面採紅褐色代理 #925A4E，其餘 5026 面維持中性 #AAA79F。不是全棟彩色復原，也不是 2026 現況。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+## 模型預覽
+
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| [![前東視角](display/front-640.webp)](previews/front.webp)<br>前東視角 | [![後側保持中性](display/rear-640.webp)](previews/rear.webp)<br>後側保持中性 | [![東向立面](display/elevation-640.webp)](previews/elevation.webp)<br>東向立面 |
-| [![南側](display/side-640.webp)](previews/side.webp)<br>南側 | [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 |  |
+| [<img src="display/front-640.webp" alt="前東視角" width="240">](previews/front.webp)<br>前東視角 | [<img src="display/rear-640.webp" alt="後側保持中性" width="240">](previews/rear.webp)<br>後側保持中性 | [<img src="display/elevation-640.webp" alt="東向立面" width="240">](previews/elevation.webp)<br>東向立面 |
+| [<img src="display/side-640.webp" alt="南側" width="240">](previews/side.webp)<br>南側 | [<img src="display/top-640.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視 |  |
 
 可點縮圖開啟無失真大圖；圖片與現行模型重繪的 RGBA 像素及尺寸一致。[校驗與歷史來源](display/preview-proof.json)。 [本版重繪紀錄](display/render-replay.json) · [本版場景核驗](display/scene-replay.json)。
 

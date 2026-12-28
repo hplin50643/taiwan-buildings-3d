@@ -2,11 +2,13 @@
 
 沿用原 **5,324 三角面／2,664 頂點**，不改原 STL 位元、座標、面序或幾何；這是既有模型外觀改版，不增加模型包數。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+## 模型預覽
+
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| [![正面](display/front-640.webp)](previews/front.webp) | [![背側](display/rear-640.webp)](display/rear.webp) | [![正立面](display/elevation-640.webp)](previews/elevation.webp) |
+| [<img src="display/front-640.webp" alt="正面" width="240">](previews/front.webp) | [<img src="display/rear-640.webp" alt="背側" width="240">](display/rear.webp) | [<img src="display/elevation-640.webp" alt="正立面" width="240">](previews/elevation.webp) |
 | 正面 | 背側 | 正立面 |
-| [![俯視](display/top-640.webp)](previews/top.webp) |  |  |
+| [<img src="display/top-640.webp" alt="俯視" width="240">](previews/top.webp) |  |  |
 | 俯視 |  |  |
 
 點圖可看原尺寸；[目前圖檔的校驗與重繪](display/README.md)。

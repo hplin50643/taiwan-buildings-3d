@@ -1,9 +1,12 @@
 # 東海大學原藝術中心（1962–1964 年史料外觀研究）
 
+## 模型預覽
+
 | 模型預覽 |  |  |
 | :---: | :---: | :---: |
-| [![原藝術中心最新版：入口側的會堂、外階梯與月洞門](latest/preview-entrance-640.webp)](latest/README.md) |  |  |
+| [<img src="latest/preview-entrance-640.webp" alt="原藝術中心最新版：入口側的會堂、外階梯與月洞門" width="240">](latest/README.md) |  |  |
 | [看入口、庭院與俯視三個角度](latest/README.md) |  |  |
+
 
 [下載可編輯 Blender](latest/model.blend) · [下載列印 STL](output/model.stl) · [現行檔案校驗](latest/SHA256SUMS)
 

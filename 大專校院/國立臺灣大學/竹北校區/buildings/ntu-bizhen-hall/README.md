@@ -6,10 +6,10 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![前斜視](display/preview-640.webp)](display/preview.webp?raw=true)<br>前斜視 | [![後斜視](display/rear-640.webp)](display/rear.webp?raw=true)<br>後斜視 | [![正面](display/front-640.webp)](display/front.webp?raw=true)<br>正面 |
-| [![背面](display/back-640.webp)](display/back.webp?raw=true)<br>背面 | [![西側](display/west-640.webp)](display/west.webp?raw=true)<br>西側 | [![東側](display/east-640.webp)](display/east.webp?raw=true)<br>東側 |
-| [![頂視](display/top-640.webp)](display/top.webp?raw=true)<br>頂視 | [![鐘端石壁](display/entry-detail-640.webp)](display/entry-detail.webp?raw=true)<br>鐘端石壁 | [![長簷前緣](display/facade-detail-640.webp)](display/facade-detail.webp?raw=true)<br>長簷前緣 |
-| [![未完成屋面](display/roof-detail-640.webp)](display/roof-detail.webp?raw=true)<br>未完成屋面 |  |  |
+| [<img src="display/preview-640.webp" alt="前斜視" width="240">](display/preview.webp?raw=true)<br>前斜視 | [<img src="display/rear-640.webp" alt="後斜視" width="240">](display/rear.webp?raw=true)<br>後斜視 | [<img src="display/front-640.webp" alt="正面" width="240">](display/front.webp?raw=true)<br>正面 |
+| [<img src="display/back-640.webp" alt="背面" width="240">](display/back.webp?raw=true)<br>背面 | [<img src="display/west-640.webp" alt="西側" width="240">](display/west.webp?raw=true)<br>西側 | [<img src="display/east-640.webp" alt="東側" width="240">](display/east.webp?raw=true)<br>東側 |
+| [<img src="display/top-640.webp" alt="頂視" width="240">](display/top.webp?raw=true)<br>頂視 | [<img src="display/entry-detail-640.webp" alt="鐘端石壁" width="240">](display/entry-detail.webp?raw=true)<br>鐘端石壁 | [<img src="display/facade-detail-640.webp" alt="長簷前緣" width="240">](display/facade-detail.webp?raw=true)<br>長簷前緣 |
+| [<img src="display/roof-detail-640.webp" alt="未完成屋面" width="240">](display/roof-detail.webp?raw=true)<br>未完成屋面 |  |  |
 
 點圖可開啟同角度的全尺寸無失真 WebP；十張原始 PNG 仍供工程校驗，模型與材色範圍未變。
 

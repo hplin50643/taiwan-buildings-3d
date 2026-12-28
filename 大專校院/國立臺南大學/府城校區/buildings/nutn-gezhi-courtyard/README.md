@@ -4,8 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![中庭總覽](../../../../../docs/display/catalog/d15d5b9da540800ad92082fb-640.webp)](previews/front.webp)<br>中庭總覽 | [![正立面](previews/courtyard_elevation-640.webp)](previews/courtyard_elevation.webp)<br>正立面 | [![背側示意](previews/rear-640.webp)](previews/rear.webp)<br>背側示意 |
-| [![左端](previews/left_end-640.webp)](previews/left_end.webp)<br>左端 | [![頂視](previews/top-640.webp)](previews/top.webp)<br>頂視 | [![入口細節](previews/entry_detail-640.webp)](previews/entry_detail.webp)<br>入口細節 |
+| [<img src="../../../../../docs/display/catalog/d15d5b9da540800ad92082fb-640.webp" alt="中庭總覽" width="240">](previews/front.webp)<br>中庭總覽 | [<img src="previews/courtyard_elevation-640.webp" alt="正立面" width="240">](previews/courtyard_elevation.webp)<br>正立面 | [<img src="previews/rear-640.webp" alt="背側示意" width="240">](previews/rear.webp)<br>背側示意 |
+| [<img src="previews/left_end-640.webp" alt="左端" width="240">](previews/left_end.webp)<br>左端 | [<img src="previews/top-640.webp" alt="頂視" width="240">](previews/top.webp)<br>頂視 | [<img src="previews/entry_detail-640.webp" alt="入口細節" width="240">](previews/entry_detail.webp)<br>入口細節 |
 
 點圖可看無失真大圖。
 

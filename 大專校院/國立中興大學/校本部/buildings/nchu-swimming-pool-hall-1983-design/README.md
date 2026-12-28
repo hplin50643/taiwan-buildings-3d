@@ -1,6 +1,8 @@
 # 中興大學游泳池館｜1983 歷史圖示外觀
 
-## 模型預覽與範圍
+## 模型預覽
+
+### 模型預覽與範圍
 
 **依 1983 年 7 月「第一期未完成部分工程」圖示重建，不是現況測繪、竣工認證或泳池內部完整模型。** 一棟覆蓋兩座泳池的館舍，不拆成兩棟；與體育館主館及停車棚不同。原圖未標的 G/H 短縫、低端屋面高程採明示推導；未試印。
 
@@ -8,13 +10,13 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![東北鳥瞰](../../../../../docs/display/catalog/cdf491203b7c42c6eeabf596-640.webp)](display/preview.webp) | [![西南鳥瞰](display/rear-640.webp)](display/rear.webp) | [![東立面](display/east-640.webp)](display/east.webp) |
+| [<img src="../../../../../docs/display/catalog/cdf491203b7c42c6eeabf596-640.webp" alt="東北鳥瞰" width="240">](display/preview.webp) | [<img src="display/rear-640.webp" alt="西南鳥瞰" width="240">](display/rear.webp) | [<img src="display/east-640.webp" alt="東立面" width="240">](display/east.webp) |
 | 東北鳥瞰 | 西南鳥瞰 | 東立面 |
-| [![西立面](display/west-640.webp)](display/west.webp) | [![北立面](display/north-640.webp)](display/north.webp) | [![南立面](display/south-640.webp)](display/south.webp) |
+| [<img src="display/west-640.webp" alt="西立面" width="240">](display/west.webp) | [<img src="display/north-640.webp" alt="北立面" width="240">](display/north.webp) | [<img src="display/south-640.webp" alt="南立面" width="240">](display/south.webp) |
 | 西立面 | 北立面 | 南立面 |
-| [![俯視](display/top-640.webp)](display/top.webp) | [![屋頂細節](display/roof-detail-640.webp)](display/roof-detail.webp) | [![入口細節](display/entrance-detail-640.webp)](display/entrance-detail.webp) |
+| [<img src="display/top-640.webp" alt="俯視" width="240">](display/top.webp) | [<img src="display/roof-detail-640.webp" alt="屋頂細節" width="240">](display/roof-detail.webp) | [<img src="display/entrance-detail-640.webp" alt="入口細節" width="240">](display/entrance-detail.webp) |
 | 俯視 | 屋頂細節 | 入口細節 |
-| [![柱廊細節](display/colonnade-detail-640.webp)](display/colonnade-detail.webp) |  |  |
+| [<img src="display/colonnade-detail-640.webp" alt="柱廊細節" width="240">](display/colonnade-detail.webp) |  |  |
 | 柱廊細節 |  |  |
 
 ## 尺度及原始控制

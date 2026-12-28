@@ -1,10 +1,12 @@
 # 長啓樓｜2017 原主體的有界配色
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+## 模型預覽
+
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| [![正面斜視](display/front-640.webp)](previews/front.webp)<br>正面斜視 | [![後側斜視](display/rear-640.webp)](previews/rear.webp)<br>後側斜視 | [![六窗列街側](display/street-640.webp)](previews/street.webp)<br>六窗列街側 |
-| [![長低翼側](display/south-640.webp)](previews/south.webp)<br>長低翼側 | [![圖書館凹側](display/north-640.webp)](previews/north.webp)<br>圖書館凹側 | [![端部樓梯側](display/end-640.webp)](previews/end.webp)<br>端部樓梯側 |
-| [![低翼斜視](display/southeast-640.webp)](previews/southeast.webp)<br>低翼斜視 | [![高翼斜視](display/northwest-640.webp)](previews/northwest.webp)<br>高翼斜視 | [![三片綠屋面與淺灰大屋面](display/top-640.webp)](previews/top.webp)<br>三片綠屋面與淺灰大屋面 |
+| [<img src="display/front-640.webp" alt="正面斜視" width="240">](previews/front.webp)<br>正面斜視 | [<img src="display/rear-640.webp" alt="後側斜視" width="240">](previews/rear.webp)<br>後側斜視 | [<img src="display/street-640.webp" alt="六窗列街側" width="240">](previews/street.webp)<br>六窗列街側 |
+| [<img src="display/south-640.webp" alt="長低翼側" width="240">](previews/south.webp)<br>長低翼側 | [<img src="display/north-640.webp" alt="圖書館凹側" width="240">](previews/north.webp)<br>圖書館凹側 | [<img src="display/end-640.webp" alt="端部樓梯側" width="240">](previews/end.webp)<br>端部樓梯側 |
+| [<img src="display/southeast-640.webp" alt="低翼斜視" width="240">](previews/southeast.webp)<br>低翼斜視 | [<img src="display/northwest-640.webp" alt="高翼斜視" width="240">](previews/northwest.webp)<br>高翼斜視 | [<img src="display/top-640.webp" alt="三片綠屋面與淺灰大屋面" width="240">](previews/top.webp)<br>三片綠屋面與淺灰大屋面 |
 
 點縮圖可開啟無失真大圖。[現行模型與圖片校驗](display/preview-proof.json)。
 

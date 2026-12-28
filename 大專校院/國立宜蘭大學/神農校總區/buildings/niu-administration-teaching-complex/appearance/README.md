@@ -2,10 +2,12 @@
 
 現行外觀包含 54 個窗背面與 257 個前牆及局部窗上斜口的石板色面，其餘 6,343 面維持中性。此為局部補色，並非整棟實景復原。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+## 模型預覽
+
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| [![正面](display/front-640.webp)](display/front.webp)<br>正面 | [![背面](display/rear-640.webp)](display/rear.webp)<br>背面 | [![立面](display/elevation-640.webp)](display/elevation.webp)<br>立面 |
-| [![側面](display/side-640.webp)](display/side.webp)<br>側面 | [![頂面](display/top-640.webp)](display/top.webp)<br>頂面 |  |
+| [<img src="display/front-640.webp" alt="正面" width="240">](display/front.webp)<br>正面 | [<img src="display/rear-640.webp" alt="背面" width="240">](display/rear.webp)<br>背面 | [<img src="display/elevation-640.webp" alt="立面" width="240">](display/elevation.webp)<br>立面 |
+| [<img src="display/side-640.webp" alt="側面" width="240">](display/side.webp)<br>側面 | [<img src="display/top-640.webp" alt="頂面" width="240">](display/top.webp)<br>頂面 |  |
 
 [彩色 3MF](niu-administration-teaching-complex-appearance.3mf) · [可編輯 Blend](scene.blend) · [原始 STL](../model.stl) · [材質表](palette.json) · [逐面對照](face-materials.json)
 

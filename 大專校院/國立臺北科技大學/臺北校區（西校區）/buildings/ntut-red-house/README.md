@@ -5,8 +5,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面](display/front-current-640.webp)](display/front-current.webp)<br>正面 | [![西端與未登錄長側](display/rear-current-640.webp)](display/rear-current.webp)<br>西端與未登錄長側 | [![正立面](display/elevation-current-640.webp)](display/elevation-current.webp)<br>正立面 |
-| [![頂視](display/top-current-640.webp)](display/top-current.webp)<br>頂視 |  |  |
+| [<img src="display/front-current-640.webp" alt="正面" width="240">](display/front-current.webp)<br>正面 | [<img src="display/rear-current-640.webp" alt="西端與未登錄長側" width="240">](display/rear-current.webp)<br>西端與未登錄長側 | [<img src="display/elevation-current-640.webp" alt="正立面" width="240">](display/elevation-current.webp)<br>正立面 |
+| [<img src="display/top-current-640.webp" alt="頂視" width="240">](display/top-current.webp)<br>頂視 |  |  |
 
 國立臺北科技大學／臺北校區（西校區）
 

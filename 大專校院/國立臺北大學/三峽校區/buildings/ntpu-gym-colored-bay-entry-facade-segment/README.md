@@ -7,8 +7,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![入口立面](display/front-current-640.webp)](display/front-current.webp?raw=true)<br>入口立面 | [![正立面](display/elevation-current-640.webp)](display/elevation-current.webp?raw=true)<br>正立面 | [![右斜視](display/right_oblique-current-640.webp)](display/right_oblique-current.webp?raw=true)<br>右斜視 |
-| [![俯視](display/top-current-640.webp)](display/top-current.webp?raw=true)<br>俯視 | [![任意展示背切面](display/rear-current-640.webp)](display/rear-current.webp?raw=true)<br>任意展示背切面 |  |
+| [<img src="display/front-current-640.webp" alt="入口立面" width="240">](display/front-current.webp?raw=true)<br>入口立面 | [<img src="display/elevation-current-640.webp" alt="正立面" width="240">](display/elevation-current.webp?raw=true)<br>正立面 | [<img src="display/right_oblique-current-640.webp" alt="右斜視" width="240">](display/right_oblique-current.webp?raw=true)<br>右斜視 |
+| [<img src="display/top-current-640.webp" alt="俯視" width="240">](display/top-current.webp?raw=true)<br>俯視 | [<img src="display/rear-current-640.webp" alt="任意展示背切面" width="240">](display/rear-current.webp?raw=true)<br>任意展示背切面 |  |
 
 點圖可開啟同角度全尺寸無失真 WebP；本頁展示不變更模型或材質。
 

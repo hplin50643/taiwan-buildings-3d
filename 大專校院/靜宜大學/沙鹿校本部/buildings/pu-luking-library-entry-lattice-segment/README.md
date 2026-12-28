@@ -6,7 +6,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![入口轉角](../../../../../docs/display/catalog/17a4bc1c5cf575ce066a3278-640.webp)](previews/front.webp?raw=true) | [![正立面](display/elevation-640.webp)](previews/elevation.webp?raw=true) |  |
+| [<img src="../../../../../docs/display/catalog/17a4bc1c5cf575ce066a3278-640.webp" alt="入口轉角" width="240">](previews/front.webp?raw=true) | [<img src="display/elevation-640.webp" alt="正立面" width="240">](previews/elevation.webp?raw=true) |  |
 | 入口轉角 | 正立面 |  |
 
 靜宜大學・沙鹿校本部。以官方校園歷史照片及 **2021-06-30 出刊期刊的俯視照片**交叉建立的照片相對比例模型，僅包含舊館入口的兩面垂直開孔格構、前方斜撐、架高開放入口、階梯平台與有限退縮背景。**不是整棟圖書館，不含後方十層增建館及壁畫。** 兩張照片拍攝日期皆未明，不能視為 2026 現況或同日測繪。

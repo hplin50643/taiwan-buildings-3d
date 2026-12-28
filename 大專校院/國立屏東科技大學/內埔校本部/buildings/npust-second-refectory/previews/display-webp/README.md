@@ -4,9 +4,11 @@
 
 [正式模型、來源與下載](../../README.md)｜[驗證與限制](../../QA.md)｜[縮圖校驗](preview-proof.json)｜[全尺寸校驗](../../qa/preview-webp.json)
 
+## 模型預覽
+
 | 視圖 | 視圖 | 視圖 |
-|---|---|---|
-| [![正面斜視](front-640.webp)](../front.webp?raw=true)<br>**正面斜視** | [![背側斜視](rear-640.webp)](../rear.webp?raw=true)<br>**背側斜視** | [![側立面](elevation-640.webp)](../elevation.webp?raw=true)<br>**側立面** |
-| [![俯視](top-640.webp)](../top.webp?raw=true)<br>**俯視** | [![另一側斜視](left_oblique-640.webp)](../left_oblique.webp?raw=true)<br>**另一側斜視** |  |
+| :---: | :---: | :---: |
+| [<img src="front-640.webp" alt="正面斜視" width="240">](../front.webp?raw=true)<br>**正面斜視** | [<img src="rear-640.webp" alt="背側斜視" width="240">](../rear.webp?raw=true)<br>**背側斜視** | [<img src="elevation-640.webp" alt="側立面" width="240">](../elevation.webp?raw=true)<br>**側立面** |
+| [<img src="top-640.webp" alt="俯視" width="240">](../top.webp?raw=true)<br>**俯視** | [<img src="left_oblique-640.webp" alt="另一側斜視" width="240">](../left_oblique.webp?raw=true)<br>**另一側斜視** |  |
 
 只重新縮放原創模型渲染，依 [CC BY 4.0](../../LICENSE.txt) 保留署名：Campus architectural modelling study, 2026。第三方來源未重散布。

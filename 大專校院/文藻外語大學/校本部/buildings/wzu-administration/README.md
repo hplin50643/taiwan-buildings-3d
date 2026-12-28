@@ -5,8 +5,8 @@
 
 | 新版模型預覽 | 新版模型預覽 | 新版模型預覽 |
 | :---: | :---: | :---: |
-| [![正面](appearance/display/front-640.webp)](appearance/display/full/front.webp) | [![左面](appearance/display/left-640.webp)](appearance/display/full/left.webp) | [![右面](appearance/display/right-640.webp)](appearance/display/full/right.webp) |
-| [![背面](appearance/display/rear-640.webp)](appearance/display/full/rear.webp) | [![頂面](appearance/display/top-640.webp)](appearance/display/full/top.webp) |  |
+| [<img src="appearance/display/front-640.webp" alt="正面" width="240">](appearance/display/full/front.webp) | [<img src="appearance/display/left-640.webp" alt="左面" width="240">](appearance/display/full/left.webp) | [<img src="appearance/display/right-640.webp" alt="右面" width="240">](appearance/display/full/right.webp) |
+| [<img src="appearance/display/rear-640.webp" alt="背面" width="240">](appearance/display/full/rear.webp) | [<img src="appearance/display/top-640.webp" alt="頂面" width="240">](appearance/display/full/top.webp) |  |
 
 五個角度為同一現行補色模型。點圖可開啟原尺寸無失真 WebP。五張已簽核 PNG 保留在固定歷史版本；目前使用同像素 WebP。 [材色 3MF](appearance/wzu-administration-appearance.3mf) · [材色 Blender](appearance/scene.blend) · [現行校驗碼](PUBLIC-MODEL-SHA256SUMS) · [外觀檔案校驗碼](appearance/SHA256SUMS) · [縮圖核對](appearance/display/preview-proof.json) · [原尺寸校驗與保留範圍](appearance/PREVIEW-CHECKSUM-SCOPE.md)。
 

@@ -4,9 +4,11 @@
 
 補色只涵蓋退縮頂帽完整前緣的 **2 個原三角面**，以淺暖灰近似。窗牆、標語塔、屋面及其他面仍維持中性，不代表實景材色。未實體試印，不是現況測繪。最後三張是此局部的不同細節視角。
 
+## 模型預覽
+
 | 現版模型預覽 | 現版模型預覽 | 現版模型預覽 |
 | :---: | :---: | :---: |
-| [![前斜視](../../catalog/ddbee8a51454bc3e4b5bda32-640.webp)](../../../../大專校院/景文科技大學/校本部/buildings/just-library-i/preview.webp?raw=true)<br>**前斜視** | [![後斜視](rear-640.webp)](../../../../大專校院/景文科技大學/校本部/buildings/just-library-i/rear.webp?raw=true)<br>**後斜視** | [![正面](front-640.webp)](../../../../大專校院/景文科技大學/校本部/buildings/just-library-i/front.webp?raw=true)<br>**正面** |
-| [![背面](back-640.webp)](../../../../大專校院/景文科技大學/校本部/buildings/just-library-i/back.webp?raw=true)<br>**背面** | [![西側](west-640.webp)](../../../../大專校院/景文科技大學/校本部/buildings/just-library-i/west.webp?raw=true)<br>**西側** | [![東側](east-640.webp)](../../../../大專校院/景文科技大學/校本部/buildings/just-library-i/east.webp?raw=true)<br>**東側** |
-| [![頂視](top-640.webp)](../../../../大專校院/景文科技大學/校本部/buildings/just-library-i/top.webp?raw=true)<br>**頂視** | [![完整長帽前緣](entry-detail-640.webp)](../../../../大專校院/景文科技大學/校本部/buildings/just-library-i/entry-detail.webp?raw=true)<br>**完整長帽前緣** | [![左端前緣](facade-detail-640.webp)](../../../../大專校院/景文科技大學/校本部/buildings/just-library-i/facade-detail.webp?raw=true)<br>**左端前緣** |
-| [![右塔接點前緣](roof-detail-640.webp)](../../../../大專校院/景文科技大學/校本部/buildings/just-library-i/roof-detail.webp?raw=true)<br>**右塔接點前緣** |  |  |
+| [<img src="../../catalog/ddbee8a51454bc3e4b5bda32-640.webp" alt="前斜視" width="240">](../../../../大專校院/景文科技大學/校本部/buildings/just-library-i/preview.webp?raw=true)<br>**前斜視** | [<img src="rear-640.webp" alt="後斜視" width="240">](../../../../大專校院/景文科技大學/校本部/buildings/just-library-i/rear.webp?raw=true)<br>**後斜視** | [<img src="front-640.webp" alt="正面" width="240">](../../../../大專校院/景文科技大學/校本部/buildings/just-library-i/front.webp?raw=true)<br>**正面** |
+| [<img src="back-640.webp" alt="背面" width="240">](../../../../大專校院/景文科技大學/校本部/buildings/just-library-i/back.webp?raw=true)<br>**背面** | [<img src="west-640.webp" alt="西側" width="240">](../../../../大專校院/景文科技大學/校本部/buildings/just-library-i/west.webp?raw=true)<br>**西側** | [<img src="east-640.webp" alt="東側" width="240">](../../../../大專校院/景文科技大學/校本部/buildings/just-library-i/east.webp?raw=true)<br>**東側** |
+| [<img src="top-640.webp" alt="頂視" width="240">](../../../../大專校院/景文科技大學/校本部/buildings/just-library-i/top.webp?raw=true)<br>**頂視** | [<img src="entry-detail-640.webp" alt="完整長帽前緣" width="240">](../../../../大專校院/景文科技大學/校本部/buildings/just-library-i/entry-detail.webp?raw=true)<br>**完整長帽前緣** | [<img src="facade-detail-640.webp" alt="左端前緣" width="240">](../../../../大專校院/景文科技大學/校本部/buildings/just-library-i/facade-detail.webp?raw=true)<br>**左端前緣** |
+| [<img src="roof-detail-640.webp" alt="右塔接點前緣" width="240">](../../../../大專校院/景文科技大學/校本部/buildings/just-library-i/roof-detail.webp?raw=true)<br>**右塔接點前緣** |  |  |

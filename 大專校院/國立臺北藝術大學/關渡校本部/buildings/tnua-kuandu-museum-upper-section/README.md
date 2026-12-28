@@ -4,12 +4,15 @@
 
 **僅四樓入口層可見玻璃盒、階梯與層疊曲牆屋頂片段，不是全館；不含下坡低層或相連／相鄰研究大樓。**
 
+## 模型預覽
+
 | 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| ![前斜視](preview.webp) | ![後斜視](rear.webp) | ![正面](front.webp) |
-| ![背面](back.webp) | ![西側](west.webp) | ![東側](east.webp) |
-| ![頂視](top.webp) | ![入口帽位置](entry-detail.webp) | ![完整前右緣](facade-detail.webp) |
-| ![中性曲牆屋頂](roof-detail.webp) | | |
+| --- | --- | --- |
+| <img src="preview.webp" alt="前斜視" width="240"> | <img src="rear.webp" alt="後斜視" width="240"> | <img src="front.webp" alt="正面" width="240"> |
+| <img src="back.webp" alt="背面" width="240"> | <img src="west.webp" alt="西側" width="240"> | <img src="east.webp" alt="東側" width="240"> |
+| <img src="top.webp" alt="頂視" width="240"> | <img src="entry-detail.webp" alt="入口帽位置" width="240"> | <img src="facade-detail.webp" alt="完整前右緣" width="240"> |
+| <img src="roof-detail.webp" alt="中性曲牆屋頂" width="240"> |  |  |
+
 
 ## 材色範圍
 

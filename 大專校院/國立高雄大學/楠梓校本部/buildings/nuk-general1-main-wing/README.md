@@ -4,8 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![總覽](../../../../../docs/display/catalog/91d0ad8dacd9c47a94c65459-640.webp)](previews/front.webp)<br>總覽 | [![街側](previews/street_elevation-640.webp)](previews/street_elevation.webp)<br>街側 | [![端塔](previews/tower_end-640.webp)](previews/tower_end.webp)<br>端塔 |
-| [![內側](previews/courtyard-640.webp)](previews/courtyard.webp)<br>內側 | [![模型頂視](previews/top-640.webp)](previews/top.webp)<br>模型頂視 | [![玻璃塔近觀](previews/tower_detail-640.webp)](previews/tower_detail.webp)<br>玻璃塔近觀 |
+| [<img src="../../../../../docs/display/catalog/91d0ad8dacd9c47a94c65459-640.webp" alt="總覽" width="240">](previews/front.webp)<br>總覽 | [<img src="previews/street_elevation-640.webp" alt="街側" width="240">](previews/street_elevation.webp)<br>街側 | [<img src="previews/tower_end-640.webp" alt="端塔" width="240">](previews/tower_end.webp)<br>端塔 |
+| [<img src="previews/courtyard-640.webp" alt="內側" width="240">](previews/courtyard.webp)<br>內側 | [<img src="previews/top-640.webp" alt="模型頂視" width="240">](previews/top.webp)<br>模型頂視 | [<img src="previews/tower_detail-640.webp" alt="玻璃塔近觀" width="240">](previews/tower_detail.webp)<br>玻璃塔近觀 |
 
 點圖可看無失真大圖。
 

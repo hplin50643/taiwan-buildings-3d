@@ -4,7 +4,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![前右視角（屋頂限域配色）](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>前右視角（屋頂限域配色） | [![後左（後牆維持中性）](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>後左（後牆維持中性） |  |
+| [<img src="appearance/display/front-640.webp" alt="前右視角（屋頂限域配色）" width="240">](appearance/previews/front.webp)<br>前右視角（屋頂限域配色） | [<img src="appearance/display/rear-640.webp" alt="後左（後牆維持中性）" width="240">](appearance/previews/rear.webp)<br>後左（後牆維持中性） |  |
 
 可點縮圖開啟無失真大圖。[現行重繪與像素校驗](appearance/display/preview-proof.json)。
 

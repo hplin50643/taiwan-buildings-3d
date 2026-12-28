@@ -4,8 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面斜視](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面斜視 | [![後側斜視](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>後側斜視 | [![正立面](appearance/display/elevation-640.webp)](appearance/previews/elevation.webp)<br>正立面 |
-| [![側面](appearance/display/side-640.webp)](appearance/previews/side.webp)<br>側面 | [![頂視](appearance/display/top-640.webp)](appearance/previews/top.webp)<br>頂視 |  |
+| [<img src="appearance/display/front-640.webp" alt="正面斜視" width="240">](appearance/previews/front.webp)<br>正面斜視 | [<img src="appearance/display/rear-640.webp" alt="後側斜視" width="240">](appearance/previews/rear.webp)<br>後側斜視 | [<img src="appearance/display/elevation-640.webp" alt="正立面" width="240">](appearance/previews/elevation.webp)<br>正立面 |
+| [<img src="appearance/display/side-640.webp" alt="側面" width="240">](appearance/previews/side.webp)<br>側面 | [<img src="appearance/display/top-640.webp" alt="頂視" width="240">](appearance/previews/top.webp)<br>頂視 |  |
 
 可點縮圖開啟無失真大圖。[現行重繪與像素校驗](appearance/display/preview-proof.json)。
 

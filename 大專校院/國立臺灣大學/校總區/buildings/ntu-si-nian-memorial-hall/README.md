@@ -4,8 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![模型前斜視圖](display/front-640.webp)](display/full/front.webp)<br>模型前斜視圖 | [![正面](display/elevation-640.webp)](display/full/elevation.webp)<br>正面 | [![背斜](display/rear-640.webp)](display/full/rear.webp)<br>背斜 |
-| [![頂面](display/top-640.webp)](display/full/top.webp)<br>頂面 | [![左前斜](display/left_oblique-640.webp)](display/full/left_oblique.webp)<br>左前斜 |  |
+| [<img src="display/front-640.webp" alt="模型前斜視圖" width="240">](display/full/front.webp)<br>模型前斜視圖 | [<img src="display/elevation-640.webp" alt="正面" width="240">](display/full/elevation.webp)<br>正面 | [<img src="display/rear-640.webp" alt="背斜" width="240">](display/full/rear.webp)<br>背斜 |
+| [<img src="display/top-640.webp" alt="頂面" width="240">](display/full/top.webp)<br>頂面 | [<img src="display/left_oblique-640.webp" alt="左前斜" width="240">](display/full/left_oblique.webp)<br>左前斜 |  |
 
 點選縮圖可開啟原尺寸無損 WebP。[原始 PNG 歷史存檔](https://github.com/hplin50643/taiwan-buildings-3d/tree/248d0f26bf5866b9cc7b4c89af0c8a5be026cbbb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-si-nian-memorial-hall/previews)保留原始位元組校驗；既有縮圖與來源紀錄不變。
 

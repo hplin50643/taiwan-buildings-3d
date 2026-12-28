@@ -4,9 +4,9 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正斜視](appearance/front-640.webp)](appearance/front.webp)<br>正斜視 | [![來源角度](appearance/source-angle-640.webp)](appearance/source-angle.webp)<br>來源角度 | [![立面](appearance/elevation-640.webp)](appearance/elevation.webp)<br>立面 |
-| [![背向](appearance/rear-640.webp)](appearance/rear.webp)<br>背向 | [![左側](appearance/left-640.webp)](appearance/left.webp)<br>左側 | [![右側](appearance/right-640.webp)](appearance/right.webp)<br>右側 |
-| [![上視](appearance/top-640.webp)](appearance/top.webp)<br>上視 |  |  |
+| [<img src="appearance/front-640.webp" alt="正斜視" width="240">](appearance/front.webp)<br>正斜視 | [<img src="appearance/source-angle-640.webp" alt="來源角度" width="240">](appearance/source-angle.webp)<br>來源角度 | [<img src="appearance/elevation-640.webp" alt="立面" width="240">](appearance/elevation.webp)<br>立面 |
+| [<img src="appearance/rear-640.webp" alt="背向" width="240">](appearance/rear.webp)<br>背向 | [<img src="appearance/left-640.webp" alt="左側" width="240">](appearance/left.webp)<br>左側 | [<img src="appearance/right-640.webp" alt="右側" width="240">](appearance/right.webp)<br>右側 |
+| [<img src="appearance/top-640.webp" alt="上視" width="240">](appearance/top.webp)<br>上視 |  |  |
 
 點圖可看無失真大圖。七張皆由目前彩色模型渲染，與 STL 使用相同幾何。
 

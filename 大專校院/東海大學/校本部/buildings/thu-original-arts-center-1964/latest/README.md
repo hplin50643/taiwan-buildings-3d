@@ -1,8 +1,10 @@
 # 東海大學原藝術中心（1962–1964 年史料外觀研究版本）
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+## 模型預覽
+
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| [![入口側](preview-entrance.webp)](preview-entrance.webp) | [![庭院側](preview-courtyard.webp)](preview-courtyard.webp) | [![俯視](preview-plan.webp)](preview-plan.webp) |
+| [<img src="preview-entrance.webp" alt="入口側" width="240">](preview-entrance.webp) | [<img src="preview-courtyard.webp" alt="庭院側" width="240">](preview-courtyard.webp) | [<img src="preview-plan.webp" alt="俯視" width="240">](preview-plan.webp) |
 | 入口側 | 庭院側 | 俯視 |
 
 [下載目前 Blender 模型](model.blend) · [下載列印 STL（幾何未改）](../output/model.stl) · [顏色範圍](selection.json) · [檔案校驗](SHA256SUMS)

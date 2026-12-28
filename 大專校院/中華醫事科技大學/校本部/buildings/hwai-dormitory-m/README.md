@@ -4,8 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面 | [![左面](appearance/display/left-640.webp)](appearance/previews/left.webp)<br>左面 | [![右面](appearance/display/right-640.webp)](appearance/previews/right.webp)<br>右面 |
-| [![背面](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面 | [![頂面](appearance/display/top-640.webp)](appearance/previews/top.webp)<br>頂面 |  |
+| [<img src="appearance/display/front-640.webp" alt="正面" width="240">](appearance/previews/front.webp)<br>正面 | [<img src="appearance/display/left-640.webp" alt="左面" width="240">](appearance/previews/left.webp)<br>左面 | [<img src="appearance/display/right-640.webp" alt="右面" width="240">](appearance/previews/right.webp)<br>右面 |
+| [<img src="appearance/display/rear-640.webp" alt="背面" width="240">](appearance/previews/rear.webp)<br>背面 | [<img src="appearance/display/top-640.webp" alt="頂面" width="240">](appearance/previews/top.webp)<br>頂面 |  |
 
 可點縮圖開啟無失真大圖；圖片與現行模型重繪的 RGBA 像素及尺寸一致。[校驗與歷史來源](appearance/display/preview-proof.json)。
 

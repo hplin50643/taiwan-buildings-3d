@@ -1,18 +1,20 @@
 # 屏東農專女生宿舍｜1990 年原設計模型
 
-## 模型圖覽
+<a name="模型圖覽"></a>
+
+## 模型預覽
 
 畫面顯示 640 像素 WebP 縮圖，點圖可開啟 1,200 × 900 無損 WebP。十張大圖皆與歷史 PNG 及現行模型重繪的像素一致；原模型檔案未變。校驗與歷史版本見 [WebP 校驗範圍](WEBP-CHECKSUM-SCOPE.md)。
 
 | 全貌／立面 | 全貌／立面 | 全貌／細部 |
-|---|---|---|
-| [![北側鳥瞰](display/preview-640.webp)](display/preview.webp) | [![南側鳥瞰](display/rear-640.webp)](display/rear.webp) | [![屋頂俯視](display/top-640.webp)](display/top.webp) |
+| --- | --- | --- |
+| [<img src="display/preview-640.webp" alt="北側鳥瞰" width="240">](display/preview.webp) | [<img src="display/rear-640.webp" alt="南側鳥瞰" width="240">](display/rear.webp) | [<img src="display/top-640.webp" alt="屋頂俯視" width="240">](display/top.webp) |
 | 北側鳥瞰 | 南側鳥瞰 | 屋頂俯視 |
-| [![北立面](display/north-640.webp)](display/north.webp) | [![南立面](display/south-640.webp)](display/south.webp) | [![西立面](display/west-640.webp)](display/west.webp) |
+| [<img src="display/north-640.webp" alt="北立面" width="240">](display/north.webp) | [<img src="display/south-640.webp" alt="南立面" width="240">](display/south.webp) | [<img src="display/west-640.webp" alt="西立面" width="240">](display/west.webp) |
 | 北立面 | 南立面 | 西立面 |
-| [![東立面](display/east-640.webp)](display/east.webp) | [![窗與外柱細部](display/facade-detail-640.webp)](display/facade-detail.webp) | [![兩翼銜接與入口](display/connection-detail-640.webp)](display/connection-detail.webp) |
+| [<img src="display/east-640.webp" alt="東立面" width="240">](display/east.webp) | [<img src="display/facade-detail-640.webp" alt="窗與外柱細部" width="240">](display/facade-detail.webp) | [<img src="display/connection-detail-640.webp" alt="兩翼銜接與入口" width="240">](display/connection-detail.webp) |
 | 東立面 | 窗與外柱細部 | 兩翼銜接與入口 |
-| [![屋突與柱墩細部](display/roof-detail-640.webp)](display/roof-detail.webp) |  |  |
+| [<img src="display/roof-detail-640.webp" alt="屋突與柱墩細部" width="240">](display/roof-detail.webp) |  |  |
 | 屋突與柱墩細部 | 細部圖為刻意局部取景 | 中性配色，非現況照片 |
 
 ## 身分與範圍

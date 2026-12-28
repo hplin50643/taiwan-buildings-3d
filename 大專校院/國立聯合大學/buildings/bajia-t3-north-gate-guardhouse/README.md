@@ -5,7 +5,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面與已見凹格頂面<br>[![正面](display/front.webp)](display/front.webp) | 未見背面保守中性<br>[![背面](display/rear.webp)](display/rear.webp) |  |
+| 正面與已見凹格頂面<br>[<img src="display/front.webp" alt="正面" width="240">](display/front.webp) | 未見背面保守中性<br>[<img src="display/rear.webp" alt="背面" width="240">](display/rear.webp) |  |
 
 ## 現版七材質外觀（2026-11-14）
 

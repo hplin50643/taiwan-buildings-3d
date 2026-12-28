@@ -11,11 +11,11 @@
 ## 模型預覽
 
 | 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| [![前斜視](../../../../../docs/display/catalog/296e47785fb964731ae7bf3a-640.webp)](preview.webp) | [![後斜視](display/rear-640.webp)](rear.webp) | [![正面](display/front-640.webp)](front.webp) |
-| [![背面](display/back-640.webp)](back.webp) | [![西側](display/west-640.webp)](west.webp) | [![東側](display/east-640.webp)](east.webp) |
-| [![頂視](display/top-640.webp)](top.webp) | [![大窗下木板](display/entry-detail-640.webp)](entry-detail.webp) | [![最低木板與窗臺旁短板](display/facade-detail-640.webp)](facade-detail.webp) |
-| [![中性屋瓦](display/roof-detail-640.webp)](roof-detail.webp) | | |
+| --- | --- | --- |
+| [<img src="../../../../../docs/display/catalog/296e47785fb964731ae7bf3a-640.webp" alt="前斜視" width="240">](preview.webp) | [<img src="display/rear-640.webp" alt="後斜視" width="240">](rear.webp) | [<img src="display/front-640.webp" alt="正面" width="240">](front.webp) |
+| [<img src="display/back-640.webp" alt="背面" width="240">](back.webp) | [<img src="display/west-640.webp" alt="西側" width="240">](west.webp) | [<img src="display/east-640.webp" alt="東側" width="240">](east.webp) |
+| [<img src="display/top-640.webp" alt="頂視" width="240">](top.webp) | [<img src="display/entry-detail-640.webp" alt="大窗下木板" width="240">](entry-detail.webp) | [<img src="display/facade-detail-640.webp" alt="最低木板與窗臺旁短板" width="240">](facade-detail.webp) |
+| [<img src="display/roof-detail-640.webp" alt="中性屋瓦" width="240">](roof-detail.webp) |  |  |
 
 縮圖由現行六面補色模型產生，點擊可看原尺寸 WebP。[預覽來源與校驗](display/preview-proof.json)。
 

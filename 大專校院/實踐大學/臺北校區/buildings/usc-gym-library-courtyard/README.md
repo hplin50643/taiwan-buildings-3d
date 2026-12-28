@@ -4,7 +4,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![M 體育館、N 圖資大樓與中央庭院正面](../../../../../docs/display/catalog/949a264c3dd88f54c8ee3a87-640.webp)](previews/front.webp?raw=true)<br>正面 | [![M 體育館、N 圖資大樓與中央庭院背面](previews/display-webp/rear-640.webp)](previews/rear.webp?raw=true)<br>背面 | [![俯視圖](previews/display-webp/top-640.webp)](previews/top.webp?raw=true)<br>俯視圖 |
+| [<img src="../../../../../docs/display/catalog/949a264c3dd88f54c8ee3a87-640.webp" alt="M 體育館、N 圖資大樓與中央庭院正面" width="240">](previews/front.webp?raw=true)<br>正面 | [<img src="previews/display-webp/rear-640.webp" alt="M 體育館、N 圖資大樓與中央庭院背面" width="240">](previews/rear.webp?raw=true)<br>背面 | [<img src="previews/display-webp/top-640.webp" alt="俯視圖" width="240">](previews/top.webp?raw=true)<br>俯視圖 |
 
 點圖可開啟原尺寸 WebP；[現行展示來源與校驗](previews/display-webp/render-proof.json) · [現行展示檔案 SHA-256](previews/display-webp/SHA256SUMS)。若要驗證原發布整包，請使用[固定版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/1505b7c499b7af2df9eea86c556bfa2bb63cc610/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%AF%A6%E8%B8%90%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/usc-gym-library-courtyard)內的[發布清冊](https://github.com/hplin50643/taiwan-buildings-3d/blob/1505b7c499b7af2df9eea86c556bfa2bb63cc610/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%AF%A6%E8%B8%90%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/usc-gym-library-courtyard/manifest.json)與[SHA-256 清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/1505b7c499b7af2df9eea86c556bfa2bb63cc610/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%AF%A6%E8%B8%90%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/usc-gym-library-courtyard/SHA256SUMS)。
 

@@ -2,11 +2,11 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| ![正面](previews/front.webp)<br>原正面材質 | ![背面](previews/rear.webp)<br>背面牆與後屋坡維持中性 | ![右側端面](previews/right-end.webp)<br>右側既有外牆 |
-| ![左側端面](previews/left-end.webp)<br>左側既有外牆 | ![正面立面](previews/front-elevation.webp)<br>正立面 | ![背面立面](previews/rear-elevation.webp)<br>背立面 |
-| ![俯視](previews/top.webp)<br>屋頂俯視 | | |
+| <img src="previews/front.webp" alt="正面" width="240"><br>原正面材質 | <img src="previews/rear.webp" alt="背面" width="240"><br>背面牆與後屋坡維持中性 | <img src="previews/right-end.webp" alt="右側端面" width="240"><br>右側既有外牆 |
+| <img src="previews/left-end.webp" alt="左側端面" width="240"><br>左側既有外牆 | <img src="previews/front-elevation.webp" alt="正面立面" width="240"><br>正立面 | <img src="previews/rear-elevation.webp" alt="背面立面" width="240"><br>背立面 |
+| <img src="previews/top.webp" alt="俯視" width="240"><br>屋頂俯視 | | |
 
 [原 STL](../model.stl) · [現行彩色 3MF](model.3mf) · [現行 Blender](scene.blend) · [本次面索引及渲染驗證](side-face-proof.json) · [現行逐檔 SHA256](SHA256SUMS)
 

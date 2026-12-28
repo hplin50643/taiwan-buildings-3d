@@ -3,11 +3,11 @@
 ## 模型預覽
 
 
-| | | |
+|  |  |  |
 | :---: | :---: | :---: |
-| [![正面](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/front-640.webp)](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/front.webp) | [![背面（二樓窗凹面已補色，牆面仍中性）](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/rear-640.webp)](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/rear.webp) | [![正立面](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/elevation-640.webp)](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/elevation.webp) |
+| [<img src="../../../../../docs/display/catalog/cycu-huai-en-hall-2021/front-640.webp" alt="正面" width="240">](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/front.webp) | [<img src="../../../../../docs/display/catalog/cycu-huai-en-hall-2021/rear-640.webp" alt="背面（二樓窗凹面已補色，牆面仍中性）" width="240">](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/rear.webp) | [<img src="../../../../../docs/display/catalog/cycu-huai-en-hall-2021/elevation-640.webp" alt="正立面" width="240">](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/elevation.webp) |
 | 正面 | 背面（二樓窗凹面已補色，牆面仍中性） | 正立面 |
-| [![頂視](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/top-640.webp)](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/top.webp) |  |  |
+| [<img src="../../../../../docs/display/catalog/cycu-huai-en-hall-2021/top-640.webp" alt="頂視" width="240">](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/top.webp) |  |  |
 | 頂視 |  |  |
 
 

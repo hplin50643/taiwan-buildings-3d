@@ -6,9 +6,9 @@
 
 | 預覽 | 預覽 | 預覽 |
 | :---: | :---: | :---: |
-| [![正面立體](../../../../../docs/display/catalog/a96e006cde4e6f0d7b5cad12-640.webp)](display/front.webp) | [![正立面](display/front_elevation-640.webp)](display/front_elevation.webp) | [![背斜視](display/rear-640.webp)](display/rear.webp) |
+| [<img src="../../../../../docs/display/catalog/a96e006cde4e6f0d7b5cad12-640.webp" alt="正面立體" width="240">](display/front.webp) | [<img src="display/front_elevation-640.webp" alt="正立面" width="240">](display/front_elevation.webp) | [<img src="display/rear-640.webp" alt="背斜視" width="240">](display/rear.webp) |
 | 正面立體 | 正立面 | 背斜視 |
-| [![左端](display/left_end-640.webp)](display/left_end.webp) | [![頂視](display/top-640.webp)](display/top.webp) | [![入口近景](display/entry_detail-640.webp)](display/entry_detail.webp) |
+| [<img src="display/left_end-640.webp" alt="左端" width="240">](display/left_end.webp) | [<img src="display/top-640.webp" alt="頂視" width="240">](display/top.webp) | [<img src="display/entry_detail-640.webp" alt="入口近景" width="240">](display/entry_detail.webp) |
 | 左端 | 頂視 | 入口近景 |
 
 依校方歷史外觀照片及官方2025作業環境監測平面圖建立的**有限範圍外觀近似模型**；不是實測、竣工CAD、2026現況或試印認證。

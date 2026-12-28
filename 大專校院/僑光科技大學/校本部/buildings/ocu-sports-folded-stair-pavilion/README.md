@@ -4,8 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![步道側](previews/front-640.webp)](previews/front-full.webp)<br>步道側 | [![跑道側](previews/rear.webp)](previews/rear-full.webp)<br>跑道側 | [![頂視](previews/top.webp)](previews/top-full.webp)<br>頂視 |
-| [![步道立面](previews/elevation.webp)](previews/elevation-full.webp)<br>步道立面 | [![另一端](previews/path_end-640.webp)](previews/path_end-full.webp)<br>另一端 |   |
+| [<img src="previews/front-640.webp" alt="步道側" width="240">](previews/front-full.webp)<br>步道側 | [<img src="previews/rear.webp" alt="跑道側" width="240">](previews/rear-full.webp)<br>跑道側 | [<img src="previews/top.webp" alt="頂視" width="240">](previews/top-full.webp)<br>頂視 |
+| [<img src="previews/elevation.webp" alt="步道立面" width="240">](previews/elevation-full.webp)<br>步道立面 | [<img src="previews/path_end-640.webp" alt="另一端" width="240">](previews/path_end-full.webp)<br>另一端 |  |
 
 **2012 年完工建築群中的單座地上入口棚**：依建築師兩張相反方向的竣工照片，取總覽照前景、同一座折板棚，另附明確裁切的地下入口鄰接示意。不包含整座運動中心、實習旅館、另一座棚或地下網路，亦不代表全校完成。
 

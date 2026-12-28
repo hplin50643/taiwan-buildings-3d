@@ -5,8 +5,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面](display/front-640.webp)](appearance/previews/front.webp)<br>正面 | [![背面（未核部分保留中性）](display/rear-640.webp)](appearance/previews/rear.webp)<br>背面（未核部分保留中性） | [![正立面](display/elevation-640.webp)](appearance/previews/elevation.webp)<br>正立面 |
-| [![俯視](display/top-640.webp)](appearance/previews/top.webp)<br>俯視 |  |  |
+| [<img src="display/front-640.webp" alt="正面" width="240">](appearance/previews/front.webp)<br>正面 | [<img src="display/rear-640.webp" alt="背面（未核部分保留中性）" width="240">](appearance/previews/rear.webp)<br>背面（未核部分保留中性） | [<img src="display/elevation-640.webp" alt="正立面" width="240">](appearance/previews/elevation.webp)<br>正立面 |
+| [<img src="display/top-640.webp" alt="俯視" width="240">](appearance/previews/top.webp)<br>俯視 |  |  |
 
 [返回校區圖鑑](../../README.md) · [返回臺大總圖鑑](../../../README.md)
 

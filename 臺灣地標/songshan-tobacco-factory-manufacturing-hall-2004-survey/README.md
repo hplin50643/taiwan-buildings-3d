@@ -2,11 +2,11 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| [![北西](../../docs/display/catalog/97d0235016d0799299925fb1-640.webp)](previews/front.webp?raw=true)<br>北西整體 | [![南東](previews/rear-640.webp)](previews/rear.webp?raw=true)<br>南東整體 | [![西面](previews/west_elevation-640.webp)](previews/west_elevation.webp?raw=true)<br>西立面 |
-| [![東面](previews/east_elevation-640.webp)](previews/east_elevation.webp?raw=true)<br>東立面 | [![北面](previews/north_elevation-640.webp)](previews/north_elevation.webp?raw=true)<br>推定北立面 | [![南面](previews/south_elevation-640.webp)](previews/south_elevation.webp?raw=true)<br>推定南立面 |
-| [![俯視](previews/top-640.webp)](previews/top.webp?raw=true)<br>屋頂與三庭院 | [![禮堂](previews/hall_detail-640.webp)](previews/hall_detail.webp?raw=true)<br>西中央禮堂局部（刻意裁切） | [![院落](previews/court_detail-640.webp)](previews/court_detail.webp?raw=true)<br>大庭院局部（刻意裁切） |
+| [<img src="../../docs/display/catalog/97d0235016d0799299925fb1-640.webp" alt="北西" width="240">](previews/front.webp?raw=true)<br>北西整體 | [<img src="previews/rear-640.webp" alt="南東" width="240">](previews/rear.webp?raw=true)<br>南東整體 | [<img src="previews/west_elevation-640.webp" alt="西面" width="240">](previews/west_elevation.webp?raw=true)<br>西立面 |
+| [<img src="previews/east_elevation-640.webp" alt="東面" width="240">](previews/east_elevation.webp?raw=true)<br>東立面 | [<img src="previews/north_elevation-640.webp" alt="北面" width="240">](previews/north_elevation.webp?raw=true)<br>推定北立面 | [<img src="previews/south_elevation-640.webp" alt="南面" width="240">](previews/south_elevation.webp?raw=true)<br>推定南立面 |
+| [<img src="previews/top-640.webp" alt="俯視" width="240">](previews/top.webp?raw=true)<br>屋頂與三庭院 | [<img src="previews/hall_detail-640.webp" alt="禮堂" width="240">](previews/hall_detail.webp?raw=true)<br>西中央禮堂局部（刻意裁切） | [<img src="previews/court_detail-640.webp" alt="院落" width="240">](previews/court_detail.webp?raw=true)<br>大庭院局部（刻意裁切） |
 
 展示圖取自現行模型，縮圖最大邊為 640 像素；點圖可查看同角度的 1800 × 950 原尺寸 WebP。
 

@@ -4,8 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![同一交付mesh的前斜視：四向四高圓柱臂、頂鼓管束與完整環槽](../../../../../docs/display/catalog/3403535bebbc5ba497594053-640.webp)](previews/front.webp)<br>前斜視 | [![反斜視](display/rear-640.webp)](previews/rear.webp)<br>反斜視 | [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |
-| [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 | [![另一側斜視](display/left_oblique-640.webp)](previews/left_oblique.webp)<br>另一側斜視 |  |
+| [<img src="../../../../../docs/display/catalog/3403535bebbc5ba497594053-640.webp" alt="同一交付mesh的前斜視：四向四高圓柱臂、頂鼓管束與完整環槽" width="240">](previews/front.webp)<br>前斜視 | [<img src="display/rear-640.webp" alt="反斜視" width="240">](previews/rear.webp)<br>反斜視 | [<img src="display/elevation-640.webp" alt="正立面" width="240">](previews/elevation.webp)<br>正立面 |
+| [<img src="display/top-640.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視 | [<img src="display/left_oblique-640.webp" alt="另一側斜視" width="240">](previews/left_oblique.webp)<br>另一側斜視 |  |
 
 **國立臺灣海洋大學｜祥豐校區｜完整夢泉噴泉地標外觀近似。** 包含中央雕塑、七級圓階及完整環形圓池；不是夢泉商場建築，也不是整個夢泉廣場。
 

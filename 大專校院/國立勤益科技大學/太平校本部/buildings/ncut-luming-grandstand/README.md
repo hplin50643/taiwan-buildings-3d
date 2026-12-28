@@ -4,9 +4,9 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![運動場側](appearance/front-640.webp)](appearance/front.webp)<br>運動場側 | [![來源角度](appearance/source-angle-640.webp)](appearance/source-angle.webp)<br>來源角度 | [![正立面](appearance/elevation-640.webp)](appearance/elevation.webp)<br>正立面 |
-| [![背側](appearance/rear-640.webp)](appearance/rear.webp)<br>背側 | [![左短端](appearance/left-640.webp)](appearance/left.webp)<br>左短端 | [![右短端](appearance/right-640.webp)](appearance/right.webp)<br>右短端 |
-| [![頂視](appearance/top-640.webp)](appearance/top.webp)<br>頂視 |  |  |
+| [<img src="appearance/front-640.webp" alt="運動場側" width="240">](appearance/front.webp)<br>運動場側 | [<img src="appearance/source-angle-640.webp" alt="來源角度" width="240">](appearance/source-angle.webp)<br>來源角度 | [<img src="appearance/elevation-640.webp" alt="正立面" width="240">](appearance/elevation.webp)<br>正立面 |
+| [<img src="appearance/rear-640.webp" alt="背側" width="240">](appearance/rear.webp)<br>背側 | [<img src="appearance/left-640.webp" alt="左短端" width="240">](appearance/left.webp)<br>左短端 | [<img src="appearance/right-640.webp" alt="右短端" width="240">](appearance/right.webp)<br>右短端 |
+| [<img src="appearance/top-640.webp" alt="頂視" width="240">](appearance/top.webp)<br>頂視 |  |  |
 
 點圖可看無失真大圖。七張皆由目前彩色模型渲染，與 STL 使用相同幾何。
 

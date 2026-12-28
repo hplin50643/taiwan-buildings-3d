@@ -6,9 +6,11 @@
 
 下表使用輕量 WebP。點圖可看同角度原尺寸 WebP（1,200 × 900）；原圖、模型與既有校驗均保留。
 
+## 模型預覽
+
 | 視角 | 視角 | 視角 |
-|---|---|---|
-| [![整體斜視](../../catalog/ffc3b71f4e238498e0b076d1-640.webp)](../../../../大專校院/國立政治大學/山下校區/buildings/nccu-zhongzheng-library/preview.webp?raw=true)<br>整體斜視 | [![反向斜視](rear-640.webp)](../../../../大專校院/國立政治大學/山下校區/buildings/nccu-zhongzheng-library/rear.webp?raw=true)<br>反向斜視 | [![正面](front-640.webp)](../../../../大專校院/國立政治大學/山下校區/buildings/nccu-zhongzheng-library/front.webp?raw=true)<br>正面 |
-| [![後部](back-640.webp)](../../../../大專校院/國立政治大學/山下校區/buildings/nccu-zhongzheng-library/back.webp?raw=true)<br>後部 | [![西側](west-640.webp)](../../../../大專校院/國立政治大學/山下校區/buildings/nccu-zhongzheng-library/west.webp?raw=true)<br>西側 | [![東側](east-640.webp)](../../../../大專校院/國立政治大學/山下校區/buildings/nccu-zhongzheng-library/east.webp?raw=true)<br>東側 |
-| [![俯視](top-640.webp)](../../../../大專校院/國立政治大學/山下校區/buildings/nccu-zhongzheng-library/top.webp?raw=true)<br>俯視 | [![入口細節](entry-detail-640.webp)](../../../../大專校院/國立政治大學/山下校區/buildings/nccu-zhongzheng-library/entry-detail.webp?raw=true)<br>入口細節 | [![角部格柵細節](screen-detail-640.webp)](../../../../大專校院/國立政治大學/山下校區/buildings/nccu-zhongzheng-library/screen-detail.webp?raw=true)<br>角部格柵細節 |
-| [![屋面細節](roof-detail-640.webp)](../../../../大專校院/國立政治大學/山下校區/buildings/nccu-zhongzheng-library/roof-detail.webp?raw=true)<br>屋面細節 |  |  |
+| :---: | :---: | :---: |
+| [<img src="../../catalog/ffc3b71f4e238498e0b076d1-640.webp" alt="整體斜視" width="240">](../../../../大專校院/國立政治大學/山下校區/buildings/nccu-zhongzheng-library/preview.webp?raw=true)<br>整體斜視 | [<img src="rear-640.webp" alt="反向斜視" width="240">](../../../../大專校院/國立政治大學/山下校區/buildings/nccu-zhongzheng-library/rear.webp?raw=true)<br>反向斜視 | [<img src="front-640.webp" alt="正面" width="240">](../../../../大專校院/國立政治大學/山下校區/buildings/nccu-zhongzheng-library/front.webp?raw=true)<br>正面 |
+| [<img src="back-640.webp" alt="後部" width="240">](../../../../大專校院/國立政治大學/山下校區/buildings/nccu-zhongzheng-library/back.webp?raw=true)<br>後部 | [<img src="west-640.webp" alt="西側" width="240">](../../../../大專校院/國立政治大學/山下校區/buildings/nccu-zhongzheng-library/west.webp?raw=true)<br>西側 | [<img src="east-640.webp" alt="東側" width="240">](../../../../大專校院/國立政治大學/山下校區/buildings/nccu-zhongzheng-library/east.webp?raw=true)<br>東側 |
+| [<img src="top-640.webp" alt="俯視" width="240">](../../../../大專校院/國立政治大學/山下校區/buildings/nccu-zhongzheng-library/top.webp?raw=true)<br>俯視 | [<img src="entry-detail-640.webp" alt="入口細節" width="240">](../../../../大專校院/國立政治大學/山下校區/buildings/nccu-zhongzheng-library/entry-detail.webp?raw=true)<br>入口細節 | [<img src="screen-detail-640.webp" alt="角部格柵細節" width="240">](../../../../大專校院/國立政治大學/山下校區/buildings/nccu-zhongzheng-library/screen-detail.webp?raw=true)<br>角部格柵細節 |
+| [<img src="roof-detail-640.webp" alt="屋面細節" width="240">](../../../../大專校院/國立政治大學/山下校區/buildings/nccu-zhongzheng-library/roof-detail.webp?raw=true)<br>屋面細節 |  |  |

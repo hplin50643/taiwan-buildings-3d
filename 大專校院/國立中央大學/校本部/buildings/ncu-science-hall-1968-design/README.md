@@ -1,13 +1,15 @@
 # 國立中央大學科學館｜1968 年原設計圖重建
 
-## 模型實際渲染
+<a name="模型實際渲染"></a>
+
+## 模型預覽
 
 | 視角一 | 視角二 | 視角三 |
-|---|---|---|
-| [![原設計斜視](display/preview-640.webp)](display/preview-lossless.webp)<br>原設計斜視 | [![背向斜視](display/rear-640.webp)](display/rear-lossless.webp)<br>背向斜視 | [![正面](display/front-640.webp)](display/front-lossless.webp)<br>正面 |
-| [![背面](display/back-640.webp)](display/back-lossless.webp)<br>背面 | [![西側](display/west-640.webp)](display/west-lossless.webp)<br>西側 | [![東側](display/east-640.webp)](display/east-lossless.webp)<br>東側 |
-| [![屋頂](display/top-640.webp)](display/top-lossless.webp)<br>屋頂 | [![附堂細節](display/lecture-detail-640.webp)](display/lecture-detail-lossless.webp)<br>附堂細節 | [![入口細節](display/entrance-detail-640.webp)](display/entrance-detail-lossless.webp)<br>入口細節 |
-| [![連橋細節](display/bridge-detail-640.webp)](display/bridge-detail-lossless.webp)<br>連橋細節 |  |  |
+| --- | --- | --- |
+| [<img src="display/preview-640.webp" alt="原設計斜視" width="240">](display/preview-lossless.webp)<br>原設計斜視 | [<img src="display/rear-640.webp" alt="背向斜視" width="240">](display/rear-lossless.webp)<br>背向斜視 | [<img src="display/front-640.webp" alt="正面" width="240">](display/front-lossless.webp)<br>正面 |
+| [<img src="display/back-640.webp" alt="背面" width="240">](display/back-lossless.webp)<br>背面 | [<img src="display/west-640.webp" alt="西側" width="240">](display/west-lossless.webp)<br>西側 | [<img src="display/east-640.webp" alt="東側" width="240">](display/east-lossless.webp)<br>東側 |
+| [<img src="display/top-640.webp" alt="屋頂" width="240">](display/top-lossless.webp)<br>屋頂 | [<img src="display/lecture-detail-640.webp" alt="附堂細節" width="240">](display/lecture-detail-lossless.webp)<br>附堂細節 | [<img src="display/entrance-detail-640.webp" alt="入口細節" width="240">](display/entrance-detail-lossless.webp)<br>入口細節 |
+| [<img src="display/bridge-detail-640.webp" alt="連橋細節" width="240">](display/bridge-detail-lossless.webp)<br>連橋細節 |  |  |
 
 > **歷史原設計模型，不是竣工測繪或現況模型。** 原設計科學館現稱科學一館；本模型不包含 1981 年後加的天文台圓頂，也不描述 2026 年現況。來源設計者：**陳其寛、劉應昌、黃寶瑜**。以圖章日期民國 57 年 8 月 8 日（1968-08-08）的核心圖組為主，配合同案詳圖；**A10 可讀同日，A12、A13 日期欄未見填值，不推定全組同日**。
 

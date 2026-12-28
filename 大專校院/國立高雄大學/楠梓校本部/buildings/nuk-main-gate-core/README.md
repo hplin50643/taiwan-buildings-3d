@@ -3,10 +3,10 @@
 ## 模型預覽
 
 | 模型預覽 | 正面 | 警衛室細部 |
-|---|---|---|
-| [![模型預覽](previews/front.webp)](previews/front.webp)<br>模型預覽 | [![正面](previews/front_elevation.webp)](previews/front_elevation.webp)<br>正面 | [![警衛室細部](previews/guardhouse_detail.webp)](previews/guardhouse_detail.webp)<br>警衛室細部 |
+| --- | --- | --- |
+| [<img src="previews/front.webp" alt="模型預覽" width="240">](previews/front.webp)<br>模型預覽 | [<img src="previews/front_elevation.webp" alt="正面" width="240">](previews/front_elevation.webp)<br>正面 | [<img src="previews/guardhouse_detail.webp" alt="警衛室細部" width="240">](previews/guardhouse_detail.webp)<br>警衛室細部 |
 | 側視 | 未確認反面中性處理 | 頂視 |
-| [![側視](previews/observed_side.webp)](previews/observed_side.webp)<br>側視 | [![未確認反面中性處理](previews/neutral_rear.webp)](previews/neutral_rear.webp)<br>未確認反面中性處理 | [![頂視](previews/top.webp)](previews/top.webp)<br>頂視 |
+| [<img src="previews/observed_side.webp" alt="側視" width="240">](previews/observed_side.webp)<br>側視 | [<img src="previews/neutral_rear.webp" alt="未確認反面中性處理" width="240">](previews/neutral_rear.webp)<br>未確認反面中性處理 | [<img src="previews/top.webp" alt="頂視" width="240">](previews/top.webp)<br>頂視 |
 
 目前網格使用六種表面色（3MF色表另保留一個未使用的中性屋頂色）。
 

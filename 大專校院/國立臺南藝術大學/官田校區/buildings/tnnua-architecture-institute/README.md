@@ -2,12 +2,15 @@
 
 **局部補色未完成：僅四天窗梁底 8 原面灰金屬；屋板柱根與透橋代理未完成。主要低角可見，非全色或2026現況。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。同項 `tnnua-architecture-institute`／`count_delta=0`，官田校區。20261103為處理日期而非拍攝日。
 
+## 模型預覽
+
 | 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| ![前斜視](preview.webp) | ![後斜視](rear.webp) | ![正面](front.webp) |
-| ![背面](back.webp) | ![西側](west.webp) | ![東側](east.webp) |
-| ![頂視](top.webp) | ![低角梁底](entry-detail.webp) | ![天窗梁底與屋板](facade-detail.webp) |
-| ![中性屋板及天窗](roof-detail.webp) | | |
+| --- | --- | --- |
+| <img src="preview.webp" alt="前斜視" width="240"> | <img src="rear.webp" alt="後斜視" width="240"> | <img src="front.webp" alt="正面" width="240"> |
+| <img src="back.webp" alt="背面" width="240"> | <img src="west.webp" alt="西側" width="240"> | <img src="east.webp" alt="東側" width="240"> |
+| <img src="top.webp" alt="頂視" width="240"> | <img src="entry-detail.webp" alt="低角梁底" width="240"> | <img src="facade-detail.webp" alt="天窗梁底與屋板" width="240"> |
+| <img src="roof-detail.webp" alt="中性屋板及天窗" width="240"> |  |  |
+
 
 ## 材色範圍
 

@@ -1,15 +1,17 @@
 # 輔仁濟時樓｜原模型有界補彩
 
-## 彩色模型預覽
+## 模型預覽
+
+### 彩色模型預覽
 
 原 **4982 三角形及 STL／建模程式不變，count_delta = 0**。只以官方正面照片補灰牆、藍綠窗與淺灰梃；背側／屋頂／樹遮入口保持中性。仍為原主塔外觀近似，不是新測繪或某年完整現況。
 
 | 整體 | 背斜 | 正面 |
-|---|---|---|
-| ![整體](preview.webp) | ![背斜](rear.webp) | ![正面](front.webp) |
-| ![背面](back.webp) | ![左側](west.webp) | ![右側](east.webp) |
-| ![頂面](top.webp) | ![入口](entry-detail.webp) | ![窗帶](facade-detail.webp) |
-| ![屋頂](roof-detail.webp) | | |
+| --- | --- | --- |
+| <img src="preview.webp" alt="整體" width="240"> | <img src="rear.webp" alt="背斜" width="240"> | <img src="front.webp" alt="正面" width="240"> |
+| <img src="back.webp" alt="背面" width="240"> | <img src="west.webp" alt="左側" width="240"> | <img src="east.webp" alt="右側" width="240"> |
+| <img src="top.webp" alt="頂面" width="240"> | <img src="entry-detail.webp" alt="入口" width="240"> | <img src="facade-detail.webp" alt="窗帶" width="240"> |
+| <img src="roof-detail.webp" alt="屋頂" width="240"> |  |  |
 
 ## 材色範圍
 

@@ -4,16 +4,19 @@
 
 十張圖沿用現有局部補色模型的視角。點縮圖可看 1200 × 900 無損 WebP。
 
+## 模型預覽
+
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![總覽](../../../../../docs/display/catalog/a9d24906b0e13e3b6761da0d-640.webp)](display/preview.webp) | [![背側](display/rear-640.webp)](display/rear.webp) | [![正面](display/front-640.webp)](display/front.webp) |
+| [<img src="../../../../../docs/display/catalog/a9d24906b0e13e3b6761da0d-640.webp" alt="總覽" width="240">](display/preview.webp) | [<img src="display/rear-640.webp" alt="背側" width="240">](display/rear.webp) | [<img src="display/front-640.webp" alt="正面" width="240">](display/front.webp) |
 | 總覽 | 背側 | 正面 |
-| [![背面](display/back-640.webp)](display/back.webp) | [![西側](display/west-640.webp)](display/west.webp) | [![東側](display/east-640.webp)](display/east.webp) |
+| [<img src="display/back-640.webp" alt="背面" width="240">](display/back.webp) | [<img src="display/west-640.webp" alt="西側" width="240">](display/west.webp) | [<img src="display/east-640.webp" alt="東側" width="240">](display/east.webp) |
 | 背面 | 西側 | 東側 |
-| [![頂面](display/top-640.webp)](display/top.webp) | [![左內庭上緣](display/entry-detail-640.webp)](display/entry-detail.webp) | [![右內庭上緣](display/facade-detail-640.webp)](display/facade-detail.webp) |
+| [<img src="display/top-640.webp" alt="頂面" width="240">](display/top.webp) | [<img src="display/entry-detail-640.webp" alt="左內庭上緣" width="240">](display/entry-detail.webp) | [<img src="display/facade-detail-640.webp" alt="右內庭上緣" width="240">](display/facade-detail.webp) |
 | 頂面 | 左內庭上緣 | 右內庭上緣 |
-| [![雙翼曲線](display/roof-detail-640.webp)](display/roof-detail.webp) |  |  |
+| [<img src="display/roof-detail-640.webp" alt="雙翼曲線" width="240">](display/roof-detail.webp) |  |  |
 | 雙翼曲線 |  |  |
+
 
 ## 材色範圍
 同 `tnnua-north-south-galleries-curved` 原項目，same-item、count_delta=0。**3680 原三角面、STL與build_model.py字節不變**，不切面；原公開包無OBJ，不假稱保留。

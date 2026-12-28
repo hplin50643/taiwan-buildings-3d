@@ -4,8 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![前側](../../../../../docs/display/catalog/dila-jinshan/administration-front-640.webp)](previews/front.webp?raw=true)<br>前側 | [![後側](previews/rear-640.webp)](previews/rear.webp?raw=true)<br>後側 | [![正立面](previews/elevation-640.webp)](previews/elevation.webp?raw=true)<br>正立面 |
-| [![俯視](previews/top-640.webp)](previews/top.webp?raw=true)<br>俯視 | [![另一側斜視](previews/left_oblique-640.webp)](previews/left_oblique.webp?raw=true)<br>另一側斜視 |   |
+| [<img src="../../../../../docs/display/catalog/dila-jinshan/administration-front-640.webp" alt="前側" width="240">](previews/front.webp?raw=true)<br>前側 | [<img src="previews/rear-640.webp" alt="後側" width="240">](previews/rear.webp?raw=true)<br>後側 | [<img src="previews/elevation-640.webp" alt="正立面" width="240">](previews/elevation.webp?raw=true)<br>正立面 |
+| [<img src="previews/top-640.webp" alt="俯視" width="240">](previews/top.webp?raw=true)<br>俯視 | [<img src="previews/left_oblique-640.webp" alt="另一側斜視" width="240">](previews/left_oblique.webp?raw=true)<br>另一側斜視 |  |
 
 [學校圖鑑](../../../README.md) · [金山校本部](../../README.md) · [全部模型](../../../../../README.md)
 

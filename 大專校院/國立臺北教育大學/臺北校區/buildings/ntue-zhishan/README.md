@@ -9,13 +9,13 @@
 
 官方正面／背側兩張實照支持前、後與窄窗側的磚色大面、原真窗背灰綠混合表觀及雨遮紅前緣／米灰底面。本輪以三面同族磚牆為依據，將原 −X 素面及背部窄翼兩側垂直回折延伸同色，明列推估；屋頂、雨遮寬頂及未證細部保持中性。只賦原完整面，不新增窗格、校名或設備；遮蔽區同牆材料延伸是近似，不是逐處實照。
 
-|   |   |   |
+|  |  |  |
 | :---: | :---: | :---: |
-| [![正斜視](../../../../../docs/display/catalog/321cfdde60725d180412ffb3-640.webp)](appearance/front.webp) | [![來源角度](display/source-angle-640.webp)](appearance/source-angle.webp) | [![立面](display/elevation-640.webp)](appearance/elevation.webp) |
+| [<img src="../../../../../docs/display/catalog/321cfdde60725d180412ffb3-640.webp" alt="正斜視" width="240">](appearance/front.webp) | [<img src="display/source-angle-640.webp" alt="來源角度" width="240">](appearance/source-angle.webp) | [<img src="display/elevation-640.webp" alt="立面" width="240">](appearance/elevation.webp) |
 | 正斜視 | 來源角度 | 立面 |
-| [![背向](display/rear-640.webp)](appearance/rear.webp) | [![上視](display/top-640.webp)](appearance/top.webp) | [![左側](display/left-640.webp)](appearance/left.webp) |
+| [<img src="display/rear-640.webp" alt="背向" width="240">](appearance/rear.webp) | [<img src="display/top-640.webp" alt="上視" width="240">](appearance/top.webp) | [<img src="display/left-640.webp" alt="左側" width="240">](appearance/left.webp) |
 | 背向 | 上視 | 左側 |
-| [![右側](display/right-640.webp)](appearance/right.webp) |  |  |
+| [<img src="display/right-640.webp" alt="右側" width="240">](appearance/right.webp) |  |  |
 | 右側 |  |  |
 
 點擊可看同一視角的原尺寸無損 WebP。[原圖與無損校驗](display/lossless-proof.json) · [縮圖來源紀錄](display/preview-proof.json)。[彩色 3MF](appearance.3mf) · [Blender](appearance.blend)。

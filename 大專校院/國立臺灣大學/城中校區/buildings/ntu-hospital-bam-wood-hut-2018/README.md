@@ -4,8 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![竹木隧道完整最終網格視圖](display/front-640.webp)](previews/front.webp)<br>正面 | [![後面](display/rear-640.webp)](previews/rear.webp)<br>後面 | [![側立面](display/elevation-640.webp)](previews/elevation.webp)<br>側立面 |
-| [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 | [![斜視](display/left_oblique-640.webp)](previews/left_oblique.webp)<br>斜視 |   |
+| [<img src="display/front-640.webp" alt="竹木隧道完整最終網格視圖" width="240">](previews/front.webp)<br>正面 | [<img src="display/rear-640.webp" alt="後面" width="240">](previews/rear.webp)<br>後面 | [<img src="display/elevation-640.webp" alt="側立面" width="240">](previews/elevation.webp)<br>側立面 |
+| [<img src="display/top-640.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視 | [<img src="display/left_oblique-640.webp" alt="斜視" width="240">](previews/left_oblique.webp)<br>斜視 |  |
 
 **臺大醫院場域／城中校區，不是臺大校總區。** 依王銘顯建築師事務所2018完工照片與典型剖面製作的完整外觀近似。建築位於臺北市徐州路2號會議中心前廣場；此包只含獨立亭體及其原有抬高平台／小階，不含會議中心或醫院大樓。**重建的是2018歷史外觀，不宣稱2026仍存在或狀態未變。**
 

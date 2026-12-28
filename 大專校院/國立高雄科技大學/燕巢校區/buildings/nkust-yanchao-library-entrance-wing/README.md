@@ -4,9 +4,9 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![實際STL正面](display/front-640.webp)](previews/front-full.webp) | [![實際STL背面](display/rear-640.webp)](previews/rear-full.webp) | [![正立面](display/elevation-640.webp)](previews/elevation-full.webp) |
+| [<img src="display/front-640.webp" alt="實際STL正面" width="240">](previews/front-full.webp) | [<img src="display/rear-640.webp" alt="實際STL背面" width="240">](previews/rear-full.webp) | [<img src="display/elevation-640.webp" alt="正立面" width="240">](previews/elevation-full.webp) |
 | 正面 | 背面 | 正立面 |
-| [![頂視圖](display/top-640.webp)](previews/top-full.webp) |  |  |
+| [<img src="display/top-640.webp" alt="頂視圖" width="240">](previews/top-full.webp) |  |  |
 | 頂視圖 |  |  |
 
 校區：燕巢校區。建築實體：燕巢圖書資訊大樓。

@@ -3,10 +3,10 @@
 ## 模型預覽
 
 | 主視角 | 已見長立面 | 已見短端面 |
-|---|---|---|
-| [![主視角](previews/front.webp)](previews/front.webp)<br>主視角 | [![已見長立面](previews/front_elevation.webp)](previews/front_elevation.webp)<br>已見長立面 | [![已見短端面](previews/observed_short_end.webp)](previews/observed_short_end.webp)<br>已見短端面 |
+| --- | --- | --- |
+| [<img src="previews/front.webp" alt="主視角" width="240">](previews/front.webp)<br>主視角 | [<img src="previews/front_elevation.webp" alt="已見長立面" width="240">](previews/front_elevation.webp)<br>已見長立面 | [<img src="previews/observed_short_end.webp" alt="已見短端面" width="240">](previews/observed_short_end.webp)<br>已見短端面 |
 | 中性未復原背面 | 屋頂 | 已見立面細節 |
-| [![中性未復原背面](previews/rear_unreconstructed.webp)](previews/rear_unreconstructed.webp)<br>中性未復原背面 | [![屋頂](previews/top.webp)](previews/top.webp)<br>屋頂 | [![已見立面細節](previews/front_detail.webp)](previews/front_detail.webp)<br>已見立面細節 |
+| [<img src="previews/rear_unreconstructed.webp" alt="中性未復原背面" width="240">](previews/rear_unreconstructed.webp)<br>中性未復原背面 | [<img src="previews/top.webp" alt="屋頂" width="240">](previews/top.webp)<br>屋頂 | [<img src="previews/front_detail.webp" alt="已見立面細節" width="240">](previews/front_detail.webp)<br>已見立面細節 |
 
 這是可審視的外觀模型，不是全棟精確還原、竣工測繪或 2026 年現況模型。未見背面與另一短端面採中性封閉；不能把空白牆當成實景確認。
 

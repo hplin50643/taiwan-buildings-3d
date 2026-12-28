@@ -2,10 +2,12 @@
 
 沿用既有三一禮拜堂模型的 **1778 頂點、3576 三角面**，補上照片可辨表面的中性灰建築表面、玻璃和框。原預覽只有一種暖米色；本版有六個可編輯材質身份，**不限四色**。這次是既有模型外觀改善，沒有新增模型包、學校或幾何。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+## 模型預覽
+
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| [![正面](../../../../../../docs/display/catalog/3e7c3204c8856dbfd60436fd-640.webp)](previews/front.webp?raw=true)<br>入口與南側可見表面近似色 | [![背面](display/rear-640.webp)](previews/rear.webp?raw=true)<br>背面原幾何，未確認色區保持中性 | [![頂視](display/top-640.webp)](previews/top.webp?raw=true)<br>頂視，屋面飾面未確認 |
-| [![入口局部](display/tower-detail-640.webp)](previews/tower-detail.webp?raw=true)<br>入口分片塔與玻璃帷幕局部 |  |  |
+| [<img src="../../../../../../docs/display/catalog/3e7c3204c8856dbfd60436fd-640.webp" alt="正面" width="240">](previews/front.webp?raw=true)<br>入口與南側可見表面近似色 | [<img src="display/rear-640.webp" alt="背面" width="240">](previews/rear.webp?raw=true)<br>背面原幾何，未確認色區保持中性 | [<img src="display/top-640.webp" alt="頂視" width="240">](previews/top.webp?raw=true)<br>頂視，屋面飾面未確認 |
+| [<img src="display/tower-detail-640.webp" alt="入口局部" width="240">](previews/tower-detail.webp?raw=true)<br>入口分片塔與玻璃帷幕局部 |  |  |
 
 點擊 WebP 縮圖可開啟原尺寸 WebP；原始渲染與校驗檔保留。
 

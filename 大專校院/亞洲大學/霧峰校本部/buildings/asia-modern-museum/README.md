@@ -2,9 +2,9 @@
 
 ## 模型預覽
 
-| 現行代表視角 | 左側幕牆補色細節 | |
+| 現行代表視角 | 左側幕牆補色細節 |  |
 | :---: | :---: | :---: |
-| ![現行模型正面斜視](front-current.webp) | ![現行模型二樓左側幕牆](glazed-flank.webp) | |
+| <img src="front-current.webp" alt="現行模型正面斜視" width="240"> | <img src="glazed-flank.webp" alt="現行模型二樓左側幕牆" width="240"> |  |
 
 [彩色 3MF](appearance.3mf) · [Blender 場景](scene.blend) · [幾何 STL（不含色）](model.stl) · [補色驗證](verification.json) · [代表渲染證明](front-render-proof.json) · [現行校驗碼](SHA256SUMS)
 

@@ -4,9 +4,9 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![北側正面](../../../../../docs/display/catalog/6450b9f45f56ba7bb8c09731-640.webp)](previews/front.webp)<br>北側正面 | [![東北斜視](previews/thumbs/oblique-640.webp)](previews/oblique.webp)<br>東北斜視 | [![東側](previews/thumbs/east-640.webp)](previews/east.webp)<br>東側 |
-| [![西側](previews/thumbs/west-640.webp)](previews/west.webp)<br>西側 | [![南側背面](previews/thumbs/south-640.webp)](previews/south.webp)<br>南側背面 | [![俯視](previews/thumbs/top-640.webp)](previews/top.webp)<br>俯視 |
-| [![北入口近景](previews/thumbs/front-detail-640.webp)](previews/front-detail.webp)<br>北入口近景 | [![南側凹入近景](previews/thumbs/rear-detail-640.webp)](previews/rear-detail.webp)<br>南側凹入近景 | [![屋頂斜視](previews/thumbs/roof-oblique-640.webp)](previews/roof-oblique.webp)<br>屋頂斜視 |
+| [<img src="../../../../../docs/display/catalog/6450b9f45f56ba7bb8c09731-640.webp" alt="北側正面" width="240">](previews/front.webp)<br>北側正面 | [<img src="previews/thumbs/oblique-640.webp" alt="東北斜視" width="240">](previews/oblique.webp)<br>東北斜視 | [<img src="previews/thumbs/east-640.webp" alt="東側" width="240">](previews/east.webp)<br>東側 |
+| [<img src="previews/thumbs/west-640.webp" alt="西側" width="240">](previews/west.webp)<br>西側 | [<img src="previews/thumbs/south-640.webp" alt="南側背面" width="240">](previews/south.webp)<br>南側背面 | [<img src="previews/thumbs/top-640.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視 |
+| [<img src="previews/thumbs/front-detail-640.webp" alt="北入口近景" width="240">](previews/front-detail.webp)<br>北入口近景 | [<img src="previews/thumbs/rear-detail-640.webp" alt="南側凹入近景" width="240">](previews/rear-detail.webp)<br>南側凹入近景 | [<img src="previews/thumbs/roof-oblique-640.webp" alt="屋頂斜視" width="240">](previews/roof-oblique.webp)<br>屋頂斜視 |
 
 九張皆為交付幾何與原創純色材質渲染，沒有參考照片貼圖。下表以輕量 WebP 開啟；點圖可查看同一角度的原尺寸無損 WebP。原 PNG 位元組保存在[固定交付版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/69b57ffba00545fd64004ae2847844e90705323a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E5%92%8C%E5%B9%B3%E6%A0%A1%E5%8D%80II/buildings/ntnu-main-library/previews)；[格式更新校驗](preview-migration.json)列出原檔與 WebP 雜湊。
 

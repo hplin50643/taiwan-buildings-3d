@@ -2,12 +2,14 @@
 
 約 1989–1991 年歷史外觀近似，不是測繪、現況或精確竣工復原。九張圖均由現行 Blender 場景依原鏡頭重繪，點擊縮圖可看逐像素無損 WebP 大圖。
 
+## 模型預覽
+
 | [![西立面入口](front-640.webp)](front.webp) | [![東立面（圖面支持）](rear-640.webp)](rear.webp) | [![西南斜視](oblique-640.webp)](oblique.webp) |
 | :---: | :---: | :---: |
 | 西立面入口 | 東立面（圖面支持） | 西南斜視 |
-| [![北立面（圖面支持）](left-640.webp)](left.webp) | [![南立面](right-640.webp)](right.webp) | [![屋頂俯視](top-640.webp)](top.webp) |
+| [<img src="left-640.webp" alt="北立面（圖面支持）" width="240">](left.webp) | [<img src="right-640.webp" alt="南立面" width="240">](right.webp) | [<img src="top-640.webp" alt="屋頂俯視" width="240">](top.webp) |
 | 北立面（圖面支持） | 南立面 | 屋頂俯視 |
-| [![東北斜視](rear-oblique-640.webp)](rear-oblique.webp) | [![底面與展示底座](underside-640.webp)](underside.webp) | [![低角度西入口](low-front-640.webp)](low-front.webp) |
+| [<img src="rear-oblique-640.webp" alt="東北斜視" width="240">](rear-oblique.webp) | [<img src="underside-640.webp" alt="底面與展示底座" width="240">](underside.webp) | [<img src="low-front-640.webp" alt="低角度西入口" width="240">](low-front.webp) |
 | 東北斜視 | 底面與展示底座 | 低角度西入口 |
 
 北、東立面按歷史圖面有界簡化；泳池與跨棟連橋不包含在此模型。現行只使用 WebP；原工程檢查使用的 PNG 可在固定版本回查。未改幾何或配色，未實體試印。

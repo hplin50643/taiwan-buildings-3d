@@ -14,9 +14,9 @@
 
 | 新彩色斜前 | 新彩色正面 | 新彩色上視 |
 | :---: | :---: | :---: |
-| ![新增彩色斜前](appearance/front.webp) | ![新增彩色正面](appearance/elevation.webp) | ![新增彩色上視](appearance/top.webp) |
+| <img src="appearance/front.webp" alt="新增彩色斜前" width="240"> | <img src="appearance/elevation.webp" alt="新增彩色正面" width="240"> | <img src="appearance/top.webp" alt="新增彩色上視" width="240"> |
 | 新彩色背面（未知終止面維持中性） | 原單色斜前代表（保留） | 彩色下載 |
-| ![新增彩色背面](appearance/rear.webp) |  | [彩色 3MF](appearance.3mf) · [彩色 Blender](appearance.blend) |
+| <img src="appearance/rear.webp" alt="新增彩色背面" width="240"> |  | [彩色 3MF](appearance.3mf) · [彩色 Blender](appearance.blend) |
 
 ### 彩色外觀增補（原幾何不變）
 

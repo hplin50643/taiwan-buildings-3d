@@ -4,9 +4,9 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| 正面<br>[![正面](display/front-current-640.webp)](display/front-current.webp) | 背面<br>[![背面](display/rear-current-640.webp)](display/rear-current.webp) | 正立面<br>[![正立面](display/elevation-current-640.webp)](display/elevation-current.webp) |
+| 正面<br>[<img src="display/front-current-640.webp" alt="正面" width="240">](display/front-current.webp) | 背面<br>[<img src="display/rear-current-640.webp" alt="背面" width="240">](display/rear-current.webp) | 正立面<br>[<img src="display/elevation-current-640.webp" alt="正立面" width="240">](display/elevation-current.webp) |
 
 ## 來源與範圍
 

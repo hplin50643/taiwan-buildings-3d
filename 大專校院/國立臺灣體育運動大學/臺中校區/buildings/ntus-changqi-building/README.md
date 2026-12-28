@@ -4,7 +4,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![長啓樓來源限定近似配色正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>長啓樓來源限定近似配色正面 | [![長啓樓後側含女兒牆限域推論補色](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>長啓樓後側含女兒牆限域推論補色 | [![長啓樓來源限定近似配色街面](appearance/display/street-640.webp)](appearance/previews/street.webp)<br>長啓樓來源限定近似配色街面 |
+| [<img src="appearance/display/front-640.webp" alt="長啓樓來源限定近似配色正面" width="240">](appearance/previews/front.webp)<br>長啓樓來源限定近似配色正面 | [<img src="appearance/display/rear-640.webp" alt="長啓樓後側含女兒牆限域推論補色" width="240">](appearance/previews/rear.webp)<br>長啓樓後側含女兒牆限域推論補色 | [<img src="appearance/display/street-640.webp" alt="長啓樓來源限定近似配色街面" width="240">](appearance/previews/street.webp)<br>長啓樓來源限定近似配色街面 |
 
 點縮圖可開啟無失真大圖。[現行模型與圖片校驗](appearance/display/preview-proof.json)。
 

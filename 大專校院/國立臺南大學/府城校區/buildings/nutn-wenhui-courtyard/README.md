@@ -4,8 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![文薈樓 正面模型](../../../../../docs/display/catalog/255bf16551e004ffc23514f6-640.webp)](previews/front.webp)<br>文薈樓 正面模型 | [![文薈樓 背面模型（含近似細節）](previews/rear-640.webp)](previews/rear.webp)<br>文薈樓 背面模型（含近似細節） | [![文薈樓 俯視模型](previews/top-640.webp)](previews/top.webp)<br>文薈樓 俯視模型 |
-| [![文薈樓 中庭立面模型](previews/courtyard_elevation-640.webp)](previews/courtyard_elevation.webp)<br>文薈樓 中庭立面模型 | [![文薈樓 端部模型](previews/left_end-640.webp)](previews/left_end.webp)<br>文薈樓 端部模型 | [![文薈樓 入口細節模型](previews/entry_detail-640.webp)](previews/entry_detail.webp)<br>文薈樓 入口細節模型 |
+| [<img src="../../../../../docs/display/catalog/255bf16551e004ffc23514f6-640.webp" alt="文薈樓 正面模型" width="240">](previews/front.webp)<br>文薈樓 正面模型 | [<img src="previews/rear-640.webp" alt="文薈樓 背面模型（含近似細節）" width="240">](previews/rear.webp)<br>文薈樓 背面模型（含近似細節） | [<img src="previews/top-640.webp" alt="文薈樓 俯視模型" width="240">](previews/top.webp)<br>文薈樓 俯視模型 |
+| [<img src="previews/courtyard_elevation-640.webp" alt="文薈樓 中庭立面模型" width="240">](previews/courtyard_elevation.webp)<br>文薈樓 中庭立面模型 | [<img src="previews/left_end-640.webp" alt="文薈樓 端部模型" width="240">](previews/left_end.webp)<br>文薈樓 端部模型 | [<img src="previews/entry_detail-640.webp" alt="文薈樓 入口細節模型" width="240">](previews/entry_detail.webp)<br>文薈樓 入口細節模型 |
 
 點圖可看無失真大圖。
 

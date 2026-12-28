@@ -4,7 +4,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![低翼瓦帽及單綠玻璃豎帶](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面限域配色 | [![低翼後坡以外後側保持中性](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>低翼後坡限域推論，其餘後側中性 |  |
+| [<img src="appearance/display/front-640.webp" alt="低翼瓦帽及單綠玻璃豎帶" width="240">](appearance/previews/front.webp)<br>正面限域配色 | [<img src="appearance/display/rear-640.webp" alt="低翼後坡以外後側保持中性" width="240">](appearance/previews/rear.webp)<br>低翼後坡限域推論，其餘後側中性 |  |
 
 可點縮圖開啟無失真大圖，另見[十個現行視角](appearance/README.md)。
 

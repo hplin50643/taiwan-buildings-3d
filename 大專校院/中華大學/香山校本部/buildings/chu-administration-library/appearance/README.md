@@ -2,10 +2,10 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| ![現行正面](previews/front.webp)<br>正面 | ![現行左側](previews/left.webp)<br>左側 | ![現行右側](previews/right.webp)<br>右側 |
-| ![現行背面](previews/rear.webp)<br>背面：北窄坡有限補色 | ![現行俯視](previews/top.webp)<br>頂視 | |
+| <img src="previews/front.webp" alt="現行正面" width="240"><br>正面 | <img src="previews/left.webp" alt="現行左側" width="240"><br>左側 | <img src="previews/right.webp" alt="現行右側" width="240"><br>右側 |
+| <img src="previews/rear.webp" alt="現行背面" width="240"><br>背面：北窄坡有限補色 | <img src="previews/top.webp" alt="現行俯視" width="240"><br>頂視 | |
 
 [現行 3MF](chu-administration-library-appearance.3mf) · [現行 Blender](scene.blend) · [原 STL](../model.stl) · [當前校驗表](../CURRENT-SHA256SUMS) · [渲染來源與視角](render-proof.json)
 

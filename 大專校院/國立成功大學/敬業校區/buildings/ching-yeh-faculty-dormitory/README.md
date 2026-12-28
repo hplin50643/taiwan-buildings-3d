@@ -4,7 +4,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面](previews/front-640.webp)](previews/front.webp) | [![背面](previews/rear-640.webp)](previews/rear.webp) | [![立面](previews/elevation-640.webp)](previews/elevation.webp) |
+| [<img src="previews/front-640.webp" alt="正面" width="240">](previews/front.webp) | [<img src="previews/rear-640.webp" alt="背面" width="240">](previews/rear.webp) | [<img src="previews/elevation-640.webp" alt="立面" width="240">](previews/elevation.webp) |
 | 正面 | 背面 | 立面 |
 
 第八批；敬業校區。尺寸 150 × 108 × 65.9 mm，含底座最長邊150 mm，每件比例獨立。

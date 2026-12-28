@@ -7,14 +7,14 @@
 點縮圖可看原尺寸無損 WebP。最後三張是局部細節。
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
-|:---:|:---:|:---:|
-| [![總覽](../../../../../docs/display/catalog/8428e80a53d3dd05473619cf-640.webp)](display/preview-lossless.webp) | [![背側](display/rear-640.webp)](display/rear-lossless.webp) | [![正面](display/front-640.webp)](display/front-lossless.webp) |
+| :---: | :---: | :---: |
+| [<img src="../../../../../docs/display/catalog/8428e80a53d3dd05473619cf-640.webp" alt="總覽" width="240">](display/preview-lossless.webp) | [<img src="display/rear-640.webp" alt="背側" width="240">](display/rear-lossless.webp) | [<img src="display/front-640.webp" alt="正面" width="240">](display/front-lossless.webp) |
 | 總覽 | 背側 | 正面 |
-| [![背面](display/back-640.webp)](display/back-lossless.webp) | [![西側](display/west-640.webp)](display/west-lossless.webp) | [![東側](display/east-640.webp)](display/east-lossless.webp) |
+| [<img src="display/back-640.webp" alt="背面" width="240">](display/back-lossless.webp) | [<img src="display/west-640.webp" alt="西側" width="240">](display/west-lossless.webp) | [<img src="display/east-640.webp" alt="東側" width="240">](display/east-lossless.webp) |
 | 背面 | 西側 | 東側 |
-| [![頂面](display/top-640.webp)](display/top-lossless.webp) | [![低橫帶](display/entry-detail-640.webp)](display/entry-detail-lossless.webp) | [![四橫帶](display/facade-detail-640.webp)](display/facade-detail-lossless.webp) |
+| [<img src="display/top-640.webp" alt="頂面" width="240">](display/top-lossless.webp) | [<img src="display/entry-detail-640.webp" alt="低橫帶" width="240">](display/entry-detail-lossless.webp) | [<img src="display/facade-detail-640.webp" alt="四橫帶" width="240">](display/facade-detail-lossless.webp) |
 | 頂面 | 低橫帶 | 四橫帶 |
-| [![上緣](display/roof-detail-640.webp)](display/roof-detail-lossless.webp) |  |  |
+| [<img src="display/roof-detail-640.webp" alt="上緣" width="240">](display/roof-detail-lossless.webp) |  |  |
 | 上緣 |  |  |
 
 ## 材色範圍

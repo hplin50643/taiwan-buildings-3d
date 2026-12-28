@@ -10,14 +10,16 @@
 
 LOWER-FASCIA-FRONT來源pending快照固定，最終獨審另檔。qa/lower-fascia-front-previous保留原文字與審核，舊數量由本段取代，其餘限制繼續有效。
 
-## 現行模型預覽
+<a name="現行模型預覽"></a>
+
+## 模型預覽
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![總覽](display/preview-current-640.webp)](display/preview-current.webp)<br>總覽 | [![背側](display/rear-current-640.webp)](display/rear-current.webp)<br>背側 | [![正面](display/front-current-640.webp)](display/front-current.webp)<br>正面 |
-| [![背面](display/back-current-640.webp)](display/back-current.webp)<br>背面 | [![左側](display/west-current-640.webp)](display/west-current.webp)<br>左側 | [![右側](display/east-current-640.webp)](display/east-current.webp)<br>右側 |
-| [![頂面](display/top-current-640.webp)](display/top-current.webp)<br>頂面 | [![門廊](display/entry-detail-current-640.webp)](display/entry-detail-current.webp)<br>門廊 | [![窗罩](display/facade-detail-current-640.webp)](display/facade-detail-current.webp)<br>窗罩 |
-| [![屋面](display/roof-detail-current-640.webp)](display/roof-detail-current.webp)<br>屋面 |  |  |
+| [<img src="display/preview-current-640.webp" alt="總覽" width="240">](display/preview-current.webp)<br>總覽 | [<img src="display/rear-current-640.webp" alt="背側" width="240">](display/rear-current.webp)<br>背側 | [<img src="display/front-current-640.webp" alt="正面" width="240">](display/front-current.webp)<br>正面 |
+| [<img src="display/back-current-640.webp" alt="背面" width="240">](display/back-current.webp)<br>背面 | [<img src="display/west-current-640.webp" alt="左側" width="240">](display/west-current.webp)<br>左側 | [<img src="display/east-current-640.webp" alt="右側" width="240">](display/east-current.webp)<br>右側 |
+| [<img src="display/top-current-640.webp" alt="頂面" width="240">](display/top-current.webp)<br>頂面 | [<img src="display/entry-detail-current-640.webp" alt="門廊" width="240">](display/entry-detail-current.webp)<br>門廊 | [<img src="display/facade-detail-current-640.webp" alt="窗罩" width="240">](display/facade-detail-current.webp)<br>窗罩 |
+| [<img src="display/roof-detail-current-640.webp" alt="屋面" width="240">](display/roof-detail-current.webp)<br>屋面 |  |  |
 
 點圖可看全解析度無損 WebP。
 

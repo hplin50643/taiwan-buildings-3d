@@ -5,10 +5,10 @@
 下表為同一現行模型的輕量 WebP 預覽。點圖可看 1,200 × 900 無失真 WebP。
 
 | 視角 | 視角 | 視角 |
-|---|---|---|
-| [![正面](../../../../../docs/display/catalog/c89cf2ed81997288e16f9855-640.webp)](previews/front.webp?raw=true)<br>正面 | [![背面](../../../../../docs/display/usc/usc-a-tung-min/rear-640.webp)](previews/rear.webp?raw=true)<br>背面 | [![前方斜視](../../../../../docs/display/usc/usc-a-tung-min/oblique-640.webp)](previews/oblique.webp?raw=true)<br>前方斜視 |
-| [![左側](../../../../../docs/display/usc/usc-a-tung-min/left-640.webp)](previews/left.webp?raw=true)<br>左側／未知收邊 | [![右側](../../../../../docs/display/usc/usc-a-tung-min/right-640.webp)](previews/right.webp?raw=true)<br>右側 | [![俯視](../../../../../docs/display/usc/usc-a-tung-min/top-640.webp)](previews/top.webp?raw=true)<br>俯視／簡化屋頂 |
-| [![後方斜視](../../../../../docs/display/usc/usc-a-tung-min/rear-oblique-640.webp)](previews/rear-oblique.webp?raw=true)<br>後方斜視 | [![底面](../../../../../docs/display/usc/usc-a-tung-min/underside-640.webp)](previews/underside.webp?raw=true)<br>底面／製造底座 | [![低角度入口](../../../../../docs/display/usc/usc-a-tung-min/low-front-640.webp)](previews/low-front.webp?raw=true)<br>低角度入口 |
+| --- | --- | --- |
+| [<img src="../../../../../docs/display/catalog/c89cf2ed81997288e16f9855-640.webp" alt="正面" width="240">](previews/front.webp?raw=true)<br>正面 | [<img src="../../../../../docs/display/usc/usc-a-tung-min/rear-640.webp" alt="背面" width="240">](previews/rear.webp?raw=true)<br>背面 | [<img src="../../../../../docs/display/usc/usc-a-tung-min/oblique-640.webp" alt="前方斜視" width="240">](previews/oblique.webp?raw=true)<br>前方斜視 |
+| [<img src="../../../../../docs/display/usc/usc-a-tung-min/left-640.webp" alt="左側" width="240">](previews/left.webp?raw=true)<br>左側／未知收邊 | [<img src="../../../../../docs/display/usc/usc-a-tung-min/right-640.webp" alt="右側" width="240">](previews/right.webp?raw=true)<br>右側 | [<img src="../../../../../docs/display/usc/usc-a-tung-min/top-640.webp" alt="俯視" width="240">](previews/top.webp?raw=true)<br>俯視／簡化屋頂 |
+| [<img src="../../../../../docs/display/usc/usc-a-tung-min/rear-oblique-640.webp" alt="後方斜視" width="240">](previews/rear-oblique.webp?raw=true)<br>後方斜視 | [<img src="../../../../../docs/display/usc/usc-a-tung-min/underside-640.webp" alt="底面" width="240">](previews/underside.webp?raw=true)<br>底面／製造底座 | [<img src="../../../../../docs/display/usc/usc-a-tung-min/low-front-640.webp" alt="低角度入口" width="240">](previews/low-front.webp?raw=true)<br>低角度入口 |
 
 [現行 WebP 與原始像素校驗](qa/webp-preview-evidence.json) · [歷史 PNG 與原始校驗檔](https://github.com/hplin50643/taiwan-buildings-3d/blob/cb53529f04a49782c49d4e9b255f2be7defc7814/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%AF%A6%E8%B8%90%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/usc-a-tung-min/README.md)
 

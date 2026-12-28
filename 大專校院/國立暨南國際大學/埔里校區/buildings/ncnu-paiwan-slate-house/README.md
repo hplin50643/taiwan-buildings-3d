@@ -4,7 +4,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面](previews/front.webp)](previews/front.webp)<br>交付 STL 正面 | [![背面](previews/rear.webp)](previews/rear.webp)<br>交付 STL 背面 | [![俯視](previews/top.webp)](previews/top.webp)<br>俯視 |
+| [<img src="previews/front.webp" alt="正面" width="240">](previews/front.webp)<br>交付 STL 正面 | [<img src="previews/rear.webp" alt="背面" width="240">](previews/rear.webp)<br>交付 STL 背面 | [<img src="previews/top.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視 |
 
 國立暨南國際大學 · 埔里校區 · 公開實拍近似外觀模型
 

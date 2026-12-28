@@ -12,11 +12,11 @@
 
 | 預覽 | 預覽 | 預覽 |
 | :---: | :---: | :---: |
-| [![前斜視](../../../../../docs/display/catalog/887509dd5a4658b8ad2aafdf-640.webp)](display/front.webp) | [![後斜視](display/rear-640.webp)](display/rear.webp) | [![來源角度](display/source-angle-640.webp)](display/source-angle.webp) |
+| [<img src="../../../../../docs/display/catalog/887509dd5a4658b8ad2aafdf-640.webp" alt="前斜視" width="240">](display/front.webp) | [<img src="display/rear-640.webp" alt="後斜視" width="240">](display/rear.webp) | [<img src="display/source-angle-640.webp" alt="來源角度" width="240">](display/source-angle.webp) |
 | 前斜視 | 後斜視 | 來源角度 |
-| [![正立面](display/elevation-640.webp)](display/elevation.webp) | [![左側](display/left-640.webp)](display/left.webp) | [![右側](display/right-640.webp)](display/right.webp) |
+| [<img src="display/elevation-640.webp" alt="正立面" width="240">](display/elevation.webp) | [<img src="display/left-640.webp" alt="左側" width="240">](display/left.webp) | [<img src="display/right-640.webp" alt="右側" width="240">](display/right.webp) |
 | 正立面 | 左側 | 右側 |
-| [![頂視](display/top-640.webp)](display/top.webp) |  |  |
+| [<img src="display/top-640.webp" alt="頂視" width="240">](display/top.webp) |  |  |
 | 頂視 |  |  |
 
 點圖開啟 900 × 800 無損 WebP。首頁、學校及校區採用同版前斜視。

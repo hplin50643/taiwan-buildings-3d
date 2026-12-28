@@ -1,11 +1,14 @@
 # 北科大億光大樓｜有據上部局部材色示意
 
+## 模型預覽
+
 | 正前 | 後方 | 正面 |
-|---|---|---|
-|![preview](preview.webp)|![rear](rear.webp)|![front](front.webp)|
-|![back](back.webp)|![west](west.webp)|![east](east.webp)|
-|![top](top.webp)|![entry-detail](entry-detail.webp)|![facade-detail](facade-detail.webp)|
-|![roof-detail](roof-detail.webp)|||
+| --- | --- | --- |
+| <img src="preview.webp" alt="preview" width="240"> | <img src="rear.webp" alt="rear" width="240"> | <img src="front.webp" alt="front" width="240"> |
+| <img src="back.webp" alt="back" width="240"> | <img src="west.webp" alt="west" width="240"> | <img src="east.webp" alt="east" width="240"> |
+| <img src="top.webp" alt="top" width="240"> | <img src="entry-detail.webp" alt="entry-detail" width="240"> | <img src="facade-detail.webp" alt="facade-detail" width="240"> |
+| <img src="roof-detail.webp" alt="roof-detail" width="240"> |  |  |
+
 
 ## 材色範圍
 

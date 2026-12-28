@@ -2,12 +2,15 @@
 
 **既有深度展示色不是實景材質證；其餘未知域尚未完成分色。** partial_color_incomplete=true、fully_colored_exterior=false。僅左端完整弧形屋緣64三角淺灰，不是新發現單色模型，也非全體健中心補色完成。
 
+## 模型預覽
+
 | 總覽 | 背側 | 正面 |
-|---|---|---|
-|[![總覽](../../../../../docs/display/catalog/c3fecd040993986b7aa2e030-640.webp)](preview.webp)|[![背側](rear-current-640.webp)](rear.webp)|[![正面](front-current-640.webp)](front.webp)|
-|[![背面](back-current-640.webp)](back.webp)|[![西側](west-current-640.webp)](west.webp)|[![東側](east-current-640.webp)](east.webp)|
-|[![頂面](top-current-640.webp)](top.webp)|[![完整左端弧緣](entry-detail-current-640.webp)](entry-detail.webp)|[![前端界](facade-detail-current-640.webp)](facade-detail.webp)|
-|[![後端界](roof-detail-current-640.webp)](roof-detail.webp)|||
+| --- | --- | --- |
+| [<img src="../../../../../docs/display/catalog/c3fecd040993986b7aa2e030-640.webp" alt="總覽" width="240">](preview.webp) | [<img src="rear-current-640.webp" alt="背側" width="240">](rear.webp) | [<img src="front-current-640.webp" alt="正面" width="240">](front.webp) |
+| [<img src="back-current-640.webp" alt="背面" width="240">](back.webp) | [<img src="west-current-640.webp" alt="西側" width="240">](west.webp) | [<img src="east-current-640.webp" alt="東側" width="240">](east.webp) |
+| [<img src="top-current-640.webp" alt="頂面" width="240">](top.webp) | [<img src="entry-detail-current-640.webp" alt="完整左端弧緣" width="240">](entry-detail.webp) | [<img src="facade-detail-current-640.webp" alt="前端界" width="240">](facade-detail.webp) |
+| [<img src="roof-detail-current-640.webp" alt="後端界" width="240">](roof-detail.webp) |  |  |
+
 
 ## 材色範圍
 同 ncnu-swimming-wing-segment 原項目，國立暨南國際大學埔里校區體育健康中心矩窗翼長側及陽台端片段，不是完整泳館、SPA/室內邊界或全體健中心。same-item、count_delta=0，原6356三角/STL/build_model.py及20原件字節不變，immutable無OBJ，不新增。

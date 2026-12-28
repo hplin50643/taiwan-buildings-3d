@@ -4,7 +4,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面 | [![背牆中性／來源支持屋坡](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背牆中性／來源支持屋坡 |  |
+| [<img src="appearance/display/front-640.webp" alt="正面" width="240">](appearance/previews/front.webp)<br>正面 | [<img src="appearance/display/rear-640.webp" alt="背牆中性／來源支持屋坡" width="240">](appearance/previews/rear.webp)<br>背牆中性／來源支持屋坡 |  |
 
 現行 WebP 大圖與本版模型重新渲染的 RGBA 像素及尺寸一致；可點縮圖放大。[校驗資料](appearance/display/preview-proof.json)包含原 PNG 與固定歷史檔案。
 

@@ -2,10 +2,10 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| [![正面斜視](../display/front-current-640.webp)](../display/front-current.webp)<br>正面斜視 | [![背面斜視](../display/rear-current-640.webp)](../display/rear-current.webp)<br>背面斜視 | [![正立面](../display/elevation-current-640.webp)](../display/elevation-current.webp)<br>正立面 |
-| [![側面](../display/side-current-640.webp)](../display/side-current.webp)<br>側面 | [![頂視](../display/top-current-640.webp)](../display/top-current.webp)<br>頂視 |   |
+| [<img src="../display/front-current-640.webp" alt="正面斜視" width="240">](../display/front-current.webp)<br>正面斜視 | [<img src="../display/rear-current-640.webp" alt="背面斜視" width="240">](../display/rear-current.webp)<br>背面斜視 | [<img src="../display/elevation-current-640.webp" alt="正立面" width="240">](../display/elevation-current.webp)<br>正立面 |
+| [<img src="../display/side-current-640.webp" alt="側面" width="240">](../display/side-current.webp)<br>側面 | [<img src="../display/top-current-640.webp" alt="頂視" width="240">](../display/top-current.webp)<br>頂視 |   |
 
 新增外觀研究，不改原 STL 的2536個完整三角、座標或面序，不改歷史幾何/QA；不是新增一套建物。原版主館露出的白色前牆8面、前廳紅磚簷帶38面配色，其餘2490面中性；現版另含入口白框8面，見下方修正範圍。原單色預覽不作材料證據。
 

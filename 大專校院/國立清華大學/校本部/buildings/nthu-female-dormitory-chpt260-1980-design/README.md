@@ -8,14 +8,16 @@ A5正向立面明註「1:3水泥粉刷 油漆二度 白色」，引線穿左四�
 
 SOUTH-APRONS-SOURCE-QA保留來源階段pending快照；完成品終審另檔。qa/south-aprons-previous與original-version原樣保留。以下24面等數字僅原版本歷史，不代表本次最終數量。
 
-## 現行模型展示
+<a name="現行模型展示"></a>
+
+## 模型預覽
 
 | 視角一 | 視角二 | 視角三 |
-|---|---|---|
-| [![北斜視](display/preview-640.webp)](preview.webp)<br>北斜視 | [![南斜視](display/rear-640.webp)](rear.webp)<br>南斜視 | [![南面](display/front-640.webp)](front.webp)<br>南面 |
-| [![北面](display/back-640.webp)](back.webp)<br>北面 | [![西面](display/west-640.webp)](west.webp)<br>西面 | [![東面](display/east-640.webp)](east.webp)<br>東面 |
-| [![頂視](display/top-640.webp)](top.webp)<br>頂視 | [![12窗下板](display/entry-detail-640.webp)](entry-detail.webp)<br>12窗下板 | [![西端兩層](display/facade-detail-640.webp)](facade-detail.webp)<br>西端兩層 |
-| [![東端兩層](display/roof-detail-640.webp)](roof-detail.webp)<br>東端兩層 | | |
+| --- | --- | --- |
+| [<img src="display/preview-640.webp" alt="北斜視" width="240">](preview.webp)<br>北斜視 | [<img src="display/rear-640.webp" alt="南斜視" width="240">](rear.webp)<br>南斜視 | [<img src="display/front-640.webp" alt="南面" width="240">](front.webp)<br>南面 |
+| [<img src="display/back-640.webp" alt="北面" width="240">](back.webp)<br>北面 | [<img src="display/west-640.webp" alt="西面" width="240">](west.webp)<br>西面 | [<img src="display/east-640.webp" alt="東面" width="240">](east.webp)<br>東面 |
+| [<img src="display/top-640.webp" alt="頂視" width="240">](top.webp)<br>頂視 | [<img src="display/entry-detail-640.webp" alt="12窗下板" width="240">](entry-detail.webp)<br>12窗下板 | [<img src="display/facade-detail-640.webp" alt="西端兩層" width="240">](facade-detail.webp)<br>西端兩層 |
+| [<img src="display/roof-detail-640.webp" alt="東端兩層" width="240">](roof-detail.webp)<br>東端兩層 |  |  |
 
 ## 原版歷史說明
 

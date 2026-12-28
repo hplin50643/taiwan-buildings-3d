@@ -6,11 +6,11 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![湖側斜視](display/front-640.webp)](display/front.webp) | [![低角度](display/source-angle-640.webp)](display/source-angle.webp) | [![正立面](display/elevation-640.webp)](display/elevation.webp) |
+| [<img src="display/front-640.webp" alt="湖側斜視" width="240">](display/front.webp) | [<img src="display/source-angle-640.webp" alt="低角度" width="240">](display/source-angle.webp) | [<img src="display/elevation-640.webp" alt="正立面" width="240">](display/elevation.webp) |
 | 湖側斜視 | 低角度 | 正立面 |
-| [![背面斜視](display/rear-640.webp)](display/rear.webp) | [![俯視](display/top-640.webp)](display/top.webp) | [![左側](display/left-640.webp)](display/left.webp) |
+| [<img src="display/rear-640.webp" alt="背面斜視" width="240">](display/rear.webp) | [<img src="display/top-640.webp" alt="俯視" width="240">](display/top.webp) | [<img src="display/left-640.webp" alt="左側" width="240">](display/left.webp) |
 | 背面斜視 | 俯視 | 左側 |
-| [![右側](display/right-640.webp)](display/right.webp) |  |  |
+| [<img src="display/right-640.webp" alt="右側" width="240">](display/right.webp) |  |  |
 | 右側 |  |  |
 
 [彩色 3MF](appearance.3mf) · [彩色 Blender](appearance.blend) · [現行圖檔與像素校驗](display/webp-proof.json)

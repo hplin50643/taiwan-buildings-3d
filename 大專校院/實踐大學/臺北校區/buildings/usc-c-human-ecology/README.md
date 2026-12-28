@@ -5,10 +5,10 @@
 七張 WebP 均由現行模型渲染；點縮圖可開啟原尺寸 WebP。
 
 | 視角一 | 視角二 | 視角三 |
-|---|---|---|
-| [![正面](../../../../../docs/display/catalog/06ce714b3343948f86fdf181-640.webp)](previews/front.webp "放大：南西正面")<br>南西正面 | [![背面](../../../../../docs/display/usc/usc-c-human-ecology/rear-640.webp)](previews/rear.webp "放大：北東背面")<br>北東背面 | [![頂視](../../../../../docs/display/usc/usc-c-human-ecology/top-640.webp)](previews/top.webp "放大：頂視")<br>頂視 |
-| [![西側](../../../../../docs/display/usc/usc-c-human-ecology/west-640.webp)](previews/west.webp "放大：西側")<br>西側 | [![東側](../../../../../docs/display/usc/usc-c-human-ecology/east-640.webp)](previews/east.webp "放大：東側")<br>東側 | [![南立面](../../../../../docs/display/usc/usc-c-human-ecology/south-elevation-640.webp)](previews/south-elevation.webp "放大：南立面")<br>南立面 |
-| [![北立面](../../../../../docs/display/usc/usc-c-human-ecology/north-elevation-640.webp)](previews/north-elevation.webp "放大：北立面")<br>北立面 |  |  |
+| --- | --- | --- |
+| [<img src="../../../../../docs/display/catalog/06ce714b3343948f86fdf181-640.webp" alt="正面" width="240">](previews/front.webp "放大：南西正面")<br>南西正面 | [<img src="../../../../../docs/display/usc/usc-c-human-ecology/rear-640.webp" alt="背面" width="240">](previews/rear.webp "放大：北東背面")<br>北東背面 | [<img src="../../../../../docs/display/usc/usc-c-human-ecology/top-640.webp" alt="頂視" width="240">](previews/top.webp "放大：頂視")<br>頂視 |
+| [<img src="../../../../../docs/display/usc/usc-c-human-ecology/west-640.webp" alt="西側" width="240">](previews/west.webp "放大：西側")<br>西側 | [<img src="../../../../../docs/display/usc/usc-c-human-ecology/east-640.webp" alt="東側" width="240">](previews/east.webp "放大：東側")<br>東側 | [<img src="../../../../../docs/display/usc/usc-c-human-ecology/south-elevation-640.webp" alt="南立面" width="240">](previews/south-elevation.webp "放大：南立面")<br>南立面 |
+| [<img src="../../../../../docs/display/usc/usc-c-human-ecology/north-elevation-640.webp" alt="北立面" width="240">](previews/north-elevation.webp "放大：北立面")<br>北立面 |  |  |
 
 2016–2017更新版完整外部主體近似，非2026測繪；本件不代表全校已完成。往D棟橋廊僅建C棟側4m截段，不含D棟。
 

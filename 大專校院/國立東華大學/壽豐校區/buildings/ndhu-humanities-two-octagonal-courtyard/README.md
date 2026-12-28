@@ -7,8 +7,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![東面入口與八角高塔](display/front-640.webp)](previews/front.webp)<br>東面入口與八角高塔 | [![西南背面與後翼](display/rear-640.webp)](previews/rear.webp)<br>西南背面與後翼 | [![頂視](display/top-640.webp)](previews/top.webp)<br>頂視 |
-| [![中庭斜弧玻璃罩近景](display/courtyard-640.webp)](previews/courtyard.webp)<br>中庭斜弧玻璃罩近景 |  |  |
+| [<img src="display/front-640.webp" alt="東面入口與八角高塔" width="240">](previews/front.webp)<br>東面入口與八角高塔 | [<img src="display/rear-640.webp" alt="西南背面與後翼" width="240">](previews/rear.webp)<br>西南背面與後翼 | [<img src="display/top-640.webp" alt="頂視" width="240">](previews/top.webp)<br>頂視 |
+| [<img src="display/courtyard-640.webp" alt="中庭斜弧玻璃罩近景" width="240">](previews/courtyard.webp)<br>中庭斜弧玻璃罩近景 |  |  |
 
 國立東華大學壽豐校區。自行編寫參數式外觀近似模型，依官方完成實拍及各樓層平面，未擷取現成mesh。全校及全國尚未完成。
 

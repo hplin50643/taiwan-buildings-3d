@@ -1,6 +1,8 @@
 # 嘉義農專體育館（嘉禾館，1981–1982歷史設計圖示）
 
-## 模型與十個實際渲染視圖
+## 模型預覽
+
+### 模型與十個實際渲染視圖
 
 **本件採 CCCK226 修訂圖組重建歷史外觀，非今日現況、測繪成果或已證實竣工版本。**
 不建舊 CCCK238 已取消的高背梯，不重建隱蔽室內機電；保留新版低丙梯與開放外廊。
@@ -10,13 +12,13 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![總覽](../../../../../docs/display/catalog/649b7788788801848f02a9d8-640.webp)](display/preview.webp) | [![後側總覽](display/rear-640.webp)](display/rear.webp) | [![正面](display/front-640.webp)](display/front.webp) |
+| [<img src="../../../../../docs/display/catalog/649b7788788801848f02a9d8-640.webp" alt="總覽" width="240">](display/preview.webp) | [<img src="display/rear-640.webp" alt="後側總覽" width="240">](display/rear.webp) | [<img src="display/front-640.webp" alt="正面" width="240">](display/front.webp) |
 | 總覽 | 後側總覽 | 正面 |
-| [![背面](display/back-640.webp)](display/back.webp) | [![側面 A](display/west-640.webp)](display/west.webp) | [![側面 B](display/east-640.webp)](display/east.webp) |
+| [<img src="display/back-640.webp" alt="背面" width="240">](display/back.webp) | [<img src="display/west-640.webp" alt="側面 A" width="240">](display/west.webp) | [<img src="display/east-640.webp" alt="側面 B" width="240">](display/east.webp) |
 | 背面 | 側面 A | 側面 B |
-| [![屋頂](display/top-640.webp)](display/top.webp) | [![前入口細節](display/entry-detail-640.webp)](display/entry-detail.webp) | [![後低梯細節](display/rear-detail-640.webp)](display/rear-detail.webp) |
+| [<img src="display/top-640.webp" alt="屋頂" width="240">](display/top.webp) | [<img src="display/entry-detail-640.webp" alt="前入口細節" width="240">](display/entry-detail.webp) | [<img src="display/rear-detail-640.webp" alt="後低梯細節" width="240">](display/rear-detail.webp) |
 | 屋頂 | 前入口細節 | 後低梯細節 |
-| [![採光罩與風機](display/roof-detail-640.webp)](display/roof-detail.webp) |  |  |
+| [<img src="display/roof-detail-640.webp" alt="採光罩與風機" width="240">](display/roof-detail.webp) |  |  |
 | 採光罩與風機 |  |  |
 
 ## 圖面版本與外觀範圍

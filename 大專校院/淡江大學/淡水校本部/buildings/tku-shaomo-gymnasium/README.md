@@ -3,10 +3,10 @@
 ## 模型預覽
 
 |  |  |  |
-|---|---|---|
-| [![正面](../../display/tku-shaomo-gymnasium/front-640.webp)](previews/front.webp?raw=true)<br>**正面** | [![主斜視](display/oblique-640.webp)](previews/oblique.webp?raw=true)<br>**主斜視** | [![屋頂](display/top-640.webp)](previews/top.webp?raw=true)<br>**屋頂** |
-| [![左側](display/left-640.webp)](previews/left.webp?raw=true)<br>**左側** | [![右側](display/right-640.webp)](previews/right.webp?raw=true)<br>**右側** | [![背面](display/rear-640.webp)](previews/rear.webp?raw=true)<br>**背面** |
-| [![背面斜視](display/rear-oblique-640.webp)](previews/rear-oblique.webp?raw=true)<br>**背面斜視** | [![底面](display/underside-640.webp)](previews/underside.webp?raw=true)<br>**底面** | [![低角度正面](display/low-front-640.webp)](previews/low-front.webp?raw=true)<br>**低角度正面** |
+| --- | --- | --- |
+| [<img src="../../display/tku-shaomo-gymnasium/front-640.webp" alt="正面" width="240">](previews/front.webp?raw=true)<br>**正面** | [<img src="display/oblique-640.webp" alt="主斜視" width="240">](previews/oblique.webp?raw=true)<br>**主斜視** | [<img src="display/top-640.webp" alt="屋頂" width="240">](previews/top.webp?raw=true)<br>**屋頂** |
+| [<img src="display/left-640.webp" alt="左側" width="240">](previews/left.webp?raw=true)<br>**左側** | [<img src="display/right-640.webp" alt="右側" width="240">](previews/right.webp?raw=true)<br>**右側** | [<img src="display/rear-640.webp" alt="背面" width="240">](previews/rear.webp?raw=true)<br>**背面** |
+| [<img src="display/rear-oblique-640.webp" alt="背面斜視" width="240">](previews/rear-oblique.webp?raw=true)<br>**背面斜視** | [<img src="display/underside-640.webp" alt="底面" width="240">](previews/underside.webp?raw=true)<br>**底面** | [<img src="display/low-front-640.webp" alt="低角度正面" width="240">](previews/low-front.webp?raw=true)<br>**低角度正面** |
 
 **2021–2022 年公開資料所記錄的已裝設太陽能板狀態。** 本件為可編輯、可重建的完整地上外觀代表模型，不是測繪、竣工圖、2026 現況或工程模型。主體、前方六道高柱及凹入玻璃、雙玻璃角、後側外凸梯塔、下部量體、3F 前凸空間、4F 露台、不對稱外梯與低矮光電區均保留。相鄰游泳館、雕塑、內部與地下層不在範圍內。
 

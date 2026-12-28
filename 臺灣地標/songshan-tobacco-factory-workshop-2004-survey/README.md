@@ -4,13 +4,13 @@
 
 點縮圖可看 1800 × 950 無損 WebP。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| [![北西整體](../../docs/display/catalog/5b6456182af82ca7f1f83c34-640.webp)](display/front.webp) | [![南東整體](display/rear-640.webp)](display/rear.webp) | [![北端](display/north_elevation-640.webp)](display/north_elevation.webp) |
+| [<img src="../../docs/display/catalog/5b6456182af82ca7f1f83c34-640.webp" alt="北西整體" width="240">](display/front.webp) | [<img src="display/rear-640.webp" alt="南東整體" width="240">](display/rear.webp) | [<img src="display/north_elevation-640.webp" alt="北端" width="240">](display/north_elevation.webp) |
 | 北西整體斜視 | 南東整體斜視 | 北端立面 |
-| [![南端](display/south_elevation-640.webp)](display/south_elevation.webp) | [![東側](display/east_elevation-640.webp)](display/east_elevation.webp) | [![西廊](display/west_elevation-640.webp)](display/west_elevation.webp) |
+| [<img src="display/south_elevation-640.webp" alt="南端" width="240">](display/south_elevation.webp) | [<img src="display/east_elevation-640.webp" alt="東側" width="240">](display/east_elevation.webp) | [<img src="display/west_elevation-640.webp" alt="西廊" width="240">](display/west_elevation.webp) |
 | 南端立面 | 東側全立面 | 西側全立面／開放柱廊 |
-| [![全屋頂](display/top-640.webp)](display/top.webp) | [![北段細節](display/north_detail-640.webp)](display/north_detail.webp) | [![南段細節](display/south_detail-640.webp)](display/south_detail.webp) |
+| [<img src="display/top-640.webp" alt="全屋頂" width="240">](display/top.webp) | [<img src="display/north_detail-640.webp" alt="北段細節" width="240">](display/north_detail.webp) | [<img src="display/south_detail-640.webp" alt="南段細節" width="240">](display/south_detail.webp) |
 | 全屋頂俯視 | 北段局部（刻意裁切） | 南段局部（刻意裁切） |
 
 ## 模型時期與史料矛盾

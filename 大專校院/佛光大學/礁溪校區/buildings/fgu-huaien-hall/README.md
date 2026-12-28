@@ -4,8 +4,8 @@
 
 
 | 配色東南側 | 配色背面 | 配色頂視 |
-|---|---|---|
-| [![配色東南側](../../../../../docs/display/catalog/d62869f2454d8744d685f02b-640.webp)](appearance/display/front.webp?raw=true) | [![配色背面](appearance/display/rear-640.webp)](appearance/display/rear.webp?raw=true) | [![配色頂視](appearance/display/top-640.webp)](appearance/display/top.webp?raw=true) |
+| --- | --- | --- |
+| [<img src="../../../../../docs/display/catalog/d62869f2454d8744d685f02b-640.webp" alt="配色東南側" width="240">](appearance/display/front.webp?raw=true) | [<img src="appearance/display/rear-640.webp" alt="配色背面" width="240">](appearance/display/rear.webp?raw=true) | [<img src="appearance/display/top-640.webp" alt="配色頂視" width="240">](appearance/display/top.webp?raw=true) |
 
 點圖可開同角度的 1400×1050 無失真 WebP；[像素與來源校驗](appearance/display/render-proof-webp.json)。
 

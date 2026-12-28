@@ -1,13 +1,15 @@
 # 健行科技大學圖書館：有界外觀近似模型
 
-## 目前模型預覽
+<a name="目前模型預覽"></a>
+
+## 模型預覽
 
 五個視角取自目前的局部配色模型。點圖可看原尺寸。
 
 | 新版模型預覽 | 新版模型預覽 | 新版模型預覽 |
 | :---: | :---: | :---: |
-| [![正面](../../../../../docs/display/catalog/d27b780425f1f2dca6a6ed71-640.webp)](appearance/previews/front.webp?raw=true)<br>正面 | [![左面](display/left-640.webp)](appearance/previews/left.webp?raw=true)<br>左面 | [![右面](display/right-640.webp)](appearance/previews/right.webp?raw=true)<br>右面 |
-| [![背面](display/rear-640.webp)](appearance/previews/rear.webp?raw=true)<br>背面 | [![頂面](display/top-640.webp)](appearance/previews/top.webp?raw=true)<br>頂面 |  |
+| [<img src="../../../../../docs/display/catalog/d27b780425f1f2dca6a6ed71-640.webp" alt="正面" width="240">](appearance/previews/front.webp?raw=true)<br>正面 | [<img src="display/left-640.webp" alt="左面" width="240">](appearance/previews/left.webp?raw=true)<br>左面 | [<img src="display/right-640.webp" alt="右面" width="240">](appearance/previews/right.webp?raw=true)<br>右面 |
+| [<img src="display/rear-640.webp" alt="背面" width="240">](appearance/previews/rear.webp?raw=true)<br>背面 | [<img src="display/top-640.webp" alt="頂面" width="240">](appearance/previews/top.webp?raw=true)<br>頂面 |  |
 
 1990 年使用執照主體、2002 年整建；外觀參照官方 2020 年防災資料及 2024 年 8 月西南街景。地上 5 層、地下 2 層；沒有把地下層全部露出或把七層等高堆疊。本模型為原創參數化外觀近似，非測繪、施工圖、官方授權精準復原或實體試印成品。
 

@@ -1,5 +1,16 @@
 # 文薈廳圓窗山牆與蝙蝠廊段
 
+## 模型預覽
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [<img src="appearance/display/front-640.webp" alt="正面" width="240">](appearance/previews/front.webp)<br>正面 | [<img src="appearance/display/rear-640.webp" alt="背面截面維持中性" width="240">](appearance/previews/rear.webp)<br>背面截面維持中性 |  |
+
+現行 WebP 大圖與本版模型重新渲染的 RGBA 像素及尺寸一致；可點縮圖放大。[校驗資料](appearance/display/preview-proof.json)包含原 PNG 與固定歷史檔案。
+
+國立臺灣師範大學 · 和平校區I · 校圖 H105  
+這是依公開外觀照片自建的局部近似模型，**不是完整單棟、測繪模型或2026現況複製品**。未使用第三方3D mesh。
+
 ## 2026-11-17 左側連續牆面補色（目前版）
 
 依使用者希望把正面同材質延伸到其他面的方向，本次將左側主牆6個原三角面補為既有紅磚 `#A64E38`、左側連續基座2面補為既有石灰色 `#A3A59B`。這是**同一主體材質連續的推估**，不是新取得左側照片或實測色票。背面是本段人工裁切面，沒有塗成實景外牆；屋頂、右廊、側窗／凹面都維持原樣。
@@ -7,17 +18,6 @@
 原STL、3,508面座標與面序完全不變，僅8面改色；其餘3,500面材質指派相同。六材質面數依序為687、142、1677、890、90、22。[本版驗證](appearance/qa/continuous-wall-verification.json) · [本版重建來源](appearance/continuous-wall-source.zip)。原製造與未試印限制照舊。這仍是文薈廳局部模型，不是整棟。
 
 重建目前版：`python appearance/source/build_continuous_wall.py`，`blender -b -t 2 -P appearance/source/render_continuous_wall.py`。下方舊版配色範圍／QA為歷史記錄，不代表此次重跑全部歷史流程。
-
-## 模型預覽
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面 | [![背面截面維持中性](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面截面維持中性 |  |
-
-現行 WebP 大圖與本版模型重新渲染的 RGBA 像素及尺寸一致；可點縮圖放大。[校驗資料](appearance/display/preview-proof.json)包含原 PNG 與固定歷史檔案。
-
-國立臺灣師範大學 · 和平校區I · 校圖 H105  
-這是依公開外觀照片自建的局部近似模型，**不是完整單棟、測繪模型或2026現況複製品**。未使用第三方3D mesh。
 
 ## 六材質外觀與來源範圍
 

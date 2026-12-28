@@ -4,7 +4,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![兩樓梯塔前框藍綠限域配色](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面限域配色 | [![塔帽以外後側保持中性](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>塔帽限域延色，其餘後側中性 |  |
+| [<img src="appearance/display/front-640.webp" alt="兩樓梯塔前框藍綠限域配色" width="240">](appearance/previews/front.webp)<br>正面限域配色 | [<img src="appearance/display/rear-640.webp" alt="塔帽以外後側保持中性" width="240">](appearance/previews/rear.webp)<br>塔帽限域延色，其餘後側中性 |  |
 
 可點縮圖開啟無失真大圖，另見[十個現行視角](appearance/README.md)。
 

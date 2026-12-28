@@ -10,17 +10,19 @@
 
 47原檔逐Git blob核，原STL/build與工程aliases字節保留。原L形及極簡四層盒/階梯/實欄代理限制仍在，不是實測或建築現況保證。四展示材非已驗四料切片，未實體試印。照片/tiles/頁面私人保存，不公開貼圖、不改素材網署名及非商用條款。WEST-GROUND-WITHDRAWAL來源QA固定pending-final快照，最終獨立審核另檔。以下原說明與色數僅歷史。
 
-## 現版彩色模型預覽
+## 模型預覽
+
+### 現版彩色模型預覽
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![整體](display/preview-640.webp)](display/preview.webp) | [![後斜](display/rear-640.webp)](display/rear.webp) | [![正面](display/front-640.webp)](display/front.webp) |
+| [<img src="display/preview-640.webp" alt="整體" width="240">](display/preview.webp) | [<img src="display/rear-640.webp" alt="後斜" width="240">](display/rear.webp) | [<img src="display/front-640.webp" alt="正面" width="240">](display/front.webp) |
 | 整體 | 後斜 | 正面 |
-| [![背面](display/back-640.webp)](display/back.webp) | [![西面](display/west-640.webp)](display/west.webp) | [![東面](display/east-640.webp)](display/east.webp) |
+| [<img src="display/back-640.webp" alt="背面" width="240">](display/back.webp) | [<img src="display/west-640.webp" alt="西面" width="240">](display/west.webp) | [<img src="display/east-640.webp" alt="東面" width="240">](display/east.webp) |
 | 背面 | 西面 | 東面 |
-| [![頂面](display/top-640.webp)](top.webp) | [![階梯](display/entry-detail-640.webp)](entry-detail.webp) | [![西前面](display/facade-detail-640.webp)](facade-detail.webp) |
+| [<img src="display/top-640.webp" alt="頂面" width="240">](top.webp) | [<img src="display/entry-detail-640.webp" alt="階梯" width="240">](entry-detail.webp) | [<img src="display/facade-detail-640.webp" alt="西前面" width="240">](facade-detail.webp) |
 | 頂面 | 階梯 | 西前面 |
-| [![屋面](display/roof-detail-640.webp)](roof-detail.webp) |  |  |
+| [<img src="display/roof-detail-640.webp" alt="屋面" width="240">](roof-detail.webp) |  |  |
 | 屋面 |  |  |
 
 [圖片校驗與重繪](display/README.md)記錄目前彩色預覽及其來源。點擊上方縮圖可開啟原尺寸預覽。

@@ -2,12 +2,15 @@
 
 **上棚、牆柱與窗背等材域未完成分色。** partial_color_incomplete=true、fully_colored_exterior=false。只原窄端下層屋簷完整2面名義灰白，非全棟完整補色。
 
+## 模型預覽
+
 | 總覽 | 背側 | 正面 |
-|---|---|---|
-|![總覽](preview.webp)|![背側](rear.webp)|![正面](front.webp)|
-|![背面](back.webp)|![西側](west.webp)|![東側](east.webp)|
-|![頂面](top.webp)|![窄端屋簷](entry-detail.webp)|![屋簷交接](facade-detail.webp)|
-|![上棚與下簷](roof-detail.webp)|||
+| --- | --- | --- |
+| <img src="preview.webp" alt="總覽" width="240"> | <img src="rear.webp" alt="背側" width="240"> | <img src="front.webp" alt="正面" width="240"> |
+| <img src="back.webp" alt="背面" width="240"> | <img src="west.webp" alt="西側" width="240"> | <img src="east.webp" alt="東側" width="240"> |
+| <img src="top.webp" alt="頂面" width="240"> | <img src="entry-detail.webp" alt="窄端屋簷" width="240"> | <img src="facade-detail.webp" alt="屋簷交接" width="240"> |
+| <img src="roof-detail.webp" alt="上棚與下簷" width="240"> |  |  |
+
 
 ## 材色範圍
 同 meiho-meiho-sc 原項目，same-item、count_delta=0。美和科技大學美和大樓SC含兩層開放基座為單一群；實南校區，原repo校本部分類保留，不搬路徑、不拆套。1992原三角與STL/build_model.py原bytes不變；17原件無OBJ，不造原件。

@@ -4,8 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![畢律斯鐘樓模型](../../../../../docs/display/catalog/thu-priest-bell-tower-640.webp)](previews/front.webp) | [![背斜視](display/rear-640.webp)](previews/rear.webp) | [![正立面](display/elevation-640.webp)](previews/elevation.webp) |
-| [![頂視](display/top-640.webp)](previews/top.webp) | [![左斜視](display/left_oblique-640.webp)](previews/left_oblique.webp) |  |
+| [<img src="../../../../../docs/display/catalog/thu-priest-bell-tower-640.webp" alt="畢律斯鐘樓模型" width="240">](previews/front.webp) | [<img src="display/rear-640.webp" alt="背斜視" width="240">](previews/rear.webp) | [<img src="display/elevation-640.webp" alt="正立面" width="240">](previews/elevation.webp) |
+| [<img src="display/top-640.webp" alt="頂視" width="240">](previews/top.webp) | [<img src="display/left_oblique-640.webp" alt="左斜視" width="240">](previews/left_oblique.webp) |  |
 
 五張預覽皆為目前六材質交付網格的 WebP 縮圖；點圖可查看原尺寸 WebP。[縮圖來源與校驗](display/preview-proof.json)。
 

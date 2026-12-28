@@ -1,18 +1,20 @@
 # 中央警官學校鍋爐房｜1976 年設計外殼模型
 
-## 模型圖覽
+<a name="模型圖覽"></a>
+
+## 模型預覽
 
 十張圖使用既有歷史設計模型。點縮圖可看 1200 × 900 無損 WebP；細部圖刻意局部取景；檔名方向依模型座標，方位以表中名稱為準。中性色為示意，非現況照片。
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面與北側鳥瞰](../../../../../docs/display/catalog/2d32f1af6858fa9fc3fb6e7f-640.webp)](display/preview.webp) | [![後側鳥瞰](display/rear-640.webp)](display/rear.webp) | [![屋頂俯視](display/top-640.webp)](display/top.webp) |
+| [<img src="../../../../../docs/display/catalog/2d32f1af6858fa9fc3fb6e7f-640.webp" alt="正面與北側鳥瞰" width="240">](display/preview.webp) | [<img src="display/rear-640.webp" alt="後側鳥瞰" width="240">](display/rear.webp) | [<img src="display/top-640.webp" alt="屋頂俯視" width="240">](display/top.webp) |
 | 正面與北側鳥瞰 | 後側鳥瞰 | 屋頂俯視 |
-| [![正面三開間捲門](display/north-640.webp)](display/north.webp) | [![後面三通氣口](display/south-640.webp)](display/south.webp) | [![南側百葉](display/west-640.webp)](display/west.webp) |
+| [<img src="display/north-640.webp" alt="正面三開間捲門" width="240">](display/north.webp) | [<img src="display/south-640.webp" alt="後面三通氣口" width="240">](display/south.webp) | [<img src="display/west-640.webp" alt="南側百葉" width="240">](display/west.webp) |
 | 正面三開間捲門 | 後面三通氣口 | 南側百葉 |
-| [![北側門與百葉](display/east-640.webp)](display/east.webp) | [![捲門分格細部](display/roller-detail-640.webp)](display/roller-detail.webp) | [![木百葉細部](display/louver-detail-640.webp)](display/louver-detail.webp) |
+| [<img src="display/east-640.webp" alt="北側門與百葉" width="240">](display/east.webp) | [<img src="display/roller-detail-640.webp" alt="捲門分格細部" width="240">](display/roller-detail.webp) | [<img src="display/louver-detail-640.webp" alt="木百葉細部" width="240">](display/louver-detail.webp) |
 | 北側門與百葉 | 捲門分格細部 | 木百葉細部 |
-| [![屋頂側凸細部](display/roof-notch-detail-640.webp)](display/roof-notch-detail.webp) |  |  |
+| [<img src="display/roof-notch-detail-640.webp" alt="屋頂側凸細部" width="240">](display/roof-notch-detail.webp) |  |  |
 | 屋頂側凸細部 |  |  |
 
 ## 身分與限定範圍

@@ -7,7 +7,7 @@
 | [![復建主體外觀研究：南東側](display/front-640.webp)](previews/front.webp) | [![復建主體外觀研究：南14扇](display/front_elevation-640.webp)](previews/front_elevation.webp) | [![復建主體外觀研究：北側四扇為圖文推定](display/rear-640.webp)](previews/rear.webp) |
 | :---: | :---: | :---: |
 | 南側與東月窗 | 南側正面 | 北側與西入口 |
-| [![復建主體外觀研究：西側](display/left_end-640.webp)](previews/left_end.webp) | [![復建主體外觀研究：頂部](display/top-640.webp)](previews/top.webp) | [![復建主體外觀研究：月窗細部局部取景](display/entry_detail-640.webp)](previews/entry_detail.webp) |
+| [<img src="display/left_end-640.webp" alt="復建主體外觀研究：西側" width="240">](previews/left_end.webp) | [<img src="display/top-640.webp" alt="復建主體外觀研究：頂部" width="240">](previews/top.webp) | [<img src="display/entry_detail-640.webp" alt="復建主體外觀研究：月窗細部局部取景" width="240">](previews/entry_detail.webp) |
 | 西側入口 | 屋頂與外包 | 東月窗細節 |
 
 ## 範圍與證據

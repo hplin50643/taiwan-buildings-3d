@@ -2,9 +2,9 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| ![現行正面](appearance/previews/front.webp)<br>北側與入口柱廊 | ![現行背面](appearance/previews/rear.webp)<br>背面：未知部分中性 | |
+| <img src="appearance/previews/front.webp" alt="現行正面" width="240"><br>北側與入口柱廊 | <img src="appearance/previews/rear.webp" alt="現行背面" width="240"><br>背面：未知部分中性 | |
 
 [STL（不含色）](model.stl) · [現行彩色 3MF](appearance/nhriadmin-appearance.3mf) · [現行 Blender](appearance/scene.blend) · [外觀、重建與校驗](appearance/README.md) · [來源與證據](manifest.json)
 

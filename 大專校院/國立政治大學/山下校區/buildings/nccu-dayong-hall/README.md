@@ -2,7 +2,7 @@
 
 ## 模型預覽
 
-| ![長窗面](previews/front.webp) | ![未見側近似](previews/rear.webp) | ![頂視](previews/top.webp) |
+| <img src="previews/front.webp" alt="長窗面" width="240"> | <img src="previews/rear.webp" alt="未見側近似" width="240"> | <img src="previews/top.webp" alt="頂視" width="240"> |
 | :---: | :---: | :---: |
 | 長窗面 | 未見側近似 | 頂視 |
 

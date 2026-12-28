@@ -1,7 +1,8 @@
+# 政大志希樓｜下入口結構柱前面材色勘誤
+
 
 > **目前色版（2026-11-18 模型）**：本次只改 4 個原三角面的材質；現版共 1,026 面。面數以模型實際指派為準（材質索引／面數：0: Observed gray washed aggregate, approximate = 495、1: Observed light aluminum frame, approximate = 165、2: Opaque dark recess / glazing illustration = 44、3: Observed darker projecting eave and eyebrow = 116、4: UNVERIFIED roof and rear neutral = 150、5: Authored display plinth = 56）。舊統計及舊 QA 為前版歷史，不能作為現版驗證。現版檔案核對請用 [PUBLIC-MODEL-SHA256SUMS](PUBLIC-MODEL-SHA256SUMS)。
 
-政大志希樓｜下入口結構柱前面材色勘誤
 
 原 [507,509,523,525] 四面、兩完整連通共面域，y=-4.5、z3..12、|x|16.5..18，由原鋁框 index1 修正既有洗石灰 index0；不是新增配色覆蓋。六palette完全保留，外觀820／中性150／展示底56／1026原三角保持；原STL/build/既有工程檔不變，原包無OBJ，不新增。
 

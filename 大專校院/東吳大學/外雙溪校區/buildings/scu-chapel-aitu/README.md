@@ -9,9 +9,9 @@
 
 | 正斜視 | 來源角度 | 正立面 |
 | :---: | :---: | :---: |
-| ![彩色正斜視](appearance/front.webp) | ![彩色來源角度](appearance/source-angle.webp) | ![彩色正立面](appearance/elevation.webp) |
+| <img src="appearance/front.webp" alt="彩色正斜視" width="240"> | <img src="appearance/source-angle.webp" alt="彩色來源角度" width="240"> | <img src="appearance/elevation.webp" alt="彩色正立面" width="240"> |
 | 背向 | 上視 | 新外觀下載 |
-| ![彩色背向](appearance/rear.webp) | ![彩色上視](appearance/top.webp) | [3MF](appearance.3mf) · [Blender](appearance.blend) |
+| <img src="appearance/rear.webp" alt="彩色背向" width="240"> | <img src="appearance/top.webp" alt="彩色上視" width="240"> | [3MF](appearance.3mf) · [Blender](appearance.blend) |
 
 [左側](appearance/left.webp) · [右側](appearance/right.webp) · [原版同相機正斜視](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%9D%B1%E5%90%B3%E5%A4%A7%E5%AD%B8/%E5%A4%96%E9%9B%99%E6%BA%AA%E6%A0%A1%E5%8D%80/buildings/scu-chapel-aitu/appearance-review-v2/original-front.png) · [原版同相機背向](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%9D%B1%E5%90%B3%E5%A4%A7%E5%AD%B8/%E5%A4%96%E9%9B%99%E6%BA%AA%E6%A0%A1%E5%8D%80/buildings/scu-chapel-aitu/appearance-review-v2/original-rear.png)。七張新版及兩張對照均為900×800無字真網格渲染。
 

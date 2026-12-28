@@ -1,3 +1,13 @@
+# 國立成功大學｜C-Hub成大創意基地高量體
+
+## 模型預覽
+
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [<img src="display/front-640.webp" alt="正面斜視" width="240">](display/front.webp)<br>正面斜視 | [<img src="display/rear-640.webp" alt="背面斜視" width="240">](display/rear.webp)<br>背面斜視 | [<img src="display/elevation-640.webp" alt="正立面" width="240">](display/elevation.webp)<br>正立面 |
+| [<img src="display/top-640.webp" alt="頂視" width="240">](display/top.webp)<br>頂視 |  |  |
+
 ## 本次左背折面殼補色（同構件推估）
 
 本版新增15個原中性完整三角，分布於原兩個凸殼的6個左側／後側微傾斜外邊界平面，延用正面及右側既有清水混凝土代理 `#B9BFBB`。從原build_model.py上下輪廓頂點重算凸殼平面，只選三頂點全部共面的原面，不用面心或粗略區塊挑面。未選窗洞接面、玻璃背、頂面或底座。
@@ -6,15 +16,6 @@
 
 本版稽核 `appearance/qa-continuous-walls/`；原 `qa/` 及下方描述是歷史紀錄，中性範圍僅改上述15面。由模型根目錄執行重建 `python appearance/source/build_continuous_walls.py`；交換 `python appearance/source/verify_continuous_exchange.py`；四原視角／場景 `blender -b --python appearance/source/render_continuous_walls.py`；回讀 `blender -b --python appearance/source/verify_continuous_scene.py`。舊build_appearance.py不能替代新命令。ZIP無第三方照片。
 
-# 國立成功大學｜C-Hub成大創意基地高量體
-
-## 模型預覽
-
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正面斜視](display/front-640.webp)](display/front.webp)<br>正面斜視 | [![背面斜視](display/rear-640.webp)](display/rear.webp)<br>背面斜視 | [![正立面](display/elevation-640.webp)](display/elevation.webp)<br>正立面 |
-| [![頂視](display/top-640.webp)](display/top.webp)<br>頂視 |  |  |
 
 ## 現版外觀與下載
 

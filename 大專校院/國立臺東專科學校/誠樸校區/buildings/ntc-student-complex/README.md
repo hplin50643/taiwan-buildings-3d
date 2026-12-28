@@ -4,11 +4,11 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![actual STL南側](display/front-640.webp)](previews/front.webp) | [![actual STL北側](display/rear-640.webp)](previews/rear.webp) | [![頂視](display/top-640.webp)](previews/top.webp) |
+| [<img src="display/front-640.webp" alt="actual STL南側" width="240">](previews/front.webp) | [<img src="display/rear-640.webp" alt="actual STL北側" width="240">](previews/rear.webp) | [<img src="display/top-640.webp" alt="頂視" width="240">](previews/top.webp) |
 | 正面：南側 | 背面：北側 | 頂視 |
-| [![西側](display/west-640.webp)](previews/west.webp) | [![東側](display/east-640.webp)](previews/east.webp) | [![南側正立面](display/south-elevation-640.webp)](previews/south-elevation.webp) |
+| [<img src="display/west-640.webp" alt="西側" width="240">](previews/west.webp) | [<img src="display/east-640.webp" alt="東側" width="240">](previews/east.webp) | [<img src="display/south-elevation-640.webp" alt="南側正立面" width="240">](previews/south-elevation.webp) |
 | 西側 | 東側 | 南側正立面 |
-| [![北側正立面](display/north-elevation-640.webp)](previews/north-elevation.webp) |  |  |
+| [<img src="display/north-elevation-640.webp" alt="北側正立面" width="240">](previews/north-elevation.webp) |  |  |
 | 北側正立面 |  |  |
 
 國立臺東專科學校｜誠樸校區｜完整主體、簡化細部。

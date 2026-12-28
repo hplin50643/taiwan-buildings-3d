@@ -2,12 +2,15 @@
 
 **局部補色未完成：僅湖側主牆完整原平面203三角淺灰；玻璃內V草坡與低翼未完成／非全色。** partial_color_incomplete=true、fully_colored_exterior=false。同項 zhiben-library-information／count_delta=0，原山形主館加低資訊翼一群，不拆館或增套，不是2026現況精測。
 
+## 模型預覽
+
 | 模型預覽 | 模型預覽 | 模型預覽 |
-|---|---|---|
-| [![前斜視](../../../../../docs/display/catalog/6c2a290ef657043c315e0a47-640.webp)](preview.webp?raw=true)<br>**前斜視** | [![後斜視](display/rear-640.webp)](rear.webp?raw=true)<br>**後斜視** | [![正面](display/front-640.webp)](front.webp?raw=true)<br>**正面** |
-| [![背面](display/back-640.webp)](back.webp?raw=true)<br>**背面** | [![西側](display/west-640.webp)](west.webp?raw=true)<br>**西側** | [![東側](display/east-640.webp)](east.webp?raw=true)<br>**東側** |
-| [![頂視](display/top-640.webp)](top.webp?raw=true)<br>**頂視** | [![湖側完整主牆](display/entry-detail-640.webp)](entry-detail.webp?raw=true)<br>**湖側完整主牆** | [![主牆與中性窗框](display/facade-detail-640.webp)](facade-detail.webp?raw=true)<br>**主牆與中性窗框** |
-| [![中性坡屋與內V](display/roof-detail-640.webp)](roof-detail.webp?raw=true)<br>**中性坡屋與內V** | | |
+| --- | --- | --- |
+| [<img src="../../../../../docs/display/catalog/6c2a290ef657043c315e0a47-640.webp" alt="前斜視" width="240">](preview.webp?raw=true)<br>**前斜視** | [<img src="display/rear-640.webp" alt="後斜視" width="240">](rear.webp?raw=true)<br>**後斜視** | [<img src="display/front-640.webp" alt="正面" width="240">](front.webp?raw=true)<br>**正面** |
+| [<img src="display/back-640.webp" alt="背面" width="240">](back.webp?raw=true)<br>**背面** | [<img src="display/west-640.webp" alt="西側" width="240">](west.webp?raw=true)<br>**西側** | [<img src="display/east-640.webp" alt="東側" width="240">](east.webp?raw=true)<br>**東側** |
+| [<img src="display/top-640.webp" alt="頂視" width="240">](top.webp?raw=true)<br>**頂視** | [<img src="display/entry-detail-640.webp" alt="湖側完整主牆" width="240">](entry-detail.webp?raw=true)<br>**湖側完整主牆** | [<img src="display/facade-detail-640.webp" alt="主牆與中性窗框" width="240">](facade-detail.webp?raw=true)<br>**主牆與中性窗框** |
+| [<img src="display/roof-detail-640.webp" alt="中性坡屋與內V" width="240">](roof-detail.webp?raw=true)<br>**中性坡屋與內V** |  |  |
+
 
 展示圖沿用同一版模型重繪的 WebP，點圖可開啟同視角原尺寸 WebP。模型、原圖與局部補色範圍不變。
 

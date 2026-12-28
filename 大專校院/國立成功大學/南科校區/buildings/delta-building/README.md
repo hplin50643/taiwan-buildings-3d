@@ -8,17 +8,19 @@
 
 全連通共面域同材，原0混域、本次無新增混域。47原檔逐Git blob核，原工程aliases保留，無原OBJ。三展示材非已驗三料切片，未實體列印。CANOPY-RETURN來源QA為固定pending-final快照，最終獨審另檔。以下原文含「只前面」/10面等是歷史版本，本次僅上述2面例外。
 
-## 現行彩色模型預覽
+## 模型預覽
+
+### 現行彩色模型預覽
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![總覽](display/preview-640.webp)](display/preview.webp) | [![背側](display/rear-640.webp)](display/rear.webp) | [![正面](display/front-640.webp)](display/front.webp) |
+| [<img src="display/preview-640.webp" alt="總覽" width="240">](display/preview.webp) | [<img src="display/rear-640.webp" alt="背側" width="240">](display/rear.webp) | [<img src="display/front-640.webp" alt="正面" width="240">](display/front.webp) |
 | 總覽 | 背側 | 正面 |
-| [![背面](display/back-640.webp)](display/back.webp) | [![西側](display/west-640.webp)](display/west.webp) | [![東側](display/east-640.webp)](display/east.webp) |
+| [<img src="display/back-640.webp" alt="背面" width="240">](display/back.webp) | [<img src="display/west-640.webp" alt="西側" width="240">](display/west.webp) | [<img src="display/east-640.webp" alt="東側" width="240">](display/east.webp) |
 | 背面 | 西側 | 東側 |
-| [![頂面](display/top-640.webp)](top.webp) | [![入口檐口](display/entry-detail-640.webp)](entry-detail.webp) | [![主體限制](display/facade-detail-640.webp)](facade-detail.webp) |
+| [<img src="display/top-640.webp" alt="頂面" width="240">](top.webp) | [<img src="display/entry-detail-640.webp" alt="入口檐口" width="240">](entry-detail.webp) | [<img src="display/facade-detail-640.webp" alt="主體限制" width="240">](facade-detail.webp) |
 | 頂面 | 入口檐口 | 主體限制 |
-| [![屋凸](display/roof-detail-640.webp)](roof-detail.webp) |  |  |
+| [<img src="display/roof-detail-640.webp" alt="屋凸" width="240">](roof-detail.webp) |  |  |
 | 屋凸 |  |  |
 
 縮圖依現行模型重繪；點圖可放大。見[來源與影像校驗](display/README.md)。

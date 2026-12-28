@@ -1,3 +1,13 @@
+# 國立清華大學｜台達館
+
+## 模型預覽
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [<img src="appearance/../display/front-640.webp" alt="正面與來源支持區域" width="240">](appearance/../display/front.webp)<br>正面與來源支持區域 | [<img src="appearance/../display/rear-640.webp" alt="未知背牆及屋頂保持中性" width="240">](appearance/../display/rear.webp)<br>未知背牆及屋頂保持中性 |  |
+
+可點縮圖開啟無失真大圖。[現行重繪與像素校驗](appearance/display/preview-proof.json)。
+
 ## 本次低磚盒兩端補色（同構件推估）
 
 本版只新增右側下部凸磚盒的兩個完整垂直端面，共23個原中性三角（前端12面、後端11面）：y=-10及y=26，x=50..54、z=11..32，沿用外側既有橘紅磚代理 `#AD7559`。**這是同構件材料延續推估，沒有新增端面照片證據，不稱2026現況或精測材質。**
@@ -6,15 +16,6 @@
 
 本版稽核 `qa-continuous-walls/`；舊 `qa/`、`qa-shade-continuation/` 及下方說明為歷史紀錄，中性範圍只改上述23面。重建 `python appearance/source/build_continuous_walls.py`；交換 `python appearance/source/verify_continuous_exchange.py`；四原視角／場景 `blender -b --python appearance/source/render_continuous_walls.py`；回讀 `blender -b --python appearance/source/verify_continuous_scene.py`。舊build_appearance.py不能替代新命令。ZIP無第三方照片。
 
-# 國立清華大學｜台達館
-
-## 模型預覽
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正面與來源支持區域](appearance/../display/front-640.webp)](appearance/../display/front.webp)<br>正面與來源支持區域 | [![未知背牆及屋頂保持中性](appearance/../display/rear-640.webp)](appearance/../display/rear.webp)<br>未知背牆及屋頂保持中性 |  |
-
-可點縮圖開啟無失真大圖。[現行重繪與像素校驗](appearance/display/preview-proof.json)。
 
 ## 6 材質外觀版（2026-10-21）
 

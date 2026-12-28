@@ -1,14 +1,16 @@
 # 國立臺北教育大學｜泳健館
 
-## 最新彩色模型預覽
+## 模型預覽
+
+### 最新彩色模型預覽
 
 |  |  |  |
 | :---: | :---: | :---: |
-| [![正面斜視](appearance/display/front-640.webp)](appearance/front.webp) | [![背面斜視](appearance/display/rear-640.webp)](appearance/rear.webp) | [![正立面](appearance/display/elevation-640.webp)](appearance/elevation.webp) |
+| [<img src="appearance/display/front-640.webp" alt="正面斜視" width="240">](appearance/front.webp) | [<img src="appearance/display/rear-640.webp" alt="背面斜視" width="240">](appearance/rear.webp) | [<img src="appearance/display/elevation-640.webp" alt="正立面" width="240">](appearance/elevation.webp) |
 | 正面斜視 | 背面斜視 | 正立面 |
-| [![右前斜視](appearance/display/source-angle-640.webp)](appearance/source-angle.webp) | [![左側](appearance/display/left-640.webp)](appearance/left.webp) | [![右側](appearance/display/right-640.webp)](appearance/right.webp) |
+| [<img src="appearance/display/source-angle-640.webp" alt="右前斜視" width="240">](appearance/source-angle.webp) | [<img src="appearance/display/left-640.webp" alt="左側" width="240">](appearance/left.webp) | [<img src="appearance/display/right-640.webp" alt="右側" width="240">](appearance/right.webp) |
 | 右前斜視 | 左側 | 右側 |
-| [![俯視](appearance/display/top-640.webp)](appearance/top.webp) |  |  |
+| [<img src="appearance/display/top-640.webp" alt="俯視" width="240">](appearance/top.webp) |  |  |
 | 俯視 |  |  |
 
 點圖可開啟無失真的全尺寸 WebP。

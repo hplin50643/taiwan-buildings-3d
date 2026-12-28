@@ -5,14 +5,14 @@
 點縮圖可看原尺寸無損 WebP。最後三張是裁切細節，非全景圖。
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
-|:---:|:---:|:---:|
-| [![透視](display/preview-640.webp)](display/preview-lossless.webp) | [![背面](display/rear-640.webp)](display/rear-lossless.webp) | [![南向](display/south-640.webp)](display/south-lossless.webp) |
+| :---: | :---: | :---: |
+| [<img src="display/preview-640.webp" alt="透視" width="240">](display/preview-lossless.webp) | [<img src="display/rear-640.webp" alt="背面" width="240">](display/rear-lossless.webp) | [<img src="display/south-640.webp" alt="南向" width="240">](display/south-lossless.webp) |
 | 透視 | 背面 | 南向 |
-| [![北向](display/north-640.webp)](display/north-lossless.webp) | [![西向](display/west-640.webp)](display/west-lossless.webp) | [![東向](display/east-640.webp)](display/east-lossless.webp) |
+| [<img src="display/north-640.webp" alt="北向" width="240">](display/north-lossless.webp) | [<img src="display/west-640.webp" alt="西向" width="240">](display/west-lossless.webp) | [<img src="display/east-640.webp" alt="東向" width="240">](display/east-lossless.webp) |
 | 北向 | 西向 | 東向 |
-| [![俯視](display/top-640.webp)](display/top-lossless.webp) | [![守衛室細節](display/guard-detail-640.webp)](display/guard-detail-lossless.webp) | [![曲牆字樣](display/name-wall-detail-640.webp)](display/name-wall-detail-lossless.webp) |
+| [<img src="display/top-640.webp" alt="俯視" width="240">](display/top-lossless.webp) | [<img src="display/guard-detail-640.webp" alt="守衛室細節" width="240">](display/guard-detail-lossless.webp) | [<img src="display/name-wall-detail-640.webp" alt="曲牆字樣" width="240">](display/name-wall-detail-lossless.webp) |
 | 俯視 | 守衛室細節 | 曲牆字樣 |
-| [![塔柱細節](display/tower-detail-640.webp)](display/tower-detail-lossless.webp) |  |  |
+| [<img src="display/tower-detail-640.webp" alt="塔柱細節" width="240">](display/tower-detail-lossless.webp) |  |  |
 | 塔柱細節 |  |  |
 
 ## 範圍與交付

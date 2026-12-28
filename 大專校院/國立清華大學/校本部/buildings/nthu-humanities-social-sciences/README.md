@@ -2,12 +2,15 @@
 
 **局部補色未完成：僅冠前、前鐘亭柱及兩斜檐鼻端灰色；塔身、主牆與其餘未知面未完成。跨年代外觀近似，非2026全貌。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。同項目`nthu-humanities-social-sciences`／`count_delta=0`，不新增套數。
 
+## 模型預覽
+
 | 視角一 | 視角二 | 視角三 |
-|---|---|---|
-| [![前斜視](display/preview-640.webp)](preview.webp)<br>前斜視 | [![後斜視](display/rear-640.webp)](rear.webp)<br>後斜視 | [![正面](display/front-640.webp)](front.webp)<br>正面 |
-| [![背面](display/back-640.webp)](back.webp)<br>背面 | [![西側](display/west-640.webp)](west.webp)<br>西側 | [![東側](display/east-640.webp)](east.webp)<br>東側 |
-| [![頂視](display/top-640.webp)](top.webp)<br>頂視 | [![真檐鼻](display/entry-detail-640.webp)](entry-detail.webp)<br>真檐鼻 | [![塔冠柱](display/facade-detail-640.webp)](facade-detail.webp)<br>塔冠柱 |
-| [![未知屋面](display/roof-detail-640.webp)](roof-detail.webp)<br>未知屋面 | | |
+| --- | --- | --- |
+| [<img src="display/preview-640.webp" alt="前斜視" width="240">](preview.webp)<br>前斜視 | [<img src="display/rear-640.webp" alt="後斜視" width="240">](rear.webp)<br>後斜視 | [<img src="display/front-640.webp" alt="正面" width="240">](front.webp)<br>正面 |
+| [<img src="display/back-640.webp" alt="背面" width="240">](back.webp)<br>背面 | [<img src="display/west-640.webp" alt="西側" width="240">](west.webp)<br>西側 | [<img src="display/east-640.webp" alt="東側" width="240">](east.webp)<br>東側 |
+| [<img src="display/top-640.webp" alt="頂視" width="240">](top.webp)<br>頂視 | [<img src="display/entry-detail-640.webp" alt="真檐鼻" width="240">](entry-detail.webp)<br>真檐鼻 | [<img src="display/facade-detail-640.webp" alt="塔冠柱" width="240">](facade-detail.webp)<br>塔冠柱 |
+| [<img src="display/roof-detail-640.webp" alt="未知屋面" width="240">](roof-detail.webp)<br>未知屋面 |  |  |
+
 
 ## 材色範圍
 

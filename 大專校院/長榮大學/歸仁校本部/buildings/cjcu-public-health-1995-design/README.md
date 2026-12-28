@@ -1,13 +1,15 @@
 # 長榮公共衛生學院大樓｜1995 年歷史設計模型
 
-## 模型實際渲染
+<a name="模型實際渲染"></a>
+
+## 模型預覽
 
 | 西南全景 | 東北全景 | 南向 |
 | --- | --- | --- |
-| ![西南](preview.webp) | ![東北](rear.webp) | ![南向](south.webp) |
-| ![北向](north.webp) | ![西向](west.webp) | ![東向](east.webp) |
-| ![屋頂](top.webp) | ![西入口細節](entrance-detail.webp) | ![東翼屋頂細節](rooflight-detail.webp) |
-| ![內庭細節](corner-detail.webp) | 內庭與西入口採背襯幾何表達 | 全部圖片由本包 mesh 實際渲染 |
+| <img src="preview.webp" alt="西南" width="240"> | <img src="rear.webp" alt="東北" width="240"> | <img src="south.webp" alt="南向" width="240"> |
+| <img src="north.webp" alt="北向" width="240"> | <img src="west.webp" alt="西向" width="240"> | <img src="east.webp" alt="東向" width="240"> |
+| <img src="top.webp" alt="屋頂" width="240"> | <img src="entrance-detail.webp" alt="西入口細節" width="240"> | <img src="rooflight-detail.webp" alt="東翼屋頂細節" width="240"> |
+| <img src="corner-detail.webp" alt="內庭細節" width="240"> | 內庭與西入口採背襯幾何表達 | 全部圖片由本包 mesh 實際渲染 |
 
 ## 範圍與交付
 

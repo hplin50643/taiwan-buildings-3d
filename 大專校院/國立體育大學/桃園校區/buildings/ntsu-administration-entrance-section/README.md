@@ -4,7 +4,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面](../../../../../docs/display/catalog/2b697a8b7b45063fc616dd66-640.webp)](previews/front.webp?raw=true)<br>正面 | [![背面](previews/rear.webp)](previews/rear.webp?raw=true)<br>背面 |  |
+| [<img src="../../../../../docs/display/catalog/2b697a8b7b45063fc616dd66-640.webp" alt="正面" width="240">](previews/front.webp?raw=true)<br>正面 | [<img src="previews/rear.webp" alt="背面" width="240">](previews/rear.webp?raw=true)<br>背面 |  |
 
 **範圍：局部段，非全棟。此為自建可列印外觀近似，不是測繪成果。**
 

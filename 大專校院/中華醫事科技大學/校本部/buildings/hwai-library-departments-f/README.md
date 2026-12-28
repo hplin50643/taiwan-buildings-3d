@@ -4,7 +4,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![東端瓦帽](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>東端瓦帽 | [![後側保持中性](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>後側保持中性 |  |
+| [<img src="appearance/display/front-640.webp" alt="東端瓦帽" width="240">](appearance/previews/front.webp)<br>東端瓦帽 | [<img src="appearance/display/rear-640.webp" alt="後側保持中性" width="240">](appearance/previews/rear.webp)<br>後側保持中性 |  |
 
 可點縮圖開啟無失真大圖；圖片與現行模型重繪的 RGBA 像素及尺寸一致。[校驗與歷史來源](appearance/display/preview-proof.json)。
 

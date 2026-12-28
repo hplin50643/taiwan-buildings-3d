@@ -4,7 +4,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![實際 STL 正面斜視](display/front-640.webp)](previews/front.webp)<br>正面斜視 | [![實際 STL 背面斜視](display/rear-640.webp)](previews/rear.webp)<br>背面斜視 | [![俯視圖](display/top-640.webp)](previews/top.webp)<br>俯視圖 |
+| [<img src="display/front-640.webp" alt="實際 STL 正面斜視" width="240">](previews/front.webp)<br>正面斜視 | [<img src="display/rear-640.webp" alt="實際 STL 背面斜視" width="240">](previews/rear.webp)<br>背面斜視 | [<img src="display/top-640.webp" alt="俯視圖" width="240">](previews/top.webp)<br>俯視圖 |
 
 正式交付版 2.0.0。本包以已通過獨立技術審查的 2.0.0-rc3 為基線，原始 STL、Blend、六張 PNG、建構／驗證程式、參數與數值證據均保持不變。僅新增[獨立審查摘要](ncku-west-pavilion-v2-independent-review.md)，更新交付說明與完整性清單。未做實體試印。
 

@@ -4,9 +4,9 @@
 
 | 正面斜視 | 左側斜視 | 右側斜視 |
 | :---: | :---: | :---: |
-| ![現行正面](front-current.webp) | ![現行左側](left-current.webp) | ![現行右側](right-current.webp) |
-| 背面斜視 | 頂視 | |
-| ![現行背面](rear-current.webp) | ![現行頂視](top-current.webp) | |
+| <img src="front-current.webp" alt="現行正面" width="240"> | <img src="left-current.webp" alt="現行左側" width="240"> | <img src="right-current.webp" alt="現行右側" width="240"> |
+| 背面斜視 | 頂視 |  |
+| <img src="rear-current.webp" alt="現行背面" width="240"> | <img src="top-current.webp" alt="現行頂視" width="240"> |  |
 
 [彩色 3MF](appearance.3mf) · [可編輯 Blender](scene.blend) · [STL（不含色）](model.stl) · [渲染驗證](render-proof.json) · [當前校驗表](SHA256SUMS)
 

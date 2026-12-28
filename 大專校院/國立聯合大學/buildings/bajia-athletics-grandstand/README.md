@@ -3,10 +3,10 @@
 ## 模型預覽
 
 
-| [![正面與來源支持區域](display/front-640.webp)](display/front.webp) | [![背面，背牆中性、棚背為同材料推估](display/rear-640.webp)](display/rear.webp) | [![正立面](display/elevation-640.webp)](display/elevation.webp) |
+| [<img src="display/front-640.webp" alt="正面與來源支持區域" width="240">](display/front.webp) | [<img src="display/rear-640.webp" alt="背面，背牆中性、棚背為同材料推估" width="240">](display/rear.webp) | [<img src="display/elevation-640.webp" alt="正立面" width="240">](display/elevation.webp) |
 | :---: | :---: | :---: |
 | 正面與來源支持區域 | 背面，背牆中性、棚背為同材料推估 | 正立面 |
-| [![頂視](display/top-640.webp)](display/top.webp) |  |  |
+| [<img src="display/top-640.webp" alt="頂視" width="240">](display/top.webp) |  |  |
 | 頂視 |  |  |
 
 ## 現行外觀版（六種顯示材質）

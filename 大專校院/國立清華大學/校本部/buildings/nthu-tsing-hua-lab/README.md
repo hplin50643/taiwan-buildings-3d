@@ -1,3 +1,13 @@
+# 國立清華大學｜清華實驗室
+
+## 模型預覽
+
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [<img src="appearance/display/front-640.webp" alt="正面" width="240">](appearance/previews/front.webp)<br>正面 | [<img src="appearance/display/rear-640.webp" alt="背面（下層側背 4 面同材質延伸為推估）" width="240">](appearance/previews/rear.webp)<br>背面（下層側背 4 面同材質延伸為推估） | [<img src="appearance/display/elevation-640.webp" alt="正立面" width="240">](appearance/previews/elevation.webp)<br>正立面 |
+| [<img src="appearance/display/top-640.webp" alt="頂視" width="240">](appearance/previews/top.webp)<br>頂視 |  |  |
+
 ## 本次下層側背牆補色（同構件推估）
 
 本版新增4個原中性完整三角面：下層本體左側 x=-59 與後側 y=38，均嚴限 z=3..31，沿用正面與右側既有深褐砌牆代理 `#61534C`。上層外包從 z=31 起有原幾何界線，未跨到粉磚／白帶混合立面。**新增兩牆是同構件材質連續性推估，沒有新左側／後側照片證據，非2026現況核實。**
@@ -6,15 +16,6 @@
 
 本版稽核 `qa-continuous-walls/`；原 `qa/` 及下方描述為歷史紀錄，中性範圍只更新上述4面。重建 `python appearance/source/build_continuous_walls.py`；交換 `python appearance/source/verify_continuous_exchange.py`；四原視角與場景 `blender -b --python appearance/source/render_continuous_walls.py`；回讀 `blender -b --python appearance/source/verify_continuous_scene.py`。歷史build_appearance.py不能替代新命令。ZIP無第三方照片。
 
-# 國立清華大學｜清華實驗室
-
-## 模型預覽
-
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面 | [![背面（下層側背 4 面同材質延伸為推估）](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面（下層側背 4 面同材質延伸為推估） | [![正立面](appearance/display/elevation-640.webp)](appearance/previews/elevation.webp)<br>正立面 |
-| [![頂視](appearance/display/top-640.webp)](appearance/previews/top.webp)<br>頂視 |  |  |
 
 ## 6 材質外觀版（2026-10-21）
 

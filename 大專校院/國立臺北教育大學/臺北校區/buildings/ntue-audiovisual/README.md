@@ -4,16 +4,19 @@
 
 **現行局部補色：右端完整牆 8 面、獨立前柱正面 2 面、右側短面 5 面為暖磚紅；其餘 1,201 面中性。主牆、入口與窗背未完成，並非全棟補色。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。同項 `ntue-audiovisual`／`count_delta=0`，臺北校區。原單館範圍不變，並非校園全體。20261103處理日期非拍攝日期。
 
+## 模型預覽
+
 |  |  |  |
 | :---: | :---: | :---: |
-| [![前斜視](appearance/display/preview-640.webp)](appearance/preview.webp) | [![後斜視](appearance/display/rear-640.webp)](appearance/rear.webp) | [![正面](appearance/display/front-640.webp)](appearance/front.webp) |
+| [<img src="appearance/display/preview-640.webp" alt="前斜視" width="240">](appearance/preview.webp) | [<img src="appearance/display/rear-640.webp" alt="後斜視" width="240">](appearance/rear.webp) | [<img src="appearance/display/front-640.webp" alt="正面" width="240">](appearance/front.webp) |
 | 前斜視 | 後斜視 | 正面 |
-| [![背面](appearance/display/back-640.webp)](appearance/back.webp) | [![西側](appearance/display/west-640.webp)](appearance/west.webp) | [![東側](appearance/display/east-640.webp)](appearance/east.webp) |
+| [<img src="appearance/display/back-640.webp" alt="背面" width="240">](appearance/back.webp) | [<img src="appearance/display/west-640.webp" alt="西側" width="240">](appearance/west.webp) | [<img src="appearance/display/east-640.webp" alt="東側" width="240">](appearance/east.webp) |
 | 背面 | 西側 | 東側 |
-| [![頂視](appearance/display/top-640.webp)](appearance/top.webp) | [![獨立磚柱與原開口](appearance/display/entry-detail-640.webp)](appearance/entry-detail.webp) | [![右端完整磚域](appearance/display/facade-detail-640.webp)](appearance/facade-detail.webp) |
+| [<img src="appearance/display/top-640.webp" alt="頂視" width="240">](appearance/top.webp) | [<img src="appearance/display/entry-detail-640.webp" alt="獨立磚柱與原開口" width="240">](appearance/entry-detail.webp) | [<img src="appearance/display/facade-detail-640.webp" alt="右端完整磚域" width="240">](appearance/facade-detail.webp) |
 | 頂視 | 獨立磚柱與原開口 | 右端完整磚域 |
-| [![中性屋緣與原牆](appearance/display/roof-detail-640.webp)](appearance/roof-detail.webp) |  |  |
+| [<img src="appearance/display/roof-detail-640.webp" alt="中性屋緣與原牆" width="240">](appearance/roof-detail.webp) |  |  |
 | 中性屋緣與原牆 |  |  |
+
 
 點圖可查看無失真的全尺寸 WebP。[現行圖檔與校驗說明](CHECKSUM-SCOPE.md)。
 

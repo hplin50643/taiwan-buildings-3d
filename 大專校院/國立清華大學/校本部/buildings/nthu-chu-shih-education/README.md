@@ -1,3 +1,13 @@
+# 國立清華大學｜竹師教育學院大樓
+
+## 模型預覽
+
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [<img src="appearance/display/front-640.webp" alt="正面" width="240">](appearance/previews/front.webp)<br>正面 | [<img src="appearance/display/rear-640.webp" alt="背面（背牆中性、原鋼桁構件有限補色）" width="240">](appearance/previews/rear.webp)<br>背面（背牆中性、原鋼桁構件有限補色） | [<img src="appearance/display/elevation-640.webp" alt="正立面" width="240">](appearance/previews/elevation.webp)<br>正立面 |
+| [<img src="appearance/display/top-640.webp" alt="頂視" width="240">](appearance/previews/top.webp)<br>頂視 |  |  |
+
 ## 本次低白附樓小窗垂直窗頰補色（同構件推估）
 
 僅四扇原離散小窗的左右垂直窗頰延伸既有暖白，共 8 個矩形、16 面。每面全頂點受原窗開口 x=51/60±1.4、y=-59..-58、z=9..12/19..22 限制。窗玻璃背、水平窗台／窗頭均不動，不新增面或材質。
@@ -6,15 +16,6 @@
 
 現行 QA 見 `qa-continuous-walls/`；舊 QA 與來源限制保留。重建 `python appearance/source/build_continuous_walls.py`；交換核驗 `python appearance/source/verify_continuous_exchange.py`；渲染 `blender -b --python appearance/source/render_continuous_walls.py`；回讀 `blender -b --python appearance/source/verify_continuous_scene.py`。直接用歷史分類器會回復舊配色。ZIP 不含第三方照片，未做實體試印。
 
-# 國立清華大學｜竹師教育學院大樓
-
-## 模型預覽
-
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面 | [![背面（背牆中性、原鋼桁構件有限補色）](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面（背牆中性、原鋼桁構件有限補色） | [![正立面](appearance/display/elevation-640.webp)](appearance/previews/elevation.webp)<br>正立面 |
-| [![頂視](appearance/display/top-640.webp)](appearance/previews/top.webp)<br>頂視 |  |  |
 
 ## 6 材質外觀版（2026-10-21）
 

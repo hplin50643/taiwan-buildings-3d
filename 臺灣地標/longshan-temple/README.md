@@ -2,15 +2,17 @@
 
 十張圖沿用現有屋面補色模型的原視角。點縮圖可看 1200 × 900 無損 WebP。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+## 模型預覽
+
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| [![前斜視](../../docs/display/catalog/a3b084706d4bd4270ab5a8e5-640.webp)](display/preview.webp) | [![後斜視](display/rear-640.webp)](display/rear.webp) | [![前面](display/front-640.webp)](display/front.webp) |
+| [<img src="../../docs/display/catalog/a3b084706d4bd4270ab5a8e5-640.webp" alt="前斜視" width="240">](display/preview.webp) | [<img src="display/rear-640.webp" alt="後斜視" width="240">](display/rear.webp) | [<img src="display/front-640.webp" alt="前面" width="240">](display/front.webp) |
 | 前斜視 | 後斜視 | 前面 |
-| [![背面](display/back-640.webp)](display/back.webp) | [![左側](display/west-640.webp)](display/west.webp) | [![右側](display/east-640.webp)](display/east.webp) |
+| [<img src="display/back-640.webp" alt="背面" width="240">](display/back.webp) | [<img src="display/west-640.webp" alt="左側" width="240">](display/west.webp) | [<img src="display/east-640.webp" alt="右側" width="240">](display/east.webp) |
 | 背面 | 左側 | 右側 |
-| [![頂視](display/top-640.webp)](display/top.webp) | [![三川殿前面](display/entry-detail-640.webp)](display/entry-detail.webp) | [![鐘鼓塔](display/facade-detail-640.webp)](display/facade-detail.webp) |
+| [<img src="display/top-640.webp" alt="頂視" width="240">](display/top.webp) | [<img src="display/entry-detail-640.webp" alt="三川殿前面" width="240">](display/entry-detail.webp) | [<img src="display/facade-detail-640.webp" alt="鐘鼓塔" width="240">](display/facade-detail.webp) |
 | 頂視 | 三川殿前面 | 鐘鼓塔 |
-| [![中殿屋坡](display/roof-detail-640.webp)](display/roof-detail.webp) |  |  |
+| [<img src="display/roof-detail-640.webp" alt="中殿屋坡" width="240">](display/roof-detail.webp) |  |  |
 | 中殿屋坡 |  |  |
 
 ## 補色範圍與可信度

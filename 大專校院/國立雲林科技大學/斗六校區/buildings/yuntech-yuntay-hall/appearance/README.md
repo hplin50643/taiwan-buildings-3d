@@ -2,10 +2,12 @@
 
 直接在原有 **12,890 三角面／6,445 頂點**配置材質，不改座標、面序、幾何或原 STL 位元，不細分，也不增加模型包數。這是既有有界縮模的外觀改版，不是重新測繪或新增建築。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+## 模型預覽
+
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| [![曲面正立面](display/front-640.webp)](previews/front.webp)<br>曲面正立面 | [![後方直角翼保持中性](display/rear-640.webp)](previews/rear.webp)<br>後方直角翼保持中性 | [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |
-| [![頂視](display/top-640.webp)](previews/top.webp)<br>頂視 |  |  |
+| [<img src="display/front-640.webp" alt="曲面正立面" width="240">](previews/front.webp)<br>曲面正立面 | [<img src="display/rear-640.webp" alt="後方直角翼保持中性" width="240">](previews/rear.webp)<br>後方直角翼保持中性 | [<img src="display/elevation-640.webp" alt="正立面" width="240">](previews/elevation.webp)<br>正立面 |
+| [<img src="display/top-640.webp" alt="頂視" width="240">](previews/top.webp)<br>頂視 |  |  |
 
 現行 WebP 大圖與本版模型重新渲染的 RGBA 像素及尺寸一致；可點縮圖放大。[校驗資料](display/preview-proof.json)包含原 PNG 與固定歷史檔案。 [原版渲染紀錄](https://github.com/hplin50643/taiwan-buildings-3d/blob/a04601281a886fc44aa8871dbc7504f38991e705/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%9B%B2%E6%9E%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%96%97%E5%85%AD%E6%A0%A1%E5%8D%80/buildings/yuntech-yuntay-hall/appearance/qa/render-manifest.json)記錄來源 PNG 的尺寸與檔案雜湊。若需重建畫面，先複製整套至暫存，在暫存的模型根目錄執行原渲染命令，再從現行發布的 appearance 目錄執行 `python verify_display.py --replay <暫存的appearance目錄>`（需 Pillow）。中間 PNG 不必加入儲存庫。
 

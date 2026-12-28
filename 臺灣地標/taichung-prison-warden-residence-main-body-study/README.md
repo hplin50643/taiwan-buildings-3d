@@ -4,11 +4,11 @@
 
 點縮圖可看 1200 × 900 無損 WebP。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| [![典獄官舍主體外觀近似](../../docs/display/catalog/41f8da7ed49d8a1ef15aa86d-640.webp)](display/front.webp) | [![典獄官舍主立面](display/front_elevation-640.webp)](display/front_elevation.webp) | [![後側局部由復原圖推定，非全景現況核實](display/rear-640.webp)](display/rear.webp) |
+| [<img src="../../docs/display/catalog/41f8da7ed49d8a1ef15aa86d-640.webp" alt="典獄官舍主體外觀近似" width="240">](display/front.webp) | [<img src="display/front_elevation-640.webp" alt="典獄官舍主立面" width="240">](display/front_elevation.webp) | [<img src="display/rear-640.webp" alt="後側局部由復原圖推定，非全景現況核實" width="240">](display/rear.webp) |
 | 前側主體 | 主立面 | 後側（部分依圖推定） |
-| [![洋館端側，部分開口依圖推定](display/left_end-640.webp)](display/left_end.webp) | [![兩個相接四坡屋頂](display/top-640.webp)](display/top.webp) | [![主玄關局部](display/entry_detail-640.webp)](display/entry_detail.webp) |
+| [<img src="display/left_end-640.webp" alt="洋館端側，部分開口依圖推定" width="240">](display/left_end.webp) | [<img src="display/top-640.webp" alt="兩個相接四坡屋頂" width="240">](display/top.webp) | [<img src="display/entry_detail-640.webp" alt="主玄關局部" width="240">](display/entry_detail.webp) |
 | 洋館端側 | 兩館屋頂與緣廊 | 主玄關局部 |
 
 ## 2. 範圍與證據界線

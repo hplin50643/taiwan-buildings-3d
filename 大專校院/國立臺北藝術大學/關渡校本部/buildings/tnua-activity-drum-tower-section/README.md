@@ -4,12 +4,15 @@
 
 **僅活動中心鼓樓局部，不是鐘樓、完整活動中心、池塘或廣場。保留原相反角度外觀近似與人工截斷。**
 
+## 模型預覽
+
 | 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| ![前斜視](preview.webp) | ![後斜視](rear.webp) | ![正面](front.webp) |
-| ![背面](back.webp) | ![西側](west.webp) | ![東側](east.webp) |
-| ![頂視](top.webp) | ![上層位置](entry-detail.webp) | ![突出上山牆](facade-detail.webp) |
-| ![屋頂中性範圍](roof-detail.webp) | | |
+| --- | --- | --- |
+| <img src="preview.webp" alt="前斜視" width="240"> | <img src="rear.webp" alt="後斜視" width="240"> | <img src="front.webp" alt="正面" width="240"> |
+| <img src="back.webp" alt="背面" width="240"> | <img src="west.webp" alt="西側" width="240"> | <img src="east.webp" alt="東側" width="240"> |
+| <img src="top.webp" alt="頂視" width="240"> | <img src="entry-detail.webp" alt="上層位置" width="240"> | <img src="facade-detail.webp" alt="突出上山牆" width="240"> |
+| <img src="roof-detail.webp" alt="屋頂中性範圍" width="240"> |  |  |
+
 
 ## 材色範圍
 

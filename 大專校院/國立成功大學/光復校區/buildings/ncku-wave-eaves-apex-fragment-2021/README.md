@@ -4,10 +4,10 @@
 
 <a name="五個真實網格視圖"></a>
 
-| [![波簷高尖峰上部木格片段的實際網格預覽](previews/front-640.webp)](previews/front.webp) | [![背斜視](previews/rear-640.webp)](previews/rear.webp) | [![投影正視](previews/elevation-640.webp)](previews/elevation.webp) |
+| [<img src="previews/front-640.webp" alt="波簷高尖峰上部木格片段的實際網格預覽" width="240">](previews/front.webp) | [<img src="previews/rear-640.webp" alt="背斜視" width="240">](previews/rear.webp) | [<img src="previews/elevation-640.webp" alt="投影正視" width="240">](previews/elevation.webp) |
 | :---: | :---: | :---: |
 | 正斜視 | 背斜視 | 投影正視 |
-| [![俯視（淺深度估計）](previews/top-640.webp)](previews/top.webp) | [![左斜視](previews/left_oblique-640.webp)](previews/left_oblique.webp) |  |
+| [<img src="previews/top-640.webp" alt="俯視（淺深度估計）" width="240">](previews/top.webp) | [<img src="previews/left_oblique-640.webp" alt="左斜視" width="240">](previews/left_oblique.webp) |  |
 | 俯視（淺深度估計） | 左斜視 |  |
 
 > **有界木格片段，不是完整亭，也不是完整雙曲面。** 藍色底座、立柱與帽蓋全部是截斷展示支架，不是現場基礎或實際腳座。

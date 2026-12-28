@@ -4,13 +4,13 @@
 
 以下為現行補色模型的 WebP 縮圖，點圖可查看全尺寸。
 
-| | | |
+|  |  |  |
 | :---: | :---: | :---: |
-| [![代表角度](display/homepage-three-quarter-640.webp)](display/homepage-three-quarter.webp) | [![南面](display/front-640.webp)](display/front.webp) | [![北面](display/rear-640.webp)](display/rear.webp) |
+| [<img src="display/homepage-three-quarter-640.webp" alt="代表角度" width="240">](display/homepage-three-quarter.webp) | [<img src="display/front-640.webp" alt="南面" width="240">](display/front.webp) | [<img src="display/rear-640.webp" alt="北面" width="240">](display/rear.webp) |
 | 代表角度 | 南面 | 北面 |
-| [![西側](display/side-640.webp)](display/side.webp) | [![入口](display/entry-640.webp)](display/entry.webp) | [![庭院](display/garden-640.webp)](display/garden.webp) |
+| [<img src="display/side-640.webp" alt="西側" width="240">](display/side.webp) | [<img src="display/entry-640.webp" alt="入口" width="240">](display/entry.webp) | [<img src="display/garden-640.webp" alt="庭院" width="240">](display/garden.webp) |
 | 西側 | 入口 | 庭院 |
-| [![鳥瞰](display/aerial-640.webp)](display/aerial.webp) | [![上視](display/top-640.webp)](display/top.webp) | [![屋面](display/roof-640.webp)](display/roof.webp) |
+| [<img src="display/aerial-640.webp" alt="鳥瞰" width="240">](display/aerial.webp) | [<img src="display/top-640.webp" alt="上視" width="240">](display/top.webp) | [<img src="display/roof-640.webp" alt="屋面" width="240">](display/roof.webp) |
 | 鳥瞰 | 上視 | 屋面 |
 
 [彩色 3MF](appearance.3mf) · [彩色 Blender](appearance.blend) · [無色列印 STL](model.stl)

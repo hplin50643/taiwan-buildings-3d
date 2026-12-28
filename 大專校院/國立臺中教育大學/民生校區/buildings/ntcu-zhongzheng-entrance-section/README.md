@@ -8,8 +8,8 @@
 
 | 現版模型預覽 | 現版模型預覽 | 現版模型預覽 |
 | :---: | :---: | :---: |
-| ![前斜視／正面](previews/color-20261118/front.webp)<br>前斜視／正面 | ![後斜視](previews/rear.webp)<br>後斜視 | ![立面](previews/elevation.webp)<br>立面 |
-| ![頂視](previews/top.webp)<br>頂視 | ![左側](previews/left.webp)<br>左側 | ![右側](previews/right.webp)<br>右側 |
+| <img src="previews/color-20261118/front.webp" alt="前斜視／正面" width="240"><br>前斜視／正面 | <img src="previews/rear.webp" alt="後斜視" width="240"><br>後斜視 | <img src="previews/elevation.webp" alt="立面" width="240"><br>立面 |
+| <img src="previews/top.webp" alt="頂視" width="240"><br>頂視 | <img src="previews/left.webp" alt="左側" width="240"><br>左側 | <img src="previews/right.webp" alt="右側" width="240"><br>右側 |
 
 3MF 交付版僅補一個物件預設材質索引，嚴格 SDK 可讀取並在私有副本改色存回重開；原逐面色值、網格、Blender 與預覽不變。[公開相容化程式](source/normalize_3mf_compat.py)可重做此格式步驟。舊查核僅為建模檔案歷史，本版嚴格互通以新版相容性查核為準。
 

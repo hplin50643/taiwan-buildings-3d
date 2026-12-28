@@ -1,16 +1,19 @@
 # 臺大社會社工館｜局部結構面參考補灰
 
+## 模型預覽
+
+| 現版模型預覽 | 現版模型預覽 | 現版模型預覽 |
+| :---: | :---: | :---: |
+| [<img src="display/front-640.webp" alt="前斜視" width="240">](previews/front.webp)<br>前斜視 | [<img src="display/rear-640.webp" alt="後斜視" width="240">](previews/rear.webp)<br>後斜視 | [<img src="display/elevation-640.webp" alt="正立面" width="240">](previews/elevation.webp)<br>正立面 |
+| [<img src="display/left-640.webp" alt="左側" width="240">](previews/left.webp)<br>左側 | [<img src="display/right-640.webp" alt="右側" width="240">](previews/right.webp)<br>右側 | [<img src="display/top-640.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視 |
+| [<img src="display/band-undersides-detail-640.webp" alt="水平帶底面細節" width="240">](previews/band-undersides-detail.webp)<br>水平帶底面細節 |  |  |
+
 ## 2026-11-18 限定補色版
 
 三道原水平帶底面的 6 個原三角，沿用低飽和灰。本次不增加套數、不改原始 STL 幾何，未補部位不代表實景材色。未實體試印。
 
 [彩色 3MF](model-colored.3mf) · [可編輯 Blend](scene.blend) · [原 STL](model.stl) · [本版 3MF 相容性查核](3MF-COMPATIBILITY-QA.json) · [原建模與場景查核（歷史）](https://github.com/hplin50643/taiwan-buildings-3d/blob/7bae33932c6f065ff8bb0af5b5b210c43921bb21/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-sociology-social-work/independent-verification.json) · [現行檔案清單](display/release-files.json) · [SHA256SUMS](SHA256SUMS)
 
-| 現版模型預覽 | 現版模型預覽 | 現版模型預覽 |
-| :---: | :---: | :---: |
-| [![前斜視](display/front-640.webp)](previews/front.webp)<br>前斜視 | [![後斜視](display/rear-640.webp)](previews/rear.webp)<br>後斜視 | [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |
-| [![左側](display/left-640.webp)](previews/left.webp)<br>左側 | [![右側](display/right-640.webp)](previews/right.webp)<br>右側 | [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 |
-| [![水平帶底面細節](display/band-undersides-detail-640.webp)](previews/band-undersides-detail.webp)<br>水平帶底面細節 |  |  |
 
 先前的 3MF 相容化僅補一個物件預設材質索引，嚴格 SDK 可讀取並在私有副本改色存回重開；原逐面色值、網格、Blender 與預覽不變。[公開相容化程式](source/normalize_3mf_compat.py)可重做此格式步驟。舊查核僅為建模檔案歷史，本版嚴格互通以新版相容性查核為準。
 

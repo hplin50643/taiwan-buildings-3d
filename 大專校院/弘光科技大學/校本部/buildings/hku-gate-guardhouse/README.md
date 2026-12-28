@@ -4,10 +4,10 @@
 
 | 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| [![總覽](../../../../../docs/display/catalog/a1ca1eeece9f9ae09a98a035-640.webp)](preview.webp?raw=true)<br>總覽 | [![背側](../../../../../docs/display/hku/hku-gate-guardhouse/rear-640.webp)](rear.webp?raw=true)<br>背側 | [![正面](../../../../../docs/display/hku/hku-gate-guardhouse/front-640.webp)](front.webp?raw=true)<br>正面 |
-| [![背面](../../../../../docs/display/hku/hku-gate-guardhouse/back-640.webp)](back.webp?raw=true)<br>背面 | [![西側](../../../../../docs/display/hku/hku-gate-guardhouse/west-640.webp)](west.webp?raw=true)<br>西側 | [![東側](../../../../../docs/display/hku/hku-gate-guardhouse/east-640.webp)](east.webp?raw=true)<br>東側 |
-| [![頂面](../../../../../docs/display/hku/hku-gate-guardhouse/top-640.webp)](top.webp?raw=true)<br>頂面 | [![前弧外面](../../../../../docs/display/hku/hku-gate-guardhouse/entry-detail-640.webp)](entry-detail.webp?raw=true)<br>前弧外面 | [![右弧交接](../../../../../docs/display/hku/hku-gate-guardhouse/facade-detail-640.webp)](facade-detail.webp?raw=true)<br>右弧交接 |
-| [![弧帶頂底](../../../../../docs/display/hku/hku-gate-guardhouse/roof-detail-640.webp)](roof-detail.webp?raw=true)<br>弧帶頂底 |  |  |
+| [<img src="../../../../../docs/display/catalog/a1ca1eeece9f9ae09a98a035-640.webp" alt="總覽" width="240">](preview.webp?raw=true)<br>總覽 | [<img src="../../../../../docs/display/hku/hku-gate-guardhouse/rear-640.webp" alt="背側" width="240">](rear.webp?raw=true)<br>背側 | [<img src="../../../../../docs/display/hku/hku-gate-guardhouse/front-640.webp" alt="正面" width="240">](front.webp?raw=true)<br>正面 |
+| [<img src="../../../../../docs/display/hku/hku-gate-guardhouse/back-640.webp" alt="背面" width="240">](back.webp?raw=true)<br>背面 | [<img src="../../../../../docs/display/hku/hku-gate-guardhouse/west-640.webp" alt="西側" width="240">](west.webp?raw=true)<br>西側 | [<img src="../../../../../docs/display/hku/hku-gate-guardhouse/east-640.webp" alt="東側" width="240">](east.webp?raw=true)<br>東側 |
+| [<img src="../../../../../docs/display/hku/hku-gate-guardhouse/top-640.webp" alt="頂面" width="240">](top.webp?raw=true)<br>頂面 | [<img src="../../../../../docs/display/hku/hku-gate-guardhouse/entry-detail-640.webp" alt="前弧外面" width="240">](entry-detail.webp?raw=true)<br>前弧外面 | [<img src="../../../../../docs/display/hku/hku-gate-guardhouse/facade-detail-640.webp" alt="右弧交接" width="240">](facade-detail.webp?raw=true)<br>右弧交接 |
+| [<img src="../../../../../docs/display/hku/hku-gate-guardhouse/roof-detail-640.webp" alt="弧帶頂底" width="240">](roof-detail.webp?raw=true)<br>弧帶頂底 |  |  |
 
 點圖可查看同視角的原尺寸 WebP。[渲染來源與縮圖校驗](../../../../../docs/display/hku/hku-gate-guardhouse/render-proof.json)。
 

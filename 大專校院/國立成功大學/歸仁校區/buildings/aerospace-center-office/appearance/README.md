@@ -2,10 +2,12 @@
 
 沿用原 **1,998 三角面／1,001 頂點**，不改原 STL 位元、座標、面序或幾何；這是既有模型外觀改版，不增加模型包數。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+## 模型預覽
+
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| [![正面與來源支持區域](previews/front-640.webp)](previews/front.webp)<br>正面與來源支持區域 | [![未見外側及背面維持中性](previews/rear-640.webp)](previews/rear.webp)<br>未見外側及背面維持中性 | [![正立面](previews/elevation-640.webp)](previews/elevation.webp)<br>正立面 |
-| [![頂視](previews/top-640.webp)](previews/top.webp)<br>頂視 |  |  |
+| [<img src="previews/front-640.webp" alt="正面與來源支持區域" width="240">](previews/front.webp)<br>正面與來源支持區域 | [<img src="previews/rear-640.webp" alt="未見外側及背面維持中性" width="240">](previews/rear.webp)<br>未見外側及背面維持中性 | [<img src="previews/elevation-640.webp" alt="正立面" width="240">](previews/elevation.webp)<br>正立面 |
+| [<img src="previews/top-640.webp" alt="頂視" width="240">](previews/top.webp)<br>頂視 |  |  |
 
 點圖可開原尺寸（1,200 × 1,200）；正面、背面、正立面與頂視皆為無失真 WebP。WebP 縮圖使用現行彩色 3MF 的實際重繪。見[圖片與重繪畫素校驗](previews/render-proof.json)。
 

@@ -8,7 +8,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![補色後右側總覽](../../../../../docs/display/catalog/vnu-current/vnu-management-g-640.webp)](display/right-overview.webp)<br>補色後右側總覽 | [![補色後右側細節](display/right-wall-detail-640.webp)](display/right-wall-detail.webp)<br>補色後右側細節 | |
+| [<img src="../../../../../docs/display/catalog/vnu-current/vnu-management-g-640.webp" alt="補色後右側總覽" width="240">](display/right-overview.webp)<br>補色後右側總覽 | [<img src="display/right-wall-detail-640.webp" alt="補色後右側細節" width="240">](display/right-wall-detail.webp)<br>補色後右側細節 |  |
 
 兩張都來自上方的現行 Blender 補色模型。點圖可開啟 1000 × 800 無損 WebP。[展示圖核對](display/render-proof.json)記錄渲染來源與像素校驗；[歷史補色對照與中性代表圖](https://github.com/hplin50643/taiwan-buildings-3d/blob/3ccd9dbf48c89145910b6a5a36721f7067f710cf/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%90%AC%E8%83%BD%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/vnu-management-g/README.md#補色前後對照)僅供技術追溯。現行版改用無損 WebP 校驗；兩張補色後 PNG 已移出目前版本，原圖及其雜湊可由上述固定歷史版本查閱。
 

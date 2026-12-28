@@ -4,9 +4,9 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![彩色模型正面斜視圖](../../../../../docs/display/catalog/7eb4c9ca4b98929f27e70548-640.webp)](appearance/front.webp)<br>彩色模型正面斜視圖 | [![彩色模型來源角度](appearance/source-angle-640.webp)](appearance/source-angle.webp)<br>彩色模型來源角度 | [![彩色模型正立面](appearance/elevation-640.webp)](appearance/elevation.webp)<br>彩色模型正立面 |
-| [![彩色模型背面](appearance/rear-640.webp)](appearance/rear.webp)<br>彩色模型背面 | [![彩色模型左側](appearance/left-640.webp)](appearance/left.webp)<br>彩色模型左側 | [![彩色模型右側](appearance/right-640.webp)](appearance/right.webp)<br>彩色模型右側 |
-| [![彩色模型頂視](appearance/top-640.webp)](appearance/top.webp)<br>彩色模型頂視 |  |  |
+| [<img src="../../../../../docs/display/catalog/7eb4c9ca4b98929f27e70548-640.webp" alt="彩色模型正面斜視圖" width="240">](appearance/front.webp)<br>彩色模型正面斜視圖 | [<img src="appearance/source-angle-640.webp" alt="彩色模型來源角度" width="240">](appearance/source-angle.webp)<br>彩色模型來源角度 | [<img src="appearance/elevation-640.webp" alt="彩色模型正立面" width="240">](appearance/elevation.webp)<br>彩色模型正立面 |
+| [<img src="appearance/rear-640.webp" alt="彩色模型背面" width="240">](appearance/rear.webp)<br>彩色模型背面 | [<img src="appearance/left-640.webp" alt="彩色模型左側" width="240">](appearance/left.webp)<br>彩色模型左側 | [<img src="appearance/right-640.webp" alt="彩色模型右側" width="240">](appearance/right.webp)<br>彩色模型右側 |
+| [<img src="appearance/top-640.webp" alt="彩色模型頂視" width="240">](appearance/top.webp)<br>彩色模型頂視 |  |  |
 
 點圖可看無失真大圖。七張圖均由目前彩色模型渲染。
 

@@ -5,11 +5,11 @@
 **原 2524 三角面、STL／OBJ 與原建模程式均不變，同項目更新、不增加套數。** 本次採「原 2013 入口近似幾何＋後取得、拍攝日期未載之官方照片色族」；不是某一年精確全館復原。只有照片可對應的正面框架／翼牆／窗底分材，最高塔段、圓核心、側後與屋面保持中性未核。
 
 | 整體 | 反向 | 正面 |
-|---|---|---|
-| ![整體](preview.webp) | ![反向](rear.webp) | ![正面](front.webp) |
-| ![後面](back.webp) | ![西側](west.webp) | ![東側](east.webp) |
-| ![頂面](top.webp) | ![入口](entry-detail.webp) | ![正面細節](facade-detail.webp) |
-| ![未核頂部](roof-detail.webp) | | |
+| --- | --- | --- |
+| <img src="preview.webp" alt="整體" width="240"> | <img src="rear.webp" alt="反向" width="240"> | <img src="front.webp" alt="正面" width="240"> |
+| <img src="back.webp" alt="後面" width="240"> | <img src="west.webp" alt="西側" width="240"> | <img src="east.webp" alt="東側" width="240"> |
+| <img src="top.webp" alt="頂面" width="240"> | <img src="entry-detail.webp" alt="入口" width="240"> | <img src="facade-detail.webp" alt="正面細節" width="240"> |
+| <img src="roof-detail.webp" alt="未核頂部" width="240"> |  |  |
 
 ## 材色範圍與重要不確定性
 

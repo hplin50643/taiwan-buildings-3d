@@ -4,10 +4,12 @@
 
 **原 STL 的 1,196 頂點／2,448 面與檔案位元完整保留。** 為避免原大三角面跨越磚白界線後出現假三角色塊，本外觀交換版僅共面細分為 **1,476 頂點／3,008 面**。沒有新增體積或空間結構，外包絡相同；**不是原三角面數／面序不變**。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+## 模型預覽
+
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| [![正面，已配色範圍](display/front-640.webp)](previews/front.webp)<br>正面，已配色範圍 | [![背面，未確認區保持中性](display/rear-640.webp)](previews/rear.webp)<br>背面，未確認區保持中性 | [![頂視](display/top-640.webp)](previews/top.webp)<br>頂視 |
-| [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |  |  |
+| [<img src="display/front-640.webp" alt="正面，已配色範圍" width="240">](previews/front.webp)<br>正面，已配色範圍 | [<img src="display/rear-640.webp" alt="背面，未確認區保持中性" width="240">](previews/rear.webp)<br>背面，未確認區保持中性 | [<img src="display/top-640.webp" alt="頂視" width="240">](previews/top.webp)<br>頂視 |
+| [<img src="display/elevation-640.webp" alt="正立面" width="240">](previews/elevation.webp)<br>正立面 |  |  |
 
 可點縮圖開啟無失真大圖。[現行重繪與像素校驗](display/preview-proof.json)。
 

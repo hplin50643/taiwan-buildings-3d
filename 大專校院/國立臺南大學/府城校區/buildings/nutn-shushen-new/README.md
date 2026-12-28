@@ -2,6 +2,15 @@
 
 局部補色未完成。保留原28面黃／淡赭／陶土色，新增最高前細帶6面及最高窗列下水平前帶14面，共48面配色、1704面未知中性，1752原三角不變。原材質0至3的色名、色票及未選面索引全部保持，未知中性仍為index3；新名義米白#E0E0D9附於index4，非把中性變白。
 
+## 模型預覽
+
+| 前斜 | 後斜 | 正面 |
+| --- | --- | --- |
+| <img src="preview.webp" alt="前斜" width="240"> | <img src="rear.webp" alt="後斜" width="240"> | <img src="front.webp" alt="正面" width="240"> |
+| <img src="back.webp" alt="背面" width="240"> | <img src="west.webp" alt="西側" width="240"> | <img src="east.webp" alt="東側" width="240"> |
+| <img src="top.webp" alt="頂" width="240"> | <img src="entry-detail.webp" alt="入口" width="240"> | <img src="facade-detail.webp" alt="詳" width="240"> |
+| <img src="roof-detail.webp" alt="屋詳" width="240"> |  |  |
+
 ## 來源與有限原域
 重新實看原官方1477×1108照片及原像素上部裁切，最高細前帶與最高窗列下水平帶均清楚可見，非新照片或不同角度。名義白色不是校準色票。原淺浮雕帶深度與缺口保留原近似，不因配色追認測量精度。
 
@@ -10,12 +19,6 @@
 整主牆、樹遮右側色板、玻璃窗背、水塔、屋頂、背面、基地及其餘面全部原樣。中性不等於實景灰或真正材界。照片拍攝日未知，網頁年月非拍攝日，非2026現況測繪；只本棟新淑慎樓，不納鄰近舊樓。原照與裁切私存不公開或貼圖，不推定商用授權。
 
 ## 十視角
-|前斜|後斜|正面|
-|---|---|---|
-|![前斜](preview.webp)|![後斜](rear.webp)|![正面](front.webp)|
-|![背面](back.webp)|![西側](west.webp)|![東側](east.webp)|
-|![頂](top.webp)|![入口](entry-detail.webp)|![詳](facade-detail.webp)|
-|![屋詳](roof-detail.webp)|||
 
 ## 本次與歷史QA
 本次WHITE-BAND-SOURCE-QA、COLOR-ASSIGNMENT、COLOR-FORMAT-GEOMETRY、SCENE及WHITE-BAND-SCENE-QA對應新候選。舊文件及QA原字節存於qa/white-band-previous，原FREEZE、舊獨審不作本次放行。來源狀態固定SOURCE_SCOPE_SUPPORTED_PENDING_FINAL_MODEL_REVIEW，最終獨審另檔記錄不回寫來源快照。STL/build不變，STL本身無色；五種展示材質非已驗多料切片，未實體試印。獨立審核與凍結另行完成，未發布。

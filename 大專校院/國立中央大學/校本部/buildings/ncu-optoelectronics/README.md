@@ -1,16 +1,16 @@
 # 國立中央大學國鼎光電大樓｜150 mm 外觀模型
 
-## 2026-11-17 中央柱體連續補色
-
-已把三根中央柱正面的淡灰色延伸到同一柱體的側面與背面，新增18面，屬連續材質推估而非側後照片實證。其餘幾何與材質不變，詳[目前補色說明與驗證](appearance/README.md)。
-
 ## 模型預覽
 
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面斜視](display/front-640.webp)](display/front.webp)<br>正面斜視 | [![背側斜視](display/rear-640.webp)](display/rear.webp)<br>背側斜視 | [![正立面](display/elevation-640.webp)](display/elevation.webp)<br>正立面 |
-| [![側視](display/side-640.webp)](display/side.webp)<br>側視 | [![俯視](display/top-640.webp)](display/top.webp)<br>俯視 |  |
+| [<img src="display/front-640.webp" alt="正面斜視" width="240">](display/front.webp)<br>正面斜視 | [<img src="display/rear-640.webp" alt="背側斜視" width="240">](display/rear.webp)<br>背側斜視 | [<img src="display/elevation-640.webp" alt="正立面" width="240">](display/elevation.webp)<br>正立面 |
+| [<img src="display/side-640.webp" alt="側視" width="240">](display/side.webp)<br>側視 | [<img src="display/top-640.webp" alt="俯視" width="240">](display/top.webp)<br>俯視 |  |
+
+## 2026-11-17 中央柱體連續補色
+
+已把三根中央柱正面的淡灰色延伸到同一柱體的側面與背面，新增18面，屬連續材質推估而非側後照片實證。其餘幾何與材質不變，詳[目前補色說明與驗證](appearance/README.md)。
 
 ## 歷史初版：格棚與中央窗背限域配色（2026-10-22）
 

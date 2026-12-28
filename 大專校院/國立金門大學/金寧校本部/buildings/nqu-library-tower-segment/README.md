@@ -5,7 +5,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面原幾何配色<br>[![正面](../../../../../docs/display/catalog/1eb0df8d98a71dd03cfc0de4-640.webp)](appearance/display/full/front.webp) | 後坡限域延色，其餘背牆中性<br>[![背面](appearance/display/rear-640.webp)](appearance/display/full/rear.webp) |  |
+| 正面原幾何配色<br>[<img src="../../../../../docs/display/catalog/1eb0df8d98a71dd03cfc0de4-640.webp" alt="正面" width="240">](appearance/display/full/front.webp) | 後坡限域延色，其餘背牆中性<br>[<img src="appearance/display/rear-640.webp" alt="背面" width="240">](appearance/display/full/rear.webp) |  |
 
 縮圖為 WebP，點圖可查看該視角逐像素相同的原尺寸無損 WebP；[縮圖來源及校驗](appearance/display/preview-proof.json)，另有[無損圖與歷史 PNG 的對照](appearance/display/full-proof.json)。
 

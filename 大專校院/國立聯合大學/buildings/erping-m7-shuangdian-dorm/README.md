@@ -5,7 +5,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面與來源支持區域<br>[![正面](display/front-640.webp)](display/front.webp) | 未見外側背面中性<br>[![背面](display/rear-640.webp)](display/rear.webp) |  |
+| 正面與來源支持區域<br>[<img src="display/front-640.webp" alt="正面" width="240">](display/front.webp) | 未見外側背面中性<br>[<img src="display/rear-640.webp" alt="背面" width="240">](display/rear.webp) |  |
 
 ## 8 材質外觀版（2026-10-21）
 

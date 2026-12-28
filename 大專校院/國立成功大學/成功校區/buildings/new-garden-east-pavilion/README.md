@@ -4,7 +4,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![實際 STL 正面斜視](display/front-640.webp)](previews/front.webp)<br>正面斜視 | [![實際 STL 背面斜視](display/rear-640.webp)](previews/rear.webp)<br>背面斜視 | [![俯視圖](display/top-640.webp)](previews/top.webp)<br>俯視圖 |
+| [<img src="display/front-640.webp" alt="實際 STL 正面斜視" width="240">](previews/front.webp)<br>正面斜視 | [<img src="display/rear-640.webp" alt="實際 STL 背面斜視" width="240">](previews/rear.webp)<br>背面斜視 | [<img src="display/top-640.webp" alt="俯視圖" width="240">](previews/top.webp)<br>俯視圖 |
 
 本正式交付版已通過限定範圍的獨立幾何、完整性與重現性審核。模型、場景、六張預覽、程式及數值證據與受審版本完全相同；[獨立審核摘要](INDEPENDENT-REVIEW.zh-TW.md) 說明條件與限制。原始法向診斷的 1,430 筆短弦仍維持 `passed=false`，局部背襯證據不等同所有方向壁厚通過，亦尚未完成實機列印。
 

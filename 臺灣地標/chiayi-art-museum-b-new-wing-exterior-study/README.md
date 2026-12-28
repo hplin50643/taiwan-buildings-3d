@@ -5,7 +5,7 @@
 | [![街側與退縮屋頂](display/front-640.webp)](previews/front.webp) | [![長街面](display/front_elevation-640.webp)](previews/front_elevation.webp) | [![中庭側](display/rear-640.webp)](previews/rear.webp) |
 | :---: | :---: | :---: |
 | 街側與退縮屋頂 | 長街面 | 中庭側 |
-| [![圓街角與短街面](display/left_end-640.webp)](previews/left_end.webp) | [![屋頂俯視](display/top-640.webp)](previews/top.webp) | [![中庭入口細節](display/entry_detail-640.webp)](previews/entry_detail.webp) |
+| [<img src="display/left_end-640.webp" alt="圓街角與短街面" width="240">](previews/left_end.webp) | [<img src="display/top-640.webp" alt="屋頂俯視" width="240">](previews/top.webp) | [<img src="display/entry_detail-640.webp" alt="中庭入口細節" width="240">](previews/entry_detail.webp) |
 | 圓街角與短街面 | 屋頂俯視 | 中庭入口細節 |
 
 ## 範圍與來源

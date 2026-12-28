@@ -4,7 +4,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>![正面](previews/front.webp) | 背面（未見部分按詳頁明示簡化）<br>![背面](previews/rear.webp) |  |
+| 正面<br><img src="previews/front.webp" alt="正面" width="240"> | 背面（未見部分按詳頁明示簡化）<br><img src="previews/rear.webp" alt="背面" width="240"> |  |
 
 北校區。這是公开外觀照片推估的可列印建築微縮研究，非測繪級BIM。館名依總務處和招生中心核對；現行網頁不保證照片為2026年。
 

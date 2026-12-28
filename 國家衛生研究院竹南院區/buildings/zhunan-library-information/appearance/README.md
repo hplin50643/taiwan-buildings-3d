@@ -2,10 +2,12 @@
 
 沿用原 **4,294 三角面／2,079 頂點**，不改原 STL 位元、座標、面序或幾何；這是既有模型外觀改版，不增加模型包數。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+## 模型預覽
+
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| [![正面](../display/front-current-640.webp)](../display/front-current.webp)<br>正面 | [![背面](../display/rear-current-640.webp)](../display/rear-current.webp)<br>來源支持的後側窗格 | [![正立面](../display/elevation-current-640.webp)](../display/elevation-current.webp) |
-| [![頂視](../display/top-current-640.webp)](../display/top-current.webp) |  |  |
+| [<img src="../display/front-current-640.webp" alt="正面" width="240">](../display/front-current.webp)<br>正面 | [<img src="../display/rear-current-640.webp" alt="背面" width="240">](../display/rear-current.webp)<br>來源支持的後側窗格 | [<img src="../display/elevation-current-640.webp" alt="正立面" width="240">](../display/elevation-current.webp) |
+| [<img src="../display/top-current-640.webp" alt="頂視" width="240">](../display/top-current.webp) |  |  |
 
 [表面色 3MF](nhrilib-appearance.3mf) · [可編輯 Blender](scene.blend) · [材質色表](palette.json) · [逐面指派與依據](face-materials.json) · [原 STL](../model.stl)
 

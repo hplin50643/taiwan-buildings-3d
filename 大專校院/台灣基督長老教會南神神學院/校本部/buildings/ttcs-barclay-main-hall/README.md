@@ -7,8 +7,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 正面<br>[![正面](display/front-640.webp)](display/full/front.webp) | 背面<br>[![背面](display/rear-640.webp)](display/full/rear.webp) | 正立面<br>[![正立面](display/elevation-640.webp)](display/full/elevation.webp) |
-| 左斜視<br>[![左斜視](display/left_oblique-640.webp)](display/full/left_oblique.webp) | 俯視<br>[![俯視](display/top-640.webp)](display/full/top.webp) |  |
+| 正面<br>[<img src="display/front-640.webp" alt="正面" width="240">](display/full/front.webp) | 背面<br>[<img src="display/rear-640.webp" alt="背面" width="240">](display/full/rear.webp) | 正立面<br>[<img src="display/elevation-640.webp" alt="正立面" width="240">](display/full/elevation.webp) |
+| 左斜視<br>[<img src="display/left_oblique-640.webp" alt="左斜視" width="240">](display/full/left_oblique.webp) | 俯視<br>[<img src="display/top-640.webp" alt="俯視" width="240">](display/full/top.webp) |  |
 
 ## 檔案與範圍
 - 下載：[STL](model.stl)｜[3MF](model.3mf)｜[Blender](scene.blend)｜[SHA-256 校驗清單](CHECKSUMS.sha256)｜[WebP 驗證程式](verify_full_webp.py)

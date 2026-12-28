@@ -5,8 +5,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面斜視](display/front-current-640.webp)](display/front-current.webp)<br>正面斜視 | [![背面斜視](display/rear-current-640.webp)](display/rear-current.webp)<br>背面斜視 | [![正立面](display/elevation-current-640.webp)](display/elevation-current.webp)<br>正立面 |
-| [![頂視](display/top-current-640.webp)](display/top-current.webp)<br>頂視 |  |  |
+| [<img src="display/front-current-640.webp" alt="正面斜視" width="240">](display/front-current.webp)<br>正面斜視 | [<img src="display/rear-current-640.webp" alt="背面斜視" width="240">](display/rear-current.webp)<br>背面斜視 | [<img src="display/elevation-current-640.webp" alt="正立面" width="240">](display/elevation-current.webp)<br>正立面 |
+| [<img src="display/top-current-640.webp" alt="頂視" width="240">](display/top-current.webp)<br>頂視 |  |  |
 
 ## 東端外階補色（2026-11-20）
 

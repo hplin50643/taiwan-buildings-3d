@@ -4,8 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![月涵亭模型實際網格預覽](display/front-640.webp)](display/full/front.webp)<br>月涵亭模型實際網格預覽 | [![正立面](display/elevation-640.webp)](display/full/elevation.webp)<br>正立面 | [![左前斜視](display/left_oblique-640.webp)](display/full/left_oblique.webp)<br>左前斜視 |
-| [![推定背側](display/rear-640.webp)](display/full/rear.webp)<br>推定背側 | [![推定屋頂俯視](display/top-640.webp)](display/full/top.webp)<br>推定屋頂俯視 |  |
+| [<img src="display/front-640.webp" alt="月涵亭模型實際網格預覽" width="240">](display/full/front.webp)<br>月涵亭模型實際網格預覽 | [<img src="display/elevation-640.webp" alt="正立面" width="240">](display/full/elevation.webp)<br>正立面 | [<img src="display/left_oblique-640.webp" alt="左前斜視" width="240">](display/full/left_oblique.webp)<br>左前斜視 |
+| [<img src="display/rear-640.webp" alt="推定背側" width="240">](display/full/rear.webp)<br>推定背側 | [<img src="display/top-640.webp" alt="推定屋頂俯視" width="240">](display/full/top.webp)<br>推定屋頂俯視 |  |
 
 **2016 官方照片來源的全亭外觀近似模型，不是測繪復原，也不代表已核實的 2026 現況。**
 

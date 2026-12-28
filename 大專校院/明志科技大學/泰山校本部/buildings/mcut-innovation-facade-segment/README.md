@@ -4,12 +4,15 @@
 
 **原主立面淺截段，不是完整大樓；62mm展示深度及平後截面是建模邊界，不是實際館深或後立面。保留原照片估測、粗化與比例限制，不增幾何。**
 
+## 模型預覽
+
 | 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| ![前斜視](preview.webp) | ![後斜視](rear.webp) | ![正面](front.webp) |
-| ![背面](back.webp) | ![西側](west.webp) | ![東側](east.webp) |
-| ![頂視](top.webp) | ![四窗頭位置](entry-detail.webp) | ![左上窗頭](facade-detail.webp) |
-| ![右上窗頭](roof-detail.webp) | | |
+| --- | --- | --- |
+| <img src="preview.webp" alt="前斜視" width="240"> | <img src="rear.webp" alt="後斜視" width="240"> | <img src="front.webp" alt="正面" width="240"> |
+| <img src="back.webp" alt="背面" width="240"> | <img src="west.webp" alt="西側" width="240"> | <img src="east.webp" alt="東側" width="240"> |
+| <img src="top.webp" alt="頂視" width="240"> | <img src="entry-detail.webp" alt="四窗頭位置" width="240"> | <img src="facade-detail.webp" alt="左上窗頭" width="240"> |
+| <img src="roof-detail.webp" alt="右上窗頭" width="240"> |  |  |
+
 
 ## 材色範圍
 

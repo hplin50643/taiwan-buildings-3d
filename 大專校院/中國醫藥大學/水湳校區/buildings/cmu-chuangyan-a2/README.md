@@ -5,10 +5,10 @@
 頁面使用輕量 WebP；點圖可開啟同視角的原尺寸無失真 WebP。
 
 | 視角 | 視角 | 視角 |
-|---|---|---|
-| [![南街側](../../../../../docs/display/catalog/a757d36b74857ab514e301d5-640.webp)](previews/front.webp?raw=true)<br>南街側／偏西眼部 | [![北院側](../../../../../docs/display/cmu/cmu-chuangyan-a2/rear-640.webp)](previews/rear.webp?raw=true)<br>北院側／服務屏條 | [![東南](../../../../../docs/display/cmu/cmu-chuangyan-a2/oblique-640.webp)](previews/oblique.webp?raw=true)<br>東南斜視 |
-| [![西端](../../../../../docs/display/cmu/cmu-chuangyan-a2/left-640.webp)](previews/left.webp?raw=true)<br>西短端／中性窗組 | [![東端](../../../../../docs/display/cmu/cmu-chuangyan-a2/right-640.webp)](previews/right.webp?raw=true)<br>東短端／帶狀回折 | [![屋頂](../../../../../docs/display/cmu/cmu-chuangyan-a2/top-640.webp)](previews/top.webp?raw=true)<br>屋頂／雙葉與光電 |
-| [![西北](../../../../../docs/display/cmu/cmu-chuangyan-a2/rear-oblique-640.webp)](previews/rear-oblique.webp?raw=true)<br>西北斜視 | [![底面](../../../../../docs/display/cmu/cmu-chuangyan-a2/underside-640.webp)](previews/underside.webp?raw=true)<br>自身小底座／底面 | [![低角度](../../../../../docs/display/cmu/cmu-chuangyan-a2/low-front-640.webp)](previews/low-front.webp?raw=true)<br>低角度入口與眼部 |
+| --- | --- | --- |
+| [<img src="../../../../../docs/display/catalog/a757d36b74857ab514e301d5-640.webp" alt="南街側" width="240">](previews/front.webp?raw=true)<br>南街側／偏西眼部 | [<img src="../../../../../docs/display/cmu/cmu-chuangyan-a2/rear-640.webp" alt="北院側" width="240">](previews/rear.webp?raw=true)<br>北院側／服務屏條 | [<img src="../../../../../docs/display/cmu/cmu-chuangyan-a2/oblique-640.webp" alt="東南" width="240">](previews/oblique.webp?raw=true)<br>東南斜視 |
+| [<img src="../../../../../docs/display/cmu/cmu-chuangyan-a2/left-640.webp" alt="西端" width="240">](previews/left.webp?raw=true)<br>西短端／中性窗組 | [<img src="../../../../../docs/display/cmu/cmu-chuangyan-a2/right-640.webp" alt="東端" width="240">](previews/right.webp?raw=true)<br>東短端／帶狀回折 | [<img src="../../../../../docs/display/cmu/cmu-chuangyan-a2/top-640.webp" alt="屋頂" width="240">](previews/top.webp?raw=true)<br>屋頂／雙葉與光電 |
+| [<img src="../../../../../docs/display/cmu/cmu-chuangyan-a2/rear-oblique-640.webp" alt="西北" width="240">](previews/rear-oblique.webp?raw=true)<br>西北斜視 | [<img src="../../../../../docs/display/cmu/cmu-chuangyan-a2/underside-640.webp" alt="底面" width="240">](previews/underside.webp?raw=true)<br>自身小底座／底面 | [<img src="../../../../../docs/display/cmu/cmu-chuangyan-a2/low-front-640.webp" alt="低角度" width="240">](previews/low-front.webp?raw=true)<br>低角度入口與眼部 |
 
 **整棟地上外觀、有限細節彩色近似**：十二個地上編號樓層、南街側偏西眼部凹腔與成對波浪遮陽帶、北院側垂直屏條、不同短端、各自不同的地層／屋面／連續雙葉高罩體，以及 2022 可見的光電區。不是只有正面，也沒有加入 A1、A3 或整個庭院。
 

@@ -1,3 +1,13 @@
+# 國立清華大學｜校友體育館
+
+## 模型預覽
+
+
+| 模型預覽 | 模型預覽 | 模型預覽 |
+| :---: | :---: | :---: |
+| [<img src="appearance/display/front-640.webp" alt="正面" width="240">](appearance/previews/front.webp)<br>正面 | [<img src="appearance/display/rear-640.webp" alt="背面（側背 24 面同材質延伸為推估）" width="240">](appearance/previews/rear.webp)<br>背面（側背 24 面同材質延伸為推估） | [<img src="appearance/display/elevation-640.webp" alt="正立面" width="240">](appearance/previews/elevation.webp)<br>正立面 |
+| [<img src="appearance/display/top-640.webp" alt="頂視" width="240">](appearance/previews/top.webp)<br>頂視 |  |  |
+
 ## 本次側背補色（同構件推估）
 
 本版新增 **24 個原中性完整三角面**：高入口盒體兩側與背牆 10 面沿用既有銀灰 `#BAC1BD`，前七個重複屋頂的背端 14 面沿用淡暖灰 `#B5B0A7`。**這是同構件材料連續性推估，沒有新背側照片證據。** 不稱全館精確材質或 2026 現況；沿用原影像年代與代理幾何限制。
@@ -6,15 +16,6 @@
 
 本版稽核在 `qa-continuous-walls/`；原 `qa/`、`qa-roofend-continuation/` 與下方舊說明屬歷史紀錄，舊中性範圍僅由上列 24 面更新。重建：`python appearance/source/build_continuous_walls.py`；交換：`python appearance/source/verify_continuous_exchange.py`；四原視角／場景：`blender -b --python appearance/source/render_continuous_walls.py`；回讀：`blender -b --python appearance/source/verify_continuous_scene.py`。歷史 `build_appearance.py` 為基底色，不能替代新命令。ZIP 不含第三方照片。
 
-# 國立清華大學｜校友體育館
-
-## 模型預覽
-
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面 | [![背面（側背 24 面同材質延伸為推估）](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面（側背 24 面同材質延伸為推估） | [![正立面](appearance/display/elevation-640.webp)](appearance/previews/elevation.webp)<br>正立面 |
-| [![頂視](appearance/display/top-640.webp)](appearance/previews/top.webp)<br>頂視 |  |  |
 
 ## 4 材質外觀版（2026-10-21）
 

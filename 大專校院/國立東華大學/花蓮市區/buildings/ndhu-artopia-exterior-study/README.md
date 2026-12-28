@@ -4,8 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面斜視](display/front-640.webp)](previews/front.webp)<br>正面斜視 | [![正立面](display/front_elevation-640.webp)](previews/front_elevation.webp)<br>正立面 | [![背面斜視](display/rear-640.webp)](previews/rear.webp)<br>背面斜視 |
-| [![左側](display/left_end-640.webp)](previews/left_end.webp)<br>左側 | [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 | [![入口細節](display/entry_detail-640.webp)](previews/entry_detail.webp)<br>入口細節 |
+| [<img src="display/front-640.webp" alt="正面斜視" width="240">](previews/front.webp)<br>正面斜視 | [<img src="display/front_elevation-640.webp" alt="正立面" width="240">](previews/front_elevation.webp)<br>正立面 | [<img src="display/rear-640.webp" alt="背面斜視" width="240">](previews/rear.webp)<br>背面斜視 |
+| [<img src="display/left_end-640.webp" alt="左側" width="240">](previews/left_end.webp)<br>左側 | [<img src="display/top-640.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視 | [<img src="display/entry_detail-640.webp" alt="入口細節" width="240">](previews/entry_detail.webp)<br>入口細節 |
 
 ## 範圍與重要限制
 

@@ -4,8 +4,8 @@
 
 
 |  |  |  |
-|---|---|---|
-| [![正面與來源支持區域](../../../../../docs/display/catalog/2c9fe751999c176127672f5c-640.webp)](appearance/display/full/front.webp?raw=true)<br>**正面與來源支持區域** | [![背面與未註冊中性牆面](appearance/display/rear-640.webp)](appearance/display/full/rear.webp?raw=true)<br>**背面與未註冊中性牆面** |  |
+| --- | --- | --- |
+| [<img src="../../../../../docs/display/catalog/2c9fe751999c176127672f5c-640.webp" alt="正面與來源支持區域" width="240">](appearance/display/full/front.webp?raw=true)<br>**正面與來源支持區域** | [<img src="appearance/display/rear-640.webp" alt="背面與未註冊中性牆面" width="240">](appearance/display/full/rear.webp?raw=true)<br>**背面與未註冊中性牆面** |  |
 
 ## 現行外觀版（2026-11-13 局部補色）
 

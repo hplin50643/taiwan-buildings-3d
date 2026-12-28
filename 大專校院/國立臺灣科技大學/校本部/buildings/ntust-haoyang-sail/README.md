@@ -2,12 +2,15 @@
 
 **內背、厚側、斜撐、混色雨棚與未知面未完成分色。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。只原風帆外皮，不是全浩揚大樓或全色完成。
 
+## 模型預覽
+
 | 總覽 | 背側 | 正面 |
-|---|---|---|
-|![總覽](preview.webp)|![背側](rear.webp)|![正面](front.webp)|
-|![背面](back.webp)|![西側](west.webp)|![東側](east.webp)|
-|![頂面](top.webp)|![下拱與階](entry-detail.webp)|![曲外皮](facade-detail.webp)|
-|![原邊界與階近景](roof-detail.webp)|||
+| --- | --- | --- |
+| <img src="preview.webp" alt="總覽" width="240"> | <img src="rear.webp" alt="背側" width="240"> | <img src="front.webp" alt="正面" width="240"> |
+| <img src="back.webp" alt="背面" width="240"> | <img src="west.webp" alt="西側" width="240"> | <img src="east.webp" alt="東側" width="240"> |
+| <img src="top.webp" alt="頂面" width="240"> | <img src="entry-detail.webp" alt="下拱與階" width="240"> | <img src="facade-detail.webp" alt="曲外皮" width="240"> |
+| <img src="roof-detail.webp" alt="原邊界與階近景" width="240"> |  |  |
+
 
 ## 材色範圍
 同 `ntust-haoyang-sail` 原項目，same-item、count_delta=0。**原5600三角面、STL與build_model.py字節不變；原公開包無OBJ，未聲稱保留不存在原件**，無切面／重造／新增穿孔。外皮1300面銀白，其餘4300面中性。

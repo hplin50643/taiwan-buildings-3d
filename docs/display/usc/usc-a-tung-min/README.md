@@ -6,8 +6,10 @@
 
 九張 WebP 均使用同一份已發布模型實際渲染；點圖可看 1,200 × 900 無失真 WebP。原始 PNG 與現行 WebP 的共同像素可查[現行校驗表](../../../../大專校院/實踐大學/臺北校區/buildings/usc-a-tung-min/qa/webp-preview-evidence.json)。
 
+## 模型預覽
+
 | 視角 | 視角 | 視角 |
-|---|---|---|
-| [![正面](../../catalog/c89cf2ed81997288e16f9855-640.webp)](../../../../大專校院/實踐大學/臺北校區/buildings/usc-a-tung-min/previews/front.webp?raw=true)<br>正面 | [![背面](rear-640.webp)](../../../../大專校院/實踐大學/臺北校區/buildings/usc-a-tung-min/previews/rear.webp?raw=true)<br>背面 | [![前方斜視](oblique-640.webp)](../../../../大專校院/實踐大學/臺北校區/buildings/usc-a-tung-min/previews/oblique.webp?raw=true)<br>前方斜視 |
-| [![左側／未知收邊](left-640.webp)](../../../../大專校院/實踐大學/臺北校區/buildings/usc-a-tung-min/previews/left.webp?raw=true)<br>左側／未知收邊 | [![右側](right-640.webp)](../../../../大專校院/實踐大學/臺北校區/buildings/usc-a-tung-min/previews/right.webp?raw=true)<br>右側 | [![俯視／簡化屋頂](top-640.webp)](../../../../大專校院/實踐大學/臺北校區/buildings/usc-a-tung-min/previews/top.webp?raw=true)<br>俯視／簡化屋頂 |
-| [![後方斜視](rear-oblique-640.webp)](../../../../大專校院/實踐大學/臺北校區/buildings/usc-a-tung-min/previews/rear-oblique.webp?raw=true)<br>後方斜視 | [![底面／製造底座](underside-640.webp)](../../../../大專校院/實踐大學/臺北校區/buildings/usc-a-tung-min/previews/underside.webp?raw=true)<br>底面／製造底座 | [![低角度入口](low-front-640.webp)](../../../../大專校院/實踐大學/臺北校區/buildings/usc-a-tung-min/previews/low-front.webp?raw=true)<br>低角度入口 |
+| :---: | :---: | :---: |
+| [<img src="../../catalog/c89cf2ed81997288e16f9855-640.webp" alt="正面" width="240">](../../../../大專校院/實踐大學/臺北校區/buildings/usc-a-tung-min/previews/front.webp?raw=true)<br>正面 | [<img src="rear-640.webp" alt="背面" width="240">](../../../../大專校院/實踐大學/臺北校區/buildings/usc-a-tung-min/previews/rear.webp?raw=true)<br>背面 | [<img src="oblique-640.webp" alt="前方斜視" width="240">](../../../../大專校院/實踐大學/臺北校區/buildings/usc-a-tung-min/previews/oblique.webp?raw=true)<br>前方斜視 |
+| [<img src="left-640.webp" alt="左側／未知收邊" width="240">](../../../../大專校院/實踐大學/臺北校區/buildings/usc-a-tung-min/previews/left.webp?raw=true)<br>左側／未知收邊 | [<img src="right-640.webp" alt="右側" width="240">](../../../../大專校院/實踐大學/臺北校區/buildings/usc-a-tung-min/previews/right.webp?raw=true)<br>右側 | [<img src="top-640.webp" alt="俯視／簡化屋頂" width="240">](../../../../大專校院/實踐大學/臺北校區/buildings/usc-a-tung-min/previews/top.webp?raw=true)<br>俯視／簡化屋頂 |
+| [<img src="rear-oblique-640.webp" alt="後方斜視" width="240">](../../../../大專校院/實踐大學/臺北校區/buildings/usc-a-tung-min/previews/rear-oblique.webp?raw=true)<br>後方斜視 | [<img src="underside-640.webp" alt="底面／製造底座" width="240">](../../../../大專校院/實踐大學/臺北校區/buildings/usc-a-tung-min/previews/underside.webp?raw=true)<br>底面／製造底座 | [<img src="low-front-640.webp" alt="低角度入口" width="240">](../../../../大專校院/實踐大學/臺北校區/buildings/usc-a-tung-min/previews/low-front.webp?raw=true)<br>低角度入口 |

@@ -4,12 +4,15 @@
 
 **同一座圖資大樓 I 的既有外觀近似，保留原照片估測尺寸、粗化格窗及未知後面留白；補色不追認測繪或2026現況。**
 
+## 模型預覽
+
 | 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| ![前斜視](preview.webp) | ![後斜視](rear.webp) | ![正面](front.webp) |
-| ![背面](back.webp) | ![西側](west.webp) | ![東側](east.webp) |
-| ![頂視](top.webp) | ![完整長帽前緣](entry-detail.webp) | ![左端前緣](facade-detail.webp) |
-| ![右塔接點前緣](roof-detail.webp) | | |
+| --- | --- | --- |
+| <img src="preview.webp" alt="前斜視" width="240"> | <img src="rear.webp" alt="後斜視" width="240"> | <img src="front.webp" alt="正面" width="240"> |
+| <img src="back.webp" alt="背面" width="240"> | <img src="west.webp" alt="西側" width="240"> | <img src="east.webp" alt="東側" width="240"> |
+| <img src="top.webp" alt="頂視" width="240"> | <img src="entry-detail.webp" alt="完整長帽前緣" width="240"> | <img src="facade-detail.webp" alt="左端前緣" width="240"> |
+| <img src="roof-detail.webp" alt="右塔接點前緣" width="240"> |  |  |
+
 
 ## 材色範圍
 

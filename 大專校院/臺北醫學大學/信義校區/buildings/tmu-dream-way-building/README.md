@@ -4,8 +4,8 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![君蔚樓自製模型](previews/display/front-640.webp)](previews/front.webp)<br>正面 | [![正立面](previews/display/elevation-640.webp)](previews/elevation.webp)<br>正立面 | [![背面](previews/display/rear-640.webp)](previews/rear.webp)<br>背面 |
-| [![俯視](previews/display/top-640.webp)](previews/top.webp)<br>俯視 | [![左斜視](previews/display/left_oblique-640.webp)](previews/left_oblique.webp)<br>左斜視 |  |
+| [<img src="previews/display/front-640.webp" alt="君蔚樓自製模型" width="240">](previews/front.webp)<br>正面 | [<img src="previews/display/elevation-640.webp" alt="正立面" width="240">](previews/elevation.webp)<br>正立面 | [<img src="previews/display/rear-640.webp" alt="背面" width="240">](previews/rear.webp)<br>背面 |
+| [<img src="previews/display/top-640.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視 | [<img src="previews/display/left_oblique-640.webp" alt="左斜視" width="240">](previews/left_oblique.webp)<br>左斜視 |  |
 
 點擊縮圖可開啟同一視角的原尺寸渲染。[縮圖與原始渲染的校驗](previews/display/proof.json)。
 

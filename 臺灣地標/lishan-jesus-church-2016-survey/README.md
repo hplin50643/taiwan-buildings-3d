@@ -5,9 +5,9 @@
 | [![前方](display/front-640.webp)](previews/front.webp) | [![後方](display/rear-640.webp)](previews/rear.webp) | [![俯視](display/top-640.webp)](previews/top.webp) |
 | :---: | :---: | :---: |
 | 前方透視 | 後方透視 | 俯視 |
-| [![正面](display/front_elevation-640.webp)](previews/front_elevation.webp) | [![背面](display/rear_elevation-640.webp)](previews/rear_elevation.webp) | [![左側](display/left_elevation-640.webp)](previews/left_elevation.webp) |
+| [<img src="display/front_elevation-640.webp" alt="正面" width="240">](previews/front_elevation.webp) | [<img src="display/rear_elevation-640.webp" alt="背面" width="240">](previews/rear_elevation.webp) | [<img src="display/left_elevation-640.webp" alt="左側" width="240">](previews/left_elevation.webp) |
 | 正面立面 | 背面立面 | 左側立面 |
-| [![右側](display/right_elevation-640.webp)](previews/right_elevation.webp) | [![鐘塔](display/tower_detail-640.webp)](previews/tower_detail.webp) | [![後部](display/rear_detail-640.webp)](previews/rear_detail.webp) |
+| [<img src="display/right_elevation-640.webp" alt="右側" width="240">](previews/right_elevation.webp) | [<img src="display/tower_detail-640.webp" alt="鐘塔" width="240">](previews/tower_detail.webp) | [<img src="display/rear_detail-640.webp" alt="後部" width="240">](previews/rear_detail.webp) |
 | 右側立面 | 鐘塔細節 | 後部細節 |
 
 ## 建築與時期

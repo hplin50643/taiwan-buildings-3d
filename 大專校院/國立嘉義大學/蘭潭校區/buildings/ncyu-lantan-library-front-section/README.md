@@ -4,7 +4,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![圖資前棟截段雙端上圓筒與錐頂前半配色代理](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>圖資前棟截段雙端上圓筒與錐頂前半配色代理 |  |  |
+| [<img src="appearance/display/front-640.webp" alt="圖資前棟截段雙端上圓筒與錐頂前半配色代理" width="240">](appearance/previews/front.webp)<br>圖資前棟截段雙端上圓筒與錐頂前半配色代理 |  |  |
 
 可點縮圖開啟無失真大圖。[現行重繪與像素校驗](appearance/display/preview-proof.json)。
 

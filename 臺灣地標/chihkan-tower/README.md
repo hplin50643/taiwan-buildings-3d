@@ -4,10 +4,10 @@
 
 | 正面斜視 | 背面斜視 | 正面 |
 | :---: | :---: | :---: |
-| ![正面斜視](front-oblique.webp) | ![背面斜視](rear-oblique.webp) | ![正面](front.webp) |
-| ![背面](back.webp) | ![左側](west.webp) | ![右側](east.webp) |
-| ![頂視](top.webp) | ![前階](entry-detail.webp) | ![近前閣欄面](corridor-detail.webp) |
-| ![雙簷瓦皮](roof-detail.webp) | | |
+| <img src="front-oblique.webp" alt="正面斜視" width="240"> | <img src="rear-oblique.webp" alt="背面斜視" width="240"> | <img src="front.webp" alt="正面" width="240"> |
+| <img src="back.webp" alt="背面" width="240"> | <img src="west.webp" alt="左側" width="240"> | <img src="east.webp" alt="右側" width="240"> |
+| <img src="top.webp" alt="頂視" width="240"> | <img src="entry-detail.webp" alt="前階" width="240"> | <img src="corridor-detail.webp" alt="近前閣欄面" width="240"> |
+| <img src="roof-detail.webp" alt="雙簷瓦皮" width="240"> | | |
 
 [彩色 3MF](appearance.3mf) · [可編輯 Blender](scene.blend) · [STL（不含色）](model.stl) · [十個視角與渲染驗證](render-proof.json) · [校驗範圍](CHECKSUM-SCOPE.md)
 

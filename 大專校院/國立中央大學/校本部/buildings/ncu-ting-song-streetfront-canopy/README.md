@@ -4,10 +4,10 @@
 
 五張圖使用 640 px WebP 縮圖，可點選全尺寸無失真 WebP。[圖檔及重繪校驗](qa/preview-webp.json) · [縮圖校驗](previews/thumbnail-proof.json)
 
-| [![實際模型街側斜視](previews/front-640.webp)](previews/front.webp) | [![截斷後側](previews/rear-640.webp)](previews/rear.webp) | [![街側正立面](previews/elevation-640.webp)](previews/elevation.webp) |
+| [<img src="previews/front-640.webp" alt="實際模型街側斜視" width="240">](previews/front.webp) | [<img src="previews/rear-640.webp" alt="截斷後側" width="240">](previews/rear.webp) | [<img src="previews/elevation-640.webp" alt="街側正立面" width="240">](previews/elevation.webp) |
 | :---: | :---: | :---: |
 | 實際模型街側斜視 | 截斷後側 | 街側正立面 |
-| [![俯視](previews/top-640.webp)](previews/top.webp) | [![左斜視](previews/left_oblique-640.webp)](previews/left_oblique.webp) |  |
+| [<img src="previews/top-640.webp" alt="俯視" width="240">](previews/top.webp) | [<img src="previews/left_oblique-640.webp" alt="左斜視" width="240">](previews/left_oblique.webp) |  |
 | 俯視 | 左斜視 |  |
 
 **限定街側長棚、紅磚候車區、單一寬階梯、ATM 門面及最右開放框跨；不是完整聽松台、觀景平台或機車停車場。** 依 2020 年官方實景擬合，未測繪，也不宣稱反映 2026 現況。

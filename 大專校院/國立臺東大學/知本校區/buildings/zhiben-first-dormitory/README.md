@@ -6,11 +6,11 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正斜視](../../../../../docs/display/catalog/d9bec7d66678ddeead5e339a-640.webp)](display/front.webp) | [![來源角度](display/source-angle-640.webp)](display/source-angle.webp) | [![立面](display/elevation-640.webp)](display/elevation.webp) |
+| [<img src="../../../../../docs/display/catalog/d9bec7d66678ddeead5e339a-640.webp" alt="正斜視" width="240">](display/front.webp) | [<img src="display/source-angle-640.webp" alt="來源角度" width="240">](display/source-angle.webp) | [<img src="display/elevation-640.webp" alt="立面" width="240">](display/elevation.webp) |
 | 正斜視 | 來源角度 | 立面 |
-| [![背向](display/rear-640.webp)](display/rear.webp) | [![左側](display/left-640.webp)](display/left.webp) | [![右側](display/right-640.webp)](display/right.webp) |
+| [<img src="display/rear-640.webp" alt="背向" width="240">](display/rear.webp) | [<img src="display/left-640.webp" alt="左側" width="240">](display/left.webp) | [<img src="display/right-640.webp" alt="右側" width="240">](display/right.webp) |
 | 背向 | 左側 | 右側 |
-| [![上視](display/top-640.webp)](display/top.webp) |  |  |
+| [<img src="display/top-640.webp" alt="上視" width="240">](display/top.webp) |  |  |
 | 上視 |  |  |
 
 三列平行五層住宿棟及屋頂小塔；不含所有連接廊、附屬車棚。

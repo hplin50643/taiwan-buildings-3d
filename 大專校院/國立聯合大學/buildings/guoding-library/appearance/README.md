@@ -4,10 +4,12 @@
 
 沿用原 **16,742 三角面／8,315 頂點**，不改原 STL 位元、座標、面序或幾何；這是既有模型外觀改版，不增加模型包數。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+## 模型預覽
+
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| 正面<br>[![正面](../display/front.webp)](../display/front.webp) | 背面保持中性<br>[![背面](../display/rear.webp)](../display/rear.webp) | [![正立面](../display/elevation.webp)](../display/elevation.webp) |
-| [![頂視](../display/top.webp)](../display/top.webp) |  |  |
+| 正面<br>[<img src="../display/front.webp" alt="正面" width="240">](../display/front.webp) | 背面保持中性<br>[<img src="../display/rear.webp" alt="背面" width="240">](../display/rear.webp) | [<img src="../display/elevation.webp" alt="正立面" width="240">](../display/elevation.webp) |
+| [<img src="../display/top.webp" alt="頂視" width="240">](../display/top.webp) |  |  |
 
 [表面色 3MF](nuulib-appearance.3mf) · [可編輯 Blender](scene.blend) · [材質色表](palette.json) · [逐面指派與依據](face-materials.json) · [原 STL](../guoding_library_150mm.stl)
 

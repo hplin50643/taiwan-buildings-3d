@@ -5,9 +5,9 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面](appearance/display/front-640.webp)](appearance/previews/front.webp) | [![背側](appearance/display/rear-640.webp)](appearance/display/rear.webp) | [![正立面](appearance/display/elevation-640.webp)](appearance/previews/elevation.webp) |
+| [<img src="appearance/display/front-640.webp" alt="正面" width="240">](appearance/previews/front.webp) | [<img src="appearance/display/rear-640.webp" alt="背側" width="240">](appearance/display/rear.webp) | [<img src="appearance/display/elevation-640.webp" alt="正立面" width="240">](appearance/previews/elevation.webp) |
 | 正面 | 背側 | 正立面 |
-| [![俯視](appearance/display/top-640.webp)](appearance/previews/top.webp) |  |  |
+| [<img src="appearance/display/top-640.webp" alt="俯視" width="240">](appearance/previews/top.webp) |  |  |
 | 俯視 |  |  |
 
 點圖可看原尺寸；[目前圖檔的校驗與重繪](appearance/display/README.md)。

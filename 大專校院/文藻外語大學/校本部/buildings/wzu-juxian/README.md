@@ -5,11 +5,11 @@
 以下十張為現行局部材色模型的渲染圖。點圖可開啟 1200 × 900 無失真 WebP，與已校驗的 PNG 解碼像素完全一致。 [現行校驗與歷史版本](CHECKSUM-SCOPE.md) · [現行檔案校驗碼](CONTINUOUS-BANDS-SHA256SUMS) · [全尺寸逐張證據](display/lossless-proof.json)。
 
 | 總覽 | 背側 | 正面 |
-|---|---|---|
-|[![總覽](../../../../../docs/display/catalog/042d9ce0ecd3989ed248e3da-640.webp)](display/full/preview.webp)|[![背側](display/rear-640.webp)](display/full/rear.webp)|[![正面](display/front-640.webp)](display/full/front.webp)|
-|[![背面](display/back-640.webp)](display/full/back.webp)|[![西側](display/west-640.webp)](display/full/west.webp)|[![東側](display/east-640.webp)](display/full/east.webp)|
-|[![頂面](display/top-640.webp)](display/full/top.webp)|[![窄段磚屏](display/entry-detail-640.webp)](display/full/entry-detail.webp)|[![右寬段](display/facade-detail-640.webp)](display/full/facade-detail.webp)|
-|[![屋部](display/roof-detail-640.webp)](display/full/roof-detail.webp)| | |
+| --- | --- | --- |
+| [<img src="../../../../../docs/display/catalog/042d9ce0ecd3989ed248e3da-640.webp" alt="總覽" width="240">](display/full/preview.webp) | [<img src="display/rear-640.webp" alt="背側" width="240">](display/full/rear.webp) | [<img src="display/front-640.webp" alt="正面" width="240">](display/full/front.webp) |
+| [<img src="display/back-640.webp" alt="背面" width="240">](display/full/back.webp) | [<img src="display/west-640.webp" alt="西側" width="240">](display/full/west.webp) | [<img src="display/east-640.webp" alt="東側" width="240">](display/full/east.webp) |
+| [<img src="display/top-640.webp" alt="頂面" width="240">](display/full/top.webp) | [<img src="display/entry-detail-640.webp" alt="窄段磚屏" width="240">](display/full/entry-detail.webp) | [<img src="display/facade-detail-640.webp" alt="右寬段" width="240">](display/full/facade-detail.webp) |
+| [<img src="display/roof-detail-640.webp" alt="屋部" width="240">](display/full/roof-detail.webp) |  |  |
 
 ## 本次聚賢館樓帶垂直端返補色
 

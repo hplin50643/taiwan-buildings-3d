@@ -2,9 +2,9 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| [![現行正面斜視](front-current.webp)](front-current.webp)<br>正面斜視代表圖 | [![現行背面斜視](rear-current.webp)](rear-current.webp)<br>背面斜視 | [![現行塔身庭院側主牆](courtyard-wall.webp)](courtyard-wall.webp)<br>塔身庭院側主牆 |
+| [<img src="front-current.webp" alt="現行正面斜視" width="240">](front-current.webp)<br>正面斜視代表圖 | [<img src="rear-current.webp" alt="現行背面斜視" width="240">](rear-current.webp)<br>背面斜視 | [<img src="courtyard-wall.webp" alt="現行塔身庭院側主牆" width="240">](courtyard-wall.webp)<br>塔身庭院側主牆 |
 
 [彩色 3MF](appearance.3mf) · [可編輯 Blender](scene.blend) · [STL（不含色）](model.stl) · [逐面驗證](verification.json) · [渲染來源與視角](render-proof.json) · [校驗版本](CHECKSUM-SCOPE.md)
 

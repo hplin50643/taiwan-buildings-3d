@@ -1,18 +1,20 @@
 # 臺灣地標｜故宮南院主館與至美橋
 
-## 彩色模型預覽
+## 模型預覽
+
+### 彩色模型預覽
 
 十張都是現行局部補色模型的實際渲染。側背、屋面及為列印填實的橋底仍維持中性；不代表實際灰色。點圖可開啟 1200 × 900 無損 WebP。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| [![正面斜視](../../docs/display/catalog/413f2d90f824fc3109e82f57-640.webp)](display/preview.webp) | [![背面斜視](display/rear-640.webp)](display/rear.webp) | [![正立面](display/front-640.webp)](display/front.webp) |
+| [<img src="../../docs/display/catalog/413f2d90f824fc3109e82f57-640.webp" alt="正面斜視" width="240">](display/preview.webp) | [<img src="display/rear-640.webp" alt="背面斜視" width="240">](display/rear.webp) | [<img src="display/front-640.webp" alt="正立面" width="240">](display/front.webp) |
 | 正面斜視 | 背面斜視 | 正立面 |
-| [![背立面](display/back-640.webp)](display/back.webp) | [![西側](display/west-640.webp)](display/west.webp) | [![東側](display/east-640.webp)](display/east.webp) |
+| [<img src="display/back-640.webp" alt="背立面" width="240">](display/back.webp) | [<img src="display/west-640.webp" alt="西側" width="240">](display/west.webp) | [<img src="display/east-640.webp" alt="東側" width="240">](display/east.webp) |
 | 背立面 | 西側 | 東側 |
-| [![頂視](display/top-640.webp)](display/top.webp) | [![前凹窗近景](display/entry-detail-640.webp)](display/entry-detail.webp) | [![近入口曲牆](display/corridor-detail-640.webp)](display/corridor-detail.webp) |
+| [<img src="display/top-640.webp" alt="頂視" width="240">](display/top.webp) | [<img src="display/entry-detail-640.webp" alt="前凹窗近景" width="240">](display/entry-detail.webp) | [<img src="display/corridor-detail-640.webp" alt="近入口曲牆" width="240">](display/corridor-detail.webp) |
 | 頂視 | 前凹窗近景 | 近入口曲牆 |
-| [![至美橋既有構件](display/roof-detail-640.webp)](display/roof-detail.webp) |  |  |
+| [<img src="display/roof-detail-640.webp" alt="至美橋既有構件" width="240">](display/roof-detail.webp) |  |  |
 | 至美橋既有構件 |  |  |
 
 ## 材質範圍與限制

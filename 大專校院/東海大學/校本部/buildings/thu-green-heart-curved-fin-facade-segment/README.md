@@ -4,7 +4,7 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![曲面翼片立面](../../../../../docs/display/catalog/thu-green-heart-curved-fin-facade-segment-640.webp)](previews/front.webp?raw=true) | [![正立面](previews/elevation-640.webp)](previews/elevation.webp?raw=true) |  |
+| [<img src="../../../../../docs/display/catalog/thu-green-heart-curved-fin-facade-segment-640.webp" alt="曲面翼片立面" width="240">](previews/front.webp?raw=true) | [<img src="previews/elevation-640.webp" alt="正立面" width="240">](previews/elevation.webp?raw=true) |  |
 
 [正面](previews/front.webp) · [正立面](previews/elevation.webp) · [背面](previews/rear.webp) · [側面](previews/side.webp) · [俯視](previews/top.webp)（1200 × 1200 無失真 WebP）
 

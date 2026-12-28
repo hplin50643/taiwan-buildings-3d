@@ -5,9 +5,9 @@
 | [![正前整體](display/front-640.webp)](previews/front.webp) | [![後方整體](display/rear-640.webp)](previews/rear.webp) | [![正立面](display/front_elevation-640.webp)](previews/front_elevation.webp) |
 | :---: | :---: | :---: |
 | 正前整體斜視 | 後方整體斜視 | 正立面 |
-| [![背立面](display/rear_elevation-640.webp)](previews/rear_elevation.webp) | [![左側](display/left_elevation-640.webp)](previews/left_elevation.webp) | [![右側](display/right_elevation-640.webp)](previews/right_elevation.webp) |
+| [<img src="display/rear_elevation-640.webp" alt="背立面" width="240">](previews/rear_elevation.webp) | [<img src="display/left_elevation-640.webp" alt="左側" width="240">](previews/left_elevation.webp) | [<img src="display/right_elevation-640.webp" alt="右側" width="240">](previews/right_elevation.webp) |
 | 背立面 | 左側立面 | 右側立面 |
-| [![屋頂](display/top-640.webp)](previews/top.webp) | [![入口局部](display/corner_detail-640.webp)](previews/corner_detail.webp) | [![後翼局部](display/rear_detail-640.webp)](previews/rear_detail.webp) |
+| [<img src="display/top-640.webp" alt="屋頂" width="240">](previews/top.webp) | [<img src="display/corner_detail-640.webp" alt="入口局部" width="240">](previews/corner_detail.webp) | [<img src="display/rear_detail-640.webp" alt="後翼局部" width="240">](previews/rear_detail.webp) |
 | 全屋頂俯視 | 圓角入口局部（刻意裁切） | 後翼局部（刻意裁切） |
 
 ## 時期、範圍與重要排除
