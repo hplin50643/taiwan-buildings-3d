@@ -1,10 +1,14 @@
 # 國立臺灣師範大學 · 和平校區I 公開外觀模型
 
+[回學校圖鑑](../README.md)
+
 首批3件不同建築的**局部外觀段**。不是3棟完整模型，也不是全校完成。每件含底座最長150mm，獨立比例、自建網格。
+
+## 建築模型圖鑑
 
 | 行政大樓 | 禮堂 | 文薈廳 |
 |---|---|---|
-| [![行政大樓中央入口段](buildings/ntnu-administration-central-entry-segment/appearance/display/front-640.webp)](buildings/ntnu-administration-central-entry-segment/)<br>[行政大樓中央入口段](buildings/ntnu-administration-central-entry-segment/) | [![禮堂前棟入口段](buildings/ntnu-auditorium-front-block-segment/appearance/display/front-640.webp)](buildings/ntnu-auditorium-front-block-segment/)<br>[禮堂前棟入口段](buildings/ntnu-auditorium-front-block-segment/) | [![文薈廳圓窗山牆與蝙蝠廊段](buildings/ntnu-wenhui-gable-corridor-segment/appearance/display/front-640.webp)](buildings/ntnu-wenhui-gable-corridor-segment/)<br>[文薈廳圓窗山牆與蝙蝠廊段](buildings/ntnu-wenhui-gable-corridor-segment/) |
+| [<img src="buildings/ntnu-administration-central-entry-segment/appearance/display/front-640.webp" alt="行政大樓中央入口段" width="220">](buildings/ntnu-administration-central-entry-segment/)<br>[行政大樓中央入口段](buildings/ntnu-administration-central-entry-segment/) | [<img src="buildings/ntnu-auditorium-front-block-segment/appearance/display/front-640.webp" alt="禮堂前棟入口段" width="220">](buildings/ntnu-auditorium-front-block-segment/)<br>[禮堂前棟入口段](buildings/ntnu-auditorium-front-block-segment/) | [<img src="buildings/ntnu-wenhui-gable-corridor-segment/appearance/display/front-640.webp" alt="文薈廳圓窗山牆與蝙蝠廊段" width="220">](buildings/ntnu-wenhui-gable-corridor-segment/)<br>[文薈廳圓窗山牆與蝙蝠廊段](buildings/ntnu-wenhui-gable-corridor-segment/) |
 
 以上預覽皆由交付STL直接渲染。每件資料夾有 STL、可編輯 scene.blend、參數腳本、來源、數位QA及SHA。
 

@@ -1,12 +1,14 @@
 # 宏國德霖科技大學建築模型圖鑑
 
+[回大專校院圖鑑](../README.md)
+
 目前1套：餐旅廚藝教學大樓（罕見樓），以最終方案C、2016完成資料及2017-09-17已落成實照交叉約束的早期外殼，不代表2026現況。教育部115學年度代碼1080；前身德霖技術學院、四海工專不另計校，與大漢另校區分。原手冊校區名「宏國學校財團法人宏國德霖科技大學」、新北市土城區青雲路380巷1號地址保留；repo「校本部」只作展示簡稱。其他建物及逐棟清單尚未完成，非全校完成。
 
 ## 建築圖鑑
 
 | 建築模型 | 建築模型 | 建築模型 |
 | :---: | :---: | :---: |
-| [![罕見樓東側高斜框、深廊、抬高前廊與中庭模型](../../docs/display/catalog/f8f3a0cce4e7ddbe50656568-640.webp)](校本部/buildings/hdut-hanjian-building/README.md)<br>**[罕見樓｜早期完成外觀](校本部/buildings/hdut-hanjian-building/README.md)**<br>南五北二斜陽台、通透中庭與不同端核心<br>222.5 × 125 × 約114.9 mm |  |  |
+| [<img src="../../docs/display/catalog/f8f3a0cce4e7ddbe50656568-640.webp" alt="罕見樓東側高斜框、深廊、抬高前廊與中庭模型" width="220">](校本部/buildings/hdut-hanjian-building/README.md)<br>**[罕見樓｜早期完成外觀](校本部/buildings/hdut-hanjian-building/README.md)**<br>南五北二斜陽台、通透中庭與不同端核心<br>222.5 × 125 × 約114.9 mm |  |  |
 
 [完整模型、正反並排預覽與下載](校本部/buildings/hdut-hanjian-building/README.md) · [來源摘要](inventory/sources/hdut-hanjian-building-source-summary.md) · [QA摘要](inventory/qa/hdut-hanjian-building-review.md)
 

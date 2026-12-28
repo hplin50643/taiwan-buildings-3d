@@ -1,12 +1,14 @@
 # 校本部（三芝校區）
 
+[回學校圖鑑](../README.md)
+
 現收錄2套：多功能教學活動中心（K棟）2013落成版本，以及第二教研大樓D–G完整相連組的早期出版外觀有限細節近似；D–G合計一套，未稱全校完成。2025年8月1日前校名馬偕醫學院，為同一校，不與馬偕醫護管理專科學校混同。校區用教育部「校本部」，校方亦稱「三芝校區」。
 
 ## 模型圖鑑（2套）
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![活動中心坡下](../../../docs/display/catalog/6987942a7d8a18ea7225b111-640.webp)](buildings/mmu-multifunctional-2013/README.md)<br>坡下長玻璃面 | [![第二教研大樓D–G實際模型預覽](../../../docs/display/catalog/4ca3baf2388b6f50480b9273-640.webp)](buildings/mmu-teaching-phase2/README.md)<br>**[第二教研大樓D–G｜完整相連組歷史外觀有限細節近似](buildings/mmu-teaching-phase2/README.md)**<br>[九視角 WebP 預覽](display/mmu-teaching-phase2/README.md) |  |
+| [<img src="../../../docs/display/catalog/6987942a7d8a18ea7225b111-640.webp" alt="活動中心坡下" width="220">](buildings/mmu-multifunctional-2013/README.md)<br>坡下長玻璃面 | [<img src="../../../docs/display/catalog/4ca3baf2388b6f50480b9273-640.webp" alt="第二教研大樓D–G實際模型預覽" width="220">](buildings/mmu-teaching-phase2/README.md)<br>**[第二教研大樓D–G｜完整相連組歷史外觀有限細節近似](buildings/mmu-teaching-phase2/README.md)**<br>[九視角 WebP 預覽](display/mmu-teaching-phase2/README.md) |  |
 
 [多功能教學活動中心模型與完整說明](buildings/mmu-multifunctional-2013/README.md) · [STL](buildings/mmu-multifunctional-2013/model.stl) · [Blend](buildings/mmu-multifunctional-2013/scene.blend) · [來源限制](buildings/mmu-multifunctional-2013/sources.json) · [QA](buildings/mmu-multifunctional-2013/qa-summary.json)
 

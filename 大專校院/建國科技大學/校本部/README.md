@@ -1,12 +1,16 @@
 # 校本部
 
+[回學校圖鑑](../README.md)
+
 目前2件有明示範圍模型：圖書人文研發大樓與綠崗亭；其他校舍尚未建模，非全校區完成。
 
 [圖書人文研發大樓（2002）](buildings/ctu-library-humanities-2002/README.md)
 
+## 建築模型圖鑑
+
 | 模型 | 模型 | 模型 |
 |---|---|---|
-| [![圖書人文研發大樓（2002）：實際模型預覽](../../../docs/display/catalog/318e20e8cf2325f3e63e5165-640.webp)](buildings/ctu-library-humanities-2002/README.md)<br>**[圖書人文研發大樓（2002）](buildings/ctu-library-humanities-2002/README.md)**<br>[局部材色3MF](buildings/ctu-library-humanities-2002/appearance.3mf) · [範圍與限制](buildings/ctu-library-humanities-2002/README.md) · [WebP 預覽](../../../docs/display/ctu/ctu-library-humanities-2002/README.md) | [![綠崗亭：實際模型預覽](../../../docs/display/catalog/a15539ffda00578437b9f3de-640.webp)](buildings/ctu-lugang-pavilion/README.md)<br>**[綠崗亭](buildings/ctu-lugang-pavilion/README.md)** | |
+| [<img src="../../../docs/display/catalog/318e20e8cf2325f3e63e5165-640.webp" alt="圖書人文研發大樓（2002）：實際模型預覽" width="220">](buildings/ctu-library-humanities-2002/README.md)<br>**[圖書人文研發大樓（2002）](buildings/ctu-library-humanities-2002/README.md)**<br>[局部材色3MF](buildings/ctu-library-humanities-2002/appearance.3mf) · [範圍與限制](buildings/ctu-library-humanities-2002/README.md) · [WebP 預覽](../../../docs/display/ctu/ctu-library-humanities-2002/README.md) | [<img src="../../../docs/display/catalog/a15539ffda00578437b9f3de-640.webp" alt="綠崗亭：實際模型預覽" width="220">](buildings/ctu-lugang-pavilion/README.md)<br>**[綠崗亭](buildings/ctu-lugang-pavilion/README.md)** | |
 
 ## 綠崗亭範圍
 

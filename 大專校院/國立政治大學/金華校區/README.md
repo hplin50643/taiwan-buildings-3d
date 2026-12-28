@@ -2,9 +2,11 @@
 
 收錄1套公企中心整案外觀近似模型，住宿棟、會展棟與公共連接合計一套，不把跨棟連接另算模型，也不把模型套數當成獨立樓棟數。
 
+## 建築模型圖鑑
+
 | 建築模型 | 建築模型 | 建築模型 |
 | --- | --- | --- |
-| [![公企中心整案（住宿＋會展＋公共連接）](../../../docs/display/catalog/6ebf0e830a1fa34e219be2b4-640.webp)](buildings/nccu-public-center-2021/) <br> [公企中心整案（住宿＋會展＋公共連接）](buildings/nccu-public-center-2021/)<br>[三視角 WebP 預覽](../../../docs/display/nccu/nccu-public-center-2021/README.md) |  |  |
+| [<img src="../../../docs/display/catalog/6ebf0e830a1fa34e219be2b4-640.webp" alt="公企中心整案（住宿＋會展＋公共連接）" width="220">](buildings/nccu-public-center-2021/) <br> [公企中心整案（住宿＋會展＋公共連接）](buildings/nccu-public-center-2021/)<br>[三視角 WebP 預覽](../../../docs/display/nccu/nccu-public-center-2021/README.md) |  |  |
 
 2021完工，依2021–2022公開圖文建立等比例外觀近似；不是竣工測繪或2026現況。詳細年代、尺度假設、來源與必要簡化見模型頁。
 

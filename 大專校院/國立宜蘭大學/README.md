@@ -1,13 +1,15 @@
 # 國立宜蘭大學｜建築外觀3D列印模型
 
+[回大專校院圖鑑](../README.md)
+
 共收錄 6 組外觀近似模型，包含農林修養室。各館採獨立比例，以毫米為單位；農林修養室含底座最長 166 mm，其餘五組為 150 mm。全校與全國仍未完成，研究項目不能視為精確棟數。
 
 ## 模型圖鑑
 
 | 建築模型 | 建築模型 | 建築模型 |
 | :---: | :---: | :---: |
-| [![綜合行政教學大樓局部補色](神農校總區/buildings/niu-administration-teaching-complex/appearance/display/front-640.webp)](神農校總區/buildings/niu-administration-teaching-complex/README.md)<br>**[綜合行政教學大樓](神農校總區/buildings/niu-administration-teaching-complex/README.md)** | [![經德大樓局部補色](神農校總區/buildings/niu-jingde-building/appearance/display/front-640.webp)](神農校總區/buildings/niu-jingde-building/README.md)<br>**[經德大樓](神農校總區/buildings/niu-jingde-building/README.md)** | [![時習大樓](神農校總區/buildings/niu-shixi-building/display/front-640.webp)](神農校總區/buildings/niu-shixi-building/README.md)<br>**[時習大樓](神農校總區/buildings/niu-shixi-building/README.md)** |
-| [![體育館（校史近似）](神農校總區/buildings/niu-gymnasium/display/front-640.webp)](神農校總區/buildings/niu-gymnasium/README.md)<br>**[體育館（校史近似）](神農校總區/buildings/niu-gymnasium/README.md)** | [![圖書資訊大樓](神農校總區/buildings/niu-library-information-building/display/front-640.webp)](神農校總區/buildings/niu-library-information-building/README.md)<br>**[圖書資訊大樓](神農校總區/buildings/niu-library-information-building/README.md)** | [![農林修養室](神農校總區/buildings/niu-cultivation-hall-restored/display-latest/front-640.webp)](神農校總區/buildings/niu-cultivation-hall-restored/README.md)<br>**[農林修養室（2016修復後近似）](神農校總區/buildings/niu-cultivation-hall-restored/README.md)** |
+| [<img src="神農校總區/buildings/niu-administration-teaching-complex/appearance/display/front-640.webp" alt="綜合行政教學大樓局部補色" width="220">](神農校總區/buildings/niu-administration-teaching-complex/README.md)<br>**[綜合行政教學大樓](神農校總區/buildings/niu-administration-teaching-complex/README.md)** | [<img src="神農校總區/buildings/niu-jingde-building/appearance/display/front-640.webp" alt="經德大樓局部補色" width="220">](神農校總區/buildings/niu-jingde-building/README.md)<br>**[經德大樓](神農校總區/buildings/niu-jingde-building/README.md)** | [<img src="神農校總區/buildings/niu-shixi-building/display/front-640.webp" alt="時習大樓" width="220">](神農校總區/buildings/niu-shixi-building/README.md)<br>**[時習大樓](神農校總區/buildings/niu-shixi-building/README.md)** |
+| [<img src="神農校總區/buildings/niu-gymnasium/display/front-640.webp" alt="體育館（校史近似）" width="220">](神農校總區/buildings/niu-gymnasium/README.md)<br>**[體育館（校史近似）](神農校總區/buildings/niu-gymnasium/README.md)** | [<img src="神農校總區/buildings/niu-library-information-building/display/front-640.webp" alt="圖書資訊大樓" width="220">](神農校總區/buildings/niu-library-information-building/README.md)<br>**[圖書資訊大樓](神農校總區/buildings/niu-library-information-building/README.md)** | [<img src="神農校總區/buildings/niu-cultivation-hall-restored/display-latest/front-640.webp" alt="農林修養室" width="220">](神農校總區/buildings/niu-cultivation-hall-restored/README.md)<br>**[農林修養室（2016修復後近似）](神農校總區/buildings/niu-cultivation-hall-restored/README.md)** |
 
 [神農校總區入口](神農校總區/README.md) · [逐項續接清單](FOLLOW-UP.md) · [研究清單JSON](campus-building-inventory.json) · [五件圖鑑](gallery.webp)
 

@@ -1,11 +1,15 @@
 # 國立臺北商業大學
 
+[回大專校院圖鑑](../README.md)
+
 累計4件：臺北校區1件主立面局部，桃園校區3件全形量體／局部立面未核近似。**全校尚未完成，沒有宣稱四件皆為完整精確全館。** 原照片／PDF均未放入公開包。
+
+## 建築模型圖鑑
 
 | 建築模型 | 建築模型 | 建築模型 |
 | :---: | :---: | :---: |
-| [![活動中心實際STL](臺北校區/buildings/ntub-student-center-west-facade/display/preview-640.webp)](臺北校區/buildings/ntub-student-center-west-facade/README.md)<br>**[學生活動中心西向主立面段（2023）](臺北校區/buildings/ntub-student-center-west-facade/)**<br>[局部材色3MF](臺北校區/buildings/ntub-student-center-west-facade/appearance.3mf) · [範圍與限制](臺北校區/buildings/ntub-student-center-west-facade/README.md) | [![公能樓同件彩色模型](桃園校區/buildings/ntub-gongneng/appearance/display/front-640.webp)](桃園校區/buildings/ntub-gongneng/README.md)<br>**[公能樓全形量體（局部未核）](桃園校區/buildings/ntub-gongneng/)**<br>[有限原面彩色外觀](桃園校區/buildings/ntub-gongneng/appearance/README.md) | [![北商學舍實際STL](桃園校區/display/ntub-dormitory/front-640.webp)](桃園校區/display/ntub-dormitory/README.md)<br>**[北商學舍U形量體（局部未核）](桃園校區/buildings/ntub-dormitory/)** |
-| [![國立臺北商業大學｜桃園校區弘毅樓：實際模型預覽](../../docs/display/catalog/e2edf71f380b239dab1d4491-640.webp)](桃園校區/buildings/ntub-hongyi/README.md)<br>**[國立臺北商業大學｜桃園校區弘毅樓](桃園校區/buildings/ntub-hongyi/README.md)**<br>[局部材色3MF](桃園校區/buildings/ntub-hongyi/appearance.3mf) · [範圍與限制](桃園校區/buildings/ntub-hongyi/README.md) |  |  |
+| [<img src="臺北校區/buildings/ntub-student-center-west-facade/display/preview-640.webp" alt="活動中心實際STL" width="220">](臺北校區/buildings/ntub-student-center-west-facade/README.md)<br>**[學生活動中心西向主立面段（2023）](臺北校區/buildings/ntub-student-center-west-facade/)**<br>[局部材色3MF](臺北校區/buildings/ntub-student-center-west-facade/appearance.3mf) · [範圍與限制](臺北校區/buildings/ntub-student-center-west-facade/README.md) | [<img src="桃園校區/buildings/ntub-gongneng/appearance/display/front-640.webp" alt="公能樓同件彩色模型" width="220">](桃園校區/buildings/ntub-gongneng/README.md)<br>**[公能樓全形量體（局部未核）](桃園校區/buildings/ntub-gongneng/)**<br>[有限原面彩色外觀](桃園校區/buildings/ntub-gongneng/appearance/README.md) | [<img src="桃園校區/display/ntub-dormitory/front-640.webp" alt="北商學舍實際STL" width="220">](桃園校區/display/ntub-dormitory/README.md)<br>**[北商學舍U形量體（局部未核）](桃園校區/buildings/ntub-dormitory/)** |
+| [<img src="../../docs/display/catalog/e2edf71f380b239dab1d4491-640.webp" alt="國立臺北商業大學｜桃園校區弘毅樓：實際模型預覽" width="220">](桃園校區/buildings/ntub-hongyi/README.md)<br>**[國立臺北商業大學｜桃園校區弘毅樓](桃園校區/buildings/ntub-hongyi/README.md)**<br>[局部材色3MF](桃園校區/buildings/ntub-hongyi/appearance.3mf) · [範圍與限制](桃園校區/buildings/ntub-hongyi/README.md) |  |  |
 
 - [臺北校區](臺北校區/README.md)
 - [桃園校區](桃園校區/README.md)

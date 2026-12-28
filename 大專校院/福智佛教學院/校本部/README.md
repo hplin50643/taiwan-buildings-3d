@@ -1,12 +1,14 @@
 # 福智佛教學院｜校本部建築模型圖鑑
 
+[回學校圖鑑](../README.md)
+
 目前收錄1套：宗德樓（2024行政圖書資訊大樓）。學校為教育部115學年度正式宗教研修學院，代碼1R10；不是全校或寺院模型，其他建物及全校逐棟清單仍未完成。
 
 ## 建築圖鑑
 
 | 建築模型 | 建築模型 | 建築模型 |
 | :---: | :---: | :---: |
-| [![宗德樓正面模型](../../../docs/display/catalog/70b63f6a79ced66a6876133b-640.webp)](buildings/bwbc-zongde-administration-library-2024/README.md)<br>**[宗德樓｜2024](buildings/bwbc-zongde-administration-library-2024/README.md)**<br>行政圖書資訊大樓單棟，含開放內院<br>210 × 187.5 × 54.625 mm |  |  |
+| [<img src="../../../docs/display/catalog/70b63f6a79ced66a6876133b-640.webp" alt="宗德樓正面模型" width="220">](buildings/bwbc-zongde-administration-library-2024/README.md)<br>**[宗德樓｜2024](buildings/bwbc-zongde-administration-library-2024/README.md)**<br>行政圖書資訊大樓單棟，含開放內院<br>210 × 187.5 × 54.625 mm |  |  |
 
 [完整模型、正反面並排預覽與下載](buildings/bwbc-zongde-administration-library-2024/README.md) · [來源摘要](../inventory/sources/bwbc-zongde-administration-library-2024-source-summary.md) · [QA摘要](../inventory/qa/bwbc-zongde-administration-library-2024-review.md)
 

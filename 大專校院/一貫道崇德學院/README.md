@@ -6,7 +6,7 @@
 
 | 建築模型 | 建築模型 | 建築模型 |
 | :---: | :---: | :---: |
-| [![七柱三門與弧簷](../../docs/display/catalog/354711db2458ccb1a15dc1e0-640.webp)](校本部/buildings/iktcds-curved-entrance-section/README.md)<br>**[一貫道崇德學院：教學樓曲線列柱入口中央局部](校本部/buildings/iktcds-curved-entrance-section/README.md)**<br>中央局部彩色外觀 |  |  |
+| [<img src="../../docs/display/catalog/354711db2458ccb1a15dc1e0-640.webp" alt="七柱三門與弧簷" width="220">](校本部/buildings/iktcds-curved-entrance-section/README.md)<br>**[一貫道崇德學院：教學樓曲線列柱入口中央局部](校本部/buildings/iktcds-curved-entrance-section/README.md)**<br>中央局部彩色外觀 |  |  |
 
 <details>
 <summary>教學樓曲線列柱入口中央局部：下載與限制</summary>

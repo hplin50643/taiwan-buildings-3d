@@ -1,10 +1,14 @@
 # 佛光大學｜校園外觀近似模型
 
+[回大專校院圖鑑](../README.md)
+
 [礁溪校區](礁溪校區/README.md)。目前一件懷恩館主體模型，不代表全校完成。
+
+## 建築模型圖鑑
 
 | 建築模型 | 建築模型 | 建築模型 |
 | :---: | :---: | :---: |
-| [![](../../docs/display/catalog/d62869f2454d8744d685f02b-640.webp)](礁溪校區/buildings/fgu-huaien-hall/README.md)<br>**[懷恩館｜主體外觀近似／限域配色](礁溪校區/buildings/fgu-huaien-hall/README.md)** |  |  |
+| [<img src="../../docs/display/catalog/d62869f2454d8744d685f02b-640.webp" alt="" width="220">](礁溪校區/buildings/fgu-huaien-hall/README.md)<br>**[懷恩館｜主體外觀近似／限域配色](礁溪校區/buildings/fgu-huaien-hall/README.md)** |  |  |
 
 - 待續建物
 

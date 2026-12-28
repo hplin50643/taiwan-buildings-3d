@@ -1,12 +1,14 @@
 # 中信金融管理學院建築模型圖鑑
 
+[回大專校院圖鑑](../README.md)
+
 目前收錄1套：原女生宿舍暨演講廳早期完工外觀。本校為教育部115學年度正式學院，代碼1125；前身興國管理學院不另計學校，與中信科技大學1052不同。其他建物及全校逐棟清單仍未完成。
 
 ## 建築圖鑑
 
 | 建築模型 | 建築模型 | 建築模型 |
 | :---: | :---: | :---: |
-| [![原女生宿舍暨演講廳東南側模型](../../docs/display/catalog/c9836a47c8715ac2adc8cc5b-640.webp)](校本部/buildings/ctbc-dormitory-hall-early/README.md)<br>**[原女生宿舍暨演講廳｜早期完工外觀](校本部/buildings/ctbc-dormitory-hall-early/README.md)**<br>平行高翼、大扁拱、前拱列與開放院落<br>200 × 125 × 約58.25 mm |  |  |
+| [<img src="../../docs/display/catalog/c9836a47c8715ac2adc8cc5b-640.webp" alt="原女生宿舍暨演講廳東南側模型" width="220">](校本部/buildings/ctbc-dormitory-hall-early/README.md)<br>**[原女生宿舍暨演講廳｜早期完工外觀](校本部/buildings/ctbc-dormitory-hall-early/README.md)**<br>平行高翼、大扁拱、前拱列與開放院落<br>200 × 125 × 約58.25 mm |  |  |
 
 [完整模型、正反並排預覽與下載](校本部/buildings/ctbc-dormitory-hall-early/README.md) · [來源摘要](inventory/sources/ctbc-dormitory-hall-early-source-summary.md) · [QA摘要](inventory/qa/ctbc-dormitory-hall-early-review.md)
 

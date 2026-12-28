@@ -1,11 +1,15 @@
 # 中華醫事科技大學｜校園建築公開外觀模型
 
+[回大專校院圖鑑](../README.md)
+
 本輪5件模型：4個單棟加1個F／F1–F4連體群，涵蓋9個官方代碼，不代表9棟獨立建物。18個官方候選代碼另有9項仍缺完整外觀；並非全校完成。H第一宿舍、J地下體育一館不另計棟。
+
+## 建築模型圖鑑
 
 | 建築模型 | 建築模型 | 建築模型 |
 | :---: | :---: | :---: |
-| [![J 護理大樓（深庭V2／限域配色）](校本部/buildings/hwai-nursing-j/appearance/display/front-640.webp)](校本部/buildings/hwai-nursing-j/README.md)<br>**[J 護理大樓](校本部/buildings/hwai-nursing-j/README.md)** | [![K 民生大樓（三層綠弧限域配色）](校本部/buildings/hwai-minsheng-k/appearance/display/front-640.webp)](校本部/buildings/hwai-minsheng-k/README.md)<br>**[K 民生大樓](校本部/buildings/hwai-minsheng-k/README.md)** | [![H 學生活動中心（前框限域配色）](校本部/buildings/hwai-activity-h/appearance/display/front-640.webp)](校本部/buildings/hwai-activity-h/README.md)<br>**[H棟 學生活動中心](校本部/buildings/hwai-activity-h/README.md)**<br>H 學生活動中心 |
-| [![M 第二宿舍（中央綠實腹／暗窗限域配色）](校本部/buildings/hwai-dormitory-m/appearance/display/front-640.webp)](校本部/buildings/hwai-dormitory-m/README.md)<br>**[M棟 第二宿舍](校本部/buildings/hwai-dormitory-m/README.md)**<br>· [限域外觀](校本部/buildings/hwai-dormitory-m/appearance/README.md) | [![F／F1–F4 連體群（東瓦帽歷史限域配色）](校本部/buildings/hwai-library-departments-f/appearance/display/front-640.webp)](校本部/buildings/hwai-library-departments-f/README.md)<br>**[F圖書館與F1–F4系館連體群](校本部/buildings/hwai-library-departments-f/README.md)** |  |
+| [<img src="校本部/buildings/hwai-nursing-j/appearance/display/front-640.webp" alt="J 護理大樓（深庭V2／限域配色）" width="220">](校本部/buildings/hwai-nursing-j/README.md)<br>**[J 護理大樓](校本部/buildings/hwai-nursing-j/README.md)** | [<img src="校本部/buildings/hwai-minsheng-k/appearance/display/front-640.webp" alt="K 民生大樓（三層綠弧限域配色）" width="220">](校本部/buildings/hwai-minsheng-k/README.md)<br>**[K 民生大樓](校本部/buildings/hwai-minsheng-k/README.md)** | [<img src="校本部/buildings/hwai-activity-h/appearance/display/front-640.webp" alt="H 學生活動中心（前框限域配色）" width="220">](校本部/buildings/hwai-activity-h/README.md)<br>**[H棟 學生活動中心](校本部/buildings/hwai-activity-h/README.md)**<br>H 學生活動中心 |
+| [<img src="校本部/buildings/hwai-dormitory-m/appearance/display/front-640.webp" alt="M 第二宿舍（中央綠實腹／暗窗限域配色）" width="220">](校本部/buildings/hwai-dormitory-m/README.md)<br>**[M棟 第二宿舍](校本部/buildings/hwai-dormitory-m/README.md)**<br>· [限域外觀](校本部/buildings/hwai-dormitory-m/appearance/README.md) | [<img src="校本部/buildings/hwai-library-departments-f/appearance/display/front-640.webp" alt="F／F1–F4 連體群（東瓦帽歷史限域配色）" width="220">](校本部/buildings/hwai-library-departments-f/README.md)<br>**[F圖書館與F1–F4系館連體群](校本部/buildings/hwai-library-departments-f/README.md)** |  |
 
 - 尚待補充可識別實景
 

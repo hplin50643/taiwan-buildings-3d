@@ -8,5 +8,5 @@
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![工學院大樓主立面段](../../../docs/display/catalog/504a3d46368da7e030f357b2-640.webp)](buildings/ncue-engineering-front-segment/) |  |  |
+| [<img src="../../../docs/display/catalog/504a3d46368da7e030f357b2-640.webp" alt="工學院大樓主立面段" width="220">](buildings/ncue-engineering-front-segment/) |  |  |
 

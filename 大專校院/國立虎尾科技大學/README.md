@@ -1,5 +1,7 @@
 # 國立虎尾科技大學
 
+[回大專校院圖鑑](../README.md)
+
 依公開實拍與官方校圖自建的可3D列印外觀近似。已收錄 **3件**；不是全校完成，其中經國體育館只有正面入口段。未研究校舍及高鐵校區保留在[逐項研究清單](research-inventory.json)與[續接說明](RESEARCH-HANDOFF.md)。
 
 ## 模型圖鑑
@@ -7,7 +9,7 @@
 
 | 建築模型 | 建築模型 | 建築模型 |
 | :---: | :---: | :---: |
-| [![第一教學區校門與警衛室：實際模型預覽](../../docs/display/catalog/8e61f5ecf524a43b1b77827f-640.webp)](校本部（第一教學區）/buildings/nfu-main-gate/README.md)<br>**[第一教學區校門與警衛室](校本部（第一教學區）/buildings/nfu-main-gate/README.md)**<br>[局部材色3MF](校本部（第一教學區）/buildings/nfu-main-gate/appearance.3mf) · [範圍與限制](校本部（第一教學區）/buildings/nfu-main-gate/README.md) · [WebP 快速預覽](../../docs/display/galleries/nfu-main-gate/README.md) | [![經國體育館正面入口段：實際模型預覽](../../docs/display/catalog/08d46242c1c4e756a459d305-640.webp)](校本部（運動區）/buildings/nfu-chingkuo-entrance/README.md)<br>**[經國體育館正面入口段](校本部（運動區）/buildings/nfu-chingkuo-entrance/README.md)**<br>[局部材色3MF](校本部（運動區）/buildings/nfu-chingkuo-entrance/appearance.3mf) · [範圍與限制](校本部（運動區）/buildings/nfu-chingkuo-entrance/README.md) · [十張 WebP 預覽](../../docs/display/nfu/nfu-chingkuo-entrance/README.md) | [![文理暨管理大樓：實際模型預覽](../../docs/display/catalog/44cb6bc185f2843fd54397d5-640.webp)](校本部（第三教學區）/buildings/nfu-cma-building/README.md)<br>**[文理暨管理大樓](校本部（第三教學區）/buildings/nfu-cma-building/README.md)** |
+| [<img src="../../docs/display/catalog/8e61f5ecf524a43b1b77827f-640.webp" alt="第一教學區校門與警衛室：實際模型預覽" width="220">](校本部（第一教學區）/buildings/nfu-main-gate/README.md)<br>**[第一教學區校門與警衛室](校本部（第一教學區）/buildings/nfu-main-gate/README.md)**<br>[局部材色3MF](校本部（第一教學區）/buildings/nfu-main-gate/appearance.3mf) · [範圍與限制](校本部（第一教學區）/buildings/nfu-main-gate/README.md) · [WebP 快速預覽](../../docs/display/galleries/nfu-main-gate/README.md) | [<img src="../../docs/display/catalog/08d46242c1c4e756a459d305-640.webp" alt="經國體育館正面入口段：實際模型預覽" width="220">](校本部（運動區）/buildings/nfu-chingkuo-entrance/README.md)<br>**[經國體育館正面入口段](校本部（運動區）/buildings/nfu-chingkuo-entrance/README.md)**<br>[局部材色3MF](校本部（運動區）/buildings/nfu-chingkuo-entrance/appearance.3mf) · [範圍與限制](校本部（運動區）/buildings/nfu-chingkuo-entrance/README.md) · [十張 WebP 預覽](../../docs/display/nfu/nfu-chingkuo-entrance/README.md) | [<img src="../../docs/display/catalog/44cb6bc185f2843fd54397d5-640.webp" alt="文理暨管理大樓：實際模型預覽" width="220">](校本部（第三教學區）/buildings/nfu-cma-building/README.md)<br>**[文理暨管理大樓](校本部（第三教學區）/buildings/nfu-cma-building/README.md)** |
 
 ## 使用限制
 前兩件STL單位毫米，含底座最長150mm、各件獨立近似比例；新文理暨管理大樓為248.4×172.8×125.55mm，另見其QA。底座朝下；雨遮/屋簷/凹窗仍可能需要支撐。數位幾何檢查不等於實際切片或試印，未保證免支撐。

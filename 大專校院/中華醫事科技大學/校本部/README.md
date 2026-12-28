@@ -1,11 +1,15 @@
 # 中華醫事科技大學｜校園建築公開外觀模型
 
+[回學校圖鑑](../README.md)
+
 本輪5件模型：4個單棟加1個F／F1–F4連體群，涵蓋9個官方代碼，不代表9棟獨立建物。18個官方候選代碼另有9項仍缺完整外觀；並非全校完成。H第一宿舍、J地下體育一館不另計棟。
+
+## 建築模型圖鑑
 
 | J 護理大樓 | K 民生大樓 | H 學生活動中心 |
 |---|---|---|
-| [![J 護理大樓（深庭V2／限域配色）](buildings/hwai-nursing-j/appearance/display/front-640.webp)](buildings/hwai-nursing-j/README.md) | [![K 民生大樓（三層綠弧限域配色）](buildings/hwai-minsheng-k/appearance/display/front-640.webp)](buildings/hwai-minsheng-k/README.md) | [![H 學生活動中心（前框限域配色）](buildings/hwai-activity-h/appearance/display/front-640.webp)](buildings/hwai-activity-h/README.md) |
-| [![M 第二宿舍（中央綠實腹／暗窗限域配色）](buildings/hwai-dormitory-m/appearance/display/front-640.webp)](buildings/hwai-dormitory-m/README.md) · [限域外觀](buildings/hwai-dormitory-m/appearance/README.md) | [![F／F1–F4 連體群（東瓦帽歷史限域配色）](buildings/hwai-library-departments-f/appearance/display/front-640.webp)](buildings/hwai-library-departments-f/README.md) | 尚待補充可識別實景 |
+| [<img src="buildings/hwai-nursing-j/appearance/display/front-640.webp" alt="J 護理大樓（深庭V2／限域配色）" width="220">](buildings/hwai-nursing-j/README.md) | [<img src="buildings/hwai-minsheng-k/appearance/display/front-640.webp" alt="K 民生大樓（三層綠弧限域配色）" width="220">](buildings/hwai-minsheng-k/README.md) | [<img src="buildings/hwai-activity-h/appearance/display/front-640.webp" alt="H 學生活動中心（前框限域配色）" width="220">](buildings/hwai-activity-h/README.md) |
+| [<img src="buildings/hwai-dormitory-m/appearance/display/front-640.webp" alt="M 第二宿舍（中央綠實腹／暗窗限域配色）" width="220">](buildings/hwai-dormitory-m/README.md) · [限域外觀](buildings/hwai-dormitory-m/appearance/README.md) | [<img src="buildings/hwai-library-departments-f/appearance/display/front-640.webp" alt="F／F1–F4 連體群（東瓦帽歷史限域配色）" width="220">](buildings/hwai-library-departments-f/README.md) | 尚待補充可識別實景 |
 
 每件獨立目估比例，最長含底板150mm。J深庭保留，F群兩個院落保留；M依2019簡報，F相冊屬歷史外觀且2024耐震補強後現況未核。詳頁保留日期、未知面、未試印限制及STL/Blender/Python/驗證。原照片/PDF不公開重製。
 

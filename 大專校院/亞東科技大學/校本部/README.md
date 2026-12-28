@@ -1,12 +1,14 @@
 # 亞東科技大學｜校本部建築模型圖鑑
 
+[回學校圖鑑](../README.md)
+
 目前2套：有庠科技大樓竣工初期外觀代表，以及誠勤大樓約2021年外觀代表。有庠模型以2007／2008校園側照片、2010已刊街側照片及後期相對平面配置交叉約束；不是精準2007年全棟復原或2026現況。教育部115學年度代碼1084；前身亞東技術學院、亞東工專不另計校。原手冊校區名「亞東學校財團法人亞東科技大學」、新北市板橋區四川路二段58號地址保留；repo「校本部」只作展示簡稱。其他建物及逐棟清單尚未完成，非全校完成。
 
 ## 建築圖鑑
 
 | 建築模型 | 建築模型 | 建築模型 |
 | :---: | :---: | :---: |
-| [![有庠科技大樓街側巨框、圓角窗帶及雙翼天井模型](../../../docs/display/catalog/294b147c6fb0cd4fdf11fbb7-640.webp)](buildings/aeust-youxiang-building/README.md)<br>**[有庠科技大樓｜初期外觀代表](buildings/aeust-youxiang-building/README.md)**<br>[WebP 圖庫](../../../docs/display/aeust/aeust-youxiang-building/README.md)<br>雙深天井、街側巨框真洞及不對稱端部<br>219 × 107 × 119 mm | [![誠勤大樓12層板身、端部核心與曲面連接段模型](../../../docs/display/catalog/ba599098f8d06637fe91cb3c-640.webp)](buildings/aeust-chengqin-2021/README.md)<br>**[誠勤大樓｜約2021年外觀代表](buildings/aeust-chengqin-2021/README.md)**<br>[WebP 圖庫](../../../docs/display/aeust/aeust-chengqin-2021/README.md)<br>平頂板身、兩端屋頂箱體及元智交界截斷<br>184.3 × 63.08 × 159 mm |  |
+| [<img src="../../../docs/display/catalog/294b147c6fb0cd4fdf11fbb7-640.webp" alt="有庠科技大樓街側巨框、圓角窗帶及雙翼天井模型" width="220">](buildings/aeust-youxiang-building/README.md)<br>**[有庠科技大樓｜初期外觀代表](buildings/aeust-youxiang-building/README.md)**<br>[WebP 圖庫](../../../docs/display/aeust/aeust-youxiang-building/README.md)<br>雙深天井、街側巨框真洞及不對稱端部<br>219 × 107 × 119 mm | [<img src="../../../docs/display/catalog/ba599098f8d06637fe91cb3c-640.webp" alt="誠勤大樓12層板身、端部核心與曲面連接段模型" width="220">](buildings/aeust-chengqin-2021/README.md)<br>**[誠勤大樓｜約2021年外觀代表](buildings/aeust-chengqin-2021/README.md)**<br>[WebP 圖庫](../../../docs/display/aeust/aeust-chengqin-2021/README.md)<br>平頂板身、兩端屋頂箱體及元智交界截斷<br>184.3 × 63.08 × 159 mm |  |
 
 [完整模型、正反並排預覽與下載](buildings/aeust-youxiang-building/README.md) · [來源摘要](../inventory/sources/aeust-youxiang-building-source-summary.md) · [QA摘要](../inventory/qa/aeust-youxiang-building-review.md)
 

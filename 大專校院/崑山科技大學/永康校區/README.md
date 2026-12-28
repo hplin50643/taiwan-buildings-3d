@@ -1,10 +1,14 @@
 # 崑山科技大學｜永康校區
 
+[回學校圖鑑](../README.md)
+
 本包模型：圖書資訊館。建成採2005–2006口徑；公開實景與正射有界近似，非精密測繪或同年復原。最大150mm，未試印，需切片及支撐檢查。
+
+## 建築模型圖鑑
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| 北面正面<br>![北面](buildings/ksu-library-information-building/appearance/previews/front.webp) |  |  |
+| 北面正面<br><img src="buildings/ksu-library-information-building/appearance/previews/front.webp" alt="北面" width="220"> |  |  |
 
 [模型說明](buildings/ksu-library-information-building/README.md) · [後窗限域外觀](buildings/ksu-library-information-building/appearance/README.md) · [來源與限制](buildings/ksu-library-information-building/sources.md) · [幾何審查](https://github.com/hplin50643/taiwan-buildings-3d/blob/9d27470c219df60ff5211342c28ba0aab5b06658/%E5%B4%91%E5%B1%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B0%B8%E5%BA%B7%E6%A0%A1%E5%8D%80/buildings/ksu-library-information-building/QA.md)
 

@@ -4,10 +4,12 @@
 
 目前5套完整主要外觀比例近似模型；不是全校區或全校完成。校區分組依官方PDF第9頁正文與第10頁圖例／位置聯讀，不是現況測繪。
 
+## 建築模型圖鑑
+
 | 建築模型 | 建築模型 | 建築模型 |
 | :---: | :---: | :---: |
-| [![季陶樓：實際模型預覽](../../../docs/display/catalog/ab548086a7691922007946e6-640.webp)](buildings/nccu-jitao-hall/README.md)<br>**[季陶樓](buildings/nccu-jitao-hall/README.md)** | [![國際大樓：實際模型預覽](../../../docs/display/catalog/e9375a43282716fbf67245b8-640.webp)](buildings/nccu-international-building/README.md)<br>**[國際大樓](buildings/nccu-international-building/README.md)** | [![研究暨創新育成總中心（研創總中心）：實際模型預覽](../../../docs/display/catalog/62ebe758868df1f70c5cdc24-640.webp)](buildings/nccu-innovation-center/README.md)<br>**[研究暨創新育成總中心（研創總中心）](buildings/nccu-innovation-center/README.md)** |
-| [![傳播學院主樓：實際模型預覽](../../../docs/display/catalog/b150cca1b6da91e2dd320e46-640.webp)](buildings/nccu-communication-building/README.md)<br>**[傳播學院主樓](buildings/nccu-communication-building/README.md)** | [![道藩樓：實際模型預覽](../../../docs/display/catalog/139ea09e94a0d52ba55a93ec-640.webp)](buildings/nccu-daofan-hall/README.md)<br>**[道藩樓](buildings/nccu-daofan-hall/README.md)** |  |
+| [<img src="../../../docs/display/catalog/ab548086a7691922007946e6-640.webp" alt="季陶樓：實際模型預覽" width="220">](buildings/nccu-jitao-hall/README.md)<br>**[季陶樓](buildings/nccu-jitao-hall/README.md)** | [<img src="../../../docs/display/catalog/e9375a43282716fbf67245b8-640.webp" alt="國際大樓：實際模型預覽" width="220">](buildings/nccu-international-building/README.md)<br>**[國際大樓](buildings/nccu-international-building/README.md)** | [<img src="../../../docs/display/catalog/62ebe758868df1f70c5cdc24-640.webp" alt="研究暨創新育成總中心（研創總中心）：實際模型預覽" width="220">](buildings/nccu-innovation-center/README.md)<br>**[研究暨創新育成總中心（研創總中心）](buildings/nccu-innovation-center/README.md)** |
+| [<img src="../../../docs/display/catalog/b150cca1b6da91e2dd320e46-640.webp" alt="傳播學院主樓：實際模型預覽" width="220">](buildings/nccu-communication-building/README.md)<br>**[傳播學院主樓](buildings/nccu-communication-building/README.md)** | [<img src="../../../docs/display/catalog/139ea09e94a0d52ba55a93ec-640.webp" alt="道藩樓：實際模型預覽" width="220">](buildings/nccu-daofan-hall/README.md)<br>**[道藩樓](buildings/nccu-daofan-hall/README.md)** |  |
 
 季陶樓為官方PDF外觀與平面參考版，照片攝年未知，非已核2026現況。門廊、格柵、窗框、端框與局部挑簷需切片／支撐評估；未實印，不保證免支撐或全域最小壁厚。具體來源、原數位QA及薄件數值見模型內文件。
 

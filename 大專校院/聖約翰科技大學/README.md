@@ -1,12 +1,16 @@
 # 聖約翰科技大學｜校園建築外觀近似模型
 
+[回大專校院圖鑑](../README.md)
+
 這是逐件建模增量，目前一件主堂模型，不表示全校完成。曾用校名聖約翰大學與聖約翰科技大學；本資料夾採校方來源使用的聖約翰科技大學。
 
 [淡水校區](淡水校區/README.md)
 
+## 建築模型圖鑑
+
 | 建築模型 | 建築模型 | 建築模型 |
 | :---: | :---: | :---: |
-| [![聖約翰科技大學｜降臨堂](../../docs/display/catalog/6a4056ed705ebe63bd40302a-640.webp)](淡水校區/buildings/sju-advent-church/README.md)<br>**[聖約翰科技大學｜降臨堂](淡水校區/buildings/sju-advent-church/README.md)** · [其他視角](淡水校區/buildings/sju-advent-church/appearance/README.md) |  |  |
+| [<img src="../../docs/display/catalog/6a4056ed705ebe63bd40302a-640.webp" alt="聖約翰科技大學｜降臨堂" width="220">](淡水校區/buildings/sju-advent-church/README.md)<br>**[聖約翰科技大學｜降臨堂](淡水校區/buildings/sju-advent-church/README.md)** · [其他視角](淡水校區/buildings/sju-advent-church/appearance/README.md) |  |  |
 
 - 待續建物
 

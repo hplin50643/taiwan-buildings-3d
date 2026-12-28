@@ -2,9 +2,11 @@
 
 目前1套公共紀念鐘樓有界外觀模型，4分件／9材質。只含紀念本體與圓台，非全校完成、現況保證或實測復原；FFF切片與實印待驗。
 
+## 建築模型圖鑑
+
 | 彩色外觀 |  |  |
 |---|---|---|
-| [![九材質紀念鐘樓](../../../docs/display/catalog/c84650473f5e7440697df1ae-640.webp)](buildings/rocna-memorial-bell-tower/README.md) |  |  |
+| [<img src="../../../docs/display/catalog/c84650473f5e7440697df1ae-640.webp" alt="九材質紀念鐘樓" width="220">](buildings/rocna-memorial-bell-tower/README.md) |  |  |
 
 <details>
 <summary>公共紀念鐘樓：下載與限制</summary>

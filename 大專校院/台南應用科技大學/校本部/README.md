@@ -1,10 +1,14 @@
 # 台南應用科技大學｜校本部
 
+[回學校圖鑑](../README.md)
+
 本批1件：圖書資訊大樓（跨年有界近似），非全校完成。圖書館1–5F不代表整棟僅5F；不含鄰藝術中心、乃建堂。
+
+## 建築模型圖鑑
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![正面](../../../docs/display/catalog/19bdd03a275f9e9519a6d036-640.webp)](buildings/tut-library-information-2002/README.md)<br>同件東南正面 |  |  |
+| [<img src="../../../docs/display/catalog/19bdd03a275f9e9519a6d036-640.webp" alt="正面" width="220">](buildings/tut-library-information-2002/README.md)<br>同件東南正面 |  |  |
 
 [模型、來源與QA](buildings/tut-library-information-2002/README.md)
 

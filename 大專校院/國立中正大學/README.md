@@ -1,5 +1,7 @@
 # 國立中正大學建築模型
 
+[回大專校院圖鑑](../README.md)
+
 現行收錄 **5 套模型包**；數量不等於完整建築棟數，亦非全校／校區完成。新件與既有件的年代、截段範圍及未試印限制請閱各模型頁。
 
 ### 既有批次來源與列印限制（數量為各批歷史範圍，非現行總數）
@@ -12,8 +14,8 @@
 
 | 建築模型 | 建築模型 | 建築模型 |
 | :---: | :---: | :---: |
-| [![行政大樓連體群](民雄校本部/buildings/ccu-administration-complex/display/front-640.webp)](民雄校本部/buildings/ccu-administration-complex/README.md)<br>**[行政大樓連體群](民雄校本部/buildings/ccu-administration-complex/README.md)** | [![大禮堂前門廊段](民雄校本部/buildings/ccu-auditorium-front-section/display/front-current-640.webp)](民雄校本部/buildings/ccu-auditorium-front-section/display/README.md)<br>**[大禮堂前門廊段](民雄校本部/buildings/ccu-auditorium-front-section/display/README.md)** | [![圖書資訊大樓中央塔樓與門廊段](民雄校本部/buildings/ccu-library-central-tower-section/appearance/front-640.webp)](民雄校本部/buildings/ccu-library-central-tower-section/README.md)<br>**[圖書資訊大樓中央塔樓與門廊段](民雄校本部/buildings/ccu-library-central-tower-section/README.md)**<br>圖資中央塔樓與門廊段 |
-| [![共同教室大樓](民雄校本部/buildings/ccu-shared-classroom-complex/appearance/front-640.webp)](民雄校本部/buildings/ccu-shared-classroom-complex/README.md)<br>**[共同教室大樓：完整量體近似](民雄校本部/buildings/ccu-shared-classroom-complex/README.md)** | [<img src="民雄校本部/buildings/ccu-gao-gazebo/display/front-640.webp" alt="國立中正大學 高師亭｜六邊原木茅草亭簡化模型：實際模型預覽" width="220">](民雄校本部/buildings/ccu-gao-gazebo/README.md)<br>**[國立中正大學 高師亭｜六邊原木茅草亭簡化模型](民雄校本部/buildings/ccu-gao-gazebo/README.md)** |  |
+| [<img src="民雄校本部/buildings/ccu-administration-complex/display/front-640.webp" alt="行政大樓連體群" width="220">](民雄校本部/buildings/ccu-administration-complex/README.md)<br>**[行政大樓連體群](民雄校本部/buildings/ccu-administration-complex/README.md)** | [<img src="民雄校本部/buildings/ccu-auditorium-front-section/display/front-current-640.webp" alt="大禮堂前門廊段" width="220">](民雄校本部/buildings/ccu-auditorium-front-section/display/README.md)<br>**[大禮堂前門廊段](民雄校本部/buildings/ccu-auditorium-front-section/display/README.md)** | [<img src="民雄校本部/buildings/ccu-library-central-tower-section/appearance/front-640.webp" alt="圖書資訊大樓中央塔樓與門廊段" width="220">](民雄校本部/buildings/ccu-library-central-tower-section/README.md)<br>**[圖書資訊大樓中央塔樓與門廊段](民雄校本部/buildings/ccu-library-central-tower-section/README.md)**<br>圖資中央塔樓與門廊段 |
+| [<img src="民雄校本部/buildings/ccu-shared-classroom-complex/appearance/front-640.webp" alt="共同教室大樓" width="220">](民雄校本部/buildings/ccu-shared-classroom-complex/README.md)<br>**[共同教室大樓：完整量體近似](民雄校本部/buildings/ccu-shared-classroom-complex/README.md)** | [<img src="民雄校本部/buildings/ccu-gao-gazebo/display/front-640.webp" alt="國立中正大學 高師亭｜六邊原木茅草亭簡化模型：實際模型預覽" width="220">](民雄校本部/buildings/ccu-gao-gazebo/README.md)<br>**[國立中正大學 高師亭｜六邊原木茅草亭簡化模型](民雄校本部/buildings/ccu-gao-gazebo/README.md)** |  |
 
 ## 校區與完成範圍
 

@@ -1,12 +1,14 @@
 # 臺北市立大學建築模型圖鑑
 
+[回大專校院圖鑑](../README.md)
+
 目前收錄2套：天母體育館A棟（2012），以及博愛校區新圖書館（2020竣工／2021啟用）的有限細節外觀近似。本校為教育部115學年度正式大學，代碼3002；前身臺北體育學院不另計學校。天母只收錄A棟，不含B／C館；博愛只收錄新圖書館，其他建物及全校逐棟清單仍未完成。
 
 ## 建築圖鑑
 
 | 建築模型 | 建築模型 | 建築模型 |
 | :---: | :---: | :---: |
-| [![天母體育館A棟西南入口側模型](../../docs/display/catalog/1492c8c3a1b18782bc4d6e38-640.webp)](天母校區/buildings/utaipei-tianmu-gymnasium-a-2012/README.md)<br>**[天母體育館A棟｜2012](天母校區/buildings/utaipei-tianmu-gymnasium-a-2012/README.md)**<br>銀色雙向曲面屋頂、採光帽與雙外梯<br>210 × 152 × 63.8 mm<br>[WebP 圖庫](../../docs/display/utaipei/utaipei-tianmu-gymnasium-a-2012/README.md) | [![博愛新圖書館東入口模型](../../docs/display/catalog/c2f029271623b76c90cf3fbd-640.webp)](博愛校區/buildings/utaipei-boai-library-2021/README.md)<br>**[博愛校區新圖書館｜整棟地上外觀有限細節近似](博愛校區/buildings/utaipei-boai-library-2021/README.md)**<br>2020竣工／2021啟用；混合來源，非精確定年復原 |  |
+| [<img src="../../docs/display/catalog/1492c8c3a1b18782bc4d6e38-640.webp" alt="天母體育館A棟西南入口側模型" width="220">](天母校區/buildings/utaipei-tianmu-gymnasium-a-2012/README.md)<br>**[天母體育館A棟｜2012](天母校區/buildings/utaipei-tianmu-gymnasium-a-2012/README.md)**<br>銀色雙向曲面屋頂、採光帽與雙外梯<br>210 × 152 × 63.8 mm<br>[WebP 圖庫](../../docs/display/utaipei/utaipei-tianmu-gymnasium-a-2012/README.md) | [<img src="../../docs/display/catalog/c2f029271623b76c90cf3fbd-640.webp" alt="博愛新圖書館東入口模型" width="220">](博愛校區/buildings/utaipei-boai-library-2021/README.md)<br>**[博愛校區新圖書館｜整棟地上外觀有限細節近似](博愛校區/buildings/utaipei-boai-library-2021/README.md)**<br>2020竣工／2021啟用；混合來源，非精確定年復原 |  |
 
 [完整模型、正反並排預覽與下載](天母校區/buildings/utaipei-tianmu-gymnasium-a-2012/README.md) · [來源摘要](inventory/sources/utaipei-tianmu-gymnasium-a-2012-source-summary.md) · [QA摘要](inventory/qa/utaipei-tianmu-gymnasium-a-2012-review.md)
 

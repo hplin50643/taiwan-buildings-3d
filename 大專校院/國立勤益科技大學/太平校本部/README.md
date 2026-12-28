@@ -4,9 +4,11 @@
 
 共有3件模型：工具機連體群1件、養浩C／D連體群1件、鹿鳴附屬看臺1件。這不是全校完成，也不是3棟實體建築的普查結論。
 
+## 建築模型圖鑑
+
 | 工具機學院大樓整體群 | 鹿鳴臺 | 養浩學舍 C／D 連體群 |
 | --- | --- | --- |
-| [![工具機學院大樓整體群](buildings/ncut-machine-tool-complex/display/preview-640.webp)](buildings/ncut-machine-tool-complex/README.md)<br>[工具機學院大樓整體群](buildings/ncut-machine-tool-complex/README.md)<br>建築群整體近似模型<br>[局部材色3MF](buildings/ncut-machine-tool-complex/appearance.3mf) · [範圍與限制](buildings/ncut-machine-tool-complex/README.md) · [校驗版本說明](buildings/ncut-machine-tool-complex/CHECKSUM-SCOPE.md) | [![鹿鳴臺彩色模型](buildings/ncut-luming-grandstand/appearance/front-640.webp)](buildings/ncut-luming-grandstand/README.md)<br>[鹿鳴臺](buildings/ncut-luming-grandstand/README.md)<br>附屬看臺模型 | [![養浩學舍 C／D 連體群](buildings/ncut-yanghao-dormitory/display/preview-640.webp)](buildings/ncut-yanghao-dormitory/README.md)<br>[養浩學舍 C／D 連體群](buildings/ncut-yanghao-dormitory/README.md)<br>建築群整體近似模型<br>[局部材色3MF](buildings/ncut-yanghao-dormitory/appearance.3mf) · [範圍與限制](buildings/ncut-yanghao-dormitory/README.md) · [現行展示圖校驗](buildings/ncut-yanghao-dormitory/WEBP-CHECKSUM-SCOPE.md) |
+| [<img src="buildings/ncut-machine-tool-complex/display/preview-640.webp" alt="工具機學院大樓整體群" width="220">](buildings/ncut-machine-tool-complex/README.md)<br>[工具機學院大樓整體群](buildings/ncut-machine-tool-complex/README.md)<br>建築群整體近似模型<br>[局部材色3MF](buildings/ncut-machine-tool-complex/appearance.3mf) · [範圍與限制](buildings/ncut-machine-tool-complex/README.md) · [校驗版本說明](buildings/ncut-machine-tool-complex/CHECKSUM-SCOPE.md) | [<img src="buildings/ncut-luming-grandstand/appearance/front-640.webp" alt="鹿鳴臺彩色模型" width="220">](buildings/ncut-luming-grandstand/README.md)<br>[鹿鳴臺](buildings/ncut-luming-grandstand/README.md)<br>附屬看臺模型 | [<img src="buildings/ncut-yanghao-dormitory/display/preview-640.webp" alt="養浩學舍 C／D 連體群" width="220">](buildings/ncut-yanghao-dormitory/README.md)<br>[養浩學舍 C／D 連體群](buildings/ncut-yanghao-dormitory/README.md)<br>建築群整體近似模型<br>[局部材色3MF](buildings/ncut-yanghao-dormitory/appearance.3mf) · [範圍與限制](buildings/ncut-yanghao-dormitory/README.md) · [現行展示圖校驗](buildings/ncut-yanghao-dormitory/WEBP-CHECKSUM-SCOPE.md) |
 
 ## 區域與模型界限
 

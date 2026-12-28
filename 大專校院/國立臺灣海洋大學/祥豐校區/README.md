@@ -6,7 +6,7 @@
 
 | 建築模型 | 建築模型 | 建築模型 |
 | :---: | :---: | :---: |
-| [![海洋大學夢泉（2018可見版本）：實際模型預覽](../../../docs/display/catalog/3403535bebbc5ba497594053-640.webp)](buildings/ntou-dream-fountain-2018/README.md)<br>**[海洋大學夢泉（2018可見版本）](buildings/ntou-dream-fountain-2018/README.md)** |  |  |
+| [<img src="../../../docs/display/catalog/3403535bebbc5ba497594053-640.webp" alt="海洋大學夢泉（2018可見版本）：實際模型預覽" width="220">](buildings/ntou-dream-fountain-2018/README.md)<br>**[海洋大學夢泉（2018可見版本）](buildings/ntou-dream-fountain-2018/README.md)** |  |  |
 
 ## 既有說明與更新紀錄
 

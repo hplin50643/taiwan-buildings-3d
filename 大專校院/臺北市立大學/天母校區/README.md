@@ -1,12 +1,14 @@
 # 臺北市立大學｜天母校區建築模型圖鑑
 
+[回學校圖鑑](../README.md)
+
 目前收錄1套：天母體育館A棟（2012）。本校為教育部115學年度正式大學，代碼3002；前身臺北體育學院不另計學校。只收錄A棟，不含B／C館或博愛校區，其他建物及全校逐棟清單仍未完成。
 
 ## 建築圖鑑
 
 | 建築模型 | 建築模型 | 建築模型 |
 | :---: | :---: | :---: |
-| [![天母體育館A棟西南入口側模型](../../../docs/display/catalog/1492c8c3a1b18782bc4d6e38-640.webp)](buildings/utaipei-tianmu-gymnasium-a-2012/README.md)<br>**[天母體育館A棟｜2012](buildings/utaipei-tianmu-gymnasium-a-2012/README.md)**<br>銀色雙向曲面屋頂、採光帽與雙外梯<br>210 × 152 × 63.8 mm<br>[WebP 圖庫](../../../docs/display/utaipei/utaipei-tianmu-gymnasium-a-2012/README.md) |  |  |
+| [<img src="../../../docs/display/catalog/1492c8c3a1b18782bc4d6e38-640.webp" alt="天母體育館A棟西南入口側模型" width="220">](buildings/utaipei-tianmu-gymnasium-a-2012/README.md)<br>**[天母體育館A棟｜2012](buildings/utaipei-tianmu-gymnasium-a-2012/README.md)**<br>銀色雙向曲面屋頂、採光帽與雙外梯<br>210 × 152 × 63.8 mm<br>[WebP 圖庫](../../../docs/display/utaipei/utaipei-tianmu-gymnasium-a-2012/README.md) |  |  |
 
 [完整模型、正反並排預覽與下載](buildings/utaipei-tianmu-gymnasium-a-2012/README.md) · [來源摘要](../inventory/sources/utaipei-tianmu-gymnasium-a-2012-source-summary.md) · [QA摘要](../inventory/qa/utaipei-tianmu-gymnasium-a-2012-review.md)
 

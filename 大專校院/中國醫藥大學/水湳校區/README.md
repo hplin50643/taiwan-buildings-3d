@@ -1,10 +1,14 @@
 # 水湳校區
 
+[回學校圖鑑](../README.md)
+
 現收錄2套：關懷大樓A3既有有界外觀模型，以及創研大樓A2整棟地上外觀有限細節近似；不代表全校全部建物已完成。關懷大樓原有範圍與限制維持不變。
+
+## 建築模型圖鑑
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![關懷大樓正面](../../../docs/display/catalog/72cfc3d3ff62c8d2b3579074-640.webp)](buildings/cmu-guanhuai/README.md)<br>西側正面 | [![創研大樓A2：實際模型預覽](../../../docs/display/catalog/a757d36b74857ab514e301d5-640.webp)](buildings/cmu-chuangyan-a2/README.md)<br>**[水湳創研大樓 A2｜整棟地上外觀有限細節近似版](buildings/cmu-chuangyan-a2/README.md)** · [WebP 預覽](../../../docs/display/cmu/cmu-chuangyan-a2/README.md) |  |
+| [<img src="../../../docs/display/catalog/72cfc3d3ff62c8d2b3579074-640.webp" alt="關懷大樓正面" width="220">](buildings/cmu-guanhuai/README.md)<br>西側正面 | [<img src="../../../docs/display/catalog/a757d36b74857ab514e301d5-640.webp" alt="創研大樓A2：實際模型預覽" width="220">](buildings/cmu-chuangyan-a2/README.md)<br>**[水湳創研大樓 A2｜整棟地上外觀有限細節近似版](buildings/cmu-chuangyan-a2/README.md)** · [WebP 預覽](../../../docs/display/cmu/cmu-chuangyan-a2/README.md) |  |
 
 [關懷大樓：模型、範圍及限制](buildings/cmu-guanhuai/README.md)
 

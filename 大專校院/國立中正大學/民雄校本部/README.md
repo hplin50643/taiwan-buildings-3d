@@ -12,8 +12,8 @@
 
 | 行政大樓 | 大禮堂前門廊段 | 圖資中央塔樓與門廊段 |
 |---|---|---|
-| [![行政大樓連體群](buildings/ccu-administration-complex/display/front-640.webp)](buildings/ccu-administration-complex/README.md)<br>[行政大樓連體群](buildings/ccu-administration-complex/README.md) | [![大禮堂前門廊段](buildings/ccu-auditorium-front-section/display/front-current-640.webp)](buildings/ccu-auditorium-front-section/display/README.md)<br>[大禮堂前門廊段](buildings/ccu-auditorium-front-section/display/README.md) | [![圖書資訊大樓中央塔樓與門廊段](buildings/ccu-library-central-tower-section/appearance/front-640.webp)](buildings/ccu-library-central-tower-section/README.md)<br>[圖書資訊大樓中央塔樓與門廊段](buildings/ccu-library-central-tower-section/README.md) |
-| [![共同教室大樓](buildings/ccu-shared-classroom-complex/appearance/front-640.webp)](buildings/ccu-shared-classroom-complex/README.md)<br>[共同教室大樓：完整量體近似](buildings/ccu-shared-classroom-complex/README.md) |  |  |
+| [<img src="buildings/ccu-administration-complex/display/front-640.webp" alt="行政大樓連體群" width="220">](buildings/ccu-administration-complex/README.md)<br>[行政大樓連體群](buildings/ccu-administration-complex/README.md) | [<img src="buildings/ccu-auditorium-front-section/display/front-current-640.webp" alt="大禮堂前門廊段" width="220">](buildings/ccu-auditorium-front-section/display/README.md)<br>[大禮堂前門廊段](buildings/ccu-auditorium-front-section/display/README.md) | [<img src="buildings/ccu-library-central-tower-section/appearance/front-640.webp" alt="圖書資訊大樓中央塔樓與門廊段" width="220">](buildings/ccu-library-central-tower-section/README.md)<br>[圖書資訊大樓中央塔樓與門廊段](buildings/ccu-library-central-tower-section/README.md) |
+| [<img src="buildings/ccu-shared-classroom-complex/appearance/front-640.webp" alt="共同教室大樓" width="220">](buildings/ccu-shared-classroom-complex/README.md)<br>[共同教室大樓：完整量體近似](buildings/ccu-shared-classroom-complex/README.md) |  |  |
 
 | 建築模型 | 建築模型 | 建築模型 |
 | :---: | :---: | :---: |

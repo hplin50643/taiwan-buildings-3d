@@ -1,5 +1,7 @@
 # 法鼓文理學院
 
+[回大專校院圖鑑](../README.md)
+
 本校目前 **3 套**，套件數不等於整棟建築數，非全校完成；此橋不同於揚生館模型的局部小橋。
 
 ## 揚生館
@@ -8,7 +10,7 @@
 
 | 建築模型 | 建築模型 | 建築模型 |
 | :---: | :---: | :---: |
-| [![正面](../../docs/display/catalog/dila-jinshan/yangsheng-front-640.webp)](金山校本部/buildings/dila-yangsheng-hall/README.md)<br>**[法鼓文理學院｜金山校本部｜揚生館](金山校本部/buildings/dila-yangsheng-hall/README.md)**<br>正面 actual STL | [![法鼓文理學院・大願橋整橋外觀近似：實際模型預覽](金山校本部/buildings/dila-great-vow-bridge-middle-span-segment/previews/front-640.webp)](金山校本部/buildings/dila-great-vow-bridge-middle-span-segment/README.md)<br>**[法鼓文理學院・大願橋整橋外觀近似](金山校本部/buildings/dila-great-vow-bridge-middle-span-segment/README.md)** | [![綜合大樓GA／GB／GC：實際模型預覽](../../docs/display/catalog/dila-jinshan/administration-front-640.webp)](金山校本部/buildings/dila-administration-teaching-complex/README.md)<br>**[綜合大樓（GA／GB／GC）](金山校本部/buildings/dila-administration-teaching-complex/README.md)** |
+| [![正面](../../docs/display/catalog/dila-jinshan/yangsheng-front-640.webp)](金山校本部/buildings/dila-yangsheng-hall/README.md)<br>**[法鼓文理學院｜金山校本部｜揚生館](金山校本部/buildings/dila-yangsheng-hall/README.md)**<br>正面 actual STL | [<img src="金山校本部/buildings/dila-great-vow-bridge-middle-span-segment/previews/front-640.webp" alt="法鼓文理學院・大願橋整橋外觀近似：實際模型預覽" width="220">](金山校本部/buildings/dila-great-vow-bridge-middle-span-segment/README.md)<br>**[法鼓文理學院・大願橋整橋外觀近似](金山校本部/buildings/dila-great-vow-bridge-middle-span-segment/README.md)** | [<img src="../../docs/display/catalog/dila-jinshan/administration-front-640.webp" alt="綜合大樓GA／GB／GC：實際模型預覽" width="220">](金山校本部/buildings/dila-administration-teaching-complex/README.md)<br>**[綜合大樓（GA／GB／GC）](金山校本部/buildings/dila-administration-teaching-complex/README.md)** |
 
 [模型、來源及數位檢查](金山校本部/buildings/dila-yangsheng-hall/README.md)。數位審核紀錄見隨附報告；是否正式發布以統一發布清單為準。
 

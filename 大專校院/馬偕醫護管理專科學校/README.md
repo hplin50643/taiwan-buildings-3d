@@ -6,9 +6,11 @@
 
 目前收錄 **1 件**：三芝校區綜合大樓。只表示一件有來源的主要外觀近似，**非全校完成**；關渡及三芝其他建物尚未逐棟完成。
 
+## 建築模型圖鑑
+
 | 建築模型 | 建築模型 | 建築模型 |
 | :---: | :---: | :---: |
-| [![綜合大樓（共同教室大樓）：實際模型預覽](../../docs/display/catalog/d5f31b0f9bc6f2269da47ab8-640.webp)](三芝校區/buildings/mkc-common-building/README.md)<br>**[綜合大樓（共同教室大樓）](三芝校區/buildings/mkc-common-building/README.md)** |  |  |
+| [<img src="../../docs/display/catalog/d5f31b0f9bc6f2269da47ab8-640.webp" alt="綜合大樓（共同教室大樓）：實際模型預覽" width="220">](三芝校區/buildings/mkc-common-building/README.md)<br>**[綜合大樓（共同教室大樓）](三芝校區/buildings/mkc-common-building/README.md)** |  |  |
 
 ## 範圍與限制
 

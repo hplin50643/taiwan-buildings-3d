@@ -1,12 +1,16 @@
 # 建國科技大學
 
+[回大專校院圖鑑](../README.md)
+
 目前2件有明示範圍模型。既有圖書人文研發大樓保留其獨立數位核驗及特定有限例外裁定；新增綠崗亭外觀近似。尚未完成全校建築盤點或模型。
 
 [校本部](校本部/README.md)
 
+## 建築模型圖鑑
+
 | 建築模型 | 建築模型 | 建築模型 |
 | :---: | :---: | :---: |
-| [![圖書人文研發大樓（2002）：實際模型預覽](../../docs/display/catalog/318e20e8cf2325f3e63e5165-640.webp)](校本部/buildings/ctu-library-humanities-2002/README.md)<br>**[圖書人文研發大樓（2002）](校本部/buildings/ctu-library-humanities-2002/README.md)**<br>[局部材色3MF](校本部/buildings/ctu-library-humanities-2002/appearance.3mf) · [範圍與限制](校本部/buildings/ctu-library-humanities-2002/README.md) · [WebP 預覽](../../docs/display/ctu/ctu-library-humanities-2002/README.md) | [![綠崗亭：實際模型預覽](../../docs/display/catalog/a15539ffda00578437b9f3de-640.webp)](校本部/buildings/ctu-lugang-pavilion/README.md)<br>**[綠崗亭](校本部/buildings/ctu-lugang-pavilion/README.md)** |  |
+| [<img src="../../docs/display/catalog/318e20e8cf2325f3e63e5165-640.webp" alt="圖書人文研發大樓（2002）：實際模型預覽" width="220">](校本部/buildings/ctu-library-humanities-2002/README.md)<br>**[圖書人文研發大樓（2002）](校本部/buildings/ctu-library-humanities-2002/README.md)**<br>[局部材色3MF](校本部/buildings/ctu-library-humanities-2002/appearance.3mf) · [範圍與限制](校本部/buildings/ctu-library-humanities-2002/README.md) · [WebP 預覽](../../docs/display/ctu/ctu-library-humanities-2002/README.md) | [<img src="../../docs/display/catalog/a15539ffda00578437b9f3de-640.webp" alt="綠崗亭：實際模型預覽" width="220">](校本部/buildings/ctu-lugang-pavilion/README.md)<br>**[綠崗亭](校本部/buildings/ctu-lugang-pavilion/README.md)** |  |
 
 ## 綠崗亭範圍
 

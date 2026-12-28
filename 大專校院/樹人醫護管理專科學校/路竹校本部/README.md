@@ -1,12 +1,14 @@
 # 樹人醫護管理專科學校・路竹校本部
 
+[回學校圖鑑](../README.md)
+
 ## 2016 多功能活動中心
 
 兩層大跨活動中心的來源限定外觀近似，保留折板／穿廊／外梯。局部標高與地形為推估，未實體試印；本件不代表全校已完成。數位審核紀錄見隨附報告；是否正式發布以統一發布清單為準。
 
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
-| [![樹人醫專｜多功能活動中心](../../../docs/display/catalog/5aaf6fd3c685e6c6c9e187b2-640.webp)](buildings/szmc-multifunction-activity-center/README.md)<br>**[樹人醫專｜多功能活動中心](buildings/szmc-multifunction-activity-center/README.md)** · [其他視角](buildings/szmc-multifunction-activity-center/appearance/README.md) |  |  |
+| [<img src="../../../docs/display/catalog/5aaf6fd3c685e6c6c9e187b2-640.webp" alt="樹人醫專｜多功能活動中心" width="220">](buildings/szmc-multifunction-activity-center/README.md)<br>**[樹人醫專｜多功能活動中心](buildings/szmc-multifunction-activity-center/README.md)** · [其他視角](buildings/szmc-multifunction-activity-center/appearance/README.md) |  |  |
 
 [模型與來源限制](buildings/szmc-multifunction-activity-center/README.md) · [數位QA](buildings/szmc-multifunction-activity-center/QA.md)
 
