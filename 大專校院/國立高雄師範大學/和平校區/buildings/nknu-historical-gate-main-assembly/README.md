@@ -8,9 +8,42 @@
 
 以下為本套件模型的實際渲染，非建築現場照片；建模範圍與限制仍以本文說明為準。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="../../../../../docs/display/catalog/91e149a69507394db4ec6367-640.webp" alt="模型正面立體預覽" width="240">](display/front.webp?raw=true)<br>模型正面立體預覽 | [<img src="display/front-elevation-640.webp" alt="模型正立面預覽" width="240">](display/front-elevation.webp?raw=true)<br>模型正立面預覽 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/catalog/91e149a69507394db4ec6367-640.webp" alt="模型正面立體預覽" width="240">](display/front.webp?raw=true)<br>模型正面立體預覽
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/front-elevation-640.webp" alt="模型正立面預覽" width="240">](display/front-elevation.webp?raw=true)<br>模型正立面預覽
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 點圖可開啟 1200 × 900 無失真 WebP。其他視角：[背面](display/rear.webp) · [側面](display/left-end.webp) · [俯視](display/top.webp) · [入口細部](display/entry-detail.webp)。
 

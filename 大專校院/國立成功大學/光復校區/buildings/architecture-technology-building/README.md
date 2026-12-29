@@ -2,11 +2,72 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="display/front-640.webp" alt="正面斜視" width="240">](display/front.webp)<br>正面斜視 | [<img src="display/source-angle-640.webp" alt="來源角度" width="240">](display/source-angle.webp)<br>來源角度 | [<img src="display/elevation-640.webp" alt="正立面" width="240">](display/elevation.webp)<br>正立面 |
-| [<img src="display/rear-640.webp" alt="背面斜視" width="240">](display/rear.webp)<br>背面斜視 | [<img src="display/top-640.webp" alt="頂面" width="240">](display/top.webp)<br>頂面 | [<img src="display/left-640.webp" alt="左側" width="240">](display/left.webp)<br>左側 |
-| [<img src="display/right-640.webp" alt="右側" width="240">](display/right.webp)<br>右側 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/cd3af2687882c31c7db1cf48.webp" alt="正面斜視" width="240">](display/front.webp)<br>正面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/cbd0f97a302f53fd7a21c89c.webp" alt="來源角度" width="240">](display/source-angle.webp)<br>來源角度
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/8c666a41999f7f4cf40a275a.webp" alt="正立面" width="240">](display/elevation.webp)<br>正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/8bbdfc6d9fe1a263517e1229.webp" alt="背面斜視" width="240">](display/rear.webp)<br>背面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/62344369689596ca3310252b.webp" alt="頂面" width="240">](display/top.webp)<br>頂面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/f35ade4d21a8f88b3e4a20f8.webp" alt="左側" width="240">](display/left.webp)<br>左側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/b1651c5a2f82db73bb04862d.webp" alt="右側" width="240">](display/right.webp)<br>右側
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 第十三批；光復校區。校方GIS A005，財產校碼R1A-37-0。尺寸約 150 × 145 × 132 mm，含底座最長邊150 mm，各件獨立比例。
 

@@ -2,10 +2,59 @@
 
 ## 模型預覽
 
-| 視角 | 視角 | 視角 |
-| :---: | :---: | :---: |
-| [<img src="../../../../../docs/display/catalog/d5f31b0f9bc6f2269da47ab8-640.webp" alt="正面" width="240">](previews/front.webp)<br>正面斜視 | [<img src="display/rear-640.webp" alt="背面" width="240">](previews/rear.webp)<br>背面斜視 | [<img src="display/elevation-640.webp" alt="正立面" width="240">](previews/elevation.webp)<br>正立面 |
-| [<img src="display/top-640.webp" alt="屋頂" width="240">](previews/top.webp)<br>屋頂 | [<img src="display/left_oblique-640.webp" alt="端側" width="240">](previews/left_oblique.webp)<br>另一端斜視 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/c4de78bf635c35ea14423cdd.webp" alt="正面" width="240">](previews/front.webp)<br>正面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/3811aaefc344a39dbac450b2.webp" alt="背面" width="240">](previews/rear.webp)<br>背面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/b650cf2322fc0ca4a6fda5e0.webp" alt="正立面" width="240">](previews/elevation.webp)<br>正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/2f574b549026f7e424b96bd8.webp" alt="屋頂" width="240">](previews/top.webp)<br>屋頂
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/60d2da1df89f546ae185d172.webp" alt="端側" width="240">](previews/left_oblique.webp)<br>另一端斜視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 圖為同一現行模型的 WebP 縮圖；點圖可開啟對應的 1200 × 1200 無失真 WebP。
 

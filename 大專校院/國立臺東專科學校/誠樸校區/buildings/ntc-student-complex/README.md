@@ -2,14 +2,115 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="display/front-640.webp" alt="actual STL南側" width="240">](previews/front.webp) | [<img src="display/rear-640.webp" alt="actual STL北側" width="240">](previews/rear.webp) | [<img src="display/top-640.webp" alt="頂視" width="240">](previews/top.webp) |
-| 正面：南側 | 背面：北側 | 頂視 |
-| [<img src="display/west-640.webp" alt="西側" width="240">](previews/west.webp) | [<img src="display/east-640.webp" alt="東側" width="240">](previews/east.webp) | [<img src="display/south-elevation-640.webp" alt="南側正立面" width="240">](previews/south-elevation.webp) |
-| 西側 | 東側 | 南側正立面 |
-| [<img src="display/north-elevation-640.webp" alt="北側正立面" width="240">](previews/north-elevation.webp) |  |  |
-| 北側正立面 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="actual STL南側" width="240">](previews/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="actual STL北側" width="240">](previews/rear.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="頂視" width="240">](previews/top.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+正面：南側
+
+</td>
+<td width="33.33%" align="center">
+
+背面：北側
+
+</td>
+<td width="33.33%" align="center">
+
+頂視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/west-640.webp" alt="西側" width="240">](previews/west.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/east-640.webp" alt="東側" width="240">](previews/east.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/south-elevation-640.webp" alt="南側正立面" width="240">](previews/south-elevation.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+西側
+
+</td>
+<td width="33.33%" align="center">
+
+東側
+
+</td>
+<td width="33.33%" align="center">
+
+南側正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/north-elevation-640.webp" alt="北側正立面" width="240">](previews/north-elevation.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+北側正立面
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 國立臺東專科學校｜誠樸校區｜完整主體、簡化細部。
 

@@ -4,12 +4,97 @@
 
 點縮圖可看 1200 × 900 無損 WebP。
 
-| 視角 | 視角 | 視角 |
-| :---: | :---: | :---: |
-| [<img src="../../docs/display/catalog/a15cc5d99ff9a5884cc9c7f8-640.webp" alt="北斗郡守官舍主體，不含庭園附屋" width="240">](display/front.webp) | [<img src="display/front_elevation-640.webp" alt="依修復圖及官方修後照片近似" width="240">](display/front_elevation.webp) | [<img src="display/rear-640.webp" alt="後廊與衛浴翼依修復圖，非現況全照核實" width="240">](display/rear.webp) |
-| 修復主體研究 | 主體正面 | 主體背面（圖面推定） |
-| [<img src="display/left_end-640.webp" alt="東側門窗與廚房突出部依修復圖" width="240">](display/left_end.webp) | [<img src="display/top-640.webp" alt="入母屋和低廊屋頂近似研究" width="240">](display/top.webp) | [<img src="display/entry_detail-640.webp" alt="後退門廊、凸窗及架空木廊" width="240">](display/entry_detail.webp) |
-| 主體東側 | 主體屋頂研究 | 主入口與廊道局部 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/a15cc5d99ff9a5884cc9c7f8-640.webp" alt="北斗郡守官舍主體，不含庭園附屋" width="240">](display/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/front_elevation-640.webp" alt="依修復圖及官方修後照片近似" width="240">](display/front_elevation.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="後廊與衛浴翼依修復圖，非現況全照核實" width="240">](display/rear.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+修復主體研究
+
+</td>
+<td width="33.33%" align="center">
+
+主體正面
+
+</td>
+<td width="33.33%" align="center">
+
+主體背面（圖面推定）
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/left_end-640.webp" alt="東側門窗與廚房突出部依修復圖" width="240">](display/left_end.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="入母屋和低廊屋頂近似研究" width="240">](display/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry_detail-640.webp" alt="後退門廊、凸窗及架空木廊" width="240">](display/entry_detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+主體東側
+
+</td>
+<td width="33.33%" align="center">
+
+主體屋頂研究
+
+</td>
+<td width="33.33%" align="center">
+
+主入口與廊道局部
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## 2. 範圍與時期
 

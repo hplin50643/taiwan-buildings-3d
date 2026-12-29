@@ -6,12 +6,89 @@
 
 以下十張為現行局部材色模型的渲染圖。點圖可開啟 1200 × 900 無失真 WebP，與已校驗的 PNG 解碼像素完全一致。 [現行校驗與歷史版本](CHECKSUM-SCOPE.md) · [檔案 SHA-256](SHA256SUMS) · [全尺寸逐張證據](display/lossless-proof.json)。
 
-| 總覽 | 背側 | 正面 |
-| --- | --- | --- |
-| [<img src="../../../../../docs/display/catalog/fcb8befacb8fa904f42f955f-640.webp" alt="總覽" width="240">](display/full/preview.webp) | [<img src="display/rear-640.webp" alt="背側" width="240">](display/full/rear.webp) | [<img src="display/front-640.webp" alt="正面" width="240">](display/full/front.webp) |
-| [<img src="display/back-640.webp" alt="背面" width="240">](display/full/back.webp) | [<img src="display/west-640.webp" alt="西側" width="240">](display/full/west.webp) | [<img src="display/east-640.webp" alt="東側" width="240">](display/full/east.webp) |
-| [<img src="display/top-640.webp" alt="頂面" width="240">](display/full/top.webp) | [<img src="display/entry-detail-640.webp" alt="入口" width="240">](display/full/entry-detail.webp) | [<img src="display/facade-detail-640.webp" alt="外框" width="240">](display/full/facade-detail.webp) |
-| [<img src="display/roof-detail-640.webp" alt="屋坡" width="240">](display/full/roof-detail.webp) |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+總覽
+
+</th>
+<th width="33.33%">
+
+背側
+
+</th>
+<th width="33.33%">
+
+正面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/catalog/fcb8befacb8fa904f42f955f-640.webp" alt="總覽" width="240">](display/full/preview.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/rear-640.webp" alt="背側" width="240">](display/full/rear.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/front-640.webp" alt="正面" width="240">](display/full/front.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/back-640.webp" alt="背面" width="240">](display/full/back.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/west-640.webp" alt="西側" width="240">](display/full/west.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/east-640.webp" alt="東側" width="240">](display/full/east.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/top-640.webp" alt="頂面" width="240">](display/full/top.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/entry-detail-640.webp" alt="入口" width="240">](display/full/entry-detail.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/facade-detail-640.webp" alt="外框" width="240">](display/full/facade-detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/roof-detail-640.webp" alt="屋坡" width="240">](display/full/roof-detail.webp)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 ## 材色範圍
 同 `wzu-wenyuan` 原項目，same-item、count_delta=0。**1980 個原三角面、頂點與原 STL/build_model.py 位元組不變**，沒有切面、增加幾何或修正原近似外觀。原公開包無 OBJ；原程式隔離重建產生的 OBJ 不冒稱原公開件。

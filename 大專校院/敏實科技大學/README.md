@@ -10,9 +10,38 @@
 當批收錄 **1 套**；套件不等於整棟建築，亦非全校／校區完成。
 
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [<img src="../../docs/display/catalog/251af3d715d81545f326eb26-640.webp" alt="敏實科技大學｜大華橋上部橋體：實際模型預覽" width="220">](校本部/buildings/mitust-dahua-bridge/README.md)<br>**[敏實科技大學｜大華橋上部橋體](校本部/buildings/mitust-dahua-bridge/README.md)** |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/251af3d715d81545f326eb26-640.webp" alt="敏實科技大學｜大華橋上部橋體：實際模型預覽" width="220">](校本部/buildings/mitust-dahua-bridge/README.md)<br>**[敏實科技大學｜大華橋上部橋體](校本部/buildings/mitust-dahua-bridge/README.md)**
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 既有說明與更新紀錄
 

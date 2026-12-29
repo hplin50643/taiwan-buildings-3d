@@ -4,11 +4,72 @@
 
 五張圖使用 640 px WebP 縮圖，可點選全尺寸無失真 WebP。[圖檔及重繪校驗](qa/preview-webp.json) · [縮圖校驗](previews/thumbnail-proof.json)
 
-| [<img src="previews/front-640.webp" alt="SLT主樓完整外觀近似，最終網格正面斜視" width="240">](previews/front.webp) | [<img src="previews/rear-640.webp" alt="後斜視" width="240">](previews/rear.webp) | [<img src="previews/elevation-640.webp" alt="正立面" width="240">](previews/elevation.webp) |
-| :---: | :---: | :---: |
-| 正面斜視 | 後斜視 | 正立面 |
-| [<img src="previews/top-640.webp" alt="俯視" width="240">](previews/top.webp) | [<img src="previews/left_oblique-640.webp" alt="左前斜視" width="240">](previews/left_oblique.webp) |  |
-| 俯視 | 左前斜視 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/3f790bae429fc6da6c026be1.webp" alt="SLT主樓完整外觀近似，最終網格正面斜視" width="240">](previews/front.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/8aa2e9be7637222afd457f46.webp" alt="後斜視" width="240">](previews/rear.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/7ff424270f25b0833e629d55.webp" alt="正立面" width="240">](previews/elevation.webp)
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+正面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+後斜視
+
+</td>
+<td width="33.33%" align="center">
+
+正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/53b3e54e3d98e64ae083864e.webp" alt="俯視" width="240">](previews/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/6497f426ec5c82b942a3cf52.webp" alt="左前斜視" width="240">](previews/left_oblique.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+俯視
+
+</td>
+<td width="33.33%" align="center">
+
+左前斜視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 **校外「鹿林天文台觀測基地」的白色 SLT 單棟完整外觀近似，不是桃園校本部、粉紅色 LOT 控制中心或整座天文台。** 建築於1999年1月完工啟用；本模型以2022正面及2023反側照片可見的白色狀態為主要依據，**不宣稱2026現況**。不是測繪、BIM、施工圖或可操作觀測機構。
 

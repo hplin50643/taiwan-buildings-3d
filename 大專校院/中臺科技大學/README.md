@@ -6,8 +6,37 @@
 
 ## 建築模型圖鑑
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [<img src="../../docs/display/catalog/7eb4c9ca4b98929f27e70548-640.webp" alt="正面" width="220">](校本部/buildings/ctust-tianji/README.md)<br>**[中臺科技大學天機教學大樓](校本部/buildings/ctust-tianji/README.md)**<br>正面：兩翼及下沉庭院 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/0e57dec40cfcfffdc93171e5.webp" alt="正面" width="220">](校本部/buildings/ctust-tianji/README.md)<br>**[中臺科技大學天機教學大樓](校本部/buildings/ctust-tianji/README.md)**<br>正面：兩翼及下沉庭院
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [模型與列印限制](校本部/buildings/ctust-tianji/README.md) · [STL](校本部/buildings/ctust-tianji/model.stl) · [來源](校本部/buildings/ctust-tianji/sources.json)

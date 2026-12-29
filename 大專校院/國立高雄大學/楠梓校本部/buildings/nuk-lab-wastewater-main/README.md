@@ -2,10 +2,63 @@
 
 ## 模型預覽
 
-| 實際模型 | 實際模型 | 實際模型 |
-| :---: | :---: | :---: |
-| [<img src="../../../../../docs/display/catalog/3903252223e09c58c8c9bb89-640.webp" alt="主視角" width="240">](previews/front.webp?raw=true)<br>主視角 | [<img src="previews/readme-front_elevation-640.webp" alt="正立面" width="240">](previews/front_elevation.webp?raw=true)<br>正立面 | [<img src="previews/readme-observed_left-640.webp" alt="已見短端" width="240">](previews/observed_left.webp?raw=true)<br>已見短端 |
-| [<img src="previews/neutral_rear.webp" alt="未見背面中性處理" width="240">](previews/neutral_rear.webp?raw=true)<br>未見背面中性處理 | [<img src="previews/top.webp" alt="頂視圖" width="240">](previews/top.webp?raw=true)<br>頂視圖 | [<img src="previews/readme-drum_detail-640.webp" alt="圓形屋突" width="240">](previews/drum_detail.webp?raw=true)<br>圓形屋突 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+實際模型
+
+</th>
+<th width="33.33%" align="center">
+
+實際模型
+
+</th>
+<th width="33.33%" align="center">
+
+實際模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/catalog/3903252223e09c58c8c9bb89-640.webp" alt="主視角" width="240">](previews/front.webp?raw=true)<br>主視角
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="previews/readme-front_elevation-640.webp" alt="正立面" width="240">](previews/front_elevation.webp?raw=true)<br>正立面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="previews/readme-observed_left-640.webp" alt="已見短端" width="240">](previews/observed_left.webp?raw=true)<br>已見短端
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/8495c32d254666f64d671457.webp" alt="未見背面中性處理" width="240">](previews/neutral_rear.webp?raw=true)<br>未見背面中性處理
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/71719be4e422c40ec3a5b06c.webp" alt="頂視圖" width="240">](previews/top.webp?raw=true)<br>頂視圖
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="previews/readme-drum_detail-640.webp" alt="圓形屋突" width="240">](previews/drum_detail.webp?raw=true)<br>圓形屋突
+
+</td>
+</tr>
+</tbody>
+</table>
 
 其中 4 張改用最長邊 640 像素的 WebP 縮圖。點圖可開啟對應的原尺寸檔；無損 WebP 保留原 PNG 的完整 RGBA 像素。[替換前的預覽目錄](https://github.com/hplin50643/taiwan-buildings-3d/tree/2eea19f8bec17c09e5e8536375716b59ee54bcec/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E5%A4%A7%E5%AD%B8/%E6%A5%A0%E6%A2%93%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nuk-lab-wastewater-main/previews)可供核對原檔。
 

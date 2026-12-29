@@ -2,9 +2,36 @@
 
 ## 模型預覽
 
-| 正面 | 背面 |
-| :---: | :---: |
-| [![主樓正面外觀](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>主樓正面 | [![主樓背面外觀](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面，僅三樓中央窗下牆面補色 |
+<table width="100%">
+<thead>
+<tr>
+<th width="50%" align="center">
+
+正面
+
+</th>
+<th width="50%" align="center">
+
+背面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="50%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/02c53d35f6deec4e5da51512.webp" alt="主樓正面外觀" width="240">](appearance/previews/front.webp)<br>主樓正面
+
+</td>
+<td width="50%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/bd531c6e1776316008e5e0ba.webp" alt="主樓背面外觀" width="240">](appearance/previews/rear.webp)<br>背面，僅三樓中央窗下牆面補色
+
+</td>
+</tr>
+</tbody>
+</table>
 
 現行 WebP 大圖與本版模型重新渲染的 RGBA 像素及尺寸一致；可點縮圖放大。[校驗資料](appearance/display/preview-proof.json)記錄本版 WebP 與模型雜湊。
 

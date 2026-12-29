@@ -2,11 +2,72 @@
 
 ## 模型預覽
 
-| [<img src="previews/front-640.webp" alt="實際模型正面斜視" width="240">](previews/front.webp) | [<img src="previews/rear-640.webp" alt="背面" width="240">](previews/rear.webp) | [<img src="previews/elevation-640.webp" alt="正立面" width="240">](previews/elevation.webp) |
-| :---: | :---: | :---: |
-| 正面斜視 | 背面 | 正立面 |
-| [<img src="previews/top-640.webp" alt="俯視" width="240">](previews/top.webp) | [<img src="previews/left_oblique-640.webp" alt="左斜視" width="240">](previews/left_oblique.webp) |  |
-| 俯視 | 左斜視 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+[<img src="../../../../docs/display/table-thumbnails/54c9541b0a7202ced754fb52.webp" alt="實際模型正面斜視" width="240">](previews/front.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="../../../../docs/display/table-thumbnails/296d091734376b83f1a345ba.webp" alt="背面" width="240">](previews/rear.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="../../../../docs/display/table-thumbnails/29ce678468458a1f0b43f104.webp" alt="正立面" width="240">](previews/elevation.webp)
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+正面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+背面
+
+</td>
+<td width="33.33%" align="center">
+
+正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../docs/display/table-thumbnails/b0b5adedd33a92a0e3becf12.webp" alt="俯視" width="240">](previews/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../docs/display/table-thumbnails/f13b279b5ddafb965e29e0a5.webp" alt="左斜視" width="240">](previews/left_oblique.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+俯視
+
+</td>
+<td width="33.33%" align="center">
+
+左斜視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 新增的照片導向建築外觀模型，**只包含兩車道之間中央三段實心門牆**，不是完整南大門，也不是北大門或二坪山校門。
 

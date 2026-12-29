@@ -11,8 +11,41 @@
 
 ## 建築模型圖鑑
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [<img src="buildings/ntu-xitou-tree-song/display/front-640.webp" alt="樹之歌最終網格" width="220">](buildings/ntu-xitou-tree-song/README.md)<br>[樹之歌（2019完整外觀近似）](buildings/ntu-xitou-tree-song/README.md) | [<img src="../../../docs/display/catalog/deb4b11eeb9bfe50e7512f96-640.webp" alt="銀杏橋（2017竣工外觀近似）：實際模型預覽" width="220">](buildings/ntu-xitou-ginkgo-bridge-2017/README.md)<br>**[銀杏橋（2017竣工外觀近似）](buildings/ntu-xitou-ginkgo-bridge-2017/README.md)** |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/a6ed3419bedcc458c31c30fe.webp" alt="樹之歌最終網格" width="220">](buildings/ntu-xitou-tree-song/README.md)<br>[樹之歌（2019完整外觀近似）](buildings/ntu-xitou-tree-song/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/0ed73fbefa06a722cac8f448.webp" alt="銀杏橋（2017竣工外觀近似）：實際模型預覽" width="220">](buildings/ntu-xitou-ginkgo-bridge-2017/README.md)<br>**[銀杏橋（2017竣工外觀近似）](buildings/ntu-xitou-ginkgo-bridge-2017/README.md)**
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [回臺大主圖鑑](../README.md) · [來源與範圍](buildings/ntu-xitou-tree-song/SOURCES.md)

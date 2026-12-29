@@ -4,12 +4,89 @@
 
 ## 模型預覽
 
-| 總覽 | 背側 | 正面 |
-| --- | --- | --- |
-| <img src="preview.webp" alt="總覽" width="240"> | <img src="rear.webp" alt="背側" width="240"> | <img src="front.webp" alt="正面" width="240"> |
-| <img src="back.webp" alt="背面" width="240"> | <img src="west.webp" alt="西側" width="240"> | <img src="east.webp" alt="東側" width="240"> |
-| <img src="top.webp" alt="頂面" width="240"> | <img src="entry-detail.webp" alt="入口" width="240"> | <img src="facade-detail.webp" alt="格柵" width="240"> |
-| <img src="roof-detail.webp" alt="屋部" width="240"> |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+總覽
+
+</th>
+<th width="33.33%">
+
+背側
+
+</th>
+<th width="33.33%">
+
+正面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/2f9b10a236e9385b8ddd9418.webp" alt="總覽" width="240">](<preview.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/3949a342159a00a8feb113c9.webp" alt="背側" width="240">](<rear.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/f55ebd2bcf72b690030e0744.webp" alt="正面" width="240">](<front.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/8362ce85aa4c73fdb8edc72d.webp" alt="背面" width="240">](<back.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/6333e5e4b7833b501a656332.webp" alt="西側" width="240">](<west.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/74aadf5aa5826bc7f8eb3717.webp" alt="東側" width="240">](<east.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/2c9ad7b5abaf9d0397363d7c.webp" alt="頂面" width="240">](<top.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/f116718aab0557dcdba93611.webp" alt="入口" width="240">](<entry-detail.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/a4689601cb18c594bed2e633.webp" alt="格柵" width="240">](<facade-detail.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/5c8c1dc625a2bac9a8c9028f.webp" alt="屋部" width="240">](<roof-detail.webp>)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 
 ## 材色範圍

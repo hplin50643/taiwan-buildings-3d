@@ -6,9 +6,38 @@
 
 [北院｜紅色防漏坡屋蓋版](buildings/nou-north-courtyard/README.md)：完整外環四翼、中央行政橫棟、雙庭院、內院柱廊及正門穿堂的低細節近似。保存後加低坡屋蓋，未推造原始平屋頂。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="../../../docs/display/catalog/260c4e4f23dcb9c4bc934554-640.webp" alt="北院正面" width="220">](buildings/nou-north-courtyard/display/README.md)<br>正面 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/196d410eb40a0f612330ad9c.webp" alt="北院正面" width="220">](buildings/nou-north-courtyard/display/README.md)<br>正面
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 含底座最長 150 mm，單位毫米。紅色僅預覽材質，STL 不含顏色。資料出版日、網頁日與照片拍攝日有別，詳個別 README；不宣稱 2026 精確現況。
 

@@ -1,9 +1,30 @@
 # 國立清華大學成功湖八角亭
 
-|  |
-| :---: |
-| [![模型正面斜視](display/front-640.webp)](previews/front.webp) |
-| 模型正面斜視 |
+## 模型預覽
+
+<table width="100%">
+<thead>
+<tr>
+<th width="100%" align="center"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="100%" align="center">
+
+[<img src="display/front-640.webp" alt="模型正面斜視" width="240">](previews/front.webp)
+
+</td>
+</tr>
+<tr>
+<td width="100%" align="center">
+
+模型正面斜視
+
+</td>
+</tr>
+</tbody>
+</table>
 
 
 **官方照片引導的完整簡化開放亭主體，不是全細節測繪復原。** 單層八角攢尖綠頂、深色細柱、兩層白環梁、灰色平台及湖側白欄。不是梅亭／機亭、奕亭、寄梅亭或2023昱寧島涼亭。

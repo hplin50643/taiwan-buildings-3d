@@ -4,11 +4,80 @@
 
 以下九張均由本包實際模型渲染，不是來源照片；表格以 WebP 載入，點選可看原尺寸無損 WebP，像素與原 PNG 相同。
 
-| 模型視圖 | 模型視圖 | 模型視圖 |
-| :---: | :---: | :---: |
-| [<img src="../../docs/display/catalog/62b7d063d6662517a4d8c3c6-640.webp" alt="北投圖書館模型：公園／東端斜視" width="240">](display/full/front.webp)<br>**公園／東端斜視** | [<img src="display/oblique-640.webp" alt="北投圖書館模型：溪側斜視" width="240">](display/full/oblique.webp)<br>**溪側斜視** | [<img src="display/north-640.webp" alt="北投圖書館模型：溪側長面" width="240">](display/full/north.webp)<br>**溪側長面** |
-| [<img src="display/south-640.webp" alt="北投圖書館模型：公園服務面" width="240">](display/full/south.webp)<br>**公園服務面** | [<img src="display/east-640.webp" alt="北投圖書館模型：高玻璃端" width="240">](display/full/east.webp)<br>**高玻璃端** | [<img src="display/west-640.webp" alt="北投圖書館模型：低端" width="240">](display/full/west.webp)<br>**低端** |
-| [<img src="display/top-640.webp" alt="北投圖書館模型：整體屋頂" width="240">](display/full/top.webp)<br>**整體屋頂** | [<img src="display/roof-detail-640.webp" alt="北投圖書館模型：屋頂分區" width="240">](display/full/roof-detail.webp)<br>**屋頂分區** | [<img src="display/ground-plan-640.webp" alt="北投圖書館模型：同一完整網格高度18mm布林切面" width="240">](display/full/ground-plan.webp)<br>**同一完整網格高度18mm布林切面** |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型視圖
+
+</th>
+<th width="33.33%" align="center">
+
+模型視圖
+
+</th>
+<th width="33.33%" align="center">
+
+模型視圖
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/d3d186b048e40c4fef49ad47.webp" alt="北投圖書館模型：公園／東端斜視" width="240">](display/full/front.webp)<br>**公園／東端斜視**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/ec5c60013ee4e2ee48f61c32.webp" alt="北投圖書館模型：溪側斜視" width="240">](display/full/oblique.webp)<br>**溪側斜視**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/62349e7447df028e23573fc2.webp" alt="北投圖書館模型：溪側長面" width="240">](display/full/north.webp)<br>**溪側長面**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/baecb1ddd63f47f3f21b004f.webp" alt="北投圖書館模型：公園服務面" width="240">](display/full/south.webp)<br>**公園服務面**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/458864c2803e87842a791013.webp" alt="北投圖書館模型：高玻璃端" width="240">](display/full/east.webp)<br>**高玻璃端**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/dfdc285aa5d22f1ed7c81b60.webp" alt="北投圖書館模型：低端" width="240">](display/full/west.webp)<br>**低端**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/2729e04804442527981fe902.webp" alt="北投圖書館模型：整體屋頂" width="240">](display/full/top.webp)<br>**整體屋頂**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/1ea8f003b1ffeaf77518ad75.webp" alt="北投圖書館模型：屋頂分區" width="240">](display/full/roof-detail.webp)<br>**屋頂分區**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/520011fd14f6476f85a99785.webp" alt="北投圖書館模型：同一完整網格高度18mm布林切面" width="240">](display/full/ground-plan.webp)<br>**同一完整網格高度18mm布林切面**
+
+</td>
+</tr>
+</tbody>
+</table>
 
 臺北市立圖書館北投分館的**完整歷史原設計外觀近似模型**：以 2006 年完成設計、2008 年出版資料及建築師未註拍攝日期的完成照片互相核對。**不是 2026 年整修後現況、不是測量或施工圖。**
 

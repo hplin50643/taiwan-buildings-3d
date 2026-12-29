@@ -4,14 +4,115 @@
 
 點縮圖可看 900 × 800 無損 WebP。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="../../../../../docs/display/catalog/d9bec7d66678ddeead5e339a-640.webp" alt="正斜視" width="240">](display/front.webp) | [<img src="display/source-angle-640.webp" alt="來源角度" width="240">](display/source-angle.webp) | [<img src="display/elevation-640.webp" alt="立面" width="240">](display/elevation.webp) |
-| 正斜視 | 來源角度 | 立面 |
-| [<img src="display/rear-640.webp" alt="背向" width="240">](display/rear.webp) | [<img src="display/left-640.webp" alt="左側" width="240">](display/left.webp) | [<img src="display/right-640.webp" alt="右側" width="240">](display/right.webp) |
-| 背向 | 左側 | 右側 |
-| [<img src="display/top-640.webp" alt="上視" width="240">](display/top.webp) |  |  |
-| 上視 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/1ec82a2fbbb57719725d55cf.webp" alt="正斜視" width="240">](display/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/95dd86ab9e116b12c570b7c7.webp" alt="來源角度" width="240">](display/source-angle.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/d1c516962fc2faaefcd1f533.webp" alt="立面" width="240">](display/elevation.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+正斜視
+
+</td>
+<td width="33.33%" align="center">
+
+來源角度
+
+</td>
+<td width="33.33%" align="center">
+
+立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/fa23d072ccf93f9d1e42da4a.webp" alt="背向" width="240">](display/rear.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/0ea390ff364ee1944f487347.webp" alt="左側" width="240">](display/left.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/9f8ff3be4f4644c0470d9ac7.webp" alt="右側" width="240">](display/right.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+背向
+
+</td>
+<td width="33.33%" align="center">
+
+左側
+
+</td>
+<td width="33.33%" align="center">
+
+右側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/1e87170b23dbc394b50c0fda.webp" alt="上視" width="240">](display/top.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+上視
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 三列平行五層住宿棟及屋頂小塔；不含所有連接廊、附屬車棚。
 

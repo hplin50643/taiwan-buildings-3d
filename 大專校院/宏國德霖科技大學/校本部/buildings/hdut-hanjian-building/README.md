@@ -2,11 +2,80 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="../../../../../docs/display/catalog/f8f3a0cce4e7ddbe50656568-640.webp" alt="正面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/9ce3ef6bd4da8d75df05a30849acb625bc046442/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%AE%8F%E5%9C%8B%E5%BE%B7%E9%9C%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hdut-hanjian-building/previews/v14-public/front.png)<br>東側大框、深廊與抬高前裙樓 | [<img src="display/rear-640.webp" alt="背面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/9ce3ef6bd4da8d75df05a30849acb625bc046442/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%AE%8F%E5%9C%8B%E5%BE%B7%E9%9C%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hdut-hanjian-building/previews/v14-public/rear.png)<br>西背面與兩端不同核心 | [<img src="display/east-640.webp" alt="東正面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/9ce3ef6bd4da8d75df05a30849acb625bc046442/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%AE%8F%E5%9C%8B%E5%BE%B7%E9%9C%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hdut-hanjian-building/previews/v14-public/east.png)<br>東正面 |
-| [<img src="display/west-640.webp" alt="西背面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/9ce3ef6bd4da8d75df05a30849acb625bc046442/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%AE%8F%E5%9C%8B%E5%BE%B7%E9%9C%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hdut-hanjian-building/previews/v14-public/west.png)<br>西背面 | [<img src="display/south-640.webp" alt="南短側" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/9ce3ef6bd4da8d75df05a30849acb625bc046442/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%AE%8F%E5%9C%8B%E5%BE%B7%E9%9C%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hdut-hanjian-building/previews/v14-public/south.png)<br>南短側 | [<img src="display/north-640.webp" alt="北短側" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/9ce3ef6bd4da8d75df05a30849acb625bc046442/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%AE%8F%E5%9C%8B%E5%BE%B7%E9%9C%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hdut-hanjian-building/previews/v14-public/north.png)<br>北短側 |
-| [<img src="display/top-640.webp" alt="俯視" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/9ce3ef6bd4da8d75df05a30849acb625bc046442/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%AE%8F%E5%9C%8B%E5%BE%B7%E9%9C%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hdut-hanjian-building/previews/v14-public/top.png)<br>俯視 | [<img src="display/courtyard-gallery-640.webp" alt="院內高棟深廊" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/9ce3ef6bd4da8d75df05a30849acb625bc046442/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%AE%8F%E5%9C%8B%E5%BE%B7%E9%9C%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hdut-hanjian-building/previews/v14-public/courtyard-gallery.png)<br>院內高棟深廊 | [<img src="display/courtyard-arcade-640.webp" alt="院內前裙樓通廊" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/9ce3ef6bd4da8d75df05a30849acb625bc046442/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%AE%8F%E5%9C%8B%E5%BE%B7%E9%9C%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hdut-hanjian-building/previews/v14-public/courtyard-arcade.png)<br>院內前裙樓通廊 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/11ffba8d7648b0f204713d4d.webp" alt="正面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/9ce3ef6bd4da8d75df05a30849acb625bc046442/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%AE%8F%E5%9C%8B%E5%BE%B7%E9%9C%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hdut-hanjian-building/previews/v14-public/front.png)<br>東側大框、深廊與抬高前裙樓
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/4f86555dbe97cb4fe79e4a9d.webp" alt="背面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/9ce3ef6bd4da8d75df05a30849acb625bc046442/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%AE%8F%E5%9C%8B%E5%BE%B7%E9%9C%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hdut-hanjian-building/previews/v14-public/rear.png)<br>西背面與兩端不同核心
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/e49eadcd9c9296119b62e865.webp" alt="東正面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/9ce3ef6bd4da8d75df05a30849acb625bc046442/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%AE%8F%E5%9C%8B%E5%BE%B7%E9%9C%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hdut-hanjian-building/previews/v14-public/east.png)<br>東正面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/046997801ae5f30fe24098bf.webp" alt="西背面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/9ce3ef6bd4da8d75df05a30849acb625bc046442/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%AE%8F%E5%9C%8B%E5%BE%B7%E9%9C%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hdut-hanjian-building/previews/v14-public/west.png)<br>西背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/13f758749e320fc39ca10569.webp" alt="南短側" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/9ce3ef6bd4da8d75df05a30849acb625bc046442/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%AE%8F%E5%9C%8B%E5%BE%B7%E9%9C%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hdut-hanjian-building/previews/v14-public/south.png)<br>南短側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/dde4f57ee5e12c5d66216eaf.webp" alt="北短側" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/9ce3ef6bd4da8d75df05a30849acb625bc046442/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%AE%8F%E5%9C%8B%E5%BE%B7%E9%9C%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hdut-hanjian-building/previews/v14-public/north.png)<br>北短側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/fcb4c4daed9a1f5bad0f9db4.webp" alt="俯視" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/9ce3ef6bd4da8d75df05a30849acb625bc046442/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%AE%8F%E5%9C%8B%E5%BE%B7%E9%9C%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hdut-hanjian-building/previews/v14-public/top.png)<br>俯視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/1744934f0bf76b317de984cf.webp" alt="院內高棟深廊" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/9ce3ef6bd4da8d75df05a30849acb625bc046442/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%AE%8F%E5%9C%8B%E5%BE%B7%E9%9C%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hdut-hanjian-building/previews/v14-public/courtyard-gallery.png)<br>院內高棟深廊
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/0066d21845e12c49990dd56a.webp" alt="院內前裙樓通廊" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/9ce3ef6bd4da8d75df05a30849acb625bc046442/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%AE%8F%E5%9C%8B%E5%BE%B7%E9%9C%96%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hdut-hanjian-building/previews/v14-public/courtyard-arcade.png)<br>院內前裙樓通廊
+
+</td>
+</tr>
+</tbody>
+</table>
 
 MOE 1080。以最終方案 C、2016 年完成資訊與 2017-09-17 已落成實照交叉約束的早期主體外殼。這是估計比例的建築外觀模型，不是測繪、竣工 BIM 或結構模型。未試印。
 

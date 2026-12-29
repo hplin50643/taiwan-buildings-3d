@@ -6,16 +6,149 @@
 
 原 **6576 三角形、STL 與建模程式不變；同 slug 更新，count_delta = 0**。只為既有 C 形近似外觀補色，不與雲平西棟拼接或重新計數。照片來源有證面分色，未見面中性；不宣稱精確現況或修復色號。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="display/preview-640.webp" alt="整體" width="240">](display/preview.webp) | [<img src="display/rear-640.webp" alt="背斜" width="240">](rear.webp) | [<img src="display/front-640.webp" alt="正面" width="240">](front.webp) |
-| 整體 | 背斜 | 正面 |
-| [<img src="display/back-640.webp" alt="背面" width="240">](back.webp) | [<img src="display/west-640.webp" alt="左側" width="240">](west.webp) | [<img src="display/east-640.webp" alt="右側" width="240">](east.webp) |
-| 背面 | 左側 | 右側 |
-| [<img src="display/top-640.webp" alt="頂面" width="240">](top.webp) | [<img src="display/entry-detail-640.webp" alt="入口" width="240">](entry-detail.webp) | [<img src="display/facade-detail-640.webp" alt="立面" width="240">](facade-detail.webp) |
-| 頂面 | 入口 | 立面 |
-| [<img src="display/roof-detail-640.webp" alt="屋面" width="240">](roof-detail.webp) |  |  |
-| 屋面 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/preview-640.webp" alt="整體" width="240">](display/preview.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="背斜" width="240">](rear.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="正面" width="240">](front.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+整體
+
+</td>
+<td width="33.33%" align="center">
+
+背斜
+
+</td>
+<td width="33.33%" align="center">
+
+正面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/back-640.webp" alt="背面" width="240">](back.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/west-640.webp" alt="左側" width="240">](west.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/east-640.webp" alt="右側" width="240">](east.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+背面
+
+</td>
+<td width="33.33%" align="center">
+
+左側
+
+</td>
+<td width="33.33%" align="center">
+
+右側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="頂面" width="240">](top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry-detail-640.webp" alt="入口" width="240">](entry-detail.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/facade-detail-640.webp" alt="立面" width="240">](facade-detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+頂面
+
+</td>
+<td width="33.33%" align="center">
+
+入口
+
+</td>
+<td width="33.33%" align="center">
+
+立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/roof-detail-640.webp" alt="屋面" width="240">](roof-detail.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+屋面
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [圖片校驗與重繪](display/README.md)記錄目前彩色預覽及其來源。點擊上方縮圖可開啟原尺寸預覽。
 

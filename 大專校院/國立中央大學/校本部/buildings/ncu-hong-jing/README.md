@@ -10,10 +10,63 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="display/front-640.webp" alt="彩色斜前" width="240">](display/front.webp)<br>彩色斜前 | [<img src="display/source-angle-640.webp" alt="彩色近來源角度" width="240">](display/source-angle.webp)<br>彩色近來源角度 | [<img src="display/elevation-640.webp" alt="彩色正面" width="240">](display/elevation.webp)<br>彩色正面 |
-| [<img src="display/rear-640.webp" alt="彩色背面（未確認區域保留中性）" width="240">](display/rear.webp)<br>彩色背面（未確認區域保留中性） | [<img src="display/top-640.webp" alt="彩色俯視" width="240">](display/top.webp)<br>彩色俯視 | &nbsp; |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/bfe0af0d087d41580d62a22d.webp" alt="彩色斜前" width="240">](display/front.webp)<br>彩色斜前
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/d1d925a6b54fec305cb939f9.webp" alt="彩色近來源角度" width="240">](display/source-angle.webp)<br>彩色近來源角度
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/9eadde414d96cbb96201c40d.webp" alt="彩色正面" width="240">](display/elevation.webp)<br>彩色正面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/c20082b65bd9ed8e51629b27.webp" alt="彩色背面（未確認區域保留中性）" width="240">](display/rear.webp)<br>彩色背面（未確認區域保留中性）
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/c0f3b8ea78d4c004c555ae8c.webp" alt="彩色俯視" width="240">](display/top.webp)<br>彩色俯視
+
+</td>
+<td width="33.33%" align="center">
+
+&nbsp;
+
+</td>
+</tr>
+</tbody>
+</table>
 
 點縮圖可開啟無失真原尺寸 WebP。五張均由現行 v4 彩色模型渲染。
 

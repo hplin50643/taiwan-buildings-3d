@@ -2,13 +2,114 @@
 
 ## 模型預覽
 
-| [![南東斜視](display/front-640.webp)](previews/front.webp) | [![北西斜視](display/rear-640.webp)](previews/rear.webp) | [![北立面](display/north_elevation-640.webp)](previews/north_elevation.webp) |
-| :---: | :---: | :---: |
-| 南東斜視 | 北西斜視 | 北立面 |
-| [<img src="display/south_elevation-640.webp" alt="南立面" width="240">](previews/south_elevation.webp) | [<img src="display/east_elevation-640.webp" alt="東立面" width="240">](previews/east_elevation.webp) | [<img src="display/west_elevation-640.webp" alt="西立面" width="240">](previews/west_elevation.webp) |
-| 南立面 | 東立面 | 西立面 |
-| [<img src="display/top-640.webp" alt="四坡屋頂" width="240">](previews/top.webp) | [<img src="display/body_detail-640.webp" alt="細節" width="240">](previews/body_detail.webp) | [重建範圍](geometry-scope.json) |
-| 屋頂俯視 | 門窗細節 | 範圍 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/3034ed5ea49623eca8b1ce5a.webp" alt="南東斜視" width="240">](previews/front.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/dc3bc308620b5cb419abf8e4.webp" alt="北西斜視" width="240">](previews/rear.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/aa86e1399449d7bd25c25a7b.webp" alt="北立面" width="240">](previews/north_elevation.webp)
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+南東斜視
+
+</td>
+<td width="33.33%" align="center">
+
+北西斜視
+
+</td>
+<td width="33.33%" align="center">
+
+北立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/9c6818f1157916d1ed885d27.webp" alt="南立面" width="240">](previews/south_elevation.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/10c61c3fe333462d0441b057.webp" alt="東立面" width="240">](previews/east_elevation.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/277b6d9e0ca81fa214673ce1.webp" alt="西立面" width="240">](previews/west_elevation.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+南立面
+
+</td>
+<td width="33.33%" align="center">
+
+東立面
+
+</td>
+<td width="33.33%" align="center">
+
+西立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/45ee3542014886d8484c8473.webp" alt="四坡屋頂" width="240">](previews/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/e2d5d2e660847943e8611bcf.webp" alt="細節" width="240">](previews/body_detail.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[重建範圍](geometry-scope.json)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+屋頂俯視
+
+</td>
+<td width="33.33%" align="center">
+
+門窗細節
+
+</td>
+<td width="33.33%" align="center">
+
+範圍
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## 時期與範圍
 

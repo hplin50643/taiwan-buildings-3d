@@ -8,9 +8,46 @@
 
 ## 建築模型圖鑑
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [<img src="三峽校區/buildings/ntpu-mind-lake-hall/display/front-current-640.webp" alt="心湖會館" width="220">](三峽校區/buildings/ntpu-mind-lake-hall/display/README.md)<br>**[心湖會館](三峽校區/buildings/ntpu-mind-lake-hall/display/README.md)**<br>[檔案與正背預覽](三峽校區/buildings/ntpu-mind-lake-hall/display/README.md) | [<img src="../../docs/display/catalog/1baec0c68f175308df22c4ad-640.webp" alt="圖書資訊大樓全組" width="220">](三峽校區/buildings/ntpu-library-main-block-segment/display/README.md)<br>**[圖書資訊大樓全組](三峽校區/buildings/ntpu-library-main-block-segment/display/README.md)**<br>[檔案與正背預覽](三峽校區/buildings/ntpu-library-main-block-segment/display/README.md) | [<img src="三峽校區/buildings/ntpu-gym-colored-bay-entry-facade-segment/display/front-current-640.webp" alt="國立臺北大學綜合體育館彩色凸窗入口立面段：實際模型預覽" width="220">](三峽校區/buildings/ntpu-gym-colored-bay-entry-facade-segment/display/README.md)<br>**[國立臺北大學綜合體育館彩色凸窗入口立面段](三峽校區/buildings/ntpu-gym-colored-bay-entry-facade-segment/display/README.md)** |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/1fd1e27b7fd53db9a58f9208.webp" alt="心湖會館" width="220">](三峽校區/buildings/ntpu-mind-lake-hall/display/README.md)<br>**[心湖會館](三峽校區/buildings/ntpu-mind-lake-hall/display/README.md)**<br>[檔案與正背預覽](三峽校區/buildings/ntpu-mind-lake-hall/display/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/660ac9863409c3ace3c80b42.webp" alt="圖書資訊大樓全組" width="220">](三峽校區/buildings/ntpu-library-main-block-segment/display/README.md)<br>**[圖書資訊大樓全組](三峽校區/buildings/ntpu-library-main-block-segment/display/README.md)**<br>[檔案與正背預覽](三峽校區/buildings/ntpu-library-main-block-segment/display/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/5723c9e832c3920c5fa6597f.webp" alt="國立臺北大學綜合體育館彩色凸窗入口立面段：實際模型預覽" width="220">](三峽校區/buildings/ntpu-gym-colored-bay-entry-facade-segment/display/README.md)<br>**[國立臺北大學綜合體育館彩色凸窗入口立面段](三峽校區/buildings/ntpu-gym-colored-bay-entry-facade-segment/display/README.md)**
+
+</td>
+</tr>
+</tbody>
+</table>
 
 - [三峽校區入口](三峽校區/)
 - [全校範圍、歷史拆除與未完成工作](inventory/)

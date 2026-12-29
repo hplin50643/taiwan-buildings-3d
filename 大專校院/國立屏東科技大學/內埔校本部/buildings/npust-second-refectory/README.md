@@ -6,10 +6,59 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="previews/display-webp/front-640.webp" alt="正面" width="240">](previews/front.webp?raw=true)<br>正面 | [<img src="previews/display-webp/rear-640.webp" alt="背面" width="240">](previews/rear.webp?raw=true)<br>背面 | [<img src="previews/display-webp/elevation-640.webp" alt="正立面" width="240">](previews/elevation.webp?raw=true)<br>正立面 |
-| [<img src="previews/display-webp/left_oblique-640.webp" alt="左斜視" width="240">](previews/left_oblique.webp?raw=true)<br>左斜視 | [<img src="previews/display-webp/top-640.webp" alt="俯視" width="240">](previews/top.webp?raw=true)<br>俯視 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/acd1d47ec663ea964c809de0.webp" alt="正面" width="240">](previews/front.webp?raw=true)<br>正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/9438bb739b7d0d1ecb4c039b.webp" alt="背面" width="240">](previews/rear.webp?raw=true)<br>背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/d2befce96160657ae071463c.webp" alt="正立面" width="240">](previews/elevation.webp?raw=true)<br>正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/258d1ba4afdc49370dbdefec.webp" alt="左斜視" width="240">](previews/left_oblique.webp?raw=true)<br>左斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/4756e5d7781d0632038f409f.webp" alt="俯視" width="240">](previews/top.webp?raw=true)<br>俯視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 點圖可開啟 1200 × 1200 的無失真 WebP。五張圖解碼後與原始 PNG 的 RGBA 像素完全相同。展示來源與雜湊見[既有縮圖證據](previews/display-webp/preview-proof.json)；其所記錄的展示頁更新前 [README](https://github.com/hplin50643/taiwan-buildings-3d/blob/1505b7c499b7af2df9eea86c556bfa2bb63cc610/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%B1%8F%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E5%85%A7%E5%9F%94%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/npust-second-refectory/README.md) 保留原樣可供比對。
 

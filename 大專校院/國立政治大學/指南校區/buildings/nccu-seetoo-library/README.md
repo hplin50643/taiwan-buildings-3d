@@ -3,10 +3,59 @@
 ## 模型預覽
 
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="display/rear-640.webp" alt="湖側與遮陽板" width="240">](display/rear.webp)<br>湖側與遮陽板 | [<img src="display/front-640.webp" alt="入口側" width="240">](display/front.webp)<br>入口側 | [<img src="display/elevation-640.webp" alt="右立面" width="240">](display/elevation.webp)<br>右立面 |
-| [<img src="display/side-640.webp" alt="正立面" width="240">](display/side.webp)<br>正立面 | [<img src="display/top-640.webp" alt="頂視" width="240">](display/top.webp)<br>頂視 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/af414afec777f0f82a19a741.webp" alt="湖側與遮陽板" width="240">](display/rear.webp)<br>湖側與遮陽板
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/7f9924b2b68f02af16730b56.webp" alt="入口側" width="240">](display/front.webp)<br>入口側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/a86bb8e6e82ffb40586df16b.webp" alt="右立面" width="240">](display/elevation.webp)<br>右立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/e8e4bcbfa56183124c372a77.webp" alt="正立面" width="240">](display/side.webp)<br>正立面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/afd971c5457e37b2d1781428.webp" alt="頂視" width="240">](display/top.webp)<br>頂視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 本次同構件多面補色
 

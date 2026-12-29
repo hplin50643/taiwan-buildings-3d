@@ -2,11 +2,76 @@
 
 ## 模型預覽
 
-| 視角 1 | 視角 2 | 視角 3 |
-| :---: | :---: | :---: |
-| [<img src="display-latest/front-640.webp" alt="正面" width="240">](display-latest/front.webp)<br>正面 | [<img src="display-latest/oblique-640.webp" alt="整棟斜視" width="240">](display-latest/oblique.webp)<br>整棟斜視 | [<img src="display-latest/rear-640.webp" alt="背面" width="240">](display-latest/rear.webp)<br>背面 |
-| [<img src="display-latest/top-640.webp" alt="頂視" width="240">](display-latest/top.webp)<br>頂視 | [<img src="display-latest/left-640.webp" alt="左端" width="240">](display-latest/left.webp)<br>左端 | [<img src="display-latest/entry-detail-640.webp" alt="入口細節" width="240">](display-latest/entry-detail.webp)<br>入口細節 |
-| [<img src="display-latest/left-overview-640.webp" alt="左端總覽" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/d56f7718ae26d5a86ca849debc1831ab66b71282/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%AE%9C%E8%98%AD%E5%A4%A7%E5%AD%B8/%E7%A5%9E%E8%BE%B2%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/niu-cultivation-hall-restored/side-color-20261120/after-left-overview.png)<br>左端總覽 | [<img src="display-latest/left-eave-detail-640.webp" alt="左端簷底細節" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/d56f7718ae26d5a86ca849debc1831ab66b71282/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%AE%9C%E8%98%AD%E5%A4%A7%E5%AD%B8/%E7%A5%9E%E8%BE%B2%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/niu-cultivation-hall-restored/side-color-20261120/after-left-eave-detail.png)<br>左端簷底細節 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+視角 1
+
+</th>
+<th width="33.33%" align="center">
+
+視角 2
+
+</th>
+<th width="33.33%" align="center">
+
+視角 3
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/11685e4f712e268ac7a0f2f5.webp" alt="正面" width="240">](display-latest/front.webp)<br>正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/fcb5482f14f70cdd6c6a2d74.webp" alt="整棟斜視" width="240">](display-latest/oblique.webp)<br>整棟斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/dbad4b25401267c9c5bd17aa.webp" alt="背面" width="240">](display-latest/rear.webp)<br>背面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/8c1faf3fc69297e5a45757b9.webp" alt="頂視" width="240">](display-latest/top.webp)<br>頂視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/9db9c348b530a5b43d83ad25.webp" alt="左端" width="240">](display-latest/left.webp)<br>左端
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/bc9791b199f6af742d700e61.webp" alt="入口細節" width="240">](display-latest/entry-detail.webp)<br>入口細節
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/e0fd612c090e30a91d309ac6.webp" alt="左端總覽" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/d56f7718ae26d5a86ca849debc1831ab66b71282/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%AE%9C%E8%98%AD%E5%A4%A7%E5%AD%B8/%E7%A5%9E%E8%BE%B2%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/niu-cultivation-hall-restored/side-color-20261120/after-left-overview.png)<br>左端總覽
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/4e041cd7531b36408ca7c4b2.webp" alt="左端簷底細節" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/d56f7718ae26d5a86ca849debc1831ab66b71282/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E5%AE%9C%E8%98%AD%E5%A4%A7%E5%AD%B8/%E7%A5%9E%E8%BE%B2%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/niu-cultivation-hall-restored/side-color-20261120/after-left-eave-detail.png)<br>左端簷底細節
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 點圖可看原尺寸：六個全景角度是無失真 WebP，兩張補色檢核圖連到固定版的原始 PNG。[最新展示圖來源與像素校驗](display-latest/render-identity.json) · [展示圖 SHA256SUMS](display-latest/SHA256SUMS)。
 

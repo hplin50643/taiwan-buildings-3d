@@ -4,13 +4,114 @@
 
 以下為現行模型渲染圖。以 WebP 顯示縮圖，點選可開啟供重建校驗的原尺寸 WebP。 [檔案校驗碼](SHA256SUMS)。
 
-| 正面斜視 | 後方與池側斜視 | 完整屋頂俯視 |
-| :---: | :---: | :---: |
-| [<img src="../../docs/display/catalog/5e223a19208840aa8ca45b8a-640.webp" alt="紙教堂正面模型" width="240">](previews/front.webp) | [<img src="display/oblique-640.webp" alt="後方與池側模型" width="240">](previews/oblique.webp) | [<img src="display/top-640.webp" alt="屋頂模型" width="240">](previews/top.webp) |
-| 正立面 | 完整背立面 | 非池側短立面 |
-| [<img src="display/front-elevation-640.webp" alt="正立面模型" width="240">](previews/front-elevation.webp) | [<img src="display/rear-elevation-640.webp" alt="背立面模型" width="240">](previews/rear-elevation.webp) | [<img src="display/nonpond-elevation-640.webp" alt="非池側模型" width="240">](previews/nonpond-elevation.webp) |
-| 池側短立面 | 內部向上檢視 | 58 柱與開口剖切 |
-| [<img src="display/pond-elevation-640.webp" alt="池側模型" width="240">](previews/pond-elevation.webp) | [<img src="display/interior-640.webp" alt="內部模型" width="240">](previews/interior.webp) | [<img src="display/ground-plan-640.webp" alt="水平剖切模型" width="240">](previews/ground-plan.webp) |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+正面斜視
+
+</th>
+<th width="33.33%" align="center">
+
+後方與池側斜視
+
+</th>
+<th width="33.33%" align="center">
+
+完整屋頂俯視
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/2c9fea085f3ab487d467f42b.webp" alt="紙教堂正面模型" width="240">](previews/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/d35e0d29162f6b35be0981b3.webp" alt="後方與池側模型" width="240">](previews/oblique.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/89fd1055d6a107e928c6ed89.webp" alt="屋頂模型" width="240">](previews/top.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+正立面
+
+</td>
+<td width="33.33%" align="center">
+
+完整背立面
+
+</td>
+<td width="33.33%" align="center">
+
+非池側短立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/dbbdd081d467741c91466e92.webp" alt="正立面模型" width="240">](previews/front-elevation.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/0dd76483f79ba0a556e5b5a7.webp" alt="背立面模型" width="240">](previews/rear-elevation.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/327d3bc5452a077a454e4f48.webp" alt="非池側模型" width="240">](previews/nonpond-elevation.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+池側短立面
+
+</td>
+<td width="33.33%" align="center">
+
+內部向上檢視
+
+</td>
+<td width="33.33%" align="center">
+
+58 柱與開口剖切
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/fe8e11f95ee60a607421b4d3.webp" alt="池側模型" width="240">](previews/pond-elevation.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/d91e1f21341ba66990f65a51.webp" alt="內部模型" width="240">](previews/interior.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/b7cd2931ed102c66a82d8fd5.webp" alt="水平剖切模型" width="240">](previews/ground-plan.webp)
+
+</td>
+</tr>
+</tbody>
+</table>
 
 **2008 年重組完成、2009 年照片佐證的歷史近似模型，不是臺灣竣工實測或 2026 現況。** 建築設計：**Shigeru Ban Architects（坂茂建築設計）**。本包是一棟完整獨立紙教堂，不含整個新故鄉園區。
 

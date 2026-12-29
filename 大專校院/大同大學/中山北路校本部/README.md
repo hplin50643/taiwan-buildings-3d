@@ -6,9 +6,38 @@
 
 ## [尚志教育研究館](buildings/ttu-shangzhi-hall/README.md)
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="../../../docs/display/catalog/5d2afae9dc48583666538262-640.webp" alt="東面入口側" width="220">](buildings/ttu-shangzhi-hall/README.md)<br>東面入口側 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/b1c0a318fb1a027872eac1be.webp" alt="東面入口側" width="220">](buildings/ttu-shangzhi-hall/README.md)<br>東面入口側
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 每件保留一張代表圖，不以不同角度冒充多棟。高度、鼓座及圓頂為照片比例近似，非實測；低翼雙庭院保留。挑空門廊與西側懸鐘需評估支撐，勿任意縮小，未實體試印。完整來源、限制及檔案見模型README。
 

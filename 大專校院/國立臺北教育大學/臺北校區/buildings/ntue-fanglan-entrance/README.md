@@ -4,16 +4,137 @@
 
 ## 模型預覽
 
-|  |  |  |
-| :---: | :---: | :---: |
-| [<img src="appearance/display/preview-640.webp" alt="前斜視" width="240">](appearance/preview.webp) | [<img src="appearance/display/rear-640.webp" alt="後斜視" width="240">](appearance/rear.webp) | [<img src="appearance/display/front-640.webp" alt="正面" width="240">](appearance/front.webp) |
-| 前斜視 | 後斜視 | 正面 |
-| [<img src="appearance/display/back-640.webp" alt="背面" width="240">](appearance/back.webp) | [<img src="appearance/display/west-640.webp" alt="西側" width="240">](appearance/west.webp) | [<img src="appearance/display/east-640.webp" alt="東側" width="240">](appearance/east.webp) |
-| 背面 | 西側 | 東側 |
-| [<img src="appearance/display/top-640.webp" alt="頂視" width="240">](appearance/top.webp) | [<img src="appearance/display/entry-detail-640.webp" alt="七百葉前緣" width="240">](appearance/entry-detail.webp) | [<img src="appearance/display/facade-detail-640.webp" alt="原五窗 bay" width="240">](appearance/facade-detail.webp) |
-| 頂視 | 七百葉前緣 | 原五窗 bay |
-| [<img src="appearance/display/roof-detail-640.webp" alt="原屋頂與截面" width="240">](appearance/roof-detail.webp) |  |  |
-| 原屋頂與截面 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center"></th>
+<th width="33.33%" align="center"></th>
+<th width="33.33%" align="center"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="appearance/display/preview-640.webp" alt="前斜視" width="240">](appearance/preview.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="appearance/display/rear-640.webp" alt="後斜視" width="240">](appearance/rear.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="appearance/display/front-640.webp" alt="正面" width="240">](appearance/front.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+前斜視
+
+</td>
+<td width="33.33%" align="center">
+
+後斜視
+
+</td>
+<td width="33.33%" align="center">
+
+正面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="appearance/display/back-640.webp" alt="背面" width="240">](appearance/back.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="appearance/display/west-640.webp" alt="西側" width="240">](appearance/west.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="appearance/display/east-640.webp" alt="東側" width="240">](appearance/east.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+背面
+
+</td>
+<td width="33.33%" align="center">
+
+西側
+
+</td>
+<td width="33.33%" align="center">
+
+東側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="appearance/display/top-640.webp" alt="頂視" width="240">](appearance/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="appearance/display/entry-detail-640.webp" alt="七百葉前緣" width="240">](appearance/entry-detail.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="appearance/display/facade-detail-640.webp" alt="原五窗 bay" width="240">](appearance/facade-detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+頂視
+
+</td>
+<td width="33.33%" align="center">
+
+七百葉前緣
+
+</td>
+<td width="33.33%" align="center">
+
+原五窗 bay
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="appearance/display/roof-detail-640.webp" alt="原屋頂與截面" width="240">](appearance/roof-detail.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+原屋頂與截面
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 
 點圖可查看無失真的全尺寸 WebP。[現行圖檔與校驗說明](CHECKSUM-SCOPE.md)。

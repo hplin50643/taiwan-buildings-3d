@@ -6,9 +6,42 @@
 
 ## 模型圖鑑（2套）
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="../../../docs/display/catalog/6987942a7d8a18ea7225b111-640.webp" alt="活動中心坡下" width="220">](buildings/mmu-multifunctional-2013/README.md)<br>坡下長玻璃面 | [<img src="../../../docs/display/catalog/4ca3baf2388b6f50480b9273-640.webp" alt="第二教研大樓D–G實際模型預覽" width="220">](buildings/mmu-teaching-phase2/README.md)<br>**[第二教研大樓D–G｜完整相連組歷史外觀有限細節近似](buildings/mmu-teaching-phase2/README.md)**<br>[九視角 WebP 預覽](display/mmu-teaching-phase2/README.md) |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/cbb691533c75aecfec879667.webp" alt="活動中心坡下" width="220">](buildings/mmu-multifunctional-2013/README.md)<br>坡下長玻璃面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/catalog/4ca3baf2388b6f50480b9273-640.webp" alt="第二教研大樓D–G實際模型預覽" width="220">](buildings/mmu-teaching-phase2/README.md)<br>**[第二教研大樓D–G｜完整相連組歷史外觀有限細節近似](buildings/mmu-teaching-phase2/README.md)**<br>[九視角 WebP 預覽](display/mmu-teaching-phase2/README.md)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [多功能教學活動中心模型與完整說明](buildings/mmu-multifunctional-2013/README.md) · [STL](buildings/mmu-multifunctional-2013/model.stl) · [Blend](buildings/mmu-multifunctional-2013/scene.blend) · [來源限制](buildings/mmu-multifunctional-2013/sources.json) · [QA](buildings/mmu-multifunctional-2013/qa-summary.json)
 

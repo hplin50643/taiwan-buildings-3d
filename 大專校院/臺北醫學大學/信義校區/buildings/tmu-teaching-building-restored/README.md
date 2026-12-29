@@ -2,11 +2,80 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="previews/v3/display/front-640.webp" alt="NE格柵面、紅磚端區與中央石拱" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/267ee88fea422b2ea39e2f18e8cadd18033f2615/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E9%86%AB%E5%AD%B8%E5%A4%A7%E5%AD%B8/%E4%BF%A1%E7%BE%A9%E6%A0%A1%E5%8D%80/buildings/tmu-teaching-building-restored/previews/v3/front.png)<br>NE 格柵／廣場側 | [<img src="previews/v3/display/rear-640.webp" alt="SW開放通廊、端部紅磚與側凸電梯" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/267ee88fea422b2ea39e2f18e8cadd18033f2615/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E9%86%AB%E5%AD%B8%E5%A4%A7%E5%AD%B8/%E4%BF%A1%E7%BE%A9%E6%A0%A1%E5%8D%80/buildings/tmu-teaching-building-restored/previews/v3/rear.png)<br>SW 通廊／球場側 | [<img src="previews/v3/display/west-640.webp" alt="SE 端" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/267ee88fea422b2ea39e2f18e8cadd18033f2615/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E9%86%AB%E5%AD%B8%E5%A4%A7%E5%AD%B8/%E4%BF%A1%E7%BE%A9%E6%A0%A1%E5%8D%80/buildings/tmu-teaching-building-restored/previews/v3/west.png)<br>SE 端 |
-| [<img src="previews/v3/display/east-640.webp" alt="NW 端" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/267ee88fea422b2ea39e2f18e8cadd18033f2615/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E9%86%AB%E5%AD%B8%E5%A4%A7%E5%AD%B8/%E4%BF%A1%E7%BE%A9%E6%A0%A1%E5%8D%80/buildings/tmu-teaching-building-restored/previews/v3/east.png)<br>NW 端 | [<img src="previews/v3/display/south-640.webp" alt="NE 正立面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/267ee88fea422b2ea39e2f18e8cadd18033f2615/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E9%86%AB%E5%AD%B8%E5%A4%A7%E5%AD%B8/%E4%BF%A1%E7%BE%A9%E6%A0%A1%E5%8D%80/buildings/tmu-teaching-building-restored/previews/v3/south.png)<br>NE 正立面 | [<img src="previews/v3/display/north-640.webp" alt="SW 正立面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/267ee88fea422b2ea39e2f18e8cadd18033f2615/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E9%86%AB%E5%AD%B8%E5%A4%A7%E5%AD%B8/%E4%BF%A1%E7%BE%A9%E6%A0%A1%E5%8D%80/buildings/tmu-teaching-building-restored/previews/v3/north.png)<br>SW 正立面 |
-| [<img src="previews/v3/display/top-640.webp" alt="頂視" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/267ee88fea422b2ea39e2f18e8cadd18033f2615/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E9%86%AB%E5%AD%B8%E5%A4%A7%E5%AD%B8/%E4%BF%A1%E7%BE%A9%E6%A0%A1%E5%8D%80/buildings/tmu-teaching-building-restored/previews/v3/top.png)<br>頂視 | [<img src="previews/v3/display/entry-detail-640.webp" alt="中央穿堂" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/267ee88fea422b2ea39e2f18e8cadd18033f2615/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E9%86%AB%E5%AD%B8%E5%A4%A7%E5%AD%B8/%E4%BF%A1%E7%BE%A9%E6%A0%A1%E5%8D%80/buildings/tmu-teaching-building-restored/previews/v3/entry-detail.png)<br>中央穿堂 | [<img src="previews/v3/display/roof-detail-640.webp" alt="NW 電梯與屋頂" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/267ee88fea422b2ea39e2f18e8cadd18033f2615/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E9%86%AB%E5%AD%B8%E5%A4%A7%E5%AD%B8/%E4%BF%A1%E7%BE%A9%E6%A0%A1%E5%8D%80/buildings/tmu-teaching-building-restored/previews/v3/roof-detail.png)<br>NW 電梯與屋頂 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/12f7bb4c881c09f50bc1cc5c.webp" alt="NE格柵面、紅磚端區與中央石拱" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/267ee88fea422b2ea39e2f18e8cadd18033f2615/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E9%86%AB%E5%AD%B8%E5%A4%A7%E5%AD%B8/%E4%BF%A1%E7%BE%A9%E6%A0%A1%E5%8D%80/buildings/tmu-teaching-building-restored/previews/v3/front.png)<br>NE 格柵／廣場側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/4510435527c68b24b250b5ff.webp" alt="SW開放通廊、端部紅磚與側凸電梯" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/267ee88fea422b2ea39e2f18e8cadd18033f2615/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E9%86%AB%E5%AD%B8%E5%A4%A7%E5%AD%B8/%E4%BF%A1%E7%BE%A9%E6%A0%A1%E5%8D%80/buildings/tmu-teaching-building-restored/previews/v3/rear.png)<br>SW 通廊／球場側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/c5a35d1d5aed73f96b124541.webp" alt="SE 端" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/267ee88fea422b2ea39e2f18e8cadd18033f2615/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E9%86%AB%E5%AD%B8%E5%A4%A7%E5%AD%B8/%E4%BF%A1%E7%BE%A9%E6%A0%A1%E5%8D%80/buildings/tmu-teaching-building-restored/previews/v3/west.png)<br>SE 端
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/d16cc60309c2256b69e0f43e.webp" alt="NW 端" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/267ee88fea422b2ea39e2f18e8cadd18033f2615/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E9%86%AB%E5%AD%B8%E5%A4%A7%E5%AD%B8/%E4%BF%A1%E7%BE%A9%E6%A0%A1%E5%8D%80/buildings/tmu-teaching-building-restored/previews/v3/east.png)<br>NW 端
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/d49cebeff45937116b2d56d9.webp" alt="NE 正立面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/267ee88fea422b2ea39e2f18e8cadd18033f2615/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E9%86%AB%E5%AD%B8%E5%A4%A7%E5%AD%B8/%E4%BF%A1%E7%BE%A9%E6%A0%A1%E5%8D%80/buildings/tmu-teaching-building-restored/previews/v3/south.png)<br>NE 正立面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/f83d025d94e1695c5bd6ff67.webp" alt="SW 正立面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/267ee88fea422b2ea39e2f18e8cadd18033f2615/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E9%86%AB%E5%AD%B8%E5%A4%A7%E5%AD%B8/%E4%BF%A1%E7%BE%A9%E6%A0%A1%E5%8D%80/buildings/tmu-teaching-building-restored/previews/v3/north.png)<br>SW 正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/23d414ea86a21885ed3ee681.webp" alt="頂視" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/267ee88fea422b2ea39e2f18e8cadd18033f2615/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E9%86%AB%E5%AD%B8%E5%A4%A7%E5%AD%B8/%E4%BF%A1%E7%BE%A9%E6%A0%A1%E5%8D%80/buildings/tmu-teaching-building-restored/previews/v3/top.png)<br>頂視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/b1f95e2f8f7dc60c87c28f53.webp" alt="中央穿堂" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/267ee88fea422b2ea39e2f18e8cadd18033f2615/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E9%86%AB%E5%AD%B8%E5%A4%A7%E5%AD%B8/%E4%BF%A1%E7%BE%A9%E6%A0%A1%E5%8D%80/buildings/tmu-teaching-building-restored/previews/v3/entry-detail.png)<br>中央穿堂
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/d43e998e074f2841890e914b.webp" alt="NW 電梯與屋頂" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/267ee88fea422b2ea39e2f18e8cadd18033f2615/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E9%86%AB%E5%AD%B8%E5%A4%A7%E5%AD%B8/%E4%BF%A1%E7%BE%A9%E6%A0%A1%E5%8D%80/buildings/tmu-teaching-building-restored/previews/v3/roof-detail.png)<br>NW 電梯與屋頂
+
+</td>
+</tr>
+</tbody>
+</table>
 
 點擊縮圖可開啟同視角的原尺寸 PNG。[縮圖與原始 v3 渲染校驗](previews/v3/display/proof.json)。
 

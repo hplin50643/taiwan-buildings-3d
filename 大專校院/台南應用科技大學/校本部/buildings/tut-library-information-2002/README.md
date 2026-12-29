@@ -3,10 +3,55 @@
 ## 模型預覽
 
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="previews/appearance-front-current.webp" alt="正面配色" width="240">](previews/appearance-front-current.webp)<br>正面配色 | [<img src="previews/appearance-rear-current.webp" alt="背面（未知立面保持中性）" width="240">](previews/appearance-rear-current.webp)<br>背面（未知立面保持中性） | [<img src="previews/appearance-aerial-current.webp" alt="完整俯斜" width="240">](previews/appearance-aerial-current.webp)<br>完整俯斜 |
-| [<img src="previews/appearance-top-current.webp" alt="北上頂圖" width="240">](previews/appearance-top-current.webp)<br>北上頂圖 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/e9ea88e4510d197680d86b5f.webp" alt="正面配色" width="240">](previews/appearance-front-current.webp)<br>正面配色
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/17da81e6f1847dfba0af5f56.webp" alt="背面（未知立面保持中性）" width="240">](previews/appearance-rear-current.webp)<br>背面（未知立面保持中性）
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/0ee3de83880384e2f1fb4b71.webp" alt="完整俯斜" width="240">](previews/appearance-aerial-current.webp)<br>完整俯斜
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/fab4776b67d279f45a18a93b.webp" alt="北上頂圖" width="240">](previews/appearance-top-current.webp)<br>北上頂圖
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 四張現行展示圖皆為可開啟原尺寸的無失真 WebP。可執行 `python verify_webp.py`（需 Pillow）核對檔案雜湊、尺寸、解碼像素及模型來源；如需重跑，請在外部暫存目錄依下方原始重建包說明操作，再以 `python verify_webp.py --rebuilt-package <重建輸出目錄>` 比對像素。[原始 PNG 固定版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/003d366eb240a07f932b8a7cc202ce4d424d00e8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%8F%B0%E5%8D%97%E6%87%89%E7%94%A8%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tut-library-information-2002/previews) · [原發布版與校驗清單](https://github.com/hplin50643/taiwan-buildings-3d/tree/10b0646131267b52440866f5bffe3b5b81de05af/%E5%8F%B0%E5%8D%97%E6%87%89%E7%94%A8%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tut-library-information-2002) · [現行展示查核](display-proof.json)
 

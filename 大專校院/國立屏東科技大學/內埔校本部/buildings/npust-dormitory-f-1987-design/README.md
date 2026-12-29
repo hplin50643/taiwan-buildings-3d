@@ -6,16 +6,149 @@
 
 下列十張無字展示圖由現行模型重繪並核對；點擊縮圖可開啟全尺寸無失真 WebP。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="display/preview-640.webp" alt="歷史外殼預覽" width="240">](display/preview.webp) | [<img src="display/rear-640.webp" alt="背面全景" width="240">](display/rear.webp) | [<img src="display/top-640.webp" alt="屋頂" width="240">](display/top.webp) |
-| 歷史外殼預覽 | 背面全景 | 屋頂 |
-| [<img src="display/south-640.webp" alt="正向立面" width="240">](display/south.webp) | [<img src="display/north-640.webp" alt="背向立面" width="240">](display/north.webp) | [<img src="display/west-640.webp" alt="左側" width="240">](display/west.webp) |
-| 正向立面 | 背向立面 | 左側 |
-| [<img src="display/east-640.webp" alt="右側" width="240">](display/east.webp) | [<img src="display/entrance-detail-640.webp" alt="可見入口" width="240">](display/entrance-detail.webp) | [<img src="display/stepped-roof-detail-640.webp" alt="相向錯階屋頂" width="240">](display/stepped-roof-detail.webp) |
-| 右側 | 可見入口 | 相向錯階屋頂 |
-| [<img src="display/bathing-facade-detail-640.webp" alt="浴廁翼立面" width="240">](display/bathing-facade-detail.webp) |  |  |
-| 浴廁翼立面 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/preview-640.webp" alt="歷史外殼預覽" width="240">](display/preview.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="背面全景" width="240">](display/rear.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="屋頂" width="240">](display/top.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+歷史外殼預覽
+
+</td>
+<td width="33.33%" align="center">
+
+背面全景
+
+</td>
+<td width="33.33%" align="center">
+
+屋頂
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/south-640.webp" alt="正向立面" width="240">](display/south.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/north-640.webp" alt="背向立面" width="240">](display/north.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/west-640.webp" alt="左側" width="240">](display/west.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+正向立面
+
+</td>
+<td width="33.33%" align="center">
+
+背向立面
+
+</td>
+<td width="33.33%" align="center">
+
+左側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/east-640.webp" alt="右側" width="240">](display/east.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entrance-detail-640.webp" alt="可見入口" width="240">](display/entrance-detail.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/stepped-roof-detail-640.webp" alt="相向錯階屋頂" width="240">](display/stepped-roof-detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+右側
+
+</td>
+<td width="33.33%" align="center">
+
+可見入口
+
+</td>
+<td width="33.33%" align="center">
+
+相向錯階屋頂
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/bathing-facade-detail-640.webp" alt="浴廁翼立面" width="240">](display/bathing-facade-detail.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+浴廁翼立面
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 範圍與來源
 

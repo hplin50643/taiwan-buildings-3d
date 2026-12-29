@@ -3,10 +3,55 @@
 ## 模型預覽
 
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="display/front-640.webp" alt="正面" width="240">](display/front.webp)<br>正面 | [<img src="display/rear-640.webp" alt="背面" width="240">](display/rear.webp)<br>背面 | [<img src="display/elevation-640.webp" alt="正立面" width="240">](display/elevation.webp)<br>正立面 |
-| [<img src="display/top-640.webp" alt="頂視" width="240">](display/top.webp)<br>頂視 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../docs/display/table-thumbnails/bc40984393b8fc77b0484505.webp" alt="正面" width="240">](display/front.webp)<br>正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../docs/display/table-thumbnails/45308127bbc7943122465a02.webp" alt="背面" width="240">](display/rear.webp)<br>背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../docs/display/table-thumbnails/58be145416d8b9662178b946.webp" alt="正立面" width="240">](display/elevation.webp)<br>正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../docs/display/table-thumbnails/0c0f55152315f584c6ca0295.webp" alt="頂視" width="240">](display/top.webp)<br>頂視
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 本次原加厚金屬棚外緣同灰延伸（推估）
 

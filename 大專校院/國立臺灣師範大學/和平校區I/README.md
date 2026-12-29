@@ -6,9 +6,46 @@
 
 ## 建築模型圖鑑
 
-| 行政大樓 | 禮堂 | 文薈廳 |
-|---|---|---|
-| [<img src="buildings/ntnu-administration-central-entry-segment/appearance/display/front-640.webp" alt="行政大樓中央入口段" width="220">](buildings/ntnu-administration-central-entry-segment/)<br>[行政大樓中央入口段](buildings/ntnu-administration-central-entry-segment/) | [<img src="buildings/ntnu-auditorium-front-block-segment/appearance/display/front-640.webp" alt="禮堂前棟入口段" width="220">](buildings/ntnu-auditorium-front-block-segment/)<br>[禮堂前棟入口段](buildings/ntnu-auditorium-front-block-segment/) | [<img src="buildings/ntnu-wenhui-gable-corridor-segment/appearance/display/front-640.webp" alt="文薈廳圓窗山牆與蝙蝠廊段" width="220">](buildings/ntnu-wenhui-gable-corridor-segment/)<br>[文薈廳圓窗山牆與蝙蝠廊段](buildings/ntnu-wenhui-gable-corridor-segment/) |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+行政大樓
+
+</th>
+<th width="33.33%">
+
+禮堂
+
+</th>
+<th width="33.33%">
+
+文薈廳
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../docs/display/table-thumbnails/e9295e0516cedd0643e812d6.webp" alt="行政大樓中央入口段" width="220">](buildings/ntnu-administration-central-entry-segment/)<br>[行政大樓中央入口段](buildings/ntnu-administration-central-entry-segment/)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../docs/display/table-thumbnails/f4319596d87cae0059341b29.webp" alt="禮堂前棟入口段" width="220">](buildings/ntnu-auditorium-front-block-segment/)<br>[禮堂前棟入口段](buildings/ntnu-auditorium-front-block-segment/)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../docs/display/table-thumbnails/f3005a2fae19162830da2350.webp" alt="文薈廳圓窗山牆與蝙蝠廊段" width="220">](buildings/ntnu-wenhui-gable-corridor-segment/)<br>[文薈廳圓窗山牆與蝙蝠廊段](buildings/ntnu-wenhui-gable-corridor-segment/)
+
+</td>
+</tr>
+</tbody>
+</table>
 
 以上預覽皆由交付STL直接渲染。每件資料夾有 STL、可編輯 scene.blend、參數腳本、來源、數位QA及SHA。
 

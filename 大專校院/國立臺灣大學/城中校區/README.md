@@ -6,8 +6,41 @@
 
 ## 建築模型圖鑑
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [<img src="buildings/ntu-medical-humanities-museum/appearance/display/front-640.webp" alt="醫學人文博物館（中央樓及西翼外部量體）" width="220">](buildings/ntu-medical-humanities-museum/README.md)<br>[醫學人文博物館（中央樓及西翼外部量體）](buildings/ntu-medical-humanities-museum/README.md) | [<img src="buildings/ntu-hospital-bam-wood-hut-2018/display/front-640.webp" alt="臺大醫院國際會議中心前廣場｜竹木隧道 Bam-Wood Hut（2018）：實際模型預覽" width="220">](buildings/ntu-hospital-bam-wood-hut-2018/README.md)<br>**[臺大醫院國際會議中心前廣場｜竹木隧道 Bam-Wood Hut（2018）](buildings/ntu-hospital-bam-wood-hut-2018/README.md)** |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/def4ebe37db7234e168ccd43.webp" alt="醫學人文博物館（中央樓及西翼外部量體）" width="220">](buildings/ntu-medical-humanities-museum/README.md)<br>[醫學人文博物館（中央樓及西翼外部量體）](buildings/ntu-medical-humanities-museum/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/3731e18b689ae306f59b13d9.webp" alt="臺大醫院國際會議中心前廣場｜竹木隧道 Bam-Wood Hut（2018）：實際模型預覽" width="220">](buildings/ntu-hospital-bam-wood-hut-2018/README.md)<br>**[臺大醫院國際會議中心前廣場｜竹木隧道 Bam-Wood Hut（2018）](buildings/ntu-hospital-bam-wood-hut-2018/README.md)**
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [九材質外觀與來源界線](buildings/ntu-medical-humanities-museum/appearance/README.md)

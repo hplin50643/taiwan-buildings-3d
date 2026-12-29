@@ -3,9 +3,42 @@
 ## 模型預覽
 
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 正面原幾何配色<br>[<img src="../../../../../docs/display/catalog/1eb0df8d98a71dd03cfc0de4-640.webp" alt="正面" width="240">](appearance/display/full/front.webp) | 後坡限域延色，其餘背牆中性<br>[<img src="appearance/display/rear-640.webp" alt="背面" width="240">](appearance/display/full/rear.webp) |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+正面原幾何配色<br>[<img src="../../../../../docs/display/table-thumbnails/c092967b8686624eda69138f.webp" alt="正面" width="240">](appearance/display/full/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+後坡限域延色，其餘背牆中性<br>[<img src="../../../../../docs/display/table-thumbnails/ba5fd5bdf350c46b394e2bed.webp" alt="背面" width="240">](appearance/display/full/rear.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 縮圖為 WebP，點圖可查看該視角逐像素相同的原尺寸無損 WebP；[縮圖來源及校驗](appearance/display/preview-proof.json)，另有[無損圖與歷史 PNG 的對照](appearance/display/full-proof.json)。
 

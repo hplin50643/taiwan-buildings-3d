@@ -3,10 +3,59 @@
 ## 模型預覽
 
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="display/front-640.webp" alt="前右視角" width="240">](display/front.webp)<br>前右視角 | [<img src="display/rear-640.webp" alt="後左視角" width="240">](display/rear.webp)<br>後左視角 | [<img src="display/elevation-640.webp" alt="右立面" width="240">](display/elevation.webp)<br>右立面 |
-| [<img src="display/side-640.webp" alt="正立面" width="240">](display/side.webp)<br>正立面 | [<img src="display/top-640.webp" alt="頂視" width="240">](display/top.webp)<br>頂視 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/02b32e9ddfc6fd686dc02df4.webp" alt="前右視角" width="240">](display/front.webp)<br>前右視角
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/e97fb863c29f3b2de09a0984.webp" alt="後左視角" width="240">](display/rear.webp)<br>後左視角
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/520561ec99be79ee44a2b08b.webp" alt="右立面" width="240">](display/elevation.webp)<br>右立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/ce05128c7f0fa194261b06d8.webp" alt="正立面" width="240">](display/side.webp)<br>正立面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/a77f1a91d4d644012cbbf1d7.webp" alt="頂視" width="240">](display/top.webp)<br>頂視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 本次側端補色（有界構件延伸）
 

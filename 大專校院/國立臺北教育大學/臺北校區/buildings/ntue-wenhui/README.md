@@ -9,11 +9,80 @@
 
 保留原正面顏色與全部幾何，本版將192個原中性面延伸為同構件材質：入口灰石窗台／頂回折／框頂18面、原深灰窗格回折130面、綠雨棚底面及背面20面、12處原側窗完整凹背24面。隱藏回折色為相鄰構件連續性推估。**側牆粉／橄欖灰材質交界沒有對應網格邊界，側後牆、露台、主屋頂／壓頂及底座共500面仍留中性；不是整棟驗色完成。**
 
-| 正斜視 | 來源角度 | 正立面 |
-| :---: | :---: | :---: |
-| <img src="appearance/front.webp" alt="彩色正斜視" width="240"> | <img src="appearance/source-angle.webp" alt="彩色斜視" width="240"> | <img src="appearance/elevation.webp" alt="彩色正立面" width="240"> |
-| 背向 | 上視 | 外觀檔案 |
-| <img src="appearance/rear.webp" alt="背向" width="240"> | <img src="appearance/top.webp" alt="上視" width="240"> | [3MF](appearance.3mf) · [Blender](appearance.blend) |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+正斜視
+
+</th>
+<th width="33.33%" align="center">
+
+來源角度
+
+</th>
+<th width="33.33%" align="center">
+
+正立面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/7b31e4fc0396b8b051fd64e4.webp" alt="彩色正斜視" width="240">](<appearance/front.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/16dcc840927715ffdb10d281.webp" alt="彩色斜視" width="240">](<appearance/source-angle.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/124218ff019704eae3534e9c.webp" alt="彩色正立面" width="240">](<appearance/elevation.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+背向
+
+</td>
+<td width="33.33%" align="center">
+
+上視
+
+</td>
+<td width="33.33%" align="center">
+
+外觀檔案
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/da647576d6d5f6a963fc33b1.webp" alt="背向" width="240">](<appearance/rear.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/d91e3c49f03cd403634bc1d5.webp" alt="上視" width="240">](<appearance/top.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[3MF](appearance.3mf) · [Blender](appearance.blend)
+
+</td>
+</tr>
+</tbody>
+</table>
 
 [左側檢查](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-wenhui/appearance/left.png) · [右側檢查](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-wenhui/appearance/right.png) · [同相機原正面](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-wenhui/appearance-review-v2/original-front.png) · [同相機原背面](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E8%87%BA%E5%8C%97%E6%A0%A1%E5%8D%80/buildings/ntue-wenhui/appearance-review-v2/original-rear.png)
 

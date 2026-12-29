@@ -2,9 +2,46 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="appearance/display/front-640.webp" alt="牛津學堂有限材料示意" width="240">](appearance/previews/front.webp)<br>牛津學堂有限材料示意 | [<img src="appearance/display/elevation-640.webp" alt="牛津學堂材料示意正立面" width="240">](appearance/previews/elevation.webp)<br>牛津學堂材料示意正立面 | [<img src="appearance/display/rear-640.webp" alt="牛津學堂背面未知中性" width="240">](appearance/previews/rear.webp)<br>牛津學堂背面未知中性 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="appearance/display/front-640.webp" alt="牛津學堂有限材料示意" width="240">](appearance/previews/front.webp)<br>牛津學堂有限材料示意
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="appearance/display/elevation-640.webp" alt="牛津學堂材料示意正立面" width="240">](appearance/previews/elevation.webp)<br>牛津學堂材料示意正立面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="appearance/display/rear-640.webp" alt="牛津學堂背面未知中性" width="240">](appearance/previews/rear.webp)<br>牛津學堂背面未知中性
+
+</td>
+</tr>
+</tbody>
+</table>
 
 點縮圖可開啟無失真原尺寸 WebP。[現行模型和圖片校驗](appearance/display/preview-proof.json)。
 

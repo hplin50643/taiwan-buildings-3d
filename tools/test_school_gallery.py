@@ -1,5 +1,5 @@
 """Regression tests for primary navigation, not full-page link presence."""
-import pathlib, re, tempfile, unittest
+import json, pathlib, re, tempfile, unittest
 from unittest.mock import patch
 import school_gallery as g
 
@@ -39,6 +39,25 @@ class RepresentativeTests(unittest.TestCase):
     def test_image_bytes_not_locked(self):
         self.assertEqual(set(self.choice['A']),{'gallery','cover'});self.assertEqual(self.check(),[])
 
+    def test_homepage_thumbnail_keeps_source_selection_and_must_exist(self):
+        cover=self.choice['A']['cover']
+        thumbnail='docs/display/gallery-thumbnails/preview.webp'
+        self.text=self.text.replace(cover, thumbnail)
+        self.files.add(thumbnail)
+        with patch.object(g,'THUMBNAIL_SOURCES',{thumbnail:cover}):
+            self.assertEqual(self.check(),[])
+            self.files.remove(thumbnail)
+            self.assertIn('representative_missing_path:A',self.check())
+        with patch.object(g,'THUMBNAIL_SOURCES',{thumbnail:'A/buildings/new/previews/front.png'}):
+            self.assertIn('homepage_representative_changed:A',self.check())
+    def test_sparse_checkout_reads_indexed_thumbnail_sources(self):
+        preview='docs/display/table-thumbnails/example.webp'
+        source='A/buildings/a/previews/front.webp'
+        index=json.dumps({preview:{'source':source}})
+        with tempfile.TemporaryDirectory() as tmp, patch.object(g,'ROOT',pathlib.Path(tmp)), patch.object(g,'FILES',{g.SOURCE_INDEX}), patch.object(g,'read',return_value=index) as read:
+            self.assertEqual(g.indexed_thumbnail_sources(),{preview:source})
+            read.assert_called_once_with(g.SOURCE_INDEX)
+
 
 class PendingRepresentativeTests(unittest.TestCase):
     def setUp(self):
@@ -49,6 +68,9 @@ class PendingRepresentativeTests(unittest.TestCase):
     def check(self):
         return g.homepage_representative_errors(self.text,self.choice,self.registry,{'N'},self.files)
     def test_pending_text_only_accepted(self):self.assertEqual(self.check(),[])
+    def test_pending_text_only_in_equal_width_table(self):
+        self.text=g.card_table(['**[N｜1 組](N/README.md)**<br>代表圖待指定'],equal_columns=True)
+        self.assertEqual(self.check(),[])
     def test_null_without_marker_rejected(self):
         del self.choice['N']['status'];self.assertTrue(self.check())
     def test_missing_null_key_rejected(self):
@@ -125,9 +147,9 @@ class GalleryTests(unittest.TestCase):
                 self.assertFalse(g.sync(PAGE,expected),'second sync must be idempotent')
             return changed,result
     def card_rows(self,text):
-        blocks=re.findall(r'(?m)(?:^\|.*\n?)+',text)
+        blocks=list(g.TABLE_BLOCK.finditer(text))
         self.assertEqual(len(blocks),1)
-        rows=[g.splitrow(row) for row in blocks[0].splitlines()[2:]]
+        rows=g.table_rows(blocks[0][0])[2:]
         self.assertTrue(all(len(row)==3 for row in rows))
         return rows
     def test_primary_does_not_include_footer(self):
@@ -189,6 +211,67 @@ class GalleryTests(unittest.TestCase):
         self.assertTrue(changed)
         self.assertEqual(self.card_rows(text),[[first,CARD('b'),CARD('c')]])
         self.assertTrue(text.endswith(footer))
+    def test_sync_fills_equal_width_table_and_preserves_footer(self):
+        footer='\n## 限制\n原有來源與說明不刪除。\n'
+        text=g.card_table([CARD('a')],equal_columns=True)+footer
+        changed,result=self.sync_text(text,[R1,R2])
+        self.assertTrue(changed)
+        self.assertTrue(result.startswith('<table'))
+        self.assertEqual(self.card_rows(result),[[CARD('a'),CARD('b'),'']])
+        self.assertTrue(result.endswith(footer))
+    def test_equal_width_gallery_detects_standalone_padded_cards_and_missing_file(self):
+        thumbnail='docs/display/gallery-thumbnails/a.webp'
+        card=CARD('a').replace('buildings/a/previews/front.png','../'+thumbnail)
+        text=g.card_table([card,CARD('b')],equal_columns=True)
+        files={R1+'/previews/front.png',R1+'/README.md',R2+'/previews/front.png',R2+'/README.md',thumbnail}
+        with patch.object(g,'THUMBNAIL_SOURCES',{thumbnail:R1+'/previews/front.png'}), patch.object(g,'read',return_value=text), patch.object(g,'FILES',files):
+            lines,start,end=g.table(text,PAGE,[R1,R2])
+            self.assertEqual(g.standalone_cards(lines,start,end,PAGE,[R1,R2]),[card,CARD('b')])
+            report=g.audit(PAGE,[R1,R2])
+            self.assertEqual(report['overview_image_counts'],{R1:1,R2:1})
+            self.assertEqual(report['errors'],[])
+            files.remove(thumbnail)
+            self.assertIn('broken_overview_image',g.audit(PAGE,[R1,R2])['errors'])
+    def test_sync_preserves_selected_source_link_in_equal_width_gallery(self):
+        original='buildings/a/previews/front.webp'
+        thumbnail='docs/display/gallery-thumbnails/a.webp'
+        image=f'[<img src="../{thumbnail}" width="220">]({original})'
+        text=g.card_table([image+'<br>[A](buildings/a/README.md)'],equal_columns=True)
+        files={R1+'/previews/front.webp',R1+'/appearance/previews/front.webp',R1+'/README.md',thumbnail}
+        with tempfile.TemporaryDirectory() as tmp, patch.object(g,'ROOT',pathlib.Path(tmp)), patch.object(g,'THUMBNAIL_SOURCES',{thumbnail:R1+'/previews/front.webp'}), patch.object(g,'read',return_value=text), patch.object(g,'FILES',files):
+            self.assertFalse(g.sync(PAGE,[R1]))
+    def test_sync_derives_a_matching_thumbnail_for_a_new_card(self):
+        from PIL import Image
+
+        originals={R1+'/previews/front.webp':(400,400),R2+'/previews/front.webp':(800,400)}
+        with tempfile.TemporaryDirectory() as tmp:
+            root=pathlib.Path(tmp)
+            for preview,size in originals.items():
+                path=root/preview
+                path.parent.mkdir(parents=True)
+                Image.new('RGB',size,'navy').save(path,format='WEBP')
+                (path.parent.parent/'README.md').write_text('# Example\n',encoding='utf-8')
+            store=g.ThumbnailStore(root)
+            overview=root/PAGE
+            original=TABLE([CARD('a').replace('/front.png','/front.webp'),'',''])
+            normalized=g.normalize_readme(original,PAGE,store,display_width=260)
+            overview.write_text(normalized,encoding='utf-8')
+            store.save()
+            sources=g.thumbnail_sources(root)
+            files=set(originals)|{r+'/README.md' for r in (R1,R2)}|set(sources)
+            with patch.object(g,'ROOT',root), patch.object(g,'THUMBNAIL_SOURCES',sources), patch.object(g,'FILES',files), patch.object(g,'read',side_effect=lambda p:(root/p).read_text(encoding='utf-8')):
+                self.assertTrue(g.sync(PAGE,[R1,R2],store))
+                sources.update(g.thumbnail_sources(root))
+                files.update(sources)
+                self.assertFalse(g.sync(PAGE,[R1,R2],store))
+                self.assertEqual(g.audit(PAGE,[R1,R2])['errors'],[])
+            images=g.preview_images(overview.read_text(encoding='utf-8'))
+            self.assertEqual([i['width'] for i in images],['260','260'])
+            targets=[g.resolve(i['src'],PAGE) for i in images]
+            self.assertEqual([sources[target] for target in targets],list(originals))
+            for target in targets:
+                with Image.open(root/target) as preview:
+                    self.assertEqual(preview.size,(640,480))
     def test_sync_consolidates_fragmented_cards_when_adding_sixth(self):
         roots=[R1[:-1]+x for x in 'abcdef']
         before=TABLE([CARD('a'),CARD('b'),'']).replace('建築模型','建物')+'\n'+''.join(TABLE([CARD(x),'',''])+'\n' for x in 'cde')
@@ -506,10 +589,8 @@ class HomepageCardCaptionTests(unittest.TestCase):
     def card_suffixes(text):
         """Inspect every linked bold card label, including cards without images."""
         found=[]
-        for line in text.splitlines():
-            if not line.startswith('|'):
-                continue
-            for cell in g.splitrow(line):
+        for block in g.TABLE_BLOCK.finditer(text):
+            for cell in (cell for row in (g.table_rows(block[0]) or []) for cell in row):
                 labels=list(re.finditer(r'\*\*\[([^\]]+)\]\(([^)]+)\)\*\*',cell))
                 if not labels:
                     continue

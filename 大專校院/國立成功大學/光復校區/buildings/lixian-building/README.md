@@ -6,12 +6,89 @@
 
 **原幾何不變：150 × 47 × 38.8 mm、5376 三角面，原 STL 位元組保留；count_delta = 0。** 這是既有粗化外觀模型補材色，不是重新測繪或提升建築幾何精度。依 2022 年 12 月修復完成、2023 年 1 月官方照片近似分色，不主張 1912 原漆或 2026 即時現況。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="display/preview-640.webp" alt="彩色整體" width="240">](display/preview.webp)<br>彩色整體 | [<img src="display/rear-640.webp" alt="反向" width="240">](display/rear.webp)<br>反向 | [<img src="display/front-640.webp" alt="正向" width="240">](display/front.webp)<br>正向 |
-| [<img src="display/back-640.webp" alt="後部" width="240">](display/back.webp)<br>後部 | [<img src="display/west-640.webp" alt="西側" width="240">](display/west.webp)<br>西側 | [<img src="display/east-640.webp" alt="東側" width="240">](display/east.webp)<br>東側 |
-| [<img src="display/top-640.webp" alt="屋頂" width="240">](display/top.webp)<br>屋頂 | [<img src="display/entry-detail-640.webp" alt="入口" width="240">](entry-detail.webp)<br>入口 | [<img src="display/arcade-detail-640.webp" alt="拱廊" width="240">](arcade-detail.webp)<br>拱廊 |
-| [<img src="display/roof-detail-640.webp" alt="屋面" width="240">](roof-detail.webp)<br>屋面 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/preview-640.webp" alt="彩色整體" width="240">](display/preview.webp)<br>彩色整體
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="反向" width="240">](display/rear.webp)<br>反向
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="正向" width="240">](display/front.webp)<br>正向
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/back-640.webp" alt="後部" width="240">](display/back.webp)<br>後部
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/west-640.webp" alt="西側" width="240">](display/west.webp)<br>西側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/east-640.webp" alt="東側" width="240">](display/east.webp)<br>東側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="屋頂" width="240">](display/top.webp)<br>屋頂
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry-detail-640.webp" alt="入口" width="240">](entry-detail.webp)<br>入口
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/arcade-detail-640.webp" alt="拱廊" width="240">](arcade-detail.webp)<br>拱廊
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/roof-detail-640.webp" alt="屋面" width="240">](roof-detail.webp)<br>屋面
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 分色範圍與重要限制
 

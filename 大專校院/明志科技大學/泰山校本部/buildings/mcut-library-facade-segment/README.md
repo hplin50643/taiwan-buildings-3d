@@ -8,18 +8,99 @@
 
 來源照片私人保存，不公開貼圖。WINDOW-RETURN來源QA為固定pending階段快照，最終獨立審核另檔。以下原24面敘述屬歷史版本。
 
+## 模型預覽
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+總覽
+
+</th>
+<th width="33.33%">
+
+背側
+
+</th>
+<th width="33.33%">
+
+正面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/59992ec28a840e4ae11ccd30.webp" alt="總覽" width="240">](<preview.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/0e13cd33f1cce6aa86bfb5c4.webp" alt="背側" width="240">](<rear.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/c3818c0b1828fa9ccad1f01c.webp" alt="正面" width="240">](<front.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/730285c22476e10a3374b066.webp" alt="背面" width="240">](<back.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/769482275a540f835c9c1121.webp" alt="西側" width="240">](<west.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/631bb4997d0281766053d561.webp" alt="東側" width="240">](<east.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/7c36d9b1a7f5dd6dff761404.webp" alt="頂面" width="240">](<top.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/bf74a9d8868cea562dc02e72.webp" alt="三前環" width="240">](<entry-detail.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/26f72125bb524fe374b97851.webp" alt="左窗環" width="240">](<facade-detail.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/dfefae0fc3cf1dcd85bb3d2f.webp" alt="右窗環與弧欄" width="240">](<roof-detail.webp>)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
+
 ## 原版說明與限制
 
 # 明志圖資立面段｜三方窗前環局部中灰
 
 **玻璃、混牆、字塔與弧欄等尚未完成分色。** partial_color_incomplete=true、fully_colored_exterior=false。僅上三方窗完整前環24面名義中灰，非全館完整補色。
 
-| 總覽 | 背側 | 正面 |
-|---|---|---|
-|![總覽](preview.webp)|![背側](rear.webp)|![正面](front.webp)|
-|![背面](back.webp)|![西側](west.webp)|![東側](east.webp)|
-|![頂面](top.webp)|![三前環](entry-detail.webp)|![左窗環](facade-detail.webp)|
-|![右窗環與弧欄](roof-detail.webp)|||
+[查看模型預覽](#模型預覽)。
 
 ## 材色範圍
 同 mcut-library-facade-segment 原項目，same-item、count_delta=0。明志科技大學泰山校本部圖書資訊大樓前立面片段，原68mm厚度與平背為人工截段，不是全館深度或真實背立面。原4662三角及STL/build_model.py字節不變，19原件無OBJ，原code能輸出重建OBJ不等於有原件。

@@ -2,9 +2,42 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="appearance/display/front-640.webp" alt="正面" width="240">](appearance/previews/front.webp)<br>正面 | [<img src="appearance/display/rear-640.webp" alt="背視：頂冠補色，人工裁切面維持中性" width="240">](appearance/previews/rear.webp)<br>背視：頂冠補色，人工裁切面維持中性 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/e9295e0516cedd0643e812d6.webp" alt="正面" width="240">](appearance/previews/front.webp)<br>正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/348740d9c5af768241f1e084.webp" alt="背視：頂冠補色，人工裁切面維持中性" width="240">](appearance/previews/rear.webp)<br>背視：頂冠補色，人工裁切面維持中性
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 現行 WebP 大圖與本版模型重新渲染的 RGBA 像素及尺寸一致；可點縮圖放大。[校驗資料](appearance/display/preview-proof.json)包含原 PNG 與固定歷史檔案。
 

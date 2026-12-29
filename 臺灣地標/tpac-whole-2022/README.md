@@ -6,13 +6,114 @@
 
 以下九張均由本包實際幾何與材質渲染，**不是建築原照**。
 
-| 球劇場正面 | 大劇院側前斜視 | 大劇院側 |
-| :---: | :---: | :---: |
-| [<img src="../../docs/display/catalog/6895f82e314f733c07fdfae4-640.webp" alt="球劇場正面模型" width="240">](display/full/front.webp) | [<img src="display/oblique-640.webp" alt="側前斜視模型" width="240">](display/full/oblique.webp) | [<img src="display/grand-side-640.webp" alt="大劇院側模型" width="240">](display/full/grand-side.webp) |
-| 藍盒子側 | 後方服務屏體 | 俯視 |
-| [<img src="display/blue-side-640.webp" alt="藍盒子側模型" width="240">](display/full/blue-side.webp) | [<img src="display/rear-640.webp" alt="後方模型" width="240">](display/full/rear.webp) | [<img src="display/top-640.webp" alt="完整屋頂俯視模型" width="240">](display/full/top.webp) |
-| 球劇場細部 | 後側平台與坡道 | 屋頂斜視 |
-| [<img src="display/globe-detail-640.webp" alt="球劇場細部模型" width="240">](display/full/globe-detail.webp) | [<img src="display/rear-detail-640.webp" alt="後側平台模型" width="240">](display/full/rear-detail.webp) | [<img src="display/roof-oblique-640.webp" alt="屋頂斜視模型" width="240">](display/full/roof-oblique.webp) |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+球劇場正面
+
+</th>
+<th width="33.33%" align="center">
+
+大劇院側前斜視
+
+</th>
+<th width="33.33%" align="center">
+
+大劇院側
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/09f8048dc574ce016224ef31.webp" alt="球劇場正面模型" width="240">](display/full/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/3d6e639fa3f830f319c86f2a.webp" alt="側前斜視模型" width="240">](display/full/oblique.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/f0a50adb690d270b8f4b8b15.webp" alt="大劇院側模型" width="240">](display/full/grand-side.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+藍盒子側
+
+</td>
+<td width="33.33%" align="center">
+
+後方服務屏體
+
+</td>
+<td width="33.33%" align="center">
+
+俯視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/fd3bafb1bfb9b8736120fc96.webp" alt="藍盒子側模型" width="240">](display/full/blue-side.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/42105f694c7a9c162facf9b9.webp" alt="後方模型" width="240">](display/full/rear.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/682e5523eef927cc4f01d636.webp" alt="完整屋頂俯視模型" width="240">](display/full/top.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+球劇場細部
+
+</td>
+<td width="33.33%" align="center">
+
+後側平台與坡道
+
+</td>
+<td width="33.33%" align="center">
+
+屋頂斜視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/6b1d37252f6d2ab5026bff02.webp" alt="球劇場細部模型" width="240">](display/full/globe-detail.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/9e27d8a3a09fe8a92d1e2203.webp" alt="後側平台模型" width="240">](display/full/rear-detail.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/3e2b0e6e29c0e01480fc68a3.webp" alt="屋頂斜視模型" width="240">](display/full/roof-oblique.webp)
+
+</td>
+</tr>
+</tbody>
+</table>
 
 **2022 完成建築設計的微縮詮釋，不是現況測繪。** 以官方 2022 年報告平面及建築師圖庫交叉核對；個別照片拍攝日期不明，不能稱為精確 2022 照片或已確認的 2026 現況。建築設計：OMA 與 KRIS YAO | ARTECH。
 

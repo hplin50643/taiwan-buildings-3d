@@ -8,10 +8,55 @@
 
 ## 模型圖鑑
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [<img src="../../docs/display/catalog/3f0e19ee9a4f9f37182bb3dc-640.webp" alt="紅樓" width="220">](臺北校區（西校區）/buildings/ntut-red-house/display/README.md)<br>**[臺北工業學校紅樓](臺北校區（西校區）/buildings/ntut-red-house/display/README.md)**<br>紅樓 | [<img src="../../docs/display/catalog/9402a5ccd49d1239538da6e3-640.webp" alt="川堂局部" width="220">](臺北校區（西校區）/buildings/ntut-yida-south-section/README.md)<br>**[一大川堂校史館南端六開間段](臺北校區（西校區）/buildings/ntut-yida-south-section/README.md)**<br>一大川堂南端段 | [<img src="../../docs/display/catalog/bd5a68d748156267c2b0be59-640.webp" alt="先鋒局部" width="220">](臺北校區（南校區）/buildings/ntut-pioneer-north-section/README.md)<br>**[先鋒國際研發大樓臨忠孝東路前側段](臺北校區（南校區）/buildings/ntut-pioneer-north-section/README.md)**<br>先鋒大樓前側段 |
-| [<img src="../../docs/display/catalog/f3e1b8538d6ca0244c2db18c-640.webp" alt="億光大樓" width="220">](臺北校區（東校區）/buildings/ntut-everlight/README.md)<br>**[億光大樓](臺北校區（東校區）/buildings/ntut-everlight/)**<br>[彩色3MF](臺北校區（東校區）/buildings/ntut-everlight/appearance.3mf) · [材色範圍](臺北校區（東校區）/buildings/ntut-everlight/README.md) · [現行材色圖集](臺北校區（東校區）/display/ntut-everlight/README.md) |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/ed7f32c5b7684a0db06d3f9d.webp" alt="紅樓" width="220">](臺北校區（西校區）/buildings/ntut-red-house/display/README.md)<br>**[臺北工業學校紅樓](臺北校區（西校區）/buildings/ntut-red-house/display/README.md)**<br>紅樓
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/54982c0a934f2c7d68ff2245.webp" alt="川堂局部" width="220">](臺北校區（西校區）/buildings/ntut-yida-south-section/README.md)<br>**[一大川堂校史館南端六開間段](臺北校區（西校區）/buildings/ntut-yida-south-section/README.md)**<br>一大川堂南端段
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/09b0efc366e725934af58627.webp" alt="先鋒局部" width="220">](臺北校區（南校區）/buildings/ntut-pioneer-north-section/README.md)<br>**[先鋒國際研發大樓臨忠孝東路前側段](臺北校區（南校區）/buildings/ntut-pioneer-north-section/README.md)**<br>先鋒大樓前側段
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/f3e1b8538d6ca0244c2db18c-640.webp" alt="億光大樓" width="220">](臺北校區（東校區）/buildings/ntut-everlight/README.md)<br>**[億光大樓](臺北校區（東校區）/buildings/ntut-everlight/)**<br>[彩色3MF](臺北校區（東校區）/buildings/ntut-everlight/appearance.3mf) · [材色範圍](臺北校區（東校區）/buildings/ntut-everlight/README.md) · [現行材色圖集](臺北校區（東校區）/display/ntut-everlight/README.md)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 後續<br>尚未交付更多模型<br>[其餘建物續接](coverage/)
 

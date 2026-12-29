@@ -2,11 +2,80 @@
 
 ## 模型預覽
 
-| [![歷史主體正面](display/front-640.webp)](previews/front.webp) | [![歷史主體正立面](display/front_elevation-640.webp)](previews/front_elevation.webp) | [![歷史主體背面；不含新增南棚](display/rear-640.webp)](previews/rear.webp) |
-| :---: | :---: | :---: |
-| 正面主體 | 正立面 | 背面主體 |
-| [<img src="display/left_end-640.webp" alt="歷史主體西端" width="240">](previews/left_end.webp) | [<img src="display/top-640.webp" alt="歷史主體屋頂" width="240">](previews/top.webp) | [<img src="display/entry_detail-640.webp" alt="主入口局部" width="240">](previews/entry_detail.webp) |
-| 西端主體 | 屋頂與範圍 | 入口局部 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="歷史主體正面" width="240">](previews/front.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="display/front_elevation-640.webp" alt="歷史主體正立面" width="240">](previews/front_elevation.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="歷史主體背面；不含新增南棚" width="240">](previews/rear.webp)
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+正面主體
+
+</td>
+<td width="33.33%" align="center">
+
+正立面
+
+</td>
+<td width="33.33%" align="center">
+
+背面主體
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/left_end-640.webp" alt="歷史主體西端" width="240">](previews/left_end.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="歷史主體屋頂" width="240">](previews/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry_detail-640.webp" alt="主入口局部" width="240">](previews/entry_detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+西端主體
+
+</td>
+<td width="33.33%" align="center">
+
+屋頂與範圍
+
+</td>
+<td width="33.33%" align="center">
+
+入口局部
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## 2. 範圍與證據
 

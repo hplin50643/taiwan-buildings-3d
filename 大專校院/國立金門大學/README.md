@@ -6,9 +6,42 @@
 
 ## 建築模型圖鑑
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [<img src="../../docs/display/catalog/1eb0df8d98a71dd03cfc0de4-640.webp" alt="正面" width="220">](金寧校本部/buildings/nqu-library-tower-segment/README.md)<br>**[國立金門大學｜楊清廉圖資大樓銃樓段](金寧校本部/buildings/nqu-library-tower-segment/README.md)**<br>圖資大樓銃樓段正面 | [<img src="../../docs/display/catalog/c441f6d12ac1faa62ae38e01-640.webp" alt="圓樓正面中央入口立面段：照片近似，非完整建築" width="220">](金寧校本部/buildings/nqu-roundhouse-entrance-facade/README.md)<br>**[圓樓・正面中央入口立面段（照片近似；非完整建築）](金寧校本部/buildings/nqu-roundhouse-entrance-facade/README.md)**<br>圓樓中央入口立面段 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/c092967b8686624eda69138f.webp" alt="正面" width="220">](金寧校本部/buildings/nqu-library-tower-segment/README.md)<br>**[國立金門大學｜楊清廉圖資大樓銃樓段](金寧校本部/buildings/nqu-library-tower-segment/README.md)**<br>圖資大樓銃樓段正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/07ff2da831343c032ca718d7.webp" alt="圓樓正面中央入口立面段：照片近似，非完整建築" width="220">](金寧校本部/buildings/nqu-roundhouse-entrance-facade/README.md)<br>**[圓樓・正面中央入口立面段（照片近似；非完整建築）](金寧校本部/buildings/nqu-roundhouse-entrance-facade/README.md)**<br>圓樓中央入口立面段
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [模型、來源與QA](金寧校本部/buildings/nqu-library-tower-segment/README.md)。70×70×150mm含底；已知新側4錯層窄窗與石基開口補入，未知背面/主館未建。數位篩檢非實體試印，支撐與縮小風險見模型頁。本修版已完成獨立數位覆核與限定例外核可；詳模型頁獨立補充。
 

@@ -6,10 +6,63 @@
 
 ### 六視圖
 
-| 視角一 | 視角二 | 視角三 |
-| --- | --- | --- |
-| [<img src="previews/front-640.webp" alt="大華橋上部橋體模型" width="240">](previews/front.webp "放大：大華橋上部橋體模型")<br>大華橋上部橋體模型 | [<img src="previews/front_elevation-640.webp" alt="正立面" width="240">](previews/front_elevation.webp "放大：正立面")<br>正立面 | [<img src="previews/rear-640.webp" alt="背面斜視" width="240">](previews/rear.webp "放大：背面斜視")<br>背面斜視 |
-| [<img src="previews/left_end-640.webp" alt="端部側面" width="240">](previews/left_end.webp "放大：端部側面")<br>端部側面 | [<img src="previews/top-640.webp" alt="俯視" width="240">](previews/top.webp "放大：俯視")<br>俯視 | [<img src="previews/entry_detail-640.webp" alt="入口近景" width="240">](previews/entry_detail.webp "放大：入口近景")<br>入口近景 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+視角一
+
+</th>
+<th width="33.33%">
+
+視角二
+
+</th>
+<th width="33.33%">
+
+視角三
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="previews/front-640.webp" alt="大華橋上部橋體模型" width="240">](previews/front.webp "放大：大華橋上部橋體模型")<br>大華橋上部橋體模型
+
+</td>
+<td width="33.33%">
+
+[<img src="previews/front_elevation-640.webp" alt="正立面" width="240">](previews/front_elevation.webp "放大：正立面")<br>正立面
+
+</td>
+<td width="33.33%">
+
+[<img src="previews/rear-640.webp" alt="背面斜視" width="240">](previews/rear.webp "放大：背面斜視")<br>背面斜視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="previews/left_end-640.webp" alt="端部側面" width="240">](previews/left_end.webp "放大：端部側面")<br>端部側面
+
+</td>
+<td width="33.33%">
+
+[<img src="previews/top-640.webp" alt="俯視" width="240">](previews/top.webp "放大：俯視")<br>俯視
+
+</td>
+<td width="33.33%">
+
+[<img src="previews/entry_detail-640.webp" alt="入口近景" width="240">](previews/entry_detail.webp "放大：入口近景")<br>入口近景
+
+</td>
+</tr>
+</tbody>
+</table>
 
 點選 WebP 縮圖可開啟 1200 × 900 的無失真 WebP。[現行像素校驗](PREVIEW-PIXELS.json)；[原始 PNG（歷史版本）](https://github.com/hplin50643/taiwan-buildings-3d/tree/261bb738f8297916cb505e00de52d05122796c1a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%95%8F%E5%AF%A6%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mitust-dahua-bridge/previews)。
 

@@ -4,12 +4,89 @@
 
 ## 模型預覽
 
-| 前斜視 | 後斜視 | 正面 |
-| --- | --- | --- |
-| [<img src="display/preview-640.webp" alt="前斜視" width="240">](preview.webp)<br>前斜視 | [<img src="display/rear-640.webp" alt="後斜視" width="240">](rear.webp)<br>後斜視 | [<img src="display/front-640.webp" alt="正面" width="240">](front.webp)<br>正面 |
-| [<img src="display/back-640.webp" alt="背面" width="240">](back.webp)<br>背面 | [<img src="display/west-640.webp" alt="西側" width="240">](west.webp)<br>西側 | [<img src="display/east-640.webp" alt="東側" width="240">](east.webp)<br>東側 |
-| [<img src="display/top-640.webp" alt="頂視" width="240">](top.webp)<br>頂視 | [<img src="display/entry-detail-640.webp" alt="前橫帶" width="240">](entry-detail.webp)<br>前橫帶 | [<img src="display/facade-detail-640.webp" alt="右橫帶" width="240">](facade-detail.webp)<br>右橫帶 |
-| [<img src="display/roof-detail-640.webp" alt="未完成屋面" width="240">](roof-detail.webp)<br>未完成屋面 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+前斜視
+
+</th>
+<th width="33.33%">
+
+後斜視
+
+</th>
+<th width="33.33%">
+
+正面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="display/preview-640.webp" alt="前斜視" width="240">](preview.webp)<br>前斜視
+
+</td>
+<td width="33.33%">
+
+[<img src="display/rear-640.webp" alt="後斜視" width="240">](rear.webp)<br>後斜視
+
+</td>
+<td width="33.33%">
+
+[<img src="display/front-640.webp" alt="正面" width="240">](front.webp)<br>正面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/back-640.webp" alt="背面" width="240">](back.webp)<br>背面
+
+</td>
+<td width="33.33%">
+
+[<img src="display/west-640.webp" alt="西側" width="240">](west.webp)<br>西側
+
+</td>
+<td width="33.33%">
+
+[<img src="display/east-640.webp" alt="東側" width="240">](east.webp)<br>東側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/top-640.webp" alt="頂視" width="240">](top.webp)<br>頂視
+
+</td>
+<td width="33.33%">
+
+[<img src="display/entry-detail-640.webp" alt="前橫帶" width="240">](entry-detail.webp)<br>前橫帶
+
+</td>
+<td width="33.33%">
+
+[<img src="display/facade-detail-640.webp" alt="右橫帶" width="240">](facade-detail.webp)<br>右橫帶
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/roof-detail-640.webp" alt="未完成屋面" width="240">](roof-detail.webp)<br>未完成屋面
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 
 ## 材色範圍

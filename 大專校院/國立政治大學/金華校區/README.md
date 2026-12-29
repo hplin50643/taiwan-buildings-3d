@@ -4,9 +4,38 @@
 
 ## 建築模型圖鑑
 
-| 建築模型 | 建築模型 | 建築模型 |
-| --- | --- | --- |
-| [<img src="../../../docs/display/catalog/6ebf0e830a1fa34e219be2b4-640.webp" alt="公企中心整案（住宿＋會展＋公共連接）" width="220">](buildings/nccu-public-center-2021/) <br> [公企中心整案（住宿＋會展＋公共連接）](buildings/nccu-public-center-2021/)<br>[三視角 WebP 預覽](../../../docs/display/nccu/nccu-public-center-2021/README.md) |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+建築模型
+
+</th>
+<th width="33.33%">
+
+建築模型
+
+</th>
+<th width="33.33%">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../docs/display/table-thumbnails/d38b7fee9da4c5de4c2c512f.webp" alt="公企中心整案（住宿＋會展＋公共連接）" width="220">](buildings/nccu-public-center-2021/) <br> [公企中心整案（住宿＋會展＋公共連接）](buildings/nccu-public-center-2021/)<br>[三視角 WebP 預覽](../../../docs/display/nccu/nccu-public-center-2021/README.md)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 2021完工，依2021–2022公開圖文建立等比例外觀近似；不是竣工測繪或2026現況。詳細年代、尺度假設、來源與必要簡化見模型頁。
 

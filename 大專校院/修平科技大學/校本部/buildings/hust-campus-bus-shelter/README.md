@@ -4,10 +4,51 @@
 
 ## 模型預覽
 
-|  |  |  |
-| :---: | :---: | :---: |
-| [<img src="previews/thumbs/front-640.webp" alt="主視角" width="240">](previews/front-current.webp)<br>主視角 | [<img src="previews/thumbs/front_elevation-640.webp" alt="正面" width="240">](previews/front_elevation-current.webp)<br>正面 | [<img src="previews/thumbs/rear-640.webp" alt="背面" width="240">](previews/rear-current.webp)<br>背面 |
-| [<img src="previews/thumbs/left_end-640.webp" alt="左側" width="240">](previews/left_end-current.webp)<br>左側 | [<img src="previews/thumbs/top-640.webp" alt="俯視" width="240">](previews/top-current.webp)<br>俯視 | [<img src="previews/thumbs/entry_detail-640.webp" alt="右側孔板局部，非全體" width="240">](previews/entry_detail-current.webp)<br>右側孔板局部，非全體 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center"></th>
+<th width="33.33%" align="center"></th>
+<th width="33.33%" align="center"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="previews/thumbs/front-640.webp" alt="主視角" width="240">](previews/front-current.webp)<br>主視角
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="previews/thumbs/front_elevation-640.webp" alt="正面" width="240">](previews/front_elevation-current.webp)<br>正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="previews/thumbs/rear-640.webp" alt="背面" width="240">](previews/rear-current.webp)<br>背面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="previews/thumbs/left_end-640.webp" alt="左側" width="240">](previews/left_end-current.webp)<br>左側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="previews/thumbs/top-640.webp" alt="俯視" width="240">](previews/top-current.webp)<br>俯視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="previews/thumbs/entry_detail-640.webp" alt="右側孔板局部，非全體" width="240">](previews/entry_detail-current.webp)<br>右側孔板局部，非全體
+
+</td>
+</tr>
+</tbody>
+</table>
 
 以上均為同一套彩色模型渲染；前五張為全景，最後一張為孔板細節。頁面使用 640 像素 WebP 縮圖，點圖可開啟全尺寸無失真 WebP。[縮圖校驗](display-thumb-proof.json) · [全尺寸來源與驗證](display-proof.json)。
 

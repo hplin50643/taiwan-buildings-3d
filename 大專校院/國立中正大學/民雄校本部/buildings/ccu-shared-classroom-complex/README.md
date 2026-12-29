@@ -2,11 +2,72 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="appearance/front-640.webp" alt="彩色模型正面斜視圖" width="240">](appearance/front.webp)<br>彩色模型正面斜視圖 | [<img src="appearance/source-angle-640.webp" alt="彩色模型來源角度" width="240">](appearance/source-angle.webp)<br>彩色模型來源角度 | [<img src="appearance/elevation-640.webp" alt="彩色模型正立面" width="240">](appearance/elevation.webp)<br>彩色模型正立面 |
-| [<img src="appearance/rear-640.webp" alt="彩色模型背面" width="240">](appearance/rear.webp)<br>彩色模型背面 | [<img src="appearance/left-640.webp" alt="彩色模型左側" width="240">](appearance/left.webp)<br>彩色模型左側 | [<img src="appearance/right-640.webp" alt="彩色模型右側" width="240">](appearance/right.webp)<br>彩色模型右側 |
-| [<img src="appearance/top-640.webp" alt="彩色模型頂視" width="240">](appearance/top.webp)<br>彩色模型頂視 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/47eb3e5b00d638a50b68a2bf.webp" alt="彩色模型正面斜視圖" width="240">](appearance/front.webp)<br>彩色模型正面斜視圖
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/d37fdc5c8e535f1c4de1b800.webp" alt="彩色模型來源角度" width="240">](appearance/source-angle.webp)<br>彩色模型來源角度
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/81ed7dad5051ec34ceae92a8.webp" alt="彩色模型正立面" width="240">](appearance/elevation.webp)<br>彩色模型正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/2e2a8a9965308be4d46578ea.webp" alt="彩色模型背面" width="240">](appearance/rear.webp)<br>彩色模型背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/f3d558ff44e28b6e84d190b9.webp" alt="彩色模型左側" width="240">](appearance/left.webp)<br>彩色模型左側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/d4b3debf01e6abaf3a713f24.webp" alt="彩色模型右側" width="240">](appearance/right.webp)<br>彩色模型右側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/0593eb0e476ed6ae0b6d56c8.webp" alt="彩色模型頂視" width="240">](appearance/top.webp)<br>彩色模型頂視
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 點圖可看無失真大圖。
 

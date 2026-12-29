@@ -2,11 +2,72 @@
 
 ## 模型預覽
 
-| 現版模型預覽 | 現版模型預覽 | 現版模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="display/front-640.webp" alt="前斜視" width="240">](previews/front.webp)<br>前斜視 | [<img src="display/rear-640.webp" alt="後斜視" width="240">](previews/rear.webp)<br>後斜視 | [<img src="display/elevation-640.webp" alt="正立面" width="240">](previews/elevation.webp)<br>正立面 |
-| [<img src="display/left-640.webp" alt="左側" width="240">](previews/left.webp)<br>左側 | [<img src="display/right-640.webp" alt="右側" width="240">](previews/right.webp)<br>右側 | [<img src="display/top-640.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視 |
-| [<img src="display/band-undersides-detail-640.webp" alt="水平帶底面細節" width="240">](previews/band-undersides-detail.webp)<br>水平帶底面細節 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+現版模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+現版模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+現版模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="前斜視" width="240">](previews/front.webp)<br>前斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="後斜視" width="240">](previews/rear.webp)<br>後斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/elevation-640.webp" alt="正立面" width="240">](previews/elevation.webp)<br>正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/left-640.webp" alt="左側" width="240">](previews/left.webp)<br>左側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/right-640.webp" alt="右側" width="240">](previews/right.webp)<br>右側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/band-undersides-detail-640.webp" alt="水平帶底面細節" width="240">](previews/band-undersides-detail.webp)<br>水平帶底面細節
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 2026-11-18 限定補色版
 

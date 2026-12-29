@@ -6,12 +6,89 @@
 
 原 **4982 三角形及 STL／建模程式不變，count_delta = 0**。只以官方正面照片補灰牆、藍綠窗與淺灰梃；背側／屋頂／樹遮入口保持中性。仍為原主塔外觀近似，不是新測繪或某年完整現況。
 
-| 整體 | 背斜 | 正面 |
-| --- | --- | --- |
-| <img src="preview.webp" alt="整體" width="240"> | <img src="rear.webp" alt="背斜" width="240"> | <img src="front.webp" alt="正面" width="240"> |
-| <img src="back.webp" alt="背面" width="240"> | <img src="west.webp" alt="左側" width="240"> | <img src="east.webp" alt="右側" width="240"> |
-| <img src="top.webp" alt="頂面" width="240"> | <img src="entry-detail.webp" alt="入口" width="240"> | <img src="facade-detail.webp" alt="窗帶" width="240"> |
-| <img src="roof-detail.webp" alt="屋頂" width="240"> |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+整體
+
+</th>
+<th width="33.33%">
+
+背斜
+
+</th>
+<th width="33.33%">
+
+正面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/45f74a843df929828038d4be.webp" alt="整體" width="240">](<preview.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/d3f055a31cd1890f98805a3c.webp" alt="背斜" width="240">](<rear.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/9f7b25d3f559028e835c0bc3.webp" alt="正面" width="240">](<front.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/e5cb125b06345a9152f910e7.webp" alt="背面" width="240">](<back.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/9301b6b0b952b4c208d71076.webp" alt="左側" width="240">](<west.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/ec60bb5f8b46622dce6cb54d.webp" alt="右側" width="240">](<east.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/ea2f4a3384fa4ddae309f252.webp" alt="頂面" width="240">](<top.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/a9d8d69b96d018b40699502a.webp" alt="入口" width="240">](<entry-detail.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/9c3c27e9e76277f41e03a4a3.webp" alt="窗帶" width="240">](<facade-detail.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/a31ff60be5bafd4301468f96.webp" alt="屋頂" width="240">](<roof-detail.webp>)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 ## 材色範圍
 

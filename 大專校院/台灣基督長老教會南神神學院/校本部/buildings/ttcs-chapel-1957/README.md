@@ -2,10 +2,63 @@
 
 ## 模型預覽
 
-| 現版模型預覽 | 現版模型預覽 | 現版模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="previews/front-current.webp" alt="前斜視／正面" width="240">](previews/front-current.webp)<br>前斜視／正面 | [<img src="previews/rear-current.webp" alt="後斜視" width="240">](previews/rear-current.webp)<br>後斜視 | [<img src="previews/elevation-current.webp" alt="立面" width="240">](previews/elevation-current.webp)<br>立面 |
-| [<img src="previews/top-current.webp" alt="頂視" width="240">](previews/top-current.webp)<br>頂視 | [<img src="previews/left-current.webp" alt="左側" width="240">](previews/left-current.webp)<br>左側 | [<img src="previews/right-current.webp" alt="右側" width="240">](previews/right-current.webp)<br>右側 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+現版模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+現版模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+現版模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/41fc2cf3081eced843b514d7.webp" alt="前斜視／正面" width="240">](previews/front-current.webp)<br>前斜視／正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/0554a22a20123b88cad81174.webp" alt="後斜視" width="240">](previews/rear-current.webp)<br>後斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/06db46f3d1d84b6da2adcd6e.webp" alt="立面" width="240">](previews/elevation-current.webp)<br>立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/6ecff3c45a9ed924b72101a8.webp" alt="頂視" width="240">](previews/top-current.webp)<br>頂視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/9f372da545e7f0d2b1255211.webp" alt="左側" width="240">](previews/left-current.webp)<br>左側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/dac312a6d7af013674ebd050.webp" alt="右側" width="240">](previews/right-current.webp)<br>右側
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## 2026-11-18 限定補色版
 

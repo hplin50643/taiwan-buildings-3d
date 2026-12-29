@@ -6,8 +6,37 @@
 
 ## 建築模型圖鑑
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="buildings/ypu-guanghan-guanghuan-complex/appearance/front-640.webp" alt="內院正面" width="220">](buildings/ypu-guanghan-guanghuan-complex/README.md)<br>正面 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/21f4eb39ebc2cdbe3a4664e1.webp" alt="內院正面" width="220">](buildings/ypu-guanghan-guanghuan-complex/README.md)<br>正面
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [模型、來源與列印限制](buildings/ypu-guanghan-guanghuan-complex/README.md)

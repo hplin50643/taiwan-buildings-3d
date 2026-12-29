@@ -6,9 +6,46 @@
 
 ## 建築模型圖鑑
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [<img src="../../docs/display/catalog/f29bdc8d0086ec7ddd6cc20f-640.webp" alt="圖書科技大樓：實際模型預覽" width="220">](校本部/buildings/csu-library-technology/README.md)<br>**[圖書科技大樓](校本部/buildings/csu-library-technology/README.md)** | [<img src="../../docs/display/catalog/261f2983a7c76c6f5e099c0b-640.webp" alt="綜合行政大樓03A/B/C：實際模型預覽" width="220">](校本部/buildings/csu-administration-03/README.md)<br>**[綜合行政大樓03A/B/C](校本部/buildings/csu-administration-03/README.md)** | [<img src="../../docs/display/catalog/f82cb719a5b85e9f4625598b-640.webp" alt="幼兒保育館｜2024含PV版：實際模型預覽" width="220">](校本部/buildings/csu-childcare-building/README.md)<br>**[幼兒保育館｜2024含PV版](校本部/buildings/csu-childcare-building/README.md)** |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/45a8365d9244f5e807808294.webp" alt="圖書科技大樓：實際模型預覽" width="220">](校本部/buildings/csu-library-technology/README.md)<br>**[圖書科技大樓](校本部/buildings/csu-library-technology/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/9b8df25fc9674dede257f35e.webp" alt="綜合行政大樓03A/B/C：實際模型預覽" width="220">](校本部/buildings/csu-administration-03/README.md)<br>**[綜合行政大樓03A/B/C](校本部/buildings/csu-administration-03/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/8fab7845d98a693df6d4a9e0.webp" alt="幼兒保育館｜2024含PV版：實際模型預覽" width="220">](校本部/buildings/csu-childcare-building/README.md)<br>**[幼兒保育館｜2024含PV版](校本部/buildings/csu-childcare-building/README.md)**
+
+</td>
+</tr>
+</tbody>
+</table>
 
 [圖科模型與QA](校本部/buildings/csu-library-technology/)；[行政模型、兩分件與發布說明](校本部/buildings/csu-administration-03/PUBLICATION.md)。行政03A/B/C是同棟三區，主體與截頂屋蓋分印仍只算一套；排除04及鄰樓。 · [有限原面彩色外觀](校本部/buildings/csu-library-technology/appearance/README.md)
 

@@ -3,10 +3,55 @@
 ## 模型預覽
 
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="appearance/display/front-640.webp" alt="正面" width="240">](appearance/previews/front.webp)<br>正面 | [<img src="appearance/display/rear-640.webp" alt="背面（側背 24 面同材質延伸為推估）" width="240">](appearance/previews/rear.webp)<br>背面（側背 24 面同材質延伸為推估） | [<img src="appearance/display/elevation-640.webp" alt="正立面" width="240">](appearance/previews/elevation.webp)<br>正立面 |
-| [<img src="appearance/display/top-640.webp" alt="頂視" width="240">](appearance/previews/top.webp)<br>頂視 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/0e3846acc419113f2604f386.webp" alt="正面" width="240">](appearance/previews/front.webp)<br>正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/6f3ec0f600586cc42b369f03.webp" alt="背面（側背 24 面同材質延伸為推估）" width="240">](appearance/previews/rear.webp)<br>背面（側背 24 面同材質延伸為推估）
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/3b0b3510b7a8e87d15496493.webp" alt="正立面" width="240">](appearance/previews/elevation.webp)<br>正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/590bb0deab9d6295867a8d30.webp" alt="頂視" width="240">](appearance/previews/top.webp)<br>頂視
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 本次側背補色（同構件推估）
 

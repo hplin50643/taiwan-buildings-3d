@@ -10,12 +10,89 @@
 
 ## 模型預覽
 
-| 前斜視 | 後斜視 | 正面 |
-| --- | --- | --- |
-| [<img src="../../../../../docs/display/catalog/296e47785fb964731ae7bf3a-640.webp" alt="前斜視" width="240">](preview.webp) | [<img src="display/rear-640.webp" alt="後斜視" width="240">](rear.webp) | [<img src="display/front-640.webp" alt="正面" width="240">](front.webp) |
-| [<img src="display/back-640.webp" alt="背面" width="240">](back.webp) | [<img src="display/west-640.webp" alt="西側" width="240">](west.webp) | [<img src="display/east-640.webp" alt="東側" width="240">](east.webp) |
-| [<img src="display/top-640.webp" alt="頂視" width="240">](top.webp) | [<img src="display/entry-detail-640.webp" alt="大窗下木板" width="240">](entry-detail.webp) | [<img src="display/facade-detail-640.webp" alt="最低木板與窗臺旁短板" width="240">](facade-detail.webp) |
-| [<img src="display/roof-detail-640.webp" alt="中性屋瓦" width="240">](roof-detail.webp) |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+前斜視
+
+</th>
+<th width="33.33%">
+
+後斜視
+
+</th>
+<th width="33.33%">
+
+正面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/catalog/296e47785fb964731ae7bf3a-640.webp" alt="前斜視" width="240">](preview.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/rear-640.webp" alt="後斜視" width="240">](rear.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/front-640.webp" alt="正面" width="240">](front.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/back-640.webp" alt="背面" width="240">](back.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/west-640.webp" alt="西側" width="240">](west.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/east-640.webp" alt="東側" width="240">](east.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/top-640.webp" alt="頂視" width="240">](top.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/entry-detail-640.webp" alt="大窗下木板" width="240">](entry-detail.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/facade-detail-640.webp" alt="最低木板與窗臺旁短板" width="240">](facade-detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/roof-detail-640.webp" alt="中性屋瓦" width="240">](roof-detail.webp)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 縮圖由現行六面補色模型產生，點擊可看原尺寸 WebP。[預覽來源與校驗](display/preview-proof.json)。
 

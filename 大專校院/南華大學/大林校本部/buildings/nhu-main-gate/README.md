@@ -2,9 +2,46 @@
 
 ## 模型預覽
 
-| 模型預覽 | 其他視角 | 其他視角 |
-| :---: | :---: | :---: |
-| [<img src="display/front-640.webp" alt="彩色主視角" width="240">](previews/front.webp)<br>彩色主視角 | [正立面](previews/front_elevation.webp)<br>[背視](previews/rear.webp)<br>[左側](previews/left_end.webp) | [俯視](previews/top.webp)<br>[入口細節](previews/entry_detail.webp) |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+其他視角
+
+</th>
+<th width="33.33%" align="center">
+
+其他視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="彩色主視角" width="240">](previews/front.webp)<br>彩色主視角
+
+</td>
+<td width="33.33%" align="center">
+
+[正立面](previews/front_elevation.webp)<br>[背視](previews/rear.webp)<br>[左側](previews/left_end.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[俯視](previews/top.webp)<br>[入口細節](previews/entry_detail.webp)
+
+</td>
+</tr>
+</tbody>
+</table>
 
 
 展示圖仍使用同一張 WebP 縮圖。六個視角都可開啟原尺寸、像素相同的無失真 WebP。可查看[重建與校驗](REBUILD.md)、[展示圖核對紀錄](display/preview-proof.json)及[現行 SHA-256 清單](SHA256SUMS)。

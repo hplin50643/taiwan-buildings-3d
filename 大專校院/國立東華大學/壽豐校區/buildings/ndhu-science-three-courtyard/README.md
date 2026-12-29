@@ -2,10 +2,55 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="display/front-640.webp" alt="主入口與樓梯塔" width="240">](previews/front.webp)<br>主入口與樓梯塔 | [<img src="display/rear-640.webp" alt="後翼及院落" width="240">](previews/rear.webp)<br>後翼及院落 | [<img src="display/top-640.webp" alt="頂視" width="240">](previews/top.webp)<br>頂視 |
-| [<img src="display/piloti-640.webp" alt="B 翼架空柱廊低視角" width="240">](previews/piloti.webp)<br>B 翼架空柱廊低視角 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/8161e22459c6f9fe12fa66d8.webp" alt="主入口與樓梯塔" width="240">](previews/front.webp)<br>主入口與樓梯塔
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/b2349f13d2f677ee69eb36ad.webp" alt="後翼及院落" width="240">](previews/rear.webp)<br>後翼及院落
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/ea9ec4f94fd967693db4b374.webp" alt="頂視" width="240">](previews/top.webp)<br>頂視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/45d2c6fa5c93cbc5d29b2239.webp" alt="B 翼架空柱廊低視角" width="240">](previews/piloti.webp)<br>B 翼架空柱廊低視角
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 國立東華大學壽豐校區。依公開照片及官方平面，自行編寫參數式外觀近似模型，未擷取現成3D mesh。全校及全國仍未完成。
 

@@ -2,10 +2,59 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="display/front-640.webp" alt="正面斜視" width="240">](previews/front.webp)<br>正面斜視 | [<img src="display/rear-640.webp" alt="背面斜視" width="240">](previews/rear.webp)<br>背面斜視 | [<img src="display/elevation-640.webp" alt="正立面" width="240">](previews/elevation.webp)<br>正立面 |
-| [<img src="display/top-640.webp" alt="頂視" width="240">](previews/top.webp)<br>頂視 | [<img src="display/left_oblique-640.webp" alt="左側斜視" width="240">](previews/left_oblique.webp)<br>左側斜視 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/5d9af0e1b57c35569f30865d.webp" alt="正面斜視" width="240">](previews/front.webp)<br>正面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/03386174fe073083a6632189.webp" alt="背面斜視" width="240">](previews/rear.webp)<br>背面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/194f26026d22e56cc133a698.webp" alt="正立面" width="240">](previews/elevation.webp)<br>正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/084d5b69fe42b84e6625691b.webp" alt="頂視" width="240">](previews/top.webp)<br>頂視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/36a9dfe4d12d0484b576aafe.webp" alt="左側斜視" width="240">](previews/left_oblique.webp)<br>左側斜視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 遷建後完整門樓的**照片比例近似外觀模型**：拱形通道基座、上層中央門樓、單簷歇山主屋頂、兩側後退單坡附屋與前平台。非實測、非現況調查、非古蹟修復模型。
 

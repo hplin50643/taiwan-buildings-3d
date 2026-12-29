@@ -8,6 +8,43 @@
 
 每格是一件不同模型。範圍、來源年代、近似與薄件警示以各件詳頁為準。
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [<img src="buildings/research-center-entry-wing/display/preview-640.webp" alt="正面" width="220">](buildings/research-center-entry-wing/README.md)<br>**國立成功大學｜研究總中心大樓｜大門側低翼部分**<br>[正面](buildings/research-center-entry-wing/display/preview.webp) · [背面](buildings/research-center-entry-wing/display/rear.webp)<br>[說明與來源](buildings/research-center-entry-wing/README.md) · [STL](buildings/research-center-entry-wing/model.stl)<br>[局部材色3MF](buildings/research-center-entry-wing/appearance.3mf) · [範圍與限制](buildings/research-center-entry-wing/README.md) | [<img src="buildings/research-center-high-wing/display/preview-640.webp" alt="正面" width="220">](buildings/research-center-high-wing/README.md)<br>**國立成功大學｜研究總中心大樓｜高翼部分**<br>[正面](buildings/research-center-high-wing/display/preview.webp) · [背面](buildings/research-center-high-wing/display/rear.webp)<br>[說明與來源](buildings/research-center-high-wing/README.md) · [STL](buildings/research-center-high-wing/model.stl)<br>[局部材色3MF](buildings/research-center-high-wing/appearance.3mf) · [範圍與限制](buildings/research-center-high-wing/README.md) | [<img src="buildings/research-center-atrium-canopy-two-bay-segment/previews/front-640.webp" alt="國立成功大學｜安南校區｜研究總中心共享中庭弧棚雙跨構架段：實際模型預覽" width="220">](buildings/research-center-atrium-canopy-two-bay-segment/README.md)<br>**[國立成功大學｜安南校區｜研究總中心共享中庭弧棚雙跨構架段](buildings/research-center-atrium-canopy-two-bay-segment/README.md)** |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="buildings/research-center-entry-wing/display/preview-640.webp" alt="正面" width="220">](buildings/research-center-entry-wing/README.md)<br>**國立成功大學｜研究總中心大樓｜大門側低翼部分**<br>[正面](buildings/research-center-entry-wing/display/preview.webp) · [背面](buildings/research-center-entry-wing/display/rear.webp)<br>[說明與來源](buildings/research-center-entry-wing/README.md) · [STL](buildings/research-center-entry-wing/model.stl)<br>[局部材色3MF](buildings/research-center-entry-wing/appearance.3mf) · [範圍與限制](buildings/research-center-entry-wing/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="buildings/research-center-high-wing/display/preview-640.webp" alt="正面" width="220">](buildings/research-center-high-wing/README.md)<br>**國立成功大學｜研究總中心大樓｜高翼部分**<br>[正面](buildings/research-center-high-wing/display/preview.webp) · [背面](buildings/research-center-high-wing/display/rear.webp)<br>[說明與來源](buildings/research-center-high-wing/README.md) · [STL](buildings/research-center-high-wing/model.stl)<br>[局部材色3MF](buildings/research-center-high-wing/appearance.3mf) · [範圍與限制](buildings/research-center-high-wing/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/db988b1cf3aed5c2fa14225b.webp" alt="國立成功大學｜安南校區｜研究總中心共享中庭弧棚雙跨構架段：實際模型預覽" width="220">](buildings/research-center-atrium-canopy-two-bay-segment/README.md)<br>**[國立成功大學｜安南校區｜研究總中心共享中庭弧棚雙跨構架段](buildings/research-center-atrium-canopy-two-bay-segment/README.md)**
+
+</td>
+</tr>
+</tbody>
+</table>

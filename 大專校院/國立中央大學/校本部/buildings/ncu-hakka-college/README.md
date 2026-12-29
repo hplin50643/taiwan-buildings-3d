@@ -2,10 +2,59 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="appearance/front-640.webp" alt="彩色斜前" width="240">](appearance/front.webp)<br>彩色斜前 | [<img src="appearance/source-angle-640.webp" alt="近來源角度" width="240">](appearance/source-angle.webp)<br>近來源角度 | [<img src="appearance/elevation-640.webp" alt="正面" width="240">](appearance/elevation.webp)<br>正面 |
-| [<img src="appearance/rear-640.webp" alt="背面（未知中性）" width="240">](appearance/rear.webp)<br>背面（未知中性） | [<img src="appearance/top-640.webp" alt="上視" width="240">](appearance/top.webp)<br>上視 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/6e73a3ebe133c4347e1210ec.webp" alt="彩色斜前" width="240">](appearance/front.webp)<br>彩色斜前
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/8168e90a89d9135c53a9896c.webp" alt="近來源角度" width="240">](appearance/source-angle.webp)<br>近來源角度
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/289091d2645ecd2838ec9b2c.webp" alt="正面" width="240">](appearance/elevation.webp)<br>正面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/024d41e2b24fdbb1ccc9ff0e.webp" alt="背面（未知中性）" width="240">](appearance/rear.webp)<br>背面（未知中性）
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/7aece1b0d31dedd9d27b84fb.webp" alt="上視" width="240">](appearance/top.webp)<br>上視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 點圖可看無失真大圖。五張皆由目前彩色模型重繪核對；上廊地板及未知背面維持中性。
 

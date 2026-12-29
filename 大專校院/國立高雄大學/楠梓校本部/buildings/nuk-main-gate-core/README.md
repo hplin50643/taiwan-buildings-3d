@@ -2,11 +2,80 @@
 
 ## 模型預覽
 
-| 模型預覽 | 正面 | 警衛室細部 |
-| --- | --- | --- |
-| [<img src="previews/front.webp" alt="模型預覽" width="240">](previews/front.webp)<br>模型預覽 | [<img src="previews/front_elevation.webp" alt="正面" width="240">](previews/front_elevation.webp)<br>正面 | [<img src="previews/guardhouse_detail.webp" alt="警衛室細部" width="240">](previews/guardhouse_detail.webp)<br>警衛室細部 |
-| 側視 | 未確認反面中性處理 | 頂視 |
-| [<img src="previews/observed_side.webp" alt="側視" width="240">](previews/observed_side.webp)<br>側視 | [<img src="previews/neutral_rear.webp" alt="未確認反面中性處理" width="240">](previews/neutral_rear.webp)<br>未確認反面中性處理 | [<img src="previews/top.webp" alt="頂視" width="240">](previews/top.webp)<br>頂視 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+模型預覽
+
+</th>
+<th width="33.33%">
+
+正面
+
+</th>
+<th width="33.33%">
+
+警衛室細部
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/4869a366486fc562d9cc68a9.webp" alt="模型預覽" width="240">](previews/front.webp)<br>模型預覽
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/2b7b0a9741b8334d3a1c3b9a.webp" alt="正面" width="240">](previews/front_elevation.webp)<br>正面
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/6b3d8d2d421819960def9ef3.webp" alt="警衛室細部" width="240">](previews/guardhouse_detail.webp)<br>警衛室細部
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+側視
+
+</td>
+<td width="33.33%">
+
+未確認反面中性處理
+
+</td>
+<td width="33.33%">
+
+頂視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/548d85f7a4114d749fdc446e.webp" alt="側視" width="240">](previews/observed_side.webp)<br>側視
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/5bb79f310df0fe44da712cf5.webp" alt="未確認反面中性處理" width="240">](previews/neutral_rear.webp)<br>未確認反面中性處理
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/b0c17e15b0d031a630980826.webp" alt="頂視" width="240">](previews/top.webp)<br>頂視
+
+</td>
+</tr>
+</tbody>
+</table>
 
 目前網格使用六種表面色（3MF色表另保留一個未使用的中性屋頂色）。
 

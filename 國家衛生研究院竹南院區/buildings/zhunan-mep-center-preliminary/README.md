@@ -4,9 +4,46 @@
 
 ## 模型預覽
 
-| 視角 | 視角 | 視角 |
-| :---: | :---: | :---: |
-| 正面<br>[<img src="display/front-current-640.webp" alt="正面" width="240">](display/front-current.webp) | 背面<br>[<img src="display/rear-current-640.webp" alt="背面" width="240">](display/rear-current.webp) | 正立面<br>[<img src="display/elevation-current-640.webp" alt="正立面" width="240">](display/elevation-current.webp) |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+正面<br>[<img src="../../../docs/display/table-thumbnails/087e6db22ba84ccc2fd8e06d.webp" alt="正面" width="240">](display/front-current.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+背面<br>[<img src="../../../docs/display/table-thumbnails/3e6c7f35dacb0e9946414511.webp" alt="背面" width="240">](display/rear-current.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+正立面<br>[<img src="../../../docs/display/table-thumbnails/0a1ccf5e4ebb5bf4ccf89ff5.webp" alt="正立面" width="240">](display/elevation-current.webp)
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## 來源與識別限制
 

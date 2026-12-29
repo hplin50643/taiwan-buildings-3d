@@ -14,12 +14,89 @@
 
 下列十張 WebP 顯示中央紅肋朝前中段及小門棚前緣的有限補色。其餘表面保持中性。點圖可開同角度的 1200 × 900 原始 PNG；[核對圖檔來源與校驗](../../../../../docs/display/ntou/ntou-gymnasium/gallery-proof.json)。
 
-| 視角 | 視角 | 視角 |
-| :---: | :---: | :---: |
-| [<img src="../../../../../docs/display/ntou/ntou-gymnasium/preview-640.webp" alt="總覽" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/f1430e5d6f3c13c9cad0a1ef7032bc49519fe505/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E5%8C%97%E5%AF%A7%E6%A0%A1%E5%8D%80/buildings/ntou-gymnasium/preview.png)<br>總覽 | [<img src="../../../../../docs/display/ntou/ntou-gymnasium/rear-640.webp" alt="背側" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/f1430e5d6f3c13c9cad0a1ef7032bc49519fe505/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E5%8C%97%E5%AF%A7%E6%A0%A1%E5%8D%80/buildings/ntou-gymnasium/rear.png)<br>背側 | [<img src="../../../../../docs/display/ntou/ntou-gymnasium/front-640.webp" alt="正面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/f1430e5d6f3c13c9cad0a1ef7032bc49519fe505/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E5%8C%97%E5%AF%A7%E6%A0%A1%E5%8D%80/buildings/ntou-gymnasium/front.png)<br>正面 |
-| [<img src="../../../../../docs/display/ntou/ntou-gymnasium/back-640.webp" alt="背面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/f1430e5d6f3c13c9cad0a1ef7032bc49519fe505/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E5%8C%97%E5%AF%A7%E6%A0%A1%E5%8D%80/buildings/ntou-gymnasium/back.png)<br>背面 | [<img src="../../../../../docs/display/ntou/ntou-gymnasium/west-640.webp" alt="西側" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/f1430e5d6f3c13c9cad0a1ef7032bc49519fe505/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E5%8C%97%E5%AF%A7%E6%A0%A1%E5%8D%80/buildings/ntou-gymnasium/west.png)<br>西側 | [<img src="../../../../../docs/display/ntou/ntou-gymnasium/east-640.webp" alt="東側" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/f1430e5d6f3c13c9cad0a1ef7032bc49519fe505/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E5%8C%97%E5%AF%A7%E6%A0%A1%E5%8D%80/buildings/ntou-gymnasium/east.png)<br>東側 |
-| [<img src="../../../../../docs/display/ntou/ntou-gymnasium/top-640.webp" alt="頂面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/f1430e5d6f3c13c9cad0a1ef7032bc49519fe505/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E5%8C%97%E5%AF%A7%E6%A0%A1%E5%8D%80/buildings/ntou-gymnasium/top.png)<br>頂面 | [<img src="../../../../../docs/display/ntou/ntou-gymnasium/entry-detail-640.webp" alt="小門棚完整前緣" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/f1430e5d6f3c13c9cad0a1ef7032bc49519fe505/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E5%8C%97%E5%AF%A7%E6%A0%A1%E5%8D%80/buildings/ntou-gymnasium/entry-detail.png)<br>小門棚完整前緣 | [<img src="../../../../../docs/display/ntou/ntou-gymnasium/facade-detail-640.webp" alt="近端" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/f1430e5d6f3c13c9cad0a1ef7032bc49519fe505/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E5%8C%97%E5%AF%A7%E6%A0%A1%E5%8D%80/buildings/ntou-gymnasium/facade-detail.png)<br>近端 |
-| [<img src="../../../../../docs/display/ntou/ntou-gymnasium/roof-detail-640.webp" alt="遠端" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/f1430e5d6f3c13c9cad0a1ef7032bc49519fe505/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E5%8C%97%E5%AF%A7%E6%A0%A1%E5%8D%80/buildings/ntou-gymnasium/roof-detail.png)<br>遠端 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/ntou/ntou-gymnasium/preview-640.webp" alt="總覽" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/f1430e5d6f3c13c9cad0a1ef7032bc49519fe505/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E5%8C%97%E5%AF%A7%E6%A0%A1%E5%8D%80/buildings/ntou-gymnasium/preview.png)<br>總覽
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/ntou/ntou-gymnasium/rear-640.webp" alt="背側" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/f1430e5d6f3c13c9cad0a1ef7032bc49519fe505/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E5%8C%97%E5%AF%A7%E6%A0%A1%E5%8D%80/buildings/ntou-gymnasium/rear.png)<br>背側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/ntou/ntou-gymnasium/front-640.webp" alt="正面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/f1430e5d6f3c13c9cad0a1ef7032bc49519fe505/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E5%8C%97%E5%AF%A7%E6%A0%A1%E5%8D%80/buildings/ntou-gymnasium/front.png)<br>正面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/ntou/ntou-gymnasium/back-640.webp" alt="背面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/f1430e5d6f3c13c9cad0a1ef7032bc49519fe505/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E5%8C%97%E5%AF%A7%E6%A0%A1%E5%8D%80/buildings/ntou-gymnasium/back.png)<br>背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/ntou/ntou-gymnasium/west-640.webp" alt="西側" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/f1430e5d6f3c13c9cad0a1ef7032bc49519fe505/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E5%8C%97%E5%AF%A7%E6%A0%A1%E5%8D%80/buildings/ntou-gymnasium/west.png)<br>西側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/ntou/ntou-gymnasium/east-640.webp" alt="東側" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/f1430e5d6f3c13c9cad0a1ef7032bc49519fe505/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E5%8C%97%E5%AF%A7%E6%A0%A1%E5%8D%80/buildings/ntou-gymnasium/east.png)<br>東側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/ntou/ntou-gymnasium/top-640.webp" alt="頂面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/f1430e5d6f3c13c9cad0a1ef7032bc49519fe505/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E5%8C%97%E5%AF%A7%E6%A0%A1%E5%8D%80/buildings/ntou-gymnasium/top.png)<br>頂面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/ntou/ntou-gymnasium/entry-detail-640.webp" alt="小門棚完整前緣" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/f1430e5d6f3c13c9cad0a1ef7032bc49519fe505/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E5%8C%97%E5%AF%A7%E6%A0%A1%E5%8D%80/buildings/ntou-gymnasium/entry-detail.png)<br>小門棚完整前緣
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/ntou/ntou-gymnasium/facade-detail-640.webp" alt="近端" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/f1430e5d6f3c13c9cad0a1ef7032bc49519fe505/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E5%8C%97%E5%AF%A7%E6%A0%A1%E5%8D%80/buildings/ntou-gymnasium/facade-detail.png)<br>近端
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/ntou/ntou-gymnasium/roof-detail-640.webp" alt="遠端" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/f1430e5d6f3c13c9cad0a1ef7032bc49519fe505/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E5%8C%97%E5%AF%A7%E6%A0%A1%E5%8D%80/buildings/ntou-gymnasium/roof-detail.png)<br>遠端
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 原版歷史說明
 

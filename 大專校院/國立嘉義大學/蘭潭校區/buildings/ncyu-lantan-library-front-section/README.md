@@ -2,9 +2,38 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="appearance/display/front-640.webp" alt="圖資前棟截段雙端上圓筒與錐頂前半配色代理" width="240">](appearance/previews/front.webp)<br>圖資前棟截段雙端上圓筒與錐頂前半配色代理 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/f6c889e812abb66de6e4c601.webp" alt="圖資前棟截段雙端上圓筒與錐頂前半配色代理" width="240">](appearance/previews/front.webp)<br>圖資前棟截段雙端上圓筒與錐頂前半配色代理
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 可點縮圖開啟無失真大圖。[現行重繪與像素校驗](appearance/display/preview-proof.json)。
 

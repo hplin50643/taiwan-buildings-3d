@@ -4,12 +4,89 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="display/preview-640.webp" alt="總覽" width="240">](preview.webp?raw=true)<br>總覽 | [<img src="display/rear-640.webp" alt="背側" width="240">](rear.webp?raw=true)<br>背側 | [<img src="display/front-640.webp" alt="正面" width="240">](front.webp?raw=true)<br>正面 |
-| [<img src="display/back-640.webp" alt="背面" width="240">](back.webp?raw=true)<br>背面 | [<img src="display/west-640.webp" alt="西側" width="240">](west.webp?raw=true)<br>西側 | [<img src="display/east-640.webp" alt="東側" width="240">](east.webp?raw=true)<br>東側 |
-| [<img src="display/top-640.webp" alt="頂面" width="240">](top.webp?raw=true)<br>頂面 | [<img src="display/entry-detail-640.webp" alt="中央開口" width="240">](entry-detail.webp?raw=true)<br>中央開口 | [<img src="display/facade-detail-640.webp" alt="直鰭" width="240">](facade-detail.webp?raw=true)<br>直鰭 |
-| [<img src="display/roof-detail-640.webp" alt="上部" width="240">](roof-detail.webp?raw=true)<br>上部 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/preview-640.webp" alt="總覽" width="240">](preview.webp?raw=true)<br>總覽
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="背側" width="240">](rear.webp?raw=true)<br>背側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="正面" width="240">](front.webp?raw=true)<br>正面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/back-640.webp" alt="背面" width="240">](back.webp?raw=true)<br>背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/west-640.webp" alt="西側" width="240">](west.webp?raw=true)<br>西側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/east-640.webp" alt="東側" width="240">](east.webp?raw=true)<br>東側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="頂面" width="240">](top.webp?raw=true)<br>頂面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry-detail-640.webp" alt="中央開口" width="240">](entry-detail.webp?raw=true)<br>中央開口
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/facade-detail-640.webp" alt="直鰭" width="240">](facade-detail.webp?raw=true)<br>直鰭
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/roof-detail-640.webp" alt="上部" width="240">](roof-detail.webp?raw=true)<br>上部
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 點圖可看同角度的全尺寸原圖。WebP 只用於展示，工程原圖、模型與材色範圍保持不變。
 

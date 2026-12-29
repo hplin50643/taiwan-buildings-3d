@@ -8,10 +8,55 @@
 
 ## 模型圖鑑
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [<img src="第一校區（西校區）/buildings/nkust-industry-a-front-segment/display/preview-640.webp" alt="產創園區A棟主立面段" width="220">](<第一校區（西校區）/buildings/nkust-industry-a-front-segment/display/README.md>)<br>**[產創園區A棟主立面段](<第一校區（西校區）/buildings/nkust-industry-a-front-segment/README.md>)**<br>第一校區（西校區）・局部<br>[局部材色3MF](第一校區（西校區）/buildings/nkust-industry-a-front-segment/appearance.3mf) · [範圍與限制](第一校區（西校區）/buildings/nkust-industry-a-front-segment/README.md) · [校驗版本說明](第一校區（西校區）/buildings/nkust-industry-a-front-segment/CHECKSUM-SCOPE.md) | [<img src="燕巢校區/buildings/nkust-yanchao-library-entrance-wing/display/front-640.webp" alt="圖書資訊大樓入口翼段" width="220">](燕巢校區/buildings/nkust-yanchao-library-entrance-wing/README.md)<br>**[圖書資訊大樓入口翼段](<燕巢校區/buildings/nkust-yanchao-library-entrance-wing/README.md>)**<br>燕巢校區・局部 | [<img src="建工校區/buildings/nkust-jianggong-administration-central-segment/previews/overview/preview-640.webp" alt="行政大樓中央曲面入口段" width="220">](建工校區/buildings/nkust-jianggong-administration-central-segment/README.md)<br>**[行政大樓中央曲面入口段](<建工校區/buildings/nkust-jianggong-administration-central-segment/README.md>)**<br>建工校區・局部<br>[局部材色3MF](建工校區/buildings/nkust-jianggong-administration-central-segment/appearance.3mf) · [範圍與限制](建工校區/buildings/nkust-jianggong-administration-central-segment/README.md) · [校驗版本說明](建工校區/buildings/nkust-jianggong-administration-central-segment/CHECKSUM-SCOPE.md) · [WebP 圖庫](../../docs/display/nkust/nkust-jianggong-administration-central-segment/README.md) |
-| [<img src="楠梓校區/buildings/nkust-seafood-practice-entrance-segment/previews/overview/preview-640.webp" alt="水食實習大樓長立面暨入口段" width="220">](楠梓校區/buildings/nkust-seafood-practice-entrance-segment/README.md)<br>**[水食實習大樓長立面暨入口段](<楠梓校區/buildings/nkust-seafood-practice-entrance-segment/README.md>)**<br>楠梓校區・局部<br>[局部材色3MF](楠梓校區/buildings/nkust-seafood-practice-entrance-segment/appearance.3mf) · [範圍與限制](楠梓校區/buildings/nkust-seafood-practice-entrance-segment/README.md) · [校驗版本說明](楠梓校區/buildings/nkust-seafood-practice-entrance-segment/CHECKSUM-SCOPE.md) · [WebP 圖庫](../../docs/display/nkust/nkust-seafood-practice-entrance-segment/README.md) |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="第一校區（西校區）/buildings/nkust-industry-a-front-segment/display/preview-640.webp" alt="產創園區A棟主立面段" width="220">](<第一校區（西校區）/buildings/nkust-industry-a-front-segment/display/README.md>)<br>**[產創園區A棟主立面段](<第一校區（西校區）/buildings/nkust-industry-a-front-segment/README.md>)**<br>第一校區（西校區）・局部<br>[局部材色3MF](第一校區（西校區）/buildings/nkust-industry-a-front-segment/appearance.3mf) · [範圍與限制](第一校區（西校區）/buildings/nkust-industry-a-front-segment/README.md) · [校驗版本說明](第一校區（西校區）/buildings/nkust-industry-a-front-segment/CHECKSUM-SCOPE.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/09273087c7d3e826b38ed5ef.webp" alt="圖書資訊大樓入口翼段" width="220">](燕巢校區/buildings/nkust-yanchao-library-entrance-wing/README.md)<br>**[圖書資訊大樓入口翼段](<燕巢校區/buildings/nkust-yanchao-library-entrance-wing/README.md>)**<br>燕巢校區・局部
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="建工校區/buildings/nkust-jianggong-administration-central-segment/previews/overview/preview-640.webp" alt="行政大樓中央曲面入口段" width="220">](建工校區/buildings/nkust-jianggong-administration-central-segment/README.md)<br>**[行政大樓中央曲面入口段](<建工校區/buildings/nkust-jianggong-administration-central-segment/README.md>)**<br>建工校區・局部<br>[局部材色3MF](建工校區/buildings/nkust-jianggong-administration-central-segment/appearance.3mf) · [範圍與限制](建工校區/buildings/nkust-jianggong-administration-central-segment/README.md) · [校驗版本說明](建工校區/buildings/nkust-jianggong-administration-central-segment/CHECKSUM-SCOPE.md) · [WebP 圖庫](../../docs/display/nkust/nkust-jianggong-administration-central-segment/README.md)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="楠梓校區/buildings/nkust-seafood-practice-entrance-segment/previews/overview/preview-640.webp" alt="水食實習大樓長立面暨入口段" width="220">](楠梓校區/buildings/nkust-seafood-practice-entrance-segment/README.md)<br>**[水食實習大樓長立面暨入口段](<楠梓校區/buildings/nkust-seafood-practice-entrance-segment/README.md>)**<br>楠梓校區・局部<br>[局部材色3MF](楠梓校區/buildings/nkust-seafood-practice-entrance-segment/appearance.3mf) · [範圍與限制](楠梓校區/buildings/nkust-seafood-practice-entrance-segment/README.md) · [校驗版本說明](楠梓校區/buildings/nkust-seafood-practice-entrance-segment/CHECKSUM-SCOPE.md) · [WebP 圖庫](../../docs/display/nkust/nkust-seafood-practice-entrance-segment/README.md)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 每列放不同建築的模型，空欄留白；各模型頁提供正背並排與頂視。四件為各自含底座最長150mm、單色自建近似外觀；不從第三方下載3D網格。
 

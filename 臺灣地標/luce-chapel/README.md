@@ -4,9 +4,46 @@
 
 ## 模型預覽
 
-| 視角 | 視角 | 視角 |
-| :---: | :---: | :---: |
-| <img src="previews/front.webp" alt="正面" width="240"><br>正面 | <img src="previews/rear.webp" alt="背面" width="240"><br>背面 | <img src="previews/elevation.webp" alt="正立面" width="240"><br>正立面 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/07f8c4350ec5adcf306a74f3.webp" alt="正面" width="240">](<previews/front.webp>)<br>正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/0aa170a2aee339aba8317db5.webp" alt="背面" width="240">](<previews/rear.webp>)<br>背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/e83dc2e2dcec7958ce8d9ff9.webp" alt="正立面" width="240">](<previews/elevation.webp>)<br>正立面
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## 主要特徵
 

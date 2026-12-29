@@ -8,9 +8,46 @@
 
 ## 模型圖鑑
 
-| 模型一 | 模型二 | 模型三 |
-|---|---|---|
-| [<img src="buildings/nkust-yanchao-library-entrance-wing/display/front-640.webp" alt="圖書資訊大樓入口翼段" width="220">](<buildings/nkust-yanchao-library-entrance-wing/README.md>)<br>[圖書資訊大樓入口翼段](<buildings/nkust-yanchao-library-entrance-wing/README.md>)<br>燕巢校區・局部 | — | — |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+模型一
+
+</th>
+<th width="33.33%">
+
+模型二
+
+</th>
+<th width="33.33%">
+
+模型三
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../docs/display/table-thumbnails/09273087c7d3e826b38ed5ef.webp" alt="圖書資訊大樓入口翼段" width="220">](<buildings/nkust-yanchao-library-entrance-wing/README.md>)<br>[圖書資訊大樓入口翼段](<buildings/nkust-yanchao-library-entrance-wing/README.md>)<br>燕巢校區・局部
+
+</td>
+<td width="33.33%">
+
+—
+
+</td>
+<td width="33.33%">
+
+—
+
+</td>
+</tr>
+</tbody>
+</table>
 
 每件資料夾都有正背並排、頂視、STL、可編輯Blend、獨立生成程式與完整數位QA。本頁首批局部件的外觀及獨立幾何審核已通過；不代表實體試印成功。第二批其他校區模型的待審狀態見學校入口。
 

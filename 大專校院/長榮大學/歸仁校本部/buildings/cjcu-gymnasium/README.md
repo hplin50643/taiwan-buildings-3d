@@ -2,12 +2,89 @@
 
 ## 模型預覽
 
-| 視角 1 | 視角 2 | 視角 3 |
-| --- | --- | --- |
-| [<img src="display/preview-640.webp" alt="總覽" width="240">](display/preview.webp)<br>總覽 | [<img src="display/rear-640.webp" alt="背側" width="240">](display/rear.webp)<br>背側 | [<img src="display/front-640.webp" alt="正面" width="240">](display/front.webp)<br>正面 |
-| [<img src="display/back-640.webp" alt="背面" width="240">](display/back.webp)<br>背面 | [<img src="display/west-640.webp" alt="西側" width="240">](display/west.webp)<br>西側 | [<img src="display/east-640.webp" alt="東側" width="240">](display/east.webp)<br>東側 |
-| [<img src="display/top-640.webp" alt="頂面" width="240">](display/top.webp)<br>頂面 | [<img src="display/entry-detail-640.webp" alt="兩柱同材質延續推估" width="240">](display/entry-detail.webp)<br>兩柱同材質延續推估 | [<img src="display/facade-detail-640.webp" alt="柱身細節" width="240">](display/facade-detail.webp)<br>柱身細節 |
-| [<img src="display/roof-detail-640.webp" alt="柱頂細節" width="240">](display/roof-detail.webp)<br>柱頂細節 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+視角 1
+
+</th>
+<th width="33.33%">
+
+視角 2
+
+</th>
+<th width="33.33%">
+
+視角 3
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="display/preview-640.webp" alt="總覽" width="240">](display/preview.webp)<br>總覽
+
+</td>
+<td width="33.33%">
+
+[<img src="display/rear-640.webp" alt="背側" width="240">](display/rear.webp)<br>背側
+
+</td>
+<td width="33.33%">
+
+[<img src="display/front-640.webp" alt="正面" width="240">](display/front.webp)<br>正面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/back-640.webp" alt="背面" width="240">](display/back.webp)<br>背面
+
+</td>
+<td width="33.33%">
+
+[<img src="display/west-640.webp" alt="西側" width="240">](display/west.webp)<br>西側
+
+</td>
+<td width="33.33%">
+
+[<img src="display/east-640.webp" alt="東側" width="240">](display/east.webp)<br>東側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/top-640.webp" alt="頂面" width="240">](display/top.webp)<br>頂面
+
+</td>
+<td width="33.33%">
+
+[<img src="display/entry-detail-640.webp" alt="兩柱同材質延續推估" width="240">](display/entry-detail.webp)<br>兩柱同材質延續推估
+
+</td>
+<td width="33.33%">
+
+[<img src="display/facade-detail-640.webp" alt="柱身細節" width="240">](display/facade-detail.webp)<br>柱身細節
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/roof-detail-640.webp" alt="柱頂細節" width="240">](display/roof-detail.webp)<br>柱頂細節
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 ## 本次兩入口圓柱完整柱身材質延續
 

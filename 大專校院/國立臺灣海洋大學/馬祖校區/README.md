@@ -2,9 +2,38 @@
 
 ## 模型圖鑑
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 王光祥暨海大校友國際學舍・入口立面段<br>[<img src="../../../docs/display/ntou/ntou-matsu-dorm-entrance-section/preview-640.webp" alt="王光祥暨海大校友國際學舍・入口立面段" width="220">](buildings/ntou-matsu-dorm-entrance-section/display/README.md)<br>[WebP 預覽](buildings/ntou-matsu-dorm-entrance-section/display/README.md) · [局部材色3MF](buildings/ntou-matsu-dorm-entrance-section/appearance.3mf) · [範圍與限制](buildings/ntou-matsu-dorm-entrance-section/README.md) |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+王光祥暨海大校友國際學舍・入口立面段<br>[<img src="../../../docs/display/ntou/ntou-matsu-dorm-entrance-section/preview-640.webp" alt="王光祥暨海大校友國際學舍・入口立面段" width="220">](buildings/ntou-matsu-dorm-entrance-section/display/README.md)<br>[WebP 預覽](buildings/ntou-matsu-dorm-entrance-section/display/README.md) · [局部材色3MF](buildings/ntou-matsu-dorm-entrance-section/appearance.3mf) · [範圍與限制](buildings/ntou-matsu-dorm-entrance-section/README.md)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 - [王光祥暨海大校友國際學舍・入口立面段](buildings/ntou-matsu-dorm-entrance-section/)：入口立面段
 

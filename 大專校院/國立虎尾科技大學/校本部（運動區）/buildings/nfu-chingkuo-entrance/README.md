@@ -4,12 +4,89 @@
 
 ## 模型預覽
 
-| 前斜 | 後斜 | 正面 |
-| --- | --- | --- |
-| <img src="preview.webp" alt="前斜" width="240"> | <img src="rear.webp" alt="後斜" width="240"> | <img src="front.webp" alt="正面" width="240"> |
-| <img src="back.webp" alt="背面" width="240"> | <img src="west.webp" alt="西側" width="240"> | <img src="east.webp" alt="東側" width="240"> |
-| <img src="top.webp" alt="頂" width="240"> | <img src="entry-detail.webp" alt="入口" width="240"> | <img src="facade-detail.webp" alt="左詳" width="240"> |
-| <img src="roof-detail.webp" alt="右詳" width="240"> |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+前斜
+
+</th>
+<th width="33.33%">
+
+後斜
+
+</th>
+<th width="33.33%">
+
+正面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/e52d53eedd687bd615b2979d.webp" alt="前斜" width="240">](<preview.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/d5defb4c9571fb2d7b16730e.webp" alt="後斜" width="240">](<rear.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/4e36491503863ab63fa34f32.webp" alt="正面" width="240">](<front.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/766a9323bfbee8849251adc4.webp" alt="背面" width="240">](<back.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/d57e9dbcae3c6bf64ab01b66.webp" alt="西側" width="240">](<west.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/1ab1fa8691a975244eebc4e8.webp" alt="東側" width="240">](<east.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/f2cd886822dbabcdacc7fab1.webp" alt="頂" width="240">](<top.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/75fe135c27ad7579fe2db808.webp" alt="入口" width="240">](<entry-detail.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/b2aa8da0a87ccc47b3a050a0.webp" alt="左詳" width="240">](<facade-detail.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/dbef20f05a3bdb282f344e30.webp" alt="右詳" width="240">](<roof-detail.webp>)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 ## 來源與界限
 重新實看原官方4032×3024正面照片的原像素，並非新增照片或不同角度。中五肋底及四朝中側可辨同米白色族；名義色非校準色票，陰影不當黑材。依原完整矩形面作有限映射，原深度與接合簡化仍是推定，非逐頂點測量。

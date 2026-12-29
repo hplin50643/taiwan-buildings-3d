@@ -2,10 +2,59 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="appearance/display/front-640.webp" alt="正面斜視" width="240">](appearance/previews/front.webp)<br>正面斜視 | [<img src="appearance/display/rear-640.webp" alt="後側斜視" width="240">](appearance/previews/rear.webp)<br>後側斜視 | [<img src="appearance/display/elevation-640.webp" alt="正立面" width="240">](appearance/previews/elevation.webp)<br>正立面 |
-| [<img src="appearance/display/side-640.webp" alt="側面" width="240">](appearance/previews/side.webp)<br>側面 | [<img src="appearance/display/top-640.webp" alt="頂視" width="240">](appearance/previews/top.webp)<br>頂視 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/77df993e8e1c04019bca11de.webp" alt="正面斜視" width="240">](appearance/previews/front.webp)<br>正面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/31e17d73dd9e35a8438a79ce.webp" alt="後側斜視" width="240">](appearance/previews/rear.webp)<br>後側斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/1e1e7e824f6bc4befcd359d1.webp" alt="正立面" width="240">](appearance/previews/elevation.webp)<br>正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/c7fb65fca743f5dec5e210bd.webp" alt="側面" width="240">](appearance/previews/side.webp)<br>側面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/226300dbf26207888068fbb2.webp" alt="頂視" width="240">](appearance/previews/top.webp)<br>頂視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 可點縮圖開啟無失真大圖。[現行重繪與像素校驗](appearance/display/preview-proof.json)。
 

@@ -4,12 +4,89 @@
 
 表內為現行六面補色模型，縮圖使用 WebP；點圖可查看原尺寸 WebP。
 
-| 總覽 | 背側 | 正面 |
-| --- | --- | --- |
-| [<img src="../../../../../docs/display/catalog/9a0fb93efbd2bf8c49f0f5e7-640.webp" alt="總覽" width="240">](preview.webp)<br>總覽 | [<img src="display/rear-640.webp" alt="背側" width="240">](rear.webp)<br>背側 | [<img src="display/front-640.webp" alt="正面" width="240">](front.webp)<br>正面 |
-| [<img src="display/back-640.webp" alt="背面" width="240">](back.webp)<br>背面 | [<img src="display/west-640.webp" alt="西側" width="240">](west.webp)<br>西側 | [<img src="display/east-640.webp" alt="東側" width="240">](east.webp)<br>東側 |
-| [<img src="display/top-640.webp" alt="頂面" width="240">](top.webp)<br>頂面 | [<img src="display/entry-detail-640.webp" alt="左屋cap（含左端推論）" width="240">](entry-detail.webp)<br>左屋cap（含左端推論） | [<img src="display/facade-detail-640.webp" alt="中央近似群" width="240">](facade-detail.webp)<br>中央近似群 |
-| [<img src="display/roof-detail-640.webp" alt="屋緣" width="240">](roof-detail.webp)<br>屋緣 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+總覽
+
+</th>
+<th width="33.33%">
+
+背側
+
+</th>
+<th width="33.33%">
+
+正面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/catalog/9a0fb93efbd2bf8c49f0f5e7-640.webp" alt="總覽" width="240">](preview.webp)<br>總覽
+
+</td>
+<td width="33.33%">
+
+[<img src="display/rear-640.webp" alt="背側" width="240">](rear.webp)<br>背側
+
+</td>
+<td width="33.33%">
+
+[<img src="display/front-640.webp" alt="正面" width="240">](front.webp)<br>正面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/back-640.webp" alt="背面" width="240">](back.webp)<br>背面
+
+</td>
+<td width="33.33%">
+
+[<img src="display/west-640.webp" alt="西側" width="240">](west.webp)<br>西側
+
+</td>
+<td width="33.33%">
+
+[<img src="display/east-640.webp" alt="東側" width="240">](east.webp)<br>東側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/top-640.webp" alt="頂面" width="240">](top.webp)<br>頂面
+
+</td>
+<td width="33.33%">
+
+[<img src="display/entry-detail-640.webp" alt="左屋cap（含左端推論）" width="240">](entry-detail.webp)<br>左屋cap（含左端推論）
+
+</td>
+<td width="33.33%">
+
+[<img src="display/facade-detail-640.webp" alt="中央近似群" width="240">](facade-detail.webp)<br>中央近似群
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/roof-detail-640.webp" alt="屋緣" width="240">](roof-detail.webp)<br>屋緣
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 ## 本次弘光 A 左翼屋緣端面補色
 

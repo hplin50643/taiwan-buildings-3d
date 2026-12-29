@@ -2,9 +2,42 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="../../../../../docs/display/catalog/thu-green-heart-curved-fin-facade-segment-640.webp" alt="曲面翼片立面" width="240">](previews/front.webp?raw=true) | [<img src="previews/elevation-640.webp" alt="正立面" width="240">](previews/elevation.webp?raw=true) |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/c94c6ea27a83dbab273cce3e.webp" alt="曲面翼片立面" width="240">](previews/front.webp?raw=true)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/53777fc48b8be67c8a368e14.webp" alt="正立面" width="240">](previews/elevation.webp?raw=true)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [正面](previews/front.webp) · [正立面](previews/elevation.webp) · [背面](previews/rear.webp) · [側面](previews/side.webp) · [俯視](previews/top.webp)（1200 × 1200 無失真 WebP）
 

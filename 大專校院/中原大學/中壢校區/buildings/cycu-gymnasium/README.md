@@ -2,13 +2,114 @@
 
 ## 模型預覽
 
-| [<img src="../../../../../docs/display/catalog/cycu-gymnasium/front-640.webp" alt="西立面／入口" width="240">](../../../../../docs/display/catalog/cycu-gymnasium/front.webp) | [<img src="../../../../../docs/display/catalog/cycu-gymnasium/rear-640.webp" alt="東立面／圖面支持" width="240">](../../../../../docs/display/catalog/cycu-gymnasium/rear.webp) | [<img src="../../../../../docs/display/catalog/cycu-gymnasium/oblique-640.webp" alt="西南斜視" width="240">](../../../../../docs/display/catalog/cycu-gymnasium/oblique.webp) |
-| :---: | :---: | :---: |
-| 西立面／入口 | 東立面／圖面支持 | 西南斜視 |
-| [<img src="../../../../../docs/display/catalog/cycu-gymnasium/left-640.webp" alt="北立面／圖面支持" width="240">](../../../../../docs/display/catalog/cycu-gymnasium/left.webp) | [<img src="../../../../../docs/display/catalog/cycu-gymnasium/right-640.webp" alt="南立面／低西翼在左" width="240">](../../../../../docs/display/catalog/cycu-gymnasium/right.webp) | [<img src="../../../../../docs/display/catalog/cycu-gymnasium/top-640.webp" alt="俯視／四組成對採光頂" width="240">](../../../../../docs/display/catalog/cycu-gymnasium/top.webp) |
-| 北立面／圖面支持 | 南立面／低西翼在左 | 俯視／四組成對採光頂 |
-| [<img src="../../../../../docs/display/catalog/cycu-gymnasium/rear-oblique-640.webp" alt="東北斜視" width="240">](../../../../../docs/display/catalog/cycu-gymnasium/rear-oblique.webp) | [<img src="../../../../../docs/display/catalog/cycu-gymnasium/underside-640.webp" alt="底面／原創展示底座" width="240">](../../../../../docs/display/catalog/cycu-gymnasium/underside.webp) | [<img src="../../../../../docs/display/catalog/cycu-gymnasium/low-front-640.webp" alt="低角度西入口" width="240">](../../../../../docs/display/catalog/cycu-gymnasium/low-front.webp) |
-| 東北斜視 | 底面／原創展示底座 | 低角度西入口 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/catalog/cycu-gymnasium/front-640.webp" alt="西立面／入口" width="240">](../../../../../docs/display/catalog/cycu-gymnasium/front.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/catalog/cycu-gymnasium/rear-640.webp" alt="東立面／圖面支持" width="240">](../../../../../docs/display/catalog/cycu-gymnasium/rear.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/catalog/cycu-gymnasium/oblique-640.webp" alt="西南斜視" width="240">](../../../../../docs/display/catalog/cycu-gymnasium/oblique.webp)
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+西立面／入口
+
+</td>
+<td width="33.33%" align="center">
+
+東立面／圖面支持
+
+</td>
+<td width="33.33%" align="center">
+
+西南斜視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/catalog/cycu-gymnasium/left-640.webp" alt="北立面／圖面支持" width="240">](../../../../../docs/display/catalog/cycu-gymnasium/left.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/catalog/cycu-gymnasium/right-640.webp" alt="南立面／低西翼在左" width="240">](../../../../../docs/display/catalog/cycu-gymnasium/right.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/catalog/cycu-gymnasium/top-640.webp" alt="俯視／四組成對採光頂" width="240">](../../../../../docs/display/catalog/cycu-gymnasium/top.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+北立面／圖面支持
+
+</td>
+<td width="33.33%" align="center">
+
+南立面／低西翼在左
+
+</td>
+<td width="33.33%" align="center">
+
+俯視／四組成對採光頂
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/catalog/cycu-gymnasium/rear-oblique-640.webp" alt="東北斜視" width="240">](../../../../../docs/display/catalog/cycu-gymnasium/rear-oblique.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/catalog/cycu-gymnasium/underside-640.webp" alt="底面／原創展示底座" width="240">](../../../../../docs/display/catalog/cycu-gymnasium/underside.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/catalog/cycu-gymnasium/low-front-640.webp" alt="低角度西入口" width="240">](../../../../../docs/display/catalog/cycu-gymnasium/low-front.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+東北斜視
+
+</td>
+<td width="33.33%" align="center">
+
+底面／原創展示底座
+
+</td>
+<td width="33.33%" align="center">
+
+低角度西入口
+
+</td>
+</tr>
+</tbody>
+</table>
 
 **完整整棟、約 1989–1991 年歷史外觀的彩色有界近似**。包含南北向高廳及北端較小球場、由北向南逐步伸向西側的低翼、凹入入口、圓弧端部、外梯、四組成對採光屋頂與連續高西側屋緣；不是只做入口門架。
 

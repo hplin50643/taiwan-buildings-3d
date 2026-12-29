@@ -10,12 +10,89 @@ REAR-SOFFIT-SOURCE-QA為固定來源階段快照，最終審核另檔；qa/rear-
 
 ## 模型預覽
 
-| 總覽 | 背側 | 正面 |
-| --- | --- | --- |
-| [<img src="display/preview.webp" alt="總覽" width="240">](display/preview.webp) | [<img src="display/rear.webp" alt="背側" width="240">](display/rear.webp) | [<img src="display/front.webp" alt="正面" width="240">](display/front.webp) |
-| [<img src="display/back.webp" alt="背面" width="240">](display/back.webp) | [<img src="display/west.webp" alt="西側" width="240">](display/west.webp) | [<img src="display/east.webp" alt="東側" width="240">](display/east.webp) |
-| [<img src="display/top.webp" alt="頂面" width="240">](display/top.webp) | [<img src="display/entry-detail.webp" alt="六戶列庇底" width="240">](display/entry-detail.webp) | [<img src="display/facade-detail.webp" alt="四戶列庇底" width="240">](display/facade-detail.webp) |
-| [<img src="display/roof-detail.webp" alt="前庇底端部" width="240">](display/roof-detail.webp) |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+總覽
+
+</th>
+<th width="33.33%">
+
+背側
+
+</th>
+<th width="33.33%">
+
+正面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/45ebf13af5e14e62c52dfabc.webp" alt="總覽" width="240">](display/preview.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/36d91c4a1e5a6a93aec6e591.webp" alt="背側" width="240">](display/rear.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/658c2d06a600e5e8297fc002.webp" alt="正面" width="240">](display/front.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/a8248a0e723fe9fb8299c5a6.webp" alt="背面" width="240">](display/back.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/a0eb60e531ef7a07fd06f2a1.webp" alt="西側" width="240">](display/west.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/6fcc8fe0764d0ecd4cb0573e.webp" alt="東側" width="240">](display/east.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/3adb41b1f1117e8ea34d392d.webp" alt="頂面" width="240">](display/top.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/b3fde94690883643893f7b68.webp" alt="六戶列庇底" width="240">](display/entry-detail.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/83dfa45546a192f96096c83a.webp" alt="四戶列庇底" width="240">](display/facade-detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/f51c9bc5ce08405b80a9f37a.webp" alt="前庇底端部" width="240">](display/roof-detail.webp)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 [現版 STL](model.stl) · [現版材色 3MF](appearance.3mf) · [現版 Blender](scene.blend) · [現版校驗](PUBLIC-MODEL-SHA256SUMS) · [渲染驗證](render-proof.json) · [歷史原檔校驗範圍](CHECKSUM-SCOPE.md)
 

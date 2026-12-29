@@ -2,11 +2,80 @@
 
 ## 模型預覽
 
-| [![紅磚屋正面](display/front-640.webp)](previews/front.webp) | [![西南正面](display/front_elevation-640.webp)](previews/front_elevation.webp) | [![後側與上層端門](display/rear-640.webp)](previews/rear.webp) |
-| :---: | :---: | :---: |
-| 西南正面斜視 | 西南低角正視 | 東北後側／東南端 |
-| [<img src="display/left_end-640.webp" alt="西北端部" width="240">](previews/left_end.webp) | [<img src="display/top-640.webp" alt="屋頂女兒牆與衛哨" width="240">](previews/top.webp) | [<img src="display/entry_detail-640.webp" alt="入口局部" width="240">](previews/entry_detail.webp) |
-| 西北端面 | 屋頂俯視 | 入口與上層端門局部 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="紅磚屋正面" width="240">](previews/front.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="display/front_elevation-640.webp" alt="西南正面" width="240">](previews/front_elevation.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="後側與上層端門" width="240">](previews/rear.webp)
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+西南正面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+西南低角正視
+
+</td>
+<td width="33.33%" align="center">
+
+東北後側／東南端
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/left_end-640.webp" alt="西北端部" width="240">](previews/left_end.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="屋頂女兒牆與衛哨" width="240">](previews/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry_detail-640.webp" alt="入口局部" width="240">](previews/entry_detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+西北端面
+
+</td>
+<td width="33.33%" align="center">
+
+屋頂俯視
+
+</td>
+<td width="33.33%" align="center">
+
+入口與上層端門局部
+
+</td>
+</tr>
+</tbody>
+</table>
 
 本包依官方95年度（2006）《臺北市市定古蹟閻錫山故居修復及再利用計畫》調查圖與同期照片，研究**紅磚屋兩層主體、平屋頂女兒牆及屋頂小型警備室／衛哨**。**不包含另棟種能洞石造屋、旁接低廚房、山坡或室內；不是2022修復後或2026現況。** 六張圖皆由同一融合網格實際渲染。[範圍圖](scope-plan.svg)
 

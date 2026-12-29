@@ -2,9 +2,38 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="display/front-640.webp" alt="最終交付網格前斜視" width="240">](previews/front.webp) |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/eeb43166a65eeed9ce9a54ce.webp" alt="最終交付網格前斜視" width="240">](previews/front.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 頁面使用現行模型的 WebP 縮圖；點圖可查看同一視角的原尺寸無損 WebP。[縮圖來源與校驗](display/preview-proof.json) · [原尺寸圖校驗及歷史原圖](display/lossless-proof.json)。縮圖由原創模型渲染縮放與轉檔，依 CC BY-SA 4.0 與[原授權](LICENSE)提供。
 

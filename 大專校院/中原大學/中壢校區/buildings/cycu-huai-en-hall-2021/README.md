@@ -3,12 +3,69 @@
 ## 模型預覽
 
 
-|  |  |  |
-| :---: | :---: | :---: |
-| [<img src="../../../../../docs/display/catalog/cycu-huai-en-hall-2021/front-640.webp" alt="正面" width="240">](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/front.webp) | [<img src="../../../../../docs/display/catalog/cycu-huai-en-hall-2021/rear-640.webp" alt="背面（二樓窗凹面已補色，牆面仍中性）" width="240">](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/rear.webp) | [<img src="../../../../../docs/display/catalog/cycu-huai-en-hall-2021/elevation-640.webp" alt="正立面" width="240">](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/elevation.webp) |
-| 正面 | 背面（二樓窗凹面已補色，牆面仍中性） | 正立面 |
-| [<img src="../../../../../docs/display/catalog/cycu-huai-en-hall-2021/top-640.webp" alt="頂視" width="240">](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/top.webp) |  |  |
-| 頂視 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center"></th>
+<th width="33.33%" align="center"></th>
+<th width="33.33%" align="center"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/e63a70847c39aa291e2f750c.webp" alt="正面" width="240">](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/56c8beaebe44a034d3f77682.webp" alt="背面（二樓窗凹面已補色，牆面仍中性）" width="240">](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/rear.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/c77ef901987fc88128ed9eb2.webp" alt="正立面" width="240">](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/elevation.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+正面
+
+</td>
+<td width="33.33%" align="center">
+
+背面（二樓窗凹面已補色，牆面仍中性）
+
+</td>
+<td width="33.33%" align="center">
+
+正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/183f42623be26e37efcbab34.webp" alt="頂視" width="240">](../../../../../docs/display/catalog/cycu-huai-en-hall-2021/top.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+頂視
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 
 ## 現行外觀：主屋面與北側二樓窗凹面

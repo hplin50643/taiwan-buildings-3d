@@ -4,12 +4,89 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="display/preview-640.webp" alt="前斜視" width="240">](display/preview.webp?raw=true)<br>前斜視 | [<img src="display/rear-640.webp" alt="後斜視" width="240">](display/rear.webp?raw=true)<br>後斜視 | [<img src="display/front-640.webp" alt="正面" width="240">](display/front.webp?raw=true)<br>正面 |
-| [<img src="display/back-640.webp" alt="背面" width="240">](display/back.webp?raw=true)<br>背面 | [<img src="display/west-640.webp" alt="西側" width="240">](display/west.webp?raw=true)<br>西側 | [<img src="display/east-640.webp" alt="東側" width="240">](display/east.webp?raw=true)<br>東側 |
-| [<img src="display/top-640.webp" alt="頂視" width="240">](display/top.webp?raw=true)<br>頂視 | [<img src="display/entry-detail-640.webp" alt="鐘端石壁" width="240">](display/entry-detail.webp?raw=true)<br>鐘端石壁 | [<img src="display/facade-detail-640.webp" alt="長簷前緣" width="240">](display/facade-detail.webp?raw=true)<br>長簷前緣 |
-| [<img src="display/roof-detail-640.webp" alt="未完成屋面" width="240">](display/roof-detail.webp?raw=true)<br>未完成屋面 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/preview-640.webp" alt="前斜視" width="240">](display/preview.webp?raw=true)<br>前斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="後斜視" width="240">](display/rear.webp?raw=true)<br>後斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="正面" width="240">](display/front.webp?raw=true)<br>正面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/back-640.webp" alt="背面" width="240">](display/back.webp?raw=true)<br>背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/west-640.webp" alt="西側" width="240">](display/west.webp?raw=true)<br>西側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/east-640.webp" alt="東側" width="240">](display/east.webp?raw=true)<br>東側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="頂視" width="240">](display/top.webp?raw=true)<br>頂視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry-detail-640.webp" alt="鐘端石壁" width="240">](display/entry-detail.webp?raw=true)<br>鐘端石壁
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/facade-detail-640.webp" alt="長簷前緣" width="240">](display/facade-detail.webp?raw=true)<br>長簷前緣
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/roof-detail-640.webp" alt="未完成屋面" width="240">](display/roof-detail.webp?raw=true)<br>未完成屋面
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 點圖可開啟同角度的全尺寸無失真 WebP；十張原始 PNG 仍供工程校驗，模型與材色範圍未變。
 

@@ -6,19 +6,97 @@
 
 ### 最新模型外觀
 
-|  |  |  |
-| :---: | :---: | :---: |
-| [<img src="../../../../../docs/display/catalog/stust-living-services-gate-2016-current-640.webp" alt="校園三分之四代表圖" width="240">](previews/homepage-three-quarter-current.webp)<br>校園三分之四代表圖 | [<img src="previews/display-current/preview.webp" alt="總覽" width="240">](previews/display-current/preview.webp)<br>總覽 | [<img src="previews/display-current/rear.webp" alt="背側" width="240">](previews/display-current/rear.webp)<br>背側 |
-| [<img src="previews/display-current/front.webp" alt="正面" width="240">](previews/display-current/front.webp)<br>正面 | [<img src="previews/display-current/back.webp" alt="背面" width="240">](previews/display-current/back.webp)<br>背面 | [<img src="previews/display-current/west.webp" alt="西側" width="240">](previews/display-current/west.webp)<br>西側 |
-| [<img src="previews/display-current/east.webp" alt="東側" width="240">](previews/display-current/east.webp)<br>東側 | [<img src="previews/display-current/top.webp" alt="頂面" width="240">](previews/display-current/top.webp)<br>頂面 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center"></th>
+<th width="33.33%" align="center"></th>
+<th width="33.33%" align="center"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/c4f6e40e8e4b02b4c6fd68b4.webp" alt="校園三分之四代表圖" width="240">](previews/homepage-three-quarter-current.webp)<br>校園三分之四代表圖
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/55a15f6d7feb90b31bfb2345.webp" alt="總覽" width="240">](previews/display-current/preview.webp)<br>總覽
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/ac714482b331169520f02052.webp" alt="背側" width="240">](previews/display-current/rear.webp)<br>背側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/1334a02d70418a7db4f6860a.webp" alt="正面" width="240">](previews/display-current/front.webp)<br>正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/a94cc8c5c350953524287b80.webp" alt="背面" width="240">](previews/display-current/back.webp)<br>背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/6f27b00a2c6bc177cad731da.webp" alt="西側" width="240">](previews/display-current/west.webp)<br>西側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/72fa212cfea1040d26ba3d54.webp" alt="東側" width="240">](previews/display-current/east.webp)<br>東側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/6815ced3a74ddb8e7f85fdc3.webp" alt="頂面" width="240">](previews/display-current/top.webp)<br>頂面
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 儲存庫首頁、學校與校區的代表圖採用上表第一張，從目前局部補色模型依原構圖（偏轉 36.87°、俯視 23.43°）重新渲染。其餘七張全景與下方三張局部圖是這套模型已核對的材色 QA 預覽，不代表全棟已上色。點七張全景圖可開啟完整無失真 WebP；代表圖及三張局部檢核圖仍可開啟各自的原始 PNG。
 
 ## 材色 QA 局部視圖
 
-|  |  |  |
-| :---: | :---: | :---: |
-| [![完整曲門外立緣](previews/display-current/entry-detail.webp)](entry-detail.webp)<br>完整曲門外立緣 | [![門柱原聯集端](previews/display-current/facade-detail.webp)](facade-detail.webp)<br>門柱原聯集端 | [![館舍接端](previews/display-current/roof-detail.webp)](roof-detail.webp)<br>館舍接端 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center"></th>
+<th width="33.33%" align="center"></th>
+<th width="33.33%" align="center"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/a6c689555f2f4dfc59e718a6.webp" alt="完整曲門外立緣" width="240">](entry-detail.webp)<br>完整曲門外立緣
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/8ead3d54cc4185f0cdbfa149.webp" alt="門柱原聯集端" width="240">](facade-detail.webp)<br>門柱原聯集端
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/9d497f986a09c7d90d42c6c3.webp" alt="館舍接端" width="240">](roof-detail.webp)<br>館舍接端
+
+</td>
+</tr>
+</tbody>
+</table>
 
 這三張有意裁切，以檢查曲門外緣、門柱端與館舍接端，不是整棟外觀。
 

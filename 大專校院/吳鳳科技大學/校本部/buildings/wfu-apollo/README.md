@@ -2,10 +2,59 @@
 
 ## 模型預覽
 
-| 視角 | 視角 | 視角 |
-| :---: | :---: | :---: |
-| [<img src="../../../../../docs/display/catalog/a86caa4f620866f2563d619f-640.webp" alt="主館斜視（已見長立面一側）" width="240">](previews/v1/front.webp)<br>主館斜視（已見長立面一側） | [<img src="display-v1/rear-640.webp" alt="另一側斜視與短端" width="240">](previews/v1/rear.webp)<br>另一側斜視與短端 | [<img src="display-v1/long-front-640.webp" alt="已見長立面正視" width="240">](previews/v1/long-front.webp)<br>已見長立面正視 |
-| [<img src="display-v1/end-640.webp" alt="短端正視" width="240">](previews/v1/end.webp)<br>短端正視 | [<img src="display-v1/top-640.webp" alt="俯視" width="240">](previews/v1/top.webp)<br>俯視 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/d959e97dc9f898f16f885254.webp" alt="主館斜視（已見長立面一側）" width="240">](previews/v1/front.webp)<br>主館斜視（已見長立面一側）
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/b25047f4348816fdd066a563.webp" alt="另一側斜視與短端" width="240">](previews/v1/rear.webp)<br>另一側斜視與短端
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/bf84a0bb9e7240fa9c9a74b5.webp" alt="已見長立面正視" width="240">](previews/v1/long-front.webp)<br>已見長立面正視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/a431c7ac7ba5d718af9af94d.webp" alt="短端正視" width="240">](previews/v1/end.webp)<br>短端正視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/befb5cc6be09dfcccb6ccbc7.webp" alt="俯視" width="240">](previews/v1/top.webp)<br>俯視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 點圖可看同一份已發布模型的原尺寸 WebP。視圖的 front／rear 為模型工作方向，不表示地理方位。 [圖片來源校驗](display-v1/render-proof.json) · [展示交付校驗](display-v1/DELIVERY-MANIFEST.json)
 

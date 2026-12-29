@@ -2,9 +2,42 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="appearance/display/front-640.webp" alt="正向" width="240">](appearance/previews/front.webp)<br>正向 | [<img src="appearance/display/rear-640.webp" alt="反向" width="240">](appearance/previews/rear.webp)<br>反向 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/48b73423ad88c2c4a4c6c2cf.webp" alt="正向" width="240">](appearance/previews/front.webp)<br>正向
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/1d8a14ca21ca6b45fb7c0a0a.webp" alt="反向" width="240">](appearance/previews/rear.webp)<br>反向
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 點縮圖可開啟無失真大圖。[現行模型與圖片校驗](appearance/display/preview-proof.json)。
 

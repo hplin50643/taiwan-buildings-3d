@@ -2,11 +2,80 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="display/preview-640.webp" alt="原設計模型實際渲染" width="240">](preview.webp?raw=true)<br>原設計模型實際渲染 | [<img src="display/rear-640.webp" alt="背面透視" width="240">](rear.webp?raw=true)<br>背面透視 | [<img src="display/front-640.webp" alt="前立面" width="240">](front.webp?raw=true)<br>前立面 |
-| [<img src="display/back-640.webp" alt="後立面" width="240">](back.webp?raw=true)<br>後立面 | [<img src="display/south-640.webp" alt="y0側" width="240">](south.webp?raw=true)<br>y0側 | [<img src="display/north-640.webp" alt="y24側" width="240">](north.webp?raw=true)<br>y24側 |
-| [<img src="display/top-640.webp" alt="俯視" width="240">](top.webp?raw=true)<br>俯視 | [<img src="display/stair-detail-640.webp" alt="外梯局部" width="240">](stair-detail.webp?raw=true)<br>外梯局部 | [<img src="display/entry-detail-640.webp" alt="入口局部" width="240">](entry-detail.webp?raw=true)<br>入口局部 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/preview-640.webp" alt="原設計模型實際渲染" width="240">](preview.webp?raw=true)<br>原設計模型實際渲染
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="背面透視" width="240">](rear.webp?raw=true)<br>背面透視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="前立面" width="240">](front.webp?raw=true)<br>前立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/back-640.webp" alt="後立面" width="240">](back.webp?raw=true)<br>後立面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/south-640.webp" alt="y0側" width="240">](south.webp?raw=true)<br>y0側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/north-640.webp" alt="y24側" width="240">](north.webp?raw=true)<br>y24側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="俯視" width="240">](top.webp?raw=true)<br>俯視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/stair-detail-640.webp" alt="外梯局部" width="240">](stair-detail.webp?raw=true)<br>外梯局部
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry-detail-640.webp" alt="入口局部" width="240">](entry-detail.webp?raw=true)<br>入口局部
+
+</td>
+</tr>
+</tbody>
+</table>
 
 點可看同一視角原尺寸 WebP。八張縮圖新轉 WebP，總覽沿用校方圖鑑原代表圖；模型、來源資料與工程檢核原檔不變。外梯與入口局部仍為刻意裁切。
 

@@ -4,10 +4,63 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="../../../../../docs/display/catalog/8a35ee79d3b9a60cad43cc99-640.webp" alt="主視角" width="240">](previews/front.webp)<br>主視角 | [<img src="display/front_elevation-640.webp" alt="正面" width="240">](previews/front_elevation.webp)<br>正面 | [<img src="display/rear-640.webp" alt="背面" width="240">](previews/rear.webp)<br>背面 |
-| [<img src="display/left_end-640.webp" alt="側面" width="240">](previews/left_end.webp)<br>側面 | [<img src="display/top-640.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視 | [<img src="display/entry_detail-640.webp" alt="局部：上部與匾額，非全體" width="240">](previews/entry_detail.webp)<br>局部：上部與匾額，非全體 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/catalog/8a35ee79d3b9a60cad43cc99-640.webp" alt="主視角" width="240">](previews/front.webp)<br>主視角
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/front_elevation-640.webp" alt="正面" width="240">](previews/front_elevation.webp)<br>正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="背面" width="240">](previews/rear.webp)<br>背面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/left_end-640.webp" alt="側面" width="240">](previews/left_end.webp)<br>側面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry_detail-640.webp" alt="局部：上部與匾額，非全體" width="240">](previews/entry_detail.webp)<br>局部：上部與匾額，非全體
+
+</td>
+</tr>
+</tbody>
+</table>
 
 點選縮圖可看 1200 × 900 無失真 WebP。原始 PNG 可在[歷史版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/7d2e2b19894284f558e1a3370ed97070592a19eb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%8F%AF%E6%A2%B5%E5%AD%B8%E6%A0%A1%E8%B2%A1%E5%9C%98%E6%B3%95%E4%BA%BA%E8%8F%AF%E6%A2%B5%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hfu-yunshan-pavilion/previews)查看。
 

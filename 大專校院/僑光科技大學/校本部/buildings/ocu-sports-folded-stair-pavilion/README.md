@@ -2,10 +2,59 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="previews/front-640.webp" alt="步道側" width="240">](previews/front-full.webp)<br>步道側 | [<img src="previews/rear.webp" alt="跑道側" width="240">](previews/rear-full.webp)<br>跑道側 | [<img src="previews/top.webp" alt="頂視" width="240">](previews/top-full.webp)<br>頂視 |
-| [<img src="previews/elevation.webp" alt="步道立面" width="240">](previews/elevation-full.webp)<br>步道立面 | [<img src="previews/path_end-640.webp" alt="另一端" width="240">](previews/path_end-full.webp)<br>另一端 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/3e6489fb75dfa15c7d9e1012.webp" alt="步道側" width="240">](previews/front-full.webp)<br>步道側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/21f9759a93420a24b40c9e89.webp" alt="跑道側" width="240">](previews/rear-full.webp)<br>跑道側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/47da8ac9396757fb8ae822f0.webp" alt="頂視" width="240">](previews/top-full.webp)<br>頂視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/3d35597f036787e4e36890cf.webp" alt="步道立面" width="240">](previews/elevation-full.webp)<br>步道立面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/68750cc78b4b8ee9e6fa4a5e.webp" alt="另一端" width="240">](previews/path_end-full.webp)<br>另一端
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 **2012 年完工建築群中的單座地上入口棚**：依建築師兩張相反方向的竣工照片，取總覽照前景、同一座折板棚，另附明確裁切的地下入口鄰接示意。不包含整座運動中心、實習旅館、另一座棚或地下網路，亦不代表全校完成。
 

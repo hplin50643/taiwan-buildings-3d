@@ -2,9 +2,42 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 西南側（正面）<br><img src="previews/front.webp" alt="西南側原始 STL 預覽" width="240"> | 東北側（背面）<br><img src="previews/rear.webp" alt="東北側原始 STL 預覽" width="240"> |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+西南側（正面）<br>[<img src="../../../../../docs/display/table-thumbnails/9cbe1f19bbbbd0a2d9f8ae37.webp" alt="西南側原始 STL 預覽" width="240">](<previews/front.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+東北側（背面）<br>[<img src="../../../../../docs/display/table-thumbnails/2c2405323e4d85b14dba8876.webp" alt="東北側原始 STL 預覽" width="240">](<previews/rear.webp>)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 國立政治大學公共行政及企業管理教育中心（住宿棟＋會展棟＋公共連接），只計一套模型。2021 完工，依 2021–2022 公開影像重建。本件為自行參照公開圖文建立的比例近似，不是竣工測繪，也不代表 2026 年現況。
 
@@ -13,9 +46,38 @@
 ## 正面與背面
 
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| ![俯視原始 STL](previews/top.webp) |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/9d4f7c1ec9638f4c1bbd5210.webp" alt="俯視原始 STL" width="240">](<previews/top.webp>)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 PNG 及 scene.blend 都使用同一份 model.stl 的原始有向三角面；色彩只幫助辨識材質區，STL 為單色實體，沒有透明玻璃。圖中沒有另加渲染專用的建築構件。
 

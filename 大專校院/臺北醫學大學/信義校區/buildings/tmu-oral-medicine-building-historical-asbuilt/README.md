@@ -6,12 +6,89 @@
 
 **重建原「私立台北醫學院普通教室新建工程」的歷史外觀，不是今日現況，未實際列印。** 圖紙題「竣工圖」並載1973年繪圖日期；官方沿革記1975年6月落成，不能將圖面日期當成實際竣工年。保留原開放前廊與四個透空圓洞，不加入1999玻璃幕牆或2006–2007電梯／整修。
 
-| 視圖 | 視圖 | 視圖 |
-| --- | --- | --- |
-| [<img src="previews/display-webp/preview-640.webp" alt="總覽" width="240">](preview.webp?raw=true)<br>**總覽** | [<img src="previews/display-webp/rear-640.webp" alt="背側" width="240">](rear.webp?raw=true)<br>**背側** | [<img src="previews/display-webp/front-640.webp" alt="正面" width="240">](front.webp?raw=true)<br>**正面** |
-| [<img src="previews/display-webp/back-640.webp" alt="背面" width="240">](back.webp?raw=true)<br>**背面** | [<img src="previews/display-webp/west-640.webp" alt="圖示左端" width="240">](west.webp?raw=true)<br>**圖示左端** | [<img src="previews/display-webp/east-640.webp" alt="圖示右端" width="240">](east.webp?raw=true)<br>**圖示右端** |
-| [<img src="previews/display-webp/top-640.webp" alt="屋頂" width="240">](top.webp?raw=true)<br>**屋頂** | [<img src="previews/display-webp/circles-detail-640.webp" alt="圓洞層次" width="240">](circles-detail.webp?raw=true)<br>**圓洞層次** | [<img src="previews/display-webp/folds-detail-640.webp" alt="折牆與窗" width="240">](folds-detail.webp?raw=true)<br>**折牆與窗** |
-| [<img src="previews/display-webp/corridor-detail-640.webp" alt="開放走廊" width="240">](corridor-detail.webp?raw=true)<br>**開放走廊** |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+視圖
+
+</th>
+<th width="33.33%">
+
+視圖
+
+</th>
+<th width="33.33%">
+
+視圖
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="previews/display-webp/preview-640.webp" alt="總覽" width="240">](preview.webp?raw=true)<br>**總覽**
+
+</td>
+<td width="33.33%">
+
+[<img src="previews/display-webp/rear-640.webp" alt="背側" width="240">](rear.webp?raw=true)<br>**背側**
+
+</td>
+<td width="33.33%">
+
+[<img src="previews/display-webp/front-640.webp" alt="正面" width="240">](front.webp?raw=true)<br>**正面**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="previews/display-webp/back-640.webp" alt="背面" width="240">](back.webp?raw=true)<br>**背面**
+
+</td>
+<td width="33.33%">
+
+[<img src="previews/display-webp/west-640.webp" alt="圖示左端" width="240">](west.webp?raw=true)<br>**圖示左端**
+
+</td>
+<td width="33.33%">
+
+[<img src="previews/display-webp/east-640.webp" alt="圖示右端" width="240">](east.webp?raw=true)<br>**圖示右端**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="previews/display-webp/top-640.webp" alt="屋頂" width="240">](top.webp?raw=true)<br>**屋頂**
+
+</td>
+<td width="33.33%">
+
+[<img src="previews/display-webp/circles-detail-640.webp" alt="圓洞層次" width="240">](circles-detail.webp?raw=true)<br>**圓洞層次**
+
+</td>
+<td width="33.33%">
+
+[<img src="previews/display-webp/folds-detail-640.webp" alt="折牆與窗" width="240">](folds-detail.webp?raw=true)<br>**折牆與窗**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="previews/display-webp/corridor-detail-640.webp" alt="開放走廊" width="240">](corridor-detail.webp?raw=true)<br>**開放走廊**
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 展示圖沿用同一模型重繪的 WebP；角度、幾何、配色、相機與照明不變，年代說明移到圖外。點圖可開啟同視角的原尺寸 WebP。
 

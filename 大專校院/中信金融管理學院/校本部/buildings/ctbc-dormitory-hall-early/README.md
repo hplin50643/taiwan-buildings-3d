@@ -2,9 +2,42 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="../../../../../docs/display/catalog/c9836a47c8715ac2adc8cc5b-640.webp" alt="中信金融管理學院原宿舍與演講廳正面模型" width="240">](previews/v11/front.webp)<br>**正面（東南）** | [<img src="display/rear-640.webp" alt="中信金融管理學院原宿舍與演講廳背面模型" width="240">](previews/v11/rear.webp)<br>**背面（東北）** |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/d9be75206e8ad4f934d1c8b5.webp" alt="中信金融管理學院原宿舍與演講廳正面模型" width="240">](previews/v11/front.webp)<br>**正面（東南）**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/00c411c6de2820387380c38c.webp" alt="中信金融管理學院原宿舍與演講廳背面模型" width="240">](previews/v11/rear.webp)<br>**背面（東北）**
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 早期完工外觀有限細節模型。學校識別：教育部 115 學年度代碼 **1125**。建築師作品所記為原興國管理學院女生宿舍暨演講廳，設計 2000 年、完工 2001 年。照片拍攝日期未明，不能稱為「攝於 2001 年」。設計來源為張景堯建築師事務所，合作王東奎建築師事務所，攝影依作品頁標示為張景堯；本模型不宣稱獲原建築師或攝影師授權、認可。
 

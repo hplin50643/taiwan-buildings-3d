@@ -6,9 +6,38 @@
 
 ## 建築模型圖鑑
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="../../../docs/display/catalog/e9d4f4b1f6315ea26f273e61-640.webp" alt="北側" width="220">](buildings/tcu-hexin-library-2001/README.md)<br>合心樓 2A |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/e2005ac9b6efed63998babda.webp" alt="北側" width="220">](buildings/tcu-hexin-library-2001/README.md)<br>合心樓 2A
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [完整說明](buildings/tcu-hexin-library-2001/README.md) · [STL](buildings/tcu-hexin-library-2001/model.stl) · [Blend](buildings/tcu-hexin-library-2001/scene.blend) · [原創源](buildings/tcu-hexin-library-2001/build_model.py) · [頂圖](buildings/tcu-hexin-library-2001/appearance/previews/top.webp) · [來源](buildings/tcu-hexin-library-2001/sources.json) · [QA](buildings/tcu-hexin-library-2001/qa-summary.json) · [有限原面彩色外觀](buildings/tcu-hexin-library-2001/appearance/README.md)
 

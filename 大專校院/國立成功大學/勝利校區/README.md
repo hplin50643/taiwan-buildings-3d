@@ -2,10 +2,55 @@
 
 ## 模型圖鑑
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| **國立成功大學｜未來館前棟（舊總圖書館前棟）**<br>[<img src="buildings/future-venue-front/display/front.webp" alt="正面" width="220">](buildings/future-venue-front/README.md)<br>[正面](buildings/future-venue-front/display/front.webp) · [背面](buildings/future-venue-front/display/rear.webp)<br>[說明與來源](buildings/future-venue-front/README.md) · [前棟限域外觀](buildings/future-venue-front/appearance/README.md) · [STL](buildings/future-venue-front/model.stl) | **國立成功大學｜太子文旅（原成大會館）**<br>[<img src="buildings/prince-hotel/display/preview-640.webp" alt="正面" width="220">](buildings/prince-hotel/README.md)<br>[正面](buildings/prince-hotel/display/preview.webp) · [背面](buildings/prince-hotel/display/rear.webp)<br>[說明與來源](buildings/prince-hotel/README.md) · [STL](buildings/prince-hotel/model.stl) · [彩色3MF](buildings/prince-hotel/appearance.3mf) | **國立成功大學｜游泳池暨球類場館**<br>[<img src="buildings/swimming-ball-sports-building/previews/front.webp" alt="正面" width="220">](buildings/swimming-ball-sports-building/README.md)<br>[正面](buildings/swimming-ball-sports-building/previews/front.webp) · [背面](buildings/swimming-ball-sports-building/previews/rear.webp)<br>[說明與來源](buildings/swimming-ball-sports-building/README.md) · [STL](buildings/swimming-ball-sports-building/model.stl) |
-| [<img src="buildings/ncku-commemorative-gate-1956/previews/front-640.webp" alt="國立成功大學｜紀念校門（窮理致知牌坊）：實際模型預覽" width="220">](buildings/ncku-commemorative-gate-1956/README.md)<br>**[國立成功大學｜紀念校門（窮理致知牌坊）](buildings/ncku-commemorative-gate-1956/README.md)** |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+**國立成功大學｜未來館前棟（舊總圖書館前棟）**<br>[<img src="../../../docs/display/table-thumbnails/01bebbf59d6961604dc9e52d.webp" alt="正面" width="220">](buildings/future-venue-front/README.md)<br>[正面](buildings/future-venue-front/display/front.webp) · [背面](buildings/future-venue-front/display/rear.webp)<br>[說明與來源](buildings/future-venue-front/README.md) · [前棟限域外觀](buildings/future-venue-front/appearance/README.md) · [STL](buildings/future-venue-front/model.stl)
+
+</td>
+<td width="33.33%" align="center">
+
+**國立成功大學｜太子文旅（原成大會館）**<br>[<img src="buildings/prince-hotel/display/preview-640.webp" alt="正面" width="220">](buildings/prince-hotel/README.md)<br>[正面](buildings/prince-hotel/display/preview.webp) · [背面](buildings/prince-hotel/display/rear.webp)<br>[說明與來源](buildings/prince-hotel/README.md) · [STL](buildings/prince-hotel/model.stl) · [彩色3MF](buildings/prince-hotel/appearance.3mf)
+
+</td>
+<td width="33.33%" align="center">
+
+**國立成功大學｜游泳池暨球類場館**<br>[<img src="../../../docs/display/table-thumbnails/2e3f5ddcd9335a37cb95bbf7.webp" alt="正面" width="220">](buildings/swimming-ball-sports-building/README.md)<br>[正面](buildings/swimming-ball-sports-building/previews/front.webp) · [背面](buildings/swimming-ball-sports-building/previews/rear.webp)<br>[說明與來源](buildings/swimming-ball-sports-building/README.md) · [STL](buildings/swimming-ball-sports-building/model.stl)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/58c33e448eb9c310c5d06d92.webp" alt="國立成功大學｜紀念校門（窮理致知牌坊）：實際模型預覽" width="220">](buildings/ncku-commemorative-gate-1956/README.md)<br>**[國立成功大學｜紀念校門（窮理致知牌坊）](buildings/ncku-commemorative-gate-1956/README.md)**
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 本校 **47 套**；官方VR勝利分類目前 **4 套**，非全校完成。
 

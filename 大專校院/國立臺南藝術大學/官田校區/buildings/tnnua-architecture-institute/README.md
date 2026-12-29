@@ -4,12 +4,89 @@
 
 ## 模型預覽
 
-| 前斜視 | 後斜視 | 正面 |
-| --- | --- | --- |
-| <img src="preview.webp" alt="前斜視" width="240"> | <img src="rear.webp" alt="後斜視" width="240"> | <img src="front.webp" alt="正面" width="240"> |
-| <img src="back.webp" alt="背面" width="240"> | <img src="west.webp" alt="西側" width="240"> | <img src="east.webp" alt="東側" width="240"> |
-| <img src="top.webp" alt="頂視" width="240"> | <img src="entry-detail.webp" alt="低角梁底" width="240"> | <img src="facade-detail.webp" alt="天窗梁底與屋板" width="240"> |
-| <img src="roof-detail.webp" alt="中性屋板及天窗" width="240"> |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+前斜視
+
+</th>
+<th width="33.33%">
+
+後斜視
+
+</th>
+<th width="33.33%">
+
+正面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/f15fa45e9bee811e2682e4de.webp" alt="前斜視" width="240">](<preview.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/c6574ea5cd3af54c89b24ae1.webp" alt="後斜視" width="240">](<rear.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/fe0f7aa11d3483438763d8a3.webp" alt="正面" width="240">](<front.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/22c5ecd2a8d72404cea3ab91.webp" alt="背面" width="240">](<back.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/21b76ac97a69b0f6202bc6c8.webp" alt="西側" width="240">](<west.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/90cafdfc3cb3ce0116427788.webp" alt="東側" width="240">](<east.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/e7f0b090766121310f0c4f61.webp" alt="頂視" width="240">](<top.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/8796285e5eebd25e05bedf5d.webp" alt="低角梁底" width="240">](<entry-detail.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/8100c60390a51e0670ccfdd1.webp" alt="天窗梁底與屋板" width="240">](<facade-detail.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/27092dc3bd5ca6cd3e3585c1.webp" alt="中性屋板及天窗" width="240">](<roof-detail.webp>)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 
 ## 材色範圍

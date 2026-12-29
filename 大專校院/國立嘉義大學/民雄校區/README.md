@@ -2,9 +2,38 @@
 
 ## 建築模型圖鑑
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [<img src="../../../docs/display/catalog/14cf28fa7b5f541382ae1389-640.webp" alt="大學館外殼近似實際STL預覽" width="220">](buildings/ncyu-minxiong-university-hall/display/README.md)<br>**[大學館外殼近似](buildings/ncyu-minxiong-university-hall/display/README.md)** |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/c69b409fbec288177da49a5b.webp" alt="大學館外殼近似實際STL預覽" width="220">](buildings/ncyu-minxiong-university-hall/display/README.md)<br>**[大學館外殼近似](buildings/ncyu-minxiong-university-hall/display/README.md)**
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 分批製作公開資料支持的建築外觀近似模型，未完成全校區。
 

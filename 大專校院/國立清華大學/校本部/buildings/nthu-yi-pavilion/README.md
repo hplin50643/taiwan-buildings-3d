@@ -2,10 +2,59 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="display/front-640.webp" alt="奕亭完整簡化外觀" width="240">](display/full/front.webp)<br>奕亭完整簡化外觀 | [<img src="display/rear-640.webp" alt="背側推定面" width="240">](display/full/rear.webp)<br>背側推定面 | [<img src="display/elevation-640.webp" alt="正立面" width="240">](display/full/elevation.webp)<br>正立面 |
-| [<img src="display/top-640.webp" alt="俯視" width="240">](display/full/top.webp)<br>俯視 | [<img src="display/left_oblique-640.webp" alt="左斜視" width="240">](display/full/left_oblique.webp)<br>左斜視 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/6362d8392acea36047445a59.webp" alt="奕亭完整簡化外觀" width="240">](display/full/front.webp)<br>奕亭完整簡化外觀
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/1801181427e2cb04210372fe.webp" alt="背側推定面" width="240">](display/full/rear.webp)<br>背側推定面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/15e6429ad5d93a5a616e9562.webp" alt="正立面" width="240">](display/full/elevation.webp)<br>正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/4df0513d6a19b41f43bcf141.webp" alt="俯視" width="240">](display/full/top.webp)<br>俯視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/ec575c71e975390d7db94388.webp" alt="左斜視" width="240">](display/full/left_oblique.webp)<br>左斜視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 依2010、2012、2013、2018歷史照片重建的完整簡化木亭；位於校本部南側奕園。不是整座奕園、不是南大校區，也不是2026現況測繪。
 

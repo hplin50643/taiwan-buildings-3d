@@ -6,8 +6,37 @@
 
 ## 建築模型圖鑑
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 共善樓正面<br><img src="../../../docs/display/catalog/c815ca61831c9b95f39aec6d-640.webp" alt="正面" width="220"> |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+共善樓正面<br><img src="../../../docs/display/catalog/c815ca61831c9b95f39aec6d-640.webp" alt="正面" width="220">
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [共善樓模型、來源與列印警告](buildings/fcu-gongshan/README.md)

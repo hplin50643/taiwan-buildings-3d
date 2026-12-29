@@ -4,9 +4,30 @@
 
 ## 建築模型圖鑑
 
-| 彩色外觀 |  |  |
-|---|---|---|
-| [<img src="../../../docs/display/catalog/c84650473f5e7440697df1ae-640.webp" alt="九材質紀念鐘樓" width="220">](buildings/rocna-memorial-bell-tower/README.md) |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+彩色外觀
+
+</th>
+<th width="33.33%"></th>
+<th width="33.33%"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../docs/display/table-thumbnails/bb9e976555595ebd8102d2a5.webp" alt="九材質紀念鐘樓" width="220">](buildings/rocna-memorial-bell-tower/README.md)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 <details>
 <summary>公共紀念鐘樓：下載與限制</summary>

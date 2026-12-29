@@ -4,12 +4,89 @@
 
 ## 模型預覽
 
-| 總覽 | 背側 | 正面 |
-| --- | --- | --- |
-| [<img src="../../../../../docs/display/catalog/c3fecd040993986b7aa2e030-640.webp" alt="總覽" width="240">](preview.webp) | [<img src="rear-current-640.webp" alt="背側" width="240">](rear.webp) | [<img src="front-current-640.webp" alt="正面" width="240">](front.webp) |
-| [<img src="back-current-640.webp" alt="背面" width="240">](back.webp) | [<img src="west-current-640.webp" alt="西側" width="240">](west.webp) | [<img src="east-current-640.webp" alt="東側" width="240">](east.webp) |
-| [<img src="top-current-640.webp" alt="頂面" width="240">](top.webp) | [<img src="entry-detail-current-640.webp" alt="完整左端弧緣" width="240">](entry-detail.webp) | [<img src="facade-detail-current-640.webp" alt="前端界" width="240">](facade-detail.webp) |
-| [<img src="roof-detail-current-640.webp" alt="後端界" width="240">](roof-detail.webp) |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+總覽
+
+</th>
+<th width="33.33%">
+
+背側
+
+</th>
+<th width="33.33%">
+
+正面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/catalog/c3fecd040993986b7aa2e030-640.webp" alt="總覽" width="240">](preview.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="rear-current-640.webp" alt="背側" width="240">](rear.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="front-current-640.webp" alt="正面" width="240">](front.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="back-current-640.webp" alt="背面" width="240">](back.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="west-current-640.webp" alt="西側" width="240">](west.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="east-current-640.webp" alt="東側" width="240">](east.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="top-current-640.webp" alt="頂面" width="240">](top.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="entry-detail-current-640.webp" alt="完整左端弧緣" width="240">](entry-detail.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="facade-detail-current-640.webp" alt="前端界" width="240">](facade-detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="roof-detail-current-640.webp" alt="後端界" width="240">](roof-detail.webp)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 
 ## 材色範圍

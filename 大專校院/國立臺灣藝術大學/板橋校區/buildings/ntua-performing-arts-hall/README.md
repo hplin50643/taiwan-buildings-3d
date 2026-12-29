@@ -6,16 +6,137 @@
 
 ## 模型預覽
 
-|  |  |  |
-| :---: | :---: | :---: |
-| [<img src="../../../../../docs/display/catalog/ca0f04d054148c433b3483aa-640.webp" alt="前斜視" width="240">](display/preview.webp) | [<img src="display/rear-640.webp" alt="後斜視" width="240">](display/rear.webp) | [<img src="display/front-640.webp" alt="正面" width="240">](display/front.webp) |
-| 前斜視 | 後斜視 | 正面 |
-| [<img src="display/back-640.webp" alt="背面" width="240">](display/back.webp) | [<img src="display/west-640.webp" alt="西側" width="240">](display/west.webp) | [<img src="display/east-640.webp" alt="東側" width="240">](display/east.webp) |
-| 背面 | 西側 | 東側 |
-| [<img src="display/top-640.webp" alt="頂視" width="240">](display/top.webp) | [<img src="display/entry-detail-640.webp" alt="前槽位置" width="240">](display/entry-detail.webp) | [<img src="display/facade-detail-640.webp" alt="三條完整彎槽" width="240">](display/facade-detail.webp) |
-| 頂視 | 前槽位置 | 三條完整彎槽 |
-| [<img src="display/roof-detail-640.webp" alt="前槽與其餘中性區域" width="240">](display/roof-detail.webp) |  |  |
-| 前槽與其餘中性區域 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center"></th>
+<th width="33.33%" align="center"></th>
+<th width="33.33%" align="center"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/catalog/ca0f04d054148c433b3483aa-640.webp" alt="前斜視" width="240">](display/preview.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="後斜視" width="240">](display/rear.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="正面" width="240">](display/front.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+前斜視
+
+</td>
+<td width="33.33%" align="center">
+
+後斜視
+
+</td>
+<td width="33.33%" align="center">
+
+正面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/back-640.webp" alt="背面" width="240">](display/back.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/west-640.webp" alt="西側" width="240">](display/west.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/east-640.webp" alt="東側" width="240">](display/east.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+背面
+
+</td>
+<td width="33.33%" align="center">
+
+西側
+
+</td>
+<td width="33.33%" align="center">
+
+東側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="頂視" width="240">](display/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry-detail-640.webp" alt="前槽位置" width="240">](display/entry-detail.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/facade-detail-640.webp" alt="三條完整彎槽" width="240">](display/facade-detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+頂視
+
+</td>
+<td width="33.33%" align="center">
+
+前槽位置
+
+</td>
+<td width="33.33%" align="center">
+
+三條完整彎槽
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/roof-detail-640.webp" alt="前槽與其餘中性區域" width="240">](display/roof-detail.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+前槽與其餘中性區域
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 
 點圖查看 1200 × 900 無損 WebP；縮圖與新檔來自同一版局部補色模型。三張局部截圖不是完整立面。

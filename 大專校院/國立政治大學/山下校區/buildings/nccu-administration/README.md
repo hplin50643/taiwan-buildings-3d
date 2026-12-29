@@ -12,15 +12,121 @@
 
 依兩張官方實照保留原正面與左側配色，將同族灰石合理延伸至右側真外牆、既有柱列、凹窗垂直回折及簡化後外牆；右側既有凹窗背延伸原暗灰混合代理。側背面屬推估，不是新增四面實照核色。天井、屋頂大面、底座、未辨混合面及架空天花保持中性；不新增窗格、文字或幾何。
 
-| 正斜視 | 來源角度 | 正立面 |
-| :---: | :---: | :---: |
-| <img src="appearance/front.webp" alt="彩色正斜視" width="240"> | <img src="appearance/source-angle.webp" alt="彩色來源角度" width="240"> | <img src="appearance/elevation.webp" alt="彩色正立面" width="240"> |
-| 背向 | 上視 | 新外觀下載 |
-| <img src="appearance/rear.webp" alt="彩色背向" width="240"> | <img src="appearance/top.webp" alt="彩色上視" width="240"> | [3MF](appearance.3mf) · [Blender](appearance.blend) |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
 
-| 左側 | 右側 | 同相機比較 |
-| :---: | :---: | :---: |
-| ![左側](appearance/left.webp) | ![右側](appearance/right.webp) | [原版／新版](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%94%BF%E6%B2%BB%E5%A4%A7%E5%AD%B8/%E5%B1%B1%E4%B8%8B%E6%A0%A1%E5%8D%80/buildings/nccu-administration/appearance-review-v2/comparison.png) |
+正斜視
+
+</th>
+<th width="33.33%" align="center">
+
+來源角度
+
+</th>
+<th width="33.33%" align="center">
+
+正立面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/bf293c6a8b16414c17ac62c3.webp" alt="彩色正斜視" width="240">](<appearance/front.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/3462a9166501814214a301bb.webp" alt="彩色來源角度" width="240">](<appearance/source-angle.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/c217b73d05003b1df1e94e84.webp" alt="彩色正立面" width="240">](<appearance/elevation.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+背向
+
+</td>
+<td width="33.33%" align="center">
+
+上視
+
+</td>
+<td width="33.33%" align="center">
+
+新外觀下載
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/ab943d012d2b352b33f74c5c.webp" alt="彩色背向" width="240">](<appearance/rear.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/043f88379354fbfd4b73e2df.webp" alt="彩色上視" width="240">](<appearance/top.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[3MF](appearance.3mf) · [Blender](appearance.blend)
+
+</td>
+</tr>
+</tbody>
+</table>
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+左側
+
+</th>
+<th width="33.33%" align="center">
+
+右側
+
+</th>
+<th width="33.33%" align="center">
+
+同相機比較
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/6b15ec321813f5d08e721475.webp" alt="左側" width="240">](<appearance/left.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/fed7fdb99141d64288030136.webp" alt="右側" width="240">](<appearance/right.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[原版／新版](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%94%BF%E6%B2%BB%E5%A4%A7%E5%AD%B8/%E5%B1%B1%E4%B8%8B%E6%A0%A1%E5%8D%80/buildings/nccu-administration/appearance-review-v2/comparison.png)
+
+</td>
+</tr>
+</tbody>
+</table>
 
 [材料證據、推估範圍與未知面](APPEARANCE.md)。原四張模型圖檔保留，README只展示新彩圖；原幾何、STL、scene與原列印警告不變。
 

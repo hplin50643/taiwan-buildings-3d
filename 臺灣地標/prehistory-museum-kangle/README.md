@@ -2,9 +2,46 @@
 
 ## 模型預覽
 
-| 正面斜視代表圖 | 背面斜視 | 右展館屋頂高起量體側面 |
-| :---: | :---: | :---: |
-| <img src="front-current.webp" alt="現行正面斜視" width="240"> | <img src="rear-current.webp" alt="現行背面斜視" width="240"> | <img src="monitor-flank.webp" alt="現行右展館屋頂高起量體側面" width="240"> |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+正面斜視代表圖
+
+</th>
+<th width="33.33%" align="center">
+
+背面斜視
+
+</th>
+<th width="33.33%" align="center">
+
+右展館屋頂高起量體側面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/cd2bbd4cb87c3e4aa50b8cf4.webp" alt="現行正面斜視" width="240">](<front-current.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/5f6a066e03f724dc1a9dcb22.webp" alt="現行背面斜視" width="240">](<rear-current.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/5751c7a426bd24cad3783bd3.webp" alt="現行右展館屋頂高起量體側面" width="240">](<monitor-flank.webp>)
+
+</td>
+</tr>
+</tbody>
+</table>
 
 [彩色 3MF](appearance.3mf) · [可編輯 Blender](scene.blend) · [STL（不含色）](model.stl) · [逐面驗證](verification.json) · [渲染來源與視角](render-proof.json) · [校驗版本](CHECKSUM-SCOPE.md)
 

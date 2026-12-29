@@ -2,10 +2,59 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| <img src="appearance/previews/front.webp" alt="現行正面" width="240"><br>正面 | <img src="appearance/previews/left.webp" alt="現行左側" width="240"><br>左側 | <img src="appearance/previews/right.webp" alt="現行右側" width="240"><br>右側 |
-| <img src="appearance/previews/rear.webp" alt="現行背面" width="240"><br>背面：歷史後窗限域配色 | <img src="appearance/previews/top.webp" alt="現行俯視" width="240"><br>頂視 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/c800dcbfd764cc1e33442128.webp" alt="現行正面" width="240">](<appearance/previews/front.webp>)<br>正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/5b2472262efe51762a8b1b12.webp" alt="現行左側" width="240">](<appearance/previews/left.webp>)<br>左側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/272e0502751f6fb4c10ff970.webp" alt="現行右側" width="240">](<appearance/previews/right.webp>)<br>右側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/ffbde3a2a8d6ca3afdac69e9.webp" alt="現行背面" width="240">](<appearance/previews/rear.webp>)<br>背面：歷史後窗限域配色
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/a46c396f2c5be4d82db55f8f.webp" alt="現行俯視" width="240">](<appearance/previews/top.webp>)<br>頂視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [STL（不含色）](model.stl) · [現行彩色 3MF](appearance/ksu-library-information-building-appearance.3mf) · [現行 Blender](appearance/scene.blend) · [外觀、重建與校驗](appearance/README.md) · [來源與證據](sources.md)
 

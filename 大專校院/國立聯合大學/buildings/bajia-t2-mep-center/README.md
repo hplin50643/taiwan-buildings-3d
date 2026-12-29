@@ -3,10 +3,55 @@
 ## 模型預覽
 
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="appearance/display/front-640.webp" alt="正面與來源支持區域" width="240">](appearance/previews/front.webp)<br>正面與來源支持區域 | [<img src="appearance/display/rear-640.webp" alt="背面（塔頂箱背側局部補色）" width="240">](appearance/previews/rear.webp)<br>背面（塔頂箱背側局部補色） | [<img src="appearance/display/elevation-640.webp" alt="正立面" width="240">](appearance/previews/elevation.webp)<br>正立面 |
-| [<img src="appearance/display/top-640.webp" alt="頂視" width="240">](appearance/previews/top.webp)<br>頂視 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../docs/display/table-thumbnails/4197d49a5854407929a5158c.webp" alt="正面與來源支持區域" width="240">](appearance/previews/front.webp)<br>正面與來源支持區域
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../docs/display/table-thumbnails/00e53c6aa228e0e4170d687d.webp" alt="背面（塔頂箱背側局部補色）" width="240">](appearance/previews/rear.webp)<br>背面（塔頂箱背側局部補色）
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../docs/display/table-thumbnails/b4a9478c1cd0e459094d9d3e.webp" alt="正立面" width="240">](appearance/previews/elevation.webp)<br>正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../docs/display/table-thumbnails/f89b82171f38b1c45177db55.webp" alt="頂視" width="240">](appearance/previews/top.webp)<br>頂視
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 六材質外觀｜2026-12-05 局部更新
 

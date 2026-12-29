@@ -6,10 +6,59 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 正面<br>[![正面](display/front-640.webp)](previews/front.webp) | 背面<br>[![背面](display/rear-640.webp)](previews/rear.webp) | 正立面<br>[![正立面](display/elevation-640.webp)](previews/elevation.webp) |
-| 左斜視<br>[![左斜視](display/left_oblique-640.webp)](previews/left_oblique.webp) | 俯視<br>[![俯視](display/top-640.webp)](previews/top.webp) |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+正面<br>[<img src="../../../../../docs/display/table-thumbnails/9a1060723643b5571bd5513b.webp" alt="正面" width="240">](previews/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+背面<br>[<img src="../../../../../docs/display/table-thumbnails/9ba6c3b88f31ac16e750408b.webp" alt="背面" width="240">](previews/rear.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+正立面<br>[<img src="../../../../../docs/display/table-thumbnails/2bedae4734c1dbf13d3d802b.webp" alt="正立面" width="240">](previews/elevation.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+左斜視<br>[<img src="../../../../../docs/display/table-thumbnails/37466aff8e2c3fd51b8ae86d.webp" alt="左斜視" width="240">](previews/left_oblique.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+俯視<br>[<img src="../../../../../docs/display/table-thumbnails/7dccb5fe39e8b236db1dc129.webp" alt="俯視" width="240">](previews/top.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 頁面使用 WebP 縮圖；點圖可查看原尺寸 WebP。 縮圖沿用此模型的 CC BY-SA 4.0；無原始照片。 [來源與校驗關係](display/preview-proof.json)。
 
 ## 檔案

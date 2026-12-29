@@ -2,9 +2,38 @@
 
 ## 模型預覽
 
-| 前斜視 | 右短翼正視 |  |
-| :---: | :---: | :---: |
-| [<img src="display/brick-side-20261120-front.webp" alt="右短翼補色版：前斜視" width="240">](brick-side-20261120/previews/front.webp) | [<img src="display/brick-side-20261120-right-side.webp" alt="右短翼補色版：右短翼正視" width="240">](brick-side-20261120/previews/right-side.webp) |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+前斜視
+
+</th>
+<th width="33.33%" align="center">
+
+右短翼正視
+
+</th>
+<th width="33.33%" align="center"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/f6dd374b6b3aee9b5762879b.webp" alt="右短翼補色版：前斜視" width="240">](brick-side-20261120/previews/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/7e8df7883f4632770f70909c.webp" alt="右短翼補色版：右短翼正視" width="240">](brick-side-20261120/previews/right-side.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 點圖可開啟當版原尺寸 WebP。兩張皆為同一份 `brick-side-20261120` 補色模型的實際渲染，並非來源照片。
 

@@ -2,12 +2,89 @@
 
 ## 模型預覽
 
-| 正面斜視 | 背面斜視 | 正面 |
-| :---: | :---: | :---: |
-| <img src="front-oblique.webp" alt="正面斜視" width="240"> | <img src="rear-oblique.webp" alt="背面斜視" width="240"> | <img src="front.webp" alt="正面" width="240"> |
-| <img src="back.webp" alt="背面" width="240"> | <img src="west.webp" alt="左側" width="240"> | <img src="east.webp" alt="右側" width="240"> |
-| <img src="top.webp" alt="頂視" width="240"> | <img src="entry-detail.webp" alt="前階" width="240"> | <img src="corridor-detail.webp" alt="近前閣欄面" width="240"> |
-| <img src="roof-detail.webp" alt="雙簷瓦皮" width="240"> | | |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+正面斜視
+
+</th>
+<th width="33.33%" align="center">
+
+背面斜視
+
+</th>
+<th width="33.33%" align="center">
+
+正面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/0692874301dc97c916fc637b.webp" alt="正面斜視" width="240">](<front-oblique.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/5efc77ff2d0dc4dd748e6a1e.webp" alt="背面斜視" width="240">](<rear-oblique.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/9fa53428589a89162f2ce96d.webp" alt="正面" width="240">](<front.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/f1162959589aca426775babf.webp" alt="背面" width="240">](<back.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/4e9b06a4d1b586ae5bd060fb.webp" alt="左側" width="240">](<west.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/5d4f52fee347c072c2f0c386.webp" alt="右側" width="240">](<east.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/e5a47a348a7ff4c2d62d310b.webp" alt="頂視" width="240">](<top.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/c94737a5c7d22a676cf217bd.webp" alt="前階" width="240">](<entry-detail.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/67e352b24d74970e9b4ca97e.webp" alt="近前閣欄面" width="240">](<corridor-detail.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/b22bbf9d96d666e1614b7c43.webp" alt="雙簷瓦皮" width="240">](<roof-detail.webp>)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [彩色 3MF](appearance.3mf) · [可編輯 Blender](scene.blend) · [STL（不含色）](model.stl) · [十個視角與渲染驗證](render-proof.json) · [校驗範圍](CHECKSUM-SCOPE.md)
 

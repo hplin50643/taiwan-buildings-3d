@@ -6,9 +6,38 @@
 
 ## 建築模型圖鑑
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="../../../docs/display/catalog/19bdd03a275f9e9519a6d036-640.webp" alt="正面" width="220">](buildings/tut-library-information-2002/README.md)<br>同件東南正面 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/catalog/19bdd03a275f9e9519a6d036-640.webp" alt="正面" width="220">](buildings/tut-library-information-2002/README.md)<br>同件東南正面
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [模型、來源與QA](buildings/tut-library-information-2002/README.md)
 

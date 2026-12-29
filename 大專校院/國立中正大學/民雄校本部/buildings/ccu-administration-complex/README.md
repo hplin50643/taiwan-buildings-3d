@@ -4,11 +4,72 @@
 
 點縮圖可查看同一彩色模型的無失真全解析度 WebP。
 
-| 模型視角 | 模型視角 | 模型視角 |
-| :---: | :---: | :---: |
-| [<img src="display/front-640.webp" alt="正斜視" width="240">](display/front.webp)<br>**正斜視** | [<img src="display/source-angle-640.webp" alt="來源構圖" width="240">](display/source-angle.webp)<br>**來源構圖** | [<img src="display/elevation-640.webp" alt="正立面" width="240">](display/elevation.webp)<br>**正立面** |
-| [<img src="display/left-640.webp" alt="左側" width="240">](display/left.webp)<br>**左側** | [<img src="display/right-640.webp" alt="右側" width="240">](display/right.webp)<br>**右側** | [<img src="display/rear-640.webp" alt="背向" width="240">](display/rear.webp)<br>**背向** |
-| [<img src="display/top-640.webp" alt="俯視" width="240">](display/top.webp)<br>**俯視** |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型視角
+
+</th>
+<th width="33.33%" align="center">
+
+模型視角
+
+</th>
+<th width="33.33%" align="center">
+
+模型視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/4665724aabffc314bf2a26e5.webp" alt="正斜視" width="240">](display/front.webp)<br>**正斜視**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/bd86c622bf1367123f8c36d4.webp" alt="來源構圖" width="240">](display/source-angle.webp)<br>**來源構圖**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/b2523e11d68a5364643d7e1a.webp" alt="正立面" width="240">](display/elevation.webp)<br>**正立面**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/180ca3e09fabe227be1ab873.webp" alt="左側" width="240">](display/left.webp)<br>**左側**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/80dd84086a7e975f0d9d8c5d.webp" alt="右側" width="240">](display/right.webp)<br>**右側**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/dfe4dee0389198faa6abbaf1.webp" alt="背向" width="240">](display/rear.webp)<br>**背向**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/961ac4caab4d7af38baaecc9.webp" alt="俯視" width="240">](display/top.webp)<br>**俯視**
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 國立中正大學・民雄校本部｜公開實拍外觀近似模型｜單位：毫米（mm）。
 

@@ -6,9 +6,38 @@
 
 ## 建築模型圖鑑
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [<img src="永康校區/buildings/ksu-library-information-building/appearance/previews/front.webp" alt="北面" width="220">](永康校區/buildings/ksu-library-information-building/README.md)<br>**[崑山科技大學｜永康校區｜圖書資訊館](永康校區/buildings/ksu-library-information-building/README.md)**<br>北面正面 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/c800dcbfd764cc1e33442128.webp" alt="北面" width="220">](永康校區/buildings/ksu-library-information-building/README.md)<br>**[崑山科技大學｜永康校區｜圖書資訊館](永康校區/buildings/ksu-library-information-building/README.md)**<br>北面正面
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [模型說明](永康校區/buildings/ksu-library-information-building/README.md) · [後窗限域外觀](永康校區/buildings/ksu-library-information-building/appearance/README.md) · [來源與限制](永康校區/buildings/ksu-library-information-building/sources.md) · [幾何審查](https://github.com/hplin50643/taiwan-buildings-3d/blob/9d27470c219df60ff5211342c28ba0aab5b06658/%E5%B4%91%E5%B1%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B0%B8%E5%BA%B7%E6%A0%A1%E5%8D%80/buildings/ksu-library-information-building/QA.md)
 

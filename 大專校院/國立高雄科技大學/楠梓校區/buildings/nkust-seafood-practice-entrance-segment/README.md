@@ -6,18 +6,99 @@
 
 原STL/build及所有歷史原件保留；SOURCEpending固定階段快照，最終獨審另檔。三材不是已試印切片工程。來源照片私人不公開。下列為原72面版本歷史文檔，僅本段數字更新，其他限制保持。
 
+## 模型預覽
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+總覽
+
+</th>
+<th width="33.33%">
+
+背側
+
+</th>
+<th width="33.33%">
+
+正面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/9d837e3ea48c37f78a0f6858.webp" alt="總覽" width="240">](<preview.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/160d37e49edd91eda1868458.webp" alt="背側" width="240">](<rear.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/029d98a70092bac767ec0f1c.webp" alt="正面" width="240">](<front.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/461a82ee94e4ca95ed8fb806.webp" alt="背面" width="240">](<back.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/3fb317b684c711371c0e5d46.webp" alt="西側" width="240">](<west.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/1c2f2a42c1dbd37b6347fdb3.webp" alt="東側" width="240">](<east.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/b7c0622870e7ece678716b95.webp" alt="頂面" width="240">](<top.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/31adadcb33e35fccfd885cf6.webp" alt="西入口" width="240">](<entry-detail.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/e0a1dff7700536eddbf3c582.webp" alt="頂欄外面" width="240">](<facade-detail.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/6591c123975a1cd01073e655.webp" alt="中性屋部" width="240">](<roof-detail.webp>)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
+
 ## 原版歷史說明
 
 # 水食入口片段｜西斜屏頂欄局部炭灰
 
 **含字屏牆、長立面、東塔及機房未完成分色。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。只西斜屏頂欄外表面，非全棟或全色。
 
-| 總覽 | 背側 | 正面 |
-|---|---|---|
-|![總覽](preview.webp)|![背側](rear.webp)|![正面](front.webp)|
-|![背面](back.webp)|![西側](west.webp)|![東側](east.webp)|
-|![頂面](top.webp)|![西入口](entry-detail.webp)|![頂欄外面](facade-detail.webp)|
-|![中性屋部](roof-detail.webp)|||
+[查看模型預覽](#模型預覽)。
 
 ## 材色範圍
 同 `nkust-seafood-practice-entrance-segment` 原項目，same-item、count_delta=0。**6966原三角面、STL與build_model.py字節不變**，無切面／新增幾何。原公開包沒有OBJ，不假稱保留。

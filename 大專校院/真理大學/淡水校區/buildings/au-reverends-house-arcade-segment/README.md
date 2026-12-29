@@ -2,10 +2,63 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="../../../../../docs/display/catalog/d6a2dedad41a2b7cbac86632-640.webp" alt="彩色模型正面斜視圖" width="240">](previews/front.webp)<br>彩色模型正面斜視圖 | [<img src="previews/front_elevation-640.webp" alt="拱廊正立面" width="240">](previews/front_elevation.webp)<br>拱廊正立面 | [<img src="previews/entry_detail-640.webp" alt="拱廊細節" width="240">](previews/entry_detail.webp)<br>拱廊細節 |
-| [<img src="previews/left_end-640.webp" alt="左側截段" width="240">](previews/left_end.webp)<br>左側截段 | [<img src="previews/rear-640.webp" alt="模型人工後截面" width="240">](previews/rear.webp)<br>模型人工後截面 | [<img src="previews/top-640.webp" alt="模型頂視" width="240">](previews/top.webp)<br>模型頂視 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/catalog/d6a2dedad41a2b7cbac86632-640.webp" alt="彩色模型正面斜視圖" width="240">](previews/front.webp)<br>彩色模型正面斜視圖
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="previews/front_elevation-640.webp" alt="拱廊正立面" width="240">](previews/front_elevation.webp)<br>拱廊正立面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="previews/entry_detail-640.webp" alt="拱廊細節" width="240">](previews/entry_detail.webp)<br>拱廊細節
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="previews/left_end-640.webp" alt="左側截段" width="240">](previews/left_end.webp)<br>左側截段
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="previews/rear-640.webp" alt="模型人工後截面" width="240">](previews/rear.webp)<br>模型人工後截面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="previews/top-640.webp" alt="模型頂視" width="240">](previews/top.webp)<br>模型頂視
+
+</td>
+</tr>
+</tbody>
+</table>
 
 點圖可看無失真大圖。
 

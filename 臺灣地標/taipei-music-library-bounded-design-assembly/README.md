@@ -15,9 +15,38 @@
 - 所謂「保留前界」只指有限平面基線及名義樓層基準，不代表整個5m或6.5m不透明牆面有來源證明。厚度、透明度、全層高、支架、連接軌、底板及裝配縫都是設計代理。
 - 圖面不明的入口、階梯、門窗、服務中斷、天井空域及未解外端，不藉本版宣稱已補成真建築。
 
-| 視角 | 視角 | 視角 |
-| :---: | :---: | :---: |
-| [<img src="../../docs/display/catalog/574e9ca79c0696555f4804ae-640.webp" alt="臺北市音樂與圖書中心有界數位研究組裝" width="240">](previews/assembled.webp)<br>原組裝座標 | | |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/128546577e804e267904d048.webp" alt="臺北市音樂與圖書中心有界數位研究組裝" width="240">](previews/assembled.webp)<br>原組裝座標
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 十件內容與檢視模式
 

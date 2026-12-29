@@ -2,10 +2,63 @@
 
 ## 模型預覽
 
-| 實際模型 | 實際模型 | 實際模型 |
-| :---: | :---: | :---: |
-| [<img src="../../../../../docs/display/catalog/b8ef919f211c18a237c7a643-640.webp" alt="總覽" width="240">](previews/front.webp?raw=true)<br>總覽 | [<img src="previews/readme-front_elevation-640.webp" alt="正立面" width="240">](previews/front_elevation.webp?raw=true)<br>正立面 | [<img src="previews/readme-campus_side-640.webp" alt="模型背側非實拍證實" width="240">](previews/campus_side.webp?raw=true)<br>模型背側非實拍證實 |
-| [<img src="previews/readme-side-640.webp" alt="側面" width="240">](previews/side.webp?raw=true)<br>側面 | [<img src="previews/top.webp" alt="模型頂視" width="240">](previews/top.webp?raw=true)<br>模型頂視 | [<img src="previews/readme-barrier_detail-640.webp" alt="車阻近似" width="240">](previews/barrier_detail.webp?raw=true)<br>車阻近似 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+實際模型
+
+</th>
+<th width="33.33%" align="center">
+
+實際模型
+
+</th>
+<th width="33.33%" align="center">
+
+實際模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/catalog/b8ef919f211c18a237c7a643-640.webp" alt="總覽" width="240">](previews/front.webp?raw=true)<br>總覽
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="previews/readme-front_elevation-640.webp" alt="正立面" width="240">](previews/front_elevation.webp?raw=true)<br>正立面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="previews/readme-campus_side-640.webp" alt="模型背側非實拍證實" width="240">](previews/campus_side.webp?raw=true)<br>模型背側非實拍證實
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="previews/readme-side-640.webp" alt="側面" width="240">](previews/side.webp?raw=true)<br>側面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/6b06def9a95ca5722a8ebd3e.webp" alt="模型頂視" width="240">](previews/top.webp?raw=true)<br>模型頂視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="previews/readme-barrier_detail-640.webp" alt="車阻近似" width="240">](previews/barrier_detail.webp?raw=true)<br>車阻近似
+
+</td>
+</tr>
+</tbody>
+</table>
 
 其中 5 張改用最長邊 640 像素的 WebP 縮圖。點圖可開啟對應的原尺寸檔；無損 WebP 保留原 PNG 的完整 RGBA 像素。[替換前的預覽目錄](https://github.com/hplin50643/taiwan-buildings-3d/tree/2eea19f8bec17c09e5e8536375716b59ee54bcec/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E5%A4%A7%E5%AD%B8/%E6%A5%A0%E6%A2%93%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nuk-west-gate-core/previews)可供核對原檔。
 

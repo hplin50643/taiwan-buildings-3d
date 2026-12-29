@@ -2,10 +2,63 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="../../../../../docs/display/catalog/41dbc2b6b47cca748ef68546-640.webp" alt="主廳斜視" width="240">](previews/front.webp)<br>主廳斜視 | [<img src="previews/front_elevation-640.webp" alt="主廳正立面" width="240">](previews/front_elevation.webp)<br>主廳正立面 | [<img src="previews/entry_detail-640.webp" alt="入口拱廊" width="240">](previews/entry_detail.webp)<br>入口拱廊 |
-| [<img src="previews/left_end-640.webp" alt="左側" width="240">](previews/left_end.webp)<br>左側 | [<img src="previews/rear-640.webp" alt="背面" width="240">](previews/rear.webp)<br>背面 | [<img src="previews/top-640.webp" alt="屋頂俯視" width="240">](previews/top.webp)<br>屋頂俯視 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/catalog/41dbc2b6b47cca748ef68546-640.webp" alt="主廳斜視" width="240">](previews/front.webp)<br>主廳斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="previews/front_elevation-640.webp" alt="主廳正立面" width="240">](previews/front_elevation.webp)<br>主廳正立面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="previews/entry_detail-640.webp" alt="入口拱廊" width="240">](previews/entry_detail.webp)<br>入口拱廊
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="previews/left_end-640.webp" alt="左側" width="240">](previews/left_end.webp)<br>左側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="previews/rear-640.webp" alt="背面" width="240">](previews/rear.webp)<br>背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="previews/top-640.webp" alt="屋頂俯視" width="240">](previews/top.webp)<br>屋頂俯視
+
+</td>
+</tr>
+</tbody>
+</table>
 
 
 點圖可看無失真大圖。

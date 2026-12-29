@@ -7,11 +7,80 @@
 
 本版保留全部原彩面，再為1,911個原中性三角面補上同構件材料。接點塔側背延伸赤陶色，堂與愛徒既有側背外牆沿用灰色；兩張2013背側照片直接支持愛徒局部灰牆、水平短窗與淡框，其餘完整面延伸明列推估。不鏡像正面彩窗，不是1964全復原或2026現況保證。
 
-| 正斜視 | 來源角度 | 正立面 |
-| :---: | :---: | :---: |
-| <img src="appearance/front.webp" alt="彩色正斜視" width="240"> | <img src="appearance/source-angle.webp" alt="彩色來源角度" width="240"> | <img src="appearance/elevation.webp" alt="彩色正立面" width="240"> |
-| 背向 | 上視 | 新外觀下載 |
-| <img src="appearance/rear.webp" alt="彩色背向" width="240"> | <img src="appearance/top.webp" alt="彩色上視" width="240"> | [3MF](appearance.3mf) · [Blender](appearance.blend) |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+正斜視
+
+</th>
+<th width="33.33%" align="center">
+
+來源角度
+
+</th>
+<th width="33.33%" align="center">
+
+正立面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/5824814892d3cf39795b7227.webp" alt="彩色正斜視" width="240">](<appearance/front.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/2706f44be1646ec6ea80b733.webp" alt="彩色來源角度" width="240">](<appearance/source-angle.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/6ed71ddcfac59af556581268.webp" alt="彩色正立面" width="240">](<appearance/elevation.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+背向
+
+</td>
+<td width="33.33%" align="center">
+
+上視
+
+</td>
+<td width="33.33%" align="center">
+
+新外觀下載
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/50941f4f1274d1797e90d183.webp" alt="彩色背向" width="240">](<appearance/rear.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/1a7ef02f7af29b7e1b4a317a.webp" alt="彩色上視" width="240">](<appearance/top.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[3MF](appearance.3mf) · [Blender](appearance.blend)
+
+</td>
+</tr>
+</tbody>
+</table>
 
 [左側](appearance/left.webp) · [右側](appearance/right.webp) · [原版同相機正斜視](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%9D%B1%E5%90%B3%E5%A4%A7%E5%AD%B8/%E5%A4%96%E9%9B%99%E6%BA%AA%E6%A0%A1%E5%8D%80/buildings/scu-chapel-aitu/appearance-review-v2/original-front.png) · [原版同相機背向](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%9D%B1%E5%90%B3%E5%A4%A7%E5%AD%B8/%E5%A4%96%E9%9B%99%E6%BA%AA%E6%A0%A1%E5%8D%80/buildings/scu-chapel-aitu/appearance-review-v2/original-rear.png)。七張新版及兩張對照均為900×800無字真網格渲染。
 

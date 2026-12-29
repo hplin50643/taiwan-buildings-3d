@@ -4,9 +4,38 @@
 
 以下為本包模型的實際渲染。點縮圖可開啟原尺寸無失真 WebP。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="../../../../../docs/display/catalog/c0f2cf534a921f492c5fd7e8-640.webp" alt="正面" width="240">](previews/front.webp) |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/763745dc91ea05395fff7866.webp" alt="正面" width="240">](previews/front.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [正面](previews/front.webp) · [正立面](previews/elevation.webp) · [入口斜視](previews/entrance.webp) · [截斷後方](previews/rear.webp) · [俯視](previews/top.webp)（1200 × 1200 無失真 WebP）
 

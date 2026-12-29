@@ -2,10 +2,63 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="display/front-640.webp" alt="東面入口與塔樓" width="240">](previews/front.webp)<br>東面入口與塔樓 | [<img src="display/rear-640.webp" alt="西北側與後翼" width="240">](previews/rear.webp)<br>西北側與後翼 | [<img src="display/top-640.webp" alt="頂視" width="240">](previews/top.webp)<br>頂視 |
-| [<img src="display/front-elevation-640.webp" alt="正立面" width="240">](previews/front-elevation.webp)<br>正立面 | [<img src="display/courtyard-640.webp" alt="鐸鐘蓮花亭與架空橋" width="240">](previews/courtyard.webp)<br>鐸鐘蓮花亭與架空橋 | [<img src="display/west-roof-detail-640.webp" alt="西翼三組屋頂" width="240">](previews/west-roof-detail.webp)<br>西翼三組屋頂 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/ff804f63f1768a78abd6abbd.webp" alt="東面入口與塔樓" width="240">](previews/front.webp)<br>東面入口與塔樓
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/5f76df9710756afaa34cf0e6.webp" alt="西北側與後翼" width="240">](previews/rear.webp)<br>西北側與後翼
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/d613c906fc08817ce7859f98.webp" alt="頂視" width="240">](previews/top.webp)<br>頂視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/7af3bb147028dc8fd3bd7618.webp" alt="正立面" width="240">](previews/front-elevation.webp)<br>正立面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/fcec5fabd83d27dfe8f4885a.webp" alt="鐸鐘蓮花亭與架空橋" width="240">](previews/courtyard.webp)<br>鐸鐘蓮花亭與架空橋
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/b19abf577f99fe20260f0d5c.webp" alt="西翼三組屋頂" width="240">](previews/west-roof-detail.webp)<br>西翼三組屋頂
+
+</td>
+</tr>
+</tbody>
+</table>
 
 國立東華大學壽豐校區。自寫參數式外觀近似，依官方歷年實拍、活動文件1F與3F平面辨識四翼及角塔；不擷取第三方mesh。全校及全國尚未完成。
 頁面使用 WebP 縮圖；點圖可查看原尺寸 WebP。 正背合圖中的兩個視角改為分開展示，原合圖仍保留供驗證。 [來源與校驗關係](display/preview-proof.json)。

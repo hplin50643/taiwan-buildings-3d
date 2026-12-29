@@ -12,12 +12,89 @@ TOP-RIGHT-RETURN-SOURCE-QA是固定pending來源階段快照，最終獨審另�
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="display/preview-current-640.webp" alt="總覽" width="240">](display/preview-current.webp)<br>總覽 | [<img src="display/rear-current-640.webp" alt="背側" width="240">](display/rear-current.webp)<br>背側 | [<img src="display/front-current-640.webp" alt="正面" width="240">](display/front-current.webp)<br>正面 |
-| [<img src="display/back-current-640.webp" alt="背面" width="240">](display/back-current.webp)<br>背面 | [<img src="display/west-current-640.webp" alt="西側" width="240">](display/west-current.webp)<br>西側 | [<img src="display/east-current-640.webp" alt="東側" width="240">](display/east-current.webp)<br>東側 |
-| [<img src="display/top-current-640.webp" alt="頂面" width="240">](display/top-current.webp)<br>頂面 | [<img src="display/entry-detail-current-640.webp" alt="入口階梯" width="240">](display/entry-detail-current.webp)<br>入口階梯 | [<img src="display/facade-detail-current-640.webp" alt="前帶" width="240">](display/facade-detail-current.webp)<br>前帶 |
-| [<img src="display/roof-detail-current-640.webp" alt="頂前緣" width="240">](display/roof-detail-current.webp)<br>頂前緣 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/preview-current-640.webp" alt="總覽" width="240">](display/preview-current.webp)<br>總覽
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-current-640.webp" alt="背側" width="240">](display/rear-current.webp)<br>背側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/front-current-640.webp" alt="正面" width="240">](display/front-current.webp)<br>正面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/back-current-640.webp" alt="背面" width="240">](display/back-current.webp)<br>背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/west-current-640.webp" alt="西側" width="240">](display/west-current.webp)<br>西側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/east-current-640.webp" alt="東側" width="240">](display/east-current.webp)<br>東側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/top-current-640.webp" alt="頂面" width="240">](display/top-current.webp)<br>頂面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry-detail-current-640.webp" alt="入口階梯" width="240">](display/entry-detail-current.webp)<br>入口階梯
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/facade-detail-current-640.webp" alt="前帶" width="240">](display/facade-detail-current.webp)<br>前帶
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/roof-detail-current-640.webp" alt="頂前緣" width="240">](display/roof-detail-current.webp)<br>頂前緣
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 點圖可看全解析度無損 WebP。
 

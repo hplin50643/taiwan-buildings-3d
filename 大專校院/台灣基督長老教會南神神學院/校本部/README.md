@@ -8,9 +8,46 @@
 
 ## 建築模型圖鑑
 
-| 模型 | 模型 | 模型 |
-|---|---|---|
-| [<img src="../../../docs/display/catalog/ttcs-chapel-1957-current-640.webp" alt="禮拜堂1957：實際模型預覽" width="220">](buildings/ttcs-chapel-1957/README.md)<br>**[禮拜堂1957](buildings/ttcs-chapel-1957/README.md)** | [<img src="../../../docs/display/catalog/4971e03db30a5e27a53e02d6-640.webp" alt="本館（巴克禮紀念館）：實際模型預覽" width="220">](buildings/ttcs-barclay-main-hall/README.md)<br>**[本館（巴克禮紀念館）](buildings/ttcs-barclay-main-hall/README.md)** | [<img src="../../../docs/display/catalog/78862d2485778c9b9a04a3fe-640.webp" alt="西校舍1957：實際模型預覽" width="220">](buildings/ttcs-west-school-1957/README.md)<br>**[西校舍1957](buildings/ttcs-west-school-1957/README.md)** |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+模型
+
+</th>
+<th width="33.33%">
+
+模型
+
+</th>
+<th width="33.33%">
+
+模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../docs/display/catalog/ttcs-chapel-1957-current-640.webp" alt="禮拜堂1957：實際模型預覽" width="220">](buildings/ttcs-chapel-1957/README.md)<br>**[禮拜堂1957](buildings/ttcs-chapel-1957/README.md)**
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../docs/display/table-thumbnails/0d64119002166d816c3eed6b.webp" alt="本館（巴克禮紀念館）：實際模型預覽" width="220">](buildings/ttcs-barclay-main-hall/README.md)<br>**[本館（巴克禮紀念館）](buildings/ttcs-barclay-main-hall/README.md)**
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../docs/display/table-thumbnails/e2c848e64f01afb44f3ff722.webp" alt="西校舍1957：實際模型預覽" width="220">](buildings/ttcs-west-school-1957/README.md)<br>**[西校舍1957](buildings/ttcs-west-school-1957/README.md)**
+
+</td>
+</tr>
+</tbody>
+</table>
 
 [禮拜堂模型與完整說明](buildings/ttcs-chapel-1957/README.md) · [STL](buildings/ttcs-chapel-1957/model.stl) · [Blend](buildings/ttcs-chapel-1957/scene.blend) · [來源限制](buildings/ttcs-chapel-1957/sources.json) · [完整QA](buildings/ttcs-chapel-1957/qa-summary.json)
 

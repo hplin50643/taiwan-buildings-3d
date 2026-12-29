@@ -4,12 +4,89 @@
 
 ## 模型預覽
 
-| 模型視角 | 模型視角 | 模型視角 |
-| :---: | :---: | :---: |
-| [<img src="display/preview-640.webp" alt="前斜視" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/970a092b9b101aecc49aae17b99fecbd17018957/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-veterinary-one/preview.png)<br>前斜視 | [<img src="display/rear-640.webp" alt="後斜視" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/970a092b9b101aecc49aae17b99fecbd17018957/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-veterinary-one/rear.png)<br>後斜視 | [<img src="display/front-640.webp" alt="正面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/970a092b9b101aecc49aae17b99fecbd17018957/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-veterinary-one/front.png)<br>正面 |
-| [<img src="display/back-640.webp" alt="背面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/970a092b9b101aecc49aae17b99fecbd17018957/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-veterinary-one/back.png)<br>背面 | [<img src="display/west-640.webp" alt="左側" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/970a092b9b101aecc49aae17b99fecbd17018957/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-veterinary-one/west.png)<br>左側 | [<img src="display/east-640.webp" alt="右側" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/970a092b9b101aecc49aae17b99fecbd17018957/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-veterinary-one/east.png)<br>右側 |
-| [<img src="display/top-640.webp" alt="頂視" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/970a092b9b101aecc49aae17b99fecbd17018957/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-veterinary-one/top.png)<br>頂視 | [<img src="display/entry-detail-640.webp" alt="入口" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/970a092b9b101aecc49aae17b99fecbd17018957/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-veterinary-one/entry-detail.png)<br>入口 | [<img src="display/facade-detail-640.webp" alt="窗帶" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/970a092b9b101aecc49aae17b99fecbd17018957/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-veterinary-one/facade-detail.png)<br>窗帶 |
-| [<img src="display/roof-detail-640.webp" alt="頂帽" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/970a092b9b101aecc49aae17b99fecbd17018957/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-veterinary-one/roof-detail.png)<br>頂帽 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型視角
+
+</th>
+<th width="33.33%" align="center">
+
+模型視角
+
+</th>
+<th width="33.33%" align="center">
+
+模型視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/preview-640.webp" alt="前斜視" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/970a092b9b101aecc49aae17b99fecbd17018957/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-veterinary-one/preview.png)<br>前斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="後斜視" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/970a092b9b101aecc49aae17b99fecbd17018957/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-veterinary-one/rear.png)<br>後斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="正面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/970a092b9b101aecc49aae17b99fecbd17018957/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-veterinary-one/front.png)<br>正面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/back-640.webp" alt="背面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/970a092b9b101aecc49aae17b99fecbd17018957/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-veterinary-one/back.png)<br>背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/west-640.webp" alt="左側" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/970a092b9b101aecc49aae17b99fecbd17018957/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-veterinary-one/west.png)<br>左側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/east-640.webp" alt="右側" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/970a092b9b101aecc49aae17b99fecbd17018957/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-veterinary-one/east.png)<br>右側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="頂視" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/970a092b9b101aecc49aae17b99fecbd17018957/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-veterinary-one/top.png)<br>頂視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry-detail-640.webp" alt="入口" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/970a092b9b101aecc49aae17b99fecbd17018957/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-veterinary-one/entry-detail.png)<br>入口
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/facade-detail-640.webp" alt="窗帶" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/970a092b9b101aecc49aae17b99fecbd17018957/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-veterinary-one/facade-detail.png)<br>窗帶
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/roof-detail-640.webp" alt="頂帽" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/970a092b9b101aecc49aae17b99fecbd17018957/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-veterinary-one/roof-detail.png)<br>頂帽
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 
 ## 材色範圍

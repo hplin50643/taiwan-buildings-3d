@@ -1,15 +1,94 @@
 # 國立中央大學志希館｜有證正面限定材色更新
 
-## 彩色模型預覽
+## 模型預覽
+
+### 彩色模型預覽
 
 **原 2524 三角面、STL／OBJ 與原建模程式均不變，同項目更新、不增加套數。** 本次採「原 2013 入口近似幾何＋後取得、拍攝日期未載之官方照片色族」；不是某一年精確全館復原。只有照片可對應的正面框架／翼牆／窗底分材，最高塔段、圓核心、側後與屋面保持中性未核。
 
-| 整體 | 反向 | 正面 |
-| --- | --- | --- |
-| <img src="preview.webp" alt="整體" width="240"> | <img src="rear.webp" alt="反向" width="240"> | <img src="front.webp" alt="正面" width="240"> |
-| <img src="back.webp" alt="後面" width="240"> | <img src="west.webp" alt="西側" width="240"> | <img src="east.webp" alt="東側" width="240"> |
-| <img src="top.webp" alt="頂面" width="240"> | <img src="entry-detail.webp" alt="入口" width="240"> | <img src="facade-detail.webp" alt="正面細節" width="240"> |
-| <img src="roof-detail.webp" alt="未核頂部" width="240"> |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+整體
+
+</th>
+<th width="33.33%">
+
+反向
+
+</th>
+<th width="33.33%">
+
+正面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/80631357b8e01a7c451f800a.webp" alt="整體" width="240">](<preview.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/80049e9a95cfb0fa2ede7dec.webp" alt="反向" width="240">](<rear.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/fcf014de00e18e181ab2edb8.webp" alt="正面" width="240">](<front.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/81ded1703d29eac2d9b367d7.webp" alt="後面" width="240">](<back.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/4d1f148e5c6101eece0dbc3b.webp" alt="西側" width="240">](<west.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/f37c42da79b673f826f248d2.webp" alt="東側" width="240">](<east.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/24f6f2b0e15a3fa5c80c130d.webp" alt="頂面" width="240">](<top.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/6a2a9c2023c23a1d56d43c20.webp" alt="入口" width="240">](<entry-detail.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/8ffa98e2a6caa9193cf00700.webp" alt="正面細節" width="240">](<facade-detail.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/3d1e4442853bb778bbdf928a.webp" alt="未核頂部" width="240">](<roof-detail.webp>)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 ## 材色範圍與重要不確定性
 
@@ -43,9 +122,46 @@
 
 ## 模型預覽
 
-| 正向 | 背向 | 立面視角 |
-|---|---|---|
-| ![正向](previews/front.webp) | ![背向](previews/rear.webp) | ![立面](previews/elevation.webp) |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+正向
+
+</th>
+<th width="33.33%">
+
+背向
+
+</th>
+<th width="33.33%">
+
+立面視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/539995653264b46ea14d9012.webp" alt="正向" width="240">](<previews/front.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/3ebad4f87b116f8d3c3a2eae.webp" alt="背向" width="240">](<previews/rear.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/86e29131dfcdf8a78d055adc.webp" alt="立面" width="240">](<previews/elevation.webp>)
+
+</td>
+</tr>
+</tbody>
+</table>
 
 此為公開外觀資料研究模型，非測繪、施工或正式切片檔。每棟獨立縮尺，含底座最長150 mm，不能直接當作同一比例校園拼圖。本檔尺寸約 150 × 89 × 108.528 mm。
 

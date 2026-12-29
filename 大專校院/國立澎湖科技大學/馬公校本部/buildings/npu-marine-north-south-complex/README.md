@@ -2,10 +2,55 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![組裝正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>組裝正面 | [![背向](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背向 | [![俯視](appearance/display/top-640.webp)](appearance/previews/top.webp)<br>俯視 |
-| [![拆件示意](appearance/display/exploded-640.webp)](appearance/previews/exploded.webp)<br>拆件示意 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/8d45d8163e76049a66c46712.webp" alt="組裝正面" width="240">](appearance/previews/front.webp)<br>組裝正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/7f05d9e67597ca5a5cb7dfa0.webp" alt="背向" width="240">](appearance/previews/rear.webp)<br>背向
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/eff14fd39659750b7eb1f160.webp" alt="俯視" width="240">](appearance/previews/top.webp)<br>俯視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/f29e32664f73857297bbb4c5.webp" alt="拆件示意" width="240">](appearance/previews/exploded.webp)<br>拆件示意
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 可點縮圖放大。現行無失真 WebP 的 RGBA 像素及尺寸與同一版模型重繪一致。[校驗與原 PNG 固定版本](appearance/display/preview-proof.json)。
 

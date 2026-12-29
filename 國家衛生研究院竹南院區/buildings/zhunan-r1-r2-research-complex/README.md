@@ -3,9 +3,42 @@
 ## 模型預覽
 
 
-| 視角 | 視角 | 視角 |
-| :---: | :---: | :---: |
-| 正面與來源支持區域<br>[<img src="display/front-current-640.webp" alt="正面" width="240">](display/front-current.webp) | 側向窗格／未知遠端中性<br>[<img src="display/rear-current-640.webp" alt="背面" width="240">](display/rear-current.webp) |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+正面與來源支持區域<br>[<img src="../../../docs/display/table-thumbnails/869d031b293c0a5dfbdd5596.webp" alt="正面" width="240">](display/front-current.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+側向窗格／未知遠端中性<br>[<img src="../../../docs/display/table-thumbnails/e7056eba8d995efef2c24c73.webp" alt="背面" width="240">](display/rear-current.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 5 材質外觀版（2026-10-21）
 

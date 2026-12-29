@@ -2,9 +2,38 @@
 
 ## 模型預覽
 
-| 現行代表視角 | 左側幕牆補色細節 |  |
-| :---: | :---: | :---: |
-| <img src="front-current.webp" alt="現行模型正面斜視" width="240"> | <img src="glazed-flank.webp" alt="現行模型二樓左側幕牆" width="240"> |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+現行代表視角
+
+</th>
+<th width="33.33%" align="center">
+
+左側幕牆補色細節
+
+</th>
+<th width="33.33%" align="center"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/04d470249bb13770d1e8cc81.webp" alt="現行模型正面斜視" width="240">](<front-current.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/e97de507dd1b68bfec66472a.webp" alt="現行模型二樓左側幕牆" width="240">](<glazed-flank.webp>)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [彩色 3MF](appearance.3mf) · [Blender 場景](scene.blend) · [幾何 STL（不含色）](model.stl) · [補色驗證](verification.json) · [代表渲染證明](front-render-proof.json) · [現行校驗碼](SHA256SUMS)
 

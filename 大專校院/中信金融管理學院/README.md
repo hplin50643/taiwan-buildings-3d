@@ -6,9 +6,38 @@
 
 ## 建築圖鑑
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [<img src="../../docs/display/catalog/c9836a47c8715ac2adc8cc5b-640.webp" alt="原女生宿舍暨演講廳東南側模型" width="220">](校本部/buildings/ctbc-dormitory-hall-early/README.md)<br>**[原女生宿舍暨演講廳｜早期完工外觀](校本部/buildings/ctbc-dormitory-hall-early/README.md)**<br>平行高翼、大扁拱、前拱列與開放院落<br>200 × 125 × 約58.25 mm |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/d9be75206e8ad4f934d1c8b5.webp" alt="原女生宿舍暨演講廳東南側模型" width="220">](校本部/buildings/ctbc-dormitory-hall-early/README.md)<br>**[原女生宿舍暨演講廳｜早期完工外觀](校本部/buildings/ctbc-dormitory-hall-early/README.md)**<br>平行高翼、大扁拱、前拱列與開放院落<br>200 × 125 × 約58.25 mm
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [完整模型、正反並排預覽與下載](校本部/buildings/ctbc-dormitory-hall-early/README.md) · [來源摘要](inventory/sources/ctbc-dormitory-hall-early-source-summary.md) · [QA摘要](inventory/qa/ctbc-dormitory-hall-early-review.md)
 

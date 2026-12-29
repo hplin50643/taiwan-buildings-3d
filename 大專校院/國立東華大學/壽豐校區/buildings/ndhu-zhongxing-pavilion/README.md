@@ -2,10 +2,59 @@
 
 ## 模型預覽
 
-| <a name="五個實際網格視角"></a>五個實際網格視角 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="display/front-640.webp" alt="忠興亭實際模型" width="240">](previews/front.webp)<br>正斜視 | [<img src="display/rear-640.webp" alt="後斜視" width="240">](previews/rear.webp)<br>後斜視 | [<img src="display/elevation-640.webp" alt="正立面" width="240">](previews/elevation.webp)<br>正立面 |
-| [<img src="display/top-640.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視 | [<img src="display/left_oblique-640.webp" alt="側斜視：兩葉低梁與開放曲腿" width="240">](previews/left_oblique.webp)<br>側斜視：兩葉低梁與開放曲腿 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+<a name="五個實際網格視角"></a>五個實際網格視角
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/9804624d3fe10b8fce784c62.webp" alt="忠興亭實際模型" width="240">](previews/front.webp)<br>正斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/0e568e4c258dd0f36f74241a.webp" alt="後斜視" width="240">](previews/rear.webp)<br>後斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/91149444268c0efc3a84cedb.webp" alt="正立面" width="240">](previews/elevation.webp)<br>正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/a757bb1ca18cf44d82c06e09.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/9e347cac3b1882c36e79b132.webp" alt="側斜視：兩葉低梁與開放曲腿" width="240">](previews/left_oblique.webp)<br>側斜視：兩葉低梁與開放曲腿
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 依校方兩張完整照片獨立建模，呈現東湖旁「忠興亭／東華之眼」的**兩片向外上揚半橢圓葉、共用直徑低梁、四支寬曲腿與開放亭下空間**。不是兩個完整橢圓盤，也不是完整景觀場地或精密測繪成果。
 頁面使用 WebP 縮圖；點圖可查看原尺寸無失真 WebP。[現行大圖校驗](display/full-size-webp-proof.json)・[縮圖來源紀錄](display/preview-proof.json)。

@@ -2,10 +2,63 @@
 
 ## 模型預覽
 
-| 視角 | 視角 | 視角 |
-| :---: | :---: | :---: |
-| [<img src="previews/front-current.webp" alt="正面斜視" width="240">](previews/front-current.webp)<br>正面斜視 | [<img src="previews/rear-current.webp" alt="背面斜視" width="240">](previews/rear-current.webp)<br>背面斜視 | [<img src="previews/front-elevation-current.webp" alt="正面立面" width="240">](previews/front-elevation-current.webp)<br>正面立面 |
-| [<img src="previews/rear-elevation-current.webp" alt="背面立面" width="240">](previews/rear-elevation-current.webp)<br>背面立面 | [<img src="previews/right-end-current.webp" alt="右側立面" width="240">](previews/right-end-current.webp)<br>右側立面 | [<img src="previews/top-current.webp" alt="俯視" width="240">](previews/top-current.webp)<br>俯視 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/bded6154692871a64252a89e.webp" alt="正面斜視" width="240">](previews/front-current.webp)<br>正面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/7afcf129d01118de69e9283b.webp" alt="背面斜視" width="240">](previews/rear-current.webp)<br>背面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/9b258f5e05c87c3bf4b4d4d3.webp" alt="正面立面" width="240">](previews/front-elevation-current.webp)<br>正面立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/e1616c425d76e1fc46e94838.webp" alt="背面立面" width="240">](previews/rear-elevation-current.webp)<br>背面立面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/0ce7a524bf8347ac7268f1b1.webp" alt="右側立面" width="240">](previews/right-end-current.webp)<br>右側立面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/001a92a41f1f172ea1227adc.webp" alt="俯視" width="240">](previews/top-current.webp)<br>俯視
+
+</td>
+</tr>
+</tbody>
+</table>
 
 **既有模型材質升級：新增建築 0、幾何變更 0。** 原版 `model.stl` 的 3,618 三角面與全部位元保持不變；150 × 106 × 約 103.2 mm。現行共 160 面有材料色：沿用原 158 面，另在瞭望臺的一小段側牆延續暖白灰泥。其餘 3,458 面仍標為未知中性灰，**不是完整復色或 2026 現況復原**。
 

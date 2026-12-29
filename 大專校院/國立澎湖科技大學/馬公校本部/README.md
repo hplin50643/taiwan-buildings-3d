@@ -6,9 +6,46 @@
 
 ## 模型圖鑑
 
-| 圖書資訊大樓圓弧入口前段（有限配色） | 實驗大樓入口門廊暨前兩層立面段 | 海洋科技大樓南北棟與二樓連廊 |
-|---|---|---|
-| [<img src="buildings/npu-library-rotunda-front/appearance/display/front-640.webp" alt="圖資圓弧段" width="220">](buildings/npu-library-rotunda-front/) | [<img src="buildings/npu-laboratory-entrance/display/front-640.webp" alt="實驗入口段" width="220">](buildings/npu-laboratory-entrance/) | [<img src="buildings/npu-marine-north-south-complex/appearance/display/front-640.webp" alt="海科南北棟與架空橋" width="220">](buildings/npu-marine-north-south-complex/) |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+圖書資訊大樓圓弧入口前段（有限配色）
+
+</th>
+<th width="33.33%">
+
+實驗大樓入口門廊暨前兩層立面段
+
+</th>
+<th width="33.33%">
+
+海洋科技大樓南北棟與二樓連廊
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../docs/display/table-thumbnails/bd46dbad53ef9b702752cbd7.webp" alt="圖資圓弧段" width="220">](buildings/npu-library-rotunda-front/)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../docs/display/table-thumbnails/7acc2612df4c922d91f09473.webp" alt="實驗入口段" width="220">](buildings/npu-laboratory-entrance/)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../docs/display/table-thumbnails/8d45d8163e76049a66c46712.webp" alt="海科南北棟與架空橋" width="220">](buildings/npu-marine-north-south-complex/)
+
+</td>
+</tr>
+</tbody>
+</table>
 
 前兩件均非整館：圖資後塔未含、2026設備方案未證實完工；實驗大樓高層退縮窗帶、山牆、後翼與整棟屋面未含。海科北4F／南3F／轉折二樓架空橋與單層會議廳合計一包；2018校圖與未定日照片支持歷史配置，比例與未見細節有估計，不稱2026現況。海科8種STL／10件，數位幾何與有界切片條件GO，短懸挑／尖端／brim／膠合仍需真機試印與乾組；未驗四噴頭列印。
 

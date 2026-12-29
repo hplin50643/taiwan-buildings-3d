@@ -4,10 +4,55 @@
 
 點擊 WebP 縮圖可開啟原尺寸 WebP。原始 PNG、渲染證據及重建命令見[歷史重建與 QA](qa/README.md#使用既有工具重建)。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="../../../../../docs/display/catalog/354711db2458ccb1a15dc1e0-640.webp" alt="七柱三門與弧形入口" width="240">](previews/front.webp?raw=true)<br>八材質中央局部外觀 | [<img src="display/rear-640.webp" alt="背板僅為模型封閉面" width="240">](previews/rear.webp?raw=true)<br>背部與側向裁切界面 | [<img src="display/top-640.webp" alt="弧形局部與低階平台" width="240">](previews/top.webp?raw=true)<br>俯視：估計曲率與段落範圍 |
-| [<img src="display/exploded-640.webp" alt="台座、七柱、後板與弧簷" width="240">](previews/exploded.webp?raw=true)<br>四種零件／十實件，非列印排版 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/d80ca271e988fdb52905a9b1.webp" alt="七柱三門與弧形入口" width="240">](previews/front.webp?raw=true)<br>八材質中央局部外觀
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/461f75b1afda4e969eb1327e.webp" alt="背板僅為模型封閉面" width="240">](previews/rear.webp?raw=true)<br>背部與側向裁切界面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/47c589712a0f1cdc40cca4c1.webp" alt="弧形局部與低階平台" width="240">](previews/top.webp?raw=true)<br>俯視：估計曲率與段落範圍
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/873ddf8f4a1a560b63334eb6.webp" alt="台座、七柱、後板與弧簷" width="240">](previews/exploded.webp?raw=true)<br>四種零件／十實件，非列印排版
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 依兩張互補實景照片製作的**中央局部外觀模型**，選取連續七柱、六柱間與三處入口，含弧簷及近前低階平台。左右、背部與頂部均為明示裁切面；不是完整柱廊、整棟教學樓或全校模型。外觀、幾何與八材質配色完成，**尚未 FFF 切片、實體試印或試合，不能視為已驗證可印檔**。
 

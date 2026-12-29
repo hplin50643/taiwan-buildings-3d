@@ -2,10 +2,59 @@
 
 ## 模型預覽
 
-| <a name="五張實際網格預覽"></a>五張實際網格預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="display/front-640.webp" alt="蜷蜷亭實際交付網格" width="240">](previews/front.webp)<br>正斜視 | [<img src="display/rear-640.webp" alt="反側" width="240">](previews/rear.webp)<br>反側 | [<img src="display/elevation-640.webp" alt="正投影" width="240">](previews/elevation.webp)<br>正投影 |
-| [<img src="display/top-640.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視 | [<img src="display/left_oblique-640.webp" alt="左斜視" width="240">](previews/left_oblique.webp)<br>左斜視 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+<a name="五張實際網格預覽"></a>五張實際網格預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/a97c5ca2bc7ed3849befc9a6.webp" alt="蜷蜷亭實際交付網格" width="240">](previews/front.webp)<br>正斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/0b306ace719bb1d1e61002ac.webp" alt="反側" width="240">](previews/rear.webp)<br>反側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/6bdef56d234d715d49790133.webp" alt="正投影" width="240">](previews/elevation.webp)<br>正投影
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/d9103a7a91eea8e97331e2eb.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/8c43120e447d52503c01d432.webp" alt="左斜視" width="240">](previews/left_oblique.webp)<br>左斜視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 頁面使用現行模型的 WebP 縮圖；點圖可查看同一視角的原尺寸無損 WebP。[縮圖來源與校驗](display/preview-proof.json)；[原尺寸像素校驗與歷史 PNG](qa/preview-webp.json)。原創模型渲染及其縮圖依[原授權](LICENSE)提供。
 

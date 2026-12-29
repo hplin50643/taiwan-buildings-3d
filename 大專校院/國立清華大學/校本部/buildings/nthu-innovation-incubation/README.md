@@ -1,3 +1,62 @@
+# 國立清華大學｜創新育成中心
+
+## 模型預覽
+
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/1f1136ec3833857f3d5bc1a4.webp" alt="正面" width="240">](display/front.webp)<br>正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/7315a705aaed6b06533fc4d2.webp" alt="背面" width="240">](display/rear.webp)<br>背面，未確認的外牆與屋頂維持中性
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/ac343f81e026424ed1e628ab.webp" alt="正立面" width="240">](display/elevation.webp)<br>正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/a2d98f6afc6935db7968cd00.webp" alt="頂視" width="240">](display/top.webp)<br>頂視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/e2c089e5b6c35766922740a1.webp" alt="側面" width="240">](display/side.webp)<br>側面
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
+
 ## 本次高棟磚框淺內返補色
 
 本版僅新增4個原中性完整三角：上部左右磚框的淺內返 x=±61.75、y=14.5..16、z=38..101，延用既有磚色 `#B7866D`。重新親看九典官方湖側完整照片，磚框內返屬同一可見磚系統；原模型1.5mm淺深及框比例仍為近似，同構件延伸不代表精密照片註冊或2026現況。拍攝日期仍未知，照片只作私人研究、不收入包。
@@ -8,15 +67,7 @@
 
 ## 原版歷史說明（下方統計為前版；本次只新增四個磚框淺內返面）
 
-# 國立清華大學｜創新育成中心
-
-## 模型預覽
-
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正面](display/front-640.webp)](display/front.webp)<br>正面 | [![背面](display/rear-640.webp)](display/rear.webp)<br>背面，未確認的外牆與屋頂維持中性 | [![正立面](display/elevation-640.webp)](display/elevation.webp)<br>正立面 |
-| [![頂視](display/top-640.webp)](display/top.webp)<br>頂視 | [![側面](display/side-640.webp)](display/side.webp)<br>側面 | |
+[查看模型預覽](#模型預覽)。
 
 ## 湖側磚框與低翼簷前臉限域配色（2026-10-22）
 

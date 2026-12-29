@@ -6,12 +6,89 @@
 
 ## 建築模型圖鑑
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [<img src="壽豐校區/buildings/ndhu-management-courtyard/display/front-640.webp" alt="管理學院四翼中庭南東側" width="220">](壽豐校區/buildings/ndhu-management-courtyard/README.md)<br>**[管理學院四翼中庭外觀（2017–2021 參考版）](壽豐校區/buildings/ndhu-management-courtyard/README.md)**<br>[STL、Blend、來源與正背／頂視](壽豐校區/buildings/ndhu-management-courtyard/) | [<img src="壽豐校區/buildings/ndhu-arts-a-wing-tower-segment/display/front-640.webp" alt="藝術學院 A 棟折翼與高塔段正面" width="220">](壽豐校區/buildings/ndhu-arts-a-wing-tower-segment/README.md)<br>**[藝術學院 A 棟折翼與高塔段（2021 參考版）](壽豐校區/buildings/ndhu-arts-a-wing-tower-segment/README.md)**<br>[STL、Blend、來源與正背／頂視](壽豐校區/buildings/ndhu-arts-a-wing-tower-segment/) | [<img src="壽豐校區/buildings/ndhu-science-three-courtyard/display/front-640.webp" alt="理工三館四翼院落主入口" width="220">](壽豐校區/buildings/ndhu-science-three-courtyard/README.md)<br>**[理工三館四翼院落外觀（2012–2017 參考版）](壽豐校區/buildings/ndhu-science-three-courtyard/README.md)**<br>[STL、Blend、來源與正背／頂視](壽豐校區/buildings/ndhu-science-three-courtyard/) |
-| [<img src="壽豐校區/buildings/ndhu-administration-courtyard/display/front-640.webp" alt="行政大樓主要入口" width="220">](壽豐校區/buildings/ndhu-administration-courtyard/README.md)<br>**[行政大樓與北側廊亭（2006–2020 參考版）](壽豐校區/buildings/ndhu-administration-courtyard/README.md)**<br>[STL、Blend、來源與正背／頂視](壽豐校區/buildings/ndhu-administration-courtyard/) | [<img src="壽豐校區/buildings/ndhu-humanities-two-octagonal-courtyard/display/front-640.webp" alt="人社二館八角高塔與入口" width="220">](壽豐校區/buildings/ndhu-humanities-two-octagonal-courtyard/README.md)<br>**[人社二館八角高塔與院落（2006–2017 參考版）](壽豐校區/buildings/ndhu-humanities-two-octagonal-courtyard/README.md)**<br>[STL、Blend、來源與正背／頂視](壽豐校區/buildings/ndhu-humanities-two-octagonal-courtyard/) | [<img src="壽豐校區/buildings/ndhu-library-a-wing-tower/display/front-640.webp" alt="模型預覽" width="220">](壽豐校區/buildings/ndhu-library-a-wing-tower/README.md)<br>**[圖資大樓A棟與塔樓（2000–2020歷史外觀參考）](壽豐校區/buildings/ndhu-library-a-wing-tower/)**<br>[STL、Blend、來源與正背／頂視](壽豐校區/buildings/ndhu-library-a-wing-tower/) |
-| [<img src="壽豐校區/buildings/ndhu-education-courtyard-bell-pavilion/display/front-640.webp" alt="模型預覽" width="220">](壽豐校區/buildings/ndhu-education-courtyard-bell-pavilion/README.md)<br>**[花師教育學院四翼院落與鐸鐘蓮花亭（2011–2021參考版）](壽豐校區/buildings/ndhu-education-courtyard-bell-pavilion/)**<br>[STL、Blend、來源與正背／頂視](壽豐校區/buildings/ndhu-education-courtyard-bell-pavilion/) | [<img src="壽豐校區/buildings/ndhu-zhongxing-pavilion/display/front-640.webp" alt="國立東華大學｜壽豐校區｜忠興亭有界亭架外觀近似：實際模型預覽" width="220">](壽豐校區/buildings/ndhu-zhongxing-pavilion/README.md)<br>**[國立東華大學｜壽豐校區｜忠興亭有界亭架外觀近似](壽豐校區/buildings/ndhu-zhongxing-pavilion/README.md)** | [<img src="壽豐校區/buildings/ndhu-landscape-bridge/display/front-640.webp" alt="國立東華大學壽豐校區景觀橋：實際模型預覽" width="220">](壽豐校區/buildings/ndhu-landscape-bridge/README.md)<br>**[國立東華大學壽豐校區景觀橋](壽豐校區/buildings/ndhu-landscape-bridge/README.md)** |
-| [<img src="花蓮市區/buildings/ndhu-artopia-exterior-study/display/front-640.webp" alt="國立東華大學藝托邦藝文空間｜來源有限的簡化外觀研究模型：實際模型預覽" width="220">](花蓮市區/buildings/ndhu-artopia-exterior-study/README.md)<br>**[國立東華大學藝托邦藝文空間｜來源有限的簡化外觀研究模型](花蓮市區/buildings/ndhu-artopia-exterior-study/README.md)** |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/ddb516735529645f5f3dd02e.webp" alt="管理學院四翼中庭南東側" width="220">](壽豐校區/buildings/ndhu-management-courtyard/README.md)<br>**[管理學院四翼中庭外觀（2017–2021 參考版）](壽豐校區/buildings/ndhu-management-courtyard/README.md)**<br>[STL、Blend、來源與正背／頂視](壽豐校區/buildings/ndhu-management-courtyard/)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/a6fb9fb1f0ec3334d1d98ead.webp" alt="藝術學院 A 棟折翼與高塔段正面" width="220">](壽豐校區/buildings/ndhu-arts-a-wing-tower-segment/README.md)<br>**[藝術學院 A 棟折翼與高塔段（2021 參考版）](壽豐校區/buildings/ndhu-arts-a-wing-tower-segment/README.md)**<br>[STL、Blend、來源與正背／頂視](壽豐校區/buildings/ndhu-arts-a-wing-tower-segment/)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/8161e22459c6f9fe12fa66d8.webp" alt="理工三館四翼院落主入口" width="220">](壽豐校區/buildings/ndhu-science-three-courtyard/README.md)<br>**[理工三館四翼院落外觀（2012–2017 參考版）](壽豐校區/buildings/ndhu-science-three-courtyard/README.md)**<br>[STL、Blend、來源與正背／頂視](壽豐校區/buildings/ndhu-science-three-courtyard/)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/c12fa23e8e7fa12c739de7c5.webp" alt="行政大樓主要入口" width="220">](壽豐校區/buildings/ndhu-administration-courtyard/README.md)<br>**[行政大樓與北側廊亭（2006–2020 參考版）](壽豐校區/buildings/ndhu-administration-courtyard/README.md)**<br>[STL、Blend、來源與正背／頂視](壽豐校區/buildings/ndhu-administration-courtyard/)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/ad8806f9defa357a3a17185b.webp" alt="人社二館八角高塔與入口" width="220">](壽豐校區/buildings/ndhu-humanities-two-octagonal-courtyard/README.md)<br>**[人社二館八角高塔與院落（2006–2017 參考版）](壽豐校區/buildings/ndhu-humanities-two-octagonal-courtyard/README.md)**<br>[STL、Blend、來源與正背／頂視](壽豐校區/buildings/ndhu-humanities-two-octagonal-courtyard/)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/a46cf5b5492d439881106493.webp" alt="模型預覽" width="220">](壽豐校區/buildings/ndhu-library-a-wing-tower/README.md)<br>**[圖資大樓A棟與塔樓（2000–2020歷史外觀參考）](壽豐校區/buildings/ndhu-library-a-wing-tower/)**<br>[STL、Blend、來源與正背／頂視](壽豐校區/buildings/ndhu-library-a-wing-tower/)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/ff804f63f1768a78abd6abbd.webp" alt="模型預覽" width="220">](壽豐校區/buildings/ndhu-education-courtyard-bell-pavilion/README.md)<br>**[花師教育學院四翼院落與鐸鐘蓮花亭（2011–2021參考版）](壽豐校區/buildings/ndhu-education-courtyard-bell-pavilion/)**<br>[STL、Blend、來源與正背／頂視](壽豐校區/buildings/ndhu-education-courtyard-bell-pavilion/)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/9804624d3fe10b8fce784c62.webp" alt="國立東華大學｜壽豐校區｜忠興亭有界亭架外觀近似：實際模型預覽" width="220">](壽豐校區/buildings/ndhu-zhongxing-pavilion/README.md)<br>**[國立東華大學｜壽豐校區｜忠興亭有界亭架外觀近似](壽豐校區/buildings/ndhu-zhongxing-pavilion/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/9a1060723643b5571bd5513b.webp" alt="國立東華大學壽豐校區景觀橋：實際模型預覽" width="220">](壽豐校區/buildings/ndhu-landscape-bridge/README.md)<br>**[國立東華大學壽豐校區景觀橋](壽豐校區/buildings/ndhu-landscape-bridge/README.md)**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="花蓮市區/buildings/ndhu-artopia-exterior-study/display/front-640.webp" alt="國立東華大學藝托邦藝文空間｜來源有限的簡化外觀研究模型：實際模型預覽" width="220">](花蓮市區/buildings/ndhu-artopia-exterior-study/README.md)<br>**[國立東華大學藝托邦藝文空間｜來源有限的簡化外觀研究模型](花蓮市區/buildings/ndhu-artopia-exterior-study/README.md)**
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 - [壽豐校區](壽豐校區/)
 - [美崙校區／東華創新研究園區](美崙校區/)

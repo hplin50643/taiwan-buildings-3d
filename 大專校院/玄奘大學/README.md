@@ -8,9 +8,42 @@
 
 ## 建築模型圖鑑
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [![圖書資訊綜合大樓：實際模型預覽](香山校本部/buildings/hcu-library-information-building/previews/display-webp/front-640.webp)](香山校本部/buildings/hcu-library-information-building/previews/display-webp/README.md)<br>**[圖書資訊綜合大樓](香山校本部/buildings/hcu-library-information-building/README.md)** | [<img src="香山校本部/buildings/hcu-hsuan-fo-hall/display/front-640.webp" alt="慈恩精舍選佛場：實際模型預覽" width="220">](香山校本部/buildings/hcu-hsuan-fo-hall/README.md)<br>**[慈恩精舍選佛場](香山校本部/buildings/hcu-hsuan-fo-hall/README.md)** |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="香山校本部/buildings/hcu-library-information-building/previews/display-webp/front-640.webp" alt="圖書資訊綜合大樓：實際模型預覽" width="220">](香山校本部/buildings/hcu-library-information-building/previews/display-webp/README.md)<br>**[圖書資訊綜合大樓](香山校本部/buildings/hcu-library-information-building/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/b31581a7ea3749da727f246d.webp" alt="慈恩精舍選佛場：實際模型預覽" width="220">](香山校本部/buildings/hcu-hsuan-fo-hall/README.md)<br>**[慈恩精舍選佛場](香山校本部/buildings/hcu-hsuan-fo-hall/README.md)**
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 數位審核紀錄見隨附報告；是否正式發布以統一發布清單為準。模型採 2022 年光電併聯後的厚背棚外形，結合 2013／2018 刊載的立面實照，是跨年有界近似；厚背棚不是原始裸屋頂。T 形主體、入口兩方柱與厚簷為核心，P2 低坡端面別仍是中高信心候選、非唯一確證。長主翼未知窗列保守省略。
 

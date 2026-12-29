@@ -4,12 +4,89 @@
 
 ## 模型預覽
 
-| 局部材色預覽 | 局部材色預覽 | 局部材色預覽 |
-| :---: | :---: | :---: |
-| <img src="front-oblique.webp" alt="前斜視" width="240"> | <img src="rear-oblique.webp" alt="後斜視" width="240"> | <img src="front.webp" alt="正面" width="240"> |
-| <img src="back.webp" alt="背面" width="240"> | <img src="west.webp" alt="左側" width="240"> | <img src="east.webp" alt="右側" width="240"> |
-| <img src="top.webp" alt="頂視" width="240"> | <img src="entry-detail.webp" alt="入口石階" width="240"> | <img src="facade-detail.webp" alt="前石框" width="240"> |
-| <img src="roof-detail.webp" alt="未完成屋瓦材色" width="240"> | | |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+局部材色預覽
+
+</th>
+<th width="33.33%" align="center">
+
+局部材色預覽
+
+</th>
+<th width="33.33%" align="center">
+
+局部材色預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/6bd671f10bc6deab2c5b157e.webp" alt="前斜視" width="240">](<front-oblique.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/c0a1c9700d79209f4a81285d.webp" alt="後斜視" width="240">](<rear-oblique.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/0f5d9c514cea0c21f3fb7cbc.webp" alt="正面" width="240">](<front.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/ec71d5a35aa2f211287bd12c.webp" alt="背面" width="240">](<back.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/93863fa74a2dc1cac63d3dbd.webp" alt="左側" width="240">](<west.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/12c3646aa8337e39ad089cb0.webp" alt="右側" width="240">](<east.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/89e9decc8aeab1473072280b.webp" alt="頂視" width="240">](<top.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/7d8ac42af43077c512a259e5.webp" alt="入口石階" width="240">](<entry-detail.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/56b0a48915aee75d3104f89d.webp" alt="前石框" width="240">](<facade-detail.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/15612d4bccf0267d6e0c5f5e.webp" alt="未完成屋瓦材色" width="240">](<roof-detail.webp>)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 十張無損 WebP 由同一局部材色場景渲染；其中三張細部圖為裁切視角。原 PNG 與凍結文件見[固定交付版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/cd2698cb09b3b73d7e4ce5ea46304c1f1f1d8ef6/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/penghu-tianhou-temple)。
 

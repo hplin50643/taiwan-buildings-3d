@@ -6,9 +6,42 @@
 
 ## 建築模型圖鑑
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [<img src="霧峰校本部/buildings/asia-modern-museum/front-current-640.webp" alt="現代美術館正面" width="220">](霧峰校本部/buildings/asia-modern-museum/README.md)<br>**[亞洲大學附屬現代美術館](霧峰校本部/buildings/asia-modern-museum/)**<br>[局部材色3MF](霧峰校本部/buildings/asia-modern-museum/appearance.3mf) · [範圍與限制](霧峰校本部/buildings/asia-modern-museum/README.md) | [<img src="../../docs/display/catalog/d6bfdd5d43bcf563d556cf03-640.webp" alt="行政大樓暨圖書館：歷史資料外觀近似" width="220">](霧峰校本部/buildings/asia-administration-library/README.md)<br>**[行政大樓暨圖書館｜歷史資料綜合外觀近似版](霧峰校本部/buildings/asia-administration-library/README.md)** |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="霧峰校本部/buildings/asia-modern-museum/front-current-640.webp" alt="現代美術館正面" width="220">](霧峰校本部/buildings/asia-modern-museum/README.md)<br>**[亞洲大學附屬現代美術館](霧峰校本部/buildings/asia-modern-museum/)**<br>[局部材色3MF](霧峰校本部/buildings/asia-modern-museum/appearance.3mf) · [範圍與限制](霧峰校本部/buildings/asia-modern-museum/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/d6bfdd5d43bcf563d556cf03-640.webp" alt="行政大樓暨圖書館：歷史資料外觀近似" width="220">](霧峰校本部/buildings/asia-administration-library/README.md)<br>**[行政大樓暨圖書館｜歷史資料綜合外觀近似版](霧峰校本部/buildings/asia-administration-library/README.md)**
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 - 其他建物
 - 尚未納入

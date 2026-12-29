@@ -8,16 +8,149 @@
 
 同一個有限補色模型重繪核對。點圖可開啟 1200 × 900 無損 WebP。
 
-| 視角 | 視角 | 視角 |
-| :---: | :---: | :---: |
-| [<img src="../../docs/display/catalog/6e4c9fcb21d266d21ce215c9-640.webp" alt="正面斜視" width="240">](display/preview.webp) | [<img src="display/rear-640.webp" alt="背面斜視" width="240">](display/rear.webp) | [<img src="display/front-640.webp" alt="正立面" width="240">](display/front.webp) |
-| 正面斜視 | 背面斜視 | 正立面 |
-| [<img src="display/back-640.webp" alt="背立面" width="240">](display/back.webp) | [<img src="display/west-640.webp" alt="西側" width="240">](display/west.webp) | [<img src="display/east-640.webp" alt="東側" width="240">](display/east.webp) |
-| 背立面 | 西側 | 東側 |
-| [<img src="display/top-640.webp" alt="頂視" width="240">](display/top.webp) | [<img src="display/entry-detail-640.webp" alt="前方玻璃帶近景" width="240">](display/entry-detail.webp) | [<img src="display/facade-detail-640.webp" alt="窗帶與外框近景" width="240">](display/facade-detail.webp) |
-| 頂視 | 前方玻璃帶近景 | 窗帶與外框近景 |
-| [<img src="display/roof-detail-640.webp" alt="屋皮與座席近景" width="240">](display/roof-detail.webp) |  |  |
-| 屋皮與座席近景 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/6e4c9fcb21d266d21ce215c9-640.webp" alt="正面斜視" width="240">](display/preview.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="背面斜視" width="240">](display/rear.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="正立面" width="240">](display/front.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+正面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+背面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/back-640.webp" alt="背立面" width="240">](display/back.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/west-640.webp" alt="西側" width="240">](display/west.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/east-640.webp" alt="東側" width="240">](display/east.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+背立面
+
+</td>
+<td width="33.33%" align="center">
+
+西側
+
+</td>
+<td width="33.33%" align="center">
+
+東側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="頂視" width="240">](display/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry-detail-640.webp" alt="前方玻璃帶近景" width="240">](display/entry-detail.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/facade-detail-640.webp" alt="窗帶與外框近景" width="240">](display/facade-detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+頂視
+
+</td>
+<td width="33.33%" align="center">
+
+前方玻璃帶近景
+
+</td>
+<td width="33.33%" align="center">
+
+窗帶與外框近景
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/roof-detail-640.webp" alt="屋皮與座席近景" width="240">](display/roof-detail.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+屋皮與座席近景
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 材色範圍
 - 同 `weiwuying` 項目、count_delta=0；原 38690 三角面及座標不變。原 ASCII `model.stl` 與 `build_model.py` 位元組保留；原包無 OBJ，不虛稱有保留 OBJ。不新增或分割幾何。

@@ -8,7 +8,60 @@
 
 ## 模型預覽
 
-| 視角 | 視角 | 視角 |
-| :---: | :---: | :---: |
-| [<img src="color-front-640.webp" alt="前斜視／正面" width="240">](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-science/previews/color-20261118/front.webp)<br>前斜視／正面 | [<img src="rear-640.webp" alt="後斜視" width="240">](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-science/previews/rear.webp)<br>後斜視 | [<img src="elevation-640.webp" alt="立面" width="240">](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-science/previews/elevation.webp)<br>立面 |
-| [<img src="top-640.webp" alt="頂視" width="240">](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-science/previews/top.webp)<br>頂視 | [<img src="left-640.webp" alt="左側" width="240">](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-science/previews/left.webp)<br>左側 | [<img src="right-640.webp" alt="右側" width="240">](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-science/previews/right.webp)<br>右側 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../table-thumbnails/8a40b63a2b0f3fbb30842d04.webp" alt="前斜視／正面" width="240">](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-science/previews/color-20261118/front.webp)<br>前斜視／正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../table-thumbnails/8436abaf98314121ef42ae6a.webp" alt="後斜視" width="240">](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-science/previews/rear.webp)<br>後斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../table-thumbnails/48edc3964231d9e6950dc26f.webp" alt="立面" width="240">](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-science/previews/elevation.webp)<br>立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../table-thumbnails/889e9c22dd618438894de155.webp" alt="頂視" width="240">](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-science/previews/top.webp)<br>頂視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../table-thumbnails/4d6237458ec2f4175b170de0.webp" alt="左側" width="240">](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-science/previews/left.webp)<br>左側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../table-thumbnails/c0265cb8ae7575d2ff8725aa.webp" alt="右側" width="240">](../../../../大專校院/國立臺北教育大學/臺北校區/buildings/ntue-science/previews/right.webp)<br>右側
+
+</td>
+</tr>
+</tbody>
+</table>

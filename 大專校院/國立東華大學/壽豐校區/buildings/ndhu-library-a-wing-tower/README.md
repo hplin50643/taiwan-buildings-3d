@@ -2,10 +2,55 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="display/front-640.webp" alt="南側與前庭" width="240">](previews/front.webp)<br>南側與前庭 | [<img src="display/rear-640.webp" alt="北側與平頂退階（不含 B 棟）" width="240">](previews/rear.webp)<br>北側與平頂退階（不含 B 棟） | [<img src="display/top-640.webp" alt="頂視" width="240">](previews/top.webp)<br>頂視 |
-| [<img src="display/front-elevation-640.webp" alt="南側正立面" width="240">](previews/front-elevation.webp)<br>南側正立面 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/a46cf5b5492d439881106493.webp" alt="南側與前庭" width="240">](previews/front.webp)<br>南側與前庭
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/75a189275de469da5b162630.webp" alt="北側與平頂退階（不含 B 棟）" width="240">](previews/rear.webp)<br>北側與平頂退階（不含 B 棟）
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/35eab298468068c49fe9cb86.webp" alt="頂視" width="240">](previews/top.webp)<br>頂視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/ce61ea87b6057efd8bb67ff0.webp" alt="南側正立面" width="240">](previews/front-elevation.webp)<br>南側正立面
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 國立東華大學壽豐校區圖書館。依官方A1–6F平面及多角度實拍自建的參數化外觀近似，完整排除B棟資訊中心長條量體。沒有擷取現成3D mesh；全校及全國仍未完成。
 

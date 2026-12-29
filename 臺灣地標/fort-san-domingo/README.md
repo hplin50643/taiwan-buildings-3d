@@ -2,9 +2,46 @@
 
 ## 模型預覽
 
-| 前斜視代表圖 | 後斜視 | 東北角樓補色細節 |
-| :---: | :---: | :---: |
-| <img src="front-current.webp" alt="現行前斜視" width="240"> | <img src="rear-current.webp" alt="現行後斜視" width="240"> | <img src="northeast-turret.webp" alt="現行東北角樓北向" width="240"> |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+前斜視代表圖
+
+</th>
+<th width="33.33%" align="center">
+
+後斜視
+
+</th>
+<th width="33.33%" align="center">
+
+東北角樓補色細節
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/37da7cb24d1094093c64a434.webp" alt="現行前斜視" width="240">](<front-current.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/153ef44f33f106b003ee5912.webp" alt="現行後斜視" width="240">](<rear-current.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/c7517b03868244d178e02d7b.webp" alt="現行東北角樓北向" width="240">](<northeast-turret.webp>)
+
+</td>
+</tr>
+</tbody>
+</table>
 
 [彩色 3MF](appearance.3mf) · [可編輯 Blender](scene.blend) · [STL（無材色）](model.stl) · [逐面驗證](verification.json) · [渲染來源與視角](render-proof.json) · [校驗版本](CHECKSUM-SCOPE.md)
 

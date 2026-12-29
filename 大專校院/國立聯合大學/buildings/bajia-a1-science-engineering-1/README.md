@@ -2,9 +2,46 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="appearance/display/front-640.webp" alt="七材質外觀主版正面" width="240">](appearance/previews/front.webp)<br>正面 | [<img src="appearance/display/rear-640.webp" alt="七材質外觀主版背面" width="240">](appearance/previews/rear.webp)<br>背面 | [<img src="appearance/display/roof-640.webp" alt="七材質外觀主版屋面與太陽能板" width="240">](appearance/previews/roof.webp)<br>屋面與太陽能板 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="appearance/display/front-640.webp" alt="七材質外觀主版正面" width="240">](appearance/previews/front.webp)<br>正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="appearance/display/rear-640.webp" alt="七材質外觀主版背面" width="240">](appearance/previews/rear.webp)<br>背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="appearance/display/roof-640.webp" alt="七材質外觀主版屋面與太陽能板" width="240">](appearance/previews/roof.webp)<br>屋面與太陽能板
+
+</td>
+</tr>
+</tbody>
+</table>
 
 依國立聯合大學公開校園地圖及外觀照片製作的近似建築模型，包含 A1a、A1b、A1c 所屬建築群。不是測繪模型，亦未做實體試印。
 

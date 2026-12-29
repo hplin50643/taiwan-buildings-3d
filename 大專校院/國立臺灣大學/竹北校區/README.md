@@ -6,6 +6,35 @@
 
 ## 建築模型圖鑑
 
-| 建築一 | 建築二 | 建築三 |
-|---|---|---|
-| [<img src="buildings/ntu-bizhen-hall/display/preview-640.webp" alt="碧禎館" width="220">](buildings/ntu-bizhen-hall/display/README.md)<br>[碧禎館](buildings/ntu-bizhen-hall/README.md)<br>[局部材色3MF](buildings/ntu-bizhen-hall/appearance.3mf) · [範圍與限制](buildings/ntu-bizhen-hall/README.md) |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+建築一
+
+</th>
+<th width="33.33%">
+
+建築二
+
+</th>
+<th width="33.33%">
+
+建築三
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="buildings/ntu-bizhen-hall/display/preview-640.webp" alt="碧禎館" width="220">](buildings/ntu-bizhen-hall/display/README.md)<br>[碧禎館](buildings/ntu-bizhen-hall/README.md)<br>[局部材色3MF](buildings/ntu-bizhen-hall/appearance.3mf) · [範圍與限制](buildings/ntu-bizhen-hall/README.md)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>

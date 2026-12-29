@@ -2,10 +2,55 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="display/front-current-640.webp" alt="正面斜視" width="240">](display/front-current.webp)<br>正面斜視 | [<img src="display/rear-current-640.webp" alt="背面斜視" width="240">](display/rear-current.webp)<br>背面斜視 | [<img src="display/elevation-current-640.webp" alt="正立面" width="240">](display/elevation-current.webp)<br>正立面 |
-| [<img src="display/top-current-640.webp" alt="頂視" width="240">](display/top-current.webp)<br>頂視 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/8be4d7fc7fc4932f58163332.webp" alt="正面斜視" width="240">](display/front-current.webp)<br>正面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/a7afda49648ee8e57c4b9d1e.webp" alt="背面斜視" width="240">](display/rear-current.webp)<br>背面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/709dec832ea663a9d322e538.webp" alt="正立面" width="240">](display/elevation-current.webp)<br>正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/62557ab502717831a46275bc.webp" alt="頂視" width="240">](display/top-current.webp)<br>頂視
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [返回校區圖鑑](../../README.md) · [返回臺大總圖鑑](../../../README.md)
 

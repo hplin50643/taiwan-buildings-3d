@@ -12,12 +12,89 @@ SOUTH-APRONS-SOURCE-QA保留來源階段pending快照；完成品終審另檔。
 
 ## 模型預覽
 
-| 視角一 | 視角二 | 視角三 |
-| --- | --- | --- |
-| [<img src="display/preview-640.webp" alt="北斜視" width="240">](preview.webp)<br>北斜視 | [<img src="display/rear-640.webp" alt="南斜視" width="240">](rear.webp)<br>南斜視 | [<img src="display/front-640.webp" alt="南面" width="240">](front.webp)<br>南面 |
-| [<img src="display/back-640.webp" alt="北面" width="240">](back.webp)<br>北面 | [<img src="display/west-640.webp" alt="西面" width="240">](west.webp)<br>西面 | [<img src="display/east-640.webp" alt="東面" width="240">](east.webp)<br>東面 |
-| [<img src="display/top-640.webp" alt="頂視" width="240">](top.webp)<br>頂視 | [<img src="display/entry-detail-640.webp" alt="12窗下板" width="240">](entry-detail.webp)<br>12窗下板 | [<img src="display/facade-detail-640.webp" alt="西端兩層" width="240">](facade-detail.webp)<br>西端兩層 |
-| [<img src="display/roof-detail-640.webp" alt="東端兩層" width="240">](roof-detail.webp)<br>東端兩層 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+視角一
+
+</th>
+<th width="33.33%">
+
+視角二
+
+</th>
+<th width="33.33%">
+
+視角三
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="display/preview-640.webp" alt="北斜視" width="240">](preview.webp)<br>北斜視
+
+</td>
+<td width="33.33%">
+
+[<img src="display/rear-640.webp" alt="南斜視" width="240">](rear.webp)<br>南斜視
+
+</td>
+<td width="33.33%">
+
+[<img src="display/front-640.webp" alt="南面" width="240">](front.webp)<br>南面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/back-640.webp" alt="北面" width="240">](back.webp)<br>北面
+
+</td>
+<td width="33.33%">
+
+[<img src="display/west-640.webp" alt="西面" width="240">](west.webp)<br>西面
+
+</td>
+<td width="33.33%">
+
+[<img src="display/east-640.webp" alt="東面" width="240">](east.webp)<br>東面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/top-640.webp" alt="頂視" width="240">](top.webp)<br>頂視
+
+</td>
+<td width="33.33%">
+
+[<img src="display/entry-detail-640.webp" alt="12窗下板" width="240">](entry-detail.webp)<br>12窗下板
+
+</td>
+<td width="33.33%">
+
+[<img src="display/facade-detail-640.webp" alt="西端兩層" width="240">](facade-detail.webp)<br>西端兩層
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/roof-detail-640.webp" alt="東端兩層" width="240">](roof-detail.webp)<br>東端兩層
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 ## 原版歷史說明
 

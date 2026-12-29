@@ -4,13 +4,114 @@
 
 ## 模型預覽
 
-| [![西立面入口](front-640.webp)](front.webp) | [![東立面（圖面支持）](rear-640.webp)](rear.webp) | [![西南斜視](oblique-640.webp)](oblique.webp) |
-| :---: | :---: | :---: |
-| 西立面入口 | 東立面（圖面支持） | 西南斜視 |
-| [<img src="left-640.webp" alt="北立面（圖面支持）" width="240">](left.webp) | [<img src="right-640.webp" alt="南立面" width="240">](right.webp) | [<img src="top-640.webp" alt="屋頂俯視" width="240">](top.webp) |
-| 北立面（圖面支持） | 南立面 | 屋頂俯視 |
-| [<img src="rear-oblique-640.webp" alt="東北斜視" width="240">](rear-oblique.webp) | [<img src="underside-640.webp" alt="底面與展示底座" width="240">](underside.webp) | [<img src="low-front-640.webp" alt="低角度西入口" width="240">](low-front.webp) |
-| 東北斜視 | 底面與展示底座 | 低角度西入口 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+[<img src="front-640.webp" alt="西立面入口" width="240">](front.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="rear-640.webp" alt="東立面（圖面支持）" width="240">](rear.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="oblique-640.webp" alt="西南斜視" width="240">](oblique.webp)
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+西立面入口
+
+</td>
+<td width="33.33%" align="center">
+
+東立面（圖面支持）
+
+</td>
+<td width="33.33%" align="center">
+
+西南斜視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="left-640.webp" alt="北立面（圖面支持）" width="240">](left.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="right-640.webp" alt="南立面" width="240">](right.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="top-640.webp" alt="屋頂俯視" width="240">](top.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+北立面（圖面支持）
+
+</td>
+<td width="33.33%" align="center">
+
+南立面
+
+</td>
+<td width="33.33%" align="center">
+
+屋頂俯視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="rear-oblique-640.webp" alt="東北斜視" width="240">](rear-oblique.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="underside-640.webp" alt="底面與展示底座" width="240">](underside.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="low-front-640.webp" alt="低角度西入口" width="240">](low-front.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+東北斜視
+
+</td>
+<td width="33.33%" align="center">
+
+底面與展示底座
+
+</td>
+<td width="33.33%" align="center">
+
+低角度西入口
+
+</td>
+</tr>
+</tbody>
+</table>
 
 北、東立面按歷史圖面有界簡化；泳池與跨棟連橋不包含在此模型。現行只使用 WebP；原工程檢查使用的 PNG 可在固定版本回查。未改幾何或配色，未實體試印。
 

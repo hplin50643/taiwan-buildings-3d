@@ -4,12 +4,89 @@
 
 五個角度皆是 2026-11-17 頂緣外弧連續補色版。點圖可開啟全尺寸無失真 WebP。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="display/front-640.webp" alt="前廳斜視" width="240">](display/front.webp) | [<img src="display/rear-640.webp" alt="後舞台斜視" width="240">](display/rear.webp) | [<img src="display/elevation-640.webp" alt="前廳立面" width="240">](display/elevation.webp) |
-| 前廳斜視 | 後舞台斜視 | 前廳立面 |
-| [<img src="display/side-640.webp" alt="側視" width="240">](display/side.webp) | [<img src="display/top-640.webp" alt="頂視" width="240">](display/top.webp) |  |
-| 側視 | 頂視 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/dcd96780dfa39aec53d8f963.webp" alt="前廳斜視" width="240">](display/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/0e01eafa1cda8584f2b2b360.webp" alt="後舞台斜視" width="240">](display/rear.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/195685f27fae9305af530238.webp" alt="前廳立面" width="240">](display/elevation.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+前廳斜視
+
+</td>
+<td width="33.33%" align="center">
+
+後舞台斜視
+
+</td>
+<td width="33.33%" align="center">
+
+前廳立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/6f06a75652f1c1b65179cbaa.webp" alt="側視" width="240">](display/side.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/34d0f60ae7da26a171dd33ab.webp" alt="頂視" width="240">](display/top.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+側視
+
+</td>
+<td width="33.33%" align="center">
+
+頂視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [渲染與校驗紀錄](display/README.md) · [縮圖校驗](display/thumbnail-proof.json) · [五視圖逐像素比對](display/webp-retirement.json)
 

@@ -8,16 +8,149 @@
 
 ## 模型預覽
 
-| 預覽 | 預覽 | 預覽 |
-| :---: | :---: | :---: |
-| [<img src="display/front-640.webp" alt="正立面" width="240">](display/front.webp) | [<img src="display/rear-640.webp" alt="後斜視" width="240">](display/rear.webp) | [<img src="display/top-640.webp" alt="頂視" width="240">](display/top.webp) |
-| 正立面 | 後斜視 | 頂視 |
-| [<img src="../../../../../docs/display/catalog/e91fd1e0ddbae2704418e972-640.webp" alt="前斜視" width="240">](display/preview.webp) | [<img src="display/back-640.webp" alt="背立面" width="240">](display/back.webp) | [<img src="display/east-640.webp" alt="東側" width="240">](display/east.webp) |
-| 前斜視 | 背立面 | 東側 |
-| [<img src="display/west-640.webp" alt="西側" width="240">](display/west.webp) | [<img src="display/entry-detail-640.webp" alt="入口細節" width="240">](display/entry-detail.webp) | [<img src="display/facade-detail-640.webp" alt="框架細節" width="240">](display/facade-detail.webp) |
-| 西側 | 入口細節 | 框架細節 |
-| [<img src="display/roof-detail-640.webp" alt="屋面細節" width="240">](display/roof-detail.webp) |  |  |
-| 屋面細節 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+預覽
+
+</th>
+<th width="33.33%" align="center">
+
+預覽
+
+</th>
+<th width="33.33%" align="center">
+
+預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="正立面" width="240">](display/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="後斜視" width="240">](display/rear.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="頂視" width="240">](display/top.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+正立面
+
+</td>
+<td width="33.33%" align="center">
+
+後斜視
+
+</td>
+<td width="33.33%" align="center">
+
+頂視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/catalog/e91fd1e0ddbae2704418e972-640.webp" alt="前斜視" width="240">](display/preview.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/back-640.webp" alt="背立面" width="240">](display/back.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/east-640.webp" alt="東側" width="240">](display/east.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+前斜視
+
+</td>
+<td width="33.33%" align="center">
+
+背立面
+
+</td>
+<td width="33.33%" align="center">
+
+東側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/west-640.webp" alt="西側" width="240">](display/west.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry-detail-640.webp" alt="入口細節" width="240">](display/entry-detail.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/facade-detail-640.webp" alt="框架細節" width="240">](display/facade-detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+西側
+
+</td>
+<td width="33.33%" align="center">
+
+入口細節
+
+</td>
+<td width="33.33%" align="center">
+
+框架細節
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/roof-detail-640.webp" alt="屋面細節" width="240">](display/roof-detail.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+屋面細節
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 點圖看 1200 × 900 無損 WebP。最後三張是局部細節。學校與校區使用同一版的前斜視代表圖。
 

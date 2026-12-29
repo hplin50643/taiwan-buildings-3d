@@ -8,9 +8,38 @@
 
 ## 建築模型圖鑑
 
-| 建築 | 正面：坡上入口與鐘塔 |  |
-|---|---|---|
-| [學生活動中心](buildings/cgu-student-activity-center/README.md) | <img src="buildings/cgu-student-activity-center/front-current-640.webp" alt="正面" width="220"> |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+建築
+
+</th>
+<th width="33.33%">
+
+正面：坡上入口與鐘塔
+
+</th>
+<th width="33.33%"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[學生活動中心](buildings/cgu-student-activity-center/README.md)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../docs/display/table-thumbnails/14d8a5240870b108f1f25feb.webp" alt="正面" width="220">](<buildings/cgu-student-activity-center/front-current-640.webp>)
+
+</td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 - [STL 模型](buildings/cgu-student-activity-center/model.stl)；[彩色 3MF](buildings/cgu-student-activity-center/appearance.3mf)；[Blender 場景](buildings/cgu-student-activity-center/scene.blend)
 - [來源、尺度界限與列印簡化](buildings/cgu-student-activity-center/sources.md)

@@ -6,9 +6,86 @@
 
 ## 模型預覽
 
-| 視角 | 視角 | 視角 |
-| :---: | :---: | :---: |
-| [<img src="../../catalog/727a26419bf82c1667a4406a-640.webp" alt="前斜視" width="240">](../../../../大專校院/景文科技大學/校本部/buildings/just-hospitality-h/preview.webp?raw=true)<br>**前斜視** | [<img src="rear-640.webp" alt="後斜視" width="240">](../../../../大專校院/景文科技大學/校本部/buildings/just-hospitality-h/rear.webp?raw=true)<br>**後斜視** | [<img src="front-640.webp" alt="正面" width="240">](../../../../大專校院/景文科技大學/校本部/buildings/just-hospitality-h/front.webp?raw=true)<br>**正面** |
-| [<img src="back-640.webp" alt="背面" width="240">](../../../../大專校院/景文科技大學/校本部/buildings/just-hospitality-h/back.webp?raw=true)<br>**背面** | [<img src="west-640.webp" alt="西側" width="240">](../../../../大專校院/景文科技大學/校本部/buildings/just-hospitality-h/west.webp?raw=true)<br>**西側** | [<img src="east-640.webp" alt="東側" width="240">](../../../../大專校院/景文科技大學/校本部/buildings/just-hospitality-h/east.webp?raw=true)<br>**東側** |
-| [<img src="top-640.webp" alt="頂視" width="240">](../../../../大專校院/景文科技大學/校本部/buildings/just-hospitality-h/top.webp?raw=true)<br>**頂視** | [<img src="entry-detail-640.webp" alt="右塔最高帽" width="240">](../../../../大專校院/景文科技大學/校本部/buildings/just-hospitality-h/entry-detail.webp?raw=true)<br>**右塔最高帽** | [<img src="facade-detail-640.webp" alt="帽前緣左視" width="240">](../../../../大專校院/景文科技大學/校本部/buildings/just-hospitality-h/facade-detail.webp?raw=true)<br>**帽前緣左視** |
-| [<img src="roof-detail-640.webp" alt="帽前緣右視" width="240">](../../../../大專校院/景文科技大學/校本部/buildings/just-hospitality-h/roof-detail.webp?raw=true)<br>**帽前緣右視** |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../catalog/727a26419bf82c1667a4406a-640.webp" alt="前斜視" width="240">](../../../../大專校院/景文科技大學/校本部/buildings/just-hospitality-h/preview.webp?raw=true)<br>**前斜視**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="rear-640.webp" alt="後斜視" width="240">](../../../../大專校院/景文科技大學/校本部/buildings/just-hospitality-h/rear.webp?raw=true)<br>**後斜視**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="front-640.webp" alt="正面" width="240">](../../../../大專校院/景文科技大學/校本部/buildings/just-hospitality-h/front.webp?raw=true)<br>**正面**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="back-640.webp" alt="背面" width="240">](../../../../大專校院/景文科技大學/校本部/buildings/just-hospitality-h/back.webp?raw=true)<br>**背面**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="west-640.webp" alt="西側" width="240">](../../../../大專校院/景文科技大學/校本部/buildings/just-hospitality-h/west.webp?raw=true)<br>**西側**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="east-640.webp" alt="東側" width="240">](../../../../大專校院/景文科技大學/校本部/buildings/just-hospitality-h/east.webp?raw=true)<br>**東側**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="top-640.webp" alt="頂視" width="240">](../../../../大專校院/景文科技大學/校本部/buildings/just-hospitality-h/top.webp?raw=true)<br>**頂視**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="entry-detail-640.webp" alt="右塔最高帽" width="240">](../../../../大專校院/景文科技大學/校本部/buildings/just-hospitality-h/entry-detail.webp?raw=true)<br>**右塔最高帽**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="facade-detail-640.webp" alt="帽前緣左視" width="240">](../../../../大專校院/景文科技大學/校本部/buildings/just-hospitality-h/facade-detail.webp?raw=true)<br>**帽前緣左視**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="roof-detail-640.webp" alt="帽前緣右視" width="240">](../../../../大專校院/景文科技大學/校本部/buildings/just-hospitality-h/roof-detail.webp?raw=true)<br>**帽前緣右視**
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>

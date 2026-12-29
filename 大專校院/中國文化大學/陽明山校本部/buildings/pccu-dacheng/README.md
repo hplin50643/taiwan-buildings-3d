@@ -5,9 +5,42 @@
 以下縮圖取自同一版模型。點圖可開啟原尺寸無損 WebP。原 PNG 保留在[固定歷史提交](https://github.com/hplin50643/taiwan-buildings-3d/tree/9b59f3f0e572ad21b6ce8c3cf0fc2fbb4586bb6f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%B8%AD%E5%9C%8B%E6%96%87%E5%8C%96%E5%A4%A7%E5%AD%B8/%E9%99%BD%E6%98%8E%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/pccu-dacheng/appearance/previews)；可用[像素校驗記錄](appearance/display/full-resolution-proof.json)核對重建結果。 [縮圖核對](appearance/display/preview-proof.json)。
 
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 正面<br>[<img src="appearance/display/front-640.webp" alt="正面" width="240">](appearance/display/full/front.webp) | 背面<br>[<img src="appearance/display/rear-640.webp" alt="背面" width="240">](appearance/display/full/rear.webp) |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+正面<br>[<img src="../../../../../docs/display/table-thumbnails/9fdf2300bafdbe87424a1939.webp" alt="正面" width="240">](appearance/display/full/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+背面<br>[<img src="../../../../../docs/display/table-thumbnails/f7d168ec554ad18083ff3c51.webp" alt="背面" width="240">](appearance/display/full/rear.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 中國文化大學・陽明山校本部。1963年3月啟用，盧毓駿設計；本件僅大成館，不代表全校完成。
 

@@ -2,11 +2,72 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="../../../../../docs/display/catalog/c6553a1a1c3da367b68fdfe1-640.webp" alt="正斜視" width="240">](appearance/front.webp)<br>正斜視 | [<img src="appearance/source-angle-640.webp" alt="來源角度" width="240">](appearance/source-angle.webp)<br>來源角度 | [<img src="appearance/elevation-640.webp" alt="立面" width="240">](appearance/elevation.webp)<br>立面 |
-| [<img src="appearance/rear-640.webp" alt="背向（人工截面）" width="240">](appearance/rear.webp)<br>背向（人工截面） | [<img src="appearance/top-640.webp" alt="上視" width="240">](appearance/top.webp)<br>上視 | [<img src="appearance/left-640.webp" alt="左側" width="240">](appearance/left.webp)<br>左側 |
-| [<img src="appearance/right-640.webp" alt="右側" width="240">](appearance/right.webp)<br>右側 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/f13c42ff826a4440d856ee19.webp" alt="正斜視" width="240">](appearance/front.webp)<br>正斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/64b201c07978d8b8d1ae257b.webp" alt="來源角度" width="240">](appearance/source-angle.webp)<br>來源角度
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/843977a244946b487cc1749f.webp" alt="立面" width="240">](appearance/elevation.webp)<br>立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/45ab5c095293e939839006bd.webp" alt="背向（人工截面）" width="240">](appearance/rear.webp)<br>背向（人工截面）
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/66e070603749204c65e24bec.webp" alt="上視" width="240">](appearance/top.webp)<br>上視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/d80ff3a179055eabf95ec078.webp" alt="左側" width="240">](appearance/left.webp)<br>左側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/5b353e27ee95f71479de099a.webp" alt="右側" width="240">](appearance/right.webp)<br>右側
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 點圖可看無失真大圖。七張皆由目前彩色模型重繪核對；背向與側向可見人工截面，並非真實背立面。
 

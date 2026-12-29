@@ -8,9 +8,38 @@
 
 ## 建築模型圖鑑
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [<img src="../../docs/display/catalog/33a5a840444211ba321cc32f-640.webp" alt="行政大樓弧形入口及前庭行政翼（局部）實際STL預覽" width="220">](校本部/buildings/shute-admin-forecourt-wing/README.md)<br>**[行政大樓弧形入口及前庭行政翼（局部）](校本部/buildings/shute-admin-forecourt-wing/README.md)**<br>部分行政前翼；後側採明示簡化終止面 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/5770fc8fd575033d66abae4d.webp" alt="行政大樓弧形入口及前庭行政翼（局部）實際STL預覽" width="220">](校本部/buildings/shute-admin-forecourt-wing/README.md)<br>**[行政大樓弧形入口及前庭行政翼（局部）](校本部/buildings/shute-admin-forecourt-wing/README.md)**<br>部分行政前翼；後側採明示簡化終止面
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 獨立覆核與列印限制
 

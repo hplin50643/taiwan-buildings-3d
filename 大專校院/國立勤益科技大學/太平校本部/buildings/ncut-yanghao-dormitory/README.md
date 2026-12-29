@@ -4,16 +4,149 @@
 
 點縮圖可開啟原尺寸無損 WebP；細節照刻意取局部。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="display/preview-640.webp" alt="前斜視" width="240">](display/preview-lossless.webp) | [<img src="display/rear-640.webp" alt="後斜視" width="240">](display/rear-lossless.webp) | [<img src="display/front-640.webp" alt="正面" width="240">](display/front-lossless.webp) |
-| 前斜視 | 後斜視 | 正面 |
-| [<img src="display/back-640.webp" alt="背面" width="240">](display/back-lossless.webp) | [<img src="display/west-640.webp" alt="西側" width="240">](display/west-lossless.webp) | [<img src="display/east-640.webp" alt="東側" width="240">](display/east-lossless.webp) |
-| 背面 | 西側 | 東側 |
-| [<img src="display/top-640.webp" alt="頂視" width="240">](display/top-lossless.webp) | [<img src="display/entry-detail-640.webp" alt="短翼外框（含內向面推論）" width="240">](display/entry-detail-lossless.webp) | [<img src="display/facade-detail-640.webp" alt="長翼外框（含內向面推論）" width="240">](display/facade-detail-lossless.webp) |
-| 頂視 | 短翼外框（含內向面推論） | 長翼外框（含內向面推論） |
-| [<img src="display/roof-detail-640.webp" alt="短翼端白板" width="240">](display/roof-detail-lossless.webp) |  |  |
-| 短翼端白板 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/preview-640.webp" alt="前斜視" width="240">](display/preview-lossless.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="後斜視" width="240">](display/rear-lossless.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="正面" width="240">](display/front-lossless.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+前斜視
+
+</td>
+<td width="33.33%" align="center">
+
+後斜視
+
+</td>
+<td width="33.33%" align="center">
+
+正面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/back-640.webp" alt="背面" width="240">](display/back-lossless.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/west-640.webp" alt="西側" width="240">](display/west-lossless.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/east-640.webp" alt="東側" width="240">](display/east-lossless.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+背面
+
+</td>
+<td width="33.33%" align="center">
+
+西側
+
+</td>
+<td width="33.33%" align="center">
+
+東側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="頂視" width="240">](display/top-lossless.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry-detail-640.webp" alt="短翼外框（含內向面推論）" width="240">](display/entry-detail-lossless.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/facade-detail-640.webp" alt="長翼外框（含內向面推論）" width="240">](display/facade-detail-lossless.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+頂視
+
+</td>
+<td width="33.33%" align="center">
+
+短翼外框（含內向面推論）
+
+</td>
+<td width="33.33%" align="center">
+
+長翼外框（含內向面推論）
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/roof-detail-640.webp" alt="短翼端白板" width="240">](display/roof-detail-lossless.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+短翼端白板
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 本次兩外高橫梁內向面同材質延續
 

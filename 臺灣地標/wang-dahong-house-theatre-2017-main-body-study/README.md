@@ -4,11 +4,80 @@
 
 本包呈現北美館園區 **2017異地復建住宅主體的簡化外觀**，不是1953已拆原宅的精確復原，也不含旁邊書軒或完整庭園。北側四扇窗的位置依原平面及官方復建文章推定，**沒有北側完整復建實照驗證**。
 
-| [![復建主體外觀研究：南東側](display/front-640.webp)](previews/front.webp) | [![復建主體外觀研究：南14扇](display/front_elevation-640.webp)](previews/front_elevation.webp) | [![復建主體外觀研究：北側四扇為圖文推定](display/rear-640.webp)](previews/rear.webp) |
-| :---: | :---: | :---: |
-| 南側與東月窗 | 南側正面 | 北側與西入口 |
-| [<img src="display/left_end-640.webp" alt="復建主體外觀研究：西側" width="240">](previews/left_end.webp) | [<img src="display/top-640.webp" alt="復建主體外觀研究：頂部" width="240">](previews/top.webp) | [<img src="display/entry_detail-640.webp" alt="復建主體外觀研究：月窗細部局部取景" width="240">](previews/entry_detail.webp) |
-| 西側入口 | 屋頂與外包 | 東月窗細節 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="復建主體外觀研究：南東側" width="240">](previews/front.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="display/front_elevation-640.webp" alt="復建主體外觀研究：南14扇" width="240">](previews/front_elevation.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="復建主體外觀研究：北側四扇為圖文推定" width="240">](previews/rear.webp)
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+南側與東月窗
+
+</td>
+<td width="33.33%" align="center">
+
+南側正面
+
+</td>
+<td width="33.33%" align="center">
+
+北側與西入口
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/left_end-640.webp" alt="復建主體外觀研究：西側" width="240">](previews/left_end.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="復建主體外觀研究：頂部" width="240">](previews/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry_detail-640.webp" alt="復建主體外觀研究：月窗細部局部取景" width="240">](previews/entry_detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+西側入口
+
+</td>
+<td width="33.33%" align="center">
+
+屋頂與外包
+
+</td>
+<td width="33.33%" align="center">
+
+東月窗細節
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## 範圍與證據
 

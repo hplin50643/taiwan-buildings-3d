@@ -6,11 +6,72 @@
 
 ## 建築模型圖鑑
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [<img src="buildings/yuntech-clouds-pavilion/appearance/display/front-640.webp" alt="觀雲閣（水塔）" width="220">](buildings/yuntech-clouds-pavilion/README.md)<br>[原始大圖](buildings/yuntech-clouds-pavilion/appearance/previews/front.webp)<br>[觀雲閣（水塔）](buildings/yuntech-clouds-pavilion/README.md) | [<img src="buildings/yuntech-yunsyu-main-block/appearance/display/front-640.webp" alt="雲旭樓主樓段" width="220">](buildings/yuntech-yunsyu-main-block/README.md)<br>[原始大圖](buildings/yuntech-yunsyu-main-block/appearance/previews/front.webp)<br>[雲旭樓主樓段](buildings/yuntech-yunsyu-main-block/README.md) | [<img src="buildings/yuntech-library-art-center/appearance/display/front-640.webp" alt="圖書館暨藝術中心建築群" width="220">](buildings/yuntech-library-art-center/README.md)<br>[原始大圖](buildings/yuntech-library-art-center/appearance/previews/front.webp)<br>[圖書館暨藝術中心建築群](buildings/yuntech-library-art-center/README.md) |
-| [<img src="buildings/yuntech-yuntay-hall/appearance/display/front-640.webp" alt="雲泰表演廳" width="220">](buildings/yuntech-yuntay-hall/README.md)<br>[原始大圖](buildings/yuntech-yuntay-hall/appearance/previews/front.webp)<br>[雲泰表演廳](buildings/yuntech-yuntay-hall/README.md) | [<img src="../../../docs/display/catalog/yuntech-computing-office-wing-640.webp" alt="資訊大樓雙層辦公翼與入口段" width="220">](buildings/yuntech-computing-office-wing/README.md)<br>[原始大圖](buildings/yuntech-computing-office-wing/previews/front.webp)<br>[資訊大樓雙層辦公翼與入口段](buildings/yuntech-computing-office-wing/README.md) | [<img src="buildings/yuntech-student-activity-center/appearance/display/front-640.webp" alt="學生活動中心（含相連表演廳）" width="220">](buildings/yuntech-student-activity-center/README.md)<br>[原始大圖](buildings/yuntech-student-activity-center/appearance/previews/front.webp)<br>[學生活動中心（含相連表演廳）](buildings/yuntech-student-activity-center/README.md) |
-| [<img src="../../../docs/display/catalog/23079a90285aa2022c4cd7b0-640.webp" alt="國立雲林科技大學｜雲科精神鐘塔：實際模型預覽" width="220">](buildings/yuntech-spirit-bell-tower/README.md)<br>[無失真大圖](buildings/yuntech-spirit-bell-tower/previews/front.webp)<br>**[國立雲林科技大學｜雲科精神鐘塔](buildings/yuntech-spirit-bell-tower/README.md)** |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/10ed4056d8acfd0b10bbe8b1.webp" alt="觀雲閣（水塔）" width="220">](buildings/yuntech-clouds-pavilion/README.md)<br>[原始大圖](buildings/yuntech-clouds-pavilion/appearance/previews/front.webp)<br>[觀雲閣（水塔）](buildings/yuntech-clouds-pavilion/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/02c53d35f6deec4e5da51512.webp" alt="雲旭樓主樓段" width="220">](buildings/yuntech-yunsyu-main-block/README.md)<br>[原始大圖](buildings/yuntech-yunsyu-main-block/appearance/previews/front.webp)<br>[雲旭樓主樓段](buildings/yuntech-yunsyu-main-block/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/2f7b4b8cb5c1e48cc84569b0.webp" alt="圖書館暨藝術中心建築群" width="220">](buildings/yuntech-library-art-center/README.md)<br>[原始大圖](buildings/yuntech-library-art-center/appearance/previews/front.webp)<br>[圖書館暨藝術中心建築群](buildings/yuntech-library-art-center/README.md)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/9393fabbf76fc1bde29bd8a6.webp" alt="雲泰表演廳" width="220">](buildings/yuntech-yuntay-hall/README.md)<br>[原始大圖](buildings/yuntech-yuntay-hall/appearance/previews/front.webp)<br>[雲泰表演廳](buildings/yuntech-yuntay-hall/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/9055de010a027410abaf554f.webp" alt="資訊大樓雙層辦公翼與入口段" width="220">](buildings/yuntech-computing-office-wing/README.md)<br>[原始大圖](buildings/yuntech-computing-office-wing/previews/front.webp)<br>[資訊大樓雙層辦公翼與入口段](buildings/yuntech-computing-office-wing/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/584efea6e3a3ece94b4bcdcf.webp" alt="學生活動中心（含相連表演廳）" width="220">](buildings/yuntech-student-activity-center/README.md)<br>[原始大圖](buildings/yuntech-student-activity-center/appearance/previews/front.webp)<br>[學生活動中心（含相連表演廳）](buildings/yuntech-student-activity-center/README.md)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/404ad80c3287ac99ada89673.webp" alt="國立雲林科技大學｜雲科精神鐘塔：實際模型預覽" width="220">](buildings/yuntech-spirit-bell-tower/README.md)<br>[無失真大圖](buildings/yuntech-spirit-bell-tower/previews/front.webp)<br>**[國立雲林科技大學｜雲科精神鐘塔](buildings/yuntech-spirit-bell-tower/README.md)**
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 每格是不同模型；各資料夾附同件正背並排、頂視、STL、Blend、來源與QA。
 

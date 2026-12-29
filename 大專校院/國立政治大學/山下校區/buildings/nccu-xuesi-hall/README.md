@@ -2,9 +2,46 @@
 
 ## 模型預覽
 
-| <img src="previews/front.webp" alt="學思樓彩色模型" width="240"> | <img src="previews/rear.webp" alt="背面" width="240"> | <img src="previews/top.webp" alt="頂視" width="240"> |
-| :---: | :---: | :---: |
-| 學思樓彩色模型 | 背面 | 頂視 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/54d2ddccf332bcec439c09c1.webp" alt="學思樓彩色模型" width="240">](<previews/front.webp>)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/d190a4d5658b570abbbc7676.webp" alt="背面" width="240">](<previews/rear.webp>)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/2cd2c47824d8c43c1f5ca2c7.webp" alt="頂視" width="240">](<previews/top.webp>)
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+學思樓彩色模型
+
+</td>
+<td width="33.33%" align="center">
+
+背面
+
+</td>
+<td width="33.33%" align="center">
+
+頂視
+
+</td>
+</tr>
+</tbody>
+</table>
 
 [山下校區圖鑑](../../README.md) · [政大圖鑑](../../../README.md) · [全部模型](../../../../../README.md)
 

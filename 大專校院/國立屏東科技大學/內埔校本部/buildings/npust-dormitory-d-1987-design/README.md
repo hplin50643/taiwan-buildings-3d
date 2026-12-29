@@ -8,16 +8,149 @@
 
 十張圖使用既有歷史設計模型。點縮圖可看 1200 × 900 無損 WebP；細部圖刻意局部取景。現行展示無畫面標注，材質顏色為建模示意，非現況照片。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="display/preview-640.webp" alt="南西鳥瞰" width="240">](display/preview.webp) | [<img src="display/rear-640.webp" alt="北東鳥瞰" width="240">](display/rear.webp) | [<img src="display/south-640.webp" alt="南立面" width="240">](display/south.webp) |
-| 南西鳥瞰 | 北東鳥瞰 | 南立面 |
-| [<img src="display/north-640.webp" alt="北立面" width="240">](display/north.webp) | [<img src="display/west-640.webp" alt="西立面" width="240">](display/west.webp) | [<img src="display/east-640.webp" alt="東立面" width="240">](display/east.webp) |
-| 北立面 | 西立面 | 東立面 |
-| [<img src="display/top-640.webp" alt="俯視" width="240">](display/top.webp) | [<img src="display/roof-detail-640.webp" alt="屋頂細節" width="240">](display/roof-detail.webp) | [<img src="display/entrance-detail-640.webp" alt="入口細節" width="240">](display/entrance-detail.webp) |
-| 俯視 | 錯脊及排水槽 | 中央入口 |
-| [<img src="display/annex-detail-640.webp" alt="增建細節" width="240">](display/annex-detail.webp) |  |  |
-| 東側增建 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/preview-640.webp" alt="南西鳥瞰" width="240">](display/preview.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="北東鳥瞰" width="240">](display/rear.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/south-640.webp" alt="南立面" width="240">](display/south.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+南西鳥瞰
+
+</td>
+<td width="33.33%" align="center">
+
+北東鳥瞰
+
+</td>
+<td width="33.33%" align="center">
+
+南立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/north-640.webp" alt="北立面" width="240">](display/north.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/west-640.webp" alt="西立面" width="240">](display/west.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/east-640.webp" alt="東立面" width="240">](display/east.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+北立面
+
+</td>
+<td width="33.33%" align="center">
+
+西立面
+
+</td>
+<td width="33.33%" align="center">
+
+東立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="俯視" width="240">](display/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/roof-detail-640.webp" alt="屋頂細節" width="240">](display/roof-detail.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entrance-detail-640.webp" alt="入口細節" width="240">](display/entrance-detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+俯視
+
+</td>
+<td width="33.33%" align="center">
+
+錯脊及排水槽
+
+</td>
+<td width="33.33%" align="center">
+
+中央入口
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/annex-detail-640.webp" alt="增建細節" width="240">](display/annex-detail.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+東側增建
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 東側增建欄頂 140／145 cm 的差異保留，詳剖優先，不造 5 cm 抬台消差；原圖不公開。
 

@@ -2,12 +2,89 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="../../../../../docs/display/catalog/1afb22804ed08837b1e24b14-640.webp" alt="總覽" width="240">](preview.webp?raw=true)<br>**總覽** | [<img src="display/rear-640.webp" alt="背側" width="240">](rear.webp?raw=true)<br>**背側** | [<img src="display/front-640.webp" alt="正面" width="240">](front.webp?raw=true)<br>**正面** |
-| [<img src="display/back-640.webp" alt="背面" width="240">](back.webp?raw=true)<br>**背面** | [<img src="display/west-640.webp" alt="西側" width="240">](west.webp?raw=true)<br>**西側** | [<img src="display/east-640.webp" alt="東側" width="240">](east.webp?raw=true)<br>**東側** |
-| [<img src="display/top-640.webp" alt="頂面" width="240">](top.webp?raw=true)<br>**頂面** | [<img src="display/entry-detail-640.webp" alt="六直框（含側返推論）" width="240">](entry-detail.webp?raw=true)<br>**六直框（含側返推論）** | [<img src="display/facade-detail-640.webp" alt="前面近景" width="240">](facade-detail.webp?raw=true)<br>**前面近景** |
-| [<img src="display/roof-detail-640.webp" alt="未知屋緣" width="240">](roof-detail.webp?raw=true)<br>**未知屋緣** |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/catalog/1afb22804ed08837b1e24b14-640.webp" alt="總覽" width="240">](preview.webp?raw=true)<br>**總覽**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="背側" width="240">](rear.webp?raw=true)<br>**背側**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="正面" width="240">](front.webp?raw=true)<br>**正面**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/back-640.webp" alt="背面" width="240">](back.webp?raw=true)<br>**背面**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/west-640.webp" alt="西側" width="240">](west.webp?raw=true)<br>**西側**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/east-640.webp" alt="東側" width="240">](east.webp?raw=true)<br>**東側**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="頂面" width="240">](top.webp?raw=true)<br>**頂面**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry-detail-640.webp" alt="六直框（含側返推論）" width="240">](entry-detail.webp?raw=true)<br>**六直框（含側返推論）**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/facade-detail-640.webp" alt="前面近景" width="240">](facade-detail.webp?raw=true)<br>**前面近景**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/roof-detail-640.webp" alt="未知屋緣" width="240">](roof-detail.webp?raw=true)<br>**未知屋緣**
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 點圖可開同一角度的原尺寸渲染。原始模型、原大圖與現行局部材色範圍不變。[變更前 README](https://github.com/hplin50643/taiwan-buildings-3d/blob/4d5e689127687d8dfef69a1b884295b89fab9379/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-f-culinary-arts/README.md) 與 [原版校驗](https://github.com/hplin50643/taiwan-buildings-3d/blob/4d5e689127687d8dfef69a1b884295b89fab9379/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-f-culinary-arts/CONTINUOUS-FRAMES-SHA256SUMS) 保留作此前展示證據的對照。
 

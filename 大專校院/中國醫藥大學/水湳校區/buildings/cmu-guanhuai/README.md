@@ -2,14 +2,103 @@
 
 ## 模型預覽
 
-|  |  |  |
-| :---: | :---: | :---: |
-| [<img src="../../../../../docs/display/catalog/72cfc3d3ff62c8d2b3579074-640.webp" alt="正斜視" width="240">](appearance/front.webp) | [<img src="appearance/display/source-angle-640.webp" alt="來源角度" width="240">](appearance/source-angle.webp) | [<img src="appearance/display/elevation-640.webp" alt="西向立面" width="240">](appearance/elevation.webp) |
-| 正斜視 | 來源角度 | 西向立面 |
-| [<img src="appearance/display/rear-640.webp" alt="背向" width="240">](appearance/rear.webp) | [<img src="appearance/display/left-640.webp" alt="南側" width="240">](appearance/left.webp) | [<img src="appearance/display/right-640.webp" alt="北側" width="240">](appearance/right.webp) |
-| 背向 | 南側 | 北側 |
-| [<img src="appearance/display/top-640.webp" alt="上視" width="240">](appearance/top.webp) |  |  |
-| 上視 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center"></th>
+<th width="33.33%" align="center"></th>
+<th width="33.33%" align="center"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/b646a4d57b6b7edd16cf6c62.webp" alt="正斜視" width="240">](appearance/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/8dd8a0f26eb09b04fe507919.webp" alt="來源角度" width="240">](appearance/source-angle.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/7d2ebbc5c35403cf0c9641d9.webp" alt="西向立面" width="240">](appearance/elevation.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+正斜視
+
+</td>
+<td width="33.33%" align="center">
+
+來源角度
+
+</td>
+<td width="33.33%" align="center">
+
+西向立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/ea5dacdc8411b4fcdbb48960.webp" alt="背向" width="240">](appearance/rear.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/f46734dbafd1eaa509889b51.webp" alt="南側" width="240">](appearance/left.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/7f0204ebeea347f281c0222c.webp" alt="北側" width="240">](appearance/right.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+背向
+
+</td>
+<td width="33.33%" align="center">
+
+南側
+
+</td>
+<td width="33.33%" align="center">
+
+北側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/4809cdebac7ed762d52ada27.webp" alt="上視" width="240">](appearance/top.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+上視
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [彩色 3MF](appearance.3mf) · [可編輯彩色 Blender](appearance.blend) · [同一幾何 STL](model.stl)
 

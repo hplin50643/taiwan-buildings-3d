@@ -4,9 +4,38 @@
 
 ## 建築模型圖鑑
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [<img src="../../../docs/display/catalog/c5a6e603802d96e923614515-640.webp" alt="信心樓原網格局部材質外觀" width="220">](buildings/ntin-xinxin-building/README.md)<br>**[信心樓｜2014–2015整修後外觀近似](buildings/ntin-xinxin-building/README.md)** |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/catalog/c5a6e603802d96e923614515-640.webp" alt="信心樓原網格局部材質外觀" width="220">](buildings/ntin-xinxin-building/README.md)<br>**[信心樓｜2014–2015整修後外觀近似](buildings/ntin-xinxin-building/README.md)**
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [學校入口](../README.md)。後側無同期完整近照，採素面簡化；模型不是最新測繪資料。原幾何、舊預覽與既有QA保留；完整多視角見模型頁。
 

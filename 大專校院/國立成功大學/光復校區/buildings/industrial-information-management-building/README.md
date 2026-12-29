@@ -6,12 +6,89 @@
 
 **同項目 count_delta = 0；原1394三角形、STL及建模程式不變。** 僅入口長面依照片分色，未證短端、外側、背面及屋頂保持中性；不包含相鄰A040管院或A038會計棟，不稱全館精確現況復原。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="display/preview-640.webp" alt="整體斜視" width="240">](display/preview.webp)<br>整體斜視 | [<img src="display/rear-640.webp" alt="背面斜視" width="240">](display/rear.webp)<br>背面斜視 | [<img src="display/front-640.webp" alt="正面" width="240">](display/front.webp)<br>正面 |
-| [<img src="display/back-640.webp" alt="背面" width="240">](display/back.webp)<br>背面 | [<img src="display/west-640.webp" alt="西面" width="240">](display/west.webp)<br>西面 | [<img src="display/east-640.webp" alt="東面" width="240">](east.webp)<br>東面 |
-| [<img src="display/top-640.webp" alt="頂面" width="240">](display/top.webp)<br>頂面 | [<img src="display/entry-detail-640.webp" alt="入口細節" width="240">](entry-detail.webp)<br>入口細節 | [<img src="display/facade-detail-640.webp" alt="外牆細節" width="240">](facade-detail.webp)<br>外牆細節 |
-| [<img src="display/roof-detail-640.webp" alt="屋面細節" width="240">](roof-detail.webp)<br>屋面細節 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/preview-640.webp" alt="整體斜視" width="240">](display/preview.webp)<br>整體斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="背面斜視" width="240">](display/rear.webp)<br>背面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="正面" width="240">](display/front.webp)<br>正面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/back-640.webp" alt="背面" width="240">](display/back.webp)<br>背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/west-640.webp" alt="西面" width="240">](display/west.webp)<br>西面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/east-640.webp" alt="東面" width="240">](east.webp)<br>東面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="頂面" width="240">](display/top.webp)<br>頂面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry-detail-640.webp" alt="入口細節" width="240">](entry-detail.webp)<br>入口細節
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/facade-detail-640.webp" alt="外牆細節" width="240">](facade-detail.webp)<br>外牆細節
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/roof-detail-640.webp" alt="屋面細節" width="240">](roof-detail.webp)<br>屋面細節
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 材色範圍
 

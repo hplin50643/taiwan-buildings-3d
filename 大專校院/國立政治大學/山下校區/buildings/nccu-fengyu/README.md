@@ -2,9 +2,46 @@
 
 ## 模型預覽
 
-| <img src="previews/front.webp" alt="正面" width="240"> | <img src="previews/rear.webp" alt="背面" width="240"> | <img src="previews/top.webp" alt="頂視" width="240"> |
-| :---: | :---: | :---: |
-| 正面 | 背面 | 頂視 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/920167cb5b04d6b30f04d58c.webp" alt="正面" width="240">](<previews/front.webp>)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/638986165b8b94f46ae2acc4.webp" alt="背面" width="240">](<previews/rear.webp>)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/e5b33631f62132c36040f5fd.webp" alt="頂視" width="240">](<previews/top.webp>)
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+正面
+
+</td>
+<td width="33.33%" align="center">
+
+背面
+
+</td>
+<td width="33.33%" align="center">
+
+頂視
+
+</td>
+</tr>
+</tbody>
+</table>
 
 [山下校區圖鑑](../../README.md) · [政大圖鑑](../../../README.md) · [全部模型](../../../../../README.md)
 

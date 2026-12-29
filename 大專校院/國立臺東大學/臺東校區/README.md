@@ -6,6 +6,35 @@
 
 ## 建築模型圖鑑
 
-| 建築／模型 | 建築／模型 | 建築／模型 |
-|---|---|---|
-| [<img src="../../../docs/display/catalog/81075f3dadc06ae50ed672cc-640.webp" alt="食品生技實習工廠（原中正堂）" width="220">](buildings/taitung-food-biotech-factory/README.md)<br>[食品生技實習工廠（原中正堂）](buildings/taitung-food-biotech-factory/README.md)<br>[資料夾](buildings/taitung-food-biotech-factory)<br>[局部材色3MF](buildings/taitung-food-biotech-factory/appearance.3mf) · [範圍與限制](buildings/taitung-food-biotech-factory/README.md) |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+建築／模型
+
+</th>
+<th width="33.33%">
+
+建築／模型
+
+</th>
+<th width="33.33%">
+
+建築／模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../docs/display/catalog/81075f3dadc06ae50ed672cc-640.webp" alt="食品生技實習工廠（原中正堂）" width="220">](buildings/taitung-food-biotech-factory/README.md)<br>[食品生技實習工廠（原中正堂）](buildings/taitung-food-biotech-factory/README.md)<br>[資料夾](buildings/taitung-food-biotech-factory)<br>[局部材色3MF](buildings/taitung-food-biotech-factory/appearance.3mf) · [範圍與限制](buildings/taitung-food-biotech-factory/README.md)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>

@@ -2,9 +2,46 @@
 
 ## 模型預覽
 
-| [<img src="homepage-current-640.webp" alt="現行模型首頁視角" width="240">](homepage-current.webp) | [<img src="school-current-640.webp" alt="現行模型校級圖冊視角" width="240">](school-current.webp) | [<img src="rear-current-640.webp" alt="現行模型後斜視" width="240">](rear-current.webp) |
-| :---: | :---: | :---: |
-| 首頁代表視角 | 校級圖冊視角 | 背側 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+[<img src="homepage-current-640.webp" alt="現行模型首頁視角" width="240">](homepage-current.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="school-current-640.webp" alt="現行模型校級圖冊視角" width="240">](school-current.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="rear-current-640.webp" alt="現行模型後斜視" width="240">](rear-current.webp)
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+首頁代表視角
+
+</td>
+<td width="33.33%" align="center">
+
+校級圖冊視角
+
+</td>
+<td width="33.33%" align="center">
+
+背側
+
+</td>
+</tr>
+</tbody>
+</table>
 
 [彩色 3MF](appearance.3mf) · [Blender 場景](scene.blend) · [原 STL（不含色）](model.stl) · [校驗版本](CHECKSUM-SCOPE.md) · [渲染證明](render-proof.json)
 

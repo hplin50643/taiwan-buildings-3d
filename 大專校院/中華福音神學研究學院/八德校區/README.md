@@ -6,9 +6,42 @@
 
 **三一禮拜堂既有模型：** 來源限定外觀近似，含底座最長150mm。平頂主堂、分片開口塔、東露台與自身階梯；尺度經柱距/剖圖/航照交叉校正，仍非測繪模型。未試印，不保證免支撐。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="../../../docs/display/catalog/3e7c3204c8856dbfd60436fd-640.webp" alt="正面" width="220">](buildings/ces-trinity-chapel/README.md)<br>**[中華福音神學研究學院｜八德校區｜三一禮拜堂](buildings/ces-trinity-chapel/README.md)**<br>正面六材質外觀 | [<img src="buildings/ces-truth-teaching-building/previews/front-640.webp" alt="真理文教大樓與相連圖書館翼：實際模型預覽" width="220">](buildings/ces-truth-teaching-building/README.md)<br>**[真理文教大樓與相連圖書館翼｜歷史外觀近似版](buildings/ces-truth-teaching-building/README.md)** |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/434a05a6970e28f9fc069bf1.webp" alt="正面" width="220">](buildings/ces-trinity-chapel/README.md)<br>**[中華福音神學研究學院｜八德校區｜三一禮拜堂](buildings/ces-trinity-chapel/README.md)**<br>正面六材質外觀
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="buildings/ces-truth-teaching-building/previews/front-640.webp" alt="真理文教大樓與相連圖書館翼：實際模型預覽" width="220">](buildings/ces-truth-teaching-building/README.md)<br>**[真理文教大樓與相連圖書館翼｜歷史外觀近似版](buildings/ces-truth-teaching-building/README.md)**
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [模型、來源及數位QA](buildings/ces-trinity-chapel/README.md)。現收錄三一禮拜堂、真理文教大樓與相連圖書館翼共2套；後者相連雙翼只計一套，不代表全校完成。三一禮拜堂原有範圍、數位審核與限制維持不變。
 

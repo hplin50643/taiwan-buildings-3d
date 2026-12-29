@@ -2,9 +2,38 @@
 
 ## 模型圖鑑
 
-| 模型 | 模型 | 模型 |
-|---|---|---|
-| **國立成功大學｜啟端館**<br>[<img src="buildings/chi-duan-building/display/preview-640.webp" alt="正面" width="220">](buildings/chi-duan-building/README.md)<br>[正面](buildings/chi-duan-building/display/preview.webp) · [背面](buildings/chi-duan-building/display/rear.webp)<br>[說明與來源](buildings/chi-duan-building/README.md) · [STL](buildings/chi-duan-building/model.stl) · [彩色3MF](buildings/chi-duan-building/appearance.3mf) |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+模型
+
+</th>
+<th width="33.33%">
+
+模型
+
+</th>
+<th width="33.33%">
+
+模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+**國立成功大學｜啟端館**<br>[<img src="buildings/chi-duan-building/display/preview-640.webp" alt="正面" width="220">](buildings/chi-duan-building/README.md)<br>[正面](buildings/chi-duan-building/display/preview.webp) · [背面](buildings/chi-duan-building/display/rear.webp)<br>[說明與來源](buildings/chi-duan-building/README.md) · [STL](buildings/chi-duan-building/model.stl) · [彩色3MF](buildings/chi-duan-building/appearance.3mf)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 [返回學校總覽](../README.md)
 

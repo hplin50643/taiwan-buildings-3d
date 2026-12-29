@@ -18,11 +18,80 @@
 
 點選圖片或名稱開啟模型說明；下方各建築區塊可展開查看正反面預覽與原有資訊。
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [<img src="buildings/zhunan-administration/appearance/previews/front.webp" alt="國家衛生研究院竹南院區行政大樓：正面預覽" width="220">](buildings/zhunan-administration/README.md)<br>**[國家衛生研究院竹南院區行政大樓](buildings/zhunan-administration/README.md)** | [<img src="buildings/zhunan-library-information/display/front-current-640.webp" alt="國家衛生研究院竹南院區圖書資訊大樓：正面預覽" width="220">](buildings/zhunan-library-information/display/README.md)<br>**[國家衛生研究院竹南院區圖書資訊大樓](buildings/zhunan-library-information/display/README.md)** | [<img src="buildings/zhunan-r1-r2-research-complex/display/front-current-640.webp" alt="國家衛生研究院竹南院區研究大樓 R1／R2：正面預覽" width="220">](buildings/zhunan-r1-r2-research-complex/display/README.md)<br>**[國家衛生研究院竹南院區研究大樓 R1／R2](buildings/zhunan-r1-r2-research-complex/display/README.md)** |
-| [<img src="buildings/zhunan-dorm-phase2/display/front-current-640.webp" alt="國家衛生研究院竹南院區二期單人宿舍：正面預覽" width="220">](buildings/zhunan-dorm-phase2/display/README.md)<br>**[國家衛生研究院竹南院區二期單人宿舍](buildings/zhunan-dorm-phase2/README.md)** | [<img src="buildings/zhunan-family-dorm/display/front-current-640.webp" alt="國衛院竹南院區有眷宿舍：正面預覽" width="220">](buildings/zhunan-family-dorm/display/README.md)<br>**[國衛院竹南院區有眷宿舍](buildings/zhunan-family-dorm/display/README.md)** | [<img src="buildings/zhunan-biologics-pilot-main/display/front-current-640.webp" alt="國衛院竹南院區既有生物製劑先導工廠：主量體與附接低翼：正面預覽" width="220">](buildings/zhunan-biologics-pilot-main/display/README.md)<br>**[國衛院竹南院區既有生物製劑先導工廠：主量體與附接低翼](buildings/zhunan-biologics-pilot-main/display/README.md)** |
-| [<img src="buildings/zhunan-station48-exterior-mass/display/front-current-640.webp" alt="國衛院竹南院區 station 48 白色塔狀外觀量體：正面預覽" width="220">](buildings/zhunan-station48-exterior-mass/display/README.md)<br>**[國衛院竹南院區 station 48 白色塔狀外觀量體](buildings/zhunan-station48-exterior-mass/display/README.md)** | [<img src="buildings/zhunan-waste-treatment-center/display/front-current-640.webp" alt="國衛院竹南院區廢棄物處理中心：公開外殼：正面預覽" width="220">](buildings/zhunan-waste-treatment-center/display/README.md)<br>**[國衛院竹南院區廢棄物處理中心：公開外殼](buildings/zhunan-waste-treatment-center/display/README.md)** | [<img src="buildings/zhunan-mep-center-preliminary/display/front-current-640.webp" alt="國衛院竹南院區機電中心：初步近似外觀量體：正面預覽" width="220">](buildings/zhunan-mep-center-preliminary/display/README.md)<br>**[國衛院竹南院區機電中心：初步近似外觀量體](buildings/zhunan-mep-center-preliminary/display/README.md)** |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../docs/display/table-thumbnails/fa38dec60890e68cb1150817.webp" alt="國家衛生研究院竹南院區行政大樓：正面預覽" width="220">](buildings/zhunan-administration/README.md)<br>**[國家衛生研究院竹南院區行政大樓](buildings/zhunan-administration/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../docs/display/table-thumbnails/47d367c82c1f3d362150e1b8.webp" alt="國家衛生研究院竹南院區圖書資訊大樓：正面預覽" width="220">](buildings/zhunan-library-information/display/README.md)<br>**[國家衛生研究院竹南院區圖書資訊大樓](buildings/zhunan-library-information/display/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../docs/display/table-thumbnails/869d031b293c0a5dfbdd5596.webp" alt="國家衛生研究院竹南院區研究大樓 R1／R2：正面預覽" width="220">](buildings/zhunan-r1-r2-research-complex/display/README.md)<br>**[國家衛生研究院竹南院區研究大樓 R1／R2](buildings/zhunan-r1-r2-research-complex/display/README.md)**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../docs/display/table-thumbnails/d4ca83ec68a8a35ac5cfcf47.webp" alt="國家衛生研究院竹南院區二期單人宿舍：正面預覽" width="220">](buildings/zhunan-dorm-phase2/display/README.md)<br>**[國家衛生研究院竹南院區二期單人宿舍](buildings/zhunan-dorm-phase2/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../docs/display/table-thumbnails/ac41a65dfd1499b37f03d0ab.webp" alt="國衛院竹南院區有眷宿舍：正面預覽" width="220">](buildings/zhunan-family-dorm/display/README.md)<br>**[國衛院竹南院區有眷宿舍](buildings/zhunan-family-dorm/display/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../docs/display/table-thumbnails/64c4f300191a1b114337ac91.webp" alt="國衛院竹南院區既有生物製劑先導工廠：主量體與附接低翼：正面預覽" width="220">](buildings/zhunan-biologics-pilot-main/display/README.md)<br>**[國衛院竹南院區既有生物製劑先導工廠：主量體與附接低翼](buildings/zhunan-biologics-pilot-main/display/README.md)**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../docs/display/table-thumbnails/b5930638638489aeb901ab36.webp" alt="國衛院竹南院區 station 48 白色塔狀外觀量體：正面預覽" width="220">](buildings/zhunan-station48-exterior-mass/display/README.md)<br>**[國衛院竹南院區 station 48 白色塔狀外觀量體](buildings/zhunan-station48-exterior-mass/display/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../docs/display/table-thumbnails/4d728fe0c35e7438fd957932.webp" alt="國衛院竹南院區廢棄物處理中心：公開外殼：正面預覽" width="220">](buildings/zhunan-waste-treatment-center/display/README.md)<br>**[國衛院竹南院區廢棄物處理中心：公開外殼](buildings/zhunan-waste-treatment-center/display/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../docs/display/table-thumbnails/087e6db22ba84ccc2fd8e06d.webp" alt="國衛院竹南院區機電中心：初步近似外觀量體：正面預覽" width="220">](buildings/zhunan-mep-center-preliminary/display/README.md)<br>**[國衛院竹南院區機電中心：初步近似外觀量體](buildings/zhunan-mep-center-preliminary/display/README.md)**
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## 9 件列印包
 
@@ -37,9 +106,42 @@
 
 行政大樓公開外觀推估；背面未核實，比例未實測。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![國家衛生研究院竹南院區行政大樓：正面預覽](buildings/zhunan-administration/appearance/previews/front.webp)](buildings/zhunan-administration/appearance/previews/front.webp)<br>正面預覽 | [![國家衛生研究院竹南院區行政大樓：背面預覽](buildings/zhunan-administration/appearance/previews/rear.webp)](buildings/zhunan-administration/appearance/previews/rear.webp)<br>背面預覽 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../docs/display/table-thumbnails/fa38dec60890e68cb1150817.webp" alt="國家衛生研究院竹南院區行政大樓：正面預覽" width="220">](buildings/zhunan-administration/appearance/previews/front.webp)<br>正面預覽
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../docs/display/table-thumbnails/7a694c76426e9f3d29d5e617.webp" alt="國家衛生研究院竹南院區行政大樓：背面預覽" width="220">](buildings/zhunan-administration/appearance/previews/rear.webp)<br>背面預覽
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 來源與證據：請見本件 README 及 manifest.json；未經實體試印。
 
@@ -56,9 +158,42 @@
 
 圖書資訊大樓含附接低翼與柱廊；未見立面、屋頂及翼部深度簡化。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![國家衛生研究院竹南院區圖書資訊大樓：正面預覽](buildings/zhunan-library-information/display/front-current-640.webp)](buildings/zhunan-library-information/display/front-current.webp)<br>正面預覽 | [![國家衛生研究院竹南院區圖書資訊大樓：背面預覽](buildings/zhunan-library-information/display/rear-current-640.webp)](buildings/zhunan-library-information/display/rear-current.webp)<br>背面預覽 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../docs/display/table-thumbnails/47d367c82c1f3d362150e1b8.webp" alt="國家衛生研究院竹南院區圖書資訊大樓：正面預覽" width="220">](buildings/zhunan-library-information/display/front-current.webp)<br>正面預覽
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../docs/display/table-thumbnails/3a55470e3975ddc52118064f.webp" alt="國家衛生研究院竹南院區圖書資訊大樓：背面預覽" width="220">](buildings/zhunan-library-information/display/rear-current.webp)<br>背面預覽
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 來源與證據：請見本件 README 及 model-info.json；未經實體試印。
 
@@ -75,9 +210,42 @@
 
 R1／R2 與中間可見中央量體合為一件列印包；中央量體不另增棟數。背側及屋頂細節推估。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![國家衛生研究院竹南院區研究大樓 R1／R2：正面預覽](buildings/zhunan-r1-r2-research-complex/display/front-current-640.webp)](buildings/zhunan-r1-r2-research-complex/display/front-current.webp)<br>正面預覽 | [![國家衛生研究院竹南院區研究大樓 R1／R2：背面預覽](buildings/zhunan-r1-r2-research-complex/display/rear-current-640.webp)](buildings/zhunan-r1-r2-research-complex/display/rear-current.webp)<br>背面預覽 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../docs/display/table-thumbnails/869d031b293c0a5dfbdd5596.webp" alt="國家衛生研究院竹南院區研究大樓 R1／R2：正面預覽" width="220">](buildings/zhunan-r1-r2-research-complex/display/front-current.webp)<br>正面預覽
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../docs/display/table-thumbnails/e7056eba8d995efef2c24c73.webp" alt="國家衛生研究院竹南院區研究大樓 R1／R2：背面預覽" width="220">](buildings/zhunan-r1-r2-research-complex/display/rear-current.webp)<br>背面預覽
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 來源與證據：請見本件 README 及 model-info.json；未經實體試印。
 
@@ -94,9 +262,42 @@ R1／R2 與中間可見中央量體合為一件列印包；中央量體不另增
 
 主立面參照竣工實景；精確深度、背面窗戶與隱藏側面未核實。不能據此判定一期／二期宿舍完整界線。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![國家衛生研究院竹南院區二期單人宿舍：正面預覽](buildings/zhunan-dorm-phase2/display/front-current-640.webp)](buildings/zhunan-dorm-phase2/display/front-current.webp)<br>正面預覽 | [![國家衛生研究院竹南院區二期單人宿舍：背面預覽](buildings/zhunan-dorm-phase2/display/rear-current-640.webp)](buildings/zhunan-dorm-phase2/display/rear-current.webp)<br>背面預覽 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../docs/display/table-thumbnails/d4ca83ec68a8a35ac5cfcf47.webp" alt="國家衛生研究院竹南院區二期單人宿舍：正面預覽" width="220">](buildings/zhunan-dorm-phase2/display/front-current.webp)<br>正面預覽
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../docs/display/table-thumbnails/e5f28bbf7c70f3a80c3157e7.webp" alt="國家衛生研究院竹南院區二期單人宿舍：背面預覽" width="220">](buildings/zhunan-dorm-phase2/display/rear-current.webp)<br>背面預覽
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 來源與證據：請見本件 README 及 model-info.json；未經實體試印。
 
@@ -113,9 +314,42 @@ R1／R2 與中間可見中央量體合為一件列印包；中央量體不另增
 
 四翼足跡、翼長、角度、深度、側後面及屋頂為粗略估計。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![國衛院竹南院區有眷宿舍：正面預覽](buildings/zhunan-family-dorm/display/front-current-640.webp)](buildings/zhunan-family-dorm/display/front-current.webp)<br>正面預覽 | [![國衛院竹南院區有眷宿舍：背面預覽](buildings/zhunan-family-dorm/display/rear-current-640.webp)](buildings/zhunan-family-dorm/display/rear-current.webp)<br>背面預覽 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../docs/display/table-thumbnails/ac41a65dfd1499b37f03d0ab.webp" alt="國衛院竹南院區有眷宿舍：正面預覽" width="220">](buildings/zhunan-family-dorm/display/front-current.webp)<br>正面預覽
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../docs/display/table-thumbnails/8a99a30284e3795393b464f1.webp" alt="國衛院竹南院區有眷宿舍：背面預覽" width="220">](buildings/zhunan-family-dorm/display/rear-current.webp)<br>背面預覽
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 來源與證據：請見本件 README 及 model-info.json；未經實體試印。
 
@@ -132,9 +366,42 @@ R1／R2 與中間可見中央量體合為一件列印包；中央量體不另增
 
 僅含照片清楚顯示相接的主量體與低翼，不含遠處塔狀量體與空橋；不能把整個設施群視為一棟。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![國衛院竹南院區既有生物製劑先導工廠：主量體與附接低翼：正面預覽](buildings/zhunan-biologics-pilot-main/display/front-current-640.webp)](buildings/zhunan-biologics-pilot-main/display/front-current.webp)<br>正面預覽 | [![國衛院竹南院區既有生物製劑先導工廠：主量體與附接低翼：背面預覽](buildings/zhunan-biologics-pilot-main/display/rear-current-640.webp)](buildings/zhunan-biologics-pilot-main/display/rear-current.webp)<br>背面預覽 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../docs/display/table-thumbnails/64c4f300191a1b114337ac91.webp" alt="國衛院竹南院區既有生物製劑先導工廠：主量體與附接低翼：正面預覽" width="220">](buildings/zhunan-biologics-pilot-main/display/front-current.webp)<br>正面預覽
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../docs/display/table-thumbnails/eb84aa342fe8ff7a299df4e6.webp" alt="國衛院竹南院區既有生物製劑先導工廠：主量體與附接低翼：背面預覽" width="220">](buildings/zhunan-biologics-pilot-main/display/rear-current.webp)<br>背面預覽
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 來源與證據：請見本件 README 及 model-info.json；未經實體試印。
 
@@ -151,9 +418,42 @@ R1／R2 與中間可見中央量體合為一件列印包；中央量體不另增
 
 僅重現公開環景 station 48 可見白色塔狀外殼；站點公開標籤為「ABSL3實驗大樓」，但本件不代表已核實完整設施身分、所屬界線或獨立建築棟數。空橋省略，未見深度及背側推估。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![國衛院竹南院區 station 48 白色塔狀外觀量體：正面預覽](buildings/zhunan-station48-exterior-mass/display/front-current-640.webp)](buildings/zhunan-station48-exterior-mass/display/front-current.webp)<br>正面預覽 | [![國衛院竹南院區 station 48 白色塔狀外觀量體：背面預覽](buildings/zhunan-station48-exterior-mass/display/rear-current-640.webp)](buildings/zhunan-station48-exterior-mass/display/rear-current.webp)<br>背面預覽 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../docs/display/table-thumbnails/b5930638638489aeb901ab36.webp" alt="國衛院竹南院區 station 48 白色塔狀外觀量體：正面預覽" width="220">](buildings/zhunan-station48-exterior-mass/display/front-current.webp)<br>正面預覽
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../docs/display/table-thumbnails/1e32ec89d11d1f85768a3782.webp" alt="國衛院竹南院區 station 48 白色塔狀外觀量體：背面預覽" width="220">](buildings/zhunan-station48-exterior-mass/display/rear-current.webp)<br>背面預覽
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 來源與證據：請見本件 README 及 model-info.json；未經實體試印。
 
@@ -170,9 +470,42 @@ R1／R2 與中間可見中央量體合為一件列印包；中央量體不另增
 
 僅表達公開建築外殼；左端遮擋、總深度與背面推估。未包含設備、管線及內部配置。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![國衛院竹南院區廢棄物處理中心：公開外殼：正面預覽](buildings/zhunan-waste-treatment-center/display/front-current-640.webp)](buildings/zhunan-waste-treatment-center/display/front-current.webp)<br>正面預覽 | [![國衛院竹南院區廢棄物處理中心：公開外殼：背面預覽](buildings/zhunan-waste-treatment-center/display/rear-current-640.webp)](buildings/zhunan-waste-treatment-center/display/rear-current.webp)<br>背面預覽 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../docs/display/table-thumbnails/4d728fe0c35e7438fd957932.webp" alt="國衛院竹南院區廢棄物處理中心：公開外殼：正面預覽" width="220">](buildings/zhunan-waste-treatment-center/display/front-current.webp)<br>正面預覽
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../docs/display/table-thumbnails/9cbd857d24ffb0948f4b2a01.webp" alt="國衛院竹南院區廢棄物處理中心：公開外殼：背面預覽" width="220">](buildings/zhunan-waste-treatment-center/display/rear-current.webp)<br>背面預覽
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 來源與證據：請見本件 README 及 model-info.json；未經實體試印。
 
@@ -189,9 +522,42 @@ R1／R2 與中間可見中央量體合為一件列印包；中央量體不另增
 
 初步近似量體，身分信心中等：依 2009 具名院區圖與 2017 空拍位置比對，尚缺直接附名地面近照。無可靠門窗證據，不添加門窗或設備。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![國衛院竹南院區機電中心：初步近似外觀量體：正面預覽](buildings/zhunan-mep-center-preliminary/display/front-current-640.webp)](buildings/zhunan-mep-center-preliminary/display/front-current.webp)<br>正面預覽 | [![國衛院竹南院區機電中心：初步近似外觀量體：背面預覽](buildings/zhunan-mep-center-preliminary/display/rear-current-640.webp)](buildings/zhunan-mep-center-preliminary/display/rear-current.webp)<br>背面預覽 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../docs/display/table-thumbnails/087e6db22ba84ccc2fd8e06d.webp" alt="國衛院竹南院區機電中心：初步近似外觀量體：正面預覽" width="220">](buildings/zhunan-mep-center-preliminary/display/front-current.webp)<br>正面預覽
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../docs/display/table-thumbnails/3e6c7f35dacb0e9946414511.webp" alt="國衛院竹南院區機電中心：初步近似外觀量體：背面預覽" width="220">](buildings/zhunan-mep-center-preliminary/display/rear-current.webp)<br>背面預覽
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 來源與證據：請見本件 README 及 model-info.json；未經實體試印。
 

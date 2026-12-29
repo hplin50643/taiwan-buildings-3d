@@ -4,10 +4,55 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="../../../../../docs/display/catalog/4a9c6e00c4107449ca1bc966-640.webp" alt="正面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/8ff1817b9388e50d378eeb7ea0fceb413b73a88a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%98%89%E5%8D%97%E8%97%A5%E7%90%86%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cnu-j-grandstand-historical/previews/front.png)<br>正面 | [<img src="../../../../../docs/display/cnu/cnu-j-grandstand-historical/rear-640.webp" alt="後面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/8ff1817b9388e50d378eeb7ea0fceb413b73a88a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%98%89%E5%8D%97%E8%97%A5%E7%90%86%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cnu-j-grandstand-historical/previews/rear.png)<br>後面 | [<img src="../../../../../docs/display/cnu/cnu-j-grandstand-historical/front-low-640.webp" alt="正面低視角" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/8ff1817b9388e50d378eeb7ea0fceb413b73a88a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%98%89%E5%8D%97%E8%97%A5%E7%90%86%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cnu-j-grandstand-historical/previews/front-low.png)<br>正面低視角 |
-| [<img src="../../../../../docs/display/cnu/cnu-j-grandstand-historical/side-640.webp" alt="側面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/8ff1817b9388e50d378eeb7ea0fceb413b73a88a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%98%89%E5%8D%97%E8%97%A5%E7%90%86%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cnu-j-grandstand-historical/previews/side.png)<br>側面 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/4678d87e94d2500f60c5a5e0.webp" alt="正面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/8ff1817b9388e50d378eeb7ea0fceb413b73a88a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%98%89%E5%8D%97%E8%97%A5%E7%90%86%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cnu-j-grandstand-historical/previews/front.png)<br>正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/2bed5d5e6247fa9811a0b090.webp" alt="後面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/8ff1817b9388e50d378eeb7ea0fceb413b73a88a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%98%89%E5%8D%97%E8%97%A5%E7%90%86%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cnu-j-grandstand-historical/previews/rear.png)<br>後面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/76e2eb77ba751a086c95d0ea.webp" alt="正面低視角" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/8ff1817b9388e50d378eeb7ea0fceb413b73a88a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%98%89%E5%8D%97%E8%97%A5%E7%90%86%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cnu-j-grandstand-historical/previews/front-low.png)<br>正面低視角
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/5e0dd8098480eab4fb290ecc.webp" alt="側面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/8ff1817b9388e50d378eeb7ea0fceb413b73a88a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%98%89%E5%8D%97%E8%97%A5%E7%90%86%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/cnu-j-grandstand-historical/previews/side.png)<br>側面
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 這是一套低細節、可分件膠合的外觀候選，依校方 2006、2010、2012 年照片及拍攝年未知的高視角棚面照片組合。**不是 2026 即時現況、精密測繪或工程模型；尚未試印、拆支撐、試合或測膠強度。** 四個固定列印 STL 經獨立覆核有條件 GO，必須遵守下述橋向、支撐及組裝條件；原主體自動橋向診斷切片不放行。
 
@@ -26,9 +71,38 @@
 | [下柱](parts/column-print.stl) | 10 | 側面平放 |
 | [桅杆／雙斜撐框](parts/mast_brace_frame-print.stl) | 10 | 平面側放 |
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| ![四種唯一零件及列印方向](previews/unique-print-parts.webp) |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/6e5a9e65c15c174982951fe5.webp" alt="四種唯一零件及列印方向" width="240">](<previews/unique-print-parts.webp>)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 先完成主體的支撐清理及槽口／象腳處理，再乾排主體與十根下柱，利用屋棚底盲槽同時對齊柱列，最後逐一黏上屋棚頂的十組桅杆斜撐框。上框有前、桅杆、後三個腳；前後位置不同，不可反向。所有插接均為**留縫膠合定位，非卡扣**。先在廢料或少量零件試合，再用適合材料的補隙膠及臨時平行治具固化。未驗證材料收縮、象腳、真實黏接、抗彎或運送強度。
 

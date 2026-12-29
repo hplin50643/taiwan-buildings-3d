@@ -2,9 +2,46 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="appearance/display/front-640.webp" alt="正面，已配色範圍" width="240">](appearance/previews/front.webp)<br>正面，已配色範圍 | [<img src="appearance/display/rear-640.webp" alt="背面，未確認區保持中性" width="240">](appearance/previews/rear.webp)<br>背面，未確認區保持中性 | [<img src="appearance/display/top-640.webp" alt="頂視" width="240">](appearance/previews/top.webp)<br>頂視 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/686414473ffd0152bb37b1d0.webp" alt="正面，已配色範圍" width="240">](appearance/previews/front.webp)<br>正面，已配色範圍
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/a736244d7bebba4d36dfa747.webp" alt="背面，未確認區保持中性" width="240">](appearance/previews/rear.webp)<br>背面，未確認區保持中性
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/e7bd719d9d33756a0dc1fd83.webp" alt="頂視" width="240">](appearance/previews/top.webp)<br>頂視
+
+</td>
+</tr>
+</tbody>
+</table>
 
 可點縮圖開啟無失真大圖。[現行重繪與像素校驗](appearance/display/preview-proof.json)。
 

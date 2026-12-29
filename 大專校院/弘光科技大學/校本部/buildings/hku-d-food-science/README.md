@@ -4,12 +4,89 @@
 
 縮圖採現行模型的 WebP；點圖可開啟同角度原尺寸 WebP。 [渲染來源與縮圖校驗](../../../../../docs/display/hku/hku-d-food-science/render-proof.json)
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="../../../../../docs/display/catalog/8ba0e09a4f6e1623714eb84f-640.webp" alt="前斜視" width="240">](preview.webp?raw=true)<br>前斜視 | [<img src="../../../../../docs/display/hku/hku-d-food-science/rear-640.webp" alt="後斜視" width="240">](rear.webp?raw=true)<br>後斜視 | [<img src="../../../../../docs/display/hku/hku-d-food-science/front-640.webp" alt="正面" width="240">](front.webp?raw=true)<br>正面 |
-| [<img src="../../../../../docs/display/hku/hku-d-food-science/back-640.webp" alt="背面" width="240">](back.webp?raw=true)<br>背面 | [<img src="../../../../../docs/display/hku/hku-d-food-science/west-640.webp" alt="西側" width="240">](west.webp?raw=true)<br>西側 | [<img src="../../../../../docs/display/hku/hku-d-food-science/east-640.webp" alt="東側" width="240">](east.webp?raw=true)<br>東側 |
-| [<img src="../../../../../docs/display/hku/hku-d-food-science/top-640.webp" alt="頂視" width="240">](top.webp?raw=true)<br>頂視 | [<img src="../../../../../docs/display/hku/hku-d-food-science/entry-detail-640.webp" alt="完整頂帽前帶" width="240">](entry-detail.webp?raw=true)<br>完整頂帽前帶 | [<img src="../../../../../docs/display/hku/hku-d-food-science/facade-detail-640.webp" alt="窄白前緣" width="240">](facade-detail.webp?raw=true)<br>窄白前緣 |
-| [<img src="../../../../../docs/display/hku/hku-d-food-science/roof-detail-640.webp" alt="中性屋上皮" width="240">](roof-detail.webp?raw=true)<br>中性屋上皮 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/catalog/8ba0e09a4f6e1623714eb84f-640.webp" alt="前斜視" width="240">](preview.webp?raw=true)<br>前斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/hku/hku-d-food-science/rear-640.webp" alt="後斜視" width="240">](rear.webp?raw=true)<br>後斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/hku/hku-d-food-science/front-640.webp" alt="正面" width="240">](front.webp?raw=true)<br>正面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/hku/hku-d-food-science/back-640.webp" alt="背面" width="240">](back.webp?raw=true)<br>背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/hku/hku-d-food-science/west-640.webp" alt="西側" width="240">](west.webp?raw=true)<br>西側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/hku/hku-d-food-science/east-640.webp" alt="東側" width="240">](east.webp?raw=true)<br>東側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/hku/hku-d-food-science/top-640.webp" alt="頂視" width="240">](top.webp?raw=true)<br>頂視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/hku/hku-d-food-science/entry-detail-640.webp" alt="完整頂帽前帶" width="240">](entry-detail.webp?raw=true)<br>完整頂帽前帶
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/hku/hku-d-food-science/facade-detail-640.webp" alt="窄白前緣" width="240">](facade-detail.webp?raw=true)<br>窄白前緣
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/hku/hku-d-food-science/roof-detail-640.webp" alt="中性屋上皮" width="240">](roof-detail.webp?raw=true)<br>中性屋上皮
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 本次弘光 D 食品科技大樓屋頂帽側端補色
 

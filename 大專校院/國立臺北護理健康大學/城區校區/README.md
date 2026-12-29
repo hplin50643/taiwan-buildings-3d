@@ -6,9 +6,38 @@
 
 ## 建築模型圖鑑
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 南面，實際STL<br><img src="../../../docs/display/catalog/6577843d14b464cadcbc7395-640.webp" alt="南面" width="220"> |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+南面，實際STL<br>[<img src="../../../docs/display/table-thumbnails/01458728a1039a22cb7f56c4.webp" alt="南面" width="220">](<../../../docs/display/catalog/6577843d14b464cadcbc7395-640.webp>)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [模型、來源、尺寸限制與驗證](buildings/ntunhs-wenjiao-1965/README.md)
 

@@ -4,11 +4,80 @@
 
 **本包只呈現2001調查期的陶然居雙翼、玄關、4.5疊房與當時已存在的玻璃加廊。西北廚房、機械室、準備室、男女廁及庭園不在模型範圍；不是修復後全棟現況，也不是北投文物館主館。** 灰色截面是人工研究封口，不能視為歷史外牆或證明附屋已拆。
 
-| [![限定範圍斜前](display/front-640.webp)](previews/front.webp) | [![限定範圍南側](display/front_elevation-640.webp)](previews/front_elevation.webp) | [![研究截界後側](display/rear-640.webp)](previews/rear.webp) |
-| :---: | :---: | :---: |
-| 斜前全景（限定範圍） | 南側全景（限定範圍） | 後側／灰截界（限定範圍） |
-| [<img src="display/left_end-640.webp" alt="限定範圍東側" width="240">](previews/left_end.webp) | [<img src="display/top-640.webp" alt="限定範圍頂視" width="240">](previews/top.webp) | [<img src="display/entry_detail-640.webp" alt="入口局部細節" width="240">](previews/entry_detail.webp) |
-| 東側全景（限定範圍） | 頂視／雙翼錯位（限定範圍） | 入口細節（刻意局部） |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="限定範圍斜前" width="240">](previews/front.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="display/front_elevation-640.webp" alt="限定範圍南側" width="240">](previews/front_elevation.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="研究截界後側" width="240">](previews/rear.webp)
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+斜前全景（限定範圍）
+
+</td>
+<td width="33.33%" align="center">
+
+南側全景（限定範圍）
+
+</td>
+<td width="33.33%" align="center">
+
+後側／灰截界（限定範圍）
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/left_end-640.webp" alt="限定範圍東側" width="240">](previews/left_end.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="限定範圍頂視" width="240">](previews/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry_detail-640.webp" alt="入口局部細節" width="240">](previews/entry_detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+東側全景（限定範圍）
+
+</td>
+<td width="33.33%" align="center">
+
+頂視／雙翼錯位（限定範圍）
+
+</td>
+<td width="33.33%" align="center">
+
+入口細節（刻意局部）
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## 2. 研究邊界
 

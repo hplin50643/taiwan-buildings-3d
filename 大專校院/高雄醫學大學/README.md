@@ -6,9 +6,38 @@
 
 ## 建築圖鑑
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [<img src="../../docs/display/catalog/10d1d4a7a502a5b1b723924c-640.webp" alt="圖書二館北入口與西側圓窗模型" width="220">](校本部/buildings/kmu-library-two-early/README.md)<br>**[圖書二館｜早期完成外觀](校本部/buildings/kmu-library-two-early/README.md)**<br>四層玻璃主體、南側較高服務核、西北L形梯<br>122 × 135 × 約102.4 mm |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/b839157fe322fa5b69a65d05.webp" alt="圖書二館北入口與西側圓窗模型" width="220">](校本部/buildings/kmu-library-two-early/README.md)<br>**[圖書二館｜早期完成外觀](校本部/buildings/kmu-library-two-early/README.md)**<br>四層玻璃主體、南側較高服務核、西北L形梯<br>122 × 135 × 約102.4 mm
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [完整模型、正反並排預覽與下載](校本部/buildings/kmu-library-two-early/README.md) · [來源摘要](inventory/sources/kmu-library-two-early-source-summary.md) · [QA摘要](inventory/qa/kmu-library-two-early-review.md)
 

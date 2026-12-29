@@ -3,9 +3,42 @@
 ## 模型預覽
 
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 正面與來源支持區域<br>[<img src="display/front.webp" alt="正面" width="240">](display/front.webp) | 未見外側背面中性<br>[<img src="display/rear.webp" alt="背面" width="240">](display/rear.webp) |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+正面與來源支持區域<br>[<img src="../../../../docs/display/table-thumbnails/f9f8d6cb875b13b9d6717111.webp" alt="正面" width="240">](display/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+未見外側背面中性<br>[<img src="../../../../docs/display/table-thumbnails/f6f4696d81ffb0cc84a9082d.webp" alt="背面" width="240">](display/rear.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 現版八材質外觀（2026-11-18）
 

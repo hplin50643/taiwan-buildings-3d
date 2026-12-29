@@ -6,9 +6,86 @@
 
 ## 模型預覽
 
-| 視角 | 視角 | 視角 |
-| :---: | :---: | :---: |
-| [<img src="../../catalog/ed1511b7cfa7d009e7e0dde8-640.webp" alt="前方斜視" width="240">](../../../../%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8D%97%E5%A4%A7%E5%AD%B8/%E5%BA%9C%E5%9F%8E%E6%A0%A1%E5%8D%80/buildings/nutn-shushen-new/preview.webp?raw=true)<br>前方斜視 | [<img src="rear-640.webp" alt="後方斜視（未核實背面）" width="240">](../../../../%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8D%97%E5%A4%A7%E5%AD%B8/%E5%BA%9C%E5%9F%8E%E6%A0%A1%E5%8D%80/buildings/nutn-shushen-new/rear.webp?raw=true)<br>後方斜視（未核實背面） | [<img src="front-640.webp" alt="正面" width="240">](../../../../%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8D%97%E5%A4%A7%E5%AD%B8/%E5%BA%9C%E5%9F%8E%E6%A0%A1%E5%8D%80/buildings/nutn-shushen-new/front.webp?raw=true)<br>正面 |
-| [<img src="back-640.webp" alt="背面（未核實）" width="240">](../../../../%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8D%97%E5%A4%A7%E5%AD%B8/%E5%BA%9C%E5%9F%8E%E6%A0%A1%E5%8D%80/buildings/nutn-shushen-new/back.webp?raw=true)<br>背面（未核實） | [<img src="west-640.webp" alt="西側" width="240">](../../../../%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8D%97%E5%A4%A7%E5%AD%B8/%E5%BA%9C%E5%9F%8E%E6%A0%A1%E5%8D%80/buildings/nutn-shushen-new/west.webp?raw=true)<br>西側 | [<img src="east-640.webp" alt="東側" width="240">](../../../../%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8D%97%E5%A4%A7%E5%AD%B8/%E5%BA%9C%E5%9F%8E%E6%A0%A1%E5%8D%80/buildings/nutn-shushen-new/east.webp?raw=true)<br>東側 |
-| [<img src="top-640.webp" alt="頂面" width="240">](../../../../%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8D%97%E5%A4%A7%E5%AD%B8/%E5%BA%9C%E5%9F%8E%E6%A0%A1%E5%8D%80/buildings/nutn-shushen-new/top.webp?raw=true)<br>頂面 | [<img src="entry-detail-640.webp" alt="上層立面細節" width="240">](../../../../%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8D%97%E5%A4%A7%E5%AD%B8/%E5%BA%9C%E5%9F%8E%E6%A0%A1%E5%8D%80/buildings/nutn-shushen-new/entry-detail.webp?raw=true)<br>上層立面細節 | [<img src="facade-detail-640.webp" alt="立面色塊細節" width="240">](../../../../%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8D%97%E5%A4%A7%E5%AD%B8/%E5%BA%9C%E5%9F%8E%E6%A0%A1%E5%8D%80/buildings/nutn-shushen-new/facade-detail.webp?raw=true)<br>立面色塊細節 |
-| [<img src="roof-detail-640.webp" alt="屋面細節" width="240">](../../../../%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8D%97%E5%A4%A7%E5%AD%B8/%E5%BA%9C%E5%9F%8E%E6%A0%A1%E5%8D%80/buildings/nutn-shushen-new/roof-detail.webp?raw=true)<br>屋面細節 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../catalog/ed1511b7cfa7d009e7e0dde8-640.webp" alt="前方斜視" width="240">](../../../../%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8D%97%E5%A4%A7%E5%AD%B8/%E5%BA%9C%E5%9F%8E%E6%A0%A1%E5%8D%80/buildings/nutn-shushen-new/preview.webp?raw=true)<br>前方斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="rear-640.webp" alt="後方斜視（未核實背面）" width="240">](../../../../%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8D%97%E5%A4%A7%E5%AD%B8/%E5%BA%9C%E5%9F%8E%E6%A0%A1%E5%8D%80/buildings/nutn-shushen-new/rear.webp?raw=true)<br>後方斜視（未核實背面）
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="front-640.webp" alt="正面" width="240">](../../../../%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8D%97%E5%A4%A7%E5%AD%B8/%E5%BA%9C%E5%9F%8E%E6%A0%A1%E5%8D%80/buildings/nutn-shushen-new/front.webp?raw=true)<br>正面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="back-640.webp" alt="背面（未核實）" width="240">](../../../../%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8D%97%E5%A4%A7%E5%AD%B8/%E5%BA%9C%E5%9F%8E%E6%A0%A1%E5%8D%80/buildings/nutn-shushen-new/back.webp?raw=true)<br>背面（未核實）
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="west-640.webp" alt="西側" width="240">](../../../../%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8D%97%E5%A4%A7%E5%AD%B8/%E5%BA%9C%E5%9F%8E%E6%A0%A1%E5%8D%80/buildings/nutn-shushen-new/west.webp?raw=true)<br>西側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="east-640.webp" alt="東側" width="240">](../../../../%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8D%97%E5%A4%A7%E5%AD%B8/%E5%BA%9C%E5%9F%8E%E6%A0%A1%E5%8D%80/buildings/nutn-shushen-new/east.webp?raw=true)<br>東側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="top-640.webp" alt="頂面" width="240">](../../../../%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8D%97%E5%A4%A7%E5%AD%B8/%E5%BA%9C%E5%9F%8E%E6%A0%A1%E5%8D%80/buildings/nutn-shushen-new/top.webp?raw=true)<br>頂面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="entry-detail-640.webp" alt="上層立面細節" width="240">](../../../../%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8D%97%E5%A4%A7%E5%AD%B8/%E5%BA%9C%E5%9F%8E%E6%A0%A1%E5%8D%80/buildings/nutn-shushen-new/entry-detail.webp?raw=true)<br>上層立面細節
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="facade-detail-640.webp" alt="立面色塊細節" width="240">](../../../../%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8D%97%E5%A4%A7%E5%AD%B8/%E5%BA%9C%E5%9F%8E%E6%A0%A1%E5%8D%80/buildings/nutn-shushen-new/facade-detail.webp?raw=true)<br>立面色塊細節
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="roof-detail-640.webp" alt="屋面細節" width="240">](../../../../%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8D%97%E5%A4%A7%E5%AD%B8/%E5%BA%9C%E5%9F%8E%E6%A0%A1%E5%8D%80/buildings/nutn-shushen-new/roof-detail.webp?raw=true)<br>屋面細節
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>

@@ -6,16 +6,149 @@
 
 本次更新既有 `wei-nong-building`，不新增建築或變體套數。依 1981 時期歷史設計圖示重建，官方照片僅確認部分外觀，非現況精密測繪。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="display/preview-640.webp" alt="整體" width="240">](display/preview.webp) | [<img src="display/rear-640.webp" alt="背向" width="240">](display/rear.webp) | [<img src="display/entry-detail-640.webp" alt="入口" width="240">](entry-detail.webp) |
-| 整體 | 背向 | 入口 |
-| [<img src="display/front-640.webp" alt="正向" width="240">](display/front.webp) | [<img src="display/back-640.webp" alt="背面" width="240">](display/back.webp) | [<img src="display/courtyard-detail-640.webp" alt="中庭" width="240">](courtyard-detail.webp) |
-| 正向 | 背面 | 中庭 |
-| [<img src="display/west-640.webp" alt="西側" width="240">](display/west.webp) | [<img src="display/east-640.webp" alt="東側" width="240">](display/east.webp) | [<img src="display/roof-detail-640.webp" alt="屋頂" width="240">](roof-detail.webp) |
-| 西側 | 東側 | 屋頂 |
-| [<img src="display/top-640.webp" alt="俯視" width="240">](display/top.webp) |  |  |
-| 俯視 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/preview-640.webp" alt="整體" width="240">](display/preview.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="背向" width="240">](display/rear.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry-detail-640.webp" alt="入口" width="240">](entry-detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+整體
+
+</td>
+<td width="33.33%" align="center">
+
+背向
+
+</td>
+<td width="33.33%" align="center">
+
+入口
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="正向" width="240">](display/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/back-640.webp" alt="背面" width="240">](display/back.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/courtyard-detail-640.webp" alt="中庭" width="240">](courtyard-detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+正向
+
+</td>
+<td width="33.33%" align="center">
+
+背面
+
+</td>
+<td width="33.33%" align="center">
+
+中庭
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/west-640.webp" alt="西側" width="240">](display/west.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/east-640.webp" alt="東側" width="240">](display/east.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/roof-detail-640.webp" alt="屋頂" width="240">](roof-detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+西側
+
+</td>
+<td width="33.33%" align="center">
+
+東側
+
+</td>
+<td width="33.33%" align="center">
+
+屋頂
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="俯視" width="240">](display/top.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+俯視
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [圖片校驗與重繪](display/README.md)記錄目前彩色預覽及其來源。點擊上方縮圖可開啟原尺寸預覽。
 

@@ -2,9 +2,42 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="../../../../../docs/display/catalog/vnu-current/vnu-yucai-l-640.webp" alt="育才樓補色版正面與右端透視" width="240">](display/front-current.webp)<br>正面與右端透視 | [<img src="display/right-current-640.webp" alt="育才樓補色版右後透視" width="240">](display/right-current.webp)<br>右後透視 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/b782b6c1a9eac9f60f0c2a2c.webp" alt="育才樓補色版正面與右端透視" width="240">](display/front-current.webp)<br>正面與右端透視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/33b7b3a48bf13ad784c062e1.webp" alt="育才樓補色版右後透視" width="240">](display/right-current.webp)<br>右後透視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 兩張縮圖均取自同一份現行 Blender 補色模型。點圖可開啟 1000 × 800 無損 WebP；[渲染核對](display/render-proof.json)可查來源與取景。
 

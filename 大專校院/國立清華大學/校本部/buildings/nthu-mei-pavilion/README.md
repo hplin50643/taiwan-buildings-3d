@@ -2,10 +2,59 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="display/front-640.webp" alt="完整薄殼主體模型" width="240">](display/full/front.webp)<br>完整薄殼主體模型 | [<img src="display/rear-640.webp" alt="背斜視" width="240">](display/full/rear.webp)<br>背斜視 | [<img src="display/elevation-640.webp" alt="立面" width="240">](display/full/elevation.webp)<br>立面 |
-| [<img src="display/top-640.webp" alt="頂視" width="240">](display/full/top.webp)<br>頂視 | [<img src="display/left_oblique-640.webp" alt="左斜視" width="240">](display/full/left_oblique.webp)<br>左斜視 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/769adfc610e2475a132a26d2.webp" alt="完整薄殼主體模型" width="240">](display/full/front.webp)<br>完整薄殼主體模型
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/81eb53b80198d43580f1d6c7.webp" alt="背斜視" width="240">](display/full/rear.webp)<br>背斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/573063143c9a18777e3c8e38.webp" alt="立面" width="240">](display/full/elevation.webp)<br>立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/23a138b027782f7b385a9e12.webp" alt="頂視" width="240">](display/full/top.webp)<br>頂視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/e29e46c7b8a9e8c8eb5c2f10.webp" alt="左斜視" width="240">](display/full/left_oblique.webp)<br>左斜視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 **新增幾何｜完整建築主體外觀近似，不是測繪復原。** 清華校本部梅園梅亭，亦稱機亭；不是月涵亭、月涵堂或寄梅亭。
 

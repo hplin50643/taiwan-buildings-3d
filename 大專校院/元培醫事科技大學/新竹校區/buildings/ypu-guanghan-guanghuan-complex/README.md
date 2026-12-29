@@ -2,11 +2,72 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="appearance/front-640.webp" alt="內院正面" width="240">](appearance/front.webp)<br>內院正面 | [<img src="appearance/source-angle-640.webp" alt="斜視" width="240">](appearance/source-angle.webp)<br>斜視 | [<img src="appearance/elevation-640.webp" alt="立面" width="240">](appearance/elevation.webp)<br>立面 |
-| [<img src="appearance/rear-640.webp" alt="背向" width="240">](appearance/rear.webp)<br>背向 | [<img src="appearance/left-640.webp" alt="左側" width="240">](appearance/left.webp)<br>左側 | [<img src="appearance/right-640.webp" alt="右側" width="240">](appearance/right.webp)<br>右側 |
-| [<img src="appearance/top-640.webp" alt="上視" width="240">](appearance/top.webp)<br>上視 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/21f4eb39ebc2cdbe3a4664e1.webp" alt="內院正面" width="240">](appearance/front.webp)<br>內院正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/bbf95f527509052fc5f86db8.webp" alt="斜視" width="240">](appearance/source-angle.webp)<br>斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/710582aefcd95c8664137afd.webp" alt="立面" width="240">](appearance/elevation.webp)<br>立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/3cf0c0fd505d12742e5fb266.webp" alt="背向" width="240">](appearance/rear.webp)<br>背向
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/edf04db35f613adaf34ca090.webp" alt="左側" width="240">](appearance/left.webp)<br>左側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/03e0dab32403159056320fa5.webp" alt="右側" width="240">](appearance/right.webp)<br>右側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/c0dbd955d57386d778b6e755.webp" alt="上視" width="240">](appearance/top.webp)<br>上視
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 點圖可看無失真大圖。下載：[彩色 3MF](appearance.3mf) · [彩色 Blender](appearance.blend)。
 

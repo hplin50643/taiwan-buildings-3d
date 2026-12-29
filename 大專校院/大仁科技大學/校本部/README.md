@@ -6,9 +6,38 @@
 
 ## 建築模型圖鑑
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="../../../docs/display/catalog/1e4f314af4425b2498a483be-640.webp" alt="行政圖資大樓 A｜現行限域配色正面" width="220">](buildings/tajen-admin-library/README.md)<br>**[行政圖資大樓 A｜現行限域配色正面](buildings/tajen-admin-library/README.md)** · [其他視角](buildings/tajen-admin-library/appearance/README.md) |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/b6e15455808e4de33807883d.webp" alt="行政圖資大樓 A｜現行限域配色正面" width="220">](buildings/tajen-admin-library/README.md)<br>**[行政圖資大樓 A｜現行限域配色正面](buildings/tajen-admin-library/README.md)** · [其他視角](buildings/tajen-admin-library/appearance/README.md)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 來源與形體
 原創 Python 參數實體；[來源清單](buildings/tajen-admin-library/sources.json)。官方 A 棟包含行政與圖書館，公開用途證明 10F 存在；B2 地下不完整建模，沒有把十層均分。2001 三面照片配合 2016／2024 正射及 2024 西北街景。排除 C 活動中心、能源中心與臨時施工網。

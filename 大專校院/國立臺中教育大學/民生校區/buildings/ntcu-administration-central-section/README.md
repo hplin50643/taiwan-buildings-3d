@@ -4,12 +4,89 @@
 
 ## 模型預覽
 
-| 總覽 | 背側 | 正面 |
-| --- | --- | --- |
-| [<img src="../../../../../docs/display/catalog/1763411524444b606e57d873-640.webp" alt="總覽" width="240">](full-res/preview.webp) | [<img src="display/rear-640.webp" alt="背側" width="240">](full-res/rear.webp) | [<img src="display/front-640.webp" alt="正面" width="240">](full-res/front.webp) |
-| [<img src="display/back-640.webp" alt="背面" width="240">](full-res/back.webp) | [<img src="display/west-640.webp" alt="西側" width="240">](full-res/west.webp) | [<img src="display/east-640.webp" alt="東側" width="240">](full-res/east.webp) |
-| [<img src="display/top-640.webp" alt="頂面" width="240">](full-res/top.webp) | [<img src="display/entry-detail-640.webp" alt="斜壓頂前域" width="240">](full-res/entry-detail.webp) | [<img src="display/facade-detail-640.webp" alt="壓頂與拱框" width="240">](full-res/facade-detail.webp) |
-| [<img src="display/roof-detail-640.webp" alt="斜壓頂頂底中性" width="240">](full-res/roof-detail.webp) |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+總覽
+
+</th>
+<th width="33.33%">
+
+背側
+
+</th>
+<th width="33.33%">
+
+正面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/catalog/1763411524444b606e57d873-640.webp" alt="總覽" width="240">](full-res/preview.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/rear-640.webp" alt="背側" width="240">](full-res/rear.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/front-640.webp" alt="正面" width="240">](full-res/front.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/back-640.webp" alt="背面" width="240">](full-res/back.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/west-640.webp" alt="西側" width="240">](full-res/west.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/east-640.webp" alt="東側" width="240">](full-res/east.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/top-640.webp" alt="頂面" width="240">](full-res/top.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/entry-detail-640.webp" alt="斜壓頂前域" width="240">](full-res/entry-detail.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/facade-detail-640.webp" alt="壓頂與拱框" width="240">](full-res/facade-detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/roof-detail-640.webp" alt="斜壓頂頂底中性" width="240">](full-res/roof-detail.webp)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 
 表格使用 640 px WebP 縮圖；點圖可開啟 1200×900 無損 WebP。這 10 張來自同一版模型，與[轉換前 PNG](https://github.com/hplin50643/taiwan-buildings-3d/blob/6632f66b11b993e5dace92c6b9a3fe931148318a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E4%B8%AD%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%B0%91%E7%94%9F%E6%A0%A1%E5%8D%80/buildings/ntcu-administration-central-section/README.md)解碼後的 RGBA 像素逐一相同。原本的無文字及交付 QA 保留為 PNG 版歷史紀錄。現行圖檔校驗見 [SHA256SUMS](SHA256SUMS) 與 [DISPLAY-WEBP-QA.json](DISPLAY-WEBP-QA.json)；原始 PNG 校驗見[封存清單](qa-archive/SHA256SUMS.pre-webp.txt)。

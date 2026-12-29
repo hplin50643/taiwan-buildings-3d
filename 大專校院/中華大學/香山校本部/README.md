@@ -6,9 +6,38 @@
 
 ## 建築模型圖鑑
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 正面：南側入口<br><img src="buildings/chu-administration-library/appearance/previews/front.webp" alt="正面" width="220"> |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+正面：南側入口<br>[<img src="../../../docs/display/table-thumbnails/708a0e4cb22a299f8ed3536c.webp" alt="正面" width="220">](<buildings/chu-administration-library/appearance/previews/front.webp>)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 圖為模型渲染。[建築說明與列印限制](buildings/chu-administration-library/README.md) · [原面有限彩色外觀](buildings/chu-administration-library/appearance/README.md) · [STL](buildings/chu-administration-library/model.stl) · [來源與證據](buildings/chu-administration-library/sources.md)
 

@@ -4,14 +4,115 @@
 
 七張縮圖均為本版（既有窗洞完整回折面）彩色模型。點圖可開啟 900 × 800 無失真 WebP。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="display/front-640.webp" alt="深框側斜視" width="240">](display/front.webp) | [<img src="display/source-angle-640.webp" alt="另一長側" width="240">](display/source-angle.webp) | [<img src="display/elevation-640.webp" alt="正面" width="240">](display/elevation.webp) |
-| 深框側斜視 | 另一長側 | 正面 |
-| [<img src="display/rear-640.webp" alt="反向斜視" width="240">](display/rear.webp) | [<img src="display/top-640.webp" alt="俯視" width="240">](display/top.webp) | [<img src="display/left-640.webp" alt="左側" width="240">](display/left.webp) |
-| 反向斜視 | 俯視 | 左側 |
-| [<img src="display/right-640.webp" alt="右側" width="240">](display/right.webp) |  |  |
-| 右側 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/806dadf4376b827c194bfb13.webp" alt="深框側斜視" width="240">](display/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/77c231e8155cf647ae4215b1.webp" alt="另一長側" width="240">](display/source-angle.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/22183ce4ad5e24708e03cd32.webp" alt="正面" width="240">](display/elevation.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+深框側斜視
+
+</td>
+<td width="33.33%" align="center">
+
+另一長側
+
+</td>
+<td width="33.33%" align="center">
+
+正面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/546edca7c481efe834f47f3c.webp" alt="反向斜視" width="240">](display/rear.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/19b91565fe0151eed7a6eba8.webp" alt="俯視" width="240">](display/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/110098c307467614a71e5f9e.webp" alt="左側" width="240">](display/left.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+反向斜視
+
+</td>
+<td width="33.33%" align="center">
+
+俯視
+
+</td>
+<td width="33.33%" align="center">
+
+左側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/973b102cb1f64dba874168b1.webp" alt="右側" width="240">](display/right.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+右側
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [彩色 3MF](appearance.3mf) · [彩色 Blender](appearance.blend) · [現行圖檔與像素校驗](display/webp-proof.json)
 

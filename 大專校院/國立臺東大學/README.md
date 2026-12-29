@@ -10,12 +10,93 @@
 
 ## 建築模型圖鑑
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [<img src="../../docs/display/catalog/6c2a290ef657043c315e0a47-640.webp" alt="圖書資訊館" width="220">](知本校區/buildings/zhiben-library-information/display/README.md)<br>**[圖書資訊館](知本校區/buildings/zhiben-library-information/README.md)**<br>[WebP 預覽](知本校區/buildings/zhiben-library-information/display/README.md) · [資料夾](知本校區/buildings/zhiben-library-information)<br>[局部材色3MF](知本校區/buildings/zhiben-library-information/appearance.3mf) · [範圍與限制](知本校區/buildings/zhiben-library-information/README.md) | [<img src="../../docs/display/catalog/e91fd1e0ddbae2704418e972-640.webp" alt="理工學院主要教學棟" width="220">](知本校區/buildings/zhiben-science-engineering/display/README.md)<br>**[理工學院主要教學棟](知本校區/buildings/zhiben-science-engineering/README.md)**<br>[WebP 預覽](知本校區/buildings/zhiben-science-engineering/display/README.md) · [資料夾](知本校區/buildings/zhiben-science-engineering)<br>[局部材色3MF](知本校區/buildings/zhiben-science-engineering/appearance.3mf) · [範圍與限制](知本校區/buildings/zhiben-science-engineering/README.md) | [<img src="../../docs/display/catalog/72283d5b8c17f600a5b28420-640.webp" alt="師範學院主要教學棟" width="220">](知本校區/buildings/zhiben-teachers-college/README.md)<br>**[師範學院主要教學棟](知本校區/buildings/zhiben-teachers-college/README.md)**<br>[資料夾](知本校區/buildings/zhiben-teachers-college)<br>[局部材色3MF](知本校區/buildings/zhiben-teachers-college/appearance.3mf) · [範圍與限制](知本校區/buildings/zhiben-teachers-college/README.md) |
-| [<img src="../../docs/display/catalog/17ca5098d0dfe333063b5265-640.webp" alt="行政服務大樓" width="220">](知本校區/buildings/zhiben-administration/README.md)<br>**[行政服務大樓](知本校區/buildings/zhiben-administration/README.md)**<br>[資料夾](知本校區/buildings/zhiben-administration)<br>[局部材色3MF](知本校區/buildings/zhiben-administration/appearance.3mf) · [範圍與限制](知本校區/buildings/zhiben-administration/README.md) | [<img src="../../docs/display/catalog/f76d8e3e7ef9cbada2eda3ee-640.webp" alt="人文學院廣場側棟群暨演藝廳" width="220">](知本校區/buildings/zhiben-humanities-plaza-complex/README.md)<br>**[人文學院廣場側棟群暨演藝廳](知本校區/buildings/zhiben-humanities-plaza-complex/README.md)**<br>[資料夾](知本校區/buildings/zhiben-humanities-plaza-complex)<br>[局部材色3MF](知本校區/buildings/zhiben-humanities-plaza-complex/appearance.3mf) · [範圍與限制](知本校區/buildings/zhiben-humanities-plaza-complex/README.md) | [<img src="../../docs/display/catalog/5bdf35880cb42b649b362e14-640.webp" alt="鏡心書院主要教學棟" width="220">](知本校區/buildings/zhiben-jinsin-academy-main/README.md)<br>**[鏡心書院主要教學棟](知本校區/buildings/zhiben-jinsin-academy-main/README.md)**<br>[資料夾](知本校區/buildings/zhiben-jinsin-academy-main)<br>[局部材色3MF](知本校區/buildings/zhiben-jinsin-academy-main/appearance.3mf) · [範圍與限制](知本校區/buildings/zhiben-jinsin-academy-main/README.md) |
-| [<img src="../../docs/display/catalog/d89b35b7eb99195602a9a691-640.webp" alt="學生活動中心暨綜合體育館" width="220">](知本校區/buildings/zhiben-student-union-sports/README.md)<br>**[學生活動中心暨綜合體育館](知本校區/buildings/zhiben-student-union-sports/README.md)**<br>[資料夾](知本校區/buildings/zhiben-student-union-sports)<br>[局部材色3MF](知本校區/buildings/zhiben-student-union-sports/appearance.3mf) · [範圍與限制](知本校區/buildings/zhiben-student-union-sports/README.md) | [<img src="../../docs/display/catalog/81075f3dadc06ae50ed672cc-640.webp" alt="食品生技實習工廠（原中正堂）" width="220">](臺東校區/buildings/taitung-food-biotech-factory/README.md)<br>**[食品生技實習工廠（原中正堂）](臺東校區/buildings/taitung-food-biotech-factory/README.md)**<br>[資料夾](臺東校區/buildings/taitung-food-biotech-factory)<br>[局部材色3MF](臺東校區/buildings/taitung-food-biotech-factory/appearance.3mf) · [範圍與限制](臺東校區/buildings/taitung-food-biotech-factory/README.md) | [<img src="../../docs/display/catalog/d9bec7d66678ddeead5e339a-640.webp" alt="第一學生宿舍主要棟群" width="220">](知本校區/buildings/zhiben-first-dormitory/README.md)<br>**[第一學生宿舍主要棟群](知本校區/buildings/zhiben-first-dormitory/README.md)**<br>[資料夾](知本校區/buildings/zhiben-first-dormitory) |
-| [<img src="../../docs/display/catalog/f06b987bbab190555f624d5b-640.webp" alt="第二學生宿舍主要棟群" width="220">](知本校區/buildings/zhiben-second-dormitory/README.md)<br>**[第二學生宿舍主要棟群](知本校區/buildings/zhiben-second-dormitory/README.md)**<br>[資料夾](知本校區/buildings/zhiben-second-dormitory)<br>[局部材色3MF](知本校區/buildings/zhiben-second-dormitory/appearance.3mf) · [範圍與限制](知本校區/buildings/zhiben-second-dormitory/README.md) | [<img src="../../docs/display/catalog/b151fb2154dc7131b77991dc-640.webp" alt="第二宿舍旁餐飲中心" width="220">](知本校區/buildings/zhiben-dining-centre/README.md)<br>**[第二宿舍旁餐飲中心](知本校區/buildings/zhiben-dining-centre/README.md)**<br>[資料夾](知本校區/buildings/zhiben-dining-centre)<br>[局部材色3MF](知本校區/buildings/zhiben-dining-centre/appearance.3mf) · [範圍與限制](知本校區/buildings/zhiben-dining-centre/README.md) |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/6c2a290ef657043c315e0a47-640.webp" alt="圖書資訊館" width="220">](知本校區/buildings/zhiben-library-information/display/README.md)<br>**[圖書資訊館](知本校區/buildings/zhiben-library-information/README.md)**<br>[WebP 預覽](知本校區/buildings/zhiben-library-information/display/README.md) · [資料夾](知本校區/buildings/zhiben-library-information)<br>[局部材色3MF](知本校區/buildings/zhiben-library-information/appearance.3mf) · [範圍與限制](知本校區/buildings/zhiben-library-information/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/e91fd1e0ddbae2704418e972-640.webp" alt="理工學院主要教學棟" width="220">](知本校區/buildings/zhiben-science-engineering/display/README.md)<br>**[理工學院主要教學棟](知本校區/buildings/zhiben-science-engineering/README.md)**<br>[WebP 預覽](知本校區/buildings/zhiben-science-engineering/display/README.md) · [資料夾](知本校區/buildings/zhiben-science-engineering)<br>[局部材色3MF](知本校區/buildings/zhiben-science-engineering/appearance.3mf) · [範圍與限制](知本校區/buildings/zhiben-science-engineering/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/72283d5b8c17f600a5b28420-640.webp" alt="師範學院主要教學棟" width="220">](知本校區/buildings/zhiben-teachers-college/README.md)<br>**[師範學院主要教學棟](知本校區/buildings/zhiben-teachers-college/README.md)**<br>[資料夾](知本校區/buildings/zhiben-teachers-college)<br>[局部材色3MF](知本校區/buildings/zhiben-teachers-college/appearance.3mf) · [範圍與限制](知本校區/buildings/zhiben-teachers-college/README.md)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/17ca5098d0dfe333063b5265-640.webp" alt="行政服務大樓" width="220">](知本校區/buildings/zhiben-administration/README.md)<br>**[行政服務大樓](知本校區/buildings/zhiben-administration/README.md)**<br>[資料夾](知本校區/buildings/zhiben-administration)<br>[局部材色3MF](知本校區/buildings/zhiben-administration/appearance.3mf) · [範圍與限制](知本校區/buildings/zhiben-administration/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/f76d8e3e7ef9cbada2eda3ee-640.webp" alt="人文學院廣場側棟群暨演藝廳" width="220">](知本校區/buildings/zhiben-humanities-plaza-complex/README.md)<br>**[人文學院廣場側棟群暨演藝廳](知本校區/buildings/zhiben-humanities-plaza-complex/README.md)**<br>[資料夾](知本校區/buildings/zhiben-humanities-plaza-complex)<br>[局部材色3MF](知本校區/buildings/zhiben-humanities-plaza-complex/appearance.3mf) · [範圍與限制](知本校區/buildings/zhiben-humanities-plaza-complex/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/5bdf35880cb42b649b362e14-640.webp" alt="鏡心書院主要教學棟" width="220">](知本校區/buildings/zhiben-jinsin-academy-main/README.md)<br>**[鏡心書院主要教學棟](知本校區/buildings/zhiben-jinsin-academy-main/README.md)**<br>[資料夾](知本校區/buildings/zhiben-jinsin-academy-main)<br>[局部材色3MF](知本校區/buildings/zhiben-jinsin-academy-main/appearance.3mf) · [範圍與限制](知本校區/buildings/zhiben-jinsin-academy-main/README.md)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/d89b35b7eb99195602a9a691-640.webp" alt="學生活動中心暨綜合體育館" width="220">](知本校區/buildings/zhiben-student-union-sports/README.md)<br>**[學生活動中心暨綜合體育館](知本校區/buildings/zhiben-student-union-sports/README.md)**<br>[資料夾](知本校區/buildings/zhiben-student-union-sports)<br>[局部材色3MF](知本校區/buildings/zhiben-student-union-sports/appearance.3mf) · [範圍與限制](知本校區/buildings/zhiben-student-union-sports/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/81075f3dadc06ae50ed672cc-640.webp" alt="食品生技實習工廠（原中正堂）" width="220">](臺東校區/buildings/taitung-food-biotech-factory/README.md)<br>**[食品生技實習工廠（原中正堂）](臺東校區/buildings/taitung-food-biotech-factory/README.md)**<br>[資料夾](臺東校區/buildings/taitung-food-biotech-factory)<br>[局部材色3MF](臺東校區/buildings/taitung-food-biotech-factory/appearance.3mf) · [範圍與限制](臺東校區/buildings/taitung-food-biotech-factory/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/1ec82a2fbbb57719725d55cf.webp" alt="第一學生宿舍主要棟群" width="220">](知本校區/buildings/zhiben-first-dormitory/README.md)<br>**[第一學生宿舍主要棟群](知本校區/buildings/zhiben-first-dormitory/README.md)**<br>[資料夾](知本校區/buildings/zhiben-first-dormitory)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/f06b987bbab190555f624d5b-640.webp" alt="第二學生宿舍主要棟群" width="220">](知本校區/buildings/zhiben-second-dormitory/README.md)<br>**[第二學生宿舍主要棟群](知本校區/buildings/zhiben-second-dormitory/README.md)**<br>[資料夾](知本校區/buildings/zhiben-second-dormitory)<br>[局部材色3MF](知本校區/buildings/zhiben-second-dormitory/appearance.3mf) · [範圍與限制](知本校區/buildings/zhiben-second-dormitory/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/b151fb2154dc7131b77991dc-640.webp" alt="第二宿舍旁餐飲中心" width="220">](知本校區/buildings/zhiben-dining-centre/README.md)<br>**[第二宿舍旁餐飲中心](知本校區/buildings/zhiben-dining-centre/README.md)**<br>[資料夾](知本校區/buildings/zhiben-dining-centre)<br>[局部材色3MF](知本校區/buildings/zhiben-dining-centre/appearance.3mf) · [範圍與限制](知本校區/buildings/zhiben-dining-centre/README.md)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 覆蓋與缺口
 - [nttu-inventory](audits/nttu-inventory)

@@ -2,9 +2,42 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 組裝正面<br>[<img src="../../../../../docs/display/catalog/261f2983a7c76c6f5e099c0b-640.webp" alt="正面" width="240">](previews/v2/front-three-quarter.webp) | 組裝背面<br>[<img src="../../../../../docs/display/galleries/csu-administration-03/rear-three-quarter-640.webp" alt="背面" width="240">](previews/v2/rear-three-quarter.webp) |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+組裝正面<br>[<img src="../../../../../docs/display/table-thumbnails/9b8df25fc9674dede257f35e.webp" alt="正面" width="240">](previews/v2/front-three-quarter.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+組裝背面<br>[<img src="../../../../../docs/display/table-thumbnails/4482ef9169a225760f2c8d28.webp" alt="背面" width="240">](previews/v2/rear-three-quarter.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 預覽採 WebP；點圖可開啟同角度的原尺寸 WebP，原檔及校驗不變。[縮圖來源與核對](../../../../../docs/display/galleries/csu-administration-03/PROVENANCE.json)。
 

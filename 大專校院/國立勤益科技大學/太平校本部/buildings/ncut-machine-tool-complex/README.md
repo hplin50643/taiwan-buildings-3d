@@ -4,16 +4,149 @@
 
 十張展示縮圖使用 640 像素 WebP；點選仍可開啟同一角度原始 1200 × 900 原尺寸 WebP。原始 PNG 亦供原有重建校驗與歷史頁面使用，仍保留；[展示圖校驗清單](display/preview-proof.json)列出來源、尺寸與像素雜湊。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| --- | --- | --- |
-| [<img src="display/preview-640.webp" alt="前斜視" width="240">](preview.webp) | [<img src="display/rear-640.webp" alt="後斜視" width="240">](rear.webp) | [<img src="display/front-640.webp" alt="正面" width="240">](front.webp) |
-| 前斜視 | 後斜視 | 正面 |
-| [<img src="display/back-640.webp" alt="背面" width="240">](back.webp) | [<img src="display/west-640.webp" alt="西側" width="240">](west.webp) | [<img src="display/east-640.webp" alt="東側" width="240">](east.webp) |
-| 背面 | 西側 | 東側 |
-| [<img src="display/top-640.webp" alt="頂視" width="240">](top.webp) | [<img src="display/entry-detail-640.webp" alt="西廠房弧屋" width="240">](entry-detail.webp) | [<img src="display/facade-detail-640.webp" alt="東廠房屋檐界線" width="240">](facade-detail.webp) |
-| 頂視 | 西廠房弧屋 | 東廠房屋檐界線 |
-| [<img src="display/roof-detail-640.webp" alt="兩屋上皮與中性院落" width="240">](roof-detail.webp) |  |  |
-| 兩屋上皮與中性院落 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+模型預覽
+
+</th>
+<th width="33.33%">
+
+模型預覽
+
+</th>
+<th width="33.33%">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="display/preview-640.webp" alt="前斜視" width="240">](preview.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/rear-640.webp" alt="後斜視" width="240">](rear.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/front-640.webp" alt="正面" width="240">](front.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+前斜視
+
+</td>
+<td width="33.33%">
+
+後斜視
+
+</td>
+<td width="33.33%">
+
+正面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/back-640.webp" alt="背面" width="240">](back.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/west-640.webp" alt="西側" width="240">](west.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/east-640.webp" alt="東側" width="240">](east.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+背面
+
+</td>
+<td width="33.33%">
+
+西側
+
+</td>
+<td width="33.33%">
+
+東側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/top-640.webp" alt="頂視" width="240">](top.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/entry-detail-640.webp" alt="西廠房弧屋" width="240">](entry-detail.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/facade-detail-640.webp" alt="東廠房屋檐界線" width="240">](facade-detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+頂視
+
+</td>
+<td width="33.33%">
+
+西廠房弧屋
+
+</td>
+<td width="33.33%">
+
+東廠房屋檐界線
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/roof-detail-640.webp" alt="兩屋上皮與中性院落" width="240">](roof-detail.webp)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+<tr>
+<td width="33.33%">
+
+兩屋上皮與中性院落
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 ## 本次後圓塔帽外側垂直環邊同材質延續
 

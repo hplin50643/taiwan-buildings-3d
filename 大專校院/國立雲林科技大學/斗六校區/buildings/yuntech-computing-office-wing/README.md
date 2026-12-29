@@ -2,10 +2,55 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="previews/front-rear-640.webp" alt="交付STL正背視圖" width="240">](previews/front-rear.webp?raw=true)<br>交付STL正背視圖 | <img src="previews/top.webp" alt="頂視圖" width="240"><br>頂視圖 | [<img src="../../../../../docs/display/catalog/yuntech-computing-office-wing-640.webp" alt="正面大圖" width="240">](previews/front.webp?raw=true)<br>正面大圖 |
-| <img src="previews/rear.webp" alt="背面大圖" width="240"><br>背面大圖 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/1a0fea0c6af58d7fd9bab38d.webp" alt="交付STL正背視圖" width="240">](previews/front-rear.webp?raw=true)<br>交付STL正背視圖
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/3a935d7ffa2ea212eb9c72e2.webp" alt="頂視圖" width="240">](<previews/top.webp>)<br>頂視圖
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/9055de010a027410abaf554f.webp" alt="正面大圖" width="240">](previews/front.webp?raw=true)<br>正面大圖
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/9348514ae1307997c6932daf.webp" alt="背面大圖" width="240">](<previews/rear.webp>)<br>背面大圖
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 國立雲林科技大學／斗六校區。本件為公開來源推估的外觀縮模，不是測繪成果。涵蓋範圍：官方1F平面101–105及2F平面201–205所屬雙層辦公翼、玻璃磚端牆、相鄰入口雨棚與門廳局部；排除三層教室長翼、國際會議廳及其餘連廊。
 

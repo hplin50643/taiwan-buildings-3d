@@ -2,10 +2,59 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="../../../../../docs/display/catalog/deb4b11eeb9bfe50e7512f96-640.webp" alt="同一交付網格的整橋斜視：雙峰中央下凹、雙墩四扇與透空橋底" width="240">](display/full/front.webp)<br>整橋前斜視 | [<img src="display/rear-640.webp" alt="反側整橋斜視" width="240">](display/full/rear.webp)<br>反側整橋斜視 | [<img src="display/elevation-640.webp" alt="側立面／雙峰與四肋" width="240">](display/full/elevation.webp)<br>側立面／雙峰與四肋 |
-| [<img src="display/top-640.webp" alt="俯視／直線橋身與左折接續" width="240">](display/full/top.webp)<br>俯視／直線橋身與左折接續 | [<img src="display/left_oblique-640.webp" alt="左側低斜視／透空橋底" width="240">](display/full/left_oblique.webp)<br>左側低斜視／透空橋底 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/0ed73fbefa06a722cac8f448.webp" alt="同一交付網格的整橋斜視：雙峰中央下凹、雙墩四扇與透空橋底" width="240">](display/full/front.webp)<br>整橋前斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/f9ae15226d3c58597f29d7fd.webp" alt="反側整橋斜視" width="240">](display/full/rear.webp)<br>反側整橋斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/aceb3528ba5c9a7cd117febd.webp" alt="側立面／雙峰與四肋" width="240">](display/full/elevation.webp)<br>側立面／雙峰與四肋
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/626203bec8da83004f5d0e79.webp" alt="俯視／直線橋身與左折接續" width="240">](display/full/top.webp)<br>俯視／直線橋身與左折接續
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/3d21b36a6f409f3ea3bb9e2a.webp" alt="左側低斜視／透空橋底" width="240">](display/full/left_oblique.webp)<br>左側低斜視／透空橋底
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 **國立臺灣大學｜溪頭實驗林完整橋梁地標外觀近似。** 以2017年設計團隊的完整平／立面與施工、竣工照片為依據，保留整座主橋、兩岸橋台及有限範圍的接續落岸。不是中央單跨抽段，也不是大學池竹拱橋；**不是2014年尖角40m方案，更不是2026年現況測繪。**
 

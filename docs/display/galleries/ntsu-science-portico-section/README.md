@@ -8,9 +8,86 @@
 
 ## 模型預覽
 
-| 視角 | 視角 | 視角 |
-| :---: | :---: | :---: |
-| [<img src="../../catalog/69ce325db0b5463eba9cc03b-640.webp" alt="前斜視" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/fd5c5b08c250decb1a10b9ebbfcbd1a0b01c57f8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-science-portico-section/preview.png)<br>前斜視 | [<img src="rear-640.webp" alt="後斜視" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/fd5c5b08c250decb1a10b9ebbfcbd1a0b01c57f8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-science-portico-section/rear.png)<br>後斜視 | [<img src="front-640.webp" alt="正面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/fd5c5b08c250decb1a10b9ebbfcbd1a0b01c57f8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-science-portico-section/front.png)<br>正面 |
-| [<img src="back-640.webp" alt="背面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/fd5c5b08c250decb1a10b9ebbfcbd1a0b01c57f8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-science-portico-section/back.png)<br>背面 | [<img src="west-640.webp" alt="西側" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/fd5c5b08c250decb1a10b9ebbfcbd1a0b01c57f8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-science-portico-section/west.png)<br>西側 | [<img src="east-640.webp" alt="東側" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/fd5c5b08c250decb1a10b9ebbfcbd1a0b01c57f8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-science-portico-section/east.png)<br>東側 |
-| [<img src="top-640.webp" alt="頂視" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/fd5c5b08c250decb1a10b9ebbfcbd1a0b01c57f8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-science-portico-section/top.png)<br>頂視 | [<img src="entry-detail-640.webp" alt="門廊薄板" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/fd5c5b08c250decb1a10b9ebbfcbd1a0b01c57f8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-science-portico-section/entry-detail.png)<br>門廊薄板 | [<img src="facade-detail-640.webp" alt="外緣細節" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/fd5c5b08c250decb1a10b9ebbfcbd1a0b01c57f8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-science-portico-section/facade-detail.png)<br>外緣細節 |
-| [<img src="roof-detail-640.webp" alt="上弧欄與薄板" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/fd5c5b08c250decb1a10b9ebbfcbd1a0b01c57f8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-science-portico-section/roof-detail.png)<br>上弧欄與薄板 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../catalog/69ce325db0b5463eba9cc03b-640.webp" alt="前斜視" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/fd5c5b08c250decb1a10b9ebbfcbd1a0b01c57f8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-science-portico-section/preview.png)<br>前斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="rear-640.webp" alt="後斜視" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/fd5c5b08c250decb1a10b9ebbfcbd1a0b01c57f8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-science-portico-section/rear.png)<br>後斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="front-640.webp" alt="正面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/fd5c5b08c250decb1a10b9ebbfcbd1a0b01c57f8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-science-portico-section/front.png)<br>正面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="back-640.webp" alt="背面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/fd5c5b08c250decb1a10b9ebbfcbd1a0b01c57f8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-science-portico-section/back.png)<br>背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="west-640.webp" alt="西側" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/fd5c5b08c250decb1a10b9ebbfcbd1a0b01c57f8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-science-portico-section/west.png)<br>西側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="east-640.webp" alt="東側" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/fd5c5b08c250decb1a10b9ebbfcbd1a0b01c57f8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-science-portico-section/east.png)<br>東側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="top-640.webp" alt="頂視" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/fd5c5b08c250decb1a10b9ebbfcbd1a0b01c57f8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-science-portico-section/top.png)<br>頂視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="entry-detail-640.webp" alt="門廊薄板" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/fd5c5b08c250decb1a10b9ebbfcbd1a0b01c57f8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-science-portico-section/entry-detail.png)<br>門廊薄板
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="facade-detail-640.webp" alt="外緣細節" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/fd5c5b08c250decb1a10b9ebbfcbd1a0b01c57f8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-science-portico-section/facade-detail.png)<br>外緣細節
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="roof-detail-640.webp" alt="上弧欄與薄板" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/fd5c5b08c250decb1a10b9ebbfcbd1a0b01c57f8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-science-portico-section/roof-detail.png)<br>上弧欄與薄板
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>

@@ -8,12 +8,89 @@
 
 **同一項目材色更新（count_delta = 0），原 1092 三角面不變。照片雖證主前牆上部為磚，原大三角跨上磚／下框界線，故主前平面整面保中性，避免假斜色；僅可分的前緣返面保磚色。不是全館精確實景色復原。**
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="display/preview-640.webp" alt="正面斜視" width="240">](preview.webp)<br>正面斜視 | [<img src="display/rear-640.webp" alt="背面斜視" width="240">](rear.webp)<br>背面斜視 | [<img src="display/front-640.webp" alt="正面" width="240">](front.webp)<br>正面 |
-| [<img src="display/back-640.webp" alt="背面" width="240">](back.webp)<br>背面 | [<img src="display/west-640.webp" alt="西側" width="240">](west.webp)<br>西側 | [<img src="display/east-640.webp" alt="東側" width="240">](east.webp)<br>東側 |
-| [<img src="display/top-640.webp" alt="俯視" width="240">](top.webp)<br>俯視 | [<img src="display/entry-detail-640.webp" alt="入口細節" width="240">](entry-detail.webp)<br>入口細節 | [<img src="display/facade-detail-640.webp" alt="立面細節" width="240">](facade-detail.webp)<br>立面細節 |
-| [<img src="display/roof-detail-640.webp" alt="後坡細節" width="240">](roof-detail.webp)<br>後坡細節 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/preview-640.webp" alt="正面斜視" width="240">](preview.webp)<br>正面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="背面斜視" width="240">](rear.webp)<br>背面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="正面" width="240">](front.webp)<br>正面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/back-640.webp" alt="背面" width="240">](back.webp)<br>背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/west-640.webp" alt="西側" width="240">](west.webp)<br>西側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/east-640.webp" alt="東側" width="240">](east.webp)<br>東側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="俯視" width="240">](top.webp)<br>俯視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry-detail-640.webp" alt="入口細節" width="240">](entry-detail.webp)<br>入口細節
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/facade-detail-640.webp" alt="立面細節" width="240">](facade-detail.webp)<br>立面細節
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/roof-detail-640.webp" alt="後坡細節" width="240">](roof-detail.webp)<br>後坡細節
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 證據與撤回理由
 原Harvard正面照可辨各窗另有凸出水平遮陽板；境向設計者新查得公開側立面近照designer-02能區分磚側壁與遮陽板。後者是不同立面構件的情境旁證，不是把側照紅磚移到原正面。撤回理由是原60垂直返面一律metal的依據不足，不是逐面證明全為磚或全錯；部分遮擋亦不沿用同一不足假設。不把原粗矩形凹孔當作已建精確遮陽板。

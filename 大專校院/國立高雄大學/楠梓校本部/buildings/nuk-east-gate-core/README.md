@@ -2,10 +2,63 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="../../../../../docs/display/catalog/4592e538478baf09208c27ec-640.webp" alt="外側總覽" width="240">](previews/front.webp)<br>外側總覽 | [<img src="previews/outside_elevation-640.webp" alt="道路側立面" width="240">](previews/outside_elevation.webp)<br>道路側立面 | [<img src="previews/campus_side-640.webp" alt="校園側總覽" width="240">](previews/campus_side.webp)<br>校園側總覽 |
-| [<img src="previews/side-640.webp" alt="側向" width="240">](previews/side.webp)<br>側向 | [<img src="previews/top-640.webp" alt="模型頂視非來源航照" width="240">](previews/top.webp)<br>模型頂視非來源航照 | [<img src="previews/lamp_detail-640.webp" alt="燈細節" width="240">](previews/lamp_detail.webp)<br>燈細節 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/catalog/4592e538478baf09208c27ec-640.webp" alt="外側總覽" width="240">](previews/front.webp)<br>外側總覽
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="previews/outside_elevation-640.webp" alt="道路側立面" width="240">](previews/outside_elevation.webp)<br>道路側立面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="previews/campus_side-640.webp" alt="校園側總覽" width="240">](previews/campus_side.webp)<br>校園側總覽
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="previews/side-640.webp" alt="側向" width="240">](previews/side.webp)<br>側向
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="previews/top-640.webp" alt="模型頂視非來源航照" width="240">](previews/top.webp)<br>模型頂視非來源航照
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="previews/lamp_detail-640.webp" alt="燈細節" width="240">](previews/lamp_detail.webp)<br>燈細節
+
+</td>
+</tr>
+</tbody>
+</table>
 
 點圖可看無失真大圖。
 

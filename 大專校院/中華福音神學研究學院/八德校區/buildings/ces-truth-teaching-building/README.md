@@ -2,11 +2,80 @@
 
 ## 模型預覽
 
-| 視角 1 | 視角 2 | 視角 3 |
-| --- | --- | --- |
-| [<img src="previews/front-640.webp" alt="廣場側正面" width="240">](previews/front.webp)<br>廣場側正面 | [<img src="previews/rear-640.webp" alt="背面" width="240">](previews/rear.webp)<br>背面／L 形內側 | [<img src="previews/left-640.webp" alt="高翼端部" width="240">](previews/left.webp)<br>高翼自由端外梯 |
-| [<img src="previews/right-640.webp" alt="圖書館草地側" width="240">](previews/right.webp)<br>圖書館草地側 | [<img src="previews/top-640.webp" alt="屋頂" width="240">](previews/top.webp)<br>正交屋頂 | [<img src="previews/oblique-640.webp" alt="整體斜視" width="240">](previews/oblique.webp)<br>雙翼整體斜視 |
-| [<img src="previews/rear-oblique-640.webp" alt="反向斜視" width="240">](previews/rear-oblique.webp)<br>反向斜視／內側 | [<img src="previews/library-end-640.webp" alt="圖書館端梯" width="240">](previews/library-end.webp)<br>圖書館端部外梯 | [<img src="previews/pods-detail-640.webp" alt="教室凸體局部" width="240">](previews/pods-detail.webp)<br>一樓凸體／二樓退縮局部 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+視角 1
+
+</th>
+<th width="33.33%">
+
+視角 2
+
+</th>
+<th width="33.33%">
+
+視角 3
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="previews/front-640.webp" alt="廣場側正面" width="240">](previews/front.webp)<br>廣場側正面
+
+</td>
+<td width="33.33%">
+
+[<img src="previews/rear-640.webp" alt="背面" width="240">](previews/rear.webp)<br>背面／L 形內側
+
+</td>
+<td width="33.33%">
+
+[<img src="previews/left-640.webp" alt="高翼端部" width="240">](previews/left.webp)<br>高翼自由端外梯
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="previews/right-640.webp" alt="圖書館草地側" width="240">](previews/right.webp)<br>圖書館草地側
+
+</td>
+<td width="33.33%">
+
+[<img src="previews/top-640.webp" alt="屋頂" width="240">](previews/top.webp)<br>正交屋頂
+
+</td>
+<td width="33.33%">
+
+[<img src="previews/oblique-640.webp" alt="整體斜視" width="240">](previews/oblique.webp)<br>雙翼整體斜視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="previews/rear-oblique-640.webp" alt="反向斜視" width="240">](previews/rear-oblique.webp)<br>反向斜視／內側
+
+</td>
+<td width="33.33%">
+
+[<img src="previews/library-end-640.webp" alt="圖書館端梯" width="240">](previews/library-end.webp)<br>圖書館端部外梯
+
+</td>
+<td width="33.33%">
+
+[<img src="previews/pods-detail-640.webp" alt="教室凸體局部" width="240">](previews/pods-detail.webp)<br>一樓凸體／二樓退縮局部
+
+</td>
+</tr>
+</tbody>
+</table>
 
 **一套完整相連的 A 棟主要外觀：五層教學／行政翼＋三層圖書館翼。** 本模型是依歷史照片與校方圖面建立的有界定近似，不是測繪、精確竣工復原或 2026 現況模型。
 

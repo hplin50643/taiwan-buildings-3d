@@ -2,10 +2,55 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="../../../../../docs/display/catalog/87f68ec1a04ae416b3dd7fbf-640.webp" alt="前側" width="240">](previews/front.webp)<br>主要前側與露天花園 | [<img src="../../../../../docs/display/catalog/5f4cdd5832784245f7f662ad-640.webp" alt="同館後側" width="240">](previews/rear.webp)<br>同件後扇形外弧 | [<img src="../../../../../docs/display/catalog/6aee7087e6754387411e8185-640.webp" alt="頂圖" width="240">](previews/top.webp)<br>頂圖 |
-| [<img src="../../../../../docs/display/catalog/64fdfe78761fde47d6837dc5-640.webp" alt="前立面" width="240">](previews/elevation.webp)<br>前立面 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/catalog/87f68ec1a04ae416b3dd7fbf-640.webp" alt="前側" width="240">](previews/front.webp)<br>主要前側與露天花園
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/catalog/5f4cdd5832784245f7f662ad-640.webp" alt="同館後側" width="240">](previews/rear.webp)<br>同件後扇形外弧
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/catalog/6aee7087e6754387411e8185-640.webp" alt="頂圖" width="240">](previews/top.webp)<br>頂圖
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/catalog/64fdfe78761fde47d6837dc5-640.webp" alt="前立面" width="240">](previews/elevation.webp)<br>前立面
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 本件只涵蓋圖書館主體，不代表全校完成。1998年8月在新館提供服務，依1998-11-15館訊第5期p2；不將搜尋索引日期當啟用年。
 

@@ -8,16 +8,149 @@
 
 十張圖使用既有歷史設計模型。點縮圖可看 1200 × 900 無損 WebP；細部圖刻意局部取景。現行展示無畫面標注，材質顏色為建模示意，非現況照片。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="../../../../../docs/display/catalog/fa2b0851cececab673391599-640.webp" alt="總覽" width="240">](display/preview.webp) | [<img src="display/rear-640.webp" alt="後側總覽" width="240">](display/rear.webp) | [<img src="display/front-640.webp" alt="南向" width="240">](display/front.webp) |
-| 總覽 | 後側總覽 | 南向 |
-| [<img src="display/back-640.webp" alt="北向" width="240">](display/back.webp) | [<img src="display/west-640.webp" alt="西向" width="240">](display/west.webp) | [<img src="display/east-640.webp" alt="東向" width="240">](display/east.webp) |
-| 北向 | 西向 | 東向 |
-| [<img src="display/top-640.webp" alt="俯視" width="240">](display/top.webp) | [<img src="display/podium-detail-640.webp" alt="裙房細節" width="240">](display/podium-detail.webp) | [<img src="display/rooflights-detail-640.webp" alt="40座採光罩" width="240">](display/rooflights-detail.webp) |
-| 俯視 | 裙房細節 | 40座採光罩 |
-| [<img src="display/tower-detail-640.webp" alt="屋塔細節" width="240">](display/tower-detail.webp) |  |  |
-| 屋塔細節 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/catalog/fa2b0851cececab673391599-640.webp" alt="總覽" width="240">](display/preview.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="後側總覽" width="240">](display/rear.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="南向" width="240">](display/front.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+總覽
+
+</td>
+<td width="33.33%" align="center">
+
+後側總覽
+
+</td>
+<td width="33.33%" align="center">
+
+南向
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/back-640.webp" alt="北向" width="240">](display/back.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/west-640.webp" alt="西向" width="240">](display/west.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/east-640.webp" alt="東向" width="240">](display/east.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+北向
+
+</td>
+<td width="33.33%" align="center">
+
+西向
+
+</td>
+<td width="33.33%" align="center">
+
+東向
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="俯視" width="240">](display/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/podium-detail-640.webp" alt="裙房細節" width="240">](display/podium-detail.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rooflights-detail-640.webp" alt="40座採光罩" width="240">](display/rooflights-detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+俯視
+
+</td>
+<td width="33.33%" align="center">
+
+裙房細節
+
+</td>
+<td width="33.33%" align="center">
+
+40座採光罩
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/tower-detail-640.webp" alt="屋塔細節" width="240">](display/tower-detail.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+屋塔細節
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 2. 檔案與重建
 

@@ -2,9 +2,46 @@
 
 ## 模型預覽
 
-| 正面 | 背面 | 頂視 |
-| :---: | :---: | :---: |
-| <img src="previews/front.webp" alt="正面" width="240"> | <img src="previews/rear.webp" alt="背面" width="240"> | <img src="previews/top.webp" alt="頂視" width="240"> |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+正面
+
+</th>
+<th width="33.33%" align="center">
+
+背面
+
+</th>
+<th width="33.33%" align="center">
+
+頂視
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/e5bcbb2a5c01b1e8ea8f375e.webp" alt="正面" width="240">](<previews/front.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/1f6babd5e07db8c086d97c65.webp" alt="背面" width="240">](<previews/rear.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/4db8dfb64e360128f5fc919e.webp" alt="頂視" width="240">](<previews/top.webp>)
+
+</td>
+</tr>
+</tbody>
+</table>
 
 [城中校區圖鑑](../../README.md) · [東吳大學圖鑑](../../../README.md) · [全部模型](../../../../../README.md)
 

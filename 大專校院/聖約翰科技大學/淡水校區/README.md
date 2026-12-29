@@ -6,9 +6,38 @@
 
 ## 建築模型圖鑑
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="../../../docs/display/catalog/6a4056ed705ebe63bd40302a-640.webp" alt="聖約翰科技大學｜降臨堂" width="220">](buildings/sju-advent-church/README.md)<br>**[聖約翰科技大學｜降臨堂](buildings/sju-advent-church/README.md)** · [其他視角](buildings/sju-advent-church/appearance/README.md) |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/catalog/6a4056ed705ebe63bd40302a-640.webp" alt="聖約翰科技大學｜降臨堂" width="220">](buildings/sju-advent-church/README.md)<br>**[聖約翰科技大學｜降臨堂](buildings/sju-advent-church/README.md)** · [其他視角](buildings/sju-advent-church/appearance/README.md)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [模型、限制與來源](buildings/sju-advent-church/README.md) · [有限證據配色／逐面材質 3MF](buildings/sju-advent-church/appearance/README.md)
 

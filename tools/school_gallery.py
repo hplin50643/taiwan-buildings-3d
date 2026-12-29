@@ -8,6 +8,11 @@ Model identity is buildings/<slug>, not an STL/version/appearance file count.
 """
 import argparse, collections, hashlib, html, json, os, pathlib, posixpath, re, subprocess, urllib.parse
 from html.parser import HTMLParser
+from readme_table_layout import (
+    SOURCE_INDEX, TABLE_BLOCK, ThumbnailStore, normalize_readme, render_table,
+    table_rows, thumbnail_sources,
+)
+
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 os.chdir(ROOT)
 # Never trigger an implicit large promisor fetch during a navigation check.
@@ -22,10 +27,16 @@ def inventory():
 FILES = inventory()
 CACHE = {}
 def read(path):
-    if (ROOT/path).is_file(): return (ROOT/path).read_text()
+    if (ROOT/path).is_file(): return (ROOT/path).read_text(encoding='utf-8')
     if path not in CACHE: CACHE[path] = git('show', ':'+path).decode()
     return CACHE[path]
 
+def indexed_thumbnail_sources():
+    if (ROOT/SOURCE_INDEX).is_file() or SOURCE_INDEX not in FILES:
+        return thumbnail_sources(ROOT)
+    return {path: entry['source'] for path,entry in json.loads(read(SOURCE_INDEX)).items()}
+
+THUMBNAIL_SOURCES = indexed_thumbnail_sources()
 REGISTRY = json.loads(read('model-packages.json'))
 SCHOOLS = set(REGISTRY['schools']) | {'國立聯合大學'}
 COLLEGE_CATALOG = '大專校院/README.md'
@@ -59,32 +70,46 @@ def resolve(url,page):
     url=html.unescape(urllib.parse.unquote(url.strip('<>'))).split('#')[0].split('?')[0]
     if not url or re.match(r'\w+:',url): return None
     return posixpath.normpath(posixpath.join(posixpath.dirname(page),url))
+
+def preview_source(target):
+    """Recover the chosen preview when its README uses a layout thumbnail."""
+    return THUMBNAIL_SOURCES.get(target, target)
+
 def identities(text,page,expected):
     found=[]
     for u in urls(text):
-        target=resolve(u,page)
+        target=preview_source(resolve(u,page))
         if target:
             for r in expected:
                 if target==r or target.startswith(r+'/'): found.append(r)
     return set(found)
 def table(text,page,expected):
     # Adjacent tables separated only by blank lines form one primary gallery.
-    lines=text.splitlines(keepends=True); start=None
-    for i,line in enumerate(lines+['STOP']):
-        if line.startswith('|'):
-            if start is None: start=i
-        elif start is not None and line.strip():
-            end=i
-            while end>start and not lines[end-1].strip():end-=1
-            if identities(''.join(lines[start:end]),page,expected): return lines,start,end
-            start=None
+    lines = text.splitlines(keepends=True)
+    matches = iter(TABLE_BLOCK.finditer(text))
+    first = next(matches, None)
+    while first is not None:
+        end = first.end()
+        following = next(matches, None)
+        while following is not None and not text[end:following.start()].strip():
+            end = following.end()
+            following = next(matches, None)
+        group = text[first.start():end]
+        if identities(group,page,expected):
+            start_line = text.count('\n', 0, first.start())
+            return lines, start_line, start_line + len(group.rstrip('\n').splitlines())
+        first = following
     return lines,None,None
 
 def gallery_cells(lines,a,b,page,expected):
     # Skip each repeated table heading/alignment row, retain genuine cards and padding.
     cells=[]
-    for line in lines[a:b]:
-        if line.startswith('|') and identities(line,page,expected):cells.extend(splitrow(line))
+    for block in TABLE_BLOCK.finditer(''.join(lines[a:b])):
+        rows = table_rows(block[0])
+        if rows is not None:
+            for row in rows[2:]:
+                if any(identities(cell,page,expected) for cell in row):
+                    cells.extend(row)
     return cells
 
 def splitrow(row):
@@ -117,7 +142,7 @@ def preview_images(text):
     return images
 
 def is_model_preview(src,page,expected):
-    target=resolve(src,page) or ''
+    target=preview_source(resolve(src,page)) or ''
     for root in expected:
         if not target.startswith(root+'/'):continue
         relative=target[len(root)+1:]
@@ -195,7 +220,8 @@ def visible_overview_groups(text,page,expected):
             src=dict(attrs).get('src')
             if src is None:return None
         target=resolve(src,page)
-        root=next((r for r in expected if target and target.startswith(r+'/')),None)
+        source=preview_source(target)
+        root=next((r for r in expected if source and source.startswith(r+'/')),None)
         if root is not None:groups[root].append(dict(src=src,target=target,match=match))
         spans.append(match.span())
     # Reference-style or otherwise unparsed image syntax is not silently ignored.
@@ -210,7 +236,7 @@ def overview_preview_groups(text,page,expected):
     groups={root:[] for root in expected}
     for image in images:
         if not is_model_preview(image['src'],page,expected):continue
-        target=resolve(image['src'],page)
+        target=preview_source(resolve(image['src'],page))
         root=next(root for root in expected if target.startswith(root+'/'))
         groups[root].append(image)
     return groups
@@ -245,14 +271,16 @@ def normalize_overview_representatives(text,page,expected):
 
 def mixed_preview_blocks(text,page,expected):
     result=[]
-    for block in re.finditer(r'(?m)(?:^\|.*\n?)+',text):
+    for block in TABLE_BLOCK.finditer(text):
         body=block[0];images=preview_images(body)
         if not images or len(images)<2 or len({i['width'] for i in images})<2:continue
         # Unknown/source photos are not model cards. Never alter them by accident.
         if any(not is_model_preview(i['src'],page,expected) for i in images):continue
+        rows=table_rows(body)
+        if rows is None:continue
         inline_pair=False
-        for row in body.splitlines():
-            for cell in splitrow(row):
+        for row in rows:
+            for cell in row:
                 views=preview_images(cell)
                 if views is None:inline_pair=True;continue
                 for first,second in zip(views,views[1:]):
@@ -283,10 +311,9 @@ def standalone_cards(lines,a,b,page,expected):
     those cannot be flattened without losing their per-column relationships.
     """
     cells=[];seen=set()
-    blocks=re.findall(r'(?m)(?:^\|.*\n?)+',''.join(lines[a:b]))
-    for block in blocks:
-        rows=[splitrow(row) for row in block.splitlines()]
-        if len(rows)<3 or any(len(row)!=3 for row in rows):return None
+    for block in TABLE_BLOCK.finditer(''.join(lines[a:b])):
+        rows=table_rows(block[0])
+        if rows is None or len(rows)<3 or any(len(row)!=3 for row in rows):return None
         if not generic_card_header(rows[0]):return None
         if any(not re.fullmatch(r':?-+:?',cell) for cell in rows[1]):return None
         for row in rows[2:]:
@@ -299,7 +326,7 @@ def standalone_cards(lines,a,b,page,expected):
                 targets={resolve(u,page) for u in urls(cell)}
                 if not any(t and (t==root or t.startswith(root+'/') and re.search(r'/README(?:\.zh-TW)?\.md$',t)) for t in targets):return None
                 images=re.findall(r'!\[[^\]]*\]\(([^\n]*?)\)|<img\b[^>]*\bsrc=[\"\']([^\"\']+)',cell)
-                if not any((resolve(x or y,page) or '').startswith(root+'/') for x,y in images):return None
+                if not any((preview_source(resolve(x or y,page)) or '').startswith(root+'/') for x,y in images):return None
                 cells.append(cell);seen.update(ids)
     return cells if cells else None
 
@@ -315,10 +342,9 @@ def packed_gallery(lines,a,b,page,expected):
     are supplied by table(), so separate semantic sections are never crossed.
     """
     cards={};notes=[]
-    blocks=re.findall(r'(?m)(?:^\|.*\n?)+',''.join(lines[a:b]))
-    for block in blocks:
-        rows=[splitrow(row) for row in block.splitlines()]
-        if len(rows)<3 or not rows[0] or any(len(row)!=len(rows[0]) for row in rows):return None
+    for block in TABLE_BLOCK.finditer(''.join(lines[a:b])):
+        rows=table_rows(block[0])
+        if rows is None or len(rows)<3 or not rows[0] or any(len(row)!=len(rows[0]) for row in rows):return None
         if any(not re.fullmatch(r':?-+:?',cell) for cell in rows[1]):return None
         if generic_card_header(rows[0]):
             fragments=[cell for row in rows[2:] for cell in row if cell]
@@ -335,15 +361,20 @@ def packed_gallery(lines,a,b,page,expected):
             if len(ids)!=1:return None
             root=next(iter(ids))
             images=re.findall(r'!\[[^\]]*\]\(([^\n]*?)\)|<img\b[^>]*\bsrc=[\"\']([^\"\']+)',fragment)
-            if not images or any(not (resolve(x or y,page) or '').startswith(root+'/') for x,y in images):return None
+            if not images or any(not (preview_source(resolve(x or y,page)) or '').startswith(root+'/') for x,y in images):return None
             parts=cards.setdefault(root,[])
             parts.append(fragment)
     if not cards:return None
     return ['<br>'.join(parts) for parts in cards.values()],notes
 
-def card_table(cells):
+def card_table(cells, *, equal_columns=False):
     """Pack complete cards left-to-right; only the final row may have blanks."""
     cells=list(cells)+['']*((-len(cells))%3)
+    if equal_columns:
+        rows=[['建築模型']*3, [':---:']*3]
+        rows.extend(cells[i:i+3] for i in range(0,len(cells),3))
+        return render_table(rows).rstrip('\n')+'\n'
+    cells=[re.sub(r'(?<!\\)\|',r'\\|',cell) for cell in cells]
     return '| 建築模型 | 建築模型 | 建築模型 |\n| :---: | :---: | :---: |\n'+''.join('| '+' | '.join(cells[i:i+3])+' |\n' for i in range(0,len(cells),3))
 
 def exists(path):
@@ -367,7 +398,7 @@ def new_card(root,page):
     if not preview:
         for source,source_page in [(read(page),page),(text,rd)]:
             for u in urls(source):
-                p=resolve(u,source_page)
+                p=preview_source(resolve(u,source_page))
                 if p and p.startswith(root+'/') and re.search(r'\.(jpe?g|webp)$',p,re.I) and p in FILES:
                     preview=p;break
             if preview:break
@@ -398,17 +429,25 @@ def primary_list(text,page,expected):
     primary=re.split(r'(?m)^#{1,3}\s*(?:(?:最新|本次)?新增|補建|更新紀錄|歷史紀錄)',text,maxsplit=1)[0]
     return primary,identities(primary,page,expected)
 
-def sync(page,expected):
+def sync(page,expected,store=None):
     text=read(page); lines,a,b=table(text,page,expected)
     original=text
+    equal_columns=False
+    display_width=220
     if a is None:
         primary,present=primary_list(text,page,expected)
         if present==set(expected):return False
-    else:present=identities(''.join(lines[a:b]),page,expected)
+    else:
+        primary=''.join(lines[a:b])
+        present=identities(primary,page,expected)
+        equal_columns=any(block[0].startswith('<table') for block in TABLE_BLOCK.finditer(primary))
+        if equal_columns:
+            images=preview_images(primary) or []
+            width=next((i['width'] for i in images if (i['width'] or '').isdigit()),None)
+            if width:display_width=int(width)
     missing=sorted(set(expected)-present)
     if missing:
         cells=[new_card(r,page) for r in missing]
-        body=card_table(cells)
         if a is None:
             insert=next((i+1 for i,l in enumerate(lines) if l.startswith('# ')),0)
             # Only previously incomplete non-table pages get a primary gallery.
@@ -419,37 +458,44 @@ def sync(page,expected):
             existing=standalone_cards(lines,a,b,page,expected)
             if existing is not None:
                 # Fill existing rows instead of appending another mostly empty table.
-                lines[a:b]=[card_table(existing+cells)]
+                lines[a:b]=[card_table(existing+cells,equal_columns=equal_columns)]
             else:
                 # Preserve historical/specialized multi-view tables verbatim.
-                lines[b:b]=['\n'+body]
+                lines[b:b]=['\n'+card_table(cells,equal_columns=equal_columns)]
         text=''.join(lines)
     # Repair existing fragmented galleries too, not only the next missing card.
     lines,a,b=table(text,page,expected)
     if a is not None:
-        group=''.join(lines[a:b]);blocks=re.findall(r'(?m)(?:^\|.*\n?)+',group)
+        group=''.join(lines[a:b]);blocks=list(TABLE_BLOCK.finditer(group))
         packed=packed_gallery(lines,a,b,page,expected)
         if len(blocks)>1 and packed is not None:
             cards,notes=packed
-            lines[a:b]=[card_table(cards)+''.join('\n'+note+'\n' for note in notes)]
+            lines[a:b]=[card_table(cards,equal_columns=equal_columns)+''.join('\n'+note+'\n' for note in notes)]
             text=''.join(lines)
-    # Match angle-for-angle appearance previews, rather than demanding front for a rear-view cell.
     lines,a,b=table(text,page,expected)
     if a is not None:
         group=''.join(lines[a:b])
-        for u in urls(group):
-            target=resolve(u,page)
-            if not target:continue
-            for r in expected:
-                preferred = appearance_webp(target, r)
-                if preferred:
-                    group=group.replace(u,posixpath.relpath(preferred,posixpath.dirname(page)))
-                    break
+        if not equal_columns:
+            # Legacy tables can repair an outdated appearance angle. Normalized
+            # galleries preserve the source link of each selected thumbnail.
+            for u in urls(group):
+                target=resolve(u,page)
+                if not target:continue
+                for r in expected:
+                    preferred = appearance_webp(target, r)
+                    if preferred:
+                        group=group.replace(u,posixpath.relpath(preferred,posixpath.dirname(page)))
+                        break
         group=normalize_overview_representatives(group,page,expected)
-        group=normalize_mixed_preview_widths(group,page,expected)
+        if store is None:
+            group=normalize_mixed_preview_widths(group,page,expected)
+        else:
+            group=normalize_readme(group,page,store,display_width=display_width)
         lines[a:b]=[group];text=''.join(lines)
     if text==original:return False
-    p=ROOT/page;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(text);return True
+    # Persist the source mapping before a README refers to its new previews.
+    if store is not None:store.save()
+    p=ROOT/page;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(text,encoding='utf-8');return True
 
 def duplicate_new_footer_entries(text,page,expected):
     """Reject new-model footer cards once the same model is in the primary gallery.
@@ -489,7 +535,10 @@ def audit(page,expected):
     broken=[];stale=[]
     for u in urls(primary):
         p=resolve(u,page)
-        if p and not exists(p):broken.append(u)
+        if not p:continue
+        source=preview_source(p)
+        if not exists(p) or (source!=p and not re.match(r'\w+:',source) and not exists(source)):
+            broken.append(u)
         if p and any(appearance_webp(p, r) for r in expected):
             stale.append(p)
     if broken:errors.append('broken_relative_links')
@@ -502,18 +551,23 @@ def audit(page,expected):
         if groups is None:errors.append('unparsed_overview_images')
         else:
             overview_image_counts={root:len(images) for root,images in groups.items()}
-            if any(image['target'] not in FILES for images in groups.values() for image in images):
+            if any(image['target'] not in FILES or preview_source(image['target']) not in FILES
+                   for images in groups.values() for image in images):
                 errors.append('broken_overview_image')
             if any(n!=1 for n in overview_image_counts.values()):errors.append('overview_not_one_image_per_building')
     # Validate each table against its own column schema. Existing two-angle/row catalogs
     # are intentional; the generated catalog blocks always have three columns.
     structural=[];new_cards=[]
-    blocks=re.findall(r'(?m)(?:^\|.*\n?)+',primary)
+    blocks=list(TABLE_BLOCK.finditer(primary))
     for block in blocks:
-        rows=block.splitlines();cols=len(splitrow(rows[0]))
-        if any(len(splitrow(row))!=cols for row in rows):structural.append('inconsistent_columns')
-        if rows[0]=='| 建築模型 | 建築模型 | 建築模型 |':
-            cells=[c for row in rows[2:] for c in splitrow(row)]
+        rows=table_rows(block[0])
+        if rows is None or not rows:
+            structural.append('inconsistent_columns')
+            continue
+        cols=len(rows[0])
+        if any(len(row)!=cols for row in rows):structural.append('inconsistent_columns')
+        if rows[0]==['建築模型']*3:
+            cells=[c for row in rows[2:] for c in row]
             nonblank=[c for c in cells if c]
             if cols!=3 or len(cells)%3:structural.append('generated_not_three_columns')
             if cells[:len(nonblank)]!=nonblank:structural.append('non_terminal_padding')
@@ -545,6 +599,10 @@ def homepage_representative_errors(text, locked, registry, schools, files, relat
         for image, link in re.findall(r'\[(<img\b[^>]*>)\]\(([^\n]*?)\)',body):
             src=preview_images(image)
             if len(src)==1:cards[resolve(link,page)].append(resolve(src[0]['src'],page))
+    catalog_cells=[(page,cell) for page,body in catalogs
+                   for block in TABLE_BLOCK.finditer(body)
+                   for row in (table_rows(block[0]) or [])
+                   for cell in row]
     for school, choice in locked.items():
         gallery=choice.get('gallery');cover=choice.get('cover')
         entry=registry.get('schools',{}).get(school,{})
@@ -555,8 +613,7 @@ def homepage_representative_errors(text, locked, registry, schools, files, relat
                     or entry.get('status')!='pending_user_selection'
                     or gallery!=school_root(school,files)+'/README.md' or gallery not in files or entry.get('gallery')!=gallery):
                 errors.append('pending_representative_state:'+school)
-            cells=[cell for page,body in catalogs for line in body.splitlines() if line.startswith('|')
-                   for cell in splitrow(line)
+            cells=[cell for page,cell in catalog_cells
                    if gallery and gallery in [resolve(u,page) for u in urls(cell)]]
             links=[u for page,body in catalogs for u in urls(body)
                    if gallery and resolve(u,page)==gallery]
@@ -570,7 +627,7 @@ def homepage_representative_errors(text, locked, registry, schools, files, relat
                 errors.append('pending_representative_image:'+school)
             # Reference-image syntax is outside this small parser: fail closed while pending.
             if any(re.search(r'!\[[^\]]*\](?!\()',body) or preview_images(body) is None
-                    or any((resolve(i['src'],page) or '').startswith(school_root(school,files)+'/')
+                    or any((preview_source(resolve(i['src'],page)) or '').startswith(school_root(school,files)+'/')
                            for i in preview_images(body))
                     for page,body in catalogs):
                 errors.append('pending_representative_image:'+school)
@@ -579,7 +636,11 @@ def homepage_representative_errors(text, locked, registry, schools, files, relat
             errors.append('representative_invalid_status:'+school)
         if not gallery or not cover or gallery not in files or cover not in files:
             errors.append('representative_missing_path:'+school)
-        if cards.get(gallery)!=[cover]:errors.append('homepage_representative_changed:'+school)
+        displayed=cards.get(gallery,[])
+        if [preview_source(src) for src in displayed]!=[cover]:
+            errors.append('homepage_representative_changed:'+school)
+        elif displayed[0]!=cover and displayed[0] not in files:
+            errors.append('representative_missing_path:'+school)
         if school in registry.get('schools',{}):
             entry=registry['schools'][school]
             if entry.get('cover')!=choice.get('registry_cover',cover) or entry.get('gallery')!=gallery:
@@ -599,15 +660,21 @@ def main():
             raw=txt.encode();sha=hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()
             if indexed.get(name)!=sha:raise ValueError('Text cache does not match Git index: '+name)
             CACHE[name]=txt
-    changed=[];results=[]
-    for page,expected in pages().items():
-        if page not in FILES:
-            if not args.sync:raise ValueError('Missing canonical navigation README: '+page)
-            p=ROOT/page;p.parent.mkdir(parents=True,exist_ok=True)
-            p.write_text('# '+posixpath.dirname(page).replace('/', '｜')+'\n\n[回學校圖鑑](../README.md)\n')
-            FILES.add(page)
-        if args.sync and sync(page,expected):changed.append(page)
-        results.append(audit(page,expected))
+    changed=[]
+    overview_pages=pages()
+    if args.sync:
+        store=ThumbnailStore(ROOT)
+        for page,expected in overview_pages.items():
+            if page not in FILES:
+                p=ROOT/page;p.parent.mkdir(parents=True,exist_ok=True)
+                p.write_text('# '+posixpath.dirname(page).replace('/', '｜')+'\n\n[回學校圖鑑](../README.md)\n',encoding='utf-8')
+                FILES.add(page)
+            if sync(page,expected,store):changed.append(page)
+        FILES.update(inventory())
+        THUMBNAIL_SOURCES.update(indexed_thumbnail_sources())
+    for page in overview_pages:
+        if page not in FILES:raise ValueError('Missing canonical navigation README: '+page)
+    results=[audit(page,expected) for page,expected in overview_pages.items()]
     count_errors=[]
     actual_all=len(set(ROOTS).union(*(set(v) for v in OTHER_ROOTS.values())))
     actual_higher=sum(map(len,BY_SCHOOL.values()))

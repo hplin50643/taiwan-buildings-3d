@@ -2,12 +2,89 @@
 
 ## 模型預覽
 
-| 視角 | 視角 | 視角 |
-| :---: | :---: | :---: |
-| [<img src="../../../../../docs/display/catalog/51209bdd43d76f375cc957aa-640.webp" alt="總覽" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-p-comprehensive-teaching/preview.png)<br>總覽 | [<img src="../../../../../docs/display/hku/hku-p-comprehensive-teaching/rear-640.webp" alt="背側" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-p-comprehensive-teaching/rear.png)<br>背側 | [<img src="../../../../../docs/display/hku/hku-p-comprehensive-teaching/front-640.webp" alt="正面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-p-comprehensive-teaching/front.png)<br>正面 |
-| [<img src="../../../../../docs/display/hku/hku-p-comprehensive-teaching/back-640.webp" alt="背面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-p-comprehensive-teaching/back.png)<br>背面 | [<img src="../../../../../docs/display/hku/hku-p-comprehensive-teaching/west-640.webp" alt="西側" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-p-comprehensive-teaching/west.png)<br>西側 | [<img src="../../../../../docs/display/hku/hku-p-comprehensive-teaching/east-640.webp" alt="東側" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-p-comprehensive-teaching/east.png)<br>東側 |
-| [<img src="../../../../../docs/display/hku/hku-p-comprehensive-teaching/top-640.webp" alt="頂面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-p-comprehensive-teaching/top.png)<br>頂面 | [<img src="../../../../../docs/display/hku/hku-p-comprehensive-teaching/entry-detail-640.webp" alt="前屋簷" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-p-comprehensive-teaching/entry-detail.png)<br>前屋簷 | [<img src="../../../../../docs/display/hku/hku-p-comprehensive-teaching/facade-detail-640.webp" alt="右折緣" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-p-comprehensive-teaching/facade-detail.png)<br>右折緣 |
-| [<img src="../../../../../docs/display/hku/hku-p-comprehensive-teaching/roof-detail-640.webp" alt="屋緣近景（含左窄邊推論）" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-p-comprehensive-teaching/roof-detail.png)<br>屋緣近景（含左窄邊推論） |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/catalog/51209bdd43d76f375cc957aa-640.webp" alt="總覽" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-p-comprehensive-teaching/preview.png)<br>總覽
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/hku/hku-p-comprehensive-teaching/rear-640.webp" alt="背側" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-p-comprehensive-teaching/rear.png)<br>背側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/hku/hku-p-comprehensive-teaching/front-640.webp" alt="正面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-p-comprehensive-teaching/front.png)<br>正面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/hku/hku-p-comprehensive-teaching/back-640.webp" alt="背面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-p-comprehensive-teaching/back.png)<br>背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/hku/hku-p-comprehensive-teaching/west-640.webp" alt="西側" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-p-comprehensive-teaching/west.png)<br>西側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/hku/hku-p-comprehensive-teaching/east-640.webp" alt="東側" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-p-comprehensive-teaching/east.png)<br>東側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/hku/hku-p-comprehensive-teaching/top-640.webp" alt="頂面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-p-comprehensive-teaching/top.png)<br>頂面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/hku/hku-p-comprehensive-teaching/entry-detail-640.webp" alt="前屋簷" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-p-comprehensive-teaching/entry-detail.png)<br>前屋簷
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/hku/hku-p-comprehensive-teaching/facade-detail-640.webp" alt="右折緣" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-p-comprehensive-teaching/facade-detail.png)<br>右折緣
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/hku/hku-p-comprehensive-teaching/roof-detail-640.webp" alt="屋緣近景（含左窄邊推論）" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-p-comprehensive-teaching/roof-detail.png)<br>屋緣近景（含左窄邊推論）
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 展示圖沿用已核對的現行模型 WebP，點圖可看同角度原始 PNG。[渲染來源與縮圖校驗](../../../../../docs/display/hku/hku-p-comprehensive-teaching/render-proof.json)。
 

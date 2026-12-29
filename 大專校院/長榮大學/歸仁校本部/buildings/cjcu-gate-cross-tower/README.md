@@ -2,9 +2,42 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="appearance/display/front-640.webp" alt="正向寬面" width="240">](appearance/previews/front.webp)<br>正向寬面 | [<img src="appearance/display/rear-640.webp" alt="背向寬面：同材質推論" width="240">](appearance/previews/rear.webp)<br>背向寬面：同材質推論 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/37e4479b978108c5a7ee6346.webp" alt="正向寬面" width="240">](appearance/previews/front.webp)<br>正向寬面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/ae4c6e4374667e7e31a6ba08.webp" alt="背向寬面：同材質推論" width="240">](appearance/previews/rear.webp)<br>背向寬面：同材質推論
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 可點縮圖開啟無失真大圖。[現行渲染與像素校驗](appearance/display/preview-proof.json)。
 

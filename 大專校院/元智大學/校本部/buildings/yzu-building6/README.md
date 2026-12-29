@@ -2,11 +2,80 @@
 
 ## 模型預覽
 
-| 視角 | 視角 | 視角 |
-| :---: | :---: | :---: |
-| [<img src="previews/front.webp" alt="正面" width="240">](previews/front.webp)<br>正面／校園側 | [<img src="previews/rear.webp" alt="背面" width="240">](previews/rear.webp)<br>背面／北側未知開口 | [<img src="previews/oblique.webp" alt="前方斜視" width="240">](previews/oblique.webp)<br>前方斜視 |
-| [<img src="previews/left.webp" alt="西側" width="240">](previews/left.webp)<br>西側／服務脊 | [<img src="previews/right.webp" alt="東側" width="240">](previews/right.webp)<br>東側／有庠廳 | [<img src="previews/top.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視／冠部開口與退台 |
-| [<img src="previews/rear-oblique.webp" alt="後方斜視" width="240">](previews/rear-oblique.webp)<br>後方斜視 | [<img src="previews/underside.webp" alt="底面" width="240">](previews/underside.webp)<br>底面／製造底座 | [<img src="previews/low-front.webp" alt="低角度" width="240">](previews/low-front.webp)<br>低角度柱廊 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/76aef7fa95a2c77f6ffb4f47.webp" alt="正面" width="240">](previews/front.webp)<br>正面／校園側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/025b51bf16b0675725457db1.webp" alt="背面" width="240">](previews/rear.webp)<br>背面／北側未知開口
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/e19d45eed530211761f7d81e.webp" alt="前方斜視" width="240">](previews/oblique.webp)<br>前方斜視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/ebf65b119700cfe30dd9d933.webp" alt="西側" width="240">](previews/left.webp)<br>西側／服務脊
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/896ccec3d42906698c3ac99d.webp" alt="東側" width="240">](previews/right.webp)<br>東側／有庠廳
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/710a74f92a9c7a24a86061b8.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視／冠部開口與退台
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/b278deaaa62611a5faadd6a9.webp" alt="後方斜視" width="240">](previews/rear-oblique.webp)<br>後方斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/cad7a476014fe0a4aa1554cf.webp" alt="底面" width="240">](previews/underside.webp)<br>底面／製造底座
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/b2b7b0cec1eea11dd01d7f2a.webp" alt="低角度" width="240">](previews/low-front.webp)<br>低角度柱廊
+
+</td>
+</tr>
+</tbody>
+</table>
 
 **完整相連主體的彩色歷史外觀近似**：曲面行政塔、開口曲冠與突出頂板、深玻璃槽、高矩形服務脊、完整教學長翼／退台、東端有庠廳及底層柱廊。不是只做圓柱；不包含相鄰一館、五館巨大門框或七館。
 

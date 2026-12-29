@@ -4,14 +4,131 @@
 
 點縮圖可看 1800 × 950 無損 WebP。
 
-| 視角 | 視角 | 視角 |
-| :---: | :---: | :---: |
-| [<img src="../../docs/display/catalog/ab085a338d3d0ed658035641-640.webp" alt="正面斜視" width="240">](display/front.webp) | [<img src="display/rear-640.webp" alt="背面斜視" width="240">](display/rear.webp) | [<img src="display/top-640.webp" alt="俯視" width="240">](display/top.webp) |
-| 正面斜視 | 背面斜視 | 俯視 |
-| [<img src="display/front_elevation-640.webp" alt="正立面" width="240">](display/front_elevation.webp) | [<img src="display/rear_elevation-640.webp" alt="背立面" width="240">](display/rear_elevation.webp) | [<img src="display/left_elevation-640.webp" alt="左側" width="240">](display/left_elevation.webp) |
-| 正立面 | 背立面 | 左側（局部座標 −x） |
-| [<img src="display/right_elevation-640.webp" alt="右側" width="240">](display/right_elevation.webp) | [<img src="display/front_detail-640.webp" alt="前入口局部" width="240">](display/front_detail.webp) | [<img src="display/rear_detail-640.webp" alt="宿舍背面局部" width="240">](display/rear_detail.webp) |
-| 右側（局部座標 +x） | 前入口局部 | 宿舍背面局部 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/9dba33f91750f5d1eb1e6524.webp" alt="正面斜視" width="240">](display/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/8b25e81379b0347873e81b81.webp" alt="背面斜視" width="240">](display/rear.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/1d025d3812eb414a9d3975c4.webp" alt="俯視" width="240">](display/top.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+正面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+背面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+俯視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/674b6479d2e9def4a02d542b.webp" alt="正立面" width="240">](display/front_elevation.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/04cbad39c10334b0717f3eac.webp" alt="背立面" width="240">](display/rear_elevation.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/d18234fb329d9c7ab7ceadfb.webp" alt="左側" width="240">](display/left_elevation.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+正立面
+
+</td>
+<td width="33.33%" align="center">
+
+背立面
+
+</td>
+<td width="33.33%" align="center">
+
+左側（局部座標 −x）
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/8d059bb659b6300329340268.webp" alt="右側" width="240">](display/right_elevation.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/8eba22302ae57600a6000693.webp" alt="前入口局部" width="240">](display/front_detail.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/9ecb5fdb696aa764bc9a5213.webp" alt="宿舍背面局部" width="240">](display/rear_detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+右側（局部座標 +x）
+
+</td>
+<td width="33.33%" align="center">
+
+前入口局部
+
+</td>
+<td width="33.33%" align="center">
+
+宿舍背面局部
+
+</td>
+</tr>
+</tbody>
+</table>
 
 最後兩張為刻意裁切的細節圖；其餘七張為完整模型。方位是模型座標，不是測量地理方位。
 

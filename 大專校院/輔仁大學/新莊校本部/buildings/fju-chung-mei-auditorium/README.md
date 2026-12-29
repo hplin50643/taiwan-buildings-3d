@@ -4,12 +4,89 @@
 
 ## 模型預覽
 
-| 前斜 | 後斜 | 正面 |
-| --- | --- | --- |
-| <img src="preview.webp" alt="前斜" width="240"> | <img src="rear.webp" alt="後斜" width="240"> | <img src="front.webp" alt="正面" width="240"> |
-| <img src="back.webp" alt="背" width="240"> | <img src="west.webp" alt="西" width="240"> | <img src="east.webp" alt="東" width="240"> |
-| <img src="top.webp" alt="頂" width="240"> | <img src="entry-detail.webp" alt="入口" width="240"> | <img src="facade-detail.webp" alt="立面" width="240"> |
-| <img src="roof-detail.webp" alt="屋頂" width="240"> |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+前斜
+
+</th>
+<th width="33.33%">
+
+後斜
+
+</th>
+<th width="33.33%">
+
+正面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/2042c77a2fc1e26914395576.webp" alt="前斜" width="240">](<preview.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/b68839c269737d48bedf6812.webp" alt="後斜" width="240">](<rear.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/6d69b168eb90724019f3f08b.webp" alt="正面" width="240">](<front.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/a5e4509b130dfa72cdcdd2f2.webp" alt="背" width="240">](<back.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/5fbcabb8c658da38cabdcf9a.webp" alt="西" width="240">](<west.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/71fb97fe47979c51365860d6.webp" alt="東" width="240">](<east.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/a018182f0bcfde9ee7342cb8.webp" alt="頂" width="240">](<top.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/cb8fe60918ff8f12b2e154fb.webp" alt="入口" width="240">](<entry-detail.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/c39b312492748c2a2ec25271.webp" alt="立面" width="240">](<facade-detail.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/1092b1adbf166a85b2a3ae7d.webp" alt="屋頂" width="240">](<roof-detail.webp>)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 ## 來源與限制
 新參照為公開攝影作者Chen Liang Dao（idisdao）的Flickr照片 https://www.flickr.com/photos/idisdao/53530510524/ ，不是校方或設計方。原圖1024×768，上燈環約150像素寬，裁切不增加解析度。外環淺白灰與深色窗洞可辨；不支持逐片尺寸、材質化學識別、校準HEX或原幾何測繪精度。前半端部採有限同環連續推定，並非每面直接可見證明。畫面20231231為作者署字，非獨立核定拍攝日，非2026現況。照片及裁切僅私有參考，不公開貼圖或推定商用權。

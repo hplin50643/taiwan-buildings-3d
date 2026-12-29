@@ -2,10 +2,55 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="appearance/display/front-640.webp" alt="坡下長玻璃面" width="240">](appearance/previews/front.webp)<br>坡下長玻璃面 | [<img src="appearance/display/rear-640.webp" alt="坡上入口與教室翼：未確認面中性" width="240">](appearance/previews/rear.webp)<br>坡上入口與教室翼：未確認面中性 | [<img src="appearance/display/elevation-640.webp" alt="坡下正立面" width="240">](appearance/previews/elevation.webp)<br>坡下正立面 |
-| [<img src="appearance/display/top-640.webp" alt="屋頂：未確認中性" width="240">](appearance/previews/top.webp)<br>屋頂：未確認中性 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/b3c43ca14b553450e70da8b2.webp" alt="坡下長玻璃面" width="240">](appearance/previews/front.webp)<br>坡下長玻璃面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/9c74de72a671c4d581fc64f5.webp" alt="坡上入口與教室翼：未確認面中性" width="240">](appearance/previews/rear.webp)<br>坡上入口與教室翼：未確認面中性
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/03c44795d966330e0bfd4b61.webp" alt="坡下正立面" width="240">](appearance/previews/elevation.webp)<br>坡下正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/0666969b79910ba99964e205.webp" alt="屋頂：未確認中性" width="240">](appearance/previews/top.webp)<br>屋頂：未確認中性
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 可點縮圖開啟無失真大圖。[現行渲染與像素校驗](appearance/display/preview-proof.json)。
 

@@ -2,11 +2,72 @@
 
 ## 模型預覽
 
-| 正面斜視 | 左側斜視 | 右側斜視 |
-| :---: | :---: | :---: |
-| <img src="front-current.webp" alt="現行正面" width="240"> | <img src="left-current.webp" alt="現行左側" width="240"> | <img src="right-current.webp" alt="現行右側" width="240"> |
-| 背面斜視 | 頂視 |  |
-| <img src="rear-current.webp" alt="現行背面" width="240"> | <img src="top-current.webp" alt="現行頂視" width="240"> |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+正面斜視
+
+</th>
+<th width="33.33%" align="center">
+
+左側斜視
+
+</th>
+<th width="33.33%" align="center">
+
+右側斜視
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/9a07e022767c227326ec2880.webp" alt="現行正面" width="240">](<front-current.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/473c8ee0c956c55d74f35cc8.webp" alt="現行左側" width="240">](<left-current.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/c34444f472a65cbc97a93c3a.webp" alt="現行右側" width="240">](<right-current.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+背面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+頂視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/e9e411f2c429fcf331074ca7.webp" alt="現行背面" width="240">](<rear-current.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/b435e0f0040a3da062934c09.webp" alt="現行頂視" width="240">](<top-current.webp>)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [彩色 3MF](appearance.3mf) · [可編輯 Blender](scene.blend) · [STL（不含色）](model.stl) · [渲染驗證](render-proof.json) · [當前校驗表](SHA256SUMS)
 

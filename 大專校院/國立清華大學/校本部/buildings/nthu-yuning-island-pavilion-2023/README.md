@@ -2,10 +2,59 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="previews/display/front-640.webp" alt="完整模型" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7615944fec7d1e4a537cd9baae03081cd66fb93a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-yuning-island-pavilion-2023/previews/front.png)<br>陸側入口 | [<img src="previews/display/rear-640.webp" alt="湖側反向" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7615944fec7d1e4a537cd9baae03081cd66fb93a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-yuning-island-pavilion-2023/previews/rear.png)<br>湖側反向 | [<img src="previews/display/elevation-640.webp" alt="正立面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7615944fec7d1e4a537cd9baae03081cd66fb93a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-yuning-island-pavilion-2023/previews/elevation.png)<br>正立面 |
-| [<img src="previews/display/top-640.webp" alt="俯視" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7615944fec7d1e4a537cd9baae03081cd66fb93a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-yuning-island-pavilion-2023/previews/top.png)<br>俯視 | [<img src="previews/display/left_oblique-640.webp" alt="側向" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7615944fec7d1e4a537cd9baae03081cd66fb93a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-yuning-island-pavilion-2023/previews/left_oblique.png)<br>側向 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/7c97da03252ecd66beb08307.webp" alt="完整模型" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7615944fec7d1e4a537cd9baae03081cd66fb93a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-yuning-island-pavilion-2023/previews/front.png)<br>陸側入口
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/dc8f51a26e76d205b1ce66cd.webp" alt="湖側反向" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7615944fec7d1e4a537cd9baae03081cd66fb93a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-yuning-island-pavilion-2023/previews/rear.png)<br>湖側反向
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/0d356f1789b3f88f1cd6228c.webp" alt="正立面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7615944fec7d1e4a537cd9baae03081cd66fb93a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-yuning-island-pavilion-2023/previews/elevation.png)<br>正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/8725b4f84a7bf2cca5f0c8db.webp" alt="俯視" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7615944fec7d1e4a537cd9baae03081cd66fb93a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-yuning-island-pavilion-2023/previews/top.png)<br>俯視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/b840006655dfbb67715c7dec.webp" alt="側向" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7615944fec7d1e4a537cd9baae03081cd66fb93a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-yuning-island-pavilion-2023/previews/left_oblique.png)<br>側向
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 點擊縮圖可開啟同一視角的原尺寸渲染。[縮圖與原始渲染的校驗](previews/display/proof.json)。
 

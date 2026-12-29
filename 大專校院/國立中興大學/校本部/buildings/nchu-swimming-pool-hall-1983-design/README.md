@@ -8,16 +8,149 @@
 
 十張圖使用既有歷史設計模型的無字幕渲染。點縮圖可看 1200 × 900 無損 WebP；細部刻意局部取景。中性色為示意，非現況照片。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="../../../../../docs/display/catalog/cdf491203b7c42c6eeabf596-640.webp" alt="東北鳥瞰" width="240">](display/preview.webp) | [<img src="display/rear-640.webp" alt="西南鳥瞰" width="240">](display/rear.webp) | [<img src="display/east-640.webp" alt="東立面" width="240">](display/east.webp) |
-| 東北鳥瞰 | 西南鳥瞰 | 東立面 |
-| [<img src="display/west-640.webp" alt="西立面" width="240">](display/west.webp) | [<img src="display/north-640.webp" alt="北立面" width="240">](display/north.webp) | [<img src="display/south-640.webp" alt="南立面" width="240">](display/south.webp) |
-| 西立面 | 北立面 | 南立面 |
-| [<img src="display/top-640.webp" alt="俯視" width="240">](display/top.webp) | [<img src="display/roof-detail-640.webp" alt="屋頂細節" width="240">](display/roof-detail.webp) | [<img src="display/entrance-detail-640.webp" alt="入口細節" width="240">](display/entrance-detail.webp) |
-| 俯視 | 屋頂細節 | 入口細節 |
-| [<img src="display/colonnade-detail-640.webp" alt="柱廊細節" width="240">](display/colonnade-detail.webp) |  |  |
-| 柱廊細節 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/catalog/cdf491203b7c42c6eeabf596-640.webp" alt="東北鳥瞰" width="240">](display/preview.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="西南鳥瞰" width="240">](display/rear.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/east-640.webp" alt="東立面" width="240">](display/east.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+東北鳥瞰
+
+</td>
+<td width="33.33%" align="center">
+
+西南鳥瞰
+
+</td>
+<td width="33.33%" align="center">
+
+東立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/west-640.webp" alt="西立面" width="240">](display/west.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/north-640.webp" alt="北立面" width="240">](display/north.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/south-640.webp" alt="南立面" width="240">](display/south.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+西立面
+
+</td>
+<td width="33.33%" align="center">
+
+北立面
+
+</td>
+<td width="33.33%" align="center">
+
+南立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="俯視" width="240">](display/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/roof-detail-640.webp" alt="屋頂細節" width="240">](display/roof-detail.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entrance-detail-640.webp" alt="入口細節" width="240">](display/entrance-detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+俯視
+
+</td>
+<td width="33.33%" align="center">
+
+屋頂細節
+
+</td>
+<td width="33.33%" align="center">
+
+入口細節
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/colonnade-detail-640.webp" alt="柱廊細節" width="240">](display/colonnade-detail.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+柱廊細節
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 尺度及原始控制
 

@@ -2,10 +2,63 @@
 
 ## 模型預覽
 
-| 模型視角 | 模型視角 | 模型視角 |
-| --- | --- | --- |
-| [<img src="previews/display/front-640.webp" alt="彩色主視角" width="240">](previews/front.webp)<br>彩色主視角 | [<img src="previews/display/front_elevation-640.webp" alt="正立面" width="240">](previews/front_elevation.webp)<br>正立面 | [<img src="previews/display/rear-640.webp" alt="背面斜視" width="240">](previews/rear.webp)<br>背面斜視 |
-| [<img src="previews/display/left_end-640.webp" alt="左端斜視" width="240">](previews/left_end.webp)<br>左端斜視 | [<img src="previews/display/top-640.webp" alt="屋面俯視" width="240">](previews/top.webp)<br>屋面俯視 | [<img src="previews/display/entry_detail-640.webp" alt="入口與框架細部" width="240">](previews/entry_detail.webp)<br>入口與框架細部 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+模型視角
+
+</th>
+<th width="33.33%">
+
+模型視角
+
+</th>
+<th width="33.33%">
+
+模型視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="previews/display/front-640.webp" alt="彩色主視角" width="240">](previews/front.webp)<br>彩色主視角
+
+</td>
+<td width="33.33%">
+
+[<img src="previews/display/front_elevation-640.webp" alt="正立面" width="240">](previews/front_elevation.webp)<br>正立面
+
+</td>
+<td width="33.33%">
+
+[<img src="previews/display/rear-640.webp" alt="背面斜視" width="240">](previews/rear.webp)<br>背面斜視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="previews/display/left_end-640.webp" alt="左端斜視" width="240">](previews/left_end.webp)<br>左端斜視
+
+</td>
+<td width="33.33%">
+
+[<img src="previews/display/top-640.webp" alt="屋面俯視" width="240">](previews/top.webp)<br>屋面俯視
+
+</td>
+<td width="33.33%">
+
+[<img src="previews/display/entry_detail-640.webp" alt="入口與框架細部" width="240">](previews/entry_detail.webp)<br>入口與框架細部
+
+</td>
+</tr>
+</tbody>
+</table>
 
 六張圖均由同一版彩色模型渲染；點選可看無失真的原尺寸 WebP。
 

@@ -3,11 +3,64 @@
 ## 模型預覽
 
 
-| [![正面](appearance/previews/front-640.webp)](appearance/previews/front.webp) | [![背面](appearance/previews/rear-640.webp)](appearance/previews/rear.webp) | [![頂視](appearance/previews/top-640.webp)](appearance/previews/top.webp) |
-| :---: | :---: | :---: |
-| 正面：混凝土、窗凹與欄帶 | 背面：未確認部分維持中性 | 頂視：未確認屋頂未套色 |
-| [![正立面](appearance/previews/elevation-640.webp)](appearance/previews/elevation.webp) |  |  |
-| 正立面：陰影由照明形成 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/2e4f7ea3bd4c19e3b56d67f2.webp" alt="正面" width="240">](appearance/previews/front.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/85deb1539a85123bdd6c91e4.webp" alt="背面" width="240">](appearance/previews/rear.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/52d821f79e8ba0c087b0d6c5.webp" alt="頂視" width="240">](appearance/previews/top.webp)
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+正面：混凝土、窗凹與欄帶
+
+</td>
+<td width="33.33%" align="center">
+
+背面：未確認部分維持中性
+
+</td>
+<td width="33.33%" align="center">
+
+頂視：未確認屋頂未套色
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/80e022a2e2d8ede99df50bde.webp" alt="正立面" width="240">](appearance/previews/elevation.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+正立面：陰影由照明形成
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 來源限定外觀近似模型，最大尺寸 **150 mm**。呈現西側挑空球場與東側五層長條棟、五西一南凸盒窗、南階梯及兩座截斷橋接；不是精密建築復刻或同年測繪。
 

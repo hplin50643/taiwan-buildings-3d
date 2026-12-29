@@ -1,9 +1,30 @@
 # 國立清華大學壬戌亭
 
-|  |
-| :---: |
-| [![實際網格斜視](display/front-640.webp)](previews/front.webp) |
-| 實際網格斜視 |
+## 模型預覽
+
+<table width="100%">
+<thead>
+<tr>
+<th width="100%" align="center"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="100%" align="center">
+
+[<img src="display/front-640.webp" alt="實際網格斜視" width="240">](previews/front.webp)
+
+</td>
+</tr>
+<tr>
+<td width="100%" align="center">
+
+實際網格斜視
+
+</td>
+</tr>
+</tbody>
+</table>
 
 
 **2016官方照片所見單柱倒傘亭主體簡化近似**：圓平台、柱周圓凳、中央白柱、向上擴展的曲面傘狀屋蓋與灰色周緣。位於電資館與昆明湖之間；不是梅亭、奕亭、月涵亭、成功湖八角亭或昱寧島亭。

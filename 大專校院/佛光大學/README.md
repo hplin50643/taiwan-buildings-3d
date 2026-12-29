@@ -6,9 +6,38 @@
 
 ## 建築模型圖鑑
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [<img src="../../docs/display/catalog/d62869f2454d8744d685f02b-640.webp" alt="" width="220">](礁溪校區/buildings/fgu-huaien-hall/README.md)<br>**[懷恩館｜主體外觀近似／限域配色](礁溪校區/buildings/fgu-huaien-hall/README.md)** |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/d62869f2454d8744d685f02b-640.webp" alt="" width="220">](礁溪校區/buildings/fgu-huaien-hall/README.md)<br>**[懷恩館｜主體外觀近似／限域配色](礁溪校區/buildings/fgu-huaien-hall/README.md)**
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 - 待續建物
 

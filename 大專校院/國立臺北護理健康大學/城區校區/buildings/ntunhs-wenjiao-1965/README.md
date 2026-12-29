@@ -2,11 +2,72 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="../../../../../docs/display/catalog/6577843d14b464cadcbc7395-640.webp" alt="南面" width="240">](previews/front.webp)<br>南面斜視，實際STL | [<img src="display/rear-640.webp" alt="北面" width="240">](previews/rear.webp)<br>北面斜視，實際STL | [<img src="display/rear-detail-640.webp" alt="北面近照" width="240">](previews/rear-detail.webp)<br>北面近照 |
-| [<img src="display/south-640.webp" alt="正立面" width="240">](previews/south.webp)<br>正立面 | [<img src="display/north-640.webp" alt="背立面" width="240">](previews/north.webp)<br>背立面 | [<img src="display/east-640.webp" alt="東側面" width="240">](previews/east.webp)<br>東側面 |
-| [<img src="display/top-640.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/01458728a1039a22cb7f56c4.webp" alt="南面" width="240">](previews/front.webp)<br>南面斜視，實際STL
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/150d38da49d7f09cb8f314a7.webp" alt="北面" width="240">](previews/rear.webp)<br>北面斜視，實際STL
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/b1329a0f67504ee1264d5e7c.webp" alt="北面近照" width="240">](previews/rear-detail.webp)<br>北面近照
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/b6ccf8e357408c1972a523f8.webp" alt="正立面" width="240">](previews/south.webp)<br>正立面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/298f01308b7164010e94e5fd.webp" alt="背立面" width="240">](previews/north.webp)<br>背立面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/072553bd0780583ee5ca5ba0.webp" alt="東側面" width="240">](previews/east.webp)<br>東側面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/ccc5bf5788d69c5bcdb3c8df.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 縮圖為 WebP，點圖可查看原尺寸 WebP；[縮圖來源及校驗](display/preview-proof.json)。[原凍結說明](https://github.com/hplin50643/taiwan-buildings-3d/blob/086d54d50a7fa93bec57a41268298a110d7d7596/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%AD%B7%E7%90%86%E5%81%A5%E5%BA%B7%E5%A4%A7%E5%AD%B8/%E5%9F%8E%E5%8D%80%E6%A0%A1%E5%8D%80/buildings/ntunhs-wenjiao-1965/README.md)與[原校驗表](https://github.com/hplin50643/taiwan-buildings-3d/blob/086d54d50a7fa93bec57a41268298a110d7d7596/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%AD%B7%E7%90%86%E5%81%A5%E5%BA%B7%E5%A4%A7%E5%AD%B8/%E5%9F%8E%E5%8D%80%E6%A0%A1%E5%8D%80/buildings/ntunhs-wenjiao-1965/SHA256SUMS)仍可核對。
 

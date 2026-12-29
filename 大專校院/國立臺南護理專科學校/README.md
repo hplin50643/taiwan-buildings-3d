@@ -6,9 +6,38 @@
 
 ## 建物圖鑑
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [<img src="../../docs/display/catalog/c5a6e603802d96e923614515-640.webp" alt="信心樓原網格局部材質外觀" width="220">](臺南校區/buildings/ntin-xinxin-building/README.md)<br>**[信心樓｜2014–2015整修後外觀近似](臺南校區/buildings/ntin-xinxin-building/README.md)** |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/c5a6e603802d96e923614515-640.webp" alt="信心樓原網格局部材質外觀" width="220">](臺南校區/buildings/ntin-xinxin-building/README.md)<br>**[信心樓｜2014–2015整修後外觀近似](臺南校區/buildings/ntin-xinxin-building/README.md)**
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [臺南校區](臺南校區/README.md)。每棟僅一張代表圖；完整多視角保留於模型頁，配色不另計建物。後方文心樓與兩池院不在信心樓範圍。資料與細部簡化、列印警示詳見模型 README。
 

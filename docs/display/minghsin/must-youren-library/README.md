@@ -8,7 +8,60 @@
 
 ## 模型預覽
 
-| 現版模型預覽 | 現版模型預覽 | 現版模型預覽 |
-| :---: | :---: | :---: |
-| <img src="front-640.webp" alt="前斜視" width="240"><br>前斜視 | <img src="rear-640.webp" alt="後斜視" width="240"><br>後斜視 | <img src="elevation-640.webp" alt="正面立視" width="240"><br>正面立視 |
-| <img src="top-640.webp" alt="頂視" width="240"><br>頂視 | <img src="left-640.webp" alt="左側斜視" width="240"><br>左側斜視 | <img src="right-640.webp" alt="右側斜視" width="240"><br>右側斜視 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+現版模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+現版模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+現版模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+<img src="front-640.webp" alt="前斜視" width="240"><br>前斜視
+
+</td>
+<td width="33.33%" align="center">
+
+<img src="rear-640.webp" alt="後斜視" width="240"><br>後斜視
+
+</td>
+<td width="33.33%" align="center">
+
+<img src="elevation-640.webp" alt="正面立視" width="240"><br>正面立視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+<img src="top-640.webp" alt="頂視" width="240"><br>頂視
+
+</td>
+<td width="33.33%" align="center">
+
+<img src="left-640.webp" alt="左側斜視" width="240"><br>左側斜視
+
+</td>
+<td width="33.33%" align="center">
+
+<img src="right-640.webp" alt="右側斜視" width="240"><br>右側斜視
+
+</td>
+</tr>
+</tbody>
+</table>

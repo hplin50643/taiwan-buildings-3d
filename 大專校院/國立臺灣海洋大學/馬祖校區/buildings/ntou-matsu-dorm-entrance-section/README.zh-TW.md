@@ -8,12 +8,89 @@
 
 ## 現行模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-|---|---|---|
-| [![前斜視](../../../../../docs/display/ntou/ntou-matsu-dorm-entrance-section/preview-640.webp)](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E7%A5%96%E6%A0%A1%E5%8D%80/buildings/ntou-matsu-dorm-entrance-section/preview.png?raw=true)<br>**前斜視** | [![後斜視](display/rear-640.webp)](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E7%A5%96%E6%A0%A1%E5%8D%80/buildings/ntou-matsu-dorm-entrance-section/rear.png?raw=true)<br>**後斜視** | [![正面](display/front-640.webp)](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E7%A5%96%E6%A0%A1%E5%8D%80/buildings/ntou-matsu-dorm-entrance-section/front.png?raw=true)<br>**正面** |
-| [![背面](display/back-640.webp)](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E7%A5%96%E6%A0%A1%E5%8D%80/buildings/ntou-matsu-dorm-entrance-section/back.png?raw=true)<br>**背面** | [![西側](display/west-640.webp)](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E7%A5%96%E6%A0%A1%E5%8D%80/buildings/ntou-matsu-dorm-entrance-section/west.png?raw=true)<br>**西側** | [![東側](display/east-640.webp)](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E7%A5%96%E6%A0%A1%E5%8D%80/buildings/ntou-matsu-dorm-entrance-section/east.png?raw=true)<br>**東側** |
-| [![頂視](display/top-640.webp)](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E7%A5%96%E6%A0%A1%E5%8D%80/buildings/ntou-matsu-dorm-entrance-section/top.png?raw=true)<br>**頂視** | [![兩簷全幅](display/entry-detail-640.webp)](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E7%A5%96%E6%A0%A1%E5%8D%80/buildings/ntou-matsu-dorm-entrance-section/entry-detail.png?raw=true)<br>**兩簷全幅** | [![左完整前緣](display/facade-detail-640.webp)](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E7%A5%96%E6%A0%A1%E5%8D%80/buildings/ntou-matsu-dorm-entrance-section/facade-detail.png?raw=true)<br>**左完整前緣** |
-| [![右完整前緣](display/roof-detail-640.webp)](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E7%A5%96%E6%A0%A1%E5%8D%80/buildings/ntou-matsu-dorm-entrance-section/roof-detail.png?raw=true)<br>**右完整前緣** | | |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+模型預覽
+
+</th>
+<th width="33.33%">
+
+模型預覽
+
+</th>
+<th width="33.33%">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/ntou/ntou-matsu-dorm-entrance-section/preview-640.webp" alt="前斜視" width="240">](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E7%A5%96%E6%A0%A1%E5%8D%80/buildings/ntou-matsu-dorm-entrance-section/preview.png?raw=true)<br>**前斜視**
+
+</td>
+<td width="33.33%">
+
+[<img src="display/rear-640.webp" alt="後斜視" width="240">](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E7%A5%96%E6%A0%A1%E5%8D%80/buildings/ntou-matsu-dorm-entrance-section/rear.png?raw=true)<br>**後斜視**
+
+</td>
+<td width="33.33%">
+
+[<img src="display/front-640.webp" alt="正面" width="240">](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E7%A5%96%E6%A0%A1%E5%8D%80/buildings/ntou-matsu-dorm-entrance-section/front.png?raw=true)<br>**正面**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/back-640.webp" alt="背面" width="240">](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E7%A5%96%E6%A0%A1%E5%8D%80/buildings/ntou-matsu-dorm-entrance-section/back.png?raw=true)<br>**背面**
+
+</td>
+<td width="33.33%">
+
+[<img src="display/west-640.webp" alt="西側" width="240">](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E7%A5%96%E6%A0%A1%E5%8D%80/buildings/ntou-matsu-dorm-entrance-section/west.png?raw=true)<br>**西側**
+
+</td>
+<td width="33.33%">
+
+[<img src="display/east-640.webp" alt="東側" width="240">](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E7%A5%96%E6%A0%A1%E5%8D%80/buildings/ntou-matsu-dorm-entrance-section/east.png?raw=true)<br>**東側**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/top-640.webp" alt="頂視" width="240">](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E7%A5%96%E6%A0%A1%E5%8D%80/buildings/ntou-matsu-dorm-entrance-section/top.png?raw=true)<br>**頂視**
+
+</td>
+<td width="33.33%">
+
+[<img src="display/entry-detail-640.webp" alt="兩簷全幅" width="240">](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E7%A5%96%E6%A0%A1%E5%8D%80/buildings/ntou-matsu-dorm-entrance-section/entry-detail.png?raw=true)<br>**兩簷全幅**
+
+</td>
+<td width="33.33%">
+
+[<img src="display/facade-detail-640.webp" alt="左完整前緣" width="240">](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E7%A5%96%E6%A0%A1%E5%8D%80/buildings/ntou-matsu-dorm-entrance-section/facade-detail.png?raw=true)<br>**左完整前緣**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/roof-detail-640.webp" alt="右完整前緣" width="240">](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%B8/%E9%A6%AC%E7%A5%96%E6%A0%A1%E5%8D%80/buildings/ntou-matsu-dorm-entrance-section/roof-detail.png?raw=true)<br>**右完整前緣**
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 展示圖沿用同一版模型重繪的 WebP，點圖可開啟同視角全尺寸 PNG。模型、原圖與局部補色範圍不變。
 

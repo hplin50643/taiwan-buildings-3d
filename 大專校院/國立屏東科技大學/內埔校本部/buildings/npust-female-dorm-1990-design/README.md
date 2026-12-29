@@ -6,16 +6,157 @@
 
 畫面顯示 640 像素 WebP 縮圖，點圖可開啟 1,200 × 900 無損 WebP。十張大圖皆與歷史 PNG 及現行模型重繪的像素一致；原模型檔案未變。校驗與歷史版本見 [WebP 校驗範圍](WEBP-CHECKSUM-SCOPE.md)。
 
-| 全貌／立面 | 全貌／立面 | 全貌／細部 |
-| --- | --- | --- |
-| [<img src="display/preview-640.webp" alt="北側鳥瞰" width="240">](display/preview.webp) | [<img src="display/rear-640.webp" alt="南側鳥瞰" width="240">](display/rear.webp) | [<img src="display/top-640.webp" alt="屋頂俯視" width="240">](display/top.webp) |
-| 北側鳥瞰 | 南側鳥瞰 | 屋頂俯視 |
-| [<img src="display/north-640.webp" alt="北立面" width="240">](display/north.webp) | [<img src="display/south-640.webp" alt="南立面" width="240">](display/south.webp) | [<img src="display/west-640.webp" alt="西立面" width="240">](display/west.webp) |
-| 北立面 | 南立面 | 西立面 |
-| [<img src="display/east-640.webp" alt="東立面" width="240">](display/east.webp) | [<img src="display/facade-detail-640.webp" alt="窗與外柱細部" width="240">](display/facade-detail.webp) | [<img src="display/connection-detail-640.webp" alt="兩翼銜接與入口" width="240">](display/connection-detail.webp) |
-| 東立面 | 窗與外柱細部 | 兩翼銜接與入口 |
-| [<img src="display/roof-detail-640.webp" alt="屋突與柱墩細部" width="240">](display/roof-detail.webp) |  |  |
-| 屋突與柱墩細部 | 細部圖為刻意局部取景 | 中性配色，非現況照片 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+全貌／立面
+
+</th>
+<th width="33.33%">
+
+全貌／立面
+
+</th>
+<th width="33.33%">
+
+全貌／細部
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="display/preview-640.webp" alt="北側鳥瞰" width="240">](display/preview.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/rear-640.webp" alt="南側鳥瞰" width="240">](display/rear.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/top-640.webp" alt="屋頂俯視" width="240">](display/top.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+北側鳥瞰
+
+</td>
+<td width="33.33%">
+
+南側鳥瞰
+
+</td>
+<td width="33.33%">
+
+屋頂俯視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/north-640.webp" alt="北立面" width="240">](display/north.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/south-640.webp" alt="南立面" width="240">](display/south.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/west-640.webp" alt="西立面" width="240">](display/west.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+北立面
+
+</td>
+<td width="33.33%">
+
+南立面
+
+</td>
+<td width="33.33%">
+
+西立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/east-640.webp" alt="東立面" width="240">](display/east.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/facade-detail-640.webp" alt="窗與外柱細部" width="240">](display/facade-detail.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/connection-detail-640.webp" alt="兩翼銜接與入口" width="240">](display/connection-detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+東立面
+
+</td>
+<td width="33.33%">
+
+窗與外柱細部
+
+</td>
+<td width="33.33%">
+
+兩翼銜接與入口
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/roof-detail-640.webp" alt="屋突與柱墩細部" width="240">](display/roof-detail.webp)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+<tr>
+<td width="33.33%">
+
+屋突與柱墩細部
+
+</td>
+<td width="33.33%">
+
+細部圖為刻意局部取景
+
+</td>
+<td width="33.33%">
+
+中性配色，非現況照片
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## 身分與範圍
 

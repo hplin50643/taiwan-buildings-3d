@@ -8,16 +8,149 @@
 
 點縮圖可看原尺寸無損 WebP。最後三張為局部細節。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="../../../../../docs/display/catalog/df22464034833c5a4a04fcc0-640.webp" alt="前斜視" width="240">](display/preview-lossless.webp) | [<img src="display/rear-640.webp" alt="後斜視" width="240">](display/rear-lossless.webp) | [<img src="display/front-640.webp" alt="正面" width="240">](display/front-lossless.webp) |
-| 前斜視 | 後斜視 | 正面 |
-| [<img src="display/back-640.webp" alt="背面" width="240">](display/back-lossless.webp) | [<img src="display/west-640.webp" alt="西側" width="240">](display/west-lossless.webp) | [<img src="display/east-640.webp" alt="東側" width="240">](display/east-lossless.webp) |
-| 背面 | 西側 | 東側 |
-| [<img src="display/top-640.webp" alt="頂視" width="240">](display/top-lossless.webp) | [<img src="display/entry-detail-640.webp" alt="兩窗位置" width="240">](display/entry-detail-lossless.webp) | [<img src="display/facade-detail-640.webp" alt="左窗外框" width="240">](display/facade-detail-lossless.webp) |
-| 頂視 | 兩窗位置 | 左窗外框 |
-| [<img src="display/roof-detail-640.webp" alt="右窗外框" width="240">](display/roof-detail-lossless.webp) |  |  |
-| 右窗外框 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/catalog/df22464034833c5a4a04fcc0-640.webp" alt="前斜視" width="240">](display/preview-lossless.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="後斜視" width="240">](display/rear-lossless.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="正面" width="240">](display/front-lossless.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+前斜視
+
+</td>
+<td width="33.33%" align="center">
+
+後斜視
+
+</td>
+<td width="33.33%" align="center">
+
+正面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/back-640.webp" alt="背面" width="240">](display/back-lossless.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/west-640.webp" alt="西側" width="240">](display/west-lossless.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/east-640.webp" alt="東側" width="240">](display/east-lossless.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+背面
+
+</td>
+<td width="33.33%" align="center">
+
+西側
+
+</td>
+<td width="33.33%" align="center">
+
+東側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="頂視" width="240">](display/top-lossless.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry-detail-640.webp" alt="兩窗位置" width="240">](display/entry-detail-lossless.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/facade-detail-640.webp" alt="左窗外框" width="240">](display/facade-detail-lossless.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+頂視
+
+</td>
+<td width="33.33%" align="center">
+
+兩窗位置
+
+</td>
+<td width="33.33%" align="center">
+
+左窗外框
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/roof-detail-640.webp" alt="右窗外框" width="240">](display/roof-detail-lossless.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+右窗外框
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 原窗框正面 48 面的材色基準
 

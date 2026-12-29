@@ -4,10 +4,59 @@
 
 ## 模型圖鑑
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [<img src="../../docs/display/catalog/8697370ee20f4f9764747ae9-640.webp" alt="行政中心" width="220">](蘭潭校區/buildings/ncyu-lantan-administration/display/README.md)<br>**[行政中心（中正樓）](蘭潭校區/buildings/ncyu-lantan-administration/display/README.md)**<br>全外殼近似；後立面簡化 | [<img src="../../docs/display/catalog/31c48ea87f5a8ea4befca678-640.webp" alt="圖資前棟段雙端限域配色代理" width="220">](蘭潭校區/buildings/ncyu-lantan-library-front-section/README.md)<br>**[圖書資訊館前棟段](蘭潭校區/buildings/ncyu-lantan-library-front-section/README.md)**<br>僅前棟截段，不含完整後部 | [<img src="../../docs/display/catalog/942ce7468e5ec334c54625e8-640.webp" alt="嘉農鐘樓" width="220">](蘭潭校區/buildings/ncyu-jianong-clock-tower/display/README.md)<br>**[嘉農鐘樓](蘭潭校區/buildings/ncyu-jianong-clock-tower/)**<br>附屬地標構造物，非教學館 |
-| [<img src="../../docs/display/catalog/14cf28fa7b5f541382ae1389-640.webp" alt="國立嘉義大學｜民雄校區大學館：實際模型預覽" width="220">](民雄校區/buildings/ncyu-minxiong-university-hall/display/README.md)<br>**[國立嘉義大學｜民雄校區大學館](民雄校區/buildings/ncyu-minxiong-university-hall/display/README.md)** | [<img src="../../docs/display/catalog/649b7788788801848f02a9d8-640.webp" alt="嘉禾館1981–1982修訂歷史外觀實際模型，非現況" width="220">](蘭潭校區/buildings/ncyu-lantan-jiahe-gymnasium-historical-design/README.md)<br>**[嘉禾館｜1981–1982修訂歷史設計](蘭潭校區/buildings/ncyu-lantan-jiahe-gymnasium-historical-design/README.md)**<br>[STL](蘭潭校區/buildings/ncyu-lantan-jiahe-gymnasium-historical-design/model.stl) · [彩色3MF](蘭潭校區/buildings/ncyu-lantan-jiahe-gymnasium-historical-design/model.3mf) · [Blender](蘭潭校區/buildings/ncyu-lantan-jiahe-gymnasium-historical-design/scene.blend) |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/bd7eebb0f98f9d50c6fe3a23.webp" alt="行政中心" width="220">](蘭潭校區/buildings/ncyu-lantan-administration/display/README.md)<br>**[行政中心（中正樓）](蘭潭校區/buildings/ncyu-lantan-administration/display/README.md)**<br>全外殼近似；後立面簡化
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/c0ddd5f61d321106b120f28e.webp" alt="圖資前棟段雙端限域配色代理" width="220">](蘭潭校區/buildings/ncyu-lantan-library-front-section/README.md)<br>**[圖書資訊館前棟段](蘭潭校區/buildings/ncyu-lantan-library-front-section/README.md)**<br>僅前棟截段，不含完整後部
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/d038266b63fc824ec6b0905a.webp" alt="嘉農鐘樓" width="220">](蘭潭校區/buildings/ncyu-jianong-clock-tower/display/README.md)<br>**[嘉農鐘樓](蘭潭校區/buildings/ncyu-jianong-clock-tower/)**<br>附屬地標構造物，非教學館
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/c69b409fbec288177da49a5b.webp" alt="國立嘉義大學｜民雄校區大學館：實際模型預覽" width="220">](民雄校區/buildings/ncyu-minxiong-university-hall/display/README.md)<br>**[國立嘉義大學｜民雄校區大學館](民雄校區/buildings/ncyu-minxiong-university-hall/display/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/649b7788788801848f02a9d8-640.webp" alt="嘉禾館1981–1982修訂歷史外觀實際模型，非現況" width="220">](蘭潭校區/buildings/ncyu-lantan-jiahe-gymnasium-historical-design/README.md)<br>**[嘉禾館｜1981–1982修訂歷史設計](蘭潭校區/buildings/ncyu-lantan-jiahe-gymnasium-historical-design/README.md)**<br>[STL](蘭潭校區/buildings/ncyu-lantan-jiahe-gymnasium-historical-design/model.stl) · [彩色3MF](蘭潭校區/buildings/ncyu-lantan-jiahe-gymnasium-historical-design/model.3mf) · [Blender](蘭潭校區/buildings/ncyu-lantan-jiahe-gymnasium-historical-design/scene.blend)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 目前提供5件：嘉禾館1981–1982修訂歷史外觀，以及既有4件：行政中心外觀近似、圖書資訊館前棟截段、嘉農鐘樓附屬地標，以及民雄校區大學館外殼近似。這不是全校完成，也不是精密測繪；既有4件含底座最長150mm；新增嘉禾館1:250、278×214.4mm占地，比例各自獨立。
 

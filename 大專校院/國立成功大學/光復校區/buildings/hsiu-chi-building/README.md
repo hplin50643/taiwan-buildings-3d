@@ -14,12 +14,89 @@ PORTAL-WITHDRAWAL來源QA是固定pending快照，最終獨審另檔。以下原
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="display/preview-640.webp" alt="斜視" width="240">](display/preview.webp)<br>斜視 | [<img src="display/rear-640.webp" alt="背斜" width="240">](display/rear.webp)<br>背斜 | [<img src="display/front-640.webp" alt="正面" width="240">](display/front.webp)<br>正面 |
-| [<img src="display/back-640.webp" alt="背面" width="240">](display/back.webp)<br>背面 | [<img src="display/west-640.webp" alt="左側" width="240">](display/west.webp)<br>左側 | [<img src="display/east-640.webp" alt="右側" width="240">](display/east.webp)<br>右側 |
-| [<img src="display/top-640.webp" alt="頂面" width="240">](display/top.webp)<br>頂面 | [<img src="display/entry-detail-640.webp" alt="入口" width="240">](entry-detail.webp)<br>入口 | [<img src="display/facade-detail-640.webp" alt="立面" width="240">](facade-detail.webp)<br>立面 |
-| [<img src="display/roof-detail-640.webp" alt="屋面" width="240">](roof-detail.webp)<br>屋面 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/preview-640.webp" alt="斜視" width="240">](display/preview.webp)<br>斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="背斜" width="240">](display/rear.webp)<br>背斜
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="正面" width="240">](display/front.webp)<br>正面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/back-640.webp" alt="背面" width="240">](display/back.webp)<br>背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/west-640.webp" alt="左側" width="240">](display/west.webp)<br>左側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/east-640.webp" alt="右側" width="240">](display/east.webp)<br>右側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="頂面" width="240">](display/top.webp)<br>頂面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry-detail-640.webp" alt="入口" width="240">](entry-detail.webp)<br>入口
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/facade-detail-640.webp" alt="立面" width="240">](facade-detail.webp)<br>立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/roof-detail-640.webp" alt="屋面" width="240">](roof-detail.webp)<br>屋面
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 原版說明與限制
 

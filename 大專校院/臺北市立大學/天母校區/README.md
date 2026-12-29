@@ -6,9 +6,38 @@
 
 ## 建築圖鑑
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [<img src="../../../docs/display/catalog/1492c8c3a1b18782bc4d6e38-640.webp" alt="天母體育館A棟西南入口側模型" width="220">](buildings/utaipei-tianmu-gymnasium-a-2012/README.md)<br>**[天母體育館A棟｜2012](buildings/utaipei-tianmu-gymnasium-a-2012/README.md)**<br>銀色雙向曲面屋頂、採光帽與雙外梯<br>210 × 152 × 63.8 mm<br>[WebP 圖庫](../../../docs/display/utaipei/utaipei-tianmu-gymnasium-a-2012/README.md) |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/55031090d434d1cdf2af6cbc.webp" alt="天母體育館A棟西南入口側模型" width="220">](buildings/utaipei-tianmu-gymnasium-a-2012/README.md)<br>**[天母體育館A棟｜2012](buildings/utaipei-tianmu-gymnasium-a-2012/README.md)**<br>銀色雙向曲面屋頂、採光帽與雙外梯<br>210 × 152 × 63.8 mm<br>[WebP 圖庫](../../../docs/display/utaipei/utaipei-tianmu-gymnasium-a-2012/README.md)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [完整模型、正反並排預覽與下載](buildings/utaipei-tianmu-gymnasium-a-2012/README.md) · [來源摘要](../inventory/sources/utaipei-tianmu-gymnasium-a-2012-source-summary.md) · [QA摘要](../inventory/qa/utaipei-tianmu-gymnasium-a-2012-review.md)
 

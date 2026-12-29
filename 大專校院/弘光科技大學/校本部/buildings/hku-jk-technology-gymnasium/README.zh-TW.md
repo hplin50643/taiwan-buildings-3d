@@ -6,12 +6,89 @@
 
 此頁記錄前版局部補色。十張預覽與[原始文件](https://github.com/hplin50643/taiwan-buildings-3d/blob/674522dfcab9ee414f47d5679a5c12cebdc001c3/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/README.zh-TW.md)皆指向同一固定歷史版本。
 
-| 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| ![前斜視](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/674522dfcab9ee414f47d5679a5c12cebdc001c3/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/preview.png) | ![後斜視](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/674522dfcab9ee414f47d5679a5c12cebdc001c3/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/rear.png) | ![正面](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/674522dfcab9ee414f47d5679a5c12cebdc001c3/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/front.png) |
-| ![背面](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/674522dfcab9ee414f47d5679a5c12cebdc001c3/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/back.png) | ![西側](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/674522dfcab9ee414f47d5679a5c12cebdc001c3/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/west.png) | ![東側](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/674522dfcab9ee414f47d5679a5c12cebdc001c3/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/east.png) |
-| ![頂視](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/674522dfcab9ee414f47d5679a5c12cebdc001c3/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/top.png) | ![右低廊前簷](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/674522dfcab9ee414f47d5679a5c12cebdc001c3/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/entry-detail.png) | ![完整窄灰邊](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/674522dfcab9ee414f47d5679a5c12cebdc001c3/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/facade-detail.png) |
-| ![中性雙翼與共享廳](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/674522dfcab9ee414f47d5679a5c12cebdc001c3/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/roof-detail.png) | | |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+前斜視
+
+</th>
+<th width="33.33%">
+
+後斜視
+
+</th>
+<th width="33.33%">
+
+正面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/462f4e683a25474f39f07f11.webp" alt="前斜視" width="240">](<https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/674522dfcab9ee414f47d5679a5c12cebdc001c3/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/preview.png>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/c3e224eefc8adfc1be179f8e.webp" alt="後斜視" width="240">](<https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/674522dfcab9ee414f47d5679a5c12cebdc001c3/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/rear.png>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/0955715864cc4979333e2c16.webp" alt="正面" width="240">](<https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/674522dfcab9ee414f47d5679a5c12cebdc001c3/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/front.png>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/ba76445513bfe42858b06363.webp" alt="背面" width="240">](<https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/674522dfcab9ee414f47d5679a5c12cebdc001c3/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/back.png>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/0997674655388b1e44845c23.webp" alt="西側" width="240">](<https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/674522dfcab9ee414f47d5679a5c12cebdc001c3/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/west.png>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/55e594cbe724a82e8f307b37.webp" alt="東側" width="240">](<https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/674522dfcab9ee414f47d5679a5c12cebdc001c3/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/east.png>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/a2a9e9a1b2dba699889c0a32.webp" alt="頂視" width="240">](<https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/674522dfcab9ee414f47d5679a5c12cebdc001c3/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/top.png>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/b225a0205683cd3d19f678ca.webp" alt="右低廊前簷" width="240">](<https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/674522dfcab9ee414f47d5679a5c12cebdc001c3/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/entry-detail.png>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/7dd2256668ed3e71726a2b78.webp" alt="完整窄灰邊" width="240">](<https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/674522dfcab9ee414f47d5679a5c12cebdc001c3/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/facade-detail.png>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/9a38598b5a2469f7b33a9182.webp" alt="中性雙翼與共享廳" width="240">](<https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/674522dfcab9ee414f47d5679a5c12cebdc001c3/%E5%BC%98%E5%85%89%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/hku-jk-technology-gymnasium/roof-detail.png>)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 ## 材色範圍
 

@@ -6,8 +6,37 @@
 
 ## 建築模型圖鑑
 
-| 模型 | 模型 | 模型 |
-|---|---|---|
-| [<img src="../../../docs/display/catalog/2d24fcfd8c97f13cee37b276-640.webp" alt="SLT最終網格" width="220">](buildings/ncu-lulin-slt-main-building/README.md)<br>[SLT主建築（1999，完整外觀近似）](buildings/ncu-lulin-slt-main-building/README.md) |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+模型
+
+</th>
+<th width="33.33%">
+
+模型
+
+</th>
+<th width="33.33%">
+
+模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../docs/display/table-thumbnails/bfad44c68097f544a8a400c4.webp" alt="SLT最終網格" width="220">](buildings/ncu-lulin-slt-main-building/README.md)<br>[SLT主建築（1999，完整外觀近似）](buildings/ncu-lulin-slt-main-building/README.md)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 [回學校主圖鑑](../README.md) · [覆蓋與缺口](../coverage.json)

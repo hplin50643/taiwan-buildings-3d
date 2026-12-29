@@ -4,12 +4,89 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| --- | --- | --- |
-| [<img src="display/preview-640.webp" alt="前斜視" width="240">](preview.webp?raw=true)<br>**前斜視** | [<img src="display/rear-640.webp" alt="後斜視" width="240">](rear.webp?raw=true)<br>**後斜視** | [<img src="display/front-640.webp" alt="正面" width="240">](front.webp?raw=true)<br>**正面** |
-| [<img src="display/back-640.webp" alt="背面" width="240">](back.webp?raw=true)<br>**背面** | [<img src="display/west-640.webp" alt="西側" width="240">](west.webp?raw=true)<br>**西側** | [<img src="display/east-640.webp" alt="東側" width="240">](east.webp?raw=true)<br>**東側** |
-| [<img src="display/top-640.webp" alt="頂視" width="240">](top.webp?raw=true)<br>**頂視** | [<img src="display/entry-detail-640.webp" alt="藍前緣" width="240">](entry-detail.webp?raw=true)<br>**藍前緣** | [<img src="display/facade-detail-640.webp" alt="未證混材頂帽" width="240">](facade-detail.webp?raw=true)<br>**未證混材頂帽** |
-| [<img src="display/roof-detail-640.webp" alt="未證後頂" width="240">](roof-detail.webp?raw=true)<br>**未證後頂** |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+模型預覽
+
+</th>
+<th width="33.33%">
+
+模型預覽
+
+</th>
+<th width="33.33%">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="display/preview-640.webp" alt="前斜視" width="240">](preview.webp?raw=true)<br>**前斜視**
+
+</td>
+<td width="33.33%">
+
+[<img src="display/rear-640.webp" alt="後斜視" width="240">](rear.webp?raw=true)<br>**後斜視**
+
+</td>
+<td width="33.33%">
+
+[<img src="display/front-640.webp" alt="正面" width="240">](front.webp?raw=true)<br>**正面**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/back-640.webp" alt="背面" width="240">](back.webp?raw=true)<br>**背面**
+
+</td>
+<td width="33.33%">
+
+[<img src="display/west-640.webp" alt="西側" width="240">](west.webp?raw=true)<br>**西側**
+
+</td>
+<td width="33.33%">
+
+[<img src="display/east-640.webp" alt="東側" width="240">](east.webp?raw=true)<br>**東側**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/top-640.webp" alt="頂視" width="240">](top.webp?raw=true)<br>**頂視**
+
+</td>
+<td width="33.33%">
+
+[<img src="display/entry-detail-640.webp" alt="藍前緣" width="240">](entry-detail.webp?raw=true)<br>**藍前緣**
+
+</td>
+<td width="33.33%">
+
+[<img src="display/facade-detail-640.webp" alt="未證混材頂帽" width="240">](facade-detail.webp?raw=true)<br>**未證混材頂帽**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/roof-detail-640.webp" alt="未證後頂" width="240">](roof-detail.webp?raw=true)<br>**未證後頂**
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 
 WebP 使用同一版模型的十個視角，可點開原尺寸圖。原模型、原渲染圖與材色限制不變。

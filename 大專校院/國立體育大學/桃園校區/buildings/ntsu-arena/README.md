@@ -3,9 +3,46 @@
 ## 模型預覽
 
 
-| 有限材料左前斜視 | 有限材料正立面 | 後側玻璃維持未知中性 |
-| :---: | :---: | :---: |
-| [<img src="appearance/display/front-640.webp" alt="綜合體育館有限材料示意" width="240">](appearance/previews/front.webp)<br>綜合體育館有限材料示意 | [<img src="appearance/display/elevation-640.webp" alt="綜合體育館正立面材料示意" width="240">](appearance/previews/elevation.webp)<br>綜合體育館正立面材料示意 | [<img src="appearance/display/rear-640.webp" alt="後側玻璃維持中性" width="240">](appearance/previews/rear.webp)<br>後側玻璃維持中性 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+有限材料左前斜視
+
+</th>
+<th width="33.33%" align="center">
+
+有限材料正立面
+
+</th>
+<th width="33.33%" align="center">
+
+後側玻璃維持未知中性
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="appearance/display/front-640.webp" alt="綜合體育館有限材料示意" width="240">](appearance/previews/front.webp)<br>綜合體育館有限材料示意
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="appearance/display/elevation-640.webp" alt="綜合體育館正立面材料示意" width="240">](appearance/previews/elevation.webp)<br>綜合體育館正立面材料示意
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="appearance/display/rear-640.webp" alt="後側玻璃維持中性" width="240">](appearance/previews/rear.webp)<br>後側玻璃維持中性
+
+</td>
+</tr>
+</tbody>
+</table>
 
 **範圍：既有外觀全形近似（後勤細節未核）。此為自建可列印外觀近似，不是测繪成果。**
 

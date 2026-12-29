@@ -6,6 +6,35 @@
 
 ## 建築模型圖鑑
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="buildings/ntub-student-center-west-facade/display/preview-640.webp" alt="實際STL" width="220">](buildings/ntub-student-center-west-facade/README.md)<br>[局部材色3MF](buildings/ntub-student-center-west-facade/appearance.3mf) · [範圍與限制](buildings/ntub-student-center-west-facade/README.md) |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="buildings/ntub-student-center-west-facade/display/preview-640.webp" alt="實際STL" width="220">](buildings/ntub-student-center-west-facade/README.md)<br>[局部材色3MF](buildings/ntub-student-center-west-facade/appearance.3mf) · [範圍與限制](buildings/ntub-student-center-west-facade/README.md)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>

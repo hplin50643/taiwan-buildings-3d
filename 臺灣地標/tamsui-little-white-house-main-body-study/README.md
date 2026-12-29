@@ -2,11 +2,80 @@
 
 ## 模型預覽
 
-| [![主體正側](display/front-640.webp)](previews/front.webp) | [![正立面](display/front_elevation-640.webp)](previews/front_elevation.webp) | [![後側與附屋截界](display/rear-640.webp)](previews/rear.webp) |
-| :---: | :---: | :---: |
-| 主體正側 | 正立面 | 後側與附屋截界 |
-| [<img src="display/left_end-640.webp" alt="側廊" width="240">](previews/left_end.webp) | [<img src="display/top-640.webp" alt="屋頂俯視" width="240">](previews/top.webp) | [<img src="display/entry_detail-640.webp" alt="正面入口細節" width="240">](previews/entry_detail.webp) |
-| 側廊 | 屋頂俯視 | 正面入口細節 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="主體正側" width="240">](previews/front.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="display/front_elevation-640.webp" alt="正立面" width="240">](previews/front_elevation.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="後側與附屋截界" width="240">](previews/rear.webp)
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+主體正側
+
+</td>
+<td width="33.33%" align="center">
+
+正立面
+
+</td>
+<td width="33.33%" align="center">
+
+後側與附屋截界
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/left_end-640.webp" alt="側廊" width="240">](previews/left_end.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="屋頂俯視" width="240">](previews/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry_detail-640.webp" alt="正面入口細節" width="240">](previews/entry_detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+側廊
+
+</td>
+<td width="33.33%" align="center">
+
+屋頂俯視
+
+</td>
+<td width="33.33%" align="center">
+
+正面入口細節
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## 範圍與依據
 

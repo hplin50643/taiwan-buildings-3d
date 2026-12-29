@@ -2,9 +2,46 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="appearance/display/front-640.webp" alt="正面" width="240">](appearance/previews/front.webp)<br>正面 | [<img src="appearance/display/rear-640.webp" alt="背向：來源支持後幕牆" width="240">](appearance/previews/rear.webp)<br>背向：來源支持後幕牆 | [<img src="appearance/display/courtyard-gable-640.webp" alt="中庭側入口山牆細部" width="240">](appearance/previews/courtyard-gable.webp)<br>中庭側入口山牆細部 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/9d7ed6f3bb09d3c93233f26f.webp" alt="正面" width="240">](appearance/previews/front.webp)<br>正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/8230795bd43a4085ec11cdd6.webp" alt="背向：來源支持後幕牆" width="240">](appearance/previews/rear.webp)<br>背向：來源支持後幕牆
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/6f9e30f565d85820d93b1ffe.webp" alt="中庭側入口山牆細部" width="240">](appearance/previews/courtyard-gable.webp)<br>中庭側入口山牆細部
+
+</td>
+</tr>
+</tbody>
+</table>
 
 現行 WebP 大圖與本版模型重新渲染的 RGBA 像素及尺寸一致；可點縮圖放大。[校驗資料](appearance/display/preview-proof.json)區分前版歷史 PNG 與本版五視角。
 

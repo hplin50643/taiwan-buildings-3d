@@ -3,9 +3,46 @@
 ## 模型預覽
 
 
-| 配色東南側 | 配色背面 | 配色頂視 |
-| --- | --- | --- |
-| [<img src="../../../../../docs/display/catalog/d62869f2454d8744d685f02b-640.webp" alt="配色東南側" width="240">](appearance/display/front.webp?raw=true) | [<img src="appearance/display/rear-640.webp" alt="配色背面" width="240">](appearance/display/rear.webp?raw=true) | [<img src="appearance/display/top-640.webp" alt="配色頂視" width="240">](appearance/display/top.webp?raw=true) |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+配色東南側
+
+</th>
+<th width="33.33%">
+
+配色背面
+
+</th>
+<th width="33.33%">
+
+配色頂視
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/catalog/d62869f2454d8744d685f02b-640.webp" alt="配色東南側" width="240">](appearance/display/front.webp?raw=true)
+
+</td>
+<td width="33.33%">
+
+[<img src="appearance/display/rear-640.webp" alt="配色背面" width="240">](appearance/display/rear.webp?raw=true)
+
+</td>
+<td width="33.33%">
+
+[<img src="appearance/display/top-640.webp" alt="配色頂視" width="240">](appearance/display/top.webp?raw=true)
+
+</td>
+</tr>
+</tbody>
+</table>
 
 點圖可開同角度的 1400×1050 無失真 WebP；[像素與來源校驗](appearance/display/render-proof-webp.json)。
 

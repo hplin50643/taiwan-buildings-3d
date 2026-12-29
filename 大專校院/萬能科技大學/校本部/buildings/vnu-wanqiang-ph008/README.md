@@ -6,9 +6,42 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="../../../../../docs/display/catalog/vnu-current/vnu-wanqiang-ph008-640.webp" alt="萬強館右側總覽" width="240">](display/right-overview.webp)<br>右側總覽，含完整底座 | [<img src="display/right-wall-detail-640.webp" alt="萬強館右端柱細節" width="240">](display/right-wall-detail.webp)<br>右端柱細節，遠端柱維持原色 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/d4c59f37f4412e015fd16d55.webp" alt="萬強館右側總覽" width="240">](display/right-overview.webp)<br>右側總覽，含完整底座
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/98ba7f319633ef26fa80e5b1.webp" alt="萬強館右端柱細節" width="240">](display/right-wall-detail.webp)<br>右端柱細節，遠端柱維持原色
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 兩張預覽均由上方連結的現行 Blender 補色場景重繪。點圖可開啟 1000 × 800 無損 WebP，其像素與原補色後驗證圖完全相同。[渲染核對](display/render-proof.json)記錄來源與校驗。[展示圖 SHA256](display/SHA256SUMS) 可核對 WebP。原中性代表圖與補色前對照不在此處重複展示。兩張補色後原 PNG 可從[固定歷史版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/ca6e3ba068677c1f3a98b2c6c269230122d9e57c/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%90%AC%E8%83%BD%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/vnu-wanqiang-ph008/side-color-20261120/SHA256SUMS)核對，現行版改以無損 WebP 校驗。
 

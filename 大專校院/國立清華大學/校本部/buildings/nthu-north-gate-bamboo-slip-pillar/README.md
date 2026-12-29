@@ -2,10 +2,59 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="previews/display/front-640.webp" alt="實際模型正面斜視" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/ef363c60a68695279d4cc7f35bdd0b6bc947a8a9/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-north-gate-bamboo-slip-pillar/previews/front.png)<br>正面斜視 | [<img src="previews/display/rear-640.webp" alt="背面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/ef363c60a68695279d4cc7f35bdd0b6bc947a8a9/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-north-gate-bamboo-slip-pillar/previews/rear.png)<br>背面 | [<img src="previews/display/elevation-640.webp" alt="正立面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/ef363c60a68695279d4cc7f35bdd0b6bc947a8a9/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-north-gate-bamboo-slip-pillar/previews/elevation.png)<br>正立面 |
-| [<img src="previews/display/top-640.webp" alt="俯視" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/ef363c60a68695279d4cc7f35bdd0b6bc947a8a9/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-north-gate-bamboo-slip-pillar/previews/top.png)<br>俯視 | [<img src="previews/display/left_oblique-640.webp" alt="左斜視" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/ef363c60a68695279d4cc7f35bdd0b6bc947a8a9/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-north-gate-bamboo-slip-pillar/previews/left_oblique.png)<br>左斜視 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/14c21c255c12bf683101dcc3.webp" alt="實際模型正面斜視" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/ef363c60a68695279d4cc7f35bdd0b6bc947a8a9/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-north-gate-bamboo-slip-pillar/previews/front.png)<br>正面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/ca7e99b638119373710bf76b.webp" alt="背面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/ef363c60a68695279d4cc7f35bdd0b6bc947a8a9/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-north-gate-bamboo-slip-pillar/previews/rear.png)<br>背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/44c2c535d8f07a301239b091.webp" alt="正立面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/ef363c60a68695279d4cc7f35bdd0b6bc947a8a9/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-north-gate-bamboo-slip-pillar/previews/elevation.png)<br>正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/e30cc1b5b8d49ff59121e98c.webp" alt="俯視" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/ef363c60a68695279d4cc7f35bdd0b6bc947a8a9/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-north-gate-bamboo-slip-pillar/previews/top.png)<br>俯視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/5691005337a4571bf5315448.webp" alt="左斜視" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/ef363c60a68695279d4cc7f35bdd0b6bc947a8a9/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nthu-north-gate-bamboo-slip-pillar/previews/left_oblique.png)<br>左斜視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 點擊縮圖可開啟同一視角的原尺寸渲染。[縮圖與原始渲染的校驗](previews/display/proof.json)。
 

@@ -2,11 +2,80 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="../../../../../docs/display/catalog/8c3c6dcf5defb574b1e18d47-640.webp" alt="入口斜視" width="240">](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%90%B3%E9%B3%B3%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wfu-shengyou/qa/render-check/v13/sanitized-previews/front.png?raw=true)<br>入口斜視 | [<img src="../../../../../docs/display/wfu/wfu-shengyou/rear-640.webp" alt="後側斜視" width="240">](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%90%B3%E9%B3%B3%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wfu-shengyou/qa/render-check/v13/sanitized-previews/rear.png?raw=true)<br>後側斜視 | [<img src="../../../../../docs/display/wfu/wfu-shengyou/west-640.webp" alt="圖面左側" width="240">](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%90%B3%E9%B3%B3%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wfu-shengyou/qa/render-check/v13/sanitized-previews/west.png?raw=true)<br>圖面左側 |
-| [<img src="../../../../../docs/display/wfu/wfu-shengyou/east-640.webp" alt="圖面右側" width="240">](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%90%B3%E9%B3%B3%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wfu-shengyou/qa/render-check/v13/sanitized-previews/east.png?raw=true)<br>圖面右側 | [<img src="../../../../../docs/display/wfu/wfu-shengyou/top-640.webp" alt="俯視" width="240">](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%90%B3%E9%B3%B3%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wfu-shengyou/qa/render-check/v13/sanitized-previews/top.png?raw=true)<br>俯視 | [<img src="../../../../../docs/display/wfu/wfu-shengyou/north-640.webp" alt="入口正向" width="240">](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%90%B3%E9%B3%B3%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wfu-shengyou/qa/render-check/v13/sanitized-previews/north.png?raw=true)<br>入口正向 |
-| [<img src="../../../../../docs/display/wfu/wfu-shengyou/south-640.webp" alt="後側正向" width="240">](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%90%B3%E9%B3%B3%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wfu-shengyou/qa/render-check/v13/sanitized-previews/south.png?raw=true)<br>後側正向 | [<img src="../../../../../docs/display/wfu/wfu-shengyou/courtyard-gallery-640.webp" alt="中庭深廊" width="240">](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%90%B3%E9%B3%B3%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wfu-shengyou/qa/render-check/v13/sanitized-previews/courtyard-gallery.png?raw=true)<br>中庭深廊 | [<img src="../../../../../docs/display/wfu/wfu-shengyou/courtyard-arcade-640.webp" alt="屋頂分段與露空近景" width="240">](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%90%B3%E9%B3%B3%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wfu-shengyou/qa/render-check/v13/sanitized-previews/courtyard-arcade.png?raw=true)<br>屋頂分段與露空近景 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/56150afaf9f48f40ed63471b.webp" alt="入口斜視" width="240">](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%90%B3%E9%B3%B3%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wfu-shengyou/qa/render-check/v13/sanitized-previews/front.png?raw=true)<br>入口斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/28fb32353fe4641325905118.webp" alt="後側斜視" width="240">](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%90%B3%E9%B3%B3%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wfu-shengyou/qa/render-check/v13/sanitized-previews/rear.png?raw=true)<br>後側斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/758fa756c9a701067c02f0d3.webp" alt="圖面左側" width="240">](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%90%B3%E9%B3%B3%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wfu-shengyou/qa/render-check/v13/sanitized-previews/west.png?raw=true)<br>圖面左側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/2e4c661295941fe9299a32fe.webp" alt="圖面右側" width="240">](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%90%B3%E9%B3%B3%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wfu-shengyou/qa/render-check/v13/sanitized-previews/east.png?raw=true)<br>圖面右側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/79421cd22ed20bdc6638a79b.webp" alt="俯視" width="240">](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%90%B3%E9%B3%B3%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wfu-shengyou/qa/render-check/v13/sanitized-previews/top.png?raw=true)<br>俯視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/479b0673ebd8c3a6c765ba0e.webp" alt="入口正向" width="240">](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%90%B3%E9%B3%B3%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wfu-shengyou/qa/render-check/v13/sanitized-previews/north.png?raw=true)<br>入口正向
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/7b62d5d2b245f5de452c8933.webp" alt="後側正向" width="240">](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%90%B3%E9%B3%B3%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wfu-shengyou/qa/render-check/v13/sanitized-previews/south.png?raw=true)<br>後側正向
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/234c892d2848574e751f2e3d.webp" alt="中庭深廊" width="240">](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%90%B3%E9%B3%B3%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wfu-shengyou/qa/render-check/v13/sanitized-previews/courtyard-gallery.png?raw=true)<br>中庭深廊
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/2e5287aff681adf9c4932792.webp" alt="屋頂分段與露空近景" width="240">](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%90%B3%E9%B3%B3%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/wfu-shengyou/qa/render-check/v13/sanitized-previews/courtyard-arcade.png?raw=true)<br>屋頂分段與露空近景
+
+</td>
+</tr>
+</tbody>
+</table>
 
 以校方標稱2014空拍外觀、2025年10月配置圖的相對平面關係交叉約束，保留三層入口挑空、開放三角中庭、低翼與較小高體、分層深廊及分段露空屋頂。
 

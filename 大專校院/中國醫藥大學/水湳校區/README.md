@@ -6,9 +6,42 @@
 
 ## 建築模型圖鑑
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="../../../docs/display/catalog/72cfc3d3ff62c8d2b3579074-640.webp" alt="關懷大樓正面" width="220">](buildings/cmu-guanhuai/README.md)<br>西側正面 | [<img src="../../../docs/display/catalog/a757d36b74857ab514e301d5-640.webp" alt="創研大樓A2：實際模型預覽" width="220">](buildings/cmu-chuangyan-a2/README.md)<br>**[水湳創研大樓 A2｜整棟地上外觀有限細節近似版](buildings/cmu-chuangyan-a2/README.md)** · [WebP 預覽](../../../docs/display/cmu/cmu-chuangyan-a2/README.md) |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/b646a4d57b6b7edd16cf6c62.webp" alt="關懷大樓正面" width="220">](buildings/cmu-guanhuai/README.md)<br>西側正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/catalog/a757d36b74857ab514e301d5-640.webp" alt="創研大樓A2：實際模型預覽" width="220">](buildings/cmu-chuangyan-a2/README.md)<br>**[水湳創研大樓 A2｜整棟地上外觀有限細節近似版](buildings/cmu-chuangyan-a2/README.md)** · [WebP 預覽](../../../docs/display/cmu/cmu-chuangyan-a2/README.md)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [關懷大樓：模型、範圍及限制](buildings/cmu-guanhuai/README.md)
 

@@ -8,8 +8,41 @@
 
 ## 建築模型圖鑑
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| 圖資大樓正面<br>[<img src="../../../docs/display/catalog/2c9fe751999c176127672f5c-640.webp" alt="正面" width="220">](buildings/ocu-library-information/README.md) | [<img src="../../../docs/display/catalog/d6b5508eaef8de87ed7acc65-640.webp" alt="僑光科技大學多功能休閒運動中心折板入口棚：實際模型預覽" width="220">](buildings/ocu-sports-folded-stair-pavilion/README.md)<br>**[僑光科技大學多功能休閒運動中心折板入口棚](buildings/ocu-sports-folded-stair-pavilion/README.md)** |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+圖資大樓正面<br>[<img src="../../../docs/display/table-thumbnails/fa4c85b400812723d9fe4c3e.webp" alt="正面" width="220">](buildings/ocu-library-information/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/ba923fd3fec4c0615f645ea3.webp" alt="僑光科技大學多功能休閒運動中心折板入口棚：實際模型預覽" width="220">](buildings/ocu-sports-folded-stair-pavilion/README.md)<br>**[僑光科技大學多功能休閒運動中心折板入口棚](buildings/ocu-sports-folded-stair-pavilion/README.md)**
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 含底最長 150 mm，毫米；名義高度、未知立面與冠梁列印補強限制見模型 README。尚未實體試印，需支撐檢查。嚴格短弦與 opening 警告保留，已獨立裁定並接受限定例外。

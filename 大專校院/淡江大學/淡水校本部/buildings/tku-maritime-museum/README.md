@@ -2,9 +2,42 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="display/front-640.webp" alt="前方" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/d56f7718ae26d5a86ca849debc1831ab66b71282/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%B7%A1%E6%B1%9F%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tku-maritime-museum/previews/front.png)<br>前方甲板視角 | [<img src="display/rear-640.webp" alt="相反" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/d56f7718ae26d5a86ca849debc1831ab66b71282/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%B7%A1%E6%B1%9F%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tku-maritime-museum/previews/rear.png)<br>相反視角 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/5d1d2e51c48790daaa8cb5cf.webp" alt="前方" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/d56f7718ae26d5a86ca849debc1831ab66b71282/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%B7%A1%E6%B1%9F%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tku-maritime-museum/previews/front.png)<br>前方甲板視角
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/390b454d3182f481b145b355.webp" alt="相反" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/d56f7718ae26d5a86ca849debc1831ab66b71282/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%B7%A1%E6%B1%9F%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tku-maritime-museum/previews/rear.png)<br>相反視角
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 **本模型需要支撐，並須在自己的切片器完成支撐安排與拆除確認。** 獨立覆核為條件式GO；沒有實際生成支撐、切片或試印，不保證支撐可移除，也不宣稱免支撐。
 

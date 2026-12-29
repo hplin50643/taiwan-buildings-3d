@@ -2,11 +2,72 @@
 
 ## 模型預覽
 
-| [<img src="previews/front-640.webp" alt="校友鐘樓模型" width="240">](previews/front.webp) | [<img src="previews/rear-640.webp" alt="背斜視" width="240">](previews/rear.webp) | [<img src="previews/elevation-640.webp" alt="正立面" width="240">](previews/elevation.webp) |
-| :---: | :---: | :---: |
-| 校友鐘樓模型 | 背斜視 | 正立面 |
-| [<img src="previews/top-640.webp" alt="頂視" width="240">](previews/top.webp) | [<img src="previews/left_oblique-640.webp" alt="左斜視" width="240">](previews/left_oblique.webp) |  |
-| 頂視 | 左斜視 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/46ac1d891cc37bc284e5ee17.webp" alt="校友鐘樓模型" width="240">](previews/front.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/1f0276d86306edfa60df7c98.webp" alt="背斜視" width="240">](previews/rear.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/64d37f7434c3ae05c476bbcc.webp" alt="正立面" width="240">](previews/elevation.webp)
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+校友鐘樓模型
+
+</td>
+<td width="33.33%" align="center">
+
+背斜視
+
+</td>
+<td width="33.33%" align="center">
+
+正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/76c36da438c28f798d54c188.webp" alt="頂視" width="240">](previews/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/1e140874eddc7f0c39942c5a.webp" alt="左斜視" width="240">](previews/left_oblique.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+頂視
+
+</td>
+<td width="33.33%" align="center">
+
+左斜視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 **完整塔體外觀近似｜依2019官方相簿與2022攝影者照片近似；不是現場測繪，不宣稱2026現況。** 這是文理大道的校友鐘樓，並非教堂旁四牆式畢律斯鐘樓。
 

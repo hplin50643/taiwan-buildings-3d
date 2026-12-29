@@ -8,10 +8,55 @@
 
 歷史首件交付：懷恩樓（約2021外觀近似，未含2024光電）。本頁不是全校建築清單，也不代表全校完成。
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [<img src="../../docs/display/catalog/cycu-huai-en-hall-2021/front-640.webp" alt="懷恩樓南面" width="220">](中壢校區/buildings/cycu-huai-en-hall-2021/README.md)<br>**[懷恩樓（約2021外觀近似，未含2024光電）](中壢校區/buildings/cycu-huai-en-hall-2021/README.md)**<br>南面實際模型 | [<img src="中壢校區/buildings/cycu-chang-ching-yu-library-1985/display/homepage-three-quarter-640.webp" alt="中原大學 張靜愚紀念圖書館（1985）有界近似列印模型：實際模型預覽" width="220">](中壢校區/buildings/cycu-chang-ching-yu-library-1985/README.md)<br>**[中原大學 張靜愚紀念圖書館（1985）有界近似列印模型](中壢校區/buildings/cycu-chang-ching-yu-library-1985/README.md)** | [<img src="中壢校區/buildings/cycu-m-gate-relocated/previews/display/front-640.webp" alt="中原大學 M 字舊校門（2011 遷移後外觀近似）：實際模型預覽" width="220">](中壢校區/buildings/cycu-m-gate-relocated/README.md)<br>**[中原大學 M 字舊校門（2011 遷移後外觀近似）](中壢校區/buildings/cycu-m-gate-relocated/README.md)** |
-| [<img src="../../docs/display/catalog/cycu-gymnasium/front-640.webp" alt="體育館：約1989–1991實際模型預覽" width="220">](../../docs/display/catalog/cycu-gymnasium/README.md)<br>**[體育館｜約1989–1991歷史整棟外觀近似版](中壢校區/buildings/cycu-gymnasium/README.md)** |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/e63a70847c39aa291e2f750c.webp" alt="懷恩樓南面" width="220">](中壢校區/buildings/cycu-huai-en-hall-2021/README.md)<br>**[懷恩樓（約2021外觀近似，未含2024光電）](中壢校區/buildings/cycu-huai-en-hall-2021/README.md)**<br>南面實際模型
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/72fa3ba67239bf4b38b86c52.webp" alt="中原大學 張靜愚紀念圖書館（1985）有界近似列印模型：實際模型預覽" width="220">](中壢校區/buildings/cycu-chang-ching-yu-library-1985/README.md)<br>**[中原大學 張靜愚紀念圖書館（1985）有界近似列印模型](中壢校區/buildings/cycu-chang-ching-yu-library-1985/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/cd42ea9d41bd7cd9ebccaa2a.webp" alt="中原大學 M 字舊校門（2011 遷移後外觀近似）：實際模型預覽" width="220">](中壢校區/buildings/cycu-m-gate-relocated/README.md)<br>**[中原大學 M 字舊校門（2011 遷移後外觀近似）](中壢校區/buildings/cycu-m-gate-relocated/README.md)**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/cycu-gymnasium/front-640.webp" alt="體育館：約1989–1991實際模型預覽" width="220">](../../docs/display/catalog/cycu-gymnasium/README.md)<br>**[體育館｜約1989–1991歷史整棟外觀近似版](中壢校區/buildings/cycu-gymnasium/README.md)**
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [模型、來源與驗證](中壢校區/buildings/cycu-huai-en-hall-2021/README.md)
 

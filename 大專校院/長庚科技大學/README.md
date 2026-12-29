@@ -6,9 +6,38 @@
 
 ## 建築圖鑑
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [<img src="../../docs/display/catalog/74ca1bd68c5a0ea7472dd757-640.webp" alt="林口體育館兩段弧頂與入口模型" width="220">](林口校區/buildings/cgust-linkou-gym/README.md)<br>**[林口體育館｜相對比例外觀代表](林口校區/buildings/cgust-linkou-gym/README.md)**<br>高低分段主弧頂、偏置次弧頂及露空支架<br>146 × 222 × 53 mm |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/35e7e0b70f4dc0b47f3a7f23.webp" alt="林口體育館兩段弧頂與入口模型" width="220">](林口校區/buildings/cgust-linkou-gym/README.md)<br>**[林口體育館｜相對比例外觀代表](林口校區/buildings/cgust-linkou-gym/README.md)**<br>高低分段主弧頂、偏置次弧頂及露空支架<br>146 × 222 × 53 mm
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [完整模型、正反並排預覽與下載](林口校區/buildings/cgust-linkou-gym/README.md) · [來源摘要](inventory/sources/cgust-linkou-gym-source-summary.md) · [QA摘要](inventory/qa/cgust-linkou-gym-review.md)
 

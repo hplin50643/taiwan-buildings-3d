@@ -6,9 +6,38 @@
 
 ## 建築模型圖鑑
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [<img src="香山校本部/buildings/chu-administration-library/appearance/previews/front.webp" alt="正面" width="220">](香山校本部/buildings/chu-administration-library/README.md)<br>**[中華大學｜香山校本部｜行政暨圖資大樓](香山校本部/buildings/chu-administration-library/README.md)**<br>正面：南側入口 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/708a0e4cb22a299f8ed3536c.webp" alt="正面" width="220">](香山校本部/buildings/chu-administration-library/README.md)<br>**[中華大學｜香山校本部｜行政暨圖資大樓](香山校本部/buildings/chu-administration-library/README.md)**<br>正面：南側入口
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 圖為模型渲染。[建築說明與列印限制](香山校本部/buildings/chu-administration-library/README.md) · [原面有限彩色外觀](香山校本部/buildings/chu-administration-library/appearance/README.md) · [STL](香山校本部/buildings/chu-administration-library/model.stl) · [來源與證據](香山校本部/buildings/chu-administration-library/sources.md)
 

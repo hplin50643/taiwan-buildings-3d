@@ -8,16 +8,97 @@
 
 照片及裁切私人研究不公開貼圖、不推定再授權，HEX仍名義色族。Commons2022南側門廊圖未成功取得，沒有拿未實看的新圖作證；系史及現系網亦未提供可用新角度。原包47件完整保留，另2個repo外部工程QA在私人調查區分開保存，不混作包內檔。未試印、未驗多料切片、不修幾何、不追認全色外觀。PORTAL-CAP-WITHDRAWAL來源QA固定pending快照；最終獨審另檔，qa/portal-cap-withdrawal-previous保存原色版歷程。以下原版說明只對舊版本，被本勘誤取代之低帽磚色敘述不再適用。
 
+## 模型預覽
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+材色預覽
+
+</th>
+<th width="33.33%">
+
+材色預覽
+
+</th>
+<th width="33.33%">
+
+材色預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/2d5ac434aaed5efff46708ad.webp" alt="前斜視" width="240">](<preview.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/863c2fe6f0a3e99e316f0d2c.webp" alt="後斜視" width="240">](<rear.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/259069c447d9012923699f3a.webp" alt="正面" width="240">](<front.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/bc33c93e7d9c88cbfba19e67.webp" alt="背面" width="240">](<back.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/91d5d712d3d756597e7e48d6.webp" alt="左側" width="240">](<west.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/d190fd8372052dc9c4835794.webp" alt="右側" width="240">](<east.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/fc34bb64891c833da771613f.webp" alt="頂視" width="240">](<top.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/c56f3abcf8d839ae2e83870b.webp" alt="入口" width="240">](<entry-detail.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/b27804c47daaf5061c1b8b56.webp" alt="窗帶" width="240">](<facade-detail.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/bd8cc6dbef785aec5a1f28aa.webp" alt="頂帽" width="240">](<roof-detail.webp>)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
+
 ## 原版說明與工程限制（歷史全文）
 
 # 臺大電機二館 E3｜原模型有界材色更新
 
-| 材色預覽 | 材色預覽 | 材色預覽 |
-|---|---|---|
-| ![前斜視](preview.webp) | ![後斜視](rear.webp) | ![正面](front.webp) |
-| ![背面](back.webp) | ![左側](west.webp) | ![右側](east.webp) |
-| ![頂視](top.webp) | ![入口](entry-detail.webp) | ![窗帶](facade-detail.webp) |
-| ![頂帽](roof-detail.webp) | | |
+[查看模型預覽](#模型預覽)。
 
 ## 材色範圍
 同一既有 E3 主立面近似模型補材（count_delta 0），原 6318 三角面、頂點、STL、OBJ 與 build_model.py 不變，不新增冷氣、金字、窗扇或修正原比例。採官方 **2010 建築影像**色族，不稱當前精確外觀或竣工測繪。

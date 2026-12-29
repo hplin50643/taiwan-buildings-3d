@@ -4,11 +4,80 @@
 
 **以下全部圖像僅呈現前入口局部，不是整棟屏東藝術館。**
 
-| [![前入口局部正側](display/front-640.webp)](previews/front.webp) | [![前入口局部正立面](display/front_elevation-640.webp)](previews/front_elevation.webp) | [![前入口局部人工截界，非既有後立面](display/rear-640.webp)](previews/rear.webp) |
-| :---: | :---: | :---: |
-| 前入口局部正側 | 前入口局部正立面 | 前入口局部人工截界 |
-| [<img src="display/left_end-640.webp" alt="前入口局部側端" width="240">](previews/left_end.webp) | [<img src="display/top-640.webp" alt="前入口局部屋面" width="240">](previews/top.webp) | [<img src="display/entry_detail-640.webp" alt="前入口局部門與彩框細節" width="240">](previews/entry_detail.webp) |
-| 前入口局部側端 | 前入口局部屋面 | 前入口局部門與彩框細節 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="前入口局部正側" width="240">](previews/front.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="display/front_elevation-640.webp" alt="前入口局部正立面" width="240">](previews/front_elevation.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="前入口局部人工截界，非既有後立面" width="240">](previews/rear.webp)
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+前入口局部正側
+
+</td>
+<td width="33.33%" align="center">
+
+前入口局部正立面
+
+</td>
+<td width="33.33%" align="center">
+
+前入口局部人工截界
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/left_end-640.webp" alt="前入口局部側端" width="240">](previews/left_end.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="前入口局部屋面" width="240">](previews/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry_detail-640.webp" alt="前入口局部門與彩框細節" width="240">](previews/entry_detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+前入口局部側端
+
+</td>
+<td width="33.33%" align="center">
+
+前入口局部屋面
+
+</td>
+<td width="33.33%" align="center">
+
+前入口局部門與彩框細節
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## 前入口局部範圍
 

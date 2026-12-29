@@ -4,9 +4,38 @@
 
 ## 模型圖鑑
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [<img src="../../docs/display/catalog/354711db2458ccb1a15dc1e0-640.webp" alt="七柱三門與弧簷" width="220">](校本部/buildings/iktcds-curved-entrance-section/README.md)<br>**[一貫道崇德學院：教學樓曲線列柱入口中央局部](校本部/buildings/iktcds-curved-entrance-section/README.md)**<br>中央局部彩色外觀 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/d80ca271e988fdb52905a9b1.webp" alt="七柱三門與弧簷" width="220">](校本部/buildings/iktcds-curved-entrance-section/README.md)<br>**[一貫道崇德學院：教學樓曲線列柱入口中央局部](校本部/buildings/iktcds-curved-entrance-section/README.md)**<br>中央局部彩色外觀
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 <details>
 <summary>教學樓曲線列柱入口中央局部：下載與限制</summary>

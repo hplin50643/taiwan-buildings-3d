@@ -5,10 +5,59 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="display/front-current-640.webp" alt="入口立面" width="240">](display/front-current.webp?raw=true)<br>入口立面 | [<img src="display/elevation-current-640.webp" alt="正立面" width="240">](display/elevation-current.webp?raw=true)<br>正立面 | [<img src="display/right_oblique-current-640.webp" alt="右斜視" width="240">](display/right_oblique-current.webp?raw=true)<br>右斜視 |
-| [<img src="display/top-current-640.webp" alt="俯視" width="240">](display/top-current.webp?raw=true)<br>俯視 | [<img src="display/rear-current-640.webp" alt="任意展示背切面" width="240">](display/rear-current.webp?raw=true)<br>任意展示背切面 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/5723c9e832c3920c5fa6597f.webp" alt="入口立面" width="240">](display/front-current.webp?raw=true)<br>入口立面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/ac237d24a21e67d7ebaa39e7.webp" alt="正立面" width="240">](display/elevation-current.webp?raw=true)<br>正立面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/b1d74367974ea0cfc677cf87.webp" alt="右斜視" width="240">](display/right_oblique-current.webp?raw=true)<br>右斜視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/fe9429c0a561d053ac80700f.webp" alt="俯視" width="240">](display/top-current.webp?raw=true)<br>俯視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/18d86ae3c7edd5e4adbe71fc.webp" alt="任意展示背切面" width="240">](display/rear-current.webp?raw=true)<br>任意展示背切面
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 點圖可開啟同角度全尺寸無失真 WebP；本頁展示不變更模型或材質。
 

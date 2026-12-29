@@ -7,11 +7,80 @@
 
 以下九張都是此模型的實際渲染，不是來源照片或示意佔位圖。點圖可下載相同角度的原尺寸無失真 WebP。
 
-| 視角 | 視角 | 視角 |
-| --- | --- | --- |
-| [<img src="previews/front-640.webp" alt="東入口正面" width="240">](previews/front.webp)<br>東入口正面 | [<img src="previews/oblique-640.webp" alt="東南斜視" width="240">](previews/oblique.webp)<br>東南斜視 | [<img src="previews/north-640.webp" alt="北面" width="240">](previews/north.webp)<br>北面 |
-| [<img src="previews/west-640.webp" alt="西面" width="240">](previews/west.webp)<br>西面：未知細節中性化 | [<img src="previews/south-640.webp" alt="南面" width="240">](previews/south.webp)<br>南面 | [<img src="previews/top-640.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視 |
-| [<img src="previews/front-detail-640.webp" alt="東入口細節" width="240">](previews/front-detail.webp)<br>東入口細節 | [<img src="previews/northeast-640.webp" alt="東北斜視" width="240">](previews/northeast.webp)<br>東北斜視 | [<img src="previews/roof-oblique-640.webp" alt="屋頂斜視" width="240">](previews/roof-oblique.webp)<br>西南屋頂斜視 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+視角
+
+</th>
+<th width="33.33%">
+
+視角
+
+</th>
+<th width="33.33%">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/ff9db21bf054202218436cc0.webp" alt="東入口正面" width="240">](previews/front.webp)<br>東入口正面
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/b8a61eb1734efcf9e852f6ab.webp" alt="東南斜視" width="240">](previews/oblique.webp)<br>東南斜視
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/d2a0233896918250b31ffa95.webp" alt="北面" width="240">](previews/north.webp)<br>北面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/4ff7267c8b3876f2a89af0c8.webp" alt="西面" width="240">](previews/west.webp)<br>西面：未知細節中性化
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/e8bc0878724069bc9f72d11f.webp" alt="南面" width="240">](previews/south.webp)<br>南面
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/25053e750db4cb8b4e76721d.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/54776e47424e64977fc2c950.webp" alt="東入口細節" width="240">](previews/front-detail.webp)<br>東入口細節
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/3e5865c96906bf4c0af5d699.webp" alt="東北斜視" width="240">](previews/northeast.webp)<br>東北斜視
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/b6e8659957771e48d048ad97.webp" alt="屋頂斜視" width="240">](previews/roof-oblique.webp)<br>西南屋頂斜視
+
+</td>
+</tr>
+</tbody>
+</table>
 
 [現行 WebP 像素校驗](qa/current-webp.json) · [原始 PNG 與原發布校驗封存](https://github.com/hplin50643/taiwan-buildings-3d/tree/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%87%BA%E5%8C%97%E5%B8%82%E7%AB%8B%E5%A4%A7%E5%AD%B8/%E5%8D%9A%E6%84%9B%E6%A0%A1%E5%8D%80/buildings/utaipei-boai-library-2021)
 

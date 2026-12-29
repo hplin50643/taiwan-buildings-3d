@@ -6,9 +6,38 @@
 
 兩層大跨活動中心的來源限定外觀近似，保留折板／穿廊／外梯。局部標高與地形為推估，未實體試印；本件不代表全校已完成。數位審核紀錄見隨附報告；是否正式發布以統一發布清單為準。
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [<img src="../../docs/display/catalog/5aaf6fd3c685e6c6c9e187b2-640.webp" alt="樹人醫專｜多功能活動中心" width="220">](路竹校本部/buildings/szmc-multifunction-activity-center/README.md)<br>**[樹人醫專｜多功能活動中心](路竹校本部/buildings/szmc-multifunction-activity-center/README.md)** · [其他視角](路竹校本部/buildings/szmc-multifunction-activity-center/appearance/README.md) |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/bda909c91433be2bc54b15bf.webp" alt="樹人醫專｜多功能活動中心" width="220">](路竹校本部/buildings/szmc-multifunction-activity-center/README.md)<br>**[樹人醫專｜多功能活動中心](路竹校本部/buildings/szmc-multifunction-activity-center/README.md)** · [其他視角](路竹校本部/buildings/szmc-multifunction-activity-center/appearance/README.md)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [模型與來源限制](路竹校本部/buildings/szmc-multifunction-activity-center/README.md) · [數位QA](路竹校本部/buildings/szmc-multifunction-activity-center/QA.md)
 

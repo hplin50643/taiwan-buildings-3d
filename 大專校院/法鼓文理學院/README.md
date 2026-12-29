@@ -8,9 +8,46 @@
 
 來源限定外觀近似模型，150 mm最長邊。以建築師平面、公開實景及NLSC屋面交叉判讀；高度與背面局部推估、列印加粗均列於模型文件。未試印，不保證免支撐。
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [![正面](../../docs/display/catalog/dila-jinshan/yangsheng-front-640.webp)](金山校本部/buildings/dila-yangsheng-hall/README.md)<br>**[法鼓文理學院｜金山校本部｜揚生館](金山校本部/buildings/dila-yangsheng-hall/README.md)**<br>正面 actual STL | [<img src="金山校本部/buildings/dila-great-vow-bridge-middle-span-segment/previews/front-640.webp" alt="法鼓文理學院・大願橋整橋外觀近似：實際模型預覽" width="220">](金山校本部/buildings/dila-great-vow-bridge-middle-span-segment/README.md)<br>**[法鼓文理學院・大願橋整橋外觀近似](金山校本部/buildings/dila-great-vow-bridge-middle-span-segment/README.md)** | [<img src="../../docs/display/catalog/dila-jinshan/administration-front-640.webp" alt="綜合大樓GA／GB／GC：實際模型預覽" width="220">](金山校本部/buildings/dila-administration-teaching-complex/README.md)<br>**[綜合大樓（GA／GB／GC）](金山校本部/buildings/dila-administration-teaching-complex/README.md)** |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/80a63ce4bb979e683443bc5a.webp" alt="正面" width="220">](金山校本部/buildings/dila-yangsheng-hall/README.md)<br>**[法鼓文理學院｜金山校本部｜揚生館](金山校本部/buildings/dila-yangsheng-hall/README.md)**<br>正面 actual STL
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/7f49ebdfe1ca751383ce3a30.webp" alt="法鼓文理學院・大願橋整橋外觀近似：實際模型預覽" width="220">](金山校本部/buildings/dila-great-vow-bridge-middle-span-segment/README.md)<br>**[法鼓文理學院・大願橋整橋外觀近似](金山校本部/buildings/dila-great-vow-bridge-middle-span-segment/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/a48e583b3bcab1676477256c.webp" alt="綜合大樓GA／GB／GC：實際模型預覽" width="220">](金山校本部/buildings/dila-administration-teaching-complex/README.md)<br>**[綜合大樓（GA／GB／GC）](金山校本部/buildings/dila-administration-teaching-complex/README.md)**
+
+</td>
+</tr>
+</tbody>
+</table>
 
 [模型、來源及數位檢查](金山校本部/buildings/dila-yangsheng-hall/README.md)。數位審核紀錄見隨附報告；是否正式發布以統一發布清單為準。
 

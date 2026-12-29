@@ -2,9 +2,38 @@
 
 ## 模型圖鑑
 
-| 模型 | 模型 | 模型 |
-|---|---|---|
-| **國立成功大學｜生醫卓群大樓**<br>[<img src="buildings/biomedical-excellency/display/preview-640.webp" alt="正面" width="220">](buildings/biomedical-excellency/README.md)<br>[正面](buildings/biomedical-excellency/display/preview.webp) · [背面](buildings/biomedical-excellency/display/rear.webp)<br>[說明與來源](buildings/biomedical-excellency/README.md) · [STL](buildings/biomedical-excellency/model.stl) · [彩色3MF](buildings/biomedical-excellency/appearance.3mf) |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+模型
+
+</th>
+<th width="33.33%">
+
+模型
+
+</th>
+<th width="33.33%">
+
+模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+**國立成功大學｜生醫卓群大樓**<br>[<img src="buildings/biomedical-excellency/display/preview-640.webp" alt="正面" width="220">](buildings/biomedical-excellency/README.md)<br>[正面](buildings/biomedical-excellency/display/preview.webp) · [背面](buildings/biomedical-excellency/display/rear.webp)<br>[說明與來源](buildings/biomedical-excellency/README.md) · [STL](buildings/biomedical-excellency/model.stl) · [彩色3MF](buildings/biomedical-excellency/appearance.3mf)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 [返回學校總覽](../README.md)
 

@@ -4,12 +4,89 @@
 
 ## 模型預覽
 
-| 前斜 | 後斜 | 正面 |
-| --- | --- | --- |
-| <img src="preview.webp" alt="前斜" width="240"> | <img src="rear.webp" alt="後斜" width="240"> | <img src="front.webp" alt="正面" width="240"> |
-| <img src="back.webp" alt="背面" width="240"> | <img src="west.webp" alt="西側" width="240"> | <img src="east.webp" alt="東側" width="240"> |
-| <img src="top.webp" alt="頂" width="240"> | <img src="entry-detail.webp" alt="入口" width="240"> | <img src="facade-detail.webp" alt="詳" width="240"> |
-| <img src="roof-detail.webp" alt="屋詳" width="240"> |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+前斜
+
+</th>
+<th width="33.33%">
+
+後斜
+
+</th>
+<th width="33.33%">
+
+正面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/2ef08bba325018bfca9e67b1.webp" alt="前斜" width="240">](<preview.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/0db3546edbfbb426486f9eda.webp" alt="後斜" width="240">](<rear.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/b37589d98403cbe615d47b75.webp" alt="正面" width="240">](<front.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/b0e0988684e76f48dff48574.webp" alt="背面" width="240">](<back.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/13884363b84f048e7bb9841e.webp" alt="西側" width="240">](<west.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/6d709774c00579b1dac3ccf8.webp" alt="東側" width="240">](<east.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/9c54ab17739e733eb00426f3.webp" alt="頂" width="240">](<top.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/ecd061cb2ec223a95eac72b1.webp" alt="入口" width="240">](<entry-detail.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/82ca9280dbcc1b9fbe551eac.webp" alt="詳" width="240">](<facade-detail.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/6a82967eeef45c05a302c5bc.webp" alt="屋詳" width="240">](<roof-detail.webp>)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 ## 來源與有限原域
 重新實看原官方1477×1108照片及原像素上部裁切，最高細前帶與最高窗列下水平帶均清楚可見，非新照片或不同角度。名義白色不是校準色票。原淺浮雕帶深度與缺口保留原近似，不因配色追認測量精度。

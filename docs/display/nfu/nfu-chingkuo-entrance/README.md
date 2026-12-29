@@ -8,9 +8,86 @@
 
 ## 模型預覽
 
-| 視角 | 視角 | 視角 |
-| :---: | :---: | :---: |
-| [<img src="../../catalog/08d46242c1c4e756a459d305-640.webp" alt="前斜視" width="240">](../../../../大專校院/國立虎尾科技大學/校本部（運動區）/buildings/nfu-chingkuo-entrance/preview.webp?raw=true)<br>前斜視 | [<img src="rear-640.webp" alt="後斜視" width="240">](../../../../大專校院/國立虎尾科技大學/校本部（運動區）/buildings/nfu-chingkuo-entrance/rear.webp?raw=true)<br>後斜視 | [<img src="front-640.webp" alt="正面" width="240">](../../../../大專校院/國立虎尾科技大學/校本部（運動區）/buildings/nfu-chingkuo-entrance/front.webp?raw=true)<br>正面 |
-| [<img src="back-640.webp" alt="背面" width="240">](../../../../大專校院/國立虎尾科技大學/校本部（運動區）/buildings/nfu-chingkuo-entrance/back.webp?raw=true)<br>背面 | [<img src="west-640.webp" alt="西側" width="240">](../../../../大專校院/國立虎尾科技大學/校本部（運動區）/buildings/nfu-chingkuo-entrance/west.webp?raw=true)<br>西側 | [<img src="east-640.webp" alt="東側" width="240">](../../../../大專校院/國立虎尾科技大學/校本部（運動區）/buildings/nfu-chingkuo-entrance/east.webp?raw=true)<br>東側 |
-| [<img src="top-640.webp" alt="頂視" width="240">](../../../../大專校院/國立虎尾科技大學/校本部（運動區）/buildings/nfu-chingkuo-entrance/top.webp?raw=true)<br>頂視 | [<img src="entry-detail-640.webp" alt="入口近景" width="240">](../../../../大專校院/國立虎尾科技大學/校本部（運動區）/buildings/nfu-chingkuo-entrance/entry-detail.webp?raw=true)<br>入口近景 | [<img src="facade-detail-640.webp" alt="左側細節" width="240">](../../../../大專校院/國立虎尾科技大學/校本部（運動區）/buildings/nfu-chingkuo-entrance/facade-detail.webp?raw=true)<br>左側細節 |
-| [<img src="roof-detail-640.webp" alt="右側細節" width="240">](../../../../大專校院/國立虎尾科技大學/校本部（運動區）/buildings/nfu-chingkuo-entrance/roof-detail.webp?raw=true)<br>右側細節 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../catalog/08d46242c1c4e756a459d305-640.webp" alt="前斜視" width="240">](../../../../大專校院/國立虎尾科技大學/校本部（運動區）/buildings/nfu-chingkuo-entrance/preview.webp?raw=true)<br>前斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="rear-640.webp" alt="後斜視" width="240">](../../../../大專校院/國立虎尾科技大學/校本部（運動區）/buildings/nfu-chingkuo-entrance/rear.webp?raw=true)<br>後斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="front-640.webp" alt="正面" width="240">](../../../../大專校院/國立虎尾科技大學/校本部（運動區）/buildings/nfu-chingkuo-entrance/front.webp?raw=true)<br>正面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="back-640.webp" alt="背面" width="240">](../../../../大專校院/國立虎尾科技大學/校本部（運動區）/buildings/nfu-chingkuo-entrance/back.webp?raw=true)<br>背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="west-640.webp" alt="西側" width="240">](../../../../大專校院/國立虎尾科技大學/校本部（運動區）/buildings/nfu-chingkuo-entrance/west.webp?raw=true)<br>西側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="east-640.webp" alt="東側" width="240">](../../../../大專校院/國立虎尾科技大學/校本部（運動區）/buildings/nfu-chingkuo-entrance/east.webp?raw=true)<br>東側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="top-640.webp" alt="頂視" width="240">](../../../../大專校院/國立虎尾科技大學/校本部（運動區）/buildings/nfu-chingkuo-entrance/top.webp?raw=true)<br>頂視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="entry-detail-640.webp" alt="入口近景" width="240">](../../../../大專校院/國立虎尾科技大學/校本部（運動區）/buildings/nfu-chingkuo-entrance/entry-detail.webp?raw=true)<br>入口近景
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="facade-detail-640.webp" alt="左側細節" width="240">](../../../../大專校院/國立虎尾科技大學/校本部（運動區）/buildings/nfu-chingkuo-entrance/facade-detail.webp?raw=true)<br>左側細節
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="roof-detail-640.webp" alt="右側細節" width="240">](../../../../大專校院/國立虎尾科技大學/校本部（運動區）/buildings/nfu-chingkuo-entrance/roof-detail.webp?raw=true)<br>右側細節
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>

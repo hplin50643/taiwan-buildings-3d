@@ -10,9 +10,42 @@
 
 ## [主顧聖母堂｜2019–2022](沙鹿校本部/buildings/pu-providence-chapel/README.md)
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [<img src="../../docs/display/catalog/c7cfd96e69497cacbe468b7b-640.webp" alt="入口側" width="220">](沙鹿校本部/buildings/pu-providence-chapel/README.md)<br>**[主顧聖母堂｜2019–2022 完整主體外觀近似](沙鹿校本部/buildings/pu-providence-chapel/README.md)**<br>入口側 | [<img src="../../docs/display/catalog/17a4bc1c5cf575ce066a3278-640.webp" alt="靜宜大學蓋夏圖書館舊館・入口格構轉角片段：實際模型預覽" width="220">](沙鹿校本部/buildings/pu-luking-library-entry-lattice-segment/README.md)<br>**[靜宜大學蓋夏圖書館舊館・入口格構轉角片段](沙鹿校本部/buildings/pu-luking-library-entry-lattice-segment/README.md)** |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/c7cfd96e69497cacbe468b7b-640.webp" alt="入口側" width="220">](沙鹿校本部/buildings/pu-providence-chapel/README.md)<br>**[主顧聖母堂｜2019–2022 完整主體外觀近似](沙鹿校本部/buildings/pu-providence-chapel/README.md)**<br>入口側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/f7f1543d695b40faa95664ed.webp" alt="靜宜大學蓋夏圖書館舊館・入口格構轉角片段：實際模型預覽" width="220">](沙鹿校本部/buildings/pu-luking-library-entry-lattice-segment/README.md)<br>**[靜宜大學蓋夏圖書館舊館・入口格構轉角片段](沙鹿校本部/buildings/pu-luking-library-entry-lattice-segment/README.md)**
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 每件保留一張代表圖；不以同館不同角度冒充多棟。獨立避靜中心未建模，其餘建築研究狀態見下列更新。本包不含第三方原圖與PDF。
 

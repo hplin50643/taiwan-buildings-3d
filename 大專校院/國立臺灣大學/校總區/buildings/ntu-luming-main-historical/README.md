@@ -4,10 +4,63 @@
 
 以下為本模型實際網格的六視圖渲染，不是來源照片；歷史範圍與近似限制請見下文。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="display/front-640.webp" alt="前側" width="240">](previews/front.webp)<br>前側 | [<img src="display/front_elevation-640.webp" alt="正立面" width="240">](previews/front_elevation.webp)<br>正立面 | [<img src="display/left_end-640.webp" alt="側面" width="240">](previews/left_end.webp)<br>側面 |
-| [<img src="display/rear-640.webp" alt="背側" width="240">](previews/rear.webp)<br>背側 | [<img src="display/top-640.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視 | [<img src="display/entry_detail-640.webp" alt="入口細節" width="240">](previews/entry_detail.webp)<br>入口細節 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="前側" width="240">](previews/front.webp)<br>前側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/front_elevation-640.webp" alt="正立面" width="240">](previews/front_elevation.webp)<br>正立面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/left_end-640.webp" alt="側面" width="240">](previews/left_end.webp)<br>側面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="背側" width="240">](previews/rear.webp)<br>背側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry_detail-640.webp" alt="入口細節" width="240">](previews/entry_detail.webp)<br>入口細節
+
+</td>
+</tr>
+</tbody>
+</table>
 
 原創程序化多色展示模型，**不是全館群完整重建、不是 2026 現況、不是實測模型**。
 來源是臺大 2001 校園規劃報告第 60 頁的規劃足跡關係，與不同年代的實際外觀照片。可辨認的主館長方量體、淺雙坡屋頂與寬挑簷、三組折面壁飾、紅柱門廊、側露台及外梯均以照片為準；沒有把規劃案室內改造、曲線動線或新增附屬當作已落成。

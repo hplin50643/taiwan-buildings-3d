@@ -6,14 +6,127 @@
 
 ## 建築模型圖鑑
 
-|圖鑑|圖鑑|圖鑑|
-|---|---|---|
-| [<img src="buildings/wzu-library/appearance/display/front-640.webp" alt="圖書館大樓最新配色模型" width="220">](buildings/wzu-library/README.md)<br>**[圖書館大樓](buildings/wzu-library/README.md)** | [<img src="../../../docs/display/catalog/0ce395f62ec429572493d8d3-640.webp" alt="求真樓實際STL" width="220">](buildings/wzu-qiuzhen/README.md)<br>[求真樓](buildings/wzu-qiuzhen/README.md)<br>[局部材色3MF](buildings/wzu-qiuzhen/appearance.3mf) · [範圍與限制](buildings/wzu-qiuzhen/README.md) | [<img src="../../../docs/display/catalog/90a500563ae236b38559eedc-640.webp" alt="文瑞樓實際STL" width="220">](buildings/wzu-wenrui/README.md)<br>[文瑞樓](buildings/wzu-wenrui/README.md)<br>[局部材色3MF](buildings/wzu-wenrui/appearance.3mf) · [範圍與限制](buildings/wzu-wenrui/README.md) |
-| [<img src="../../../docs/display/catalog/3b1202d057a3a8ad59412e15-640.webp" alt="學生活動中心實際STL" width="220">](buildings/wzu-student-activities/README.md)<br>[學生活動中心](buildings/wzu-student-activities/README.md)<br>[局部材色3MF](buildings/wzu-student-activities/appearance.3mf) · [範圍與限制](buildings/wzu-student-activities/README.md) | [<img src="../../../docs/display/catalog/042d9ce0ecd3989ed248e3da-640.webp" alt="聚賢館實際STL" width="220">](buildings/wzu-juxian/README.md)<br>[聚賢館](buildings/wzu-juxian/README.md)<br>[局部材色3MF](buildings/wzu-juxian/appearance.3mf) · [範圍與限制](buildings/wzu-juxian/README.md) | [<img src="../../../docs/display/catalog/4132071013bcfb9a75c0dbc3-640.webp" alt="公簡廳實際STL" width="220">](buildings/wzu-gongjian/README.md)<br>[公簡廳](buildings/wzu-gongjian/README.md)<br>[局部材色3MF](buildings/wzu-gongjian/appearance.3mf) · [範圍與限制](buildings/wzu-gongjian/README.md) |
-| [<img src="../../../docs/display/catalog/7adf85a387aedf2a5036c2c2-640.webp" alt="至善樓實際STL" width="220">](buildings/wzu-zhishan/README.md)<br>[至善樓](buildings/wzu-zhishan/README.md)<br>[局部材色3MF](buildings/wzu-zhishan/appearance.3mf) · [範圍與限制](buildings/wzu-zhishan/README.md) | [<img src="../../../docs/display/catalog/0d9854845b2f90ae6895b0bd-640.webp" alt="育美體育館實際STL" width="220">](buildings/wzu-yumei-gym/README.md)<br>[育美體育館](buildings/wzu-yumei-gym/README.md)<br>[局部材色3MF](buildings/wzu-yumei-gym/appearance.3mf) · [範圍與限制](buildings/wzu-yumei-gym/README.md) | [<img src="../../../docs/display/catalog/4351d458d4bb72124d378535-640.webp" alt="明園實際STL" width="220">](buildings/wzu-mingyuan/README.md)<br>[明園](buildings/wzu-mingyuan/README.md)<br>[局部材色3MF](buildings/wzu-mingyuan/appearance.3mf) · [範圍與限制](buildings/wzu-mingyuan/README.md) |
-| [<img src="../../../docs/display/catalog/b32cf05a5a84cb0c223b7576-640.webp" alt="莊敬樓實際STL" width="220">](buildings/wzu-zhuangjing/README.md)<br>[莊敬樓](buildings/wzu-zhuangjing/README.md)<br>[局部材色3MF](buildings/wzu-zhuangjing/appearance.3mf) · [範圍與限制](buildings/wzu-zhuangjing/README.md) | [<img src="../../../docs/display/catalog/043e0b8ea3490a18fba64a2b-640.webp" alt="千禧樓現行限域配色" width="220">](buildings/wzu-millennium/README.md)<br>[千禧樓](buildings/wzu-millennium/README.md) | [<img src="../../../docs/display/catalog/6108fecf909f93bd1b84b6ef-640.webp" alt="自強樓實際STL" width="220">](buildings/wzu-ziqiang/README.md)<br>[自強樓](buildings/wzu-ziqiang/README.md)<br>[局部材色3MF](buildings/wzu-ziqiang/appearance.3mf) · [範圍與限制](buildings/wzu-ziqiang/README.md) |
-| [<img src="../../../docs/display/catalog/fcb8befacb8fa904f42f955f-640.webp" alt="文園實際STL" width="220">](buildings/wzu-wenyuan/README.md)<br>[文園](buildings/wzu-wenyuan/README.md)<br>[局部材色3MF](buildings/wzu-wenyuan/appearance.3mf) · [範圍與限制](buildings/wzu-wenyuan/README.md) | [<img src="../../../docs/display/catalog/1e27d0e7c1bb5cd359cb4d83-640.webp" alt="修院暨教職員宿舍實際STL" width="220">](buildings/wzu-convent/README.md)<br>[修院暨教職員宿舍](buildings/wzu-convent/README.md)<br>[局部材色3MF](buildings/wzu-convent/appearance.3mf) · [範圍與限制](buildings/wzu-convent/README.md) | [<img src="../../../docs/display/catalog/a7658d6fed8830f4cc0031ee-640.webp" alt="露德樓實際STL" width="220">](buildings/wzu-lourdes/README.md)<br>[露德樓](buildings/wzu-lourdes/README.md)<br>[局部材色3MF](buildings/wzu-lourdes/appearance.3mf) · [範圍與限制](buildings/wzu-lourdes/README.md) |
-| [<img src="../../../docs/display/catalog/d91e38fe55175eecd719a995-640.webp" alt="行政大樓歷史限域配色" width="220">](buildings/wzu-administration/README.md)<br>[行政大樓](buildings/wzu-administration/README.md)<br>[限域外觀](buildings/wzu-administration/appearance/README.md) | [<img src="../../../docs/display/catalog/2dbbe3ecd4a9c041b7ab24b0-640.webp" alt="化雨堂暨詠穌堂現行限域配色" width="220">](buildings/wzu-huayu-chapel/README.md)<br>[化雨堂暨詠穌堂](buildings/wzu-huayu-chapel/README.md) |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+圖鑑
+
+</th>
+<th width="33.33%">
+
+圖鑑
+
+</th>
+<th width="33.33%">
+
+圖鑑
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../docs/display/table-thumbnails/a7099da184aa249cd8d627b4.webp" alt="圖書館大樓最新配色模型" width="220">](buildings/wzu-library/README.md)<br>**[圖書館大樓](buildings/wzu-library/README.md)**
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../docs/display/catalog/0ce395f62ec429572493d8d3-640.webp" alt="求真樓實際STL" width="220">](buildings/wzu-qiuzhen/README.md)<br>[求真樓](buildings/wzu-qiuzhen/README.md)<br>[局部材色3MF](buildings/wzu-qiuzhen/appearance.3mf) · [範圍與限制](buildings/wzu-qiuzhen/README.md)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../docs/display/catalog/90a500563ae236b38559eedc-640.webp" alt="文瑞樓實際STL" width="220">](buildings/wzu-wenrui/README.md)<br>[文瑞樓](buildings/wzu-wenrui/README.md)<br>[局部材色3MF](buildings/wzu-wenrui/appearance.3mf) · [範圍與限制](buildings/wzu-wenrui/README.md)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../docs/display/catalog/3b1202d057a3a8ad59412e15-640.webp" alt="學生活動中心實際STL" width="220">](buildings/wzu-student-activities/README.md)<br>[學生活動中心](buildings/wzu-student-activities/README.md)<br>[局部材色3MF](buildings/wzu-student-activities/appearance.3mf) · [範圍與限制](buildings/wzu-student-activities/README.md)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../docs/display/catalog/042d9ce0ecd3989ed248e3da-640.webp" alt="聚賢館實際STL" width="220">](buildings/wzu-juxian/README.md)<br>[聚賢館](buildings/wzu-juxian/README.md)<br>[局部材色3MF](buildings/wzu-juxian/appearance.3mf) · [範圍與限制](buildings/wzu-juxian/README.md)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../docs/display/catalog/4132071013bcfb9a75c0dbc3-640.webp" alt="公簡廳實際STL" width="220">](buildings/wzu-gongjian/README.md)<br>[公簡廳](buildings/wzu-gongjian/README.md)<br>[局部材色3MF](buildings/wzu-gongjian/appearance.3mf) · [範圍與限制](buildings/wzu-gongjian/README.md)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../docs/display/catalog/7adf85a387aedf2a5036c2c2-640.webp" alt="至善樓實際STL" width="220">](buildings/wzu-zhishan/README.md)<br>[至善樓](buildings/wzu-zhishan/README.md)<br>[局部材色3MF](buildings/wzu-zhishan/appearance.3mf) · [範圍與限制](buildings/wzu-zhishan/README.md)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../docs/display/catalog/0d9854845b2f90ae6895b0bd-640.webp" alt="育美體育館實際STL" width="220">](buildings/wzu-yumei-gym/README.md)<br>[育美體育館](buildings/wzu-yumei-gym/README.md)<br>[局部材色3MF](buildings/wzu-yumei-gym/appearance.3mf) · [範圍與限制](buildings/wzu-yumei-gym/README.md)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../docs/display/catalog/4351d458d4bb72124d378535-640.webp" alt="明園實際STL" width="220">](buildings/wzu-mingyuan/README.md)<br>[明園](buildings/wzu-mingyuan/README.md)<br>[局部材色3MF](buildings/wzu-mingyuan/appearance.3mf) · [範圍與限制](buildings/wzu-mingyuan/README.md)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../docs/display/catalog/b32cf05a5a84cb0c223b7576-640.webp" alt="莊敬樓實際STL" width="220">](buildings/wzu-zhuangjing/README.md)<br>[莊敬樓](buildings/wzu-zhuangjing/README.md)<br>[局部材色3MF](buildings/wzu-zhuangjing/appearance.3mf) · [範圍與限制](buildings/wzu-zhuangjing/README.md)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../docs/display/table-thumbnails/1f382e49c97f0569180f1810.webp" alt="千禧樓現行限域配色" width="220">](buildings/wzu-millennium/README.md)<br>[千禧樓](buildings/wzu-millennium/README.md)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../docs/display/catalog/6108fecf909f93bd1b84b6ef-640.webp" alt="自強樓實際STL" width="220">](buildings/wzu-ziqiang/README.md)<br>[自強樓](buildings/wzu-ziqiang/README.md)<br>[局部材色3MF](buildings/wzu-ziqiang/appearance.3mf) · [範圍與限制](buildings/wzu-ziqiang/README.md)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../docs/display/catalog/fcb8befacb8fa904f42f955f-640.webp" alt="文園實際STL" width="220">](buildings/wzu-wenyuan/README.md)<br>[文園](buildings/wzu-wenyuan/README.md)<br>[局部材色3MF](buildings/wzu-wenyuan/appearance.3mf) · [範圍與限制](buildings/wzu-wenyuan/README.md)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../docs/display/catalog/1e27d0e7c1bb5cd359cb4d83-640.webp" alt="修院暨教職員宿舍實際STL" width="220">](buildings/wzu-convent/README.md)<br>[修院暨教職員宿舍](buildings/wzu-convent/README.md)<br>[局部材色3MF](buildings/wzu-convent/appearance.3mf) · [範圍與限制](buildings/wzu-convent/README.md)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../docs/display/catalog/a7658d6fed8830f4cc0031ee-640.webp" alt="露德樓實際STL" width="220">](buildings/wzu-lourdes/README.md)<br>[露德樓](buildings/wzu-lourdes/README.md)<br>[局部材色3MF](buildings/wzu-lourdes/appearance.3mf) · [範圍與限制](buildings/wzu-lourdes/README.md)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../docs/display/table-thumbnails/0c2442c97e564cd85c0bfe2b.webp" alt="行政大樓歷史限域配色" width="220">](buildings/wzu-administration/README.md)<br>[行政大樓](buildings/wzu-administration/README.md)<br>[限域外觀](buildings/wzu-administration/appearance/README.md)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../docs/display/table-thumbnails/29425f15f5444f0ee2b61dae.webp" alt="化雨堂暨詠穌堂現行限域配色" width="220">](buildings/wzu-huayu-chapel/README.md)<br>[化雨堂暨詠穌堂](buildings/wzu-huayu-chapel/README.md)
+
+</td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 所有模型均附STL、Blender、Python重建、正背預覽、繁中說明、來源與檢驗。原STL拓撲/法向、重建SHA與Blend一致性、0.2mm閉合/有效輪廓均通過；0.8mm薄篩只作幾何提示，不是真正切片或試印。懸挑屋簷、雨遮、柱廊需檢查支撐。來源照片、PDF及私用QA對照不公開。
 

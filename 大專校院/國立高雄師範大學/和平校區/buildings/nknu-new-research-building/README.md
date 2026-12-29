@@ -13,18 +13,99 @@
 
 2020文章/典禮脈絡與2026附件路徑不等於獨立拍攝日期，不稱2026現況。本件為新研究大樓非舊拆館；原近似幾何及列印限制保留。照片私人研究不公開貼圖、不推定再散布權，未試印、未驗多料切片、沒有新工程精度認證。PILLAR-INNER-SOURCE-QA固定pending階段快照，最終獨審另檔；舊QA保存在qa/pillar-inner-previous。下列12面等統計僅屬歷史原版。
 
+## 模型預覽
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+總覽
+
+</th>
+<th width="33.33%">
+
+背側
+
+</th>
+<th width="33.33%">
+
+正面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/75bbb69ca0cb81539d13d427.webp" alt="總覽" width="240">](<preview.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/381b0654e242361c76763afa.webp" alt="背側" width="240">](<rear.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/dd81b957e9b31e6daa69ae2c.webp" alt="正面" width="240">](<front.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/9d31d425dbe9f1480be87e70.webp" alt="背面" width="240">](<back.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/8e5a8d67a0ec217467dc24c3.webp" alt="西側" width="240">](<west.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/b1bdf72713c9d42197921337.webp" alt="東側" width="240">](<east.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/04fbe9791e493305239f1748.webp" alt="頂面" width="240">](<top.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/2fc62e64d564b965601e8ff7.webp" alt="兩柱前" width="240">](<entry-detail.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/61c018c9ff1d97abc3b36d41.webp" alt="雨庇真頂" width="240">](<facade-detail.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/34fd061c90973a1a85eb385f.webp" alt="中性屋部" width="240">](<roof-detail.webp>)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
+
 ## 原版說明與工程限制（完整歷史原文）
 
 # 高師新研究大樓｜入口雨庇頂與柱前局部灰白
 
 **混材簷面、欄代實板、窗背與其他未證面未完成分色。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。只12個入口有據原面，不是全色現況。
 
-| 總覽 | 背側 | 正面 |
-|---|---|---|
-|![總覽](preview.webp)|![背側](rear.webp)|![正面](front.webp)|
-|![背面](back.webp)|![西側](west.webp)|![東側](east.webp)|
-|![頂面](top.webp)|![兩柱前](entry-detail.webp)|![雨庇真頂](facade-detail.webp)|
-|![中性屋部](roof-detail.webp)|||
+[查看模型預覽](#模型預覽)。
 
 ## 材色範圍
 同 `nknu-new-research-building` 原項目，same-item、count_delta=0。**原8796三角面、STL、OBJ與build_model.py字節不變**；無切面／新增幾何。

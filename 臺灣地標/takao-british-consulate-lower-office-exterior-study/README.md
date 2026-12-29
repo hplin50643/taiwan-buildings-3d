@@ -2,11 +2,80 @@
 
 ## 模型預覽
 
-| [![斜前方](display/front-640.webp)](previews/front.webp) | [![正面](display/front_elevation-640.webp)](previews/front_elevation.webp) | [![斜後方](display/rear-640.webp)](previews/rear.webp) |
-| :---: | :---: | :---: |
-| 斜前方 | 正面 | 斜後方 |
-| [<img src="display/left_end-640.webp" alt="長側面" width="240">](previews/left_end.webp) | [<img src="display/top-640.webp" alt="俯視" width="240">](previews/top.webp) | [<img src="display/entry_detail-640.webp" alt="入口細節" width="240">](previews/entry_detail.webp) |
-| 長側面 | 俯視 | 入口細節 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="斜前方" width="240">](previews/front.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="display/front_elevation-640.webp" alt="正面" width="240">](previews/front_elevation.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="斜後方" width="240">](previews/rear.webp)
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+斜前方
+
+</td>
+<td width="33.33%" align="center">
+
+正面
+
+</td>
+<td width="33.33%" align="center">
+
+斜後方
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/left_end-640.webp" alt="長側面" width="240">](previews/left_end.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="俯視" width="240">](previews/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry_detail-640.webp" alt="入口細節" width="240">](previews/entry_detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+長側面
+
+</td>
+<td width="33.33%" align="center">
+
+俯視
+
+</td>
+<td width="33.33%" align="center">
+
+入口細節
+
+</td>
+</tr>
+</tbody>
+</table>
 
 以上均為實際模型網格渲染，非建築照片。入口圖刻意局部取景。
 

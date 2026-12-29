@@ -2,9 +2,42 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="display/qa-side-20261120-overview-640.webp" alt="側色全景" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/9245ae36a819a1da16f0222f169d0ff6ae8f7eeb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%BE%8E%E5%92%8C%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/meiho-minsheng-sb/qa-side-20261120/overview.png)<br>現行模型：有限側弧補色全景 | [<img src="display/qa-side-20261120-flank-detail-640.webp" alt="側弧近圖" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/9245ae36a819a1da16f0222f169d0ff6ae8f7eeb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%BE%8E%E5%92%8C%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/meiho-minsheng-sb/qa-side-20261120/flank-detail.png)<br>側弧近圖（局部） |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/284300ce9f23735c250ff1fa.webp" alt="側色全景" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/9245ae36a819a1da16f0222f169d0ff6ae8f7eeb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%BE%8E%E5%92%8C%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/meiho-minsheng-sb/qa-side-20261120/overview.png)<br>現行模型：有限側弧補色全景
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/52f65e7baf341d096b063273.webp" alt="側弧近圖" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/9245ae36a819a1da16f0222f169d0ff6ae8f7eeb/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%BE%8E%E5%92%8C%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/meiho-minsheng-sb/qa-side-20261120/flank-detail.png)<br>側弧近圖（局部）
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 僅依可見照片補色側弧窗間牆，背面與其餘未核實部分維持中性。原中性版的[正面](previews/front.webp)、[背面](previews/rear.webp)及[立面](previews/elevation.webp)供歷史比對，不是現行彩色展示。
 

@@ -6,9 +6,46 @@
 
 ## 建築模型圖鑑
 
-| 工具機學院大樓整體群 | 鹿鳴臺 | 養浩學舍 C／D 連體群 |
-| --- | --- | --- |
-| [<img src="buildings/ncut-machine-tool-complex/display/preview-640.webp" alt="工具機學院大樓整體群" width="220">](buildings/ncut-machine-tool-complex/README.md)<br>[工具機學院大樓整體群](buildings/ncut-machine-tool-complex/README.md)<br>建築群整體近似模型<br>[局部材色3MF](buildings/ncut-machine-tool-complex/appearance.3mf) · [範圍與限制](buildings/ncut-machine-tool-complex/README.md) · [校驗版本說明](buildings/ncut-machine-tool-complex/CHECKSUM-SCOPE.md) | [<img src="buildings/ncut-luming-grandstand/appearance/front-640.webp" alt="鹿鳴臺彩色模型" width="220">](buildings/ncut-luming-grandstand/README.md)<br>[鹿鳴臺](buildings/ncut-luming-grandstand/README.md)<br>附屬看臺模型 | [<img src="buildings/ncut-yanghao-dormitory/display/preview-640.webp" alt="養浩學舍 C／D 連體群" width="220">](buildings/ncut-yanghao-dormitory/README.md)<br>[養浩學舍 C／D 連體群](buildings/ncut-yanghao-dormitory/README.md)<br>建築群整體近似模型<br>[局部材色3MF](buildings/ncut-yanghao-dormitory/appearance.3mf) · [範圍與限制](buildings/ncut-yanghao-dormitory/README.md) · [現行展示圖校驗](buildings/ncut-yanghao-dormitory/WEBP-CHECKSUM-SCOPE.md) |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+工具機學院大樓整體群
+
+</th>
+<th width="33.33%">
+
+鹿鳴臺
+
+</th>
+<th width="33.33%">
+
+養浩學舍 C／D 連體群
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="buildings/ncut-machine-tool-complex/display/preview-640.webp" alt="工具機學院大樓整體群" width="220">](buildings/ncut-machine-tool-complex/README.md)<br>[工具機學院大樓整體群](buildings/ncut-machine-tool-complex/README.md)<br>建築群整體近似模型<br>[局部材色3MF](buildings/ncut-machine-tool-complex/appearance.3mf) · [範圍與限制](buildings/ncut-machine-tool-complex/README.md) · [校驗版本說明](buildings/ncut-machine-tool-complex/CHECKSUM-SCOPE.md)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../docs/display/table-thumbnails/763269ccbf4552ca547db2f1.webp" alt="鹿鳴臺彩色模型" width="220">](buildings/ncut-luming-grandstand/README.md)<br>[鹿鳴臺](buildings/ncut-luming-grandstand/README.md)<br>附屬看臺模型
+
+</td>
+<td width="33.33%">
+
+[<img src="buildings/ncut-yanghao-dormitory/display/preview-640.webp" alt="養浩學舍 C／D 連體群" width="220">](buildings/ncut-yanghao-dormitory/README.md)<br>[養浩學舍 C／D 連體群](buildings/ncut-yanghao-dormitory/README.md)<br>建築群整體近似模型<br>[局部材色3MF](buildings/ncut-yanghao-dormitory/appearance.3mf) · [範圍與限制](buildings/ncut-yanghao-dormitory/README.md) · [現行展示圖校驗](buildings/ncut-yanghao-dormitory/WEBP-CHECKSUM-SCOPE.md)
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## 區域與模型界限
 

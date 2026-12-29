@@ -8,9 +8,46 @@
 
 ## 建築模型圖鑑
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [<img src="../../docs/display/catalog/8bc538e4fcdb998d2a895f63-640.webp" alt="安素堂暨愛徒樓補色版正斜視" width="220">](外雙溪校區/buildings/scu-chapel-aitu/README.md)<br>**[東吳大學安素堂暨愛徒樓｜150mm 連體有界近似](外雙溪校區/buildings/scu-chapel-aitu/README.md)**<br>[七視角 WebP 預覽](../../docs/display/scu/scu-chapel-aitu/README.md) | [<img src="../../docs/display/catalog/cf7d34f895f3723341a3e93a-640.webp" alt="東吳大學外雙溪白色大拱校門｜公開照片外觀近似：實際模型預覽" width="220">](外雙溪校區/buildings/scu-waishuanghsi-main-gate/README.md)<br>**[東吳大學外雙溪白色大拱校門｜公開照片外觀近似](外雙溪校區/buildings/scu-waishuanghsi-main-gate/README.md)** | [<img src="../../docs/display/catalog/1afb7498495480a7f1956ecb-640.webp" alt="鑄秋大樓（第二大樓）：實際模型預覽" width="220">](城中校區/buildings/scu-chuqiu-hall/README.md)<br>**[鑄秋大樓（第二大樓）](城中校區/buildings/scu-chuqiu-hall/README.md)** |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/d6eac7d10d9c5d5467406d70.webp" alt="安素堂暨愛徒樓補色版正斜視" width="220">](外雙溪校區/buildings/scu-chapel-aitu/README.md)<br>**[東吳大學安素堂暨愛徒樓｜150mm 連體有界近似](外雙溪校區/buildings/scu-chapel-aitu/README.md)**<br>[七視角 WebP 預覽](../../docs/display/scu/scu-chapel-aitu/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/6388a76b199d594379322f51.webp" alt="東吳大學外雙溪白色大拱校門｜公開照片外觀近似：實際模型預覽" width="220">](外雙溪校區/buildings/scu-waishuanghsi-main-gate/README.md)<br>**[東吳大學外雙溪白色大拱校門｜公開照片外觀近似](外雙溪校區/buildings/scu-waishuanghsi-main-gate/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/931a26ee682556bdbdcbcd2c.webp" alt="鑄秋大樓（第二大樓）：實際模型預覽" width="220">](城中校區/buildings/scu-chuqiu-hall/README.md)<br>**[鑄秋大樓（第二大樓）](城中校區/buildings/scu-chuqiu-hall/README.md)**
+
+</td>
+</tr>
+</tbody>
+</table>
 
 **安素堂暨愛徒樓既有範圍：**150mm原創有界近似。堂前灰平頂／後紅淺雙坡與低附翼分開；愛徒三層、4窄跨→寬入口跨→外端雙窗依來源，末端被裁與背窗總數未知。高度非測量，2013坡牆不等2024復原，僅低擋牆及通道抽象。36高損樣本全為十架，原面局部1.5mm與根證據齊，待獨立及特定例外接受；未試印、局部射線非全域壁厚、不可任意縮小，支撐另判。來源、重現及完整SHA見建物頁。
 

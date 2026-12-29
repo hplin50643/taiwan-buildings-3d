@@ -2,10 +2,55 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="display/appearance-front-640.webp" alt="正面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/ff15af19bbd2e1ea88c76670942bbb81fa90f612/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%80%A2%E7%94%B2%E5%A4%A7%E5%AD%B8/%E6%B0%B4%E6%B9%B3%E6%96%B0%E6%A0%A1%E5%8D%80/buildings/fcu-gongshan/previews/appearance-front.png)<br>正面新配色 | [<img src="display/appearance-rear-640.webp" alt="背面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/ff15af19bbd2e1ea88c76670942bbb81fa90f612/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%80%A2%E7%94%B2%E5%A4%A7%E5%AD%B8/%E6%B0%B4%E6%B9%B3%E6%96%B0%E6%A0%A1%E5%8D%80/buildings/fcu-gongshan/previews/appearance-rear.png)<br>背面新配色 | [<img src="display/appearance-top-640.webp" alt="頂圖" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/ff15af19bbd2e1ea88c76670942bbb81fa90f612/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%80%A2%E7%94%B2%E5%A4%A7%E5%AD%B8/%E6%B0%B4%E6%B9%B3%E6%96%B0%E6%A0%A1%E5%8D%80/buildings/fcu-gongshan/previews/appearance-top.png)<br>頂圖 |
-| [<img src="display/appearance-aerial-640.webp" alt="鳥瞰" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/ff15af19bbd2e1ea88c76670942bbb81fa90f612/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%80%A2%E7%94%B2%E5%A4%A7%E5%AD%B8/%E6%B0%B4%E6%B9%B3%E6%96%B0%E6%A0%A1%E5%8D%80/buildings/fcu-gongshan/previews/appearance-aerial.png)<br>鳥瞰 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/appearance-front-640.webp" alt="正面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/ff15af19bbd2e1ea88c76670942bbb81fa90f612/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%80%A2%E7%94%B2%E5%A4%A7%E5%AD%B8/%E6%B0%B4%E6%B9%B3%E6%96%B0%E6%A0%A1%E5%8D%80/buildings/fcu-gongshan/previews/appearance-front.png)<br>正面新配色
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/appearance-rear-640.webp" alt="背面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/ff15af19bbd2e1ea88c76670942bbb81fa90f612/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%80%A2%E7%94%B2%E5%A4%A7%E5%AD%B8/%E6%B0%B4%E6%B9%B3%E6%96%B0%E6%A0%A1%E5%8D%80/buildings/fcu-gongshan/previews/appearance-rear.png)<br>背面新配色
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/appearance-top-640.webp" alt="頂圖" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/ff15af19bbd2e1ea88c76670942bbb81fa90f612/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%80%A2%E7%94%B2%E5%A4%A7%E5%AD%B8/%E6%B0%B4%E6%B9%B3%E6%96%B0%E6%A0%A1%E5%8D%80/buildings/fcu-gongshan/previews/appearance-top.png)<br>頂圖
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/appearance-aerial-640.webp" alt="鳥瞰" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/ff15af19bbd2e1ea88c76670942bbb81fa90f612/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%80%A2%E7%94%B2%E5%A4%A7%E5%AD%B8/%E6%B0%B4%E6%B9%B3%E6%96%B0%E6%A0%A1%E5%8D%80/buildings/fcu-gongshan/previews/appearance-aerial.png)<br>鳥瞰
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 2025年建成外觀的原創比例近似模型。單件全樓主體與周邊高低地景示意，不代表全校區已完成。本輪僅更新外觀材質，原幾何與62跨層警示／3類既有例外均保留；本版已完成外觀重建與匯出格式核驗。
 

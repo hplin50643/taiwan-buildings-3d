@@ -8,9 +8,42 @@
 
 ## 建築模型圖鑑
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [<img src="../../docs/display/catalog/318e20e8cf2325f3e63e5165-640.webp" alt="圖書人文研發大樓（2002）：實際模型預覽" width="220">](校本部/buildings/ctu-library-humanities-2002/README.md)<br>**[圖書人文研發大樓（2002）](校本部/buildings/ctu-library-humanities-2002/README.md)**<br>[局部材色3MF](校本部/buildings/ctu-library-humanities-2002/appearance.3mf) · [範圍與限制](校本部/buildings/ctu-library-humanities-2002/README.md) · [WebP 預覽](../../docs/display/ctu/ctu-library-humanities-2002/README.md) | [<img src="../../docs/display/catalog/a15539ffda00578437b9f3de-640.webp" alt="綠崗亭：實際模型預覽" width="220">](校本部/buildings/ctu-lugang-pavilion/README.md)<br>**[綠崗亭](校本部/buildings/ctu-lugang-pavilion/README.md)** |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/318e20e8cf2325f3e63e5165-640.webp" alt="圖書人文研發大樓（2002）：實際模型預覽" width="220">](校本部/buildings/ctu-library-humanities-2002/README.md)<br>**[圖書人文研發大樓（2002）](校本部/buildings/ctu-library-humanities-2002/README.md)**<br>[局部材色3MF](校本部/buildings/ctu-library-humanities-2002/appearance.3mf) · [範圍與限制](校本部/buildings/ctu-library-humanities-2002/README.md) · [WebP 預覽](../../docs/display/ctu/ctu-library-humanities-2002/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/3b0b2827b7547f19df8675a7.webp" alt="綠崗亭：實際模型預覽" width="220">](校本部/buildings/ctu-lugang-pavilion/README.md)<br>**[綠崗亭](校本部/buildings/ctu-lugang-pavilion/README.md)**
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 綠崗亭範圍
 

@@ -6,11 +6,72 @@
 
 ## 模型預覽
 
-| [<img src="previews/front-640.webp" alt="正面" width="240">](previews/front.webp) | [<img src="previews/rear-640.webp" alt="背面" width="240">](previews/rear.webp) | [<img src="previews/elevation-640.webp" alt="正立面" width="240">](previews/elevation.webp) |
-| :---: | :---: | :---: |
-| 正面 | 背面 | 正立面 |
-| [<img src="previews/left_oblique-640.webp" alt="左斜視" width="240">](previews/left_oblique.webp) | [<img src="previews/top-640.webp" alt="俯視" width="240">](previews/top.webp) |  |
-| 左斜視 | 俯視 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/7f49ebdfe1ca751383ce3a30.webp" alt="正面" width="240">](previews/front.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/dd626e1d3a152e8055b89b68.webp" alt="背面" width="240">](previews/rear.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/9255b659124b03340d88f28f.webp" alt="正立面" width="240">](previews/elevation.webp)
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+正面
+
+</td>
+<td width="33.33%" align="center">
+
+背面
+
+</td>
+<td width="33.33%" align="center">
+
+正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/dd0bec9b259c4894f7761739.webp" alt="左斜視" width="240">](previews/left_oblique.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/7deffe403f8738b30d99eb6a.webp" alt="俯視" width="240">](previews/top.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+左斜視
+
+</td>
+<td width="33.33%" align="center">
+
+俯視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 可編輯檔案
 - `scene.blend`：可編輯三角網格、7材質、燈光相機。

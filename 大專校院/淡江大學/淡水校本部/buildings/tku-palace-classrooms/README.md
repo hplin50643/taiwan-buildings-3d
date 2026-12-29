@@ -3,9 +3,42 @@
 ## 模型預覽
 
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="../../display/tku-palace-classrooms/front-640.webp" alt="正向 actual STL" width="240">](appearance/display/front.webp?raw=true)<br>西南西端正向 | [<img src="appearance/display/rear-640.webp" alt="反向 actual STL" width="240">](appearance/display/rear.webp?raw=true)<br>東北東端反向 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/0b03d743b9c5a0ed50768619.webp" alt="正向 actual STL" width="240">](appearance/display/front.webp?raw=true)<br>西南西端正向
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/87bd3ebad73fe835598d9c86.webp" alt="反向 actual STL" width="240">](appearance/display/rear.webp?raw=true)<br>東北東端反向
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 點圖可看同角度的原尺寸無失真 WebP；[其餘視圖及校驗說明](appearance/README.md)。
 

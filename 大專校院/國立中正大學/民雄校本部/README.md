@@ -10,14 +10,88 @@
 當批收錄4件：行政大樓連體群、共同教室大樓完整量體近似，以及圖資中央塔樓與門廊段、大禮堂前門廊段。後兩件為局部；尚未完成全校，也不能當成已完成完整圖書資訊大樓或完整大禮堂。
 
 
-| 行政大樓 | 大禮堂前門廊段 | 圖資中央塔樓與門廊段 |
-|---|---|---|
-| [<img src="buildings/ccu-administration-complex/display/front-640.webp" alt="行政大樓連體群" width="220">](buildings/ccu-administration-complex/README.md)<br>[行政大樓連體群](buildings/ccu-administration-complex/README.md) | [<img src="buildings/ccu-auditorium-front-section/display/front-current-640.webp" alt="大禮堂前門廊段" width="220">](buildings/ccu-auditorium-front-section/display/README.md)<br>[大禮堂前門廊段](buildings/ccu-auditorium-front-section/display/README.md) | [<img src="buildings/ccu-library-central-tower-section/appearance/front-640.webp" alt="圖書資訊大樓中央塔樓與門廊段" width="220">](buildings/ccu-library-central-tower-section/README.md)<br>[圖書資訊大樓中央塔樓與門廊段](buildings/ccu-library-central-tower-section/README.md) |
-| [<img src="buildings/ccu-shared-classroom-complex/appearance/front-640.webp" alt="共同教室大樓" width="220">](buildings/ccu-shared-classroom-complex/README.md)<br>[共同教室大樓：完整量體近似](buildings/ccu-shared-classroom-complex/README.md) |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [<img src="buildings/ccu-gao-gazebo/display/front-640.webp" alt="國立中正大學 高師亭｜六邊原木茅草亭簡化模型：實際模型預覽" width="220">](buildings/ccu-gao-gazebo/README.md)<br>**[國立中正大學 高師亭｜六邊原木茅草亭簡化模型](buildings/ccu-gao-gazebo/README.md)** |  |  |
+行政大樓
+
+</th>
+<th width="33.33%">
+
+大禮堂前門廊段
+
+</th>
+<th width="33.33%">
+
+圖資中央塔樓與門廊段
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../docs/display/table-thumbnails/4665724aabffc314bf2a26e5.webp" alt="行政大樓連體群" width="220">](buildings/ccu-administration-complex/README.md)<br>[行政大樓連體群](buildings/ccu-administration-complex/README.md)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../docs/display/table-thumbnails/6981ba6cce013d06417d43fb.webp" alt="大禮堂前門廊段" width="220">](buildings/ccu-auditorium-front-section/display/README.md)<br>[大禮堂前門廊段](buildings/ccu-auditorium-front-section/display/README.md)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../docs/display/table-thumbnails/bebcba1a133b4c3b911dff2e.webp" alt="圖書資訊大樓中央塔樓與門廊段" width="220">](buildings/ccu-library-central-tower-section/README.md)<br>[圖書資訊大樓中央塔樓與門廊段](buildings/ccu-library-central-tower-section/README.md)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../docs/display/table-thumbnails/47eb3e5b00d638a50b68a2bf.webp" alt="共同教室大樓" width="220">](buildings/ccu-shared-classroom-complex/README.md)<br>[共同教室大樓：完整量體近似](buildings/ccu-shared-classroom-complex/README.md)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="buildings/ccu-gao-gazebo/display/front-640.webp" alt="國立中正大學 高師亭｜六邊原木茅草亭簡化模型：實際模型預覽" width="220">](buildings/ccu-gao-gazebo/README.md)<br>**[國立中正大學 高師亭｜六邊原木茅草亭簡化模型](buildings/ccu-gao-gazebo/README.md)**
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 校區與完成範圍
 

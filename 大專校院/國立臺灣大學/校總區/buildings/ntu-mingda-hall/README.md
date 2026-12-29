@@ -6,12 +6,89 @@
 
 以下為現行模型的十張 WebP 縮圖。點圖可開啟同次模型渲染的原尺寸無損 WebP。[現行校驗碼](SHA256SUMS) · [縮圖核對](display/preview-proof.json) · [原尺寸像素與歷史 PNG 來源](display/lossless-proof.json)。
 
-| 正面斜視 | 背面斜視 | 正面 |
-| --- | --- | --- |
-| [<img src="display/preview-640.webp" alt="預覽" width="240">](previews/preview.webp) | [<img src="display/rear-640.webp" alt="背斜" width="240">](previews/rear.webp) | [<img src="display/front-640.webp" alt="正面" width="240">](previews/front.webp) |
-| [<img src="display/back-640.webp" alt="背面" width="240">](previews/back.webp) | [<img src="display/west-640.webp" alt="西側" width="240">](previews/west.webp) | [<img src="display/east-640.webp" alt="東側" width="240">](previews/east.webp) |
-| [<img src="display/top-640.webp" alt="頂面" width="240">](previews/top.webp) | [<img src="display/entry-detail-640.webp" alt="入口拱圈" width="240">](previews/entry-detail.webp) | [<img src="display/corridor-detail-640.webp" alt="側格柵" width="240">](previews/corridor-detail.webp) |
-| [<img src="display/roof-detail-640.webp" alt="屋面" width="240">](previews/roof-detail.webp) |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+正面斜視
+
+</th>
+<th width="33.33%">
+
+背面斜視
+
+</th>
+<th width="33.33%">
+
+正面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="display/preview-640.webp" alt="預覽" width="240">](previews/preview.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/rear-640.webp" alt="背斜" width="240">](previews/rear.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/front-640.webp" alt="正面" width="240">](previews/front.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/back-640.webp" alt="背面" width="240">](previews/back.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/west-640.webp" alt="西側" width="240">](previews/west.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/east-640.webp" alt="東側" width="240">](previews/east.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/top-640.webp" alt="頂面" width="240">](previews/top.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/entry-detail-640.webp" alt="入口拱圈" width="240">](previews/entry-detail.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/corridor-detail-640.webp" alt="側格柵" width="240">](previews/corridor-detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/roof-detail-640.webp" alt="屋面" width="240">](previews/roof-detail.webp)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 ## 材質範圍與限制
 

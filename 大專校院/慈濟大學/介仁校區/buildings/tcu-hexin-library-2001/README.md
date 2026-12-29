@@ -2,10 +2,59 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="appearance/display/front-640.webp" alt="北正面" width="240">](appearance/previews/front.webp)<br>北正面 | [<img src="appearance/display/left-640.webp" alt="左側" width="240">](appearance/previews/left.webp)<br>左側 | [<img src="appearance/display/right-640.webp" alt="右側" width="240">](appearance/previews/right.webp)<br>右側 |
-| [<img src="appearance/display/rear-640.webp" alt="南背面" width="240">](appearance/previews/rear.webp)<br>南背面 | [<img src="appearance/display/top-640.webp" alt="俯視" width="240">](appearance/previews/top.webp)<br>俯視 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/3556079503de2cba8ca04aa4.webp" alt="北正面" width="240">](appearance/previews/front.webp)<br>北正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/59b4bf4fb43384b5821a92ed.webp" alt="左側" width="240">](appearance/previews/left.webp)<br>左側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/9440d30421084ddf71fd5cd6.webp" alt="右側" width="240">](appearance/previews/right.webp)<br>右側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/4e3cc48b708896b0fe281ceb.webp" alt="南背面" width="240">](appearance/previews/rear.webp)<br>南背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/82e454581d4de32a1698bcfb.webp" alt="俯視" width="240">](appearance/previews/top.webp)<br>俯視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 可點縮圖開啟無失真大圖。[現行重繪與像素校驗](appearance/display/preview-proof.json)。
 

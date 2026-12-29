@@ -6,10 +6,51 @@
 
 ## 模型預覽
 
-|  |  |  |
-| :---: | :---: | :---: |
-| [<img src="../../../../../docs/display/catalog/8f77786547f706ed3f225887-640.webp" alt="正面透視" width="240">](display/full/front.webp) | [<img src="display/front_elevation-640.webp" alt="正立面" width="240">](display/full/front_elevation.webp) | [<img src="display/top-640.webp" alt="頂視" width="240">](display/full/top.webp) |
-| 正面透視 | 正立面 | 頂視 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center"></th>
+<th width="33.33%" align="center"></th>
+<th width="33.33%" align="center"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/catalog/8f77786547f706ed3f225887-640.webp" alt="正面透視" width="240">](display/full/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/front_elevation-640.webp" alt="正立面" width="240">](display/full/front_elevation.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="頂視" width="240">](display/full/top.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+正面透視
+
+</td>
+<td width="33.33%" align="center">
+
+正立面
+
+</td>
+<td width="33.33%" align="center">
+
+頂視
+
+</td>
+</tr>
+</tbody>
+</table>
 
 
 

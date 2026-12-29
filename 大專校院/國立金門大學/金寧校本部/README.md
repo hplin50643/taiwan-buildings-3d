@@ -6,9 +6,38 @@
 
 ## 建築模型圖鑑
 
-| 圖資大樓銃樓段正面 |  | 圓樓中央入口立面段 |
-|---|---|---|
-| <img src="../../../docs/display/catalog/1eb0df8d98a71dd03cfc0de4-640.webp" alt="正面" width="220"> |   | [<img src="../../../docs/display/catalog/c441f6d12ac1faa62ae38e01-640.webp" alt="圓樓正面中央入口立面段：照片近似，非完整建築" width="220">](buildings/nqu-roundhouse-entrance-facade/README.md)<br>**[圓樓・正面中央入口立面段（照片近似；非完整建築）](buildings/nqu-roundhouse-entrance-facade/README.md)** |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+圖資大樓銃樓段正面
+
+</th>
+<th width="33.33%"></th>
+<th width="33.33%">
+
+圓樓中央入口立面段
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../docs/display/table-thumbnails/c092967b8686624eda69138f.webp" alt="正面" width="220">](<../../../docs/display/catalog/1eb0df8d98a71dd03cfc0de4-640.webp>)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%">
+
+[<img src="../../../docs/display/table-thumbnails/07ff2da831343c032ca718d7.webp" alt="圓樓正面中央入口立面段：照片近似，非完整建築" width="220">](buildings/nqu-roundhouse-entrance-facade/README.md)<br>**[圓樓・正面中央入口立面段（照片近似；非完整建築）](buildings/nqu-roundhouse-entrance-facade/README.md)**
+
+</td>
+</tr>
+</tbody>
+</table>
 
 [模型、來源與QA](buildings/nqu-library-tower-segment/README.md)。70×70×150mm含底；已知新側4錯層窄窗與石基開口補入，未知背面/主館未建。數位篩檢非實體試印，支撐與縮小風險見模型頁。本修版已完成獨立數位覆核與限定例外核可；詳模型頁獨立補充。
 

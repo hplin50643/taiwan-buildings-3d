@@ -4,12 +4,89 @@
 
 點擊縮圖可開啟原尺寸無損 WebP。[縮圖來源](display/preview-proof.json) · [原尺寸像素與歷史 PNG 校驗](display/lossless-proof.json)。
 
-| 視角 | 視角 | 視角 |
-| :---: | :---: | :---: |
-| [<img src="../../../../../docs/display/catalog/a8c0a503ec833c5ee55c7206-640.webp" alt="前斜視" width="240">](preview.webp)<br>前斜視 | [<img src="display/rear-640.webp" alt="後斜視" width="240">](rear.webp)<br>後斜視 | [<img src="display/front-640.webp" alt="正面" width="240">](front.webp)<br>正面 |
-| [<img src="display/back-640.webp" alt="背面" width="240">](back.webp)<br>背面 | [<img src="display/west-640.webp" alt="西側" width="240">](west.webp)<br>西側 | [<img src="display/east-640.webp" alt="東側" width="240">](east.webp)<br>東側 |
-| [<img src="display/top-640.webp" alt="頂視" width="240">](top.webp)<br>頂視 | [<img src="display/entry-detail-640.webp" alt="右低廊簷（含側端推論）" width="240">](entry-detail.webp)<br>右低廊簷（含側端推論） | [<img src="display/facade-detail-640.webp" alt="完整窄灰邊" width="240">](facade-detail.webp)<br>完整窄灰邊 |
-| [<img src="display/roof-detail-640.webp" alt="中性雙翼與共享廳" width="240">](roof-detail.webp)<br>中性雙翼與共享廳 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/catalog/a8c0a503ec833c5ee55c7206-640.webp" alt="前斜視" width="240">](preview.webp)<br>前斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="後斜視" width="240">](rear.webp)<br>後斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="正面" width="240">](front.webp)<br>正面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/back-640.webp" alt="背面" width="240">](back.webp)<br>背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/west-640.webp" alt="西側" width="240">](west.webp)<br>西側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/east-640.webp" alt="東側" width="240">](east.webp)<br>東側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="頂視" width="240">](top.webp)<br>頂視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry-detail-640.webp" alt="右低廊簷（含側端推論）" width="240">](entry-detail.webp)<br>右低廊簷（含側端推論）
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/facade-detail-640.webp" alt="完整窄灰邊" width="240">](facade-detail.webp)<br>完整窄灰邊
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/roof-detail-640.webp" alt="中性雙翼與共享廳" width="240">](roof-detail.webp)<br>中性雙翼與共享廳
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 本次弘光 JK 右低柱廊簷側端補色
 

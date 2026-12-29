@@ -4,9 +4,38 @@
 
 縮圖採 WebP；點圖可開啟原尺寸 WebP，原圖保留供既有驗證。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="../../../../../docs/display/catalog/cf7d34f895f3723341a3e93a-640.webp" alt="真實最終網格前斜視" width="240">](previews/front.webp) |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/6388a76b199d594379322f51.webp" alt="真實最終網格前斜視" width="240">](previews/front.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 臨溪路上王大閎設計的**完整單跨白色校門門架**，不是蘇州三拱舊校門，也不是望星橋旁三面入口標誌。以2003、2010、2013、2019年的正面照片、拍攝日期未知的完整後斜面，以及文化部託管文章的完整原圖交叉取形；不是2026現況測繪。
 

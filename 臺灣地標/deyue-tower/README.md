@@ -2,9 +2,46 @@
 
 ## 模型預覽
 
-| 視角 | 視角 | 視角 |
-| :---: | :---: | :---: |
-| [<img src="front-current.webp" alt="現行正面斜視" width="240">](front-current.webp)<br>正面斜視代表圖 | [<img src="rear-current.webp" alt="現行背面斜視" width="240">](rear-current.webp)<br>背面斜視 | [<img src="courtyard-wall.webp" alt="現行塔身庭院側主牆" width="240">](courtyard-wall.webp)<br>塔身庭院側主牆 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/674b5e3b327bd19b05feb0b1.webp" alt="現行正面斜視" width="240">](front-current.webp)<br>正面斜視代表圖
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/2b3d2d4cc103bb4a2d687b64.webp" alt="現行背面斜視" width="240">](rear-current.webp)<br>背面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/157f95c90a7b96602f4852b2.webp" alt="現行塔身庭院側主牆" width="240">](courtyard-wall.webp)<br>塔身庭院側主牆
+
+</td>
+</tr>
+</tbody>
+</table>
 
 [彩色 3MF](appearance.3mf) · [可編輯 Blender](scene.blend) · [STL（不含色）](model.stl) · [逐面驗證](verification.json) · [渲染來源與視角](render-proof.json) · [校驗版本](CHECKSUM-SCOPE.md)
 

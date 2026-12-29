@@ -4,9 +4,38 @@
 
 ## 模型圖鑑
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="buildings/nycu-yangming-library-research/display/front-640.webp" alt="圖書資訊暨研究大樓" width="220">](buildings/nycu-yangming-library-research/README.md)<br>圖書資訊暨研究大樓 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/e65fed295a5953bd5cdd53fc.webp" alt="圖書資訊暨研究大樓" width="220">](buildings/nycu-yangming-library-research/README.md)<br>圖書資訊暨研究大樓
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 - [圖書資訊暨研究大樓](buildings/nycu-yangming-library-research/)
 

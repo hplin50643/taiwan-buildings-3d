@@ -3,12 +3,81 @@
 ## 模型預覽
 
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="appearance/display/front-640.webp" alt="正面" width="240">](appearance/display/front.webp) | [<img src="appearance/display/rear-640.webp" alt="背側" width="240">](appearance/display/rear.webp) | [<img src="appearance/display/elevation-640.webp" alt="正立面" width="240">](appearance/display/elevation.webp) |
-| 正面 | 背側 | 正立面 |
-| [<img src="appearance/display/top-640.webp" alt="俯視" width="240">](appearance/display/top.webp) |  |  |
-| 俯視 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/9b86a73db4b167771cac85fa.webp" alt="正面" width="240">](appearance/display/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/927c978a991692bef968e90d.webp" alt="背側" width="240">](appearance/display/rear.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/e549ee28781fce4e62bac990.webp" alt="正立面" width="240">](appearance/display/elevation.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+正面
+
+</td>
+<td width="33.33%" align="center">
+
+背側
+
+</td>
+<td width="33.33%" align="center">
+
+正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/70c0f03a57baf0b206112bbb.webp" alt="俯視" width="240">](appearance/display/top.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+俯視
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 點圖可看原尺寸；[目前圖檔的校驗與重繪](appearance/display/README.md)。
 

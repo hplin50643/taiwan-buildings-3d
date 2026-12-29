@@ -4,9 +4,38 @@
 
 ## 模型圖鑑：每套模型一張代表圖
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [<img src="../../docs/display/catalog/1b7e5ca8e4e82ddf2055b741-640.webp" alt="校門房與字塔" width="220">](淡水校區/buildings/cct-street-gatehouse-pylon/README.md)<br>**[臺北基督學院淡水校區｜街側校門房與字塔](淡水校區/buildings/cct-street-gatehouse-pylon/README.md)**<br>街側彩色外觀 · [四張現行 WebP 預覽](../../docs/display/cct/cct-street-gatehouse-pylon/README.md) |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/0520dcb05ce02a71ec0c08e8.webp" alt="校門房與字塔" width="220">](淡水校區/buildings/cct-street-gatehouse-pylon/README.md)<br>**[臺北基督學院淡水校區｜街側校門房與字塔](淡水校區/buildings/cct-street-gatehouse-pylon/README.md)**<br>街側彩色外觀 · [四張現行 WebP 預覽](../../docs/display/cct/cct-street-gatehouse-pylon/README.md)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 <details>
 <summary>校門房與字塔：下載、來源及限制</summary>

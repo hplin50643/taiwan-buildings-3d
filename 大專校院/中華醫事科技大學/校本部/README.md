@@ -6,10 +6,63 @@
 
 ## 建築模型圖鑑
 
-| J 護理大樓 | K 民生大樓 | H 學生活動中心 |
-|---|---|---|
-| [<img src="buildings/hwai-nursing-j/appearance/display/front-640.webp" alt="J 護理大樓（深庭V2／限域配色）" width="220">](buildings/hwai-nursing-j/README.md) | [<img src="buildings/hwai-minsheng-k/appearance/display/front-640.webp" alt="K 民生大樓（三層綠弧限域配色）" width="220">](buildings/hwai-minsheng-k/README.md) | [<img src="buildings/hwai-activity-h/appearance/display/front-640.webp" alt="H 學生活動中心（前框限域配色）" width="220">](buildings/hwai-activity-h/README.md) |
-| [<img src="buildings/hwai-dormitory-m/appearance/display/front-640.webp" alt="M 第二宿舍（中央綠實腹／暗窗限域配色）" width="220">](buildings/hwai-dormitory-m/README.md) · [限域外觀](buildings/hwai-dormitory-m/appearance/README.md) | [<img src="buildings/hwai-library-departments-f/appearance/display/front-640.webp" alt="F／F1–F4 連體群（東瓦帽歷史限域配色）" width="220">](buildings/hwai-library-departments-f/README.md) | 尚待補充可識別實景 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+J 護理大樓
+
+</th>
+<th width="33.33%">
+
+K 民生大樓
+
+</th>
+<th width="33.33%">
+
+H 學生活動中心
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../docs/display/table-thumbnails/96232e6ca957d33c9c83aa81.webp" alt="J 護理大樓（深庭V2／限域配色）" width="220">](buildings/hwai-nursing-j/README.md)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../docs/display/table-thumbnails/f142874c4118d23dd0e7c3b2.webp" alt="K 民生大樓（三層綠弧限域配色）" width="220">](buildings/hwai-minsheng-k/README.md)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../docs/display/table-thumbnails/dc22d2f1f27cd924eb742567.webp" alt="H 學生活動中心（前框限域配色）" width="220">](buildings/hwai-activity-h/README.md)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../docs/display/table-thumbnails/ebb75dce7e6e302c5c1f72ed.webp" alt="M 第二宿舍（中央綠實腹／暗窗限域配色）" width="220">](buildings/hwai-dormitory-m/README.md) · [限域外觀](buildings/hwai-dormitory-m/appearance/README.md)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../docs/display/table-thumbnails/e8311bdf279ccf6e4cf1cc3c.webp" alt="F／F1–F4 連體群（東瓦帽歷史限域配色）" width="220">](buildings/hwai-library-departments-f/README.md)
+
+</td>
+<td width="33.33%">
+
+尚待補充可識別實景
+
+</td>
+</tr>
+</tbody>
+</table>
 
 每件獨立目估比例，最長含底板150mm。J深庭保留，F群兩個院落保留；M依2019簡報，F相冊屬歷史外觀且2024耐震補強後現況未核。詳頁保留日期、未知面、未試印限制及STL/Blender/Python/驗證。原照片/PDF不公開重製。
 

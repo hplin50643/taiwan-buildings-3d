@@ -4,6 +4,68 @@
 
 [跳到現行補色 WebP](#webp-現行補色模型)。
 
+### WebP 現行補色模型
+
+下列六個視角由現行 [Blender 場景](scene.blend) 重新渲染；西端低段短牆 122 面為名義磚紅，其餘區域仍為中性。正面、東側等視角不一定看到補色部位。點圖可開同視角的原尺寸無失真 WebP；西側近地透視僅作輔助。[渲染與像素校驗](continuation/display/preview-proof.json)
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="continuation/display/west-640.webp" alt="西側：低段磚色範圍" width="240">](continuation/display/west.webp)<br>西側：低段磚色範圍
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="continuation/display/aerial-640.webp" alt="俯斜視" width="240">](continuation/display/aerial.webp)<br>俯斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="continuation/display/westfit-640.webp" alt="西側近地透視（輔助視角）" width="240">](continuation/display/westfit.webp)<br>西側近地透視（輔助視角）
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="continuation/display/front-640.webp" alt="正面" width="240">](continuation/display/front.webp)<br>正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="continuation/display/rear-640.webp" alt="背面" width="240">](continuation/display/rear.webp)<br>背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="continuation/display/east-640.webp" alt="東側" width="240">](continuation/display/east.webp)<br>東側
+
+</td>
+</tr>
+</tbody>
+</table>
+
 <details>
 <summary>原指定中性代表圖與重建校驗（展開）</summary>
 
@@ -14,16 +76,6 @@
 </details>
 
 照片與公開正射製作的全棟外觀有界近似，含西楔形七層高玻璃館、校園側階退/竪核、東約三層淺四坡低館、門棚與外梯。不代表全校已完成。
-
-
-## WebP 現行補色模型
-
-下列六個視角由現行 [Blender 場景](scene.blend) 重新渲染；西端低段短牆 122 面為名義磚紅，其餘區域仍為中性。正面、東側等視角不一定看到補色部位。點圖可開同視角的原尺寸無失真 WebP；西側近地透視僅作輔助。[渲染與像素校驗](continuation/display/preview-proof.json)
-
-| 視角 | 視角 | 視角 |
-| :---: | :---: | :---: |
-| [<img src="continuation/display/west-640.webp" alt="西側：低段磚色範圍" width="240">](continuation/display/west.webp)<br>西側：低段磚色範圍 | [<img src="continuation/display/aerial-640.webp" alt="俯斜視" width="240">](continuation/display/aerial.webp)<br>俯斜視 | [<img src="continuation/display/westfit-640.webp" alt="西側近地透視（輔助視角）" width="240">](continuation/display/westfit.webp)<br>西側近地透視（輔助視角） |
-| [<img src="continuation/display/front-640.webp" alt="正面" width="240">](continuation/display/front.webp)<br>正面 | [<img src="continuation/display/rear-640.webp" alt="背面" width="240">](continuation/display/rear.webp)<br>背面 | [<img src="continuation/display/east-640.webp" alt="東側" width="240">](continuation/display/east.webp)<br>東側 |
 
 ## 2026-11-20 局部來源補色（原代表圖保持不變）
 

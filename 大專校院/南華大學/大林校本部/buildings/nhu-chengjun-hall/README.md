@@ -8,14 +8,123 @@
 
 點縮圖可開啟全尺寸無損 WebP。這八張由現行模型重繪，與先前已發布的同視角圖片逐像素一致；本次只調整展示格式。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="display/front-640.webp" alt="成均館模型正面" width="240">](display/front.webp) | [<img src="display/oblique-640.webp" alt="成均館模型前右斜視" width="240">](display/oblique.webp) | [<img src="display/model-source-angle-640.webp" alt="成均館模型來源照片對照斜視方向，非來源照片" width="240">](display/model-source-angle.webp) |
-| 正面 | 前右斜視 | 來源照片對照方向（斜視） |
-| [<img src="display/right-640.webp" alt="成均館模型右側凹廊" width="240">](display/right.webp) | [<img src="display/left-640.webp" alt="成均館模型左側中性簡化" width="240">](display/left.webp) | [<img src="display/rear-640.webp" alt="成均館模型背面中性簡化" width="240">](display/rear.webp) |
-| 右側（有來源支持的翼廊） | 左側（未見面中性簡化） | 背面（未見面中性簡化） |
-| [<img src="display/top-640.webp" alt="成均館模型俯視" width="240">](display/top.webp) | [<img src="display/front-detail-640.webp" alt="成均館模型入口細部" width="240">](display/front-detail.webp) |  |
-| 俯視（屋頂接點仍屬推論） | 入口細部 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/26b3c9b7e3bc6b510c089fa3.webp" alt="成均館模型正面" width="240">](display/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/a6bef5fbf5d300dbf8e5d106.webp" alt="成均館模型前右斜視" width="240">](display/oblique.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/fe010d5b6d66c905d88c7b67.webp" alt="成均館模型來源照片對照斜視方向，非來源照片" width="240">](display/model-source-angle.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+正面
+
+</td>
+<td width="33.33%" align="center">
+
+前右斜視
+
+</td>
+<td width="33.33%" align="center">
+
+來源照片對照方向（斜視）
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/3f1c456a5085ef8128bdb63a.webp" alt="成均館模型右側凹廊" width="240">](display/right.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/7cf0514f03b2904e2671f2ee.webp" alt="成均館模型左側中性簡化" width="240">](display/left.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/42e8c2111bc4d12db67935f6.webp" alt="成均館模型背面中性簡化" width="240">](display/rear.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+右側（有來源支持的翼廊）
+
+</td>
+<td width="33.33%" align="center">
+
+左側（未見面中性簡化）
+
+</td>
+<td width="33.33%" align="center">
+
+背面（未見面中性簡化）
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/51c2da1f75a9308db349f4e8.webp" alt="成均館模型俯視" width="240">](display/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/3b6a304fa7ebd12bab4766f3.webp" alt="成均館模型入口細部" width="240">](display/front-detail.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+俯視（屋頂接點仍屬推論）
+
+</td>
+<td width="33.33%" align="center">
+
+入口細部
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 自繪平面關係圖（非測繪）
 

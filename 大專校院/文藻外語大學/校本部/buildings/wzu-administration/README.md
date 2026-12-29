@@ -3,10 +3,59 @@
 ## 模型預覽
 
 
-| 新版模型預覽 | 新版模型預覽 | 新版模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="appearance/display/front-640.webp" alt="正面" width="240">](appearance/display/full/front.webp) | [<img src="appearance/display/left-640.webp" alt="左面" width="240">](appearance/display/full/left.webp) | [<img src="appearance/display/right-640.webp" alt="右面" width="240">](appearance/display/full/right.webp) |
-| [<img src="appearance/display/rear-640.webp" alt="背面" width="240">](appearance/display/full/rear.webp) | [<img src="appearance/display/top-640.webp" alt="頂面" width="240">](appearance/display/full/top.webp) |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+新版模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+新版模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+新版模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/04614042163e533015328330.webp" alt="正面" width="240">](appearance/display/full/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/9fe51078ad27ae866ad1436e.webp" alt="左面" width="240">](appearance/display/full/left.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/c3e8c8886c6d44dff54b3546.webp" alt="右面" width="240">](appearance/display/full/right.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/1947e42c43305bd0e7ddb262.webp" alt="背面" width="240">](appearance/display/full/rear.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/a0dc4e7034b402f97510b15e.webp" alt="頂面" width="240">](appearance/display/full/top.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 五個角度為同一現行補色模型。點圖可開啟原尺寸無失真 WebP。五張已簽核 PNG 保留在固定歷史版本；目前使用同像素 WebP。 [材色 3MF](appearance/wzu-administration-appearance.3mf) · [材色 Blender](appearance/scene.blend) · [現行校驗碼](PUBLIC-MODEL-SHA256SUMS) · [外觀檔案校驗碼](appearance/SHA256SUMS) · [縮圖核對](appearance/display/preview-proof.json) · [原尺寸校驗與保留範圍](appearance/PREVIEW-CHECKSUM-SCOPE.md)。
 

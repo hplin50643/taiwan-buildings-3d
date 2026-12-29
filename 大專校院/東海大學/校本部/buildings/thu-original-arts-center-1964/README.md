@@ -2,10 +2,39 @@
 
 ## 模型預覽
 
-| 模型預覽 |  |  |
-| :---: | :---: | :---: |
-| [<img src="latest/preview-entrance-640.webp" alt="原藝術中心最新版：入口側的會堂、外階梯與月洞門" width="240">](latest/README.md) |  |  |
-| [看入口、庭院與俯視三個角度](latest/README.md) |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center"></th>
+<th width="33.33%" align="center"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="latest/preview-entrance-640.webp" alt="原藝術中心最新版：入口側的會堂、外階梯與月洞門" width="240">](latest/README.md)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[看入口、庭院與俯視三個角度](latest/README.md)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 
 [下載可編輯 Blender](latest/model.blend) · [下載列印 STL](output/model.stl) · [現行檔案校驗](latest/SHA256SUMS)

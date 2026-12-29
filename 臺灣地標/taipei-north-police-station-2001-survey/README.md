@@ -2,13 +2,114 @@
 
 ## 模型預覽
 
-| [![正前整體](display/front-640.webp)](previews/front.webp) | [![後方整體](display/rear-640.webp)](previews/rear.webp) | [![正立面](display/front_elevation-640.webp)](previews/front_elevation.webp) |
-| :---: | :---: | :---: |
-| 正前整體斜視 | 後方整體斜視 | 正立面 |
-| [<img src="display/rear_elevation-640.webp" alt="背立面" width="240">](previews/rear_elevation.webp) | [<img src="display/left_elevation-640.webp" alt="左側" width="240">](previews/left_elevation.webp) | [<img src="display/right_elevation-640.webp" alt="右側" width="240">](previews/right_elevation.webp) |
-| 背立面 | 左側立面 | 右側立面 |
-| [<img src="display/top-640.webp" alt="屋頂" width="240">](previews/top.webp) | [<img src="display/corner_detail-640.webp" alt="入口局部" width="240">](previews/corner_detail.webp) | [<img src="display/rear_detail-640.webp" alt="後翼局部" width="240">](previews/rear_detail.webp) |
-| 全屋頂俯視 | 圓角入口局部（刻意裁切） | 後翼局部（刻意裁切） |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/611be714e354280d36005f01.webp" alt="正前整體" width="240">](previews/front.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/0c15135e45c4c39a30d52811.webp" alt="後方整體" width="240">](previews/rear.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/a1f40abf341bc57da65b16d7.webp" alt="正立面" width="240">](previews/front_elevation.webp)
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+正前整體斜視
+
+</td>
+<td width="33.33%" align="center">
+
+後方整體斜視
+
+</td>
+<td width="33.33%" align="center">
+
+正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/05ed112a3158a13c978040ba.webp" alt="背立面" width="240">](previews/rear_elevation.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/59a4c9df0de595e621661ec8.webp" alt="左側" width="240">](previews/left_elevation.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/b4531ccf195702a5cf03f917.webp" alt="右側" width="240">](previews/right_elevation.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+背立面
+
+</td>
+<td width="33.33%" align="center">
+
+左側立面
+
+</td>
+<td width="33.33%" align="center">
+
+右側立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/9631ec1281c5efd1c82f89a3.webp" alt="屋頂" width="240">](previews/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/f057c576fb412fd0c0684358.webp" alt="入口局部" width="240">](previews/corner_detail.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/1524f4d28affbffcae32b53f.webp" alt="後翼局部" width="240">](previews/rear_detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+全屋頂俯視
+
+</td>
+<td width="33.33%" align="center">
+
+圓角入口局部（刻意裁切）
+
+</td>
+<td width="33.33%" align="center">
+
+後翼局部（刻意裁切）
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## 時期、範圍與重要排除
 

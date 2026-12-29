@@ -2,11 +2,72 @@
 
 ## 模型預覽
 
-| 現行模型預覽 | 現行模型預覽 | 現行模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="display/front-640.webp" alt="正面斜視" width="240">](appearance/front.webp)<br>正面斜視 | [<img src="display/source-angle-640.webp" alt="低視角" width="240">](appearance/source-angle.webp)<br>低視角 | [<img src="display/elevation-640.webp" alt="正立面" width="240">](appearance/elevation.webp)<br>正立面 |
-| [<img src="display/rear-640.webp" alt="背面（人工截斷）" width="240">](appearance/rear.webp)<br>背面（人工截斷） | [<img src="display/top-640.webp" alt="俯視（局部）" width="240">](appearance/top.webp)<br>俯視（局部） | [<img src="display/left-640.webp" alt="左側" width="240">](appearance/left.webp)<br>左側 |
-| [<img src="display/right-640.webp" alt="右側" width="240">](appearance/right.webp)<br>右側 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+現行模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+現行模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+現行模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/7acc2612df4c922d91f09473.webp" alt="正面斜視" width="240">](appearance/front.webp)<br>正面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/8c6f70ce8eefc2a955df18e1.webp" alt="低視角" width="240">](appearance/source-angle.webp)<br>低視角
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/d57f08f5405df4e6f846bde0.webp" alt="正立面" width="240">](appearance/elevation.webp)<br>正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/03b3f25c68c695cefa4ff9c5.webp" alt="背面（人工截斷）" width="240">](appearance/rear.webp)<br>背面（人工截斷）
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/d6981936e6499bb9e2d81a3a.webp" alt="俯視（局部）" width="240">](appearance/top.webp)<br>俯視（局部）
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/fb8231eb2c21d92789637b59.webp" alt="左側" width="240">](appearance/left.webp)<br>左側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/74bc6b23314d03326f23f81b.webp" alt="右側" width="240">](appearance/right.webp)<br>右側
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 現行彩色模型
 這是實驗大樓入口門廊暨前兩層立面的局部模型，不是全館。後方、左右與頂端是人工裁切，不代表實景背立面或屋頂。

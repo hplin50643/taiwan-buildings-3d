@@ -14,10 +14,63 @@
 **宮燈教室群既有範圍：** 七棟坡地教室的跨來源有界微縮近似；不是同年復原或實測。數位審核紀錄見隨附報告；是否正式發布以統一發布清單為準。
 
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [<img src="display/tku-palace-classrooms/front-640.webp" alt="正向" width="220">](buildings/tku-palace-classrooms/README.md)<br>**[淡江大學・淡水校本部・宮燈教室群](buildings/tku-palace-classrooms/README.md)**<br>正向 actual STL | [<img src="buildings/tku-maritime-museum/display/front-640.webp" alt="淡江大學海事博物館｜低細節外觀代表模型：實際模型預覽" width="220">](buildings/tku-maritime-museum/display/README.md)<br>**[淡江大學海事博物館｜低細節外觀代表模型](buildings/tku-maritime-museum/README.md)** | [<img src="../../../docs/display/catalog/25071289dbb9f5784c8cbc99-640.webp" alt="淡江大學｜淡水校本部｜書卷廣場竹卷雕塑與舊圓階座：實際模型預覽" width="220">](buildings/tku-scroll-square-monument/README.md)<br>**[淡江大學｜淡水校本部｜書卷廣場竹卷雕塑與舊圓階座](buildings/tku-scroll-square-monument/README.md)** |
-| [<img src="display/tku-shaomo-gymnasium/front-640.webp" alt="紹謨紀念體育館：實際模型預覽" width="220">](buildings/tku-shaomo-gymnasium/README.md)<br>**[紹謨紀念體育館｜2021–2022已裝光電完整地上外觀近似版](buildings/tku-shaomo-gymnasium/README.md)** | [<img src="buildings/tku-history-house-front-facade-segment/display/front-640.webp" alt="淡江大學校史館暨張建邦創辦人紀念館（原瀛苑）主立面截段：實際模型預覽" width="220">](buildings/tku-history-house-front-facade-segment/README.md)<br>**[淡江大學校史館暨張建邦創辦人紀念館（原瀛苑）主立面截段](buildings/tku-history-house-front-facade-segment/README.md)** | [<img src="buildings/tku-shaomo-swimming-hall-facade-segment/display/front-640.webp" alt="淡江大學 紹謨紀念游泳館｜正面立面截段：實際模型預覽" width="220">](buildings/tku-shaomo-swimming-hall-facade-segment/README.md)<br>**[淡江大學 紹謨紀念游泳館｜正面立面截段](buildings/tku-shaomo-swimming-hall-facade-segment/README.md)** |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/0b03d743b9c5a0ed50768619.webp" alt="正向" width="220">](buildings/tku-palace-classrooms/README.md)<br>**[淡江大學・淡水校本部・宮燈教室群](buildings/tku-palace-classrooms/README.md)**<br>正向 actual STL
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/5d1d2e51c48790daaa8cb5cf.webp" alt="淡江大學海事博物館｜低細節外觀代表模型：實際模型預覽" width="220">](buildings/tku-maritime-museum/display/README.md)<br>**[淡江大學海事博物館｜低細節外觀代表模型](buildings/tku-maritime-museum/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/ac6d1d6639ff9cf4d6ba465b.webp" alt="淡江大學｜淡水校本部｜書卷廣場竹卷雕塑與舊圓階座：實際模型預覽" width="220">](buildings/tku-scroll-square-monument/README.md)<br>**[淡江大學｜淡水校本部｜書卷廣場竹卷雕塑與舊圓階座](buildings/tku-scroll-square-monument/README.md)**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/tku-shaomo-gymnasium/front-640.webp" alt="紹謨紀念體育館：實際模型預覽" width="220">](buildings/tku-shaomo-gymnasium/README.md)<br>**[紹謨紀念體育館｜2021–2022已裝光電完整地上外觀近似版](buildings/tku-shaomo-gymnasium/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="buildings/tku-history-house-front-facade-segment/display/front-640.webp" alt="淡江大學校史館暨張建邦創辦人紀念館（原瀛苑）主立面截段：實際模型預覽" width="220">](buildings/tku-history-house-front-facade-segment/README.md)<br>**[淡江大學校史館暨張建邦創辦人紀念館（原瀛苑）主立面截段](buildings/tku-history-house-front-facade-segment/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="buildings/tku-shaomo-swimming-hall-facade-segment/display/front-640.webp" alt="淡江大學 紹謨紀念游泳館｜正面立面截段：實際模型預覽" width="220">](buildings/tku-shaomo-swimming-hall-facade-segment/README.md)<br>**[淡江大學 紹謨紀念游泳館｜正面立面截段](buildings/tku-shaomo-swimming-hall-facade-segment/README.md)**
+
+</td>
+</tr>
+</tbody>
+</table>
 
 [模型、來源與列印限制](buildings/tku-palace-classrooms/README.md) · [數位驗證](buildings/tku-palace-classrooms/QA.md)
 

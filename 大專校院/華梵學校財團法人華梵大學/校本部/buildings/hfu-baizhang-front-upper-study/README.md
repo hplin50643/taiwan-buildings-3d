@@ -4,9 +4,46 @@
 
 ## 模型預覽
 
-| 正面研究截段 | 斜視／人工厚度 | 人工背封與切界 |
-| :---: | :---: | :---: |
-| <img src="previews/front.webp" alt="正面" width="240"> | <img src="previews/oblique.webp" alt="斜視" width="240"> | <img src="previews/artificial-back.webp" alt="人工背面" width="240"> |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+正面研究截段
+
+</th>
+<th width="33.33%" align="center">
+
+斜視／人工厚度
+
+</th>
+<th width="33.33%" align="center">
+
+人工背封與切界
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/9c0c12ae101ebee28b83445d.webp" alt="正面" width="240">](<previews/front.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/3d2e4829bc893543cc0771e7.webp" alt="斜視" width="240">](<previews/oblique.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/8f0671f33e63360c89ff7bb3.webp" alt="人工背面" width="240">](<previews/artificial-back.webp>)
+
+</td>
+</tr>
+</tbody>
+</table>
 
 
 [二進位 STL](model.stl) · [毫米單位 3MF](model.3mf) · [Blender 場景](scene.blend) · [檢查結果](validation.json) · [來源與限制](sources.md)

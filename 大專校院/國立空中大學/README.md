@@ -8,9 +8,42 @@
 
 ## 建築模型圖鑑
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [<img src="../../docs/display/catalog/260c4e4f23dcb9c4bc934554-640.webp" alt="北院正面 actual STL" width="220">](蘆洲校本部/buildings/nou-north-courtyard/display/README.md)<br>**[北院｜紅色防漏坡屋蓋版](蘆洲校本部/buildings/nou-north-courtyard/README.md)**<br>正面 | [<img src="../../docs/display/catalog/cbc4f1338bfed03864271688-640.webp" alt="國立空中大學・壽豐校區・教學大樓（2022 外觀參考）：實際模型預覽" width="220">](壽豐校區/buildings/nou-shoufeng-teaching-2022/README.md)<br>**[國立空中大學・壽豐校區・教學大樓（2022 外觀參考）](壽豐校區/buildings/nou-shoufeng-teaching-2022/README.md)** |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/196d410eb40a0f612330ad9c.webp" alt="北院正面 actual STL" width="220">](蘆洲校本部/buildings/nou-north-courtyard/display/README.md)<br>**[北院｜紅色防漏坡屋蓋版](蘆洲校本部/buildings/nou-north-courtyard/README.md)**<br>正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/cbc4f1338bfed03864271688-640.webp" alt="國立空中大學・壽豐校區・教學大樓（2022 外觀參考）：實際模型預覽" width="220">](壽豐校區/buildings/nou-shoufeng-teaching-2022/README.md)<br>**[國立空中大學・壽豐校區・教學大樓（2022 外觀參考）](壽豐校區/buildings/nou-shoufeng-teaching-2022/README.md)**
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 以下原有調查結語僅指**蘆洲校本部**及該輪調查；不適用於下方新增的壽豐教學大樓。
 

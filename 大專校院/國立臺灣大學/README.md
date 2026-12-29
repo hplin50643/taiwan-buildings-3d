@@ -4,26 +4,331 @@
 
 ## 模型圖鑑
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [<img src="校總區/buildings/ntu-administration/display/front-current-640.webp" alt="第一行政大樓（歷史前棟）" width="220">](校總區/buildings/ntu-administration/display/README.md)<br>**[第一行政大樓（歷史前棟）](校總區/buildings/ntu-administration/display/README.md)** | [<img src="校總區/buildings/ntu-agricultural-exhibition/display/front-current-640.webp" alt="農業陳列館" width="220">](校總區/buildings/ntu-agricultural-exhibition/display/README.md)<br>**[農業陳列館](校總區/buildings/ntu-agricultural-exhibition/display/README.md)** | [<img src="校總區/buildings/ntu-liberal-arts/display/front-640.webp" alt="文學院歷史館舍" width="220">](校總區/buildings/ntu-liberal-arts/README.md)<br>**[文學院歷史館舍](校總區/buildings/ntu-liberal-arts/README.md)** |
-| [<img src="校總區/buildings/ntu-main-library/display/preview-640.webp" alt="總圖書館" width="220">](校總區/buildings/ntu-main-library/README.md)<br>**[總圖書館](校總區/buildings/ntu-main-library/README.md)** | [<img src="校總區/buildings/ntu-old-main-library/display/front-640.webp" alt="舊總圖書館／校史館（歷史前棟）" width="220">](校總區/buildings/ntu-old-main-library/README.md)<br>**[舊總圖書館／校史館（歷史前棟）](校總區/buildings/ntu-old-main-library/README.md)** | [<img src="校總區/buildings/ntu-boya-lecture/display/preview-640.webp" alt="博雅教學館" width="220">](校總區/buildings/ntu-boya-lecture/README.md)<br>**[博雅教學館](校總區/buildings/ntu-boya-lecture/README.md)** |
-| [<img src="校總區/buildings/ntu-first-student-center/display/front-current-640.webp" alt="第一學生活動中心（歷史前棟）" width="220">](校總區/buildings/ntu-first-student-center/display/README.md)<br>**[第一學生活動中心（歷史前棟）](校總區/buildings/ntu-first-student-center/display/README.md)** | [<img src="校總區/buildings/ntu-new-moon-pavilion/display/preview-640.webp" alt="新月台" width="220">](校總區/buildings/ntu-new-moon-pavilion/README.md)<br>**[新月台](校總區/buildings/ntu-new-moon-pavilion/README.md)**<br>[局部材色3MF](校總區/buildings/ntu-new-moon-pavilion/appearance.3mf) · [範圍與限制](校總區/buildings/ntu-new-moon-pavilion/README.md) · [原檔清單勘誤](校總區/buildings/ntu-new-moon-pavilion/FILE-INVENTORY-CORRECTION.md) | [<img src="校總區/buildings/ntu-putong-lecture/display/front-640.webp" alt="普通教學館" width="220">](校總區/buildings/ntu-putong-lecture/README.md)<br>**[普通教學館](校總區/buildings/ntu-putong-lecture/README.md)** |
-| [<img src="../../docs/display/catalog/ebbbda97056bee584a2e9fe9-640.webp" alt="綜合體育館" width="220">](校總區/buildings/ntu-sports-center/display/README.md)<br>**[綜合體育館](校總區/buildings/ntu-sports-center/display/README.md)** | [<img src="校總區/buildings/ntu-electrical-engineering-one/display/front-640.webp" alt="電機一館（主要前棟）" width="220">](校總區/buildings/ntu-electrical-engineering-one/README.md)<br>**[電機一館（主要前棟）](校總區/buildings/ntu-electrical-engineering-one/README.md)** | [<img src="校總區/buildings/ntu-old-gymnasium/display/front-current-640.webp" alt="舊體育館" width="220">](校總區/buildings/ntu-old-gymnasium/display/README.md)<br>**[舊體育館](校總區/buildings/ntu-old-gymnasium/display/README.md)** |
-| [<img src="校總區/buildings/ntu-xinsheng-lecture/display/preview-640.webp" alt="新生教學館" width="220">](校總區/buildings/ntu-xinsheng-lecture/README.md)<br>**[新生教學館](校總區/buildings/ntu-xinsheng-lecture/README.md)** | [<img src="校總區/buildings/ntu-agronomy/display/front-current-640.webp" alt="農藝館" width="220">](校總區/buildings/ntu-agronomy/display/README.md)<br>**[農藝館](校總區/buildings/ntu-agronomy/display/README.md)** | [<img src="校總區/buildings/ntu-biochemical-sciences-front/display/front-640.webp" alt="生化科學研究所（歷史前棟）" width="220">](校總區/buildings/ntu-biochemical-sciences-front/README.md)<br>**[生化科學研究所（歷史前棟）](校總區/buildings/ntu-biochemical-sciences-front/README.md)** |
-| [<img src="校總區/buildings/ntu-engineering-museum-retained/display/front-640.webp" alt="工學博物館（修復保留館體）" width="220">](校總區/buildings/ntu-engineering-museum-retained/README.md)<br>**[工學博物館（修復保留館體）](校總區/buildings/ntu-engineering-museum-retained/README.md)** | [<img src="校總區/buildings/ntu-applied-mechanics-front/display/preview-640.webp" alt="應用力學研究大樓（主要前棟）" width="220">](校總區/buildings/ntu-applied-mechanics-front/README.md)<br>**[應用力學研究大樓（主要前棟）](校總區/buildings/ntu-applied-mechanics-front/README.md)**<br>[彩色3MF](校總區/buildings/ntu-applied-mechanics-front/appearance.3mf) · [材色範圍](校總區/buildings/ntu-applied-mechanics-front/README.md) | [<img src="校總區/buildings/ntu-library-information-science/appearance/display/front-640.webp" alt="圖書資訊學系館" width="220">](校總區/buildings/ntu-library-information-science/README.md)<br>**[圖書資訊學系館](校總區/buildings/ntu-library-information-science/README.md)** |
-| [<img src="竹北校區/buildings/ntu-bizhen-hall/display/preview-640.webp" alt="碧禎館" width="220">](竹北校區/buildings/ntu-bizhen-hall/display/README.md)<br>**[碧禎館](竹北校區/buildings/ntu-bizhen-hall/README.md)**<br>[局部材色3MF](竹北校區/buildings/ntu-bizhen-hall/appearance.3mf) · [範圍與限制](竹北校區/buildings/ntu-bizhen-hall/README.md) | [<img src="校總區/buildings/ntu-esoe-wave-entrance/appearance/display/front-640.webp" alt="工程科學及海洋工程學系館（五波浪入口段）" width="220">](校總區/buildings/ntu-esoe-wave-entrance/README.md)<br>**[工程科學及海洋工程學系館（五波浪入口段）](校總區/buildings/ntu-esoe-wave-entrance/README.md)** | [<img src="校總區/buildings/ntu-veterinary-one/display/preview-640.webp" alt="獸醫一館" width="220">](校總區/buildings/ntu-veterinary-one/README.md)<br>**[獸醫一館](校總區/buildings/ntu-veterinary-one/README.md)**<br>[彩色3MF](校總區/buildings/ntu-veterinary-one/appearance.3mf) · [材色範圍](校總區/buildings/ntu-veterinary-one/README.md) |
-| [<img src="校總區/buildings/ntu-yen-tjing-ling-center/appearance/display/front-640.webp" alt="嚴慶齡工業研究中心" width="220">](校總區/buildings/ntu-yen-tjing-ling-center/README.md)<br>**[嚴慶齡工業研究中心](校總區/buildings/ntu-yen-tjing-ling-center/README.md)** | [<img src="校總區/buildings/ntu-mingda-hall/display/preview-640.webp" alt="明達館（電機四館）" width="220">](校總區/buildings/ntu-mingda-hall/README.md)<br>**[明達館（電機四館）](校總區/buildings/ntu-mingda-hall/README.md)** | [<img src="校總區/buildings/ntu-national-development/display/preview-640.webp" alt="國家發展所大樓" width="220">](校總區/buildings/ntu-national-development/README.md)<br>**[國家發展所大樓](校總區/buildings/ntu-national-development/README.md)**<br>[彩色3MF](校總區/buildings/ntu-national-development/appearance.3mf) · [材色範圍](校總區/buildings/ntu-national-development/README.md) |
-| [<img src="雲林校區/buildings/ntu-chuhe-hall/appearance/display/front-640.webp" alt="鋤禾館（雲林分部農業育成推廣中心）" width="220">](雲林校區/buildings/ntu-chuhe-hall/README.md)<br>**[鋤禾館（雲林分部農業育成推廣中心）](雲林校區/buildings/ntu-chuhe-hall/README.md)** | [<img src="校總區/display/ntu-electrical-engineering-two/preview-640.webp" alt="電機二館（主立面量體）" width="220">](校總區/display/ntu-electrical-engineering-two/README.md)<br>**[電機二館（主立面量體）](校總區/buildings/ntu-electrical-engineering-two/README.md)**<br>[彩色3MF](校總區/buildings/ntu-electrical-engineering-two/appearance.3mf) · [材色範圍](校總區/buildings/ntu-electrical-engineering-two/README.md) | [<img src="校總區/buildings/ntu-sociology-social-work/display/front-640.webp" alt="社會及社工館" width="220">](校總區/buildings/ntu-sociology-social-work/README.md)<br>**[社會及社工館](校總區/buildings/ntu-sociology-social-work/README.md)**<br>[局部材色3MF](校總區/buildings/ntu-sociology-social-work/model-colored.3mf) · [範圍與限制](校總區/buildings/ntu-sociology-social-work/README.md) |
-| [<img src="校總區/buildings/ntu-tomatake-hall/appearance/display/front-640.webp" alt="知武館" width="220">](校總區/buildings/ntu-tomatake-hall/README.md)<br>**[知武館](校總區/buildings/ntu-tomatake-hall/README.md)** | [<img src="城中校區/buildings/ntu-medical-humanities-museum/appearance/display/front-640.webp" alt="醫學人文博物館（中央樓及西翼外部量體）" width="220">](城中校區/buildings/ntu-medical-humanities-museum/README.md)<br>**[醫學人文博物館（中央樓及西翼外部量體）](城中校區/buildings/ntu-medical-humanities-museum/README.md)** | [<img src="校總區/buildings/ntu-atmospheric-science-b/display/preview-640.webp" alt="大氣科學館B館" width="220">](校總區/buildings/ntu-atmospheric-science-b/README.md)<br>**[大氣科學館B館](校總區/buildings/ntu-atmospheric-science-b/README.md)**<br>[彩色3MF](校總區/buildings/ntu-atmospheric-science-b/appearance.3mf) · [材色範圍](校總區/buildings/ntu-atmospheric-science-b/README.md) |
-| [<img src="校總區/buildings/ntu-geology-front/appearance/display/front-640.webp" alt="地質科學館（三層前棟）" width="220">](校總區/buildings/ntu-geology-front/README.md)<br>**[地質科學館（三層前棟）](校總區/buildings/ntu-geology-front/README.md)** | [<img src="校總區/buildings/ntu-herbarium-main/appearance/display/front-640.webp" alt="植物標本館（主館）" width="220">](校總區/buildings/ntu-herbarium-main/README.md)<br>**[植物標本館（主館）](校總區/buildings/ntu-herbarium-main/README.md)** | [<img src="校總區/buildings/ntu-iso-cottage-pre-restoration/appearance/display/front-640.webp" alt="磯永吉紀念室（修繕前外觀）" width="220">](校總區/buildings/ntu-iso-cottage-pre-restoration/README.md)<br>**[磯永吉紀念室（修繕前外觀）](校總區/buildings/ntu-iso-cottage-pre-restoration/README.md)** |
-| [<img src="校總區/buildings/ntu-meteorology-a/display/preview-640.webp" alt="氣象館A館" width="220">](校總區/buildings/ntu-meteorology-a/README.md)<br>**[氣象館A館](校總區/buildings/ntu-meteorology-a/README.md)**<br>[彩色3MF](校總區/buildings/ntu-meteorology-a/appearance.3mf) · [材色範圍](校總區/buildings/ntu-meteorology-a/README.md) | [<img src="校總區/buildings/ntu-food-science-front/appearance/display/front-640.webp" alt="食品科技館（原館前部）" width="220">](校總區/buildings/ntu-food-science-front/README.md)<br>**[食品科技館（原館前部）](校總區/buildings/ntu-food-science-front/README.md)** | [<img src="校總區/buildings/ntu-geography-front/display/front-current-640.webp" alt="地理館（前部）" width="220">](校總區/buildings/ntu-geography-front/display/README.md)<br>**[地理館（前部）](校總區/buildings/ntu-geography-front/display/README.md)** |
-| [<img src="校總區/buildings/ntu-geological-specimen-cottage/display/front-current-640.webp" alt="地質標本館小屋" width="220">](校總區/buildings/ntu-geological-specimen-cottage/display/README.md)<br>**[地質標本館小屋](校總區/buildings/ntu-geological-specimen-cottage/display/README.md)** | [<img src="校總區/buildings/ntu-language-front/appearance/display/front-640.webp" alt="語文大樓（前部）" width="220">](校總區/buildings/ntu-language-front/README.md)<br>**[語文大樓（前部）](校總區/buildings/ntu-language-front/README.md)** | [<img src="校總區/buildings/ntu-linze-main/display/preview-640.webp" alt="霖澤館（主棟）" width="220">](校總區/buildings/ntu-linze-main/display/README.md)<br>**[霖澤館（主棟）](校總區/buildings/ntu-linze-main/README.md)** · [WebP 預覽](校總區/buildings/ntu-linze-main/display/README.md) |
-| [<img src="校總區/buildings/ntu-wancai-main/display/preview-current-640.webp" alt="萬才館（主棟與前階梯段）" width="220">](校總區/buildings/ntu-wancai-main/display/README.md)<br>**[萬才館（主棟與前階梯段）](校總區/buildings/ntu-wancai-main/display/README.md)**<br>[局部材色3MF](校總區/buildings/ntu-wancai-main/appearance.3mf) · [範圍與限制](校總區/buildings/ntu-wancai-main/display/README.md) | [<img src="校總區/buildings/ntu-bory-hall/display/front-current-640.webp" alt="博理館" width="220">](校總區/buildings/ntu-bory-hall/display/README.md)<br>**[博理館](校總區/buildings/ntu-bory-hall/display/README.md)** | [<img src="校總區/buildings/ntu-chemical-engineering-entry/display/preview-current-640.webp" alt="化學工程館正門入口段" width="220">](校總區/buildings/ntu-chemical-engineering-entry/display/README.md)<br>**[化學工程館正門入口段](校總區/buildings/ntu-chemical-engineering-entry/display/README.md)**<br>[彩色3MF](校總區/buildings/ntu-chemical-engineering-entry/appearance.3mf) · [材色範圍](校總區/buildings/ntu-chemical-engineering-entry/display/README.md) |
-| [<img src="校總區/buildings/ntu-social-sciences-main/display/preview-640.webp" alt="社會科學院主棟" width="220">](校總區/buildings/ntu-social-sciences-main/display/README.md)<br>**[社會科學院主棟](校總區/buildings/ntu-social-sciences-main/README.md)** · [WebP 預覽](校總區/buildings/ntu-social-sciences-main/display/README.md)<br>[局部材色3MF](校總區/buildings/ntu-social-sciences-main/appearance.3mf) · [範圍與限制](校總區/buildings/ntu-social-sciences-main/README.md) | [<img src="校總區/buildings/ntu-historic-gate-front-segment/previews/front-640.webp" alt="國立臺灣大學歷史校門：弧形前牆與內側雙行人門段：實際模型預覽" width="220">](校總區/buildings/ntu-historic-gate-front-segment/README.md)<br>**[國立臺灣大學歷史校門：弧形前牆與內側雙行人門段](校總區/buildings/ntu-historic-gate-front-segment/README.md)** | [<img src="校總區/buildings/ntu-fu-bell-pavilion/display/front-640.webp" alt="國立臺灣大學｜傅鐘鐘亭：實際模型預覽" width="220">](校總區/buildings/ntu-fu-bell-pavilion/README.md)<br>**[國立臺灣大學｜傅鐘鐘亭](校總區/buildings/ntu-fu-bell-pavilion/README.md)** |
-| [<img src="校總區/buildings/ntu-si-nian-memorial-hall/display/front-640.webp" alt="國立臺灣大學｜傅園斯年堂：實際模型預覽" width="220">](校總區/buildings/ntu-si-nian-memorial-hall/README.md)<br>**[國立臺灣大學｜傅園斯年堂](校總區/buildings/ntu-si-nian-memorial-hall/README.md)** | [<img src="城中校區/buildings/ntu-hospital-bam-wood-hut-2018/display/front-640.webp" alt="臺大醫院國際會議中心前廣場｜竹木隧道 Bam-Wood Hut（2018）：實際模型預覽" width="220">](城中校區/buildings/ntu-hospital-bam-wood-hut-2018/README.md)<br>**[臺大醫院國際會議中心前廣場｜竹木隧道 Bam-Wood Hut（2018）](城中校區/buildings/ntu-hospital-bam-wood-hut-2018/README.md)** | [<img src="溪頭實驗林/buildings/ntu-xitou-tree-song/display/front-640.webp" alt="臺灣大學溪頭實驗林｜樹之歌木屋（2019）：實際模型預覽" width="220">](溪頭實驗林/buildings/ntu-xitou-tree-song/README.md)<br>**[臺灣大學溪頭實驗林｜樹之歌木屋（2019）](溪頭實驗林/buildings/ntu-xitou-tree-song/README.md)** |
-| [<img src="../../docs/display/catalog/deb4b11eeb9bfe50e7512f96-640.webp" alt="銀杏橋（2017竣工外觀近似）：實際模型預覽" width="220">](溪頭實驗林/buildings/ntu-xitou-ginkgo-bridge-2017/README.md)<br>**[銀杏橋（2017竣工外觀近似）](溪頭實驗林/buildings/ntu-xitou-ginkgo-bridge-2017/README.md)** | [<img src="校總區/buildings/ntu-odeum/display/front-640.webp" alt="國立臺灣大學雅頌坊｜全外觀近似模型：實際模型預覽" width="220">](校總區/buildings/ntu-odeum/README.md)<br>**[國立臺灣大學雅頌坊｜全外觀近似模型](校總區/buildings/ntu-odeum/README.md)** | [<img src="校總區/buildings/ntu-luming-main-historical/display/front-640.webp" alt="臺大鹿鳴堂主館 — 歷史外觀近似：實際模型預覽" width="220">](校總區/buildings/ntu-luming-main-historical/README.md)<br>**[臺大鹿鳴堂主館 — 歷史外觀近似](校總區/buildings/ntu-luming-main-historical/README.md)** |
-| [<img src="校總區/buildings/ntu-xiaofu-historic/display/front-640.webp" alt="臺大小福樓：1981–1986 年歷史外觀簡化模型：實際模型預覽" width="220">](校總區/buildings/ntu-xiaofu-historic/README.md)<br>**[臺大小福樓：1981–1986 年歷史外觀簡化模型](校總區/buildings/ntu-xiaofu-historic/README.md)** | [<img src="校總區/buildings/ntu-scholar-residence-two-rows-1965-design/display/preview-640.webp" alt="臺大1965本期兩列住宅歷史設計，展示排列非基地配置，非現況" width="220">](校總區/buildings/ntu-scholar-residence-two-rows-1965-design/README.md)<br>**[乙種／回國學人宿舍｜1965本期兩列歷史設計](校總區/buildings/ntu-scholar-residence-two-rows-1965-design/README.md)**<br>[STL](校總區/buildings/ntu-scholar-residence-two-rows-1965-design/model.stl) · [現版設計色 3MF](校總區/buildings/ntu-scholar-residence-two-rows-1965-design/appearance.3mf) · [Blender](校總區/buildings/ntu-scholar-residence-two-rows-1965-design/scene.blend)<br>[範圍與限制](校總區/buildings/ntu-scholar-residence-two-rows-1965-design/README.md) · [校驗版本與原檔說明](校總區/buildings/ntu-scholar-residence-two-rows-1965-design/CHECKSUM-SCOPE.md) |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/3e1733bd5f91ca8a3d5fdd80.webp" alt="第一行政大樓（歷史前棟）" width="220">](校總區/buildings/ntu-administration/display/README.md)<br>**[第一行政大樓（歷史前棟）](校總區/buildings/ntu-administration/display/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/3d117a258e7e12603ad4891b.webp" alt="農業陳列館" width="220">](校總區/buildings/ntu-agricultural-exhibition/display/README.md)<br>**[農業陳列館](校總區/buildings/ntu-agricultural-exhibition/display/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/62165aadd3926c568ced80f8.webp" alt="文學院歷史館舍" width="220">](校總區/buildings/ntu-liberal-arts/README.md)<br>**[文學院歷史館舍](校總區/buildings/ntu-liberal-arts/README.md)**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="校總區/buildings/ntu-main-library/display/preview-640.webp" alt="總圖書館" width="220">](校總區/buildings/ntu-main-library/README.md)<br>**[總圖書館](校總區/buildings/ntu-main-library/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/df924ae3a03bb91adab70a06.webp" alt="舊總圖書館／校史館（歷史前棟）" width="220">](校總區/buildings/ntu-old-main-library/README.md)<br>**[舊總圖書館／校史館（歷史前棟）](校總區/buildings/ntu-old-main-library/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="校總區/buildings/ntu-boya-lecture/display/preview-640.webp" alt="博雅教學館" width="220">](校總區/buildings/ntu-boya-lecture/README.md)<br>**[博雅教學館](校總區/buildings/ntu-boya-lecture/README.md)**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/633b393284474f66d539596b.webp" alt="第一學生活動中心（歷史前棟）" width="220">](校總區/buildings/ntu-first-student-center/display/README.md)<br>**[第一學生活動中心（歷史前棟）](校總區/buildings/ntu-first-student-center/display/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="校總區/buildings/ntu-new-moon-pavilion/display/preview-640.webp" alt="新月台" width="220">](校總區/buildings/ntu-new-moon-pavilion/README.md)<br>**[新月台](校總區/buildings/ntu-new-moon-pavilion/README.md)**<br>[局部材色3MF](校總區/buildings/ntu-new-moon-pavilion/appearance.3mf) · [範圍與限制](校總區/buildings/ntu-new-moon-pavilion/README.md) · [原檔清單勘誤](校總區/buildings/ntu-new-moon-pavilion/FILE-INVENTORY-CORRECTION.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/19a173d9284363b673e8cd92.webp" alt="普通教學館" width="220">](校總區/buildings/ntu-putong-lecture/README.md)<br>**[普通教學館](校總區/buildings/ntu-putong-lecture/README.md)**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/0417670a7dfc502715f67f23.webp" alt="綜合體育館" width="220">](校總區/buildings/ntu-sports-center/display/README.md)<br>**[綜合體育館](校總區/buildings/ntu-sports-center/display/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/a7cf995e0f24291071464095.webp" alt="電機一館（主要前棟）" width="220">](校總區/buildings/ntu-electrical-engineering-one/README.md)<br>**[電機一館（主要前棟）](校總區/buildings/ntu-electrical-engineering-one/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/ce9bbfe77604d4c5b28f739b.webp" alt="舊體育館" width="220">](校總區/buildings/ntu-old-gymnasium/display/README.md)<br>**[舊體育館](校總區/buildings/ntu-old-gymnasium/display/README.md)**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="校總區/buildings/ntu-xinsheng-lecture/display/preview-640.webp" alt="新生教學館" width="220">](校總區/buildings/ntu-xinsheng-lecture/README.md)<br>**[新生教學館](校總區/buildings/ntu-xinsheng-lecture/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/ed5808b65316e65afb481220.webp" alt="農藝館" width="220">](校總區/buildings/ntu-agronomy/display/README.md)<br>**[農藝館](校總區/buildings/ntu-agronomy/display/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/a0f9e9068a1fdb2b6dc9bfbf.webp" alt="生化科學研究所（歷史前棟）" width="220">](校總區/buildings/ntu-biochemical-sciences-front/README.md)<br>**[生化科學研究所（歷史前棟）](校總區/buildings/ntu-biochemical-sciences-front/README.md)**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/3a82a2bf826bc7f077c5b195.webp" alt="工學博物館（修復保留館體）" width="220">](校總區/buildings/ntu-engineering-museum-retained/README.md)<br>**[工學博物館（修復保留館體）](校總區/buildings/ntu-engineering-museum-retained/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="校總區/buildings/ntu-applied-mechanics-front/display/preview-640.webp" alt="應用力學研究大樓（主要前棟）" width="220">](校總區/buildings/ntu-applied-mechanics-front/README.md)<br>**[應用力學研究大樓（主要前棟）](校總區/buildings/ntu-applied-mechanics-front/README.md)**<br>[彩色3MF](校總區/buildings/ntu-applied-mechanics-front/appearance.3mf) · [材色範圍](校總區/buildings/ntu-applied-mechanics-front/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/501fff5db73edeb367250bb7.webp" alt="圖書資訊學系館" width="220">](校總區/buildings/ntu-library-information-science/README.md)<br>**[圖書資訊學系館](校總區/buildings/ntu-library-information-science/README.md)**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="竹北校區/buildings/ntu-bizhen-hall/display/preview-640.webp" alt="碧禎館" width="220">](竹北校區/buildings/ntu-bizhen-hall/display/README.md)<br>**[碧禎館](竹北校區/buildings/ntu-bizhen-hall/README.md)**<br>[局部材色3MF](竹北校區/buildings/ntu-bizhen-hall/appearance.3mf) · [範圍與限制](竹北校區/buildings/ntu-bizhen-hall/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/6c46eb971fec3136d4019387.webp" alt="工程科學及海洋工程學系館（五波浪入口段）" width="220">](校總區/buildings/ntu-esoe-wave-entrance/README.md)<br>**[工程科學及海洋工程學系館（五波浪入口段）](校總區/buildings/ntu-esoe-wave-entrance/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="校總區/buildings/ntu-veterinary-one/display/preview-640.webp" alt="獸醫一館" width="220">](校總區/buildings/ntu-veterinary-one/README.md)<br>**[獸醫一館](校總區/buildings/ntu-veterinary-one/README.md)**<br>[彩色3MF](校總區/buildings/ntu-veterinary-one/appearance.3mf) · [材色範圍](校總區/buildings/ntu-veterinary-one/README.md)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/68fd9ed1162c383037beb2d7.webp" alt="嚴慶齡工業研究中心" width="220">](校總區/buildings/ntu-yen-tjing-ling-center/README.md)<br>**[嚴慶齡工業研究中心](校總區/buildings/ntu-yen-tjing-ling-center/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="校總區/buildings/ntu-mingda-hall/display/preview-640.webp" alt="明達館（電機四館）" width="220">](校總區/buildings/ntu-mingda-hall/README.md)<br>**[明達館（電機四館）](校總區/buildings/ntu-mingda-hall/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="校總區/buildings/ntu-national-development/display/preview-640.webp" alt="國家發展所大樓" width="220">](校總區/buildings/ntu-national-development/README.md)<br>**[國家發展所大樓](校總區/buildings/ntu-national-development/README.md)**<br>[彩色3MF](校總區/buildings/ntu-national-development/appearance.3mf) · [材色範圍](校總區/buildings/ntu-national-development/README.md)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/6dd06e4fa7647658fcc54a24.webp" alt="鋤禾館（雲林分部農業育成推廣中心）" width="220">](雲林校區/buildings/ntu-chuhe-hall/README.md)<br>**[鋤禾館（雲林分部農業育成推廣中心）](雲林校區/buildings/ntu-chuhe-hall/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="校總區/display/ntu-electrical-engineering-two/preview-640.webp" alt="電機二館（主立面量體）" width="220">](校總區/display/ntu-electrical-engineering-two/README.md)<br>**[電機二館（主立面量體）](校總區/buildings/ntu-electrical-engineering-two/README.md)**<br>[彩色3MF](校總區/buildings/ntu-electrical-engineering-two/appearance.3mf) · [材色範圍](校總區/buildings/ntu-electrical-engineering-two/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="校總區/buildings/ntu-sociology-social-work/display/front-640.webp" alt="社會及社工館" width="220">](校總區/buildings/ntu-sociology-social-work/README.md)<br>**[社會及社工館](校總區/buildings/ntu-sociology-social-work/README.md)**<br>[局部材色3MF](校總區/buildings/ntu-sociology-social-work/model-colored.3mf) · [範圍與限制](校總區/buildings/ntu-sociology-social-work/README.md)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/5d1adfde46f298168595a71b.webp" alt="知武館" width="220">](校總區/buildings/ntu-tomatake-hall/README.md)<br>**[知武館](校總區/buildings/ntu-tomatake-hall/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/def4ebe37db7234e168ccd43.webp" alt="醫學人文博物館（中央樓及西翼外部量體）" width="220">](城中校區/buildings/ntu-medical-humanities-museum/README.md)<br>**[醫學人文博物館（中央樓及西翼外部量體）](城中校區/buildings/ntu-medical-humanities-museum/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="校總區/buildings/ntu-atmospheric-science-b/display/preview-640.webp" alt="大氣科學館B館" width="220">](校總區/buildings/ntu-atmospheric-science-b/README.md)<br>**[大氣科學館B館](校總區/buildings/ntu-atmospheric-science-b/README.md)**<br>[彩色3MF](校總區/buildings/ntu-atmospheric-science-b/appearance.3mf) · [材色範圍](校總區/buildings/ntu-atmospheric-science-b/README.md)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/4ff4baac76f31ed9de27dd15.webp" alt="地質科學館（三層前棟）" width="220">](校總區/buildings/ntu-geology-front/README.md)<br>**[地質科學館（三層前棟）](校總區/buildings/ntu-geology-front/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/205d905077ec08da699840c2.webp" alt="植物標本館（主館）" width="220">](校總區/buildings/ntu-herbarium-main/README.md)<br>**[植物標本館（主館）](校總區/buildings/ntu-herbarium-main/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/928e0942edc07d394184cf1f.webp" alt="磯永吉紀念室（修繕前外觀）" width="220">](校總區/buildings/ntu-iso-cottage-pre-restoration/README.md)<br>**[磯永吉紀念室（修繕前外觀）](校總區/buildings/ntu-iso-cottage-pre-restoration/README.md)**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="校總區/buildings/ntu-meteorology-a/display/preview-640.webp" alt="氣象館A館" width="220">](校總區/buildings/ntu-meteorology-a/README.md)<br>**[氣象館A館](校總區/buildings/ntu-meteorology-a/README.md)**<br>[彩色3MF](校總區/buildings/ntu-meteorology-a/appearance.3mf) · [材色範圍](校總區/buildings/ntu-meteorology-a/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/e12c9638bf8de4a0aa71ace8.webp" alt="食品科技館（原館前部）" width="220">](校總區/buildings/ntu-food-science-front/README.md)<br>**[食品科技館（原館前部）](校總區/buildings/ntu-food-science-front/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/aef9352ff1c98a2538523462.webp" alt="地理館（前部）" width="220">](校總區/buildings/ntu-geography-front/display/README.md)<br>**[地理館（前部）](校總區/buildings/ntu-geography-front/display/README.md)**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/0fb79d3c4e60285c5841e5c2.webp" alt="地質標本館小屋" width="220">](校總區/buildings/ntu-geological-specimen-cottage/display/README.md)<br>**[地質標本館小屋](校總區/buildings/ntu-geological-specimen-cottage/display/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/72dcd2559e3b215d5ff09940.webp" alt="語文大樓（前部）" width="220">](校總區/buildings/ntu-language-front/README.md)<br>**[語文大樓（前部）](校總區/buildings/ntu-language-front/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="校總區/buildings/ntu-linze-main/display/preview-640.webp" alt="霖澤館（主棟）" width="220">](校總區/buildings/ntu-linze-main/display/README.md)<br>**[霖澤館（主棟）](校總區/buildings/ntu-linze-main/README.md)** · [WebP 預覽](校總區/buildings/ntu-linze-main/display/README.md)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="校總區/buildings/ntu-wancai-main/display/preview-current-640.webp" alt="萬才館（主棟與前階梯段）" width="220">](校總區/buildings/ntu-wancai-main/display/README.md)<br>**[萬才館（主棟與前階梯段）](校總區/buildings/ntu-wancai-main/display/README.md)**<br>[局部材色3MF](校總區/buildings/ntu-wancai-main/appearance.3mf) · [範圍與限制](校總區/buildings/ntu-wancai-main/display/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/8be4d7fc7fc4932f58163332.webp" alt="博理館" width="220">](校總區/buildings/ntu-bory-hall/display/README.md)<br>**[博理館](校總區/buildings/ntu-bory-hall/display/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="校總區/buildings/ntu-chemical-engineering-entry/display/preview-current-640.webp" alt="化學工程館正門入口段" width="220">](校總區/buildings/ntu-chemical-engineering-entry/display/README.md)<br>**[化學工程館正門入口段](校總區/buildings/ntu-chemical-engineering-entry/display/README.md)**<br>[彩色3MF](校總區/buildings/ntu-chemical-engineering-entry/appearance.3mf) · [材色範圍](校總區/buildings/ntu-chemical-engineering-entry/display/README.md)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="校總區/buildings/ntu-social-sciences-main/display/preview-640.webp" alt="社會科學院主棟" width="220">](校總區/buildings/ntu-social-sciences-main/display/README.md)<br>**[社會科學院主棟](校總區/buildings/ntu-social-sciences-main/README.md)** · [WebP 預覽](校總區/buildings/ntu-social-sciences-main/display/README.md)<br>[局部材色3MF](校總區/buildings/ntu-social-sciences-main/appearance.3mf) · [範圍與限制](校總區/buildings/ntu-social-sciences-main/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/3ab889311d3a64ec39fbdf86.webp" alt="國立臺灣大學歷史校門：弧形前牆與內側雙行人門段：實際模型預覽" width="220">](校總區/buildings/ntu-historic-gate-front-segment/README.md)<br>**[國立臺灣大學歷史校門：弧形前牆與內側雙行人門段](校總區/buildings/ntu-historic-gate-front-segment/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/a484a4cec2e064abb63df3c6.webp" alt="國立臺灣大學｜傅鐘鐘亭：實際模型預覽" width="220">](校總區/buildings/ntu-fu-bell-pavilion/README.md)<br>**[國立臺灣大學｜傅鐘鐘亭](校總區/buildings/ntu-fu-bell-pavilion/README.md)**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/2fe58d7413761b50fc886925.webp" alt="國立臺灣大學｜傅園斯年堂：實際模型預覽" width="220">](校總區/buildings/ntu-si-nian-memorial-hall/README.md)<br>**[國立臺灣大學｜傅園斯年堂](校總區/buildings/ntu-si-nian-memorial-hall/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/3731e18b689ae306f59b13d9.webp" alt="臺大醫院國際會議中心前廣場｜竹木隧道 Bam-Wood Hut（2018）：實際模型預覽" width="220">](城中校區/buildings/ntu-hospital-bam-wood-hut-2018/README.md)<br>**[臺大醫院國際會議中心前廣場｜竹木隧道 Bam-Wood Hut（2018）](城中校區/buildings/ntu-hospital-bam-wood-hut-2018/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/a6ed3419bedcc458c31c30fe.webp" alt="臺灣大學溪頭實驗林｜樹之歌木屋（2019）：實際模型預覽" width="220">](溪頭實驗林/buildings/ntu-xitou-tree-song/README.md)<br>**[臺灣大學溪頭實驗林｜樹之歌木屋（2019）](溪頭實驗林/buildings/ntu-xitou-tree-song/README.md)**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/0ed73fbefa06a722cac8f448.webp" alt="銀杏橋（2017竣工外觀近似）：實際模型預覽" width="220">](溪頭實驗林/buildings/ntu-xitou-ginkgo-bridge-2017/README.md)<br>**[銀杏橋（2017竣工外觀近似）](溪頭實驗林/buildings/ntu-xitou-ginkgo-bridge-2017/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="校總區/buildings/ntu-odeum/display/front-640.webp" alt="國立臺灣大學雅頌坊｜全外觀近似模型：實際模型預覽" width="220">](校總區/buildings/ntu-odeum/README.md)<br>**[國立臺灣大學雅頌坊｜全外觀近似模型](校總區/buildings/ntu-odeum/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="校總區/buildings/ntu-luming-main-historical/display/front-640.webp" alt="臺大鹿鳴堂主館 — 歷史外觀近似：實際模型預覽" width="220">](校總區/buildings/ntu-luming-main-historical/README.md)<br>**[臺大鹿鳴堂主館 — 歷史外觀近似](校總區/buildings/ntu-luming-main-historical/README.md)**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="校總區/buildings/ntu-xiaofu-historic/display/front-640.webp" alt="臺大小福樓：1981–1986 年歷史外觀簡化模型：實際模型預覽" width="220">](校總區/buildings/ntu-xiaofu-historic/README.md)<br>**[臺大小福樓：1981–1986 年歷史外觀簡化模型](校總區/buildings/ntu-xiaofu-historic/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="校總區/buildings/ntu-scholar-residence-two-rows-1965-design/display/preview-640.webp" alt="臺大1965本期兩列住宅歷史設計，展示排列非基地配置，非現況" width="220">](校總區/buildings/ntu-scholar-residence-two-rows-1965-design/README.md)<br>**[乙種／回國學人宿舍｜1965本期兩列歷史設計](校總區/buildings/ntu-scholar-residence-two-rows-1965-design/README.md)**<br>[STL](校總區/buildings/ntu-scholar-residence-two-rows-1965-design/model.stl) · [現版設計色 3MF](校總區/buildings/ntu-scholar-residence-two-rows-1965-design/appearance.3mf) · [Blender](校總區/buildings/ntu-scholar-residence-two-rows-1965-design/scene.blend)<br>[範圍與限制](校總區/buildings/ntu-scholar-residence-two-rows-1965-design/README.md) · [校驗版本與原檔說明](校總區/buildings/ntu-scholar-residence-two-rows-1965-design/CHECKSUM-SCOPE.md)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 本校 **53 套**，其中校總區分類 **47 套**；套件數不等於整棟建築數，非全校完成。
 

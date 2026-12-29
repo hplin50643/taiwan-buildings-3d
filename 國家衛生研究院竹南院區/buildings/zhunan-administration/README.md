@@ -2,9 +2,42 @@
 
 ## 模型預覽
 
-| 視角 | 視角 | 視角 |
-| :---: | :---: | :---: |
-| <img src="appearance/previews/front.webp" alt="現行正面" width="240"><br>北側與入口柱廊 | <img src="appearance/previews/rear.webp" alt="現行背面" width="240"><br>背面：未知部分中性 | |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/fa38dec60890e68cb1150817.webp" alt="現行正面" width="240">](<appearance/previews/front.webp>)<br>北側與入口柱廊
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/7a694c76426e9f3d29d5e617.webp" alt="現行背面" width="240">](<appearance/previews/rear.webp>)<br>背面：未知部分中性
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [STL（不含色）](model.stl) · [現行彩色 3MF](appearance/nhriadmin-appearance.3mf) · [現行 Blender](appearance/scene.blend) · [外觀、重建與校驗](appearance/README.md) · [來源與證據](manifest.json)
 

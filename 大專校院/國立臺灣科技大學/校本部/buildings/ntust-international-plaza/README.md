@@ -13,12 +13,89 @@
 
 ## 模型預覽
 
-| 前斜視 | 後斜視 | 正面 |
-| --- | --- | --- |
-| [<img src="../../../../../docs/display/catalog/c55dabf9beb20fef6897c1da-640.webp" alt="前斜視" width="240">](preview.webp?raw=true) | [<img src="../../display/ntust-international-plaza/thumbs/rear-640.webp" alt="後斜視" width="240">](rear.webp?raw=true) | [<img src="../../display/ntust-international-plaza/thumbs/front-640.webp" alt="正面" width="240">](front.webp?raw=true) |
-| [<img src="../../display/ntust-international-plaza/thumbs/back-640.webp" alt="背面" width="240">](back.webp?raw=true) | [<img src="../../display/ntust-international-plaza/thumbs/west-640.webp" alt="西側" width="240">](west.webp?raw=true) | [<img src="../../display/ntust-international-plaza/thumbs/east-640.webp" alt="東側" width="240">](east.webp?raw=true) |
-| [<img src="../../display/ntust-international-plaza/thumbs/top-640.webp" alt="頂視" width="240">](top.webp?raw=true) | [<img src="../../display/ntust-international-plaza/thumbs/entry-detail-640.webp" alt="廊柱" width="240">](entry-detail.webp?raw=true) | [<img src="../../display/ntust-international-plaza/thumbs/facade-detail-640.webp" alt="遮陽" width="240">](facade-detail.webp?raw=true) |
-| [<img src="../../display/ntust-international-plaza/thumbs/roof-detail-640.webp" alt="未知屋面" width="240">](roof-detail.webp?raw=true) |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+前斜視
+
+</th>
+<th width="33.33%">
+
+後斜視
+
+</th>
+<th width="33.33%">
+
+正面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/catalog/c55dabf9beb20fef6897c1da-640.webp" alt="前斜視" width="240">](preview.webp?raw=true)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../display/ntust-international-plaza/thumbs/rear-640.webp" alt="後斜視" width="240">](rear.webp?raw=true)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../display/ntust-international-plaza/thumbs/front-640.webp" alt="正面" width="240">](front.webp?raw=true)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../display/ntust-international-plaza/thumbs/back-640.webp" alt="背面" width="240">](back.webp?raw=true)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../display/ntust-international-plaza/thumbs/west-640.webp" alt="西側" width="240">](west.webp?raw=true)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../display/ntust-international-plaza/thumbs/east-640.webp" alt="東側" width="240">](east.webp?raw=true)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../display/ntust-international-plaza/thumbs/top-640.webp" alt="頂視" width="240">](top.webp?raw=true)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../display/ntust-international-plaza/thumbs/entry-detail-640.webp" alt="廊柱" width="240">](entry-detail.webp?raw=true)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../display/ntust-international-plaza/thumbs/facade-detail-640.webp" alt="遮陽" width="240">](facade-detail.webp?raw=true)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../display/ntust-international-plaza/thumbs/roof-detail-640.webp" alt="未知屋面" width="240">](roof-detail.webp?raw=true)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 
 ## 材色範圍

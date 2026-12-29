@@ -2,10 +2,59 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="../../../../../docs/display/catalog/377e6d4a15ef0ed4f5e4138b-640.webp" alt="前斜" width="240">](previews/front.webp?raw=true)<br>前斜 | [<img src="previews/display-webp/rear-640.webp" alt="後斜" width="240">](previews/rear.webp?raw=true)<br>後斜 | [<img src="previews/display-webp/elevation-640.webp" alt="正立面" width="240">](previews/elevation.webp?raw=true)<br>正立面 |
-| [<img src="previews/display-webp/top-640.webp" alt="屋頂" width="240">](previews/top.webp?raw=true)<br>屋頂 | [<img src="previews/display-webp/left_oblique-640.webp" alt="另一側" width="240">](previews/left_oblique.webp?raw=true)<br>另一側斜視 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/aa0a93f92fc8b89acbcf49f2.webp" alt="前斜" width="240">](previews/front.webp?raw=true)<br>前斜
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/ecd51f4527ffe2361434eab6.webp" alt="後斜" width="240">](previews/rear.webp?raw=true)<br>後斜
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/f173405cc46776269748295b.webp" alt="正立面" width="240">](previews/elevation.webp?raw=true)<br>正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/048c354814f7deb6e53e9faf.webp" alt="屋頂" width="240">](previews/top.webp?raw=true)<br>屋頂
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/9af75539369fcfe57651902f.webp" alt="另一側" width="240">](previews/left_oblique.webp?raw=true)<br>另一側斜視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 2021 施工履歷竣工實拍所示完整地上主要外觀之多色可編輯近似模型。**不是學思樓（11F），不包含舊圓形體育館、蕙質／蘭心、白色大屋蓋或全校地形。** 爾雅為地上13層、地下2層；本模型不還原地下室。圖中展示封底不是實際地下樓板或地形。
 

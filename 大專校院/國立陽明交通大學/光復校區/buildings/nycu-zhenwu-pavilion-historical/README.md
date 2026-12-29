@@ -6,10 +6,43 @@
 
 以下為本套件模型的實際渲染，非建築現場照片；建模範圍與限制仍以本文說明為準。
 
-|  |  |  |
-| :---: | :---: | :---: |
-| [<img src="display/front-640.webp" alt="模型正面立體預覽" width="240">](previews/front.webp) | [<img src="display/front_elevation-640.webp" alt="模型正立面預覽" width="240">](previews/front_elevation.webp) |  |
-| 模型正面立體預覽 | 模型正立面預覽 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center"></th>
+<th width="33.33%" align="center"></th>
+<th width="33.33%" align="center"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="模型正面立體預覽" width="240">](previews/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/front_elevation-640.webp" alt="模型正立面預覽" width="240">](previews/front_elevation.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+模型正面立體預覽
+
+</td>
+<td width="33.33%" align="center">
+
+模型正立面預覽
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 
 點擊可開啟同視角的原尺寸渲染。 [現行原尺寸圖的無損校驗](display/lossless-proof.json)；[縮圖初次發布的來源紀錄](display/preview-proof.json)。

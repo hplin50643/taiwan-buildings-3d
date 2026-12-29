@@ -2,12 +2,89 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="previews/front-640.webp" alt="西面斜視" width="240">](previews/front.webp) | [<img src="previews/rear-640.webp" alt="東面" width="240">](previews/rear.webp) | [<img src="previews/elevation-640.webp" alt="立面" width="240">](previews/elevation.webp) |
-| 西面斜視 | 東面 | 立面 |
-| [<img src="previews/top-640.webp" alt="頂面" width="240">](previews/top.webp) | [<img src="previews/left_oblique-640.webp" alt="另一斜視" width="240">](previews/left_oblique.webp) |  |
-| 頂面 | 另一斜視 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/58c33e448eb9c310c5d06d92.webp" alt="西面斜視" width="240">](previews/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/a1aaa06b2a684f7067bfd0f9.webp" alt="東面" width="240">](previews/rear.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/ad61261acb31d87602df5944.webp" alt="立面" width="240">](previews/elevation.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+西面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+東面
+
+</td>
+<td width="33.33%" align="center">
+
+立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/a967a818a1e6c5998c5e5909.webp" alt="頂面" width="240">](previews/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/7fd607cf5f906de376012a6c.webp" alt="另一斜視" width="240">](previews/left_oblique.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+頂面
+
+</td>
+<td width="33.33%" align="center">
+
+另一斜視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 1956 年紀念校門的**地上整體外觀近似模型**；不是測繪、修復或結構圖。官方虛擬校園將本項列在「勝利校區」，但實際位於大學路／勝利路交叉口，不是圍合校區內的一座門。
 

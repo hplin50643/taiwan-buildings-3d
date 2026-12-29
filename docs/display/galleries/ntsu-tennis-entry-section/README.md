@@ -8,9 +8,86 @@
 
 ## 模型預覽
 
-| 視角 | 視角 | 視角 |
-| :---: | :---: | :---: |
-| [<img src="../../catalog/a6d3b033ae2bcc05bc318664-640.webp" alt="前斜視" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/05ad9c7486d2026741754e937cf7ff2f8c1fec29/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-tennis-entry-section/preview.png)<br>前斜視 | [<img src="rear-640.webp" alt="後斜視" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/05ad9c7486d2026741754e937cf7ff2f8c1fec29/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-tennis-entry-section/rear.png)<br>後斜視 | [<img src="front-640.webp" alt="正面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/05ad9c7486d2026741754e937cf7ff2f8c1fec29/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-tennis-entry-section/front.png)<br>正面 |
-| [<img src="back-640.webp" alt="背面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/05ad9c7486d2026741754e937cf7ff2f8c1fec29/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-tennis-entry-section/back.png)<br>背面 | [<img src="west-640.webp" alt="西側" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/05ad9c7486d2026741754e937cf7ff2f8c1fec29/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-tennis-entry-section/west.png)<br>西側 | [<img src="east-640.webp" alt="東側" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/05ad9c7486d2026741754e937cf7ff2f8c1fec29/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-tennis-entry-section/east.png)<br>東側 |
-| [<img src="top-640.webp" alt="頂視" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/05ad9c7486d2026741754e937cf7ff2f8c1fec29/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-tennis-entry-section/top.png)<br>頂視 | [<img src="entry-detail-640.webp" alt="開放山牆特寫" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/05ad9c7486d2026741754e937cf7ff2f8c1fec29/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-tennis-entry-section/entry-detail.png)<br>開放山牆特寫 | [<img src="facade-detail-640.webp" alt="前緣尖端特寫" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/05ad9c7486d2026741754e937cf7ff2f8c1fec29/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-tennis-entry-section/facade-detail.png)<br>前緣尖端特寫 |
-| [<img src="roof-detail-640.webp" alt="屋皮與前緣特寫" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/05ad9c7486d2026741754e937cf7ff2f8c1fec29/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-tennis-entry-section/roof-detail.png)<br>屋皮與前緣特寫 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../catalog/a6d3b033ae2bcc05bc318664-640.webp" alt="前斜視" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/05ad9c7486d2026741754e937cf7ff2f8c1fec29/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-tennis-entry-section/preview.png)<br>前斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="rear-640.webp" alt="後斜視" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/05ad9c7486d2026741754e937cf7ff2f8c1fec29/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-tennis-entry-section/rear.png)<br>後斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="front-640.webp" alt="正面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/05ad9c7486d2026741754e937cf7ff2f8c1fec29/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-tennis-entry-section/front.png)<br>正面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="back-640.webp" alt="背面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/05ad9c7486d2026741754e937cf7ff2f8c1fec29/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-tennis-entry-section/back.png)<br>背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="west-640.webp" alt="西側" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/05ad9c7486d2026741754e937cf7ff2f8c1fec29/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-tennis-entry-section/west.png)<br>西側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="east-640.webp" alt="東側" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/05ad9c7486d2026741754e937cf7ff2f8c1fec29/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-tennis-entry-section/east.png)<br>東側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="top-640.webp" alt="頂視" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/05ad9c7486d2026741754e937cf7ff2f8c1fec29/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-tennis-entry-section/top.png)<br>頂視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="entry-detail-640.webp" alt="開放山牆特寫" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/05ad9c7486d2026741754e937cf7ff2f8c1fec29/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-tennis-entry-section/entry-detail.png)<br>開放山牆特寫
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="facade-detail-640.webp" alt="前緣尖端特寫" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/05ad9c7486d2026741754e937cf7ff2f8c1fec29/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-tennis-entry-section/facade-detail.png)<br>前緣尖端特寫
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="roof-detail-640.webp" alt="屋皮與前緣特寫" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/05ad9c7486d2026741754e937cf7ff2f8c1fec29/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-tennis-entry-section/roof-detail.png)<br>屋皮與前緣特寫
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>

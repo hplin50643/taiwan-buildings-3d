@@ -22,12 +22,97 @@
 綜合第一大樓主長翼及端部玻璃塔，依四張歷史官照與2024整修平面作有界外觀近似；不含附連集會堂、地下室、下沉庭院或周邊建物。尺寸估計、未知端中性封閉，非現況測繪；0.11–0.28mm細件須放大或加粗，未試印，不可稱直接可列印。
 
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [<img src="../../../docs/display/catalog/92be7f40012b8852fa83964d-640.webp" alt="圖書資訊大樓主棟：實際模型預覽" width="220">](buildings/nuk-library-main/README.md)<br>**[圖書資訊大樓主棟](buildings/nuk-library-main/README.md)**<br>[局部材色3MF](buildings/nuk-library-main/appearance.3mf) · [範圍與限制](buildings/nuk-library-main/README.md) | [<img src="../../../docs/display/catalog/cc3e1f60670e4ceb854c03a2-640.webp" alt="體育健康休閒多功能教學大樓：實際模型預覽" width="220">](buildings/nuk-sports-leisure/README.md)<br>**[體育健康休閒多功能教學大樓](buildings/nuk-sports-leisure/README.md)**<br>[局部材色3MF](buildings/nuk-sports-leisure/appearance.3mf) · [範圍與限制](buildings/nuk-sports-leisure/README.md) | [<img src="../../../docs/display/catalog/f7ced447320190a371cafb95-640.webp" alt="人文社會科學院 A/B 主樓：實際模型預覽" width="220">](buildings/nuk-humanities-ab/README.md)<br>**[人文社會科學院 A/B 主樓](buildings/nuk-humanities-ab/README.md)** |
-| [<img src="../../../docs/display/catalog/e819921ecf2626fa7766bcc3-640.webp" alt="國立高雄大學人文社會科學院 C 棟：實際模型預覽" width="220">](buildings/nuk-humanities-c/README.md)<br>**[國立高雄大學人文社會科學院 C 棟](buildings/nuk-humanities-c/README.md)** | [<img src="../../../docs/display/catalog/449633c29697c797f64328e5-640.webp" alt="國立高雄大學總配電站：歷史照片有界外觀近似：實際模型預覽" width="220">](buildings/nuk-power-station/README.md)<br>**[國立高雄大學總配電站：歷史照片有界外觀近似](buildings/nuk-power-station/README.md)** | [<img src="../../../docs/display/catalog/91ef9ea1d76d29a6fde71732-640.webp" alt="國立高雄大學污水及中水處理場主建物：歷史照片外觀近似：實際模型預覽" width="220">](buildings/nuk-sewage-main/README.md)<br>**[國立高雄大學污水及中水處理場主建物：歷史照片外觀近似](buildings/nuk-sewage-main/README.md)** |
-| [<img src="../../../docs/display/catalog/3903252223e09c58c8c9bb89-640.webp" alt="國立高雄大學實驗廢水處理場主建物：歷史照片外觀近似：實際模型預覽" width="220">](buildings/nuk-lab-wastewater-main/README.md)<br>**[國立高雄大學實驗廢水處理場主建物：歷史照片外觀近似](buildings/nuk-lab-wastewater-main/README.md)** | [<img src="../../../docs/display/catalog/eb14f223a28656fa77b6abbd-640.webp" alt="國立高雄大學正門中央警衛室及門塔：實際模型預覽" width="220">](buildings/nuk-main-gate-core/README.md)<br>**[國立高雄大學正門中央警衛室及門塔](buildings/nuk-main-gate-core/README.md)** | [<img src="../../../docs/display/catalog/4592e538478baf09208c27ec-640.webp" alt="國立高雄大學東門入口低牆及鋪面核心：實際模型預覽" width="220">](buildings/nuk-east-gate-core/README.md)<br>**[國立高雄大學東門入口低牆及鋪面核心](buildings/nuk-east-gate-core/README.md)** |
-| [<img src="../../../docs/display/catalog/b8ef919f211c18a237c7a643-640.webp" alt="國立高雄大學西門行人入口門柱與車阻核心：實際模型預覽" width="220">](buildings/nuk-west-gate-core/README.md)<br>**[國立高雄大學西門行人入口門柱與車阻核心](buildings/nuk-west-gate-core/README.md)** | [<img src="../../../docs/display/catalog/91d0ad8dacd9c47a94c65459-640.webp" alt="國立高雄大學綜合第一大樓主長翼及端部玻璃塔：實際模型預覽" width="220">](buildings/nuk-general1-main-wing/README.md)<br>**[國立高雄大學綜合第一大樓主長翼及端部玻璃塔](buildings/nuk-general1-main-wing/README.md)** | [<img src="../../../docs/display/catalog/66886c2101c2932540235da2-640.webp" alt="國立高雄大學木構造實驗展示屋：2014 施工期主木構架研究：實際模型預覽" width="220">](buildings/nuk-demo-building-frame-2014/README.md)<br>**[國立高雄大學木構造實驗展示屋：2014 施工期主木構架研究](buildings/nuk-demo-building-frame-2014/README.md)** |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/catalog/92be7f40012b8852fa83964d-640.webp" alt="圖書資訊大樓主棟：實際模型預覽" width="220">](buildings/nuk-library-main/README.md)<br>**[圖書資訊大樓主棟](buildings/nuk-library-main/README.md)**<br>[局部材色3MF](buildings/nuk-library-main/appearance.3mf) · [範圍與限制](buildings/nuk-library-main/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/catalog/cc3e1f60670e4ceb854c03a2-640.webp" alt="體育健康休閒多功能教學大樓：實際模型預覽" width="220">](buildings/nuk-sports-leisure/README.md)<br>**[體育健康休閒多功能教學大樓](buildings/nuk-sports-leisure/README.md)**<br>[局部材色3MF](buildings/nuk-sports-leisure/appearance.3mf) · [範圍與限制](buildings/nuk-sports-leisure/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/6b922e297129908af75d6e58.webp" alt="人文社會科學院 A/B 主樓：實際模型預覽" width="220">](buildings/nuk-humanities-ab/README.md)<br>**[人文社會科學院 A/B 主樓](buildings/nuk-humanities-ab/README.md)**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/15c12c0faec6fc573553b672.webp" alt="國立高雄大學人文社會科學院 C 棟：實際模型預覽" width="220">](buildings/nuk-humanities-c/README.md)<br>**[國立高雄大學人文社會科學院 C 棟](buildings/nuk-humanities-c/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/f450b102fd76aa2931427d11.webp" alt="國立高雄大學總配電站：歷史照片有界外觀近似：實際模型預覽" width="220">](buildings/nuk-power-station/README.md)<br>**[國立高雄大學總配電站：歷史照片有界外觀近似](buildings/nuk-power-station/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/catalog/91ef9ea1d76d29a6fde71732-640.webp" alt="國立高雄大學污水及中水處理場主建物：歷史照片外觀近似：實際模型預覽" width="220">](buildings/nuk-sewage-main/README.md)<br>**[國立高雄大學污水及中水處理場主建物：歷史照片外觀近似](buildings/nuk-sewage-main/README.md)**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/catalog/3903252223e09c58c8c9bb89-640.webp" alt="國立高雄大學實驗廢水處理場主建物：歷史照片外觀近似：實際模型預覽" width="220">](buildings/nuk-lab-wastewater-main/README.md)<br>**[國立高雄大學實驗廢水處理場主建物：歷史照片外觀近似](buildings/nuk-lab-wastewater-main/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/catalog/eb14f223a28656fa77b6abbd-640.webp" alt="國立高雄大學正門中央警衛室及門塔：實際模型預覽" width="220">](buildings/nuk-main-gate-core/README.md)<br>**[國立高雄大學正門中央警衛室及門塔](buildings/nuk-main-gate-core/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/catalog/4592e538478baf09208c27ec-640.webp" alt="國立高雄大學東門入口低牆及鋪面核心：實際模型預覽" width="220">](buildings/nuk-east-gate-core/README.md)<br>**[國立高雄大學東門入口低牆及鋪面核心](buildings/nuk-east-gate-core/README.md)**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/catalog/b8ef919f211c18a237c7a643-640.webp" alt="國立高雄大學西門行人入口門柱與車阻核心：實際模型預覽" width="220">](buildings/nuk-west-gate-core/README.md)<br>**[國立高雄大學西門行人入口門柱與車阻核心](buildings/nuk-west-gate-core/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/c94d2f8d1fc867bed16607a2.webp" alt="國立高雄大學綜合第一大樓主長翼及端部玻璃塔：實際模型預覽" width="220">](buildings/nuk-general1-main-wing/README.md)<br>**[國立高雄大學綜合第一大樓主長翼及端部玻璃塔](buildings/nuk-general1-main-wing/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/catalog/66886c2101c2932540235da2-640.webp" alt="國立高雄大學木構造實驗展示屋：2014 施工期主木構架研究：實際模型預覽" width="220">](buildings/nuk-demo-building-frame-2014/README.md)<br>**[國立高雄大學木構造實驗展示屋：2014 施工期主木構架研究](buildings/nuk-demo-building-frame-2014/README.md)**
+
+</td>
+</tr>
+</tbody>
+</table>
 
 [回學校入口](../README.md) · [逐項未完成範圍](../remaining-buildings.md)
 

@@ -8,12 +8,89 @@
 
 ### 最新模型展示
 
-| 視角 | 視角 | 視角 |
-| :---: | :---: | :---: |
-| [<img src="../../docs/display/catalog/ccfc19b4b4273a406a1de43d-640.webp" alt="斜前方總覽" width="240">](display/preview.webp)<br>斜前方總覽 | [<img src="display/rear-640.webp" alt="斜後方" width="240">](display/rear.webp)<br>斜後方 | [<img src="display/front-640.webp" alt="正面" width="240">](display/front.webp)<br>正面 |
-| [<img src="display/back-640.webp" alt="背面" width="240">](display/back.webp)<br>背面 | [<img src="display/west-640.webp" alt="西側" width="240">](display/west.webp)<br>西側 | [<img src="display/east-640.webp" alt="東側" width="240">](display/east.webp)<br>東側 |
-| [<img src="display/top-640.webp" alt="頂視" width="240">](display/top.webp)<br>頂視 | [<img src="display/entry-detail-640.webp" alt="南側兩窗細部" width="240">](display/entry-detail.webp)<br>南側兩窗細部 | [<img src="display/facade-detail-640.webp" alt="南側左窗細部" width="240">](display/facade-detail.webp)<br>南側左窗細部 |
-| [<img src="display/roof-detail-640.webp" alt="高端窗細部" width="240">](display/roof-detail.webp)<br>高端窗細部 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/ccfc19b4b4273a406a1de43d-640.webp" alt="斜前方總覽" width="240">](display/preview.webp)<br>斜前方總覽
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="斜後方" width="240">](display/rear.webp)<br>斜後方
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="正面" width="240">](display/front.webp)<br>正面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/back-640.webp" alt="背面" width="240">](display/back.webp)<br>背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/west-640.webp" alt="西側" width="240">](display/west.webp)<br>西側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/east-640.webp" alt="東側" width="240">](display/east.webp)<br>東側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="頂視" width="240">](display/top.webp)<br>頂視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry-detail-640.webp" alt="南側兩窗細部" width="240">](display/entry-detail.webp)<br>南側兩窗細部
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/facade-detail-640.webp" alt="南側左窗細部" width="240">](display/facade-detail.webp)<br>南側左窗細部
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/roof-detail-640.webp" alt="高端窗細部" width="240">](display/roof-detail.webp)<br>高端窗細部
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 補色範圍
 

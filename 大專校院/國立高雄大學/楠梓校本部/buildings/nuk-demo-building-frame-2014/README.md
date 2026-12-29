@@ -6,10 +6,63 @@
 
 ### 六視圖
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="display/front-640.webp" alt="前方透視" width="240">](previews/front.webp)<br>前方透視 | [<img src="display/front_elevation-640.webp" alt="正立面" width="240">](previews/front_elevation.webp)<br>正立面 | [<img src="display/rear-640.webp" alt="背向透視" width="240">](previews/rear.webp)<br>背向透視 |
-| [<img src="display/left_end-640.webp" alt="高翼端側" width="240">](previews/left_end.webp)<br>高翼端側 | [<img src="display/top-640.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視 | [<img src="display/entry_detail-640.webp" alt="結構細看" width="240">](previews/entry_detail.webp)<br>結構細看 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="前方透視" width="240">](previews/front.webp)<br>前方透視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/front_elevation-640.webp" alt="正立面" width="240">](previews/front_elevation.webp)<br>正立面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="背向透視" width="240">](previews/rear.webp)<br>背向透視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/left_end-640.webp" alt="高翼端側" width="240">](previews/left_end.webp)<br>高翼端側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry_detail-640.webp" alt="結構細看" width="240">](previews/entry_detail.webp)<br>結構細看
+
+</td>
+</tr>
+</tbody>
+</table>
 
 點圖可開啟同視角的 1200 × 900 無失真 WebP。
 

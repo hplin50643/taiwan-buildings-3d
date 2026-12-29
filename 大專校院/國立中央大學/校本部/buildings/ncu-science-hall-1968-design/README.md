@@ -4,12 +4,89 @@
 
 ## 模型預覽
 
-| 視角一 | 視角二 | 視角三 |
-| --- | --- | --- |
-| [<img src="display/preview-640.webp" alt="原設計斜視" width="240">](display/preview-lossless.webp)<br>原設計斜視 | [<img src="display/rear-640.webp" alt="背向斜視" width="240">](display/rear-lossless.webp)<br>背向斜視 | [<img src="display/front-640.webp" alt="正面" width="240">](display/front-lossless.webp)<br>正面 |
-| [<img src="display/back-640.webp" alt="背面" width="240">](display/back-lossless.webp)<br>背面 | [<img src="display/west-640.webp" alt="西側" width="240">](display/west-lossless.webp)<br>西側 | [<img src="display/east-640.webp" alt="東側" width="240">](display/east-lossless.webp)<br>東側 |
-| [<img src="display/top-640.webp" alt="屋頂" width="240">](display/top-lossless.webp)<br>屋頂 | [<img src="display/lecture-detail-640.webp" alt="附堂細節" width="240">](display/lecture-detail-lossless.webp)<br>附堂細節 | [<img src="display/entrance-detail-640.webp" alt="入口細節" width="240">](display/entrance-detail-lossless.webp)<br>入口細節 |
-| [<img src="display/bridge-detail-640.webp" alt="連橋細節" width="240">](display/bridge-detail-lossless.webp)<br>連橋細節 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+視角一
+
+</th>
+<th width="33.33%">
+
+視角二
+
+</th>
+<th width="33.33%">
+
+視角三
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/97cbaf75cc0892a38866b236.webp" alt="原設計斜視" width="240">](display/preview-lossless.webp)<br>原設計斜視
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/b6836dcd71d751a6a9c1ba93.webp" alt="背向斜視" width="240">](display/rear-lossless.webp)<br>背向斜視
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/958e3cbf9071fa41b89f6e64.webp" alt="正面" width="240">](display/front-lossless.webp)<br>正面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/6b65bd26bf3b46fce0d64f76.webp" alt="背面" width="240">](display/back-lossless.webp)<br>背面
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/7049baad47566dd9cd695c3a.webp" alt="西側" width="240">](display/west-lossless.webp)<br>西側
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/6062e408dd2d16cb783a4ba0.webp" alt="東側" width="240">](display/east-lossless.webp)<br>東側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/174504339ec85ceab81fd01d.webp" alt="屋頂" width="240">](display/top-lossless.webp)<br>屋頂
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/573acd3f8ddf032d62156326.webp" alt="附堂細節" width="240">](display/lecture-detail-lossless.webp)<br>附堂細節
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/44d0c4728cb0c58bb2467027.webp" alt="入口細節" width="240">](display/entrance-detail-lossless.webp)<br>入口細節
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/ad1dee11eb3d11af8232fb14.webp" alt="連橋細節" width="240">](display/bridge-detail-lossless.webp)<br>連橋細節
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 > **歷史原設計模型，不是竣工測繪或現況模型。** 原設計科學館現稱科學一館；本模型不包含 1981 年後加的天文台圓頂，也不描述 2026 年現況。來源設計者：**陳其寛、劉應昌、黃寶瑜**。以圖章日期民國 57 年 8 月 8 日（1968-08-08）的核心圖組為主，配合同案詳圖；**A10 可讀同日，A12、A13 日期欄未見填值，不推定全組同日**。
 

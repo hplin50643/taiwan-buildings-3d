@@ -4,12 +4,97 @@
 
 點縮圖可看 1200 × 900 無損 WebP。
 
-| 視角 | 視角 | 視角 |
-| :---: | :---: | :---: |
-| [<img src="../../docs/display/catalog/e1eb66107727bc8a3e8cf9c6-640.webp" alt="斜前方" width="240">](display/front.webp) | [<img src="display/front_elevation-640.webp" alt="正面" width="240">](display/front_elevation.webp) | [<img src="display/rear-640.webp" alt="斜後方" width="240">](display/rear.webp) |
-| 斜前方 | 正面 | 斜後方 |
-| [<img src="display/left_end-640.webp" alt="側面" width="240">](display/left_end.webp) | [<img src="display/top-640.webp" alt="俯視" width="240">](display/top.webp) | [<img src="display/entry_detail-640.webp" alt="入口細節" width="240">](display/entry_detail.webp) |
-| 側面 | 俯視 | 入口細節 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/e1eb66107727bc8a3e8cf9c6-640.webp" alt="斜前方" width="240">](display/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/front_elevation-640.webp" alt="正面" width="240">](display/front_elevation.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="斜後方" width="240">](display/rear.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+斜前方
+
+</td>
+<td width="33.33%" align="center">
+
+正面
+
+</td>
+<td width="33.33%" align="center">
+
+斜後方
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/left_end-640.webp" alt="側面" width="240">](display/left_end.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="俯視" width="240">](display/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry_detail-640.webp" alt="入口細節" width="240">](display/entry_detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+側面
+
+</td>
+<td width="33.33%" align="center">
+
+俯視
+
+</td>
+<td width="33.33%" align="center">
+
+入口細節
+
+</td>
+</tr>
+</tbody>
+</table>
 
 以上為本包實際網格渲染，非建築實照。入口細節為局部取景，其餘為完整模型。
 

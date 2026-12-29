@@ -12,16 +12,149 @@
 
 這是現行 300 面局部版。點縮圖可開啟原尺寸無損 WebP；細節照刻意取局部。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="../../../../../docs/display/catalog/9986fcbe9d0a3b9fa64c1ae8-640.webp" alt="總覽" width="240">](display/preview-lossless.webp) | [<img src="display/rear-640.webp" alt="背側" width="240">](display/rear-lossless.webp) | [<img src="display/front-640.webp" alt="正面" width="240">](display/front-lossless.webp) |
-| 總覽 | 背側 | 正面 |
-| [<img src="display/back-640.webp" alt="背面" width="240">](display/back-lossless.webp) | [<img src="display/west-640.webp" alt="西側" width="240">](display/west-lossless.webp) | [<img src="display/east-640.webp" alt="東側" width="240">](display/east-lossless.webp) |
-| 背面 | 西側 | 東側 |
-| [<img src="display/top-640.webp" alt="頂面" width="240">](display/top-lossless.webp) | [<img src="display/entry-detail-640.webp" alt="樹遮下層保留中性" width="240">](display/entry-detail-lossless.webp) | [<img src="display/facade-detail-640.webp" alt="中上鰭片" width="240">](display/facade-detail-lossless.webp) |
-| 頂面 | 樹遮下層保留中性 | 中上鰭片 |
-| [<img src="display/roof-detail-640.webp" alt="屋部" width="240">](display/roof-detail-lossless.webp) |  |  |
-| 屋部 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/catalog/9986fcbe9d0a3b9fa64c1ae8-640.webp" alt="總覽" width="240">](display/preview-lossless.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="背側" width="240">](display/rear-lossless.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="正面" width="240">](display/front-lossless.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+總覽
+
+</td>
+<td width="33.33%" align="center">
+
+背側
+
+</td>
+<td width="33.33%" align="center">
+
+正面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/back-640.webp" alt="背面" width="240">](display/back-lossless.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/west-640.webp" alt="西側" width="240">](display/west-lossless.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/east-640.webp" alt="東側" width="240">](display/east-lossless.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+背面
+
+</td>
+<td width="33.33%" align="center">
+
+西側
+
+</td>
+<td width="33.33%" align="center">
+
+東側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="頂面" width="240">](display/top-lossless.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry-detail-640.webp" alt="樹遮下層保留中性" width="240">](display/entry-detail-lossless.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/facade-detail-640.webp" alt="中上鰭片" width="240">](display/facade-detail-lossless.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+頂面
+
+</td>
+<td width="33.33%" align="center">
+
+樹遮下層保留中性
+
+</td>
+<td width="33.33%" align="center">
+
+中上鰭片
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/roof-detail-640.webp" alt="屋部" width="240">](display/roof-detail-lossless.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+屋部
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [現行 SHA-256](SHA256SUMS) · [展示圖校驗](WEBP-CHECKSUM-SCOPE.md)
 

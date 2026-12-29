@@ -4,11 +4,72 @@
 
 <a name="五個真實網格視圖"></a>
 
-| [<img src="previews/front-640.webp" alt="波簷高尖峰上部木格片段的實際網格預覽" width="240">](previews/front.webp) | [<img src="previews/rear-640.webp" alt="背斜視" width="240">](previews/rear.webp) | [<img src="previews/elevation-640.webp" alt="投影正視" width="240">](previews/elevation.webp) |
-| :---: | :---: | :---: |
-| 正斜視 | 背斜視 | 投影正視 |
-| [<img src="previews/top-640.webp" alt="俯視（淺深度估計）" width="240">](previews/top.webp) | [<img src="previews/left_oblique-640.webp" alt="左斜視" width="240">](previews/left_oblique.webp) |  |
-| 俯視（淺深度估計） | 左斜視 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/80070981eeb5f04aa32185a8.webp" alt="波簷高尖峰上部木格片段的實際網格預覽" width="240">](previews/front.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/40183cc728a55bfece887b9a.webp" alt="背斜視" width="240">](previews/rear.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/e2de31582bfeedbfbf29ab21.webp" alt="投影正視" width="240">](previews/elevation.webp)
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+正斜視
+
+</td>
+<td width="33.33%" align="center">
+
+背斜視
+
+</td>
+<td width="33.33%" align="center">
+
+投影正視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/d3646dead8044308f1cd0ac7.webp" alt="俯視（淺深度估計）" width="240">](previews/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/f047ed32684e3c2b947edc24.webp" alt="左斜視" width="240">](previews/left_oblique.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+俯視（淺深度估計）
+
+</td>
+<td width="33.33%" align="center">
+
+左斜視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 > **有界木格片段，不是完整亭，也不是完整雙曲面。** 藍色底座、立柱與帽蓋全部是截斷展示支架，不是現場基礎或實際腳座。
 

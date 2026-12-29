@@ -4,14 +4,131 @@
 
 點縮圖可看 1800 × 950 無損 WebP。
 
-| 視角 | 視角 | 視角 |
-| :---: | :---: | :---: |
-| [<img src="../../docs/display/catalog/5b6456182af82ca7f1f83c34-640.webp" alt="北西整體" width="240">](display/front.webp) | [<img src="display/rear-640.webp" alt="南東整體" width="240">](display/rear.webp) | [<img src="display/north_elevation-640.webp" alt="北端" width="240">](display/north_elevation.webp) |
-| 北西整體斜視 | 南東整體斜視 | 北端立面 |
-| [<img src="display/south_elevation-640.webp" alt="南端" width="240">](display/south_elevation.webp) | [<img src="display/east_elevation-640.webp" alt="東側" width="240">](display/east_elevation.webp) | [<img src="display/west_elevation-640.webp" alt="西廊" width="240">](display/west_elevation.webp) |
-| 南端立面 | 東側全立面 | 西側全立面／開放柱廊 |
-| [<img src="display/top-640.webp" alt="全屋頂" width="240">](display/top.webp) | [<img src="display/north_detail-640.webp" alt="北段細節" width="240">](display/north_detail.webp) | [<img src="display/south_detail-640.webp" alt="南段細節" width="240">](display/south_detail.webp) |
-| 全屋頂俯視 | 北段局部（刻意裁切） | 南段局部（刻意裁切） |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/33e03c2996ac57087b8c2193.webp" alt="北西整體" width="240">](display/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/e0af85b8cbe53c74bb3404de.webp" alt="南東整體" width="240">](display/rear.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/d7c0c1d303c9bb9a343e57b8.webp" alt="北端" width="240">](display/north_elevation.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+北西整體斜視
+
+</td>
+<td width="33.33%" align="center">
+
+南東整體斜視
+
+</td>
+<td width="33.33%" align="center">
+
+北端立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/57e6a4ded37136735c046668.webp" alt="南端" width="240">](display/south_elevation.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/dab6192e25fe792309c3df5d.webp" alt="東側" width="240">](display/east_elevation.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/58e8de68bb055134ee67398e.webp" alt="西廊" width="240">](display/west_elevation.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+南端立面
+
+</td>
+<td width="33.33%" align="center">
+
+東側全立面
+
+</td>
+<td width="33.33%" align="center">
+
+西側全立面／開放柱廊
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/40081adfc76f5e90b4b8823c.webp" alt="全屋頂" width="240">](display/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/d741006b095c6ce301a6f86e.webp" alt="北段細節" width="240">](display/north_detail.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/d9d3ea0f61d4227358bcc9da.webp" alt="南段細節" width="240">](display/south_detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+全屋頂俯視
+
+</td>
+<td width="33.33%" align="center">
+
+北段局部（刻意裁切）
+
+</td>
+<td width="33.33%" align="center">
+
+南段局部（刻意裁切）
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## 模型時期與史料矛盾
 

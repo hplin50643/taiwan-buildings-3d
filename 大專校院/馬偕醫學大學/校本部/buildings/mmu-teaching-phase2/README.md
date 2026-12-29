@@ -2,11 +2,80 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| --- | --- | --- |
-| [<img src="../../../../../docs/display/catalog/4ca3baf2388b6f50480b9273-640.webp" alt="D/E front" width="240">](previews/front.webp)<br>D／E 花園側 | [<img src="../../display/mmu-teaching-phase2/oblique-640.webp" alt="Whole complex oblique" width="240">](previews/oblique.webp)<br>全組斜視 | [<img src="../../display/mmu-teaching-phase2/right-640.webp" alt="Plan right" width="240">](previews/right.webp)<br>圖面右側 |
-| [<img src="../../display/mmu-teaching-phase2/left-640.webp" alt="Plan left" width="240">](previews/left.webp)<br>圖面左側 | [<img src="../../display/mmu-teaching-phase2/rear-640.webp" alt="Rear" width="240">](previews/rear.webp)<br>後側 | [<img src="../../display/mmu-teaching-phase2/top-640.webp" alt="Top" width="240">](previews/top.webp)<br>正投影頂視 |
-| [<img src="../../display/mmu-teaching-phase2/road-side-640.webp" alt="Road side" width="240">](previews/road-side.webp)<br>路側連廊／外梯 | [<img src="../../display/mmu-teaching-phase2/rear-g-640.webp" alt="G return" width="240">](previews/rear-g.webp)<br>G 翼回轉側 | [<img src="../../display/mmu-teaching-phase2/aerial-640.webp" alt="Aerial" width="240">](previews/aerial.webp)<br>空拍對照視角 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+模型預覽
+
+</th>
+<th width="33.33%">
+
+模型預覽
+
+</th>
+<th width="33.33%">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/catalog/4ca3baf2388b6f50480b9273-640.webp" alt="D/E front" width="240">](previews/front.webp)<br>D／E 花園側
+
+</td>
+<td width="33.33%">
+
+[<img src="../../display/mmu-teaching-phase2/oblique-640.webp" alt="Whole complex oblique" width="240">](previews/oblique.webp)<br>全組斜視
+
+</td>
+<td width="33.33%">
+
+[<img src="../../display/mmu-teaching-phase2/right-640.webp" alt="Plan right" width="240">](previews/right.webp)<br>圖面右側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../display/mmu-teaching-phase2/left-640.webp" alt="Plan left" width="240">](previews/left.webp)<br>圖面左側
+
+</td>
+<td width="33.33%">
+
+[<img src="../../display/mmu-teaching-phase2/rear-640.webp" alt="Rear" width="240">](previews/rear.webp)<br>後側
+
+</td>
+<td width="33.33%">
+
+[<img src="../../display/mmu-teaching-phase2/top-640.webp" alt="Top" width="240">](previews/top.webp)<br>正投影頂視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../display/mmu-teaching-phase2/road-side-640.webp" alt="Road side" width="240">](previews/road-side.webp)<br>路側連廊／外梯
+
+</td>
+<td width="33.33%">
+
+[<img src="../../display/mmu-teaching-phase2/rear-g-640.webp" alt="G return" width="240">](previews/rear-g.webp)<br>G 翼回轉側
+
+</td>
+<td width="33.33%">
+
+[<img src="../../display/mmu-teaching-phase2/aerial-640.webp" alt="Aerial" width="240">](previews/aerial.webp)<br>空拍對照視角
+
+</td>
+</tr>
+</tbody>
+</table>
 
 **一件相連的完整 D–E–F–G 教研組，彩色、有限細節外觀近似。** 保留偏轉 D、長 E/G 翼、內縮 F、連廊、主要中庭與小光井；不包含一期 A–C、藍色多角玻璃塔、宿舍或 K 活動中心。
 

@@ -8,9 +8,46 @@
 
 點擊縮圖可開啟同角度、原尺寸的無失真 WebP。
 
-| 主視角 | 正立面 | 俯視 |
-| --- | --- | --- |
-| [<img src="../../../../../docs/display/catalog/thu-mingxian-courtyard-facade-segment-640.webp" alt="實際模型" width="240">](previews/front.webp?raw=true)<br>實際模型 | [<img src="display/front_elevation-640.webp" alt="正立面" width="240">](previews/front_elevation.webp?raw=true)<br>正立面 | [<img src="display/top-640.webp" alt="俯視" width="240">](previews/top.webp?raw=true)<br>俯視 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+主視角
+
+</th>
+<th width="33.33%">
+
+正立面
+
+</th>
+<th width="33.33%">
+
+俯視
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/catalog/thu-mingxian-courtyard-facade-segment-640.webp" alt="實際模型" width="240">](previews/front.webp?raw=true)<br>實際模型
+
+</td>
+<td width="33.33%">
+
+[<img src="display/front_elevation-640.webp" alt="正立面" width="240">](previews/front_elevation.webp?raw=true)<br>正立面
+
+</td>
+<td width="33.33%">
+
+[<img src="display/top-640.webp" alt="俯視" width="240">](previews/top.webp?raw=true)<br>俯視
+
+</td>
+</tr>
+</tbody>
+</table>
 
 [人工背截面](previews/rear.webp) · [左端](previews/left_end.webp) · [格柵局部](previews/entry_detail.webp)
 

@@ -6,10 +6,59 @@
 
 五個視角取自目前的局部配色模型。點圖可看原尺寸。
 
-| 新版模型預覽 | 新版模型預覽 | 新版模型預覽 |
-| :---: | :---: | :---: |
-| [<img src="../../../../../docs/display/catalog/d27b780425f1f2dca6a6ed71-640.webp" alt="正面" width="240">](appearance/previews/front.webp?raw=true)<br>正面 | [<img src="display/left-640.webp" alt="左面" width="240">](appearance/previews/left.webp?raw=true)<br>左面 | [<img src="display/right-640.webp" alt="右面" width="240">](appearance/previews/right.webp?raw=true)<br>右面 |
-| [<img src="display/rear-640.webp" alt="背面" width="240">](appearance/previews/rear.webp?raw=true)<br>背面 | [<img src="display/top-640.webp" alt="頂面" width="240">](appearance/previews/top.webp?raw=true)<br>頂面 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+新版模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+新版模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+新版模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/70f049da68749187899c5005.webp" alt="正面" width="240">](appearance/previews/front.webp?raw=true)<br>正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/6f6a236b5a8f938c51f1bbe9.webp" alt="左面" width="240">](appearance/previews/left.webp?raw=true)<br>左面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/50575ef045655e706a12e41f.webp" alt="右面" width="240">](appearance/previews/right.webp?raw=true)<br>右面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/d85eaf119b406d8ea7cde588.webp" alt="背面" width="240">](appearance/previews/rear.webp?raw=true)<br>背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/735aefee6a68b5807106d21b.webp" alt="頂面" width="240">](appearance/previews/top.webp?raw=true)<br>頂面
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 1990 年使用執照主體、2002 年整建；外觀參照官方 2020 年防災資料及 2024 年 8 月西南街景。地上 5 層、地下 2 層；沒有把地下層全部露出或把七層等高堆疊。本模型為原創參數化外觀近似，非測繪、施工圖、官方授權精準復原或實體試印成品。
 
