@@ -10,12 +10,89 @@
 
 以下十張為現行局部材色模型的渲染圖。點圖可開啟全解析度無失真 WebP（1200×900）；現行驗證比對解碼像素。 [現行檔案校驗碼](SHA256SUMS) · [校驗範圍](CHECKSUM-SCOPE.md) · [縮圖歷史證據](display/preview-proof.json) · [全圖驗證](display/lossless-proof.json)。
 
-| 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| [![前斜視](../../../../../docs/display/catalog/0d9854845b2f90ae6895b0bd-640.webp)](display/full/preview.webp) | [![後斜視](display/rear-640.webp)](display/full/rear.webp) | [![正面](display/front-640.webp)](display/full/front.webp) |
-| [![背面](display/back-640.webp)](display/full/back.webp) | [![西側](display/west-640.webp)](display/full/west.webp) | [![東側](display/east-640.webp)](display/full/east.webp) |
-| [![頂視](display/top-640.webp)](display/full/top.webp) | [![原階細景](display/entry-detail-640.webp)](display/full/entry-detail.webp) | [![前腰環](display/facade-detail-640.webp)](display/full/facade-detail.webp) |
-| [![球場細景](display/roof-detail-640.webp)](display/full/roof-detail.webp) | | |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+前斜視
+
+</th>
+<th width="33.33%">
+
+後斜視
+
+</th>
+<th width="33.33%">
+
+正面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/catalog/0d9854845b2f90ae6895b0bd-640.webp" alt="前斜視" width="240">](display/full/preview.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/rear-640.webp" alt="後斜視" width="240">](display/full/rear.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/front-640.webp" alt="正面" width="240">](display/full/front.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/back-640.webp" alt="背面" width="240">](display/full/back.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/west-640.webp" alt="西側" width="240">](display/full/west.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/east-640.webp" alt="東側" width="240">](display/full/east.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/top-640.webp" alt="頂視" width="240">](display/full/top.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/entry-detail-640.webp" alt="原階細景" width="240">](display/full/entry-detail.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/facade-detail-640.webp" alt="前腰環" width="240">](display/full/facade-detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/roof-detail-640.webp" alt="球場細景" width="240">](display/full/roof-detail.webp)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 ## 原版說明與限制
 

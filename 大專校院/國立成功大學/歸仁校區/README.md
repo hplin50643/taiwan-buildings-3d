@@ -8,6 +8,35 @@
 
 每格是一件不同模型。範圍、來源年代、近似與薄件警示以各件詳頁為準。
 
-| 模型 | 模型 | 模型 |
-|---|---|---|
-| **國立成功大學｜航太中心辦公大樓**<br>[![正面](buildings/aerospace-center-office/appearance/previews/front-640.webp)](buildings/aerospace-center-office/README.md)<br>[正面](buildings/aerospace-center-office/appearance/previews/front.webp) · [背面](buildings/aerospace-center-office/appearance/previews/rear.webp)<br>[說明與來源](buildings/aerospace-center-office/README.md) · [STL](buildings/aerospace-center-office/model.stl) |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+模型
+
+</th>
+<th width="33.33%">
+
+模型
+
+</th>
+<th width="33.33%">
+
+模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+**國立成功大學｜航太中心辦公大樓**<br>[<img src="../../../docs/display/table-thumbnails/d025250e6ac5d3e00ddb1f9c.webp" alt="正面" width="220">](buildings/aerospace-center-office/README.md)<br>[正面](buildings/aerospace-center-office/appearance/previews/front.webp) · [背面](buildings/aerospace-center-office/appearance/previews/rear.webp)<br>[說明與來源](buildings/aerospace-center-office/README.md) · [STL](buildings/aerospace-center-office/model.stl)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>

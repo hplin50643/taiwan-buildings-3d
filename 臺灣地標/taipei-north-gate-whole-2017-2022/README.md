@@ -2,11 +2,80 @@
 
 ## 模型預覽
 
-| 視角 | 視角 | 視角 |
-|---|---|---|
-| [![正面斜視](../../docs/display/catalog/718e5ac43175ad74e0a7ec18-640.webp)](previews/front.webp)<br>正面斜視 | [![背面斜視](previews/display/oblique-640.webp)](previews/oblique.webp)<br>背面斜視 | [![屋頂斜視](previews/display/roof-oblique-640.webp)](previews/roof-oblique.webp)<br>屋頂斜視 |
-| [![匾額面](previews/display/front-elevation-640.webp)](previews/front-elevation.webp)<br>匾額面 | [![無匾額面](previews/display/rear-elevation-640.webp)](previews/rear-elevation.webp)<br>無匾額面 | [![屋頂平面](previews/display/top-640.webp)](previews/top.webp)<br>屋頂平面 |
-| [![F02／F04 同一短向面](previews/display/same-end-elevation-640.webp)](previews/same-end-elevation.webp)<br>F02／F04 同一短向面 | [![P01／G04 另一短向面](previews/display/other-end-elevation-640.webp)](previews/other-end-elevation.webp)<br>P01／G04 另一短向面 | [![門洞水平剖面（Z＝30 mm）](previews/display/ground-plan-640.webp)](previews/ground-plan.webp)<br>門洞水平剖面（Z＝30 mm） |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/056021447a3bfb6694542965.webp" alt="正面斜視" width="240">](previews/front.webp)<br>正面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/8112701014169c4428d984a3.webp" alt="背面斜視" width="240">](previews/oblique.webp)<br>背面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/0248b9f15390ecf7dc852273.webp" alt="屋頂斜視" width="240">](previews/roof-oblique.webp)<br>屋頂斜視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/6a94de9653d0dd04ec18d14b.webp" alt="匾額面" width="240">](previews/front-elevation.webp)<br>匾額面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/9326a1695df24657a3e1eae3.webp" alt="無匾額面" width="240">](previews/rear-elevation.webp)<br>無匾額面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/5482c95776ebf14c5749a111.webp" alt="屋頂平面" width="240">](previews/top.webp)<br>屋頂平面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/d484e76a201cec97d427e344.webp" alt="F02／F04 同一短向面" width="240">](previews/same-end-elevation.webp)<br>F02／F04 同一短向面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/d76942e433942154d41051fc.webp" alt="P01／G04 另一短向面" width="240">](previews/other-end-elevation.webp)<br>P01／G04 另一短向面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/488333cd6006b13d52bc726b.webp" alt="門洞水平剖面（Z＝30 mm）" width="240">](previews/ground-plan.webp)<br>門洞水平剖面（Z＝30 mm）
+
+</td>
+</tr>
+</tbody>
+</table>
 
 **One complete Taipei North Gate, not a roof fragment or a city-wall reconstruction.** This is a source-bounded historical exterior associated with the published 2017–2022 source family, **not a measured capture-year reconstruction or 2026 as-built**. Photo dates are uncertain: the PTS article was published in 2017 but modified in 2025; image insertion dates and the portal photo date are unknown.
 

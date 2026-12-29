@@ -12,11 +12,76 @@
 ## 模型預覽
 
 
-| 新彩色斜前 | 新彩色正面 | 新彩色上視 |
-| :---: | :---: | :---: |
-| ![新增彩色斜前](appearance/front.webp) | ![新增彩色正面](appearance/elevation.webp) | ![新增彩色上視](appearance/top.webp) |
-| 新彩色背面（未知終止面維持中性） | 原單色斜前代表（保留） | 彩色下載 |
-| ![新增彩色背面](appearance/rear.webp) |  | [彩色 3MF](appearance.3mf) · [彩色 Blender](appearance.blend) |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+新彩色斜前
+
+</th>
+<th width="33.33%" align="center">
+
+新彩色正面
+
+</th>
+<th width="33.33%" align="center">
+
+新彩色上視
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/57964f0906da141618f3111d.webp" alt="新增彩色斜前" width="240">](<appearance/front.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/57549d9bed2e98c17ac400df.webp" alt="新增彩色正面" width="240">](<appearance/elevation.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/e4d7854f3668965b047f5db1.webp" alt="新增彩色上視" width="240">](<appearance/top.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+新彩色背面（未知終止面維持中性）
+
+</td>
+<td width="33.33%" align="center">
+
+原單色斜前代表（保留）
+
+</td>
+<td width="33.33%" align="center">
+
+彩色下載
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/e144592cffc2e817d2e1e164.webp" alt="新增彩色背面" width="240">](<appearance/rear.webp>)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center">
+
+[彩色 3MF](appearance.3mf) · [彩色 Blender](appearance.blend)
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ### 彩色外觀增補（原幾何不變）
 

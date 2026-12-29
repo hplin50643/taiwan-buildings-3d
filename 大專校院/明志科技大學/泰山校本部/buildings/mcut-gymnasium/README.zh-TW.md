@@ -10,12 +10,89 @@
 原估測深度及接合不因補色成為精測；小嵌燈未另建或染色。拍攝日未知，不代表2026現況。原照和裁圖只私人留存，不公開照片或貼圖，不推定商用權利。未實體試印或驗多料切片，STL本身無色。
 
 ## 十視角
-|前斜|後斜|正面|
-|---|---|---|
-|![前斜](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E5%BF%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B3%B0%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mcut-gymnasium/preview.png)|![後斜](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E5%BF%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B3%B0%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mcut-gymnasium/rear.png)|![正面](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E5%BF%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B3%B0%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mcut-gymnasium/front.png)|
-|![背面](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E5%BF%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B3%B0%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mcut-gymnasium/back.png)|![西側](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E5%BF%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B3%B0%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mcut-gymnasium/west.png)|![東側](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E5%BF%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B3%B0%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mcut-gymnasium/east.png)|
-|![頂](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E5%BF%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B3%B0%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mcut-gymnasium/top.png)|![入口](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E5%BF%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B3%B0%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mcut-gymnasium/entry-detail.png)|![詳1](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E5%BF%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B3%B0%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mcut-gymnasium/facade-detail.png)|
-|![詳2](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E5%BF%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B3%B0%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mcut-gymnasium/roof-detail.png)|||
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+前斜
+
+</th>
+<th width="33.33%">
+
+後斜
+
+</th>
+<th width="33.33%">
+
+正面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/dbcef3165c0a8699d9059391.webp" alt="前斜" width="240">](<https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E5%BF%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B3%B0%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mcut-gymnasium/preview.png>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/3d63c1a0f907512f6602c073.webp" alt="後斜" width="240">](<https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E5%BF%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B3%B0%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mcut-gymnasium/rear.png>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/8fefa3fcd9f84e59852f8687.webp" alt="正面" width="240">](<https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E5%BF%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B3%B0%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mcut-gymnasium/front.png>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/5ebcb8dadbad6a5585edaeae.webp" alt="背面" width="240">](<https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E5%BF%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B3%B0%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mcut-gymnasium/back.png>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/897dbdd8279509872ce93b93.webp" alt="西側" width="240">](<https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E5%BF%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B3%B0%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mcut-gymnasium/west.png>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/90f5fdd92205eaaf1d2085d8.webp" alt="東側" width="240">](<https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E5%BF%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B3%B0%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mcut-gymnasium/east.png>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/7fc681c3b54b4d92fa05683d.webp" alt="頂" width="240">](<https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E5%BF%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B3%B0%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mcut-gymnasium/top.png>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/9ac82fbafa6f15e3b72d7709.webp" alt="入口" width="240">](<https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E5%BF%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B3%B0%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mcut-gymnasium/entry-detail.png>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/b05eacf59ee77b2ec9ef7e48.webp" alt="詳1" width="240">](<https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E5%BF%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B3%B0%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mcut-gymnasium/facade-detail.png>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/be77754343625acb60b4da81.webp" alt="詳2" width="240">](<https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E5%BF%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%B3%B0%E5%B1%B1%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/mcut-gymnasium/roof-detail.png>)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 ## 檢核範圍
 本次SOFFIT-SOURCE-QA、COLOR-ASSIGNMENT、COLOR-FORMAT-GEOMETRY、SCENE及SOFFIT-SCENE-QA對應新候選。舊文件及QA保存在qa/soffit-previous；舊FREEZE、獨審及預覽歷史不作本次放行。來源狀態固定為SOURCE_SCOPE_SUPPORTED_PENDING_FINAL_MODEL_REVIEW，最終獨審另檔記錄，不回寫來源快照。私人低仰補光圖僅為模型檢查，不是照片、非正式十圖，未改保存scene。尚待最終獨審及凍結，未發布。

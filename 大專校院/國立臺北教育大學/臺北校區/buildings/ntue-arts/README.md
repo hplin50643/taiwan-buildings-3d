@@ -4,11 +4,72 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正斜視](../../../../../docs/display/catalog/189a05ccd09af945f0bb2530-640.webp)](appearance/front.webp)<br>正斜視 | [![來源角度](appearance/source-angle-640.webp)](appearance/source-angle.webp)<br>來源角度 | [![立面](appearance/elevation-640.webp)](appearance/elevation.webp)<br>立面 |
-| [![背向](appearance/rear-640.webp)](appearance/rear.webp)<br>背向 | [![上視](appearance/top-640.webp)](appearance/top.webp)<br>上視 | [![左側](appearance/left-640.webp)](appearance/left.webp)<br>左側 |
-| [![右側](appearance/right-640.webp)](appearance/right.webp)<br>右側 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/65da82ad82dc67145f428396.webp" alt="正斜視" width="240">](appearance/front.webp)<br>正斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/5ed251e4cac84419eb89d498.webp" alt="來源角度" width="240">](appearance/source-angle.webp)<br>來源角度
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/d8c2dd0c3c39b4c370f97ed1.webp" alt="立面" width="240">](appearance/elevation.webp)<br>立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/104d395f023c65ac6df0d9da.webp" alt="背向" width="240">](appearance/rear.webp)<br>背向
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/6c170e69daf7608ec25f2bf8.webp" alt="上視" width="240">](appearance/top.webp)<br>上視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/c460936462bfc5a16a294011.webp" alt="左側" width="240">](appearance/left.webp)<br>左側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/9b1e06ea624a1362a82cf189.webp" alt="右側" width="240">](appearance/right.webp)<br>右側
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 點圖可看全尺寸無失真 WebP。七張均以現行彩色模型重繪核對；舊版對照與工程預覽保留供查核，不列入展示。
 

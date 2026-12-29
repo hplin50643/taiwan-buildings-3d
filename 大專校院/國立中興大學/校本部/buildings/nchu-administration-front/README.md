@@ -4,11 +4,72 @@
 
 模型照片為現行 v3；點圖可開啟同角度原尺寸圖。 [側面縮圖校驗](display/side-views-proof.json)。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正斜視](../../../../../docs/display/catalog/e8ffd8160bf63652d9a3b2ed-640.webp)](appearance/front.webp)<br>正斜視 | [![來源角度](display/source-angle-640.webp)](appearance/source-angle.webp)<br>來源角度 | [![立面](display/elevation-640.webp)](appearance/elevation.webp)<br>立面 |
-| [![背向](display/rear-640.webp)](appearance/rear.webp)<br>背向 | [![上視](display/top-640.webp)](appearance/top.webp)<br>上視 |  [![左側](display/left-640.webp)](appearance/left.webp)<br>左側 |
-| [![右側](display/right-640.webp)](appearance/right.webp)<br>右側 | | |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/2b33bff537ed90787943ab19.webp" alt="正斜視" width="240">](appearance/front.webp)<br>正斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/5ee0fb906448c95ed239fe50.webp" alt="來源角度" width="240">](appearance/source-angle.webp)<br>來源角度
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/80e0a19840bf874904a199e6.webp" alt="立面" width="240">](appearance/elevation.webp)<br>立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/1600fe88052538a2cd50e8e9.webp" alt="背向" width="240">](appearance/rear.webp)<br>背向
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/d0e72b839cb2c9ef61d03fa6.webp" alt="上視" width="240">](appearance/top.webp)<br>上視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/86fca3a33ba7e881eb28e6d8.webp" alt="左側" width="240">](appearance/left.webp)<br>左側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/486302bf590d0b75780453e3.webp" alt="右側" width="240">](appearance/right.webp)<br>右側
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 
 校本部公開外觀近似模型，局部建築段。含底座尺寸 150.00 × 62.00 × 66.30 mm，最長150mm。各件獨立縮放，不能直接組成等比例校園。

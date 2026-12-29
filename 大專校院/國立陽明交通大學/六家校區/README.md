@@ -8,6 +8,37 @@
 
 [六材質外觀與來源界線](buildings/nycu-hakka-round-building/appearance/README.md)
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![圓樓外觀](buildings/nycu-hakka-round-building/display/front-640.webp)](buildings/nycu-hakka-round-building/README.md)<br>客家文化學院圓樓 |  |  |
+## 建築模型圖鑑
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/32383d7ad7734535c4dba590.webp" alt="圓樓外觀" width="220">](buildings/nycu-hakka-round-building/README.md)<br>客家文化學院圓樓
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>

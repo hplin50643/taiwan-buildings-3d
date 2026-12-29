@@ -2,10 +2,10 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| ![現行正面](previews/front.webp)<br>北側與入口柱廊 | ![現行背面](previews/rear.webp)<br>背面：未知部分中性 | ![現行正立面](previews/elevation.webp)<br>正立面 |
-| ![現行俯視](previews/top.webp)<br>頂視 | | |
+| <img src="previews/front.webp" alt="現行正面" width="240"><br>北側與入口柱廊 | <img src="previews/rear.webp" alt="現行背面" width="240"><br>背面：未知部分中性 | <img src="previews/elevation.webp" alt="現行正立面" width="240"><br>正立面 |
+| <img src="previews/top.webp" alt="現行俯視" width="240"><br>頂視 | | |
 
 [現行 3MF](nhriadmin-appearance.3mf) · [現行 Blender](scene.blend) · [原 STL](../model.stl) · [當前校驗表](../CURRENT-SHA256SUMS) · [渲染來源與視角](render-proof.json)
 

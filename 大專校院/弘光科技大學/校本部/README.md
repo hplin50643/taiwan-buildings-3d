@@ -1,13 +1,94 @@
 # 弘光科技大學｜校本部
 
+[回學校圖鑑](../README.md)
+
 10件公開外觀簡化3D列印研究模型：J/K連體群合為一件，L棟僅主要立面段；全校逐棟建模尚未完成。每件含底板150 mm最長邊，獨立比例。
 
-| 模型 | 模型 | 模型 |
-|---|---|---|
-| [![食品技藝大樓（F棟）](../../../docs/display/catalog/1afb22804ed08837b1e24b14-640.webp)](buildings/hku-f-culinary-arts/display/README.md)<br>食品技藝大樓（F棟）<br>[局部材色3MF](buildings/hku-f-culinary-arts/appearance.3mf) · [範圍與限制](buildings/hku-f-culinary-arts/README.md) | [![圖書資訊大樓（G棟）](../../../docs/display/catalog/3f1d5e09eb55d893f8ab0afd-640.webp)](buildings/hku-g-library-information/README.md)<br>圖書資訊大樓（G棟）<br>[局部材色3MF](buildings/hku-g-library-information/appearance.3mf) · [範圍與限制](buildings/hku-g-library-information/README.md) | [![綜合教學大樓（P棟）](../../../docs/display/catalog/51209bdd43d76f375cc957aa-640.webp)](buildings/hku-p-comprehensive-teaching/README.md)<br>綜合教學大樓（P棟）<br>[局部材色3MF](buildings/hku-p-comprehensive-teaching/appearance.3mf) · [範圍與限制](buildings/hku-p-comprehensive-teaching/README.md)<br>[十張 WebP 預覽](../../../docs/display/hku/hku-p-comprehensive-teaching/README.md) |
-| [![行政大樓／A棟教學行政群](../../../docs/display/catalog/9a0fb93efbd2bf8c49f0f5e7-640.webp)](buildings/hku-a-administration/README.md)<br>行政大樓／A棟教學行政群<br>[局部材色3MF](buildings/hku-a-administration/appearance.3mf) · [範圍與限制](buildings/hku-a-administration/README.md) | [![生活應用大樓（L棟）主要立面段](../../../docs/display/catalog/883f9d71761767c1b73fdfd5-640.webp)](buildings/hku-l-arts-humanities/README.md)<br>生活應用大樓（L棟）主要立面段 | [![研究大樓（N棟）](../../../docs/display/catalog/571db5ba3573ee9ff37c09b3-640.webp)](buildings/hku-n-research/README.md)<br>**[研究大樓（N棟）](buildings/hku-n-research/README.md)**<br>[局部材色3MF](buildings/hku-n-research/appearance.3mf) · [範圍與限制](buildings/hku-n-research/README.md)<br>[十張 WebP 預覽](../../../docs/display/hku/hku-n-research/README.md) |
-| [![食品科技大樓（D棟）](../../../docs/display/catalog/8ba0e09a4f6e1623714eb84f-640.webp)](buildings/hku-d-food-science/README.md)<br>食品科技大樓（D棟）<br>[局部材色3MF](buildings/hku-d-food-science/appearance.3mf) · [範圍與限制](buildings/hku-d-food-science/README.md)<br>[十張 WebP 預覽](../../../docs/display/hku/hku-d-food-science/README.md) | [![智慧科技大樓與體育館（J/K連體群）](../../../docs/display/catalog/a8c0a503ec833c5ee55c7206-640.webp)](buildings/hku-jk-technology-gymnasium/README.md)<br>智慧科技大樓與體育館（J/K連體群）<br>[局部材色3MF](buildings/hku-jk-technology-gymnasium/appearance.3mf) · [範圍與限制](buildings/hku-jk-technology-gymnasium/README.md) | [![學生宿舍（Q棟／QUBE弘學舍）](../../../docs/display/catalog/1be15be20f4c83846e02a488-640.webp)](buildings/hku-q-student-dormitory/README.md)<br>學生宿舍（Q棟／QUBE弘學舍）<br>[局部材色3MF](buildings/hku-q-student-dormitory/appearance.3mf) · [範圍與限制](buildings/hku-q-student-dormitory/README.md)<br>[十張 WebP 預覽](../../../docs/display/hku/hku-q-student-dormitory/README.md) |
-| [![校門警衛室與曲塔](../../../docs/display/catalog/a1ca1eeece9f9ae09a98a035-640.webp)](buildings/hku-gate-guardhouse/README.md)<br>**[校門警衛室與曲塔](buildings/hku-gate-guardhouse/README.md)**<br>[局部材色3MF](buildings/hku-gate-guardhouse/appearance.3mf) · [範圍與限制](buildings/hku-gate-guardhouse/README.md)<br>[十張 WebP 預覽](../../../docs/display/hku/hku-gate-guardhouse/README.md) |  |  |
+## 建築模型圖鑑
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+模型
+
+</th>
+<th width="33.33%">
+
+模型
+
+</th>
+<th width="33.33%">
+
+模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../docs/display/catalog/1afb22804ed08837b1e24b14-640.webp" alt="食品技藝大樓（F棟）" width="220">](buildings/hku-f-culinary-arts/display/README.md)<br>食品技藝大樓（F棟）<br>[局部材色3MF](buildings/hku-f-culinary-arts/appearance.3mf) · [範圍與限制](buildings/hku-f-culinary-arts/README.md)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../docs/display/catalog/3f1d5e09eb55d893f8ab0afd-640.webp" alt="圖書資訊大樓（G棟）" width="220">](buildings/hku-g-library-information/README.md)<br>圖書資訊大樓（G棟）<br>[局部材色3MF](buildings/hku-g-library-information/appearance.3mf) · [範圍與限制](buildings/hku-g-library-information/README.md)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../docs/display/catalog/51209bdd43d76f375cc957aa-640.webp" alt="綜合教學大樓（P棟）" width="220">](buildings/hku-p-comprehensive-teaching/README.md)<br>綜合教學大樓（P棟）<br>[局部材色3MF](buildings/hku-p-comprehensive-teaching/appearance.3mf) · [範圍與限制](buildings/hku-p-comprehensive-teaching/README.md)<br>[十張 WebP 預覽](../../../docs/display/hku/hku-p-comprehensive-teaching/README.md)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../docs/display/catalog/9a0fb93efbd2bf8c49f0f5e7-640.webp" alt="行政大樓／A棟教學行政群" width="220">](buildings/hku-a-administration/README.md)<br>行政大樓／A棟教學行政群<br>[局部材色3MF](buildings/hku-a-administration/appearance.3mf) · [範圍與限制](buildings/hku-a-administration/README.md)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../docs/display/table-thumbnails/28d18232e606dbd1cb42258e.webp" alt="生活應用大樓（L棟）主要立面段" width="220">](buildings/hku-l-arts-humanities/README.md)<br>生活應用大樓（L棟）主要立面段
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../docs/display/catalog/571db5ba3573ee9ff37c09b3-640.webp" alt="研究大樓（N棟）" width="220">](buildings/hku-n-research/README.md)<br>**[研究大樓（N棟）](buildings/hku-n-research/README.md)**<br>[局部材色3MF](buildings/hku-n-research/appearance.3mf) · [範圍與限制](buildings/hku-n-research/README.md)<br>[十張 WebP 預覽](../../../docs/display/hku/hku-n-research/README.md)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../docs/display/catalog/8ba0e09a4f6e1623714eb84f-640.webp" alt="食品科技大樓（D棟）" width="220">](buildings/hku-d-food-science/README.md)<br>食品科技大樓（D棟）<br>[局部材色3MF](buildings/hku-d-food-science/appearance.3mf) · [範圍與限制](buildings/hku-d-food-science/README.md)<br>[十張 WebP 預覽](../../../docs/display/hku/hku-d-food-science/README.md)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../docs/display/catalog/a8c0a503ec833c5ee55c7206-640.webp" alt="智慧科技大樓與體育館（J/K連體群）" width="220">](buildings/hku-jk-technology-gymnasium/README.md)<br>智慧科技大樓與體育館（J/K連體群）<br>[局部材色3MF](buildings/hku-jk-technology-gymnasium/appearance.3mf) · [範圍與限制](buildings/hku-jk-technology-gymnasium/README.md)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../docs/display/catalog/1be15be20f4c83846e02a488-640.webp" alt="學生宿舍（Q棟／QUBE弘學舍）" width="220">](buildings/hku-q-student-dormitory/README.md)<br>學生宿舍（Q棟／QUBE弘學舍）<br>[局部材色3MF](buildings/hku-q-student-dormitory/appearance.3mf) · [範圍與限制](buildings/hku-q-student-dormitory/README.md)<br>[十張 WebP 預覽](../../../docs/display/hku/hku-q-student-dormitory/README.md)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../docs/display/catalog/a1ca1eeece9f9ae09a98a035-640.webp" alt="校門警衛室與曲塔" width="220">](buildings/hku-gate-guardhouse/README.md)<br>**[校門警衛室與曲塔](buildings/hku-gate-guardhouse/README.md)**<br>[局部材色3MF](buildings/hku-gate-guardhouse/appearance.3mf) · [範圍與限制](buildings/hku-gate-guardhouse/README.md)<br>[十張 WebP 預覽](../../../docs/display/hku/hku-gate-guardhouse/README.md)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 模型詳頁有實際STL正背/俯視圖、來源URL與年代、近似範圍、重建程式、Blend及全長SHA256。未正式切片或試印。
 

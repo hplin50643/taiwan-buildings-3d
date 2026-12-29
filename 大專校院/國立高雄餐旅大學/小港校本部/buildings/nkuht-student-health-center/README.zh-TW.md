@@ -2,12 +2,89 @@
 
 **雨棚、窗背及其他混材未完成分色。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。原活動中心與附屬群體範圍保留，同slug不新增套數。
 
-| 總覽 | 背側 | 南向 |
-|---|---|---|
-|![總覽](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E9%A4%90%E6%97%85%E5%A4%A7%E5%AD%B8/%E5%B0%8F%E6%B8%AF%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nkuht-student-health-center/preview.png)|![背側](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E9%A4%90%E6%97%85%E5%A4%A7%E5%AD%B8/%E5%B0%8F%E6%B8%AF%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nkuht-student-health-center/rear.png)|![南向](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E9%A4%90%E6%97%85%E5%A4%A7%E5%AD%B8/%E5%B0%8F%E6%B8%AF%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nkuht-student-health-center/front.png)|
-|![北向](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E9%A4%90%E6%97%85%E5%A4%A7%E5%AD%B8/%E5%B0%8F%E6%B8%AF%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nkuht-student-health-center/back.png)|![西側](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E9%A4%90%E6%97%85%E5%A4%A7%E5%AD%B8/%E5%B0%8F%E6%B8%AF%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nkuht-student-health-center/west.png)|![東側](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E9%A4%90%E6%97%85%E5%A4%A7%E5%AD%B8/%E5%B0%8F%E6%B8%AF%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nkuht-student-health-center/east.png)|
-|![頂面](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E9%A4%90%E6%97%85%E5%A4%A7%E5%AD%B8/%E5%B0%8F%E6%B8%AF%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nkuht-student-health-center/top.png)|![西柱近景](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E9%A4%90%E6%97%85%E5%A4%A7%E5%AD%B8/%E5%B0%8F%E6%B8%AF%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nkuht-student-health-center/entry-detail.png)|![東柱近景](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E9%A4%90%E6%97%85%E5%A4%A7%E5%AD%B8/%E5%B0%8F%E6%B8%AF%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nkuht-student-health-center/facade-detail.png)|
-|![柱列與雨棚](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E9%A4%90%E6%97%85%E5%A4%A7%E5%AD%B8/%E5%B0%8F%E6%B8%AF%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nkuht-student-health-center/roof-detail.png)|||
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+總覽
+
+</th>
+<th width="33.33%">
+
+背側
+
+</th>
+<th width="33.33%">
+
+南向
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/6441b56a5490308af09144ca.webp" alt="總覽" width="240">](<https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E9%A4%90%E6%97%85%E5%A4%A7%E5%AD%B8/%E5%B0%8F%E6%B8%AF%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nkuht-student-health-center/preview.png>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/201d2383e24f3cd102f525a5.webp" alt="背側" width="240">](<https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E9%A4%90%E6%97%85%E5%A4%A7%E5%AD%B8/%E5%B0%8F%E6%B8%AF%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nkuht-student-health-center/rear.png>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/f7ae7a3684d57d2e4ecbbea6.webp" alt="南向" width="240">](<https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E9%A4%90%E6%97%85%E5%A4%A7%E5%AD%B8/%E5%B0%8F%E6%B8%AF%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nkuht-student-health-center/front.png>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/3e5002386d44cf486b1eaae9.webp" alt="北向" width="240">](<https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E9%A4%90%E6%97%85%E5%A4%A7%E5%AD%B8/%E5%B0%8F%E6%B8%AF%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nkuht-student-health-center/back.png>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/77acdc8fc0aff6e8f3192d78.webp" alt="西側" width="240">](<https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E9%A4%90%E6%97%85%E5%A4%A7%E5%AD%B8/%E5%B0%8F%E6%B8%AF%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nkuht-student-health-center/west.png>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/9633fb7f95ff716fcf28131a.webp" alt="東側" width="240">](<https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E9%A4%90%E6%97%85%E5%A4%A7%E5%AD%B8/%E5%B0%8F%E6%B8%AF%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nkuht-student-health-center/east.png>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/cee4a4f76ced70ec953d3420.webp" alt="頂面" width="240">](<https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E9%A4%90%E6%97%85%E5%A4%A7%E5%AD%B8/%E5%B0%8F%E6%B8%AF%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nkuht-student-health-center/top.png>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/f60e05a4a4367f807ea27410.webp" alt="西柱近景" width="240">](<https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E9%A4%90%E6%97%85%E5%A4%A7%E5%AD%B8/%E5%B0%8F%E6%B8%AF%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nkuht-student-health-center/entry-detail.png>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/a47829f8153adc78682930e0.webp" alt="東柱近景" width="240">](<https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E9%A4%90%E6%97%85%E5%A4%A7%E5%AD%B8/%E5%B0%8F%E6%B8%AF%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nkuht-student-health-center/facade-detail.png>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/0642e7c148eca2df051eda1f.webp" alt="柱列與雨棚" width="240">](<https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E9%A4%90%E6%97%85%E5%A4%A7%E5%AD%B8/%E5%B0%8F%E6%B8%AF%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nkuht-student-health-center/roof-detail.png>)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 ## 材色範圍
 同 `nkuht-student-health-center` 原項目，same-item、count_delta=0。**7854原三角面、STL與build_model.py字節不變**；不切面或補斜撐。原公開包無OBJ，不假稱保留。

@@ -1,9 +1,11 @@
 # 長榮大學校門十字架鐘塔 — 限域外觀配色
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+## 模型預覽
+
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| [![正向寬面](display/front-640.webp)](previews/front.webp)<br>正向寬面 | [![背向寬面：同材質推論](display/rear-640.webp)](previews/rear.webp)<br>背向寬面：同材質推論 | [![寬面立面](display/elevation-640.webp)](previews/elevation.webp)<br>寬面立面 |
-| [![窄側](display/side-640.webp)](previews/side.webp)<br>窄側 | [![頂面](display/top-640.webp)](previews/top.webp)<br>頂面 |  |
+| [<img src="display/front-640.webp" alt="正向寬面" width="240">](previews/front.webp)<br>正向寬面 | [<img src="display/rear-640.webp" alt="背向寬面：同材質推論" width="240">](previews/rear.webp)<br>背向寬面：同材質推論 | [<img src="display/elevation-640.webp" alt="寬面立面" width="240">](previews/elevation.webp)<br>寬面立面 |
+| [<img src="display/side-640.webp" alt="窄側" width="240">](previews/side.webp)<br>窄側 | [<img src="display/top-640.webp" alt="頂面" width="240">](previews/top.webp)<br>頂面 |  |
 
 可點縮圖開啟無失真大圖。[現行渲染與像素校驗](display/preview-proof.json)。
 

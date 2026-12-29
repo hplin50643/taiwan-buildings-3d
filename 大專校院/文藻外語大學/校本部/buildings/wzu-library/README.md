@@ -2,9 +2,42 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正面，可見正面配色與中性側牆](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面，可見正面配色與中性側牆 | [![背面，僅外簷邊緣依同構件推估米白](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面，僅外簷邊緣依同構件推估米白 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/a7099da184aa249cd8d627b4.webp" alt="正面，可見正面配色與中性側牆" width="240">](appearance/previews/front.webp)<br>正面，可見正面配色與中性側牆
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/ade1bd11fcf98ebda1dddade.webp" alt="背面，僅外簷邊緣依同構件推估米白" width="240">](appearance/previews/rear.webp)<br>背面，僅外簷邊緣依同構件推估米白
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 點縮圖可開無失真原尺寸 WebP。[現行圖片校驗](appearance/display/preview-proof.json)。
 

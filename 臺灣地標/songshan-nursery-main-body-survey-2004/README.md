@@ -2,13 +2,98 @@
 
 ## 模型預覽
 
-| [![北側斜視](display/front-640.webp)](previews/front.webp) | [![南側斜視](display/rear-640.webp)](previews/rear.webp) | [![北向](display/north_elevation-640.webp)](previews/north_elevation.webp) |
-| :---: | :---: | :---: |
-| 北向／西側小棚斜視 | 南向／東側斜視 | 北向立面（原圖5-66） |
-| [![南向](display/south_elevation-640.webp)](previews/south_elevation.webp) | [![原圖5-68側](display/figure5_68_side-640.webp)](previews/figure5_68_side.webp) | [![原圖5-69側](display/figure5_69_side-640.webp)](previews/figure5_69_side.webp) |
-| 南向立面（原圖5-67） | 原圖5-68對應側（基地東側） | 原圖5-69對應側（基地西側） |
-| [![屋頂拓撲](display/top-640.webp)](previews/top.webp) | | |
-| 屋頂拓撲附加俯視 | | |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/9ef5da122b2cf93c2122dcc1.webp" alt="北側斜視" width="240">](previews/front.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/a1b28b72bf42a364fa7ff310.webp" alt="南側斜視" width="240">](previews/rear.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/97390b26aef9c24f34e9e4f3.webp" alt="北向" width="240">](previews/north_elevation.webp)
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+北向／西側小棚斜視
+
+</td>
+<td width="33.33%" align="center">
+
+南向／東側斜視
+
+</td>
+<td width="33.33%" align="center">
+
+北向立面（原圖5-66）
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/020f248e6a97c1a2b15e8c98.webp" alt="南向" width="240">](previews/south_elevation.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/fb25c8dc5b6615d452b36e81.webp" alt="原圖5-68側" width="240">](previews/figure5_68_side.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/12b1fade7ffddd58599770a5.webp" alt="原圖5-69側" width="240">](previews/figure5_69_side.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+南向立面（原圖5-67）
+
+</td>
+<td width="33.33%" align="center">
+
+原圖5-68對應側（基地東側）
+
+</td>
+<td width="33.33%" align="center">
+
+原圖5-69對應側（基地西側）
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/eec12f4cd6d15e62160bcd3f.webp" alt="屋頂拓撲" width="240">](previews/top.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+屋頂拓撲附加俯視
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 本包依臺北市文化局委託淡江大學建築系《市定古蹟松山菸廠調查研究計畫》（封面**2004年1月**）研究**育嬰室主體、北向長廊、南側改造單坡屋頂與基地西側小棚**。PDF121明載本棟於**1954年增建**；日治原育嬰室在另一位置，**不可把本模型稱為1937原棟**。不是1954完好原狀、2011以後修復景觀或今日咖啡館，也不包含全松菸園區。原始PDF／照片僅私人研究，不在公開包中。
 

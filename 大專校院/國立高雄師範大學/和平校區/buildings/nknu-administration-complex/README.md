@@ -2,12 +2,92 @@
 
 **局部補色未完成：只兩前段長太陽能桌面藍灰；屋面、短後桌與窗牆未完成。非全色或2026現況。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。同項目`nknu-administration-complex`／`count_delta=0`，不新增套數，沿和平校區原包。
 
-| 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| ![前斜視](preview.webp) | ![後斜視](rear.webp) | ![正面](front.webp) |
-| ![背面](back.webp) | ![西側](west.webp) | ![東側](east.webp) |
-| ![頂視](top.webp) | ![左前桌](entry-detail.webp) | ![右前桌](facade-detail.webp) |
-| ![未證短後桌](roof-detail.webp) | | |
+## 模型預覽
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+前斜視
+
+</th>
+<th width="33.33%">
+
+後斜視
+
+</th>
+<th width="33.33%">
+
+正面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/547d6c29d98fedb392ba1445.webp" alt="前斜視" width="240">](<preview.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/29e0793c72ee36708f94a287.webp" alt="後斜視" width="240">](<rear.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/153db17e60a94ffa69574a23.webp" alt="正面" width="240">](<front.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/0fdcb8e6ce2c90d0922ae7a5.webp" alt="背面" width="240">](<back.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/b4e3605c887edc075e197a5b.webp" alt="西側" width="240">](<west.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/ac2ff0fe4fabef1048abbbad.webp" alt="東側" width="240">](<east.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/f7628f5cb8a01f1a2d00f468.webp" alt="頂視" width="240">](<top.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/57dd27c7c9aeb71221b936e3.webp" alt="左前桌" width="240">](<entry-detail.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/0f7a6e7c881896e63fa155c6.webp" alt="右前桌" width="240">](<facade-detail.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/d2d676b74ea9436347630413.webp" alt="未證短後桌" width="240">](<roof-detail.webp>)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
+
 
 ## 材色範圍
 

@@ -4,9 +4,40 @@
 
 三芝校區：新北市三芝區中正路三段92號；收錄 **1 件**綜合大樓外觀近似。不是馬偕醫學大學，非全校區完成。
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [![綜合大樓（共同教室大樓）：實際模型預覽](../../../docs/display/catalog/d5f31b0f9bc6f2269da47ab8-640.webp)](buildings/mkc-common-building/README.md)<br>**[綜合大樓（共同教室大樓）](buildings/mkc-common-building/README.md)** |  |  |
+## 建築模型圖鑑
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/c4de78bf635c35ea14423cdd.webp" alt="綜合大樓（共同教室大樓）：實際模型預覽" width="220">](buildings/mkc-common-building/README.md)<br>**[綜合大樓（共同教室大樓）](buildings/mkc-common-building/README.md)**
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 範圍與限制
 

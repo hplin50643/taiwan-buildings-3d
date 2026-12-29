@@ -4,9 +4,48 @@
 
 首批2件，不代表校區全部建物。
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [![心湖會館](buildings/ntpu-mind-lake-hall/display/front-current-640.webp)](buildings/ntpu-mind-lake-hall/display/README.md)<br>心湖會館<br>[模型、STL與正背圖](buildings/ntpu-mind-lake-hall/display/README.md) | [![圖書資訊大樓全組](../../../docs/display/catalog/1baec0c68f175308df22c4ad-640.webp)](buildings/ntpu-library-main-block-segment/display/README.md)<br>圖書資訊大樓全組<br>[模型、STL與正背圖](buildings/ntpu-library-main-block-segment/display/README.md) | [![國立臺北大學綜合體育館彩色凸窗入口立面段：實際模型預覽](buildings/ntpu-gym-colored-bay-entry-facade-segment/display/front-current-640.webp)](buildings/ntpu-gym-colored-bay-entry-facade-segment/display/README.md)<br>**[國立臺北大學綜合體育館彩色凸窗入口立面段](buildings/ntpu-gym-colored-bay-entry-facade-segment/display/README.md)** |
+## 建築模型圖鑑
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/1fd1e27b7fd53db9a58f9208.webp" alt="心湖會館" width="220">](buildings/ntpu-mind-lake-hall/display/README.md)<br>心湖會館<br>[模型、STL與正背圖](buildings/ntpu-mind-lake-hall/display/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/660ac9863409c3ace3c80b42.webp" alt="圖書資訊大樓全組" width="220">](buildings/ntpu-library-main-block-segment/display/README.md)<br>圖書資訊大樓全組<br>[模型、STL與正背圖](buildings/ntpu-library-main-block-segment/display/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/5723c9e832c3920c5fa6597f.webp" alt="國立臺北大學綜合體育館彩色凸窗入口立面段：實際模型預覽" width="220">](buildings/ntpu-gym-colored-bay-entry-facade-segment/display/README.md)<br>**[國立臺北大學綜合體育館彩色凸窗入口立面段](buildings/ntpu-gym-colored-bay-entry-facade-segment/display/README.md)**
+
+</td>
+</tr>
+</tbody>
+</table>
 
 每件資料夾含獨立腳本、STL、可編輯Blend、實際STL正背/頂圖、來源與fail-closed檢查。圖資大樓現已由局部主體段替代為含資訊中心的全組展示近似。
 

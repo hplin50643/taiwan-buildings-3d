@@ -3,10 +3,55 @@
 ## 模型預覽
 
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正面與來源支持區域](appearance/previews/front-640.webp)](appearance/previews/front.webp) | [![未見外側及背面維持中性](appearance/previews/rear-640.webp)](appearance/previews/rear.webp) |  |
-| 正面與來源支持區域 | 未見外側及背面維持中性 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/d025250e6ac5d3e00ddb1f9c.webp" alt="正面與來源支持區域" width="240">](appearance/previews/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/a21272d9c23b3f1c54cb7544.webp" alt="未見外側及背面維持中性" width="240">](appearance/previews/rear.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+正面與來源支持區域
+
+</td>
+<td width="33.33%" align="center">
+
+未見外側及背面維持中性
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 點圖可開原尺寸；[完整四視角與驗證](appearance/README.md)。
 

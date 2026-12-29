@@ -2,10 +2,65 @@
 
 [學校入口](../README.md) · [未完成逐項清單](../remaining-building-work.zh-TW.md)
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![科技藝術館有限配色：窄窗與可見銀灰外皮，其餘中性](../../../docs/display/catalog/eba4274930059a6d14d138f3-640.webp)](buildings/tnua-art-technology/appearance/README.md)<br>[科技藝術館（有限配色）](buildings/tnua-art-technology/appearance/README.md) | [![關渡美術館入口暨曲牆屋頂段局部材色](../../../docs/display/catalog/d601a9b51598c995bd8d29cb-640.webp)](buildings/tnua-kuandu-museum-upper-section/README.md)<br>[關渡美術館入口暨曲牆屋頂段](buildings/tnua-kuandu-museum-upper-section/README.md)<br>[局部材色3MF](buildings/tnua-kuandu-museum-upper-section/appearance.3mf) · [範圍與限制](buildings/tnua-kuandu-museum-upper-section/README.md) · [WebP 圖集](../../../docs/display/tnua/tnua-kuandu-museum-upper-section/README.md) | [![教學大樓鐘樓段：補色 v2 正斜視](../../../docs/display/catalog/b798d81655d7909a5cbf1f97-640.webp)](buildings/tnua-teaching-bell-tower-section/)<br>[教學大樓鐘樓段](buildings/tnua-teaching-bell-tower-section/)<br>[WebP 圖集](../../../docs/display/tnua/tnua-teaching-bell-tower-section/README.md) |
-| [![研究大樓下坡端量體段 actual STL](../../../docs/display/catalog/08a6d4519e69ada393440e8e-640.webp)](buildings/tnua-research-downhill-section/README.md)<br>[研究大樓下坡端量體段](buildings/tnua-research-downhill-section/) | [![戲劇舞蹈教學大樓外角樓梯塔暨玻璃轉角段 actual STL](../../../docs/display/catalog/2d7e3088614560046715b72f-640.webp)](buildings/tnua-drama-dance-stair-corner-section/)<br>[戲劇舞蹈教學大樓外角樓梯塔暨玻璃轉角段](buildings/tnua-drama-dance-stair-corner-section/)<br>[局部材色3MF](buildings/tnua-drama-dance-stair-corner-section/appearance.3mf) · [範圍與限制](buildings/tnua-drama-dance-stair-corner-section/README.md) · [WebP 圖庫](../../../docs/display/tnua/tnua-drama-dance-stair-corner-section/README.md) | [![活動中心鼓樓段 actual STL](../../../docs/display/catalog/af92f39d75aeb8e17e429d5e-640.webp)](buildings/tnua-activity-drum-tower-section/README.md)<br>[活動中心鼓樓段](buildings/tnua-activity-drum-tower-section/README.md)<br>[局部材色3MF](buildings/tnua-activity-drum-tower-section/appearance.3mf) · [範圍與限制](buildings/tnua-activity-drum-tower-section/README.md) · [WebP 圖庫](../../../docs/display/tnua/tnua-activity-drum-tower-section/README.md) |
+## 建築模型圖鑑
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/1ee4e386bd802034e03fc1b5.webp" alt="科技藝術館有限配色：窄窗與可見銀灰外皮，其餘中性" width="220">](buildings/tnua-art-technology/appearance/README.md)<br>[科技藝術館（有限配色）](buildings/tnua-art-technology/appearance/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/catalog/d601a9b51598c995bd8d29cb-640.webp" alt="關渡美術館入口暨曲牆屋頂段局部材色" width="220">](buildings/tnua-kuandu-museum-upper-section/README.md)<br>[關渡美術館入口暨曲牆屋頂段](buildings/tnua-kuandu-museum-upper-section/README.md)<br>[局部材色3MF](buildings/tnua-kuandu-museum-upper-section/appearance.3mf) · [範圍與限制](buildings/tnua-kuandu-museum-upper-section/README.md) · [WebP 圖集](../../../docs/display/tnua/tnua-kuandu-museum-upper-section/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/63b45b6dbd5c89939e182095.webp" alt="教學大樓鐘樓段：補色 v2 正斜視" width="220">](buildings/tnua-teaching-bell-tower-section/)<br>[教學大樓鐘樓段](buildings/tnua-teaching-bell-tower-section/)<br>[WebP 圖集](../../../docs/display/tnua/tnua-teaching-bell-tower-section/README.md)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/e164383cb436c6e1d2e00acd.webp" alt="研究大樓下坡端量體段 actual STL" width="220">](buildings/tnua-research-downhill-section/README.md)<br>[研究大樓下坡端量體段](buildings/tnua-research-downhill-section/)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/catalog/2d7e3088614560046715b72f-640.webp" alt="戲劇舞蹈教學大樓外角樓梯塔暨玻璃轉角段 actual STL" width="220">](buildings/tnua-drama-dance-stair-corner-section/)<br>[戲劇舞蹈教學大樓外角樓梯塔暨玻璃轉角段](buildings/tnua-drama-dance-stair-corner-section/)<br>[局部材色3MF](buildings/tnua-drama-dance-stair-corner-section/appearance.3mf) · [範圍與限制](buildings/tnua-drama-dance-stair-corner-section/README.md) · [WebP 圖庫](../../../docs/display/tnua/tnua-drama-dance-stair-corner-section/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/catalog/af92f39d75aeb8e17e429d5e-640.webp" alt="活動中心鼓樓段 actual STL" width="220">](buildings/tnua-activity-drum-tower-section/README.md)<br>[活動中心鼓樓段](buildings/tnua-activity-drum-tower-section/README.md)<br>[局部材色3MF](buildings/tnua-activity-drum-tower-section/appearance.3mf) · [範圍與限制](buildings/tnua-activity-drum-tower-section/README.md) · [WebP 圖庫](../../../docs/display/tnua/tnua-activity-drum-tower-section/README.md)
+
+</td>
+</tr>
+</tbody>
+</table>
 
 目前累計6件模型：1件主要外觀近似、5件局部段。**全校仍未完成，這不是6棟完整建築測繪。** 各件含底座最長150mm、獨立縮放，底座朝下。
 

@@ -6,10 +6,63 @@
 
 ## 模型圖鑑
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [![綜合行政教學大樓局部補色](buildings/niu-administration-teaching-complex/appearance/display/front-640.webp)](buildings/niu-administration-teaching-complex/README.md)<br>[綜合行政教學大樓](buildings/niu-administration-teaching-complex/README.md) | [![經德大樓局部補色](buildings/niu-jingde-building/appearance/display/front-640.webp)](buildings/niu-jingde-building/README.md)<br>[經德大樓](buildings/niu-jingde-building/README.md) | [![時習大樓](buildings/niu-shixi-building/display/front-640.webp)](buildings/niu-shixi-building/README.md)<br>[時習大樓](buildings/niu-shixi-building/README.md) |
-| [![體育館（校史近似）](buildings/niu-gymnasium/display/front-640.webp)](buildings/niu-gymnasium/README.md)<br>[體育館（校史近似）](buildings/niu-gymnasium/README.md) | [![圖書資訊大樓](buildings/niu-library-information-building/display/front-640.webp)](buildings/niu-library-information-building/README.md)<br>[圖書資訊大樓](buildings/niu-library-information-building/README.md) | [![農林修養室](buildings/niu-cultivation-hall-restored/display-latest/front-640.webp)](buildings/niu-cultivation-hall-restored/README.md)<br>[農林修養室（2016修復後近似）](buildings/niu-cultivation-hall-restored/README.md) |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/bdfb7a0b0c1b0e55398c2d03.webp" alt="綜合行政教學大樓局部補色" width="220">](buildings/niu-administration-teaching-complex/README.md)<br>[綜合行政教學大樓](buildings/niu-administration-teaching-complex/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/6f2552b44e4c6505b5278dbd.webp" alt="經德大樓局部補色" width="220">](buildings/niu-jingde-building/README.md)<br>[經德大樓](buildings/niu-jingde-building/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/7d97d556710324cf4bafd041.webp" alt="時習大樓" width="220">](buildings/niu-shixi-building/README.md)<br>[時習大樓](buildings/niu-shixi-building/README.md)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/592e3f22d09e0de966945557.webp" alt="體育館（校史近似）" width="220">](buildings/niu-gymnasium/README.md)<br>[體育館（校史近似）](buildings/niu-gymnasium/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/74ab1040cce1547c8730640b.webp" alt="圖書資訊大樓" width="220">](buildings/niu-library-information-building/README.md)<br>[圖書資訊大樓](buildings/niu-library-information-building/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/11685e4f712e268ac7a0f2f5.webp" alt="農林修養室" width="220">](buildings/niu-cultivation-hall-restored/README.md)<br>[農林修養室（2016修復後近似）](buildings/niu-cultivation-hall-restored/README.md)
+
+</td>
+</tr>
+</tbody>
+</table>
 
 [全校逐項續接](../FOLLOW-UP.md) · [屋頂年代補充](../ROOF-STATUS-NOTE.md)
 

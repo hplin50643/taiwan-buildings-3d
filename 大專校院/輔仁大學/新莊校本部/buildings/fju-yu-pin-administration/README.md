@@ -2,12 +2,92 @@
 
 **上層窗帶、遮蔽牆面及其他未知部位未完成分色。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。只有據入口格柵、近側縱窗及雨棚前緣；不是全棟完成。
 
-| 總覽 | 背側 | 正面 |
-|---|---|---|
-|![總覽](preview.webp)|![背側](rear.webp)|![正面](front.webp)|
-|![背面](back.webp)|![西側](west.webp)|![東側](east.webp)|
-|![頂面](top.webp)|![入口](entry-detail.webp)|![格柵](facade-detail.webp)|
-|![屋部](roof-detail.webp)|||
+## 模型預覽
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+總覽
+
+</th>
+<th width="33.33%">
+
+背側
+
+</th>
+<th width="33.33%">
+
+正面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/2f9b10a236e9385b8ddd9418.webp" alt="總覽" width="240">](<preview.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/3949a342159a00a8feb113c9.webp" alt="背側" width="240">](<rear.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/f55ebd2bcf72b690030e0744.webp" alt="正面" width="240">](<front.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/8362ce85aa4c73fdb8edc72d.webp" alt="背面" width="240">](<back.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/6333e5e4b7833b501a656332.webp" alt="西側" width="240">](<west.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/74aadf5aa5826bc7f8eb3717.webp" alt="東側" width="240">](<east.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/2c9ad7b5abaf9d0397363d7c.webp" alt="頂面" width="240">](<top.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/f116718aab0557dcdba93611.webp" alt="入口" width="240">](<entry-detail.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/a4689601cb18c594bed2e633.webp" alt="格柵" width="240">](<facade-detail.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/5c8c1dc625a2bac9a8c9028f.webp" alt="屋部" width="240">](<roof-detail.webp>)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
+
 
 ## 材色範圍
 同 `fju-yu-pin-administration` 原項目，same-item、count_delta=0。**3836 個原三角面、頂點與原 STL/build_model.py 位元組不變**，沒有切面、增加幾何或修正原近似外觀。原公開包無 OBJ；原程式隔離重建可產生 OBJ，但不虛稱本包保存了原公開 OBJ。

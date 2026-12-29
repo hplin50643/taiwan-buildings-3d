@@ -2,10 +2,59 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面 | [![左面](appearance/display/left-640.webp)](appearance/previews/left.webp)<br>左面 | [![右面](appearance/display/right-640.webp)](appearance/previews/right.webp)<br>右面 |
-| [![背面](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面 | [![頂面](appearance/display/top-640.webp)](appearance/previews/top.webp)<br>頂面 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/41a5215de9446b60540de193.webp" alt="正面" width="240">](appearance/previews/front.webp)<br>正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/19a9751792b81dabed7eb815.webp" alt="左面" width="240">](appearance/previews/left.webp)<br>左面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/525d27c1371de5fc11e9f884.webp" alt="右面" width="240">](appearance/previews/right.webp)<br>右面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/e7a1b0460d0fc3ae42af9aab.webp" alt="背面" width="240">](appearance/previews/rear.webp)<br>背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/ade19935fcee980acbe91017.webp" alt="頂面" width="240">](appearance/previews/top.webp)<br>頂面
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 點縮圖可開啟無失真大圖。[現行模型與圖片校驗](appearance/display/preview-proof.json)。
 

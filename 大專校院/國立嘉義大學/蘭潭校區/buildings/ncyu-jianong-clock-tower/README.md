@@ -2,10 +2,59 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正斜視](../../../../../docs/display/catalog/942ce7468e5ec334c54625e8-640.webp)](appearance/front.webp?raw=true)<br>正斜視 | [![來源角度](display/source-angle-640.webp)](appearance/source-angle.webp?raw=true)<br>來源角度 | [![立面](display/elevation-640.webp)](appearance/elevation.webp?raw=true)<br>立面 |
-| [![背向](display/rear-640.webp)](appearance/rear.webp?raw=true)<br>背向 | [![上視](display/top-640.webp)](appearance/top.webp?raw=true)<br>上視 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/d038266b63fc824ec6b0905a.webp" alt="正斜視" width="240">](appearance/front.webp?raw=true)<br>正斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/bbec48556342313273934394.webp" alt="來源角度" width="240">](appearance/source-angle.webp?raw=true)<br>來源角度
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/ead4d6ec92117faacec2fff5.webp" alt="立面" width="240">](appearance/elevation.webp?raw=true)<br>立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/cbd80c36ecd5b7487f4d9406.webp" alt="背向" width="240">](appearance/rear.webp?raw=true)<br>背向
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/5486be3f5495b475b67e9a58.webp" alt="上視" width="240">](appearance/top.webp?raw=true)<br>上視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [彩色3MF](appearance.3mf) · [Blender](appearance.blend)
 

@@ -1,10 +1,47 @@
 # 嘉南藥理大學
 
+[回大專校院圖鑑](../README.md)
+
 目前收錄 **2 套外觀代表模型**：王趁紀念圖書館，以及 J 司令台／運動場看台的歷史來源代表。這是逐棟補充，未代表全校完成；所有模型均未實體試印。
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [![圖書館正面](校本部/buildings/cnu-wang-chen-library/school-current-640.webp)](校本部/buildings/cnu-wang-chen-library/README.md)<br>**[王趁紀念圖書館](校本部/buildings/cnu-wang-chen-library/README.md)**<br>[局部材色3MF](校本部/buildings/cnu-wang-chen-library/appearance.3mf) · [範圍與限制](校本部/buildings/cnu-wang-chen-library/README.md) · [校驗版本與原檔說明](校本部/buildings/cnu-wang-chen-library/CHECKSUM-SCOPE.md) | [![J司令台正面](../../docs/display/catalog/4a9c6e00c4107449ca1bc966-640.webp)](校本部/buildings/cnu-j-grandstand-historical/README.md)<br>**[J 司令台／運動場看台](校本部/buildings/cnu-j-grandstand-historical/README.md)** |  |
+## 建築模型圖鑑
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="校本部/buildings/cnu-wang-chen-library/school-current-640.webp" alt="圖書館正面" width="220">](校本部/buildings/cnu-wang-chen-library/README.md)<br>**[王趁紀念圖書館](校本部/buildings/cnu-wang-chen-library/README.md)**<br>[局部材色3MF](校本部/buildings/cnu-wang-chen-library/appearance.3mf) · [範圍與限制](校本部/buildings/cnu-wang-chen-library/README.md) · [校驗版本與原檔說明](校本部/buildings/cnu-wang-chen-library/CHECKSUM-SCOPE.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/4678d87e94d2500f60c5a5e0.webp" alt="J司令台正面" width="220">](校本部/buildings/cnu-j-grandstand-historical/README.md)<br>**[J 司令台／運動場看台](校本部/buildings/cnu-j-grandstand-historical/README.md)**
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 - 逐棟補充
 - 其他建築仍需逐校查詢來源、建模及驗證。

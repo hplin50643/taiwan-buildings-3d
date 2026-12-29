@@ -10,10 +10,63 @@
 既有原藝術中心歷史外觀研究模型：不是現況測繪，也不代表全校建物已完成。尺寸、殼頂形式與部分細節的史料推定限制詳見模型說明。
 
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [<img src="buildings/thu-original-arts-center-1964/latest/preview-entrance-640.webp" alt="原藝術中心（1962–1964 年史料外觀研究版本）目前模型預覽" width="220">](buildings/thu-original-arts-center-1964/latest/README.md)<br>[展示大圖](buildings/thu-original-arts-center-1964/latest/preview-entrance.webp)<br>**[原藝術中心（1962–1964 年史料外觀研究版本）](buildings/thu-original-arts-center-1964/latest/README.md)**<br>依歷史圖面與照片建立的原藝術中心外觀研究近似；非現況測繪，推定尺寸與殼頂細節逐件揭露 | [<img src="../../../docs/display/catalog/thu-green-heart-curved-fin-facade-segment-640.webp" alt="東海大學綠之心・曲面遮陽翼片立面片段：實際模型預覽" width="220">](buildings/thu-green-heart-curved-fin-facade-segment/README.md)<br>[展示大圖](buildings/thu-green-heart-curved-fin-facade-segment/previews/front.webp)<br>**[東海大學綠之心・曲面遮陽翼片立面片段](buildings/thu-green-heart-curved-fin-facade-segment/README.md)** | [<img src="../../../docs/display/catalog/thu-priest-bell-tower-640.webp" alt="東海大學 畢律斯鐘樓：實際模型預覽" width="220">](buildings/thu-priest-bell-tower/README.md)<br>[原始大圖](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%9D%B1%E6%B5%B7%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/thu-priest-bell-tower/previews/front.png)<br>**[東海大學 畢律斯鐘樓](buildings/thu-priest-bell-tower/README.md)** |
-| [<img src="../../../docs/display/catalog/thu-alumni-bell-tower-640.webp" alt="東海大學 文理大道校友鐘樓：實際模型預覽" width="220">](buildings/thu-alumni-bell-tower/README.md)<br>[無失真大圖](buildings/thu-alumni-bell-tower/previews/front.webp)<br>**[東海大學 文理大道校友鐘樓](buildings/thu-alumni-bell-tower/README.md)** | [<img src="../../../docs/display/catalog/6f4a091941e7804733707fa7-640.webp" alt="東海大學東美亭｜歷史照片外觀近似模型：實際模型預覽" width="220">](buildings/thu-dongmei-pavilion/README.md)<br>[全尺寸無失真圖](buildings/thu-dongmei-pavilion/previews/front.webp)<br>**[東海大學東美亭｜歷史照片外觀近似模型](buildings/thu-dongmei-pavilion/README.md)** | [<img src="../../../docs/display/catalog/thu-mingxian-courtyard-facade-segment-640.webp" alt="東海大學銘賢堂｜廣場側長立面與前屋坡截段：實際模型預覽" width="220">](buildings/thu-mingxian-courtyard-facade-segment/README.md)<br>[原尺寸 WebP](buildings/thu-mingxian-courtyard-facade-segment/previews/front.webp)<br>**[東海大學銘賢堂｜廣場側長立面與前屋坡截段](buildings/thu-mingxian-courtyard-facade-segment/README.md)** |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="buildings/thu-original-arts-center-1964/latest/preview-entrance-640.webp" alt="原藝術中心（1962–1964 年史料外觀研究版本）目前模型預覽" width="220">](buildings/thu-original-arts-center-1964/latest/README.md)<br>[展示大圖](buildings/thu-original-arts-center-1964/latest/preview-entrance.webp)<br>**[原藝術中心（1962–1964 年史料外觀研究版本）](buildings/thu-original-arts-center-1964/latest/README.md)**<br>依歷史圖面與照片建立的原藝術中心外觀研究近似；非現況測繪，推定尺寸與殼頂細節逐件揭露
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/c94c6ea27a83dbab273cce3e.webp" alt="東海大學綠之心・曲面遮陽翼片立面片段：實際模型預覽" width="220">](buildings/thu-green-heart-curved-fin-facade-segment/README.md)<br>[展示大圖](buildings/thu-green-heart-curved-fin-facade-segment/previews/front.webp)<br>**[東海大學綠之心・曲面遮陽翼片立面片段](buildings/thu-green-heart-curved-fin-facade-segment/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/f006d0a73a42e1e16e104883.webp" alt="東海大學 畢律斯鐘樓：實際模型預覽" width="220">](buildings/thu-priest-bell-tower/README.md)<br>[原始大圖](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%9D%B1%E6%B5%B7%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/thu-priest-bell-tower/previews/front.png)<br>**[東海大學 畢律斯鐘樓](buildings/thu-priest-bell-tower/README.md)**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/aade2430f336f81ce253a12d.webp" alt="東海大學 文理大道校友鐘樓：實際模型預覽" width="220">](buildings/thu-alumni-bell-tower/README.md)<br>[無失真大圖](buildings/thu-alumni-bell-tower/previews/front.webp)<br>**[東海大學 文理大道校友鐘樓](buildings/thu-alumni-bell-tower/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/954291c2dbaa54d30fcfd394.webp" alt="東海大學東美亭｜歷史照片外觀近似模型：實際模型預覽" width="220">](buildings/thu-dongmei-pavilion/README.md)<br>[全尺寸無失真圖](buildings/thu-dongmei-pavilion/previews/front.webp)<br>**[東海大學東美亭｜歷史照片外觀近似模型](buildings/thu-dongmei-pavilion/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/catalog/thu-mingxian-courtyard-facade-segment-640.webp" alt="東海大學銘賢堂｜廣場側長立面與前屋坡截段：實際模型預覽" width="220">](buildings/thu-mingxian-courtyard-facade-segment/README.md)<br>[原尺寸 WebP](buildings/thu-mingxian-courtyard-facade-segment/previews/front.webp)<br>**[東海大學銘賢堂｜廣場側長立面與前屋坡截段](buildings/thu-mingxian-courtyard-facade-segment/README.md)**
+
+</td>
+</tr>
+</tbody>
+</table>
 
 [指定版本限定條件獨立覆核](../inventory/qa/thu-original-arts-center-1964-v1.1-review.md)；保留 98 個柱頭過渡截面超限等原始診斷，未正式切片或實體試印。
 

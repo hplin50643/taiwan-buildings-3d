@@ -2,9 +2,42 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![低翼瓦帽及單綠玻璃豎帶](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面限域配色 | [![低翼後坡以外後側保持中性](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>低翼後坡限域推論，其餘後側中性 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/96232e6ca957d33c9c83aa81.webp" alt="低翼瓦帽及單綠玻璃豎帶" width="240">](appearance/previews/front.webp)<br>正面限域配色
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/70fcc0da9637a7f73cea4d31.webp" alt="低翼後坡以外後側保持中性" width="240">](appearance/previews/rear.webp)<br>低翼後坡限域推論，其餘後側中性
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 可點縮圖開啟無失真大圖，另見[十個現行視角](appearance/README.md)。
 

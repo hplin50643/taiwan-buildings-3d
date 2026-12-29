@@ -2,9 +2,46 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正面](previews/front.webp)](previews/front.webp)<br>交付 STL 正面 | [![背面](previews/rear.webp)](previews/rear.webp)<br>交付 STL 背面 | [![俯視](previews/top.webp)](previews/top.webp)<br>俯視 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/1169b3e2de92027ba17df0cf.webp" alt="正面" width="240">](previews/front.webp)<br>交付 STL 正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/f496108034de7f8206f32dcc.webp" alt="背面" width="240">](previews/rear.webp)<br>交付 STL 背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/a756c5277972191b302b6055.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視
+
+</td>
+</tr>
+</tbody>
+</table>
 
 國立暨南國際大學 · 埔里校區 · 公開實拍近似外觀模型
 

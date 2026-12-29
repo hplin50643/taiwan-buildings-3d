@@ -2,20 +2,171 @@
 
 **中央入口已依新定位的 E 專屬修訂詳圖補完，更新同一模型，不另計新建築。** 仍為歷史外觀重建，非現況測繪或竣工認證；地下道及隱蔽內部不重建。
 
-## 模型預覽（10 張實際渲染）
+## 模型預覽
+
+### 模型預覽（10 張實際渲染）
 
 十張展示圖已隱藏場景警語；歷史重建與未試印的限制仍適用。點縮圖可開啟 1200 × 900 的無損 WebP。底座僅為展示支座，不是測繪地形。
 
-| 視圖 | 視圖 | 視圖 |
-|---|---|---|
-| [![北側總覽／入口補完](display/preview-640.webp)](display/preview.webp) | [![南側總覽](display/rear-640.webp)](display/rear.webp) | [![南立面](display/south-640.webp)](display/south.webp) |
-| 北側總覽／入口補完 | 南側總覽 | 南立面 |
-| [![北立面](display/north-640.webp)](display/north.webp) | [![西立面](display/west-640.webp)](display/west.webp) | [![東立面](display/east-640.webp)](display/east.webp) |
-| 北立面 | 西立面 | 東立面 |
-| [![屋頂](display/top-640.webp)](display/top.webp) | [![中央入口階梯補完](display/central-entry-completed-640.webp)](display/central-entry-completed.webp) | [![錯脊接合](display/stepped-roof-detail-640.webp)](display/stepped-roof-detail.webp) |
-| 屋頂 | 中央入口階梯補完 | 錯脊接合 |
-| [![挑簷與假梁](display/eave-beam-detail-640.webp)](display/eave-beam-detail.webp) | — | — |
-| 挑簷與假梁 | — | — |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+視圖
+
+</th>
+<th width="33.33%">
+
+視圖
+
+</th>
+<th width="33.33%">
+
+視圖
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="display/preview-640.webp" alt="北側總覽／入口補完" width="240">](display/preview.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/rear-640.webp" alt="南側總覽" width="240">](display/rear.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/south-640.webp" alt="南立面" width="240">](display/south.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+北側總覽／入口補完
+
+</td>
+<td width="33.33%">
+
+南側總覽
+
+</td>
+<td width="33.33%">
+
+南立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/north-640.webp" alt="北立面" width="240">](display/north.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/west-640.webp" alt="西立面" width="240">](display/west.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/east-640.webp" alt="東立面" width="240">](display/east.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+北立面
+
+</td>
+<td width="33.33%">
+
+西立面
+
+</td>
+<td width="33.33%">
+
+東立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/top-640.webp" alt="屋頂" width="240">](display/top.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/central-entry-completed-640.webp" alt="中央入口階梯補完" width="240">](display/central-entry-completed.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/stepped-roof-detail-640.webp" alt="錯脊接合" width="240">](display/stepped-roof-detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+屋頂
+
+</td>
+<td width="33.33%">
+
+中央入口階梯補完
+
+</td>
+<td width="33.33%">
+
+錯脊接合
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/eave-beam-detail-640.webp" alt="挑簷與假梁" width="240">](display/eave-beam-detail.webp)
+
+</td>
+<td width="33.33%">
+
+—
+
+</td>
+<td width="33.33%">
+
+—
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+挑簷與假梁
+
+</td>
+<td width="33.33%">
+
+—
+
+</td>
+<td width="33.33%">
+
+—
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## 範圍與版本
 

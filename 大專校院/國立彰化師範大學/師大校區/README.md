@@ -6,7 +6,36 @@
 
 ### [工學院大樓主立面段](buildings/ncue-engineering-front-segment/)
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![工學院大樓主立面段](../../../docs/display/catalog/504a3d46368da7e030f357b2-640.webp)](buildings/ncue-engineering-front-segment/) |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/b5b0de04aebf037b4f1ab96e.webp" alt="工學院大樓主立面段" width="220">](buildings/ncue-engineering-front-segment/)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 

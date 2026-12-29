@@ -2,10 +2,12 @@
 
 沿用原 **3,176 三角面／1,556 頂點**，不改原 STL 位元、座標、面序或幾何；這是既有模型外觀改版，不增加模型包數。
 
+## 模型預覽
+
 | [![正面與來源支持區域](../display/front-640.webp)](../display/front.webp) | [![背面，背牆中性、棚背為同材料推估](../display/rear-640.webp)](../display/rear.webp) | [![正立面](../display/elevation-640.webp)](../display/elevation.webp) |
 | :---: | :---: | :---: |
 | 正面與來源支持區域 | 背面，背牆中性、棚背為同材料推估 | 正立面 |
-| [![頂視](../display/top-640.webp)](../display/top.webp) |  |  |
+| [<img src="../display/top-640.webp" alt="頂視" width="240">](../display/top.webp) |  |  |
 | 頂視 |  |  |
 
 [表面色 3MF](nuustand-appearance.3mf) · [可編輯 Blender](scene.blend) · [材質色表](palette.json) · [逐面指派與依據](face-materials.json) · [原 STL](../model.stl)

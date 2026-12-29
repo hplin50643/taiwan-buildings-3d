@@ -1,10 +1,43 @@
 # 樹德科技大學｜校本部
 
+[回學校圖鑑](../README.md)
+
 此批為南校區行政大樓的前庭翼段，**不是全館或全校完成**。相接多功能禮堂不包含在此模型內。
 
-| 校園模型 | 校園模型 | 校園模型 |
-| :---: | :---: | :---: |
-| [![行政大樓弧形入口及前庭行政翼（局部）實際STL預覽](../../../docs/display/catalog/33a5a840444211ba321cc32f-640.webp)](buildings/shute-admin-forecourt-wing/README.md)<br>**[行政大樓弧形入口及前庭行政翼（局部）](buildings/shute-admin-forecourt-wing/README.md)**<br>部分行政前翼；後側採明示簡化終止面 · [七張現行 WebP 預覽](../../../docs/display/shute/shute-admin-forecourt-wing/README.md) |  |  |
+## 建築模型圖鑑
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+校園模型
+
+</th>
+<th width="33.33%" align="center">
+
+校園模型
+
+</th>
+<th width="33.33%" align="center">
+
+校園模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/5770fc8fd575033d66abae4d.webp" alt="行政大樓弧形入口及前庭行政翼（局部）實際STL預覽" width="220">](buildings/shute-admin-forecourt-wing/README.md)<br>**[行政大樓弧形入口及前庭行政翼（局部）](buildings/shute-admin-forecourt-wing/README.md)**<br>部分行政前翼；後側採明示簡化終止面 · [七張現行 WebP 預覽](../../../docs/display/shute/shute-admin-forecourt-wing/README.md)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 含底座 150 × 87 × 104 mm。原始法向短段診斷、限定淺凹紋根部及真實邊界證據，均保留在個別模型的 QA／validation 檔。請連同獨立覆核與實際切片檢查閱讀。
 

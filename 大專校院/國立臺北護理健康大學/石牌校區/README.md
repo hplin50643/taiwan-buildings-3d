@@ -1,10 +1,47 @@
 # 國立臺北護理健康大學・石牌校區
 
+[回學校圖鑑](../README.md)
+
 本校區收錄2件不同建物：2021完工學思樓與爾雅樓（第三學生宿舍）主要外觀近似，非全校區完成。城區校區1965文教大樓另計，學校共3件。
 
-| 模型 | 模型 | 模型 |
-|---|---|---|
-| [![學思樓｜2021完工外觀：實際模型預覽](../../../docs/display/catalog/b46230d1a070ebc9beb9e767-640.webp)](buildings/ntunhs-xuesi-2021/README.md)<br>**[學思樓｜2021完工外觀](buildings/ntunhs-xuesi-2021/README.md)**<br>[局部材色3MF](buildings/ntunhs-xuesi-2021/appearance.3mf) · [範圍與限制](buildings/ntunhs-xuesi-2021/README.md) · [WebP 預覽](../../../docs/display/ntunhs/ntunhs-xuesi-2021/README.md) | [![爾雅樓（第三學生宿舍）：實際模型預覽](../../../docs/display/catalog/377e6d4a15ef0ed4f5e4138b-640.webp)](buildings/ntunhs-erya-dorm/README.md)<br>**[爾雅樓（第三學生宿舍）](buildings/ntunhs-erya-dorm/README.md)** |  |
+## 建築模型圖鑑
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+模型
+
+</th>
+<th width="33.33%">
+
+模型
+
+</th>
+<th width="33.33%">
+
+模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../docs/display/catalog/b46230d1a070ebc9beb9e767-640.webp" alt="學思樓｜2021完工外觀：實際模型預覽" width="220">](buildings/ntunhs-xuesi-2021/README.md)<br>**[學思樓｜2021完工外觀](buildings/ntunhs-xuesi-2021/README.md)**<br>[局部材色3MF](buildings/ntunhs-xuesi-2021/appearance.3mf) · [範圍與限制](buildings/ntunhs-xuesi-2021/README.md) · [WebP 預覽](../../../docs/display/ntunhs/ntunhs-xuesi-2021/README.md)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../docs/display/table-thumbnails/aa0a93f92fc8b89acbcf49f2.webp" alt="爾雅樓（第三學生宿舍）：實際模型預覽" width="220">](buildings/ntunhs-erya-dorm/README.md)<br>**[爾雅樓（第三學生宿舍）](buildings/ntunhs-erya-dorm/README.md)**
+
+</td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 [模型、來源、角損警示與完整QA](buildings/ntunhs-xuesi-2021/README.md)。含底座最長150mm；49.9m整案高度未分棟，不作精確學思樓標高。
 

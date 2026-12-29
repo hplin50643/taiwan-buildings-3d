@@ -4,12 +4,97 @@
 
 點縮圖可看 1200 × 900 無損 WebP。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![典獄官舍主體外觀近似](../../docs/display/catalog/41f8da7ed49d8a1ef15aa86d-640.webp)](display/front.webp) | [![典獄官舍主立面](display/front_elevation-640.webp)](display/front_elevation.webp) | [![後側局部由復原圖推定，非全景現況核實](display/rear-640.webp)](display/rear.webp) |
-| 前側主體 | 主立面 | 後側（部分依圖推定） |
-| [![洋館端側，部分開口依圖推定](display/left_end-640.webp)](display/left_end.webp) | [![兩個相接四坡屋頂](display/top-640.webp)](display/top.webp) | [![主玄關局部](display/entry_detail-640.webp)](display/entry_detail.webp) |
-| 洋館端側 | 兩館屋頂與緣廊 | 主玄關局部 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/41f8da7ed49d8a1ef15aa86d-640.webp" alt="典獄官舍主體外觀近似" width="240">](display/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/front_elevation-640.webp" alt="典獄官舍主立面" width="240">](display/front_elevation.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="後側局部由復原圖推定，非全景現況核實" width="240">](display/rear.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+前側主體
+
+</td>
+<td width="33.33%" align="center">
+
+主立面
+
+</td>
+<td width="33.33%" align="center">
+
+後側（部分依圖推定）
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/left_end-640.webp" alt="洋館端側，部分開口依圖推定" width="240">](display/left_end.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="兩個相接四坡屋頂" width="240">](display/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry_detail-640.webp" alt="主玄關局部" width="240">](display/entry_detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+洋館端側
+
+</td>
+<td width="33.33%" align="center">
+
+兩館屋頂與緣廊
+
+</td>
+<td width="33.33%" align="center">
+
+主玄關局部
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## 2. 範圍與證據界線
 

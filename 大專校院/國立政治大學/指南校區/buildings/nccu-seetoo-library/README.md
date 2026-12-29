@@ -1,3 +1,62 @@
+# 國立政治大學｜達賢圖書館主棟
+
+## 模型預覽
+
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/af414afec777f0f82a19a741.webp" alt="湖側與遮陽板" width="240">](display/rear.webp)<br>湖側與遮陽板
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/7f9924b2b68f02af16730b56.webp" alt="入口側" width="240">](display/front.webp)<br>入口側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/a86bb8e6e82ffb40586df16b.webp" alt="右立面" width="240">](display/elevation.webp)<br>右立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/e8e4bcbfa56183124c372a77.webp" alt="正立面" width="240">](display/side.webp)<br>正立面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/afd971c5457e37b2d1781428.webp" alt="頂視" width="240">](display/top.webp)<br>頂視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
+
 ## 本次同構件多面補色
 
 保留原 7,246 面／3,295 頂點與 244 既有彩面，新增 **46 個原完整三角面**：上層湖側直段兩端遮陽板 38 面延用既有棕色 `#98633D`，已上色的中央上層入口斜屏風側返 8 面延用暖灰 `#B4B1A4`。僅限原板件幾何範圍，不新增材界；橫向梁、斜湖面／其他側面的遮陽板、下層、鄰屏、屋頂與基座保留。**新增範圍是同排及同構件材質連續性推估，未取得新增背側照片佐證；不是全館精確配色或 2026 現況核實。**
@@ -6,15 +65,6 @@
 
 本版檢查在 `qa-continuous-walls/`；原 `qa/`、`qa-panel-continuation/` 與下方舊說明為歷史資料，舊未染範圍僅由上列 46 面更新。現行重建：`python appearance/source/build_continuous_walls.py`；交換：`python appearance/source/verify_continuous_exchange.py`；五原視角／場景：`blender -b --python appearance/source/render_continuous_walls.py`；場景讀回：`blender -b --python appearance/source/verify_continuous_scene.py`。歷史 `build_appearance.py` 只生成基底色。來源 ZIP 不含第三方照片。
 
-# 國立政治大學｜達賢圖書館主棟
-
-## 模型預覽
-
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![湖側與遮陽板](display/rear-640.webp)](display/rear.webp)<br>湖側與遮陽板 | [![入口側](display/front-640.webp)](display/front.webp)<br>入口側 | [![右立面](display/elevation-640.webp)](display/elevation.webp)<br>右立面 |
-| [![正立面](display/side-640.webp)](display/side.webp)<br>正立面 | [![頂視](display/top-640.webp)](display/top.webp)<br>頂視 |  |
 
 ## 歷史基底：湖側上層直段遮陽板限域配色（2026-10-22）
 

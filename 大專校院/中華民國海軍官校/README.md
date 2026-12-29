@@ -4,9 +4,38 @@
 
 ## 模型圖鑑
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [![九材質紀念鐘樓](../../docs/display/catalog/c84650473f5e7440697df1ae-640.webp)](公開紀念景物/buildings/rocna-memorial-bell-tower/README.md)<br>**[中華民國海軍官校：公共紀念鐘樓](公開紀念景物/buildings/rocna-memorial-bell-tower/README.md)**<br>彩色外觀 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/bb9e976555595ebd8102d2a5.webp" alt="九材質紀念鐘樓" width="220">](公開紀念景物/buildings/rocna-memorial-bell-tower/README.md)<br>**[中華民國海軍官校：公共紀念鐘樓](公開紀念景物/buildings/rocna-memorial-bell-tower/README.md)**<br>彩色外觀
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 <details>
 <summary>公共紀念鐘樓：下載與限制</summary>

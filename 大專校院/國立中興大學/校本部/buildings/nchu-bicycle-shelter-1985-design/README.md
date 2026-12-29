@@ -1,19 +1,154 @@
 # 中興大學停車棚｜1985 年修訂設計模型
 
-## 模型圖覽
+<a name="模型圖覽"></a>
+
+## 模型預覽
 
 十張圖使用既有歷史設計模型。點縮圖可看 1200 × 900 無損 WebP；細部刻意局部取景。中性色為示意，非現況照片。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![鳥瞰](../../../../../docs/display/catalog/nchu-bicycle-shelter-1985-design-640.webp)](display/preview.webp) | [![反向鳥瞰](display/rear-640.webp)](display/rear.webp) | [![屋頂俯視](display/top-640.webp)](display/top.webp) |
-| 鳥瞰 | 反向鳥瞰 | 屋頂俯視 |
-| [![長向正面](display/north-640.webp)](display/north.webp) | [![長向背面](display/south-640.webp)](display/south.webp) | [![左端](display/west-640.webp)](display/west.webp) |
-| 長向正面 | 長向背面 | 左端 |
-| [![右端](display/east-640.webp)](display/east.webp) | [![屋頂斷面細部](display/roof-section-detail-640.webp)](display/roof-section-detail.webp) | [![停車架細部](display/rack-detail-640.webp)](display/rack-detail.webp) |
-| 右端 | 屋頂斷面細部 | 停車架細部 |
-| [![梁與板底細部](display/underside-detail-640.webp)](display/underside-detail.webp) |  |  |
-| 梁與板底細部 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/catalog/nchu-bicycle-shelter-1985-design-640.webp" alt="鳥瞰" width="240">](display/preview.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="反向鳥瞰" width="240">](display/rear.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="屋頂俯視" width="240">](display/top.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+鳥瞰
+
+</td>
+<td width="33.33%" align="center">
+
+反向鳥瞰
+
+</td>
+<td width="33.33%" align="center">
+
+屋頂俯視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/north-640.webp" alt="長向正面" width="240">](display/north.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/south-640.webp" alt="長向背面" width="240">](display/south.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/west-640.webp" alt="左端" width="240">](display/west.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+長向正面
+
+</td>
+<td width="33.33%" align="center">
+
+長向背面
+
+</td>
+<td width="33.33%" align="center">
+
+左端
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/east-640.webp" alt="右端" width="240">](display/east.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/roof-section-detail-640.webp" alt="屋頂斷面細部" width="240">](display/roof-section-detail.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rack-detail-640.webp" alt="停車架細部" width="240">](display/rack-detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+右端
+
+</td>
+<td width="33.33%" align="center">
+
+屋頂斷面細部
+
+</td>
+<td width="33.33%" align="center">
+
+停車架細部
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/underside-detail-640.webp" alt="梁與板底細部" width="240">](display/underside-detail.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+梁與板底細部
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 建築身分與版本
 

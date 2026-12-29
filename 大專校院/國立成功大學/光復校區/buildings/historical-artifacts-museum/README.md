@@ -3,10 +3,55 @@
 ## 模型預覽
 
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正面斜視](display/front-640.webp)](display/front.webp)<br>正面斜視 | [![背面（未見面保持中性）](display/rear-640.webp)](display/rear.webp)<br>背面（未見面保持中性） | [![正立面](display/elevation-640.webp)](display/elevation.webp)<br>正立面 |
-| [![頂視](display/top-640.webp)](display/top.webp)<br>頂視 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/d266771fb78c369922afb2ba.webp" alt="正面斜視" width="240">](display/front.webp)<br>正面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/9dd90e4b62b17b7d55d2d5a4.webp" alt="背面（未見面保持中性）" width="240">](display/rear.webp)<br>背面（未見面保持中性）
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/fa4fb3fc43bdbf5e3a37f270.webp" alt="正立面" width="240">](display/elevation.webp)<br>正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/890a0f89e5a530bb21e5fb1a.webp" alt="頂視" width="240">](display/top.webp)<br>頂視
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 第二批獨立外觀模型；校區：光復校區。不是全校完成。尺寸含底座：79 × 150 × 37.3 mm；最長邊150 mm，各件獨立比例。
 

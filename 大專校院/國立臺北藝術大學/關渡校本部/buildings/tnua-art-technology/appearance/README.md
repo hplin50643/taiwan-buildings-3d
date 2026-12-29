@@ -6,10 +6,12 @@
 - [正面](previews/front.webp) · [左面](previews/left.webp) · [右面](previews/right.webp) · [背面](previews/rear.webp) · [頂面](previews/top.webp)
 - [來源與年代](SOURCES.md) · [授權說明](LICENSE-NOTICE.md) · [重建原始碼包](rebuild-source.zip)
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+## 模型預覽
+
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-|[![正面](display/front-640.webp)](previews/front.webp)<br>正面 |[![左面](display/left-640.webp)](previews/left.webp)<br>左面 |[![右面](display/right-640.webp)](previews/right.webp)<br>右面 |
-|[![背面](display/rear-640.webp)](previews/rear.webp)<br>背面 |[![頂面](display/top-640.webp)](previews/top.webp)<br>頂面 |  |
+|[<img src="display/front-640.webp" alt="正面" width="240">](previews/front.webp)<br>正面 |[<img src="display/left-640.webp" alt="左面" width="240">](previews/left.webp)<br>左面 |[<img src="display/right-640.webp" alt="右面" width="240">](previews/right.webp)<br>右面 |
+|[<img src="display/rear-640.webp" alt="背面" width="240">](previews/rear.webp)<br>背面 |[<img src="display/top-640.webp" alt="頂面" width="240">](previews/top.webp)<br>頂面 |  |
 
 3292個原三角面保持原座標與面序；只有46面可定位的窄窗背採低彩度灰藍，196面直接可見的-Y/+X外皮採不透明淺銀灰代理材質，3050面維持中性。兩組均逐面驗證全部三點落在有限平面範圍且實際叉積法向正確，不以中心點選取、不切面、不增加玻璃。
 

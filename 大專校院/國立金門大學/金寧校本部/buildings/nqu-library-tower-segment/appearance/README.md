@@ -1,9 +1,11 @@
 # 楊清廉圖資大樓銃樓段：七材質外觀版
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+## 模型預覽
+
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| 正面<br>[![正面](../../../../../../docs/display/catalog/1eb0df8d98a71dd03cfc0de4-640.webp)](display/full/front.webp) | 後坡限域延色，其餘背牆中性／同構山牆淡色延伸<br>[![背面](display/rear-640.webp)](display/full/rear.webp) | [![正立面](display/elevation-640.webp)](display/full/elevation.webp) |
-| [![頂視](display/top-640.webp)](display/full/top.webp) |  |  |
+| 正面<br>[<img src="../../../../../../docs/display/catalog/1eb0df8d98a71dd03cfc0de4-640.webp" alt="正面" width="240">](display/full/front.webp) | 後坡限域延色，其餘背牆中性／同構山牆淡色延伸<br>[<img src="display/rear-640.webp" alt="背面" width="240">](display/full/rear.webp) | [<img src="display/elevation-640.webp" alt="正立面" width="240">](display/full/elevation.webp) |
+| [<img src="display/top-640.webp" alt="頂視" width="240">](display/full/top.webp) |  |  |
 
 縮圖為 WebP，點圖可查看該視角逐像素相同的原尺寸無損 WebP；[縮圖來源及校驗](display/preview-proof.json)，另有[無損圖與歷史 PNG 的對照](display/full-proof.json)。
 

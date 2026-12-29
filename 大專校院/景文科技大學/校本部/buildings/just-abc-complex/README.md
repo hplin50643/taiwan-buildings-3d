@@ -2,12 +2,92 @@
 
 **屋面、柱牆、山牆與玻璃等尚未完成分色。** partial_color_incomplete=true、fully_colored_exterior=false。僅雨庇弧形及兩直前緣64面名義淺暖棕，非全館完整補色。
 
-| 總覽 | 背側 | 正面 |
-|---|---|---|
-|![總覽](preview.webp)|![背側](rear.webp)|![正面](front.webp)|
-|![背面](back.webp)|![西側](west.webp)|![東側](east.webp)|
-|![頂面](top.webp)|![入口雨庇](entry-detail.webp)|![左接縫](facade-detail.webp)|
-|![右接縫](roof-detail.webp)|||
+## 模型預覽
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+總覽
+
+</th>
+<th width="33.33%">
+
+背側
+
+</th>
+<th width="33.33%">
+
+正面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/3cef6842f8def15452fe76ed.webp" alt="總覽" width="240">](<preview.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/8312afba576de873ddc15b5c.webp" alt="背側" width="240">](<rear.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/a647c97b386933ae4ebfc808.webp" alt="正面" width="240">](<front.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/ec90c280ad8e8b1a26785c5d.webp" alt="背面" width="240">](<back.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/fec7cc1a6e290677689a4fe2.webp" alt="西側" width="240">](<west.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/2ee79b9a7ad94fa5986bfd8b.webp" alt="東側" width="240">](<east.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/9484c7000361378b93091eb1.webp" alt="頂面" width="240">](<top.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/396b918372b717766a749760.webp" alt="入口雨庇" width="240">](<entry-detail.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/6635f6021a248568a5751631.webp" alt="左接縫" width="240">](<facade-detail.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/0e840e855473ec51340c0baf.webp" alt="右接縫" width="240">](<roof-detail.webp>)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
+
 
 ## 材色範圍
 同 just-abc-complex 原項目，same-item、count_delta=0。景文科技大學校本部ABC連體群維持一群，不拆為三棟。2798原三角及STL/build_model.py字節不變，18原件無OBJ；原code可輸出重建OBJ不代表有原件。

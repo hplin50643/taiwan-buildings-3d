@@ -1,15 +1,70 @@
 # 國立臺北教育大學｜科學館
 
-## 2026-11-18 限定補色版
+## 模型預覽
+
+### 2026-11-18 限定補色版
 
 內院 20 處遮陽盒正前緣的 40 個原三角，深褐代理。本次不增加套數、不改原始 STL 幾何，未補部位不代表實景材色。未實體試印。
 
 [彩色 3MF](model-colored.3mf) · [可編輯 Blend](scene.blend) · [原 STL](model.stl) · [本版 3MF 相容性查核](3MF-COMPATIBILITY-QA.json) · [原建模與場景查核（歷史）](independent-verification.json) · [公開版清單](COLOR-RELEASE-MANIFEST.json) · [SHA256SUMS](SHA256SUMS)
 
-| 現版模型預覽 | 現版模型預覽 | 現版模型預覽 |
-| :---: | :---: | :---: |
-| ![前斜視／正面](previews/color-20261118/front.webp)<br>前斜視／正面 | ![後斜視](previews/rear.webp)<br>後斜視 | ![立面](previews/elevation.webp)<br>立面 |
-| ![頂視](previews/top.webp)<br>頂視 | ![左側](previews/left.webp)<br>左側 | ![右側](previews/right.webp)<br>右側 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+現版模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+現版模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+現版模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/8d572242b4c70ca6c44c6694.webp" alt="前斜視／正面" width="240">](<previews/color-20261118/front.webp>)<br>前斜視／正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/21d35980b15979115f42c338.webp" alt="後斜視" width="240">](<previews/rear.webp>)<br>後斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/346169fc9540afefce52614e.webp" alt="立面" width="240">](<previews/elevation.webp>)<br>立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/b5e656273dfad384feeee094.webp" alt="頂視" width="240">](<previews/top.webp>)<br>頂視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/7622d8e4699778865c627c95.webp" alt="左側" width="240">](<previews/left.webp>)<br>左側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/63b1059773a6ab3462673968.webp" alt="右側" width="240">](<previews/right.webp>)<br>右側
+
+</td>
+</tr>
+</tbody>
+</table>
 
 3MF 交付版僅補一個物件預設材質索引，嚴格 SDK 可讀取並在私有副本改色存回重開；原逐面色值、網格、Blender 與預覽不變。[公開相容化程式](source/normalize_3mf_compat.py)可重做此格式步驟。舊查核僅為建模檔案歷史，本版嚴格互通以新版相容性查核為準。
 
@@ -39,9 +94,42 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 實際STL正面<br>![正面](previews/front.webp) | 實際STL背面<br>![背面](previews/rear.webp) |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+實際STL正面<br>[<img src="../../../../../docs/display/table-thumbnails/36bc69742f276d95397dba01.webp" alt="正面" width="240">](<previews/front.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+實際STL背面<br>[<img src="../../../../../docs/display/table-thumbnails/21d35980b15979115f42c338.webp" alt="背面" width="240">](<previews/rear.webp>)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 臺北校區。自行使用Python實體布林建立的外觀／量體近似模型；沒有下載第三方3D模型，非施工圖、測繪或館內重建。
 
@@ -61,9 +149,46 @@
 
 [正立面](previews/elevation.webp) · [側面](previews/side.webp) · [俯視及院落](previews/top.webp)
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 正立面<br>![正立面](previews/elevation.webp) | 側面<br>![側面](previews/side.webp) | 俯視及院落<br>![俯視及院落](previews/top.webp) |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+正立面<br>[<img src="../../../../../docs/display/table-thumbnails/346169fc9540afefce52614e.webp" alt="正立面" width="240">](<previews/elevation.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+側面<br>[<img src="../../../../../docs/display/table-thumbnails/a046a3d05d54f690cb8611df.webp" alt="側面" width="240">](<previews/side.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+俯視及院落<br>[<img src="../../../../../docs/display/table-thumbnails/b5e656273dfad384feeee094.webp" alt="俯視及院落" width="240">](<previews/top.webp>)
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## 列印與QA限制
 

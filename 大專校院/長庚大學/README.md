@@ -1,12 +1,45 @@
 # 長庚大學
 
+[回大專校院圖鑑](../README.md)
+
 公開來源限定的有界近似模型。詳細範圍和審核見模型頁。未試印，不保證無支撐列印。
 
 此頁收錄學生活動中心，並非長庚科技大學活動中心。校區採地理描述「校本部（桃園龜山）」；主體建成年尚未確證。
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [![正面](校本部（桃園龜山）/buildings/cgu-student-activity-center/front-current-640.webp)](校本部（桃園龜山）/buildings/cgu-student-activity-center/README.md)<br>**[學生活動中心](校本部（桃園龜山）/buildings/cgu-student-activity-center/README.md)**<br>正面：坡上入口與鐘塔 |  |  |
+## 建築模型圖鑑
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/14d8a5240870b108f1f25feb.webp" alt="正面" width="220">](校本部（桃園龜山）/buildings/cgu-student-activity-center/README.md)<br>**[學生活動中心](校本部（桃園龜山）/buildings/cgu-student-activity-center/README.md)**<br>正面：坡上入口與鐘塔
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 - [STL 模型](校本部（桃園龜山）/buildings/cgu-student-activity-center/model.stl)；[彩色 3MF](校本部（桃園龜山）/buildings/cgu-student-activity-center/appearance.3mf)；[Blender 場景](校本部（桃園龜山）/buildings/cgu-student-activity-center/scene.blend)
 - [來源、尺度界限與列印簡化](校本部（桃園龜山）/buildings/cgu-student-activity-center/sources.md)

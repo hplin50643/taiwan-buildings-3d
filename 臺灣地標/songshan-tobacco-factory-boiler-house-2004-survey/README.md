@@ -2,13 +2,114 @@
 
 ## 模型預覽
 
-| [![北西斜視](display/front-640.webp)](previews/front.webp) | [![南東斜視](display/rear-640.webp)](previews/rear.webp) | [![北立面](display/north_elevation-640.webp)](previews/north_elevation.webp) |
-| :---: | :---: | :---: |
-| 北西斜視（完整煙囪） | 南東斜視（完整煙囪） | 北立面 |
-| [![南立面](display/south_elevation-640.webp)](previews/south_elevation.webp) | [![東立面](display/east_elevation-640.webp)](previews/east_elevation.webp) | [![西立面](display/west_elevation-640.webp)](previews/west_elevation.webp) |
-| 南立面 | 東立面 | 西立面 |
-| [![俯視](display/top-640.webp)](previews/top.webp) | [![主體細節](display/body_detail-640.webp)](previews/body_detail.webp) | [幾何範圍](geometry-scope.json) |
-| 屋頂俯視 | 主體補充細節（此圖刻意不含煙囪頂） | 範圍示意 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/8242d91c3440aeaa11dc63f8.webp" alt="北西斜視" width="240">](previews/front.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/68ddfdac204fa0907f537a05.webp" alt="南東斜視" width="240">](previews/rear.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/9ab7de343935211ae854e4a9.webp" alt="北立面" width="240">](previews/north_elevation.webp)
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+北西斜視（完整煙囪）
+
+</td>
+<td width="33.33%" align="center">
+
+南東斜視（完整煙囪）
+
+</td>
+<td width="33.33%" align="center">
+
+北立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/649a2e1f18b7f74fa801bd71.webp" alt="南立面" width="240">](previews/south_elevation.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/6e67bf4eed5a0dda1f2d3fea.webp" alt="東立面" width="240">](previews/east_elevation.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/1f12ad61dc960752e6b5d94c.webp" alt="西立面" width="240">](previews/west_elevation.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+南立面
+
+</td>
+<td width="33.33%" align="center">
+
+東立面
+
+</td>
+<td width="33.33%" align="center">
+
+西立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/18c4ac86b25237ba61c6bc28.webp" alt="俯視" width="240">](previews/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/a69de4f906cce9b5b8be8340.webp" alt="主體細節" width="240">](previews/body_detail.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[幾何範圍](geometry-scope.json)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+屋頂俯視
+
+</td>
+<td width="33.33%" align="center">
+
+主體補充細節（此圖刻意不含煙囪頂）
+
+</td>
+<td width="33.33%" align="center">
+
+範圍示意
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## 時間與範圍
 

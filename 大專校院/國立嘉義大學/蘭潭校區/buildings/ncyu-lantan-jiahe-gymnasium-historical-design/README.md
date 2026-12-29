@@ -1,6 +1,8 @@
 # 嘉義農專體育館（嘉禾館，1981–1982歷史設計圖示）
 
-## 模型與十個實際渲染視圖
+## 模型預覽
+
+### 模型與十個實際渲染視圖
 
 **本件採 CCCK226 修訂圖組重建歷史外觀，非今日現況、測繪成果或已證實竣工版本。**
 不建舊 CCCK238 已取消的高背梯，不重建隱蔽室內機電；保留新版低丙梯與開放外廊。
@@ -8,16 +10,149 @@
 
 十張圖使用既有歷史設計模型。點縮圖可看 1200 × 900 無損 WebP；細部圖刻意局部取景。現行展示無畫面標注，材質顏色為建模示意，非現況照片。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![總覽](../../../../../docs/display/catalog/649b7788788801848f02a9d8-640.webp)](display/preview.webp) | [![後側總覽](display/rear-640.webp)](display/rear.webp) | [![正面](display/front-640.webp)](display/front.webp) |
-| 總覽 | 後側總覽 | 正面 |
-| [![背面](display/back-640.webp)](display/back.webp) | [![側面 A](display/west-640.webp)](display/west.webp) | [![側面 B](display/east-640.webp)](display/east.webp) |
-| 背面 | 側面 A | 側面 B |
-| [![屋頂](display/top-640.webp)](display/top.webp) | [![前入口細節](display/entry-detail-640.webp)](display/entry-detail.webp) | [![後低梯細節](display/rear-detail-640.webp)](display/rear-detail.webp) |
-| 屋頂 | 前入口細節 | 後低梯細節 |
-| [![採光罩與風機](display/roof-detail-640.webp)](display/roof-detail.webp) |  |  |
-| 採光罩與風機 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/catalog/649b7788788801848f02a9d8-640.webp" alt="總覽" width="240">](display/preview.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="後側總覽" width="240">](display/rear.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="正面" width="240">](display/front.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+總覽
+
+</td>
+<td width="33.33%" align="center">
+
+後側總覽
+
+</td>
+<td width="33.33%" align="center">
+
+正面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/back-640.webp" alt="背面" width="240">](display/back.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/west-640.webp" alt="側面 A" width="240">](display/west.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/east-640.webp" alt="側面 B" width="240">](display/east.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+背面
+
+</td>
+<td width="33.33%" align="center">
+
+側面 A
+
+</td>
+<td width="33.33%" align="center">
+
+側面 B
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="屋頂" width="240">](display/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry-detail-640.webp" alt="前入口細節" width="240">](display/entry-detail.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-detail-640.webp" alt="後低梯細節" width="240">](display/rear-detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+屋頂
+
+</td>
+<td width="33.33%" align="center">
+
+前入口細節
+
+</td>
+<td width="33.33%" align="center">
+
+後低梯細節
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/roof-detail-640.webp" alt="採光罩與風機" width="240">](display/roof-detail.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+採光罩與風機
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 圖面版本與外觀範圍
 

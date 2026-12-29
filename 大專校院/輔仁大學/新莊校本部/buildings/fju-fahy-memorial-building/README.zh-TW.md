@@ -4,12 +4,89 @@
 
 原 **4982 三角形及 STL／建模程式不變，count_delta = 0**。只以官方正面照片補灰牆、藍綠窗與淺灰梃；背側／屋頂／樹遮入口保持中性。仍為原主塔外觀近似，不是新測繪或某年完整現況。
 
-| 整體 | 背斜 | 正面 |
-|---|---|---|
-| ![整體](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8/%E6%96%B0%E8%8E%8A%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/fju-fahy-memorial-building/preview.png) | ![背斜](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8/%E6%96%B0%E8%8E%8A%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/fju-fahy-memorial-building/rear.png) | ![正面](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8/%E6%96%B0%E8%8E%8A%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/fju-fahy-memorial-building/front.png) |
-| ![背面](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8/%E6%96%B0%E8%8E%8A%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/fju-fahy-memorial-building/back.png) | ![左側](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8/%E6%96%B0%E8%8E%8A%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/fju-fahy-memorial-building/west.png) | ![右側](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8/%E6%96%B0%E8%8E%8A%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/fju-fahy-memorial-building/east.png) |
-| ![頂面](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8/%E6%96%B0%E8%8E%8A%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/fju-fahy-memorial-building/top.png) | ![入口](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8/%E6%96%B0%E8%8E%8A%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/fju-fahy-memorial-building/entry-detail.png) | ![窗帶](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8/%E6%96%B0%E8%8E%8A%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/fju-fahy-memorial-building/facade-detail.png) |
-| ![屋頂](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8/%E6%96%B0%E8%8E%8A%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/fju-fahy-memorial-building/roof-detail.png) | | |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+整體
+
+</th>
+<th width="33.33%">
+
+背斜
+
+</th>
+<th width="33.33%">
+
+正面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/620982602f598d6f3740b658.webp" alt="整體" width="240">](<https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8/%E6%96%B0%E8%8E%8A%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/fju-fahy-memorial-building/preview.png>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/0f88a05d1837fcf5be829e37.webp" alt="背斜" width="240">](<https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8/%E6%96%B0%E8%8E%8A%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/fju-fahy-memorial-building/rear.png>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/29cfccadd30e1ff191a14d46.webp" alt="正面" width="240">](<https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8/%E6%96%B0%E8%8E%8A%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/fju-fahy-memorial-building/front.png>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/b6e21ac0b63bff8dc6237c60.webp" alt="背面" width="240">](<https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8/%E6%96%B0%E8%8E%8A%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/fju-fahy-memorial-building/back.png>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/408335e1fb42523b4eb504e3.webp" alt="左側" width="240">](<https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8/%E6%96%B0%E8%8E%8A%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/fju-fahy-memorial-building/west.png>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/6fb882524de5d087ae8bff35.webp" alt="右側" width="240">](<https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8/%E6%96%B0%E8%8E%8A%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/fju-fahy-memorial-building/east.png>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/c578767e0aba5c3cfa5ef936.webp" alt="頂面" width="240">](<https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8/%E6%96%B0%E8%8E%8A%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/fju-fahy-memorial-building/top.png>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/4da817c758e822d086195144.webp" alt="入口" width="240">](<https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8/%E6%96%B0%E8%8E%8A%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/fju-fahy-memorial-building/entry-detail.png>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/86e97f4f387d5c500554519f.webp" alt="窗帶" width="240">](<https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8/%E6%96%B0%E8%8E%8A%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/fju-fahy-memorial-building/facade-detail.png>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/2b39772251c978b90c363525.webp" alt="屋頂" width="240">](<https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8/%E6%96%B0%E8%8E%8A%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/fju-fahy-memorial-building/roof-detail.png>)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 ## 材色範圍
 

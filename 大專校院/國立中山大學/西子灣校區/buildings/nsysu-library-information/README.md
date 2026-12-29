@@ -7,12 +7,89 @@
 
 ## 模型預覽
 
-| 前斜視 | 後斜視 | 南短面 |
-|---|---|---|
-| [![前斜視](display/preview.webp)](display/preview.webp) | [![後斜視](display/rear.webp)](display/rear.webp) | [![南短面](display/front.webp)](display/front.webp) |
-| [![北短面](display/back.webp)](display/back.webp) | [![西長面](display/west.webp)](display/west.webp) | [![東長面](display/east.webp)](display/east.webp) |
-| [![屋頂](display/top.webp)](display/top.webp) | [![完整冠框](display/entry-detail.webp)](display/entry-detail.webp) | [![左冠端](display/facade-detail.webp)](display/facade-detail.webp) |
-| [![右冠端](display/roof-detail.webp)](display/roof-detail.webp) | | |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+前斜視
+
+</th>
+<th width="33.33%">
+
+後斜視
+
+</th>
+<th width="33.33%">
+
+南短面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/2d334bc0de398e08c2371d5d.webp" alt="前斜視" width="240">](display/preview.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/d1a7dbe3cd79e503ef3cea63.webp" alt="後斜視" width="240">](display/rear.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/525d7521925d1c2f804e9f4f.webp" alt="南短面" width="240">](display/front.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/fbb0991ede14bef3425074b7.webp" alt="北短面" width="240">](display/back.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/42f2e644739b985d57d3df4c.webp" alt="西長面" width="240">](display/west.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/694c18c0cef010720b8a7ce8.webp" alt="東長面" width="240">](display/east.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/765d9a8599bbcaca384aea79.webp" alt="屋頂" width="240">](display/top.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/2aa2930c0c46956dce7d2b01.webp" alt="完整冠框" width="240">](display/entry-detail.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/6e19c32ddd6dffdd8209bbe6.webp" alt="左冠端" width="240">](display/facade-detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/0efe0088d80482e164a849aa.webp" alt="右冠端" width="240">](display/roof-detail.webp)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 [STL](model.stl) · [材色 3MF](appearance.3mf) · [Blender](scene.blend)
 

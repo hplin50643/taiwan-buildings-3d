@@ -1,9 +1,11 @@
 # 文藻圖書館大樓：正面八材質外觀交換版
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+## 模型預覽
+
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| [![正面，可見正面配色與中性側牆](display/front-640.webp)](previews/front.webp)<br>正面，可見正面配色與中性側牆 | [![背面，僅外簷邊緣依同構件推估米白](display/rear-640.webp)](previews/rear.webp)<br>背面，僅外簷邊緣依同構件推估米白 | [![頂視，屋面仍維持中性](display/top-640.webp)](previews/top.webp)<br>頂視，屋面仍維持中性 |
-| [![正立面，可見帶窗與柱廊](display/elevation-640.webp)](previews/elevation.webp)<br>正立面，可見帶窗與柱廊 |  |  |
+| [<img src="display/front-640.webp" alt="正面，可見正面配色與中性側牆" width="240">](previews/front.webp)<br>正面，可見正面配色與中性側牆 | [<img src="display/rear-640.webp" alt="背面，僅外簷邊緣依同構件推估米白" width="240">](previews/rear.webp)<br>背面，僅外簷邊緣依同構件推估米白 | [<img src="display/top-640.webp" alt="頂視，屋面仍維持中性" width="240">](previews/top.webp)<br>頂視，屋面仍維持中性 |
+| [<img src="display/elevation-640.webp" alt="正立面，可見帶窗與柱廊" width="240">](previews/elevation.webp)<br>正立面，可見帶窗與柱廊 |  |  |
 
 點縮圖可開無失真原尺寸 WebP。[現行圖片校驗](display/preview-proof.json)。
 

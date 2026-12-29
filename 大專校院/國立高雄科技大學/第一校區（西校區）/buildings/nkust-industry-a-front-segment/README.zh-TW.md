@@ -2,12 +2,89 @@
 
 **局部補色未完成：僅入口雨遮前緣藍；頂帽、主牆、斜框與玻璃等未完成。非全色、非改善工程完工現況。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。同項`nkust-industry-a-front-segment`／`count_delta=0`，原第一校區（西校區）／卓越路身份，不因建築師頁文字誤概括為燕巢就改校區。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-|---|---|---|
-| [![前斜視](display/preview-640.webp)](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E7%AC%AC%E4%B8%80%E6%A0%A1%E5%8D%80%EF%BC%88%E8%A5%BF%E6%A0%A1%E5%8D%80%EF%BC%89/buildings/nkust-industry-a-front-segment/preview.png?raw=true)<br>**前斜視** | [![後斜視](display/rear-640.webp)](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E7%AC%AC%E4%B8%80%E6%A0%A1%E5%8D%80%EF%BC%88%E8%A5%BF%E6%A0%A1%E5%8D%80%EF%BC%89/buildings/nkust-industry-a-front-segment/rear.png?raw=true)<br>**後斜視** | [![正面](display/front-640.webp)](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E7%AC%AC%E4%B8%80%E6%A0%A1%E5%8D%80%EF%BC%88%E8%A5%BF%E6%A0%A1%E5%8D%80%EF%BC%89/buildings/nkust-industry-a-front-segment/front.png?raw=true)<br>**正面** |
-| [![背面](display/back-640.webp)](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E7%AC%AC%E4%B8%80%E6%A0%A1%E5%8D%80%EF%BC%88%E8%A5%BF%E6%A0%A1%E5%8D%80%EF%BC%89/buildings/nkust-industry-a-front-segment/back.png?raw=true)<br>**背面** | [![西側](display/west-640.webp)](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E7%AC%AC%E4%B8%80%E6%A0%A1%E5%8D%80%EF%BC%88%E8%A5%BF%E6%A0%A1%E5%8D%80%EF%BC%89/buildings/nkust-industry-a-front-segment/west.png?raw=true)<br>**西側** | [![東側](display/east-640.webp)](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E7%AC%AC%E4%B8%80%E6%A0%A1%E5%8D%80%EF%BC%88%E8%A5%BF%E6%A0%A1%E5%8D%80%EF%BC%89/buildings/nkust-industry-a-front-segment/east.png?raw=true)<br>**東側** |
-| [![頂視](display/top-640.webp)](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E7%AC%AC%E4%B8%80%E6%A0%A1%E5%8D%80%EF%BC%88%E8%A5%BF%E6%A0%A1%E5%8D%80%EF%BC%89/buildings/nkust-industry-a-front-segment/top.png?raw=true)<br>**頂視** | [![藍前緣](display/entry-detail-640.webp)](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E7%AC%AC%E4%B8%80%E6%A0%A1%E5%8D%80%EF%BC%88%E8%A5%BF%E6%A0%A1%E5%8D%80%EF%BC%89/buildings/nkust-industry-a-front-segment/entry-detail.png?raw=true)<br>**藍前緣** | [![未證混材頂帽](display/facade-detail-640.webp)](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E7%AC%AC%E4%B8%80%E6%A0%A1%E5%8D%80%EF%BC%88%E8%A5%BF%E6%A0%A1%E5%8D%80%EF%BC%89/buildings/nkust-industry-a-front-segment/facade-detail.png?raw=true)<br>**未證混材頂帽** |
-| [![未證後頂](display/roof-detail-640.webp)](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E7%AC%AC%E4%B8%80%E6%A0%A1%E5%8D%80%EF%BC%88%E8%A5%BF%E6%A0%A1%E5%8D%80%EF%BC%89/buildings/nkust-industry-a-front-segment/roof-detail.png?raw=true)<br>**未證後頂** | | |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+模型預覽
+
+</th>
+<th width="33.33%">
+
+模型預覽
+
+</th>
+<th width="33.33%">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="display/preview-640.webp" alt="前斜視" width="240">](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E7%AC%AC%E4%B8%80%E6%A0%A1%E5%8D%80%EF%BC%88%E8%A5%BF%E6%A0%A1%E5%8D%80%EF%BC%89/buildings/nkust-industry-a-front-segment/preview.png?raw=true)<br>**前斜視**
+
+</td>
+<td width="33.33%">
+
+[<img src="display/rear-640.webp" alt="後斜視" width="240">](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E7%AC%AC%E4%B8%80%E6%A0%A1%E5%8D%80%EF%BC%88%E8%A5%BF%E6%A0%A1%E5%8D%80%EF%BC%89/buildings/nkust-industry-a-front-segment/rear.png?raw=true)<br>**後斜視**
+
+</td>
+<td width="33.33%">
+
+[<img src="display/front-640.webp" alt="正面" width="240">](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E7%AC%AC%E4%B8%80%E6%A0%A1%E5%8D%80%EF%BC%88%E8%A5%BF%E6%A0%A1%E5%8D%80%EF%BC%89/buildings/nkust-industry-a-front-segment/front.png?raw=true)<br>**正面**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/back-640.webp" alt="背面" width="240">](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E7%AC%AC%E4%B8%80%E6%A0%A1%E5%8D%80%EF%BC%88%E8%A5%BF%E6%A0%A1%E5%8D%80%EF%BC%89/buildings/nkust-industry-a-front-segment/back.png?raw=true)<br>**背面**
+
+</td>
+<td width="33.33%">
+
+[<img src="display/west-640.webp" alt="西側" width="240">](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E7%AC%AC%E4%B8%80%E6%A0%A1%E5%8D%80%EF%BC%88%E8%A5%BF%E6%A0%A1%E5%8D%80%EF%BC%89/buildings/nkust-industry-a-front-segment/west.png?raw=true)<br>**西側**
+
+</td>
+<td width="33.33%">
+
+[<img src="display/east-640.webp" alt="東側" width="240">](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E7%AC%AC%E4%B8%80%E6%A0%A1%E5%8D%80%EF%BC%88%E8%A5%BF%E6%A0%A1%E5%8D%80%EF%BC%89/buildings/nkust-industry-a-front-segment/east.png?raw=true)<br>**東側**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/top-640.webp" alt="頂視" width="240">](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E7%AC%AC%E4%B8%80%E6%A0%A1%E5%8D%80%EF%BC%88%E8%A5%BF%E6%A0%A1%E5%8D%80%EF%BC%89/buildings/nkust-industry-a-front-segment/top.png?raw=true)<br>**頂視**
+
+</td>
+<td width="33.33%">
+
+[<img src="display/entry-detail-640.webp" alt="藍前緣" width="240">](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E7%AC%AC%E4%B8%80%E6%A0%A1%E5%8D%80%EF%BC%88%E8%A5%BF%E6%A0%A1%E5%8D%80%EF%BC%89/buildings/nkust-industry-a-front-segment/entry-detail.png?raw=true)<br>**藍前緣**
+
+</td>
+<td width="33.33%">
+
+[<img src="display/facade-detail-640.webp" alt="未證混材頂帽" width="240">](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E7%AC%AC%E4%B8%80%E6%A0%A1%E5%8D%80%EF%BC%88%E8%A5%BF%E6%A0%A1%E5%8D%80%EF%BC%89/buildings/nkust-industry-a-front-segment/facade-detail.png?raw=true)<br>**未證混材頂帽**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/roof-detail-640.webp" alt="未證後頂" width="240">](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E7%AC%AC%E4%B8%80%E6%A0%A1%E5%8D%80%EF%BC%88%E8%A5%BF%E6%A0%A1%E5%8D%80%EF%BC%89/buildings/nkust-industry-a-front-segment/roof-detail.png?raw=true)<br>**未證後頂**
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 WebP 使用同一版模型的十個視角，可點開原尺寸圖。原模型、原渲染圖與材色限制不變。
 

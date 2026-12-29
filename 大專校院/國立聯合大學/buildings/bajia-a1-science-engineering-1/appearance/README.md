@@ -2,9 +2,11 @@
 
 展示與建模不受四色或印表機工具數限制。此版以已核實照支持的七個細材質身分，呈現米白牆／淺框、磚橘紅貼面、灰立面、灰綠屋面、深藍太陽能板、青綠玻璃與獨立深灰展示底板。八個語意網格保留，材質可繼續編輯、細分；七種是目前資料支持的分組，不是日後色數上限。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+## 模型預覽
+
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| [![七材質外觀主版正面](display/front-640.webp)](previews/front.webp)<br>正面 | [![七材質外觀主版背面](display/rear-640.webp)](previews/rear.webp)<br>背面 | [![七材質外觀主版屋面與太陽能板](display/roof-640.webp)](previews/roof.webp)<br>屋面與太陽能板 |
+| [<img src="display/front-640.webp" alt="七材質外觀主版正面" width="240">](previews/front.webp)<br>正面 | [<img src="display/rear-640.webp" alt="七材質外觀主版背面" width="240">](previews/rear.webp)<br>背面 | [<img src="display/roof-640.webp" alt="七材質外觀主版屋面與太陽能板" width="240">](previews/roof.webp)<br>屋面與太陽能板 |
 
 [通用七材質 3MF](a1-appearance-core.3mf) · [可編輯色表](palette.json) · [可編輯展示場景](scene.blend) · [來源與配色界線](../multicolor/COLOR-EVIDENCE.zh-TW.md) · [已公開細材質表](../multicolor/color-evidence.json) · [另選四色列印合併方案](../multicolor/README.md)
 

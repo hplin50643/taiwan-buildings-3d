@@ -4,10 +4,54 @@
 
 **建築沿革**：依校方《興大實錄》[建築專章](https://archive.nchu.edu.tw/data/special/special6_5.pdf#page=98)，雲平樓原為基礎科學大樓，1981 年 10 月完工，1984 年為紀念羅雲平校長而定名。此模型仍僅呈現 2024 年的中央正立面截段。
 
-|  |  |  |
-| :---: | :---: | :---: |
-| [![正面透視](../../../../../docs/display/catalog/8f77786547f706ed3f225887-640.webp)](display/full/front.webp) | [![正立面](display/front_elevation-640.webp)](display/full/front_elevation.webp) | [![頂視](display/top-640.webp)](display/full/top.webp) |
-| 正面透視 | 正立面 | 頂視 |
+## 模型預覽
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center"></th>
+<th width="33.33%" align="center"></th>
+<th width="33.33%" align="center"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/catalog/8f77786547f706ed3f225887-640.webp" alt="正面透視" width="240">](display/full/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/front_elevation-640.webp" alt="正立面" width="240">](display/full/front_elevation.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="頂視" width="240">](display/full/top.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+正面透視
+
+</td>
+<td width="33.33%" align="center">
+
+正立面
+
+</td>
+<td width="33.33%" align="center">
+
+頂視
+
+</td>
+</tr>
+</tbody>
+</table>
+
 
 
 縮圖為 WebP，點圖可查看原尺寸無損 WebP；[固定版本的原 PNG](https://github.com/hplin50643/taiwan-buildings-3d/tree/91e385243858ddc862cba053c7dec2a4b48f8d4f/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E4%B8%AD%E8%88%88%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nchu-yunping-central-front-2024/previews)仍可下載；[縮圖來源及校驗](display/preview-proof.json)。

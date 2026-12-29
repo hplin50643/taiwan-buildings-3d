@@ -2,9 +2,38 @@
 
 ## 模型預覽
 
-| 正面代表視角 | 由湖面看雙塔側背主瓦坡 | |
-| :---: | :---: | :---: |
-| ![最新版正面斜視](front.webp) | ![最新版雙塔側背主瓦坡](side-rear-roofs.webp) | |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+正面代表視角
+
+</th>
+<th width="33.33%" align="center">
+
+由湖面看雙塔側背主瓦坡
+
+</th>
+<th width="33.33%" align="center"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/2efcb09a22f09963903ddf48.webp" alt="最新版正面斜視" width="240">](<front.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/64dfb09c2e625b20cf313a87.webp" alt="最新版雙塔側背主瓦坡" width="240">](<side-rear-roofs.webp>)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [彩色 3MF](appearance.3mf) · [彩色 Blender](scene.blend) · [二進位 STL（6.69 MB）](compact/model-binary.stl) · [逐面驗證](verification.json) · [正面渲染驗證](front-render-proof.json) · [現行校驗碼](SHA256SUMS)
 

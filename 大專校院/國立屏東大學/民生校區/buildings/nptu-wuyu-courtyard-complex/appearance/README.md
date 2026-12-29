@@ -2,10 +2,12 @@
 
 沿用原 **10,738 三角面／5,353 頂點**，不改原 STL 位元、座標、面序或幾何；這是既有模型外觀改版，不增加模型包數。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+## 模型預覽
+
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| [![正面](display/front-640.webp)](previews/front.webp)<br>正面 | [![背向：來源支持後幕牆](display/rear-640.webp)](previews/rear.webp)<br>背向：來源支持後幕牆 | [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |
-| [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 | [![中庭側入口山牆細部](display/courtyard-gable-640.webp)](previews/courtyard-gable.webp)<br>中庭側入口山牆細部 |  |
+| [<img src="display/front-640.webp" alt="正面" width="240">](previews/front.webp)<br>正面 | [<img src="display/rear-640.webp" alt="背向：來源支持後幕牆" width="240">](previews/rear.webp)<br>背向：來源支持後幕牆 | [<img src="display/elevation-640.webp" alt="正立面" width="240">](previews/elevation.webp)<br>正立面 |
+| [<img src="display/top-640.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視 | [<img src="display/courtyard-gable-640.webp" alt="中庭側入口山牆細部" width="240">](previews/courtyard-gable.webp)<br>中庭側入口山牆細部 |  |
 
 現行 WebP 大圖與本版模型重新渲染的 RGBA 像素及尺寸一致；可點縮圖放大。[校驗資料](display/preview-proof.json)區分前版歷史 PNG 與本版五視角。 [本版重繪紀錄](display/render-replay.json) · [本版場景核驗](display/scene-replay.json)記錄來源 PNG 的尺寸與檔案雜湊。若需重建畫面，先複製整套至暫存，在暫存的模型根目錄執行原渲染命令，再從現行發布的 appearance 目錄執行 `python verify_display.py --replay <暫存的appearance目錄>`（需 Pillow）。中間 PNG 不必加入儲存庫。
 

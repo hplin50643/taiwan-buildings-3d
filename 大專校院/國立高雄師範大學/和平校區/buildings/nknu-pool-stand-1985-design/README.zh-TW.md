@@ -4,12 +4,89 @@
 
 ## 模型預覽
 
-| 總覽 | 背側 | 正面 |
-|---|---|---|
-|[![總覽](display/preview.webp)](display/preview.webp)|[![背側](display/rear.webp)](display/rear.webp)|[![正面](display/front.webp)](display/front.webp)|
-|[![背面](display/back.webp)](display/back.webp)|[![西側](display/west.webp)](display/west.webp)|[![東側](display/east.webp)](display/east.webp)|
-|[![頂面](display/top.webp)](display/top.webp)|[![完整乾池底](display/entry-detail.webp)](display/entry-detail.webp)|[![左端設計色](display/facade-detail.webp)](display/facade-detail.webp)|
-|[![右端設計色](display/roof-detail.webp)](display/roof-detail.webp) | | |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+總覽
+
+</th>
+<th width="33.33%">
+
+背側
+
+</th>
+<th width="33.33%">
+
+正面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/f7ba6d8b9c5e5b399c765451.webp" alt="總覽" width="240">](display/preview.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/79a810b84ce54dcf442b80cb.webp" alt="背側" width="240">](display/rear.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/8e790b272c01f5a564cb44a1.webp" alt="正面" width="240">](display/front.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/f19af6e2aafe5b301b962cc7.webp" alt="背面" width="240">](display/back.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/4b96756291d28350ede8b08f.webp" alt="西側" width="240">](display/west.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/513556c46375f6f189879684.webp" alt="東側" width="240">](display/east.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/cbb81c6169dfc38b3b2ad808.webp" alt="頂面" width="240">](display/top.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/64b7146e452ecc3231bd339d.webp" alt="完整乾池底" width="240">](display/entry-detail.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/f3993d297f5cbd8f69fa8730.webp" alt="左端設計色" width="240">](display/facade-detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/42b6f8edc4bd8ab82f5df478.webp" alt="右端設計色" width="240">](display/roof-detail.webp)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 ## 材色範圍
 同 nknu-pool-stand-1985-design 原群，same-item/count_delta=0，18548原三角不改。原包無OBJ，不新增OBJ。只分析平面z+(0.18/50.1)x=2.84、x±100.2、y−24.9..75.5全三頂點有限域，144面單一完整共面連通域，包括細小Boolean裁切片。十泳道凸線、20端標與起跳台、池壁、爬梯、看台、更衣室、池緣均中性；不補磁磚分縫或水面。

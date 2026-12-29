@@ -3,10 +3,59 @@
 ## 模型預覽
 
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![前庭斜視](display/front-640.webp)](display/front.webp)<br>前庭斜視 | [![背視](display/rear-640.webp)](display/rear.webp)<br>背視 | [![正立面](display/elevation-640.webp)](display/elevation.webp)<br>正立面 |
-| [![側視](display/side-640.webp)](display/side.webp)<br>側視 | [![頂視](display/top-640.webp)](display/top.webp)<br>頂視 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/36bb256c932b036bd7ba8d5c.webp" alt="前庭斜視" width="240">](display/front.webp)<br>前庭斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/19f2a70cf1145be635e1439a.webp" alt="背視" width="240">](display/rear.webp)<br>背視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/597d3bfdb6141b6ec22aa812.webp" alt="正立面" width="240">](display/elevation.webp)<br>正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/cfba040bf1306cab5ed39a8e.webp" alt="側視" width="240">](display/side.webp)<br>側視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/7f86e2f45194bb4f4b57d21d.webp" alt="頂視" width="240">](display/top.webp)<br>頂視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 現行限域配色
 

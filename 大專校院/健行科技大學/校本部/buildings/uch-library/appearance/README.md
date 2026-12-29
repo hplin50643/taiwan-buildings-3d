@@ -6,10 +6,12 @@
 - [正面](previews/front.webp) · [左面](previews/left.webp) · [右面](previews/right.webp) · [背面](previews/rear.webp) · [頂面](previews/top.webp)
 - [來源與年代](SOURCES.md) · [授權說明](LICENSE-NOTICE.md) · [重建原始碼包](rebuild-source.zip)
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+## 模型預覽
+
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| 正面<br>![正面](previews/front.webp) | 左面<br>![左面](previews/left.webp) | 右面<br>![右面](previews/right.webp) |
-| 背面<br>![背面](previews/rear.webp) | 頂面<br>![頂面](previews/top.webp) |  |
+| 正面<br><img src="previews/front.webp" alt="正面" width="240"> | 左面<br><img src="previews/left.webp" alt="左面" width="240"> | 右面<br><img src="previews/right.webp" alt="右面" width="240"> |
+| 背面<br><img src="previews/rear.webp" alt="背面" width="240"> | 頂面<br><img src="previews/top.webp" alt="頂面" width="240"> |  |
 
 7180個原三角面保留座標與面序。僅官方照片支持的 +X 八組完整窗背104面（498.932503平方毫米）使用不透明低彩度灰藍代理材質；其餘7076面維持中性。八組為主體上層三組20/12/12、北半下層兩組8/8、南側凹陽臺真實窗背16、南側抬高翼兩組14/14。全部三頂點須落在同一有限平面範圍且實際叉積法向正確，不能以中心點選取、切面、重三角化或新增玻璃。陽臺空腔不是玻璃。
 

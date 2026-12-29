@@ -4,10 +4,59 @@
 
 縮圖採 WebP；點圖可開啟原尺寸的無損 WebP。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![實際模型預覽](../../../../../docs/display/catalog/4adcda32c287fca13a6528d0-640.webp)](previews/front.webp)<br>實際模型預覽 | [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 | [![背面](display/rear-640.webp)](previews/rear.webp)<br>背面 |
-| [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 | [![左前側](display/left_oblique-640.webp)](previews/left_oblique.webp)<br>左前側 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/2ce03c03d0fd484acd73a946.webp" alt="實際模型預覽" width="240">](previews/front.webp)<br>實際模型預覽
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/45e8c0efabb63762723d9cd1.webp" alt="正立面" width="240">](previews/elevation.webp)<br>正立面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/d9cf6e2e99679fddf990562d.webp" alt="背面" width="240">](previews/rear.webp)<br>背面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/c855c79949f29274f9f60d20.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/2f3866543be6baf71f14d6e4.webp" alt="左前側" width="240">](previews/left_oblique.webp)<br>左前側
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [彩色可編輯 Blender](scene.blend) · [七色 3MF](model.3mf) · [無色 STL](model.stl) · [生成器](build_model.py) · [檢測與限制](QA.md)
 

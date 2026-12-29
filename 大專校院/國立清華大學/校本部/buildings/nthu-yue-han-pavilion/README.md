@@ -2,10 +2,59 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![月涵亭模型實際網格預覽](display/front-640.webp)](display/full/front.webp)<br>月涵亭模型實際網格預覽 | [![正立面](display/elevation-640.webp)](display/full/elevation.webp)<br>正立面 | [![左前斜視](display/left_oblique-640.webp)](display/full/left_oblique.webp)<br>左前斜視 |
-| [![推定背側](display/rear-640.webp)](display/full/rear.webp)<br>推定背側 | [![推定屋頂俯視](display/top-640.webp)](display/full/top.webp)<br>推定屋頂俯視 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/2a9edcc750126f25bf42036c.webp" alt="月涵亭模型實際網格預覽" width="240">](display/full/front.webp)<br>月涵亭模型實際網格預覽
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/a224a33e2e6381daafac6281.webp" alt="正立面" width="240">](display/full/elevation.webp)<br>正立面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/1dee9de7a5717e93bed1118f.webp" alt="左前斜視" width="240">](display/full/left_oblique.webp)<br>左前斜視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/ebfac0e97f60a837f37df323.webp" alt="推定背側" width="240">](display/full/rear.webp)<br>推定背側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/b2b48aa0e3ea4117b411dd0f.webp" alt="推定屋頂俯視" width="240">](display/full/top.webp)<br>推定屋頂俯視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 **2016 官方照片來源的全亭外觀近似模型，不是測繪復原，也不代表已核實的 2026 現況。**
 

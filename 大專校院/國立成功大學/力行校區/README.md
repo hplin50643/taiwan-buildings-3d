@@ -8,10 +8,59 @@
 
 每格是一件不同模型。範圍、來源年代、近似與薄件警示以各件詳頁為準。
 
-| 模型 | 模型 | 模型 |
-|---|---|---|
-| **國立成功大學｜孫運璿綠建築研究大樓（綠色魔法學校）**<br>[![正面](buildings/magic-school-green-technologies/display/front-640.webp)](buildings/magic-school-green-technologies/README.md)<br>[正面](buildings/magic-school-green-technologies/previews/front.webp) · [背面](buildings/magic-school-green-technologies/previews/rear.webp)<br>[說明與來源](buildings/magic-school-green-technologies/README.md) · [STL](buildings/magic-school-green-technologies/model.stl) | [![正面](buildings/taiwan-literature-e101/display/front-640.webp)](buildings/taiwan-literature-e101/README.md)<br>**國立成功大學｜臺灣文學系E101棟（原軍方辦公室048）**<br>[正面](buildings/taiwan-literature-e101/display/front.webp) · [背面](buildings/taiwan-literature-e101/display/rear.webp)<br>[說明與來源](buildings/taiwan-literature-e101/README.md) · [STL](buildings/taiwan-literature-e101/model.stl) | [![正面](buildings/taiwan-literature-e102/display/front-640.webp)](buildings/taiwan-literature-e102/README.md)<br>**國立成功大學｜臺灣文學系E102棟（原軍方兵舍042）**<br>[正面](buildings/taiwan-literature-e102/display/front.webp) · [背面](buildings/taiwan-literature-e102/display/rear.webp)<br>[說明與來源](buildings/taiwan-literature-e102/README.md) · [STL](buildings/taiwan-literature-e102/model.stl) |
-| [![正面](buildings/taiwan-literature-lecture-hall/display/front-640.webp)](buildings/taiwan-literature-lecture-hall/README.md)<br>**國立成功大學｜台文講堂E107棟（原軍方中山室035）**<br>[正面](buildings/taiwan-literature-lecture-hall/display/front.webp) · [背面](buildings/taiwan-literature-lecture-hall/display/rear.webp)<br>[說明與來源](buildings/taiwan-literature-lecture-hall/README.md) · [STL](buildings/taiwan-literature-lecture-hall/model.stl) | **國立成功大學｜統一健康研究大樓（國衛院共用）**<br>[![正面](buildings/uni-president-health-building/display/front-640.webp)](buildings/uni-president-health-building/README.md)<br>[正面](buildings/uni-president-health-building/display/front.webp) · [背面](buildings/uni-president-health-building/display/rear.webp)<br>[說明與來源](buildings/uni-president-health-building/README.md) · [STL](buildings/uni-president-health-building/model.stl) |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+模型
+
+</th>
+<th width="33.33%">
+
+模型
+
+</th>
+<th width="33.33%">
+
+模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+**國立成功大學｜孫運璿綠建築研究大樓（綠色魔法學校）**<br>[<img src="../../../docs/display/table-thumbnails/8a66e7fd69e6752b79e5a178.webp" alt="正面" width="220">](buildings/magic-school-green-technologies/README.md)<br>[正面](buildings/magic-school-green-technologies/previews/front.webp) · [背面](buildings/magic-school-green-technologies/previews/rear.webp)<br>[說明與來源](buildings/magic-school-green-technologies/README.md) · [STL](buildings/magic-school-green-technologies/model.stl)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../docs/display/table-thumbnails/2b21a65340a810f93f10cf95.webp" alt="正面" width="220">](buildings/taiwan-literature-e101/README.md)<br>**國立成功大學｜臺灣文學系E101棟（原軍方辦公室048）**<br>[正面](buildings/taiwan-literature-e101/display/front.webp) · [背面](buildings/taiwan-literature-e101/display/rear.webp)<br>[說明與來源](buildings/taiwan-literature-e101/README.md) · [STL](buildings/taiwan-literature-e101/model.stl)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../docs/display/table-thumbnails/1c92d7f64cb6caaba6797739.webp" alt="正面" width="220">](buildings/taiwan-literature-e102/README.md)<br>**國立成功大學｜臺灣文學系E102棟（原軍方兵舍042）**<br>[正面](buildings/taiwan-literature-e102/display/front.webp) · [背面](buildings/taiwan-literature-e102/display/rear.webp)<br>[說明與來源](buildings/taiwan-literature-e102/README.md) · [STL](buildings/taiwan-literature-e102/model.stl)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../docs/display/table-thumbnails/5c591c59b2efe2c79c268dad.webp" alt="正面" width="220">](buildings/taiwan-literature-lecture-hall/README.md)<br>**國立成功大學｜台文講堂E107棟（原軍方中山室035）**<br>[正面](buildings/taiwan-literature-lecture-hall/display/front.webp) · [背面](buildings/taiwan-literature-lecture-hall/display/rear.webp)<br>[說明與來源](buildings/taiwan-literature-lecture-hall/README.md) · [STL](buildings/taiwan-literature-lecture-hall/model.stl)
+
+</td>
+<td width="33.33%">
+
+**國立成功大學｜統一健康研究大樓（國衛院共用）**<br>[<img src="../../../docs/display/table-thumbnails/5d971ef8cc011a6bbdc06ccd.webp" alt="正面" width="220">](buildings/uni-president-health-building/README.md)<br>[正面](buildings/uni-president-health-building/display/front.webp) · [背面](buildings/uni-president-health-building/display/rear.webp)<br>[說明與來源](buildings/uni-president-health-building/README.md) · [STL](buildings/uni-president-health-building/model.stl)
+
+</td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 [七材質外觀與來源界線](buildings/taiwan-literature-e101/appearance/README.md)
 

@@ -4,13 +4,114 @@
 
 以下為現行模型渲染圖。以 WebP 顯示縮圖，點選可開啟原尺寸無失真 WebP。 [檔案校驗碼](SHA256SUMS)。
 
-| 前右斜視 | 後左斜視 | 整體屋頂 |
-|---|---|---|
-| [![前右斜視](../../docs/display/catalog/1033a7ffc1a7177457dae785-640.webp)](previews/front.webp) | [![後左斜視](display/oblique-640.webp)](previews/oblique.webp) | [![整體屋頂](display/top-640.webp)](previews/top.webp) |
-| 正立面 | 背立面 | 右立面 |
-| [![正立面](display/front-elevation-640.webp)](previews/front-elevation.webp) | [![背立面](display/rear-elevation-640.webp)](previews/rear-elevation.webp) | [![右立面](display/right-elevation-640.webp)](previews/right-elevation.webp) |
-| 左立面 | 屋頂與入口 | 同一網格的水平切面 |
-| [![左立面](display/left-elevation-640.webp)](previews/left-elevation.webp) | [![屋頂與入口](display/roof-detail-640.webp)](previews/roof-detail.webp) | [![水平切面](display/ground-plan-640.webp)](previews/ground-plan.webp) |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+前右斜視
+
+</th>
+<th width="33.33%" align="center">
+
+後左斜視
+
+</th>
+<th width="33.33%" align="center">
+
+整體屋頂
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/2c7d8d264106f62e7f20954b.webp" alt="前右斜視" width="240">](previews/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/013947289f0e64e59fabb15e.webp" alt="後左斜視" width="240">](previews/oblique.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/4f843cc856c5e6708788efde.webp" alt="整體屋頂" width="240">](previews/top.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+正立面
+
+</td>
+<td width="33.33%" align="center">
+
+背立面
+
+</td>
+<td width="33.33%" align="center">
+
+右立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/ef7702523df83302a4c8d572.webp" alt="正立面" width="240">](previews/front-elevation.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/a2942506aba90326877ab728.webp" alt="背立面" width="240">](previews/rear-elevation.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/e303d5324c11d937e86b0150.webp" alt="右立面" width="240">](previews/right-elevation.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+左立面
+
+</td>
+<td width="33.33%" align="center">
+
+屋頂與入口
+
+</td>
+<td width="33.33%" align="center">
+
+同一網格的水平切面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/f4a1af97770e779a9de29f90.webp" alt="左立面" width="240">](previews/left-elevation.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/bdaf8b1f980cda56d773271e.webp" alt="屋頂與入口" width="240">](previews/roof-detail.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/4fcf71b43da39b60f2570181.webp" alt="水平切面" width="240">](previews/ground-plan.webp)
+
+</td>
+</tr>
+</tbody>
+</table>
 
 **一棟完整主殿外觀的近似研究模型**。以 2014 年調查報告的照片、平面、屋頂、四向立面與剖面交叉核對，表達 2000–2001 年修復後、2016 年廊道重建前的主殿；**不是現今整個博物館園區，也不是未改動的 1935 年原貌。**
 

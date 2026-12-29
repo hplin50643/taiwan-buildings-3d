@@ -10,9 +10,42 @@
 ## 本批圖鑑
 
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [<img src="buildings/nptu-music-hall-rotunda-segment/appearance/display/front-640.webp" alt="音樂館圓廳段" width="220">](buildings/nptu-music-hall-rotunda-segment/README.md)<br>[音樂館圓廳段](buildings/nptu-music-hall-rotunda-segment/README.md)<br>屏師校區・局部外觀 | [<img src="buildings/nptu-pingshih-broadcast-tower/display/front-640.webp" alt="國立屏東大學屏師校區｜寶塔（播音塔）：實際模型預覽" width="220">](buildings/nptu-pingshih-broadcast-tower/README.md)<br>**[國立屏東大學屏師校區｜寶塔（播音塔）](buildings/nptu-pingshih-broadcast-tower/README.md)** |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/67a99dea6ad10010959d96dd.webp" alt="音樂館圓廳段" width="220">](buildings/nptu-music-hall-rotunda-segment/README.md)<br>[音樂館圓廳段](buildings/nptu-music-hall-rotunda-segment/README.md)<br>屏師校區・局部外觀
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="buildings/nptu-pingshih-broadcast-tower/display/front-640.webp" alt="國立屏東大學屏師校區｜寶塔（播音塔）：實際模型預覽" width="220">](buildings/nptu-pingshih-broadcast-tower/README.md)<br>**[國立屏東大學屏師校區｜寶塔（播音塔）](buildings/nptu-pingshih-broadcast-tower/README.md)**
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [返回學校圖鑑](../README.md)｜[逐項續接清單](../CONTINUE.zh-TW.md)｜[研究清冊](../building-research-inventory.json)
 

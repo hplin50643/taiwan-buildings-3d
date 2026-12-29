@@ -1,9 +1,11 @@
 # 尚志教育研究館：東入口六材質外觀版
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+## 模型預覽
+
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| [![東面入口側](display/front-640.webp)](previews/front.webp)<br>東面入口側 | [![西面背側：未確認面中性](display/rear-640.webp)](previews/rear.webp)<br>西面背側：未確認面中性 | [![東立面](display/elevation-640.webp)](previews/elevation.webp)<br>東立面 |
-| [![頂視](display/top-640.webp)](previews/top.webp)<br>頂視 |  |  |
+| [<img src="display/front-640.webp" alt="東面入口側" width="240">](previews/front.webp)<br>東面入口側 | [<img src="display/rear-640.webp" alt="西面背側：未確認面中性" width="240">](previews/rear.webp)<br>西面背側：未確認面中性 | [<img src="display/elevation-640.webp" alt="東立面" width="240">](previews/elevation.webp)<br>東立面 |
+| [<img src="display/top-640.webp" alt="頂視" width="240">](previews/top.webp)<br>頂視 |  |  |
 
 可點縮圖開啟無失真大圖。[現行渲染與像素校驗](display/preview-proof.json)。
 

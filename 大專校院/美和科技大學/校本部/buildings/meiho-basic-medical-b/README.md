@@ -1,17 +1,97 @@
-美和 B 基礎醫學大樓｜地面入口庇前薄帶有限補色
+# 美和 B 基礎醫學大樓｜地面入口庇前薄帶有限補色
+
 
 只原 [3046,3049] 兩面、一完整共面域，y=-23、x[-68,68]、z13..14.8。原2屋棚前灰保持，新增2暖灰石族，合4色／3332中性／3336原三角。原palette索引0/1與全部未選indices完全保持，新增index2名義#C6BEB1，不是校準色票。0混域，原STL/build不動；原無OBJ，不新增。
 
 新讀官方Piwigo北校區DSC3578公開原幅2240×1488，前薄石帶與下暗底、柱及窗背可分。右段棕櫚局部遮擋，有限同帶連續推定，不誇逐pixel直證；拍攝日未獨立核實，2021上傳路徑非拍攝日期，不稱2026現況。原136×12×1.8代理厚深非測量認證，右鄰白廊與其他棟不可移植。頂底、12深返、其餘屋棚/柱/主牆/窗背不擴。原工程限制與aliases保留，未做多料試印。來源照片私存，SOURCE pending固定階段快照，終審後不得回寫。
 
-## 現行模型預覽
+<a name="現行模型預覽"></a>
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![前斜視](../../../../../docs/display/catalog/fca9ee3c47ea2d12482c50c6-640.webp)](preview.webp?raw=true)<br>**前斜視** | [![後斜視](display/rear-640.webp)](rear.webp?raw=true)<br>**後斜視** | [![正面](display/front-640.webp)](front.webp?raw=true)<br>**正面** |
-| [![背面](display/back-640.webp)](back.webp?raw=true)<br>**背面** | [![西側](display/west-640.webp)](west.webp?raw=true)<br>**西側** | [![東側](display/east-640.webp)](east.webp?raw=true)<br>**東側** |
-| [![頂視](display/top-640.webp)](top.webp?raw=true)<br>**頂視** | [![長棚近景](display/entry-detail-640.webp)](entry-detail.webp?raw=true)<br>**長棚近景** | [![完整前沿](display/facade-detail-640.webp)](facade-detail.webp?raw=true)<br>**完整前沿** |
-| [![兩棚同棟](display/roof-detail-640.webp)](roof-detail.webp?raw=true)<br>**兩棚同棟** |  |  |
+## 模型預覽
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/catalog/fca9ee3c47ea2d12482c50c6-640.webp" alt="前斜視" width="240">](preview.webp?raw=true)<br>**前斜視**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="後斜視" width="240">](rear.webp?raw=true)<br>**後斜視**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="正面" width="240">](front.webp?raw=true)<br>**正面**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/back-640.webp" alt="背面" width="240">](back.webp?raw=true)<br>**背面**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/west-640.webp" alt="西側" width="240">](west.webp?raw=true)<br>**西側**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/east-640.webp" alt="東側" width="240">](east.webp?raw=true)<br>**東側**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="頂視" width="240">](top.webp?raw=true)<br>**頂視**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry-detail-640.webp" alt="長棚近景" width="240">](entry-detail.webp?raw=true)<br>**長棚近景**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/facade-detail-640.webp" alt="完整前沿" width="240">](facade-detail.webp?raw=true)<br>**完整前沿**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/roof-detail-640.webp" alt="兩棚同棟" width="240">](roof-detail.webp?raw=true)<br>**兩棚同棟**
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 點圖可開同角度原尺寸 WebP。[現行展示頁](display/README.md) · [模型檔案校驗](SHA256SUMS)。[更換展示圖前的校驗清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/4d5e689127687d8dfef69a1b884295b89fab9379/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%BE%8E%E5%92%8C%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/meiho-basic-medical-b/SHA256SUMS)及[原凍結清冊](https://github.com/hplin50643/taiwan-buildings-3d/blob/4d5e689127687d8dfef69a1b884295b89fab9379/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%BE%8E%E5%92%8C%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/meiho-basic-medical-b/CANOPY-FRONT-FREEZE-MANIFEST.json)保留於固定版本。
 

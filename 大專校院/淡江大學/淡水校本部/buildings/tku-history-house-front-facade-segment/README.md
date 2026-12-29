@@ -1,9 +1,30 @@
 # 淡江大學校史館暨張建邦創辦人紀念館（原瀛苑）主立面截段
 
-|  |
-| :---: |
-| [![立面模型](display/front-640.webp)](previews/front.webp) |
-| 立面模型 |
+## 模型預覽
+
+<table width="100%">
+<thead>
+<tr>
+<th width="100%" align="center"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="100%" align="center">
+
+[<img src="display/front-640.webp" alt="立面模型" width="240">](previews/front.webp)
+
+</td>
+</tr>
+<tr>
+<td width="100%" align="center">
+
+立面模型
+
+</td>
+</tr>
+</tbody>
+</table>
 
 
 依淡江大學官方兩張可讀照片製作的**改修後舊瀛苑主正面有界外觀研究**，不是整棟館舍，也不是已驗證的 2026 年現況。兩圖呈現不同入口改修展示狀態，本模型只採共同可辨的舊主正面；照片上傳路徑 2023/10 不能視為拍攝日期。

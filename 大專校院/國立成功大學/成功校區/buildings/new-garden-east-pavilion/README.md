@@ -2,9 +2,46 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![實際 STL 正面斜視](display/front-640.webp)](previews/front.webp)<br>正面斜視 | [![實際 STL 背面斜視](display/rear-640.webp)](previews/rear.webp)<br>背面斜視 | [![俯視圖](display/top-640.webp)](previews/top.webp)<br>俯視圖 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/907eea2d663ff15cfb7198fc.webp" alt="實際 STL 正面斜視" width="240">](previews/front.webp)<br>正面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/8e01fc93346619f88dd900ba.webp" alt="實際 STL 背面斜視" width="240">](previews/rear.webp)<br>背面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/c9061611dc54014159277213.webp" alt="俯視圖" width="240">](previews/top.webp)<br>俯視圖
+
+</td>
+</tr>
+</tbody>
+</table>
 
 本正式交付版已通過限定範圍的獨立幾何、完整性與重現性審核。模型、場景、六張預覽、程式及數值證據與受審版本完全相同；[獨立審核摘要](INDEPENDENT-REVIEW.zh-TW.md) 說明條件與限制。原始法向診斷的 1,430 筆短弦仍維持 `passed=false`，局部背襯證據不等同所有方向壁厚通過，亦尚未完成實機列印。
 

@@ -4,12 +4,92 @@
 
 原雙翼與連接區塊/中庭/露台同一群體，不拆套；保原內院資料不足、橋/深度近似、遮陽端加粗/截平及實板欄代理。不是2026精測現況，不因補色追認原幾何精度。
 
-| 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| ![前斜視](preview.webp) | ![後斜視](rear.webp) | ![正面](front.webp) |
-| ![背面](back.webp) | ![西側](west.webp) | ![東側](east.webp) |
-| ![頂視](top.webp) | ![最高簷全幅](entry-detail.webp) | ![左簷端](facade-detail.webp) |
-| ![右簷端](roof-detail.webp) | | |
+## 模型預覽
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+前斜視
+
+</th>
+<th width="33.33%">
+
+後斜視
+
+</th>
+<th width="33.33%">
+
+正面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/37c669fb30ddc91cffb36931.webp" alt="前斜視" width="240">](<preview.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/efcd51c4cc7a130d279bd6eb.webp" alt="後斜視" width="240">](<rear.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/5bb7c9d8445559143a682c73.webp" alt="正面" width="240">](<front.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/d0293117421805d083dca39c.webp" alt="背面" width="240">](<back.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/228ca012ea190056ba9b26a8.webp" alt="西側" width="240">](<west.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/e20b2f40a7b10908af9c0d84.webp" alt="東側" width="240">](<east.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/0105b92f88192a2e5186971c.webp" alt="頂視" width="240">](<top.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/666fcbd4fe90f8130c4d4ab6.webp" alt="最高簷全幅" width="240">](<entry-detail.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/bffe9771800fdb4c42e14456.webp" alt="左簷端" width="240">](<facade-detail.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/f06f5acd7055ab2c29c9f9f7.webp" alt="右簷端" width="240">](<roof-detail.webp>)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
+
 
 ## 材色範圍
 

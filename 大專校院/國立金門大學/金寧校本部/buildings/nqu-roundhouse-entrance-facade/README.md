@@ -6,10 +6,63 @@
 
 以下均為本件實際材料網格的渲染，非來源照片或概念生成圖。局部座標「前／後／左／右」不是地理方位。後方平牆與側切面是中性灰的**人工裁切／列印支撐**，不是建築實際背面；頂視的空缺表示未建模範圍，**不是圓樓有露天中庭的證據**。
 
-| 正面 | 斜前方 | 左側切面 |
-|---|---|---|
-| [![中央入口正面](previews/display/front-640.webp)](previews/front.webp?raw=true)<br>正面 | [![中央入口斜前方](previews/display/oblique-640.webp)](previews/oblique.webp?raw=true)<br>斜前方 | [![人工左側切面](previews/display/left-640.webp)](previews/left.webp?raw=true)<br>左側切面 |
-| [![人工右側切面](previews/display/right-640.webp)](previews/right.webp?raw=true)<br>右側切面 | [![中性灰人工背襯，非真實背立面](previews/display/rear-640.webp)](previews/rear.webp?raw=true)<br>人工背襯 | [![前簷條帶與明示截斷，非完整屋頂](previews/display/top-640.webp)](previews/top.webp?raw=true)<br>頂視：只有前簷條帶 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+正面
+
+</th>
+<th width="33.33%">
+
+斜前方
+
+</th>
+<th width="33.33%">
+
+左側切面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/bf89437f379d1c4e7d9db960.webp" alt="中央入口正面" width="240">](previews/front.webp?raw=true)<br>正面
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/0901e7eb12fb3740e3edf83d.webp" alt="中央入口斜前方" width="240">](previews/oblique.webp?raw=true)<br>斜前方
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/9302db0de1c5d93d5555424a.webp" alt="人工左側切面" width="240">](previews/left.webp?raw=true)<br>左側切面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/a41e90cc47a8e58ba8be5567.webp" alt="人工右側切面" width="240">](previews/right.webp?raw=true)<br>右側切面
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/e704193b56db4cde18a75f8c.webp" alt="中性灰人工背襯，非真實背立面" width="240">](previews/rear.webp?raw=true)<br>人工背襯
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/86e8fea72f7159969271f11f.webp" alt="前簷條帶與明示截斷，非完整屋頂" width="240">](previews/top.webp?raw=true)<br>頂視：只有前簷條帶
+
+</td>
+</tr>
+</tbody>
+</table>
 
 原始發行清單記錄的兩個預覽表是當時的版面；上方已合併為一表，仍為相同的六個視角。點圖片可開啟原尺寸 WebP。
 

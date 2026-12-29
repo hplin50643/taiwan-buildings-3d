@@ -2,11 +2,80 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![彩色斜前](display/front-640.webp)](display/front.webp)<br>彩色斜前 | [![彩色近來源角度](display/source-angle-640.webp)](display/source-angle.webp)<br>彩色近來源角度 | [![彩色正面](display/elevation-640.webp)](display/elevation.webp)<br>彩色正面 |
-| [![彩色背面（材色推估）](display/rear-640.webp)](display/rear.webp)<br>彩色背面（材色推估） | [![彩色左側](display/left-640.webp)](display/left.webp)<br>彩色左側 | [![彩色右側](display/right-640.webp)](display/right.webp)<br>彩色右側 |
-| [![彩色俯視（屋頂保留中性色）](display/top-640.webp)](display/top.webp)<br>彩色俯視（屋頂保留中性色） | &nbsp; | &nbsp; |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/48ccf996d8bcfb24c089863a.webp" alt="彩色斜前" width="240">](display/front.webp)<br>彩色斜前
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/a2d1f2d0b88a847abd2550c1.webp" alt="彩色近來源角度" width="240">](display/source-angle.webp)<br>彩色近來源角度
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/dbde7467905d23643d6a3b47.webp" alt="彩色正面" width="240">](display/elevation.webp)<br>彩色正面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/b6b685ca38b5e16ae90a320e.webp" alt="彩色背面（材色推估）" width="240">](display/rear.webp)<br>彩色背面（材色推估）
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/d6643956e2ea8114fbde846f.webp" alt="彩色左側" width="240">](display/left.webp)<br>彩色左側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/2430cd2cb6f37d28cf013a0f.webp" alt="彩色右側" width="240">](display/right.webp)<br>彩色右側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/e844a492e4097d1e8cd3075b.webp" alt="彩色俯視（屋頂保留中性色）" width="240">](display/top.webp)<br>彩色俯視（屋頂保留中性色）
+
+</td>
+<td width="33.33%" align="center">
+
+&nbsp;
+
+</td>
+<td width="33.33%" align="center">
+
+&nbsp;
+
+</td>
+</tr>
+</tbody>
+</table>
 
 點縮圖可開啟無失真原尺寸 WebP。七張均由現行 v2 彩色模型渲染。
 

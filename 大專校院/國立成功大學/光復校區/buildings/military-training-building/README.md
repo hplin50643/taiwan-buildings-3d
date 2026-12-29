@@ -3,10 +3,55 @@
 ## 模型預覽
 
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正面斜視](display/front-640.webp)](display/front.webp)<br>正面斜視 | [![背面（未見面保持中性）](display/rear-640.webp)](display/rear.webp)<br>背面（未見面保持中性） | [![正立面](display/elevation-640.webp)](display/elevation.webp)<br>正立面 |
-| [![頂視](display/top-640.webp)](display/top.webp)<br>頂視 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/71ec6073e0e52107ba96d9be.webp" alt="正面斜視" width="240">](display/front.webp)<br>正面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/2c6c92c0bbf541df13ee65f9.webp" alt="背面（未見面保持中性）" width="240">](display/rear.webp)<br>背面（未見面保持中性）
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/d3f970b8c037dc548aca2839.webp" alt="正立面" width="240">](display/elevation.webp)<br>正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/a72fa02a52760916316a443e.webp" alt="頂視" width="240">](display/top.webp)<br>頂視
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 第十一批，光復校區。尺寸 150 × 86 × 40 mm，含底座最長邊150 mm；每件獨立比例。
 

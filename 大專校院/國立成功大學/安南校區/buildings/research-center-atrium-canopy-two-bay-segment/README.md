@@ -4,11 +4,72 @@
 
 <a name="五個實際網格視角"></a>
 
-| [![弧棚構架段彩色模型](previews/front-640.webp)](previews/front.webp) | [![後斜視](previews/rear-640.webp)](previews/rear.webp) | [![正立面](previews/elevation-640.webp)](previews/elevation.webp) |
-| :---: | :---: | :---: |
-| 正斜視 | 後斜視 | 正立面 |
-| [![俯視](previews/top-640.webp)](previews/top.webp) | [![低角度看開放桁架與檁條](previews/left_oblique-640.webp)](previews/left_oblique.webp) |  |
-| 俯視 | 低角度看開放桁架與檁條 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/db988b1cf3aed5c2fa14225b.webp" alt="弧棚構架段彩色模型" width="240">](previews/front.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/77f2d34f4142f12ff7e763ec.webp" alt="後斜視" width="240">](previews/rear.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/7d4af58637e85df838951511.webp" alt="正立面" width="240">](previews/elevation.webp)
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+正斜視
+
+</td>
+<td width="33.33%" align="center">
+
+後斜視
+
+</td>
+<td width="33.33%" align="center">
+
+正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/db2276516324f4ccbc9cfff4.webp" alt="俯視" width="240">](previews/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/0ad115a9839e3032241708f1.webp" alt="低角度看開放桁架與檁條" width="240">](previews/left_oblique.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+俯視
+
+</td>
+<td width="33.33%" align="center">
+
+低角度看開放桁架與檁條
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 以設計者官方歷史照片為依據的估算展示模型，**僅取三道橫向桁架／兩跨縱向構架段**，不是完整中庭、第三棟大樓或測繪模型。既有研究總中心高翼、入口低翼模型明確排除此共享弧棚；本件也不重建兩翼、連橋、欄杆、樓梯及室內。
 

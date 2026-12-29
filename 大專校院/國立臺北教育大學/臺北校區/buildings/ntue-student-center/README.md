@@ -2,12 +2,89 @@
 
 ## 模型預覽
 
-| 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| [![前斜視](../../../../../docs/display/catalog/5e420f090710428d30f391ac-640.webp)](preview.webp) | [![後斜視](display/rear-640.webp)](rear.webp) | [![正面](display/front-640.webp)](front.webp) |
-| [![背面](display/back-640.webp)](back.webp) | [![西側](display/west-640.webp)](west.webp) | [![東側](display/east-640.webp)](east.webp) |
-| [![頂視](display/top-640.webp)](top.webp) | [![左前柱與樓板](display/entry-detail-640.webp)](entry-detail.webp) | [![完整柱面](display/facade-detail-640.webp)](facade-detail.webp) |
-| [![中性屋檐](display/roof-detail-640.webp)](roof-detail.webp) | | |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+前斜視
+
+</th>
+<th width="33.33%">
+
+後斜視
+
+</th>
+<th width="33.33%">
+
+正面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/catalog/5e420f090710428d30f391ac-640.webp" alt="前斜視" width="240">](preview.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/rear-640.webp" alt="後斜視" width="240">](rear.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/front-640.webp" alt="正面" width="240">](front.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/back-640.webp" alt="背面" width="240">](back.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/west-640.webp" alt="西側" width="240">](west.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/east-640.webp" alt="東側" width="240">](east.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/top-640.webp" alt="頂視" width="240">](top.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/entry-detail-640.webp" alt="左前柱與樓板" width="240">](entry-detail.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/facade-detail-640.webp" alt="完整柱面" width="240">](facade-detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/roof-detail-640.webp" alt="中性屋檐" width="240">](roof-detail.webp)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 縮圖由現行八面局部補色模型產生，點擊可看原尺寸 WebP。[預覽來源與校驗](display/preview-proof.json)。
 

@@ -5,10 +5,59 @@
 ## 模型預覽
 
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正面斜視](display/front-640.webp)](display/front.webp)<br>正面斜視 | [![背側斜視](display/rear-640.webp)](display/rear.webp)<br>背側斜視 | [![正立面](display/elevation-640.webp)](display/elevation.webp)<br>正立面 |
-| [![側視](display/side-640.webp)](display/side.webp)<br>側視 | [![俯視](display/top-640.webp)](display/top.webp)<br>俯視 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/4e00c396833f5968ed379e24.webp" alt="正面斜視" width="240">](display/front.webp)<br>正面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/959eb1c58b7b3f5f04795461.webp" alt="背側斜視" width="240">](display/rear.webp)<br>背側斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/ed619c5565fc213df502d0fa.webp" alt="正立面" width="240">](display/elevation.webp)<br>正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/fe30c09afab04558afcb342d.webp" alt="側視" width="240">](display/side.webp)<br>側視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/69b4aad1050bfb24105fca95.webp" alt="俯視" width="240">](display/top.webp)<br>俯視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 歷史初版：正面有限配色（2026-10-22）
 

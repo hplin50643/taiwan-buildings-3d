@@ -1,15 +1,94 @@
 # 成大管理學院綜合大樓 A040｜既有模型有證面補彩
 
-## 彩色模型預覽
+## 模型預覽
+
+### 彩色模型預覽
 
 **count_delta = 0；原 STL／建模程式位元組與 3894 三角面不變，150 × 138 × 59.9 mm。只為照片能唯一對位的三弧陽台內院面補彩，其他未證外面／北面／屋頂保持中性，並非整棟精確實色復原。** 原模型很簡化；色彩不替其幾何、門窗與尺寸精度背書。不含相鄰 A039。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![整體](display/preview-640.webp)](display/preview.webp)<br>整體 | [![後向](display/rear-640.webp)](display/rear.webp)<br>後向 | [![正向](display/front-640.webp)](display/front.webp)<br>正向 |
-| [![背面](display/back-640.webp)](display/back.webp)<br>背面 | [![西側](display/west-640.webp)](display/west.webp)<br>西側 | [![東側](display/east-640.webp)](display/east.webp)<br>東側 |
-| [![頂面](display/top-640.webp)](display/top.webp)<br>頂面 | [![入口](display/entry-detail-640.webp)](entry-detail.webp)<br>入口 | [![弧台與欄板](display/corridor-detail-640.webp)](corridor-detail.webp)<br>弧台與欄板 |
-| [![屋面](display/roof-detail-640.webp)](roof-detail.webp)<br>屋面 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/preview-640.webp" alt="整體" width="240">](display/preview.webp)<br>整體
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="後向" width="240">](display/rear.webp)<br>後向
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="正向" width="240">](display/front.webp)<br>正向
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/back-640.webp" alt="背面" width="240">](display/back.webp)<br>背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/west-640.webp" alt="西側" width="240">](display/west.webp)<br>西側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/east-640.webp" alt="東側" width="240">](display/east.webp)<br>東側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="頂面" width="240">](display/top.webp)<br>頂面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry-detail-640.webp" alt="入口" width="240">](entry-detail.webp)<br>入口
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/corridor-detail-640.webp" alt="弧台與欄板" width="240">](corridor-detail.webp)<br>弧台與欄板
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/roof-detail-640.webp" alt="屋面" width="240">](roof-detail.webp)<br>屋面
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 材質範圍與限制
 

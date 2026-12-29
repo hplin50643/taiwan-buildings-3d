@@ -4,9 +4,38 @@
 
 以下為本包模型的實際渲染。以 WebP 顯示縮圖；點圖可開啟原尺寸 WebP，原檔保留供既有校驗。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![湖面右前視角](../../../../../docs/display/catalog/27949d369603fd054c905bd3-640.webp)](previews/lake_right.webp) |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/8bc2a6da90b5e53808cdf411.webp" alt="湖面右前視角" width="240">](previews/lake_right.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 **新建、七色、來源限定的局部展示模型，不是全棟復原或測繪模型。**
 

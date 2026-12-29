@@ -1,9 +1,30 @@
 # 國立中正大學 高師亭｜六邊原木茅草亭簡化模型
 
-|  |
-| :---: |
-| [![高師亭模型](display/front-640.webp)](previews/front.webp) |
-| 高師亭模型 |
+## 模型預覽
+
+<table width="100%">
+<thead>
+<tr>
+<th width="100%" align="center"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="100%" align="center">
+
+[<img src="display/front-640.webp" alt="高師亭模型" width="240">](previews/front.webp)
+
+</td>
+</tr>
+<tr>
+<td width="100%" align="center">
+
+高師亭模型
+
+</td>
+</tr>
+</tbody>
+</table>
 
 
 以中正大學官方校園導覽三張照片為依據，重建六支主圓柱、六邊高架木台、六坡厚茅草屋蓋與側向入口的簡化整體亭。**照片拍攝日期未知，不是 2026 現況測繪，也不是傳統工法施工圖。**

@@ -6,18 +6,99 @@
 
 54原blob精確核，原STL/build/所有歷史檔保留，原無OBJ不新增。PDF嵌圖舊名page03-image3在本次工具提取序號為image2，但SHA完全吻合，不混淆內容。來源研究照片不公開、不作紋理。SOURCEpending快照固定，最終獨審另檔；qa/left-parapet-previous留原版本歷史。僅色域審核，不是新工程/試印或多材切片認證。下列原128面文字是歷史範圍，依本段更新22面，其餘限制仍適用。
 
+## 模型預覽
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+前斜視
+
+</th>
+<th width="33.33%">
+
+後斜視
+
+</th>
+<th width="33.33%">
+
+正面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/95047cafd36ced41d9790d96.webp" alt="前斜視" width="240">](<preview.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/537d70beb34660bef98b5492.webp" alt="後斜視" width="240">](<rear.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/a00232c8befa9d878aa0f6ef.webp" alt="正面" width="240">](<front.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/29e7e0b1b1effe1c139322aa.webp" alt="背面" width="240">](<back.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/94195c2831c72d9c9489c905.webp" alt="西側" width="240">](<west.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/e026d765c455b21e2c022bb4.webp" alt="東側" width="240">](<east.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/123a526c35801fc5f2a9a7ee.webp" alt="頂視" width="240">](<top.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/86145f66d6ffe626475b9409.webp" alt="門廊薄板" width="240">](<entry-detail.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/a43e8df0ac8e095490c96760.webp" alt="完整外緣" width="240">](<facade-detail.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/67a535b67d0cc8f8d37f8334.webp" alt="中性上欄板與薄板" width="240">](<roof-detail.webp>)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
+
 ## 原版歷史說明
 
 # 國體綜合科技弧廊片段｜下薄板外緣局部淺灰
 
 **局部補色未完成：只下薄板外垂直緣128原面淺灰；字帶柱與主牆未完成／非2026現況。** partial_color_incomplete=true、fully_colored_exterior=false。同項ntsu-science-portico-section／count_delta=0，桃園校區；只凹角門廊與裁切主翼，不是整棟綜合科技大樓。
 
-| 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| ![前斜視](preview.webp) | ![後斜視](rear.webp) | ![正面](front.webp) |
-| ![背面](back.webp) | ![西側](west.webp) | ![東側](east.webp) |
-| ![頂視](top.webp) | ![門廊薄板](entry-detail.webp) | ![完整外緣](facade-detail.webp) |
-| ![中性上欄板與薄板](roof-detail.webp) | | |
+[查看模型預覽](#模型預覽)。
 
 ## 材色範圍
 

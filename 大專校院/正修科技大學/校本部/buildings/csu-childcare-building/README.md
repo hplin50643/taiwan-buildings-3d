@@ -6,10 +6,59 @@
 
 點擊 WebP 縮圖可開啟 1200 × 1200 的無失真 WebP。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正面](../../../../../docs/display/catalog/f82cb719a5b85e9f4625598b-640.webp)](previews/front.webp?raw=true)<br>**正面** | [![背面](display/rear-640.webp)](previews/rear.webp?raw=true)<br>**背面** | [![正立面](display/elevation-640.webp)](previews/elevation.webp?raw=true)<br>**正立面** |
-| [![左斜視](display/left_oblique-640.webp)](previews/left_oblique.webp?raw=true)<br>**左斜視** | [![俯視](display/top-640.webp)](previews/top.webp?raw=true)<br>**俯視** |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/8fab7845d98a693df6d4a9e0.webp" alt="正面" width="240">](previews/front.webp?raw=true)<br>**正面**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/e46baff0f47f3c901259cd69.webp" alt="背面" width="240">](previews/rear.webp?raw=true)<br>**背面**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/fb5552d6371584c28613d90d.webp" alt="正立面" width="240">](previews/elevation.webp?raw=true)<br>**正立面**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/413584e593a3d7a886cd4eea.webp" alt="左斜視" width="240">](previews/left_oblique.webp?raw=true)<br>**左斜視**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/be02020dec2809b059419734.webp" alt="俯視" width="240">](previews/top.webp?raw=true)<br>**俯視**
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 檔案
 - [`scene.blend`](scene.blend)：可編輯三角mesh，8組實材質；不是只有貼圖或不可編輯預覽。

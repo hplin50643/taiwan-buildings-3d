@@ -2,12 +2,92 @@
 
 **局部補色未完成：僅入口雨遮前緣藍；頂帽、主牆、斜框與玻璃等未完成。非全色、非改善工程完工現況。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。同項`nkust-industry-a-front-segment`／`count_delta=0`，原第一校區（西校區）／卓越路身份，不因建築師頁文字誤概括為燕巢就改校區。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-|---|---|---|
-| [![前斜視](display/preview-640.webp)](preview.webp?raw=true)<br>**前斜視** | [![後斜視](display/rear-640.webp)](rear.webp?raw=true)<br>**後斜視** | [![正面](display/front-640.webp)](front.webp?raw=true)<br>**正面** |
-| [![背面](display/back-640.webp)](back.webp?raw=true)<br>**背面** | [![西側](display/west-640.webp)](west.webp?raw=true)<br>**西側** | [![東側](display/east-640.webp)](east.webp?raw=true)<br>**東側** |
-| [![頂視](display/top-640.webp)](top.webp?raw=true)<br>**頂視** | [![藍前緣](display/entry-detail-640.webp)](entry-detail.webp?raw=true)<br>**藍前緣** | [![未證混材頂帽](display/facade-detail-640.webp)](facade-detail.webp?raw=true)<br>**未證混材頂帽** |
-| [![未證後頂](display/roof-detail-640.webp)](roof-detail.webp?raw=true)<br>**未證後頂** | | |
+## 模型預覽
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+模型預覽
+
+</th>
+<th width="33.33%">
+
+模型預覽
+
+</th>
+<th width="33.33%">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="display/preview-640.webp" alt="前斜視" width="240">](preview.webp?raw=true)<br>**前斜視**
+
+</td>
+<td width="33.33%">
+
+[<img src="display/rear-640.webp" alt="後斜視" width="240">](rear.webp?raw=true)<br>**後斜視**
+
+</td>
+<td width="33.33%">
+
+[<img src="display/front-640.webp" alt="正面" width="240">](front.webp?raw=true)<br>**正面**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/back-640.webp" alt="背面" width="240">](back.webp?raw=true)<br>**背面**
+
+</td>
+<td width="33.33%">
+
+[<img src="display/west-640.webp" alt="西側" width="240">](west.webp?raw=true)<br>**西側**
+
+</td>
+<td width="33.33%">
+
+[<img src="display/east-640.webp" alt="東側" width="240">](east.webp?raw=true)<br>**東側**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/top-640.webp" alt="頂視" width="240">](top.webp?raw=true)<br>**頂視**
+
+</td>
+<td width="33.33%">
+
+[<img src="display/entry-detail-640.webp" alt="藍前緣" width="240">](entry-detail.webp?raw=true)<br>**藍前緣**
+
+</td>
+<td width="33.33%">
+
+[<img src="display/facade-detail-640.webp" alt="未證混材頂帽" width="240">](facade-detail.webp?raw=true)<br>**未證混材頂帽**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/roof-detail-640.webp" alt="未證後頂" width="240">](roof-detail.webp?raw=true)<br>**未證後頂**
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
+
 
 WebP 使用同一版模型的十個視角，可點開原尺寸圖。原模型、原渲染圖與材色限制不變。
 

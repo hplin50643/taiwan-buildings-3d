@@ -2,9 +2,42 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正面與來源支持區域](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面與來源支持區域 | [![來源支持外長牆／未知頂面中性](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>來源支持外長牆／未知頂面中性 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/bf590afb7b1692ebc82c9526.webp" alt="正面與來源支持區域" width="240">](appearance/previews/front.webp)<br>正面與來源支持區域
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/b3f9807f9d1886555234d5b3.webp" alt="來源支持外長牆／未知頂面中性" width="240">](appearance/previews/rear.webp)<br>來源支持外長牆／未知頂面中性
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 可點縮圖開啟無失真大圖。[現行重繪與像素校驗](appearance/display/preview-proof.json)。
 

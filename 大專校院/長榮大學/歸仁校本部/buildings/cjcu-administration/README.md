@@ -2,9 +2,46 @@
 
 ## 模型預覽
 
-| 原代表角度總覽 | 另一側斜視（此次補色面） | 屋頂十字局部 |
-| :---: | :---: | :---: |
-| [![原代表角度總覽](display/cross-back-preview.webp)](preview.webp) | [![另一側斜視（此次補色面）](display/cross-back-rear.webp)](rear.webp) | [![屋頂十字局部](display/cross-back-roof-detail.webp)](roof-detail.webp) |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+原代表角度總覽
+
+</th>
+<th width="33.33%" align="center">
+
+另一側斜視（此次補色面）
+
+</th>
+<th width="33.33%" align="center">
+
+屋頂十字局部
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/0b0dafd02dcbcef8d673e92c.webp" alt="原代表角度總覽" width="240">](preview.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/ee9668740b5ed7fc7877d267.webp" alt="另一側斜視（此次補色面）" width="240">](rear.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/f1880c409d2519814271220c.webp" alt="屋頂十字局部" width="240">](roof-detail.webp)
+
+</td>
+</tr>
+</tbody>
+</table>
 
 三張皆為同一份已發布的屋頂十字反面補色模型（原三角面 5,500），不是舊版模型或照片；點圖可開啟同版原尺寸 WebP。總覽保留首頁既有代表角度；另一側斜視呈現此次補色面，局部圖顯示同版保留的十字範圍。
 

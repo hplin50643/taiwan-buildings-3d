@@ -4,9 +4,46 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| ![正面](previews/front.webp)<br>正面 | ![背面](previews/rear.webp)<br>背面 | ![正立面](previews/elevation.webp)<br>正立面 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/27e7d729350465c2d184367e.webp" alt="正面" width="240">](<previews/front.webp>)<br>正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/40d8c92138e5c78aa6133dc6.webp" alt="背面" width="240">](<previews/rear.webp>)<br>背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/416af4b8e97c36cb9ba866ed.webp" alt="正立面" width="240">](<previews/elevation.webp>)<br>正立面
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## 造型重點
 

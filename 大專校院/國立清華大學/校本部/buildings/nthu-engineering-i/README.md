@@ -2,12 +2,92 @@
 
 **粉白混材主牆、窗格、塔、曲翼與屋頂未完成分色。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。保留偏心直框與上橫框正面的淺灰白，並以同一框構件材質連續性推定延伸至其側返、頂底及凹窗內露出的框背；不是整棟全色完成。
 
-| 總覽 | 背側 | 正面 |
-|---|---|---|
-|[![總覽](display/preview-640.webp)](preview.webp)<br>總覽|[![背側](display/rear-640.webp)](rear.webp)<br>背側|[![正面](display/front-640.webp)](front.webp)<br>正面|
-|[![背面](display/back-640.webp)](back.webp)<br>背面|[![西側](display/west-640.webp)](west.webp)<br>西側|[![東側](display/east-640.webp)](east.webp)<br>東側|
-|[![頂面](display/top-640.webp)](top.webp)<br>頂面|[![入口](display/entry-detail-640.webp)](entry-detail.webp)<br>入口|[![直橫框交會](display/facade-detail-640.webp)](facade-detail.webp)<br>直橫框交會|
-|[![屋部](display/roof-detail-640.webp)](roof-detail.webp)<br>屋部|||
+## 模型預覽
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+總覽
+
+</th>
+<th width="33.33%">
+
+背側
+
+</th>
+<th width="33.33%">
+
+正面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="display/preview-640.webp" alt="總覽" width="240">](preview.webp)<br>總覽
+
+</td>
+<td width="33.33%">
+
+[<img src="display/rear-640.webp" alt="背側" width="240">](rear.webp)<br>背側
+
+</td>
+<td width="33.33%">
+
+[<img src="display/front-640.webp" alt="正面" width="240">](front.webp)<br>正面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/back-640.webp" alt="背面" width="240">](back.webp)<br>背面
+
+</td>
+<td width="33.33%">
+
+[<img src="display/west-640.webp" alt="西側" width="240">](west.webp)<br>西側
+
+</td>
+<td width="33.33%">
+
+[<img src="display/east-640.webp" alt="東側" width="240">](east.webp)<br>東側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/top-640.webp" alt="頂面" width="240">](top.webp)<br>頂面
+
+</td>
+<td width="33.33%">
+
+[<img src="display/entry-detail-640.webp" alt="入口" width="240">](entry-detail.webp)<br>入口
+
+</td>
+<td width="33.33%">
+
+[<img src="display/facade-detail-640.webp" alt="直橫框交會" width="240">](facade-detail.webp)<br>直橫框交會
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/roof-detail-640.webp" alt="屋部" width="240">](roof-detail.webp)<br>屋部
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
+
 
 ## 材色範圍
 同 `nthu-engineering-i` 原項目，same-item、count_delta=0。**原6520三角面、STL、OBJ與build_model.py字節不變**；無切面／新孔／新增幾何。

@@ -6,10 +6,59 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正面](../../../../../docs/display/catalog/a15539ffda00578437b9f3de-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BB%BA%E5%9C%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ctu-lugang-pavilion/previews/front.png)<br>正面 | [![背面](previews/display/rear-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BB%BA%E5%9C%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ctu-lugang-pavilion/previews/rear.png)<br>背面 | [![正立面](previews/display/elevation-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BB%BA%E5%9C%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ctu-lugang-pavilion/previews/elevation.png)<br>正立面 |
-| [![左斜視](previews/display/left_oblique-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BB%BA%E5%9C%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ctu-lugang-pavilion/previews/left_oblique.png)<br>左斜視 | [![俯視](previews/display/top-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BB%BA%E5%9C%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ctu-lugang-pavilion/previews/top.png)<br>俯視 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/3b0b2827b7547f19df8675a7.webp" alt="正面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BB%BA%E5%9C%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ctu-lugang-pavilion/previews/front.png)<br>正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/086c15b9e0f0e1cacfedbe04.webp" alt="背面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BB%BA%E5%9C%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ctu-lugang-pavilion/previews/rear.png)<br>背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/57560f01708f369ecc54c507.webp" alt="正立面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BB%BA%E5%9C%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ctu-lugang-pavilion/previews/elevation.png)<br>正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/d725ac902a595c3610eb85d1.webp" alt="左斜視" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BB%BA%E5%9C%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ctu-lugang-pavilion/previews/left_oblique.png)<br>左斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/a8312b2d45130f4b3ba12546.webp" alt="俯視" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BB%BA%E5%9C%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ctu-lugang-pavilion/previews/top.png)<br>俯視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 點擊縮圖可開啟同一視角的原尺寸渲染。[展示與原始渲染校驗](previews/display/proof.json)；[轉換前的公開 README](https://github.com/hplin50643/taiwan-buildings-3d/blob/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%BB%BA%E5%9C%8B%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ctu-lugang-pavilion/README.md)。
 

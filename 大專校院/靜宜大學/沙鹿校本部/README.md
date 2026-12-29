@@ -1,14 +1,49 @@
 # 靜宜大學｜沙鹿校本部
 
+[回學校圖鑑](../README.md)
+
 目前本校 **2 套**，套件數不等於整棟建築數，非全校完成。
 
 歷史首件處理主顧聖母堂2019–2022外觀近似；未宣稱全校完成。其他建築及校區尚未在本批逐棟盤點。獨立避靜中心未建模。
 
 ## [主顧聖母堂](buildings/pu-providence-chapel/README.md)
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| 入口側<br>![入口側](../../../docs/display/catalog/c7cfd96e69497cacbe468b7b-640.webp) | [![靜宜大學蓋夏圖書館舊館・入口格構轉角片段：實際模型預覽](../../../docs/display/catalog/17a4bc1c5cf575ce066a3278-640.webp)](buildings/pu-luking-library-entry-lattice-segment/README.md)<br>**[靜宜大學蓋夏圖書館舊館・入口格構轉角片段](buildings/pu-luking-library-entry-lattice-segment/README.md)** |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+入口側<br><img src="../../../docs/display/catalog/c7cfd96e69497cacbe468b7b-640.webp" alt="入口側" width="220">
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/f7f1543d695b40faa95664ed.webp" alt="靜宜大學蓋夏圖書館舊館・入口格構轉角片段：實際模型預覽" width="220">](buildings/pu-luking-library-entry-lattice-segment/README.md)<br>**[靜宜大學蓋夏圖書館舊館・入口格構轉角片段](buildings/pu-luking-library-entry-lattice-segment/README.md)**
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 已在GitHub公開（[歷史提交](https://github.com/hplin50643/taiwan-buildings-3d/commit/897897849bca52f9e43f6b573f71600927d93221)）。既有作者數位QA報告通過，另有固定STL的44層十字架局部例外紀錄；完整總體獨立放行紀錄未確認，並非判定審查失敗。公開狀態不代表所有QA或列印驗證均已完成。尺度、未知與完整檔案見模型README。
 

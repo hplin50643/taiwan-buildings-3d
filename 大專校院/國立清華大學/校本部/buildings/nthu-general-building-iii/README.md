@@ -1,3 +1,58 @@
+# 國立清華大學｜第三綜合大樓
+
+## 模型預覽
+
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/df2d2d8072de63c22a3eb049.webp" alt="正面" width="240">](display/front.webp)<br>正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/ab7f7ec3da825b5d250df4c3.webp" alt="背面" width="240">](display/rear.webp)<br>背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/ff1039cabb0864c88d7dc534.webp" alt="正立面" width="240">](display/elevation.webp)<br>正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/2c20aae5880e3ff4c60efa9d.webp" alt="頂視" width="240">](display/top.webp)<br>頂視
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
+
 ## 本次側背外牆補色（同構件推估）
 
 本版將原 L 型量體 **1,310 個原中性外牆面** 延用既有正面結構象牙白：主翼左側 146 面、主翼後面 482 面、回翼內側 243 面、整體右外側 437 面、回翼末端 2 面。每個原三角的全部頂點均需落在對應精確垂直外牆平面與原量體邊界內，不選混合窗凹背、側框、屋頂或底座，不切面、不新增分界。
@@ -6,15 +61,6 @@
 
 現版檢查見 `appearance/qa-continuous-walls/`，原 `appearance/qa/` 為歷史紀錄。下方舊版「側背牆中性」敘述只對本節列出的完整平面更新，其他幾何與來源限制保留。現行重建用 `python appearance/source/build_continuous_walls.py`；交換驗證用 `python appearance/source/verify_continuous_exchange.py`；四原視角與場景用 `blender -b --python appearance/source/render_continuous_walls.py`；回讀用 `blender -b --python appearance/source/verify_continuous_scene.py`。直接執行歷史分類器會回復舊配色，請使用本節命令。來源 ZIP 不含第三方照片。
 
-# 國立清華大學｜第三綜合大樓
-
-## 模型預覽
-
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正面](display/front-640.webp)](display/front.webp)<br>正面 | [![背面](display/rear-640.webp)](display/rear.webp)<br>背面 | [![正立面](display/elevation-640.webp)](display/elevation.webp)<br>正立面 |
-| [![頂視](display/top-640.webp)](display/top.webp)<br>頂視 | | |
 
 ## 5 材質外觀版與歷史來源
 

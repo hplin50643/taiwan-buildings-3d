@@ -6,12 +6,89 @@
 
 以下十張均為同一個模型的實際渲染。點縮圖可開啟同角度的原尺寸無失真 WebP；[原始十張 PNG 與舊發布校驗封存](https://github.com/hplin50643/taiwan-buildings-3d/tree/69b57ffba00545fd64004ae2847844e90705323a/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8/%E7%87%95%E5%B7%A2%E6%A0%A1%E5%8D%80/buildings/nknu-yanchao-library-information)，現行校驗見 [WebP 與重建校驗](qa/current-webp.json)。
 
-| 視角 | 視角 | 視角 |
-|---|---|---|
-| [![入口正面](display/front-640.webp)](previews/front.webp)<br>入口正面 | [![整體斜視](display/oblique-640.webp)](previews/oblique.webp)<br>整體斜視 | [![側視 A](display/east-640.webp)](previews/east.webp)<br>側視 A |
-| [![側視 B](display/west-640.webp)](previews/west.webp)<br>側視 B | [![後側全景](display/south-640.webp)](previews/south.webp)<br>後側全景 | [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 |
-| [![入口平台與通道](display/front-detail-640.webp)](previews/front-detail.webp)<br>入口平台與通道 | [![後側弧形大廳](display/rear-detail-640.webp)](previews/rear-detail.webp)<br>後側弧形大廳 | [![屋頂斜視](display/roof-oblique-640.webp)](previews/roof-oblique.webp)<br>屋頂斜視 |
-| [![入口平台右前斜視・代表圖](../../../../../docs/display/catalog/b3613766030339193dda66b3-640.webp)](previews/homepage-three-quarter.webp)<br>入口平台右前斜視・代表圖 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+視角
+
+</th>
+<th width="33.33%">
+
+視角
+
+</th>
+<th width="33.33%">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/e9068f2458963317cfe01cd1.webp" alt="入口正面" width="240">](previews/front.webp)<br>入口正面
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/c91c7bcfcc45be9edc5b21f9.webp" alt="整體斜視" width="240">](previews/oblique.webp)<br>整體斜視
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/d801bfe427e6522de57f2ce4.webp" alt="側視 A" width="240">](previews/east.webp)<br>側視 A
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/835d20b1cef33c05fb89da2c.webp" alt="側視 B" width="240">](previews/west.webp)<br>側視 B
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/9f12ef9609f9cc8dbf0999ed.webp" alt="後側全景" width="240">](previews/south.webp)<br>後側全景
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/1a15492fdb8ccf843be7de67.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/26549f57474e3738511e1647.webp" alt="入口平台與通道" width="240">](previews/front-detail.webp)<br>入口平台與通道
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/76a1969d0268b1660692f96d.webp" alt="後側弧形大廳" width="240">](previews/rear-detail.webp)<br>後側弧形大廳
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/ad872f35c7601ef6611fd1b0.webp" alt="屋頂斜視" width="240">](previews/roof-oblique.webp)<br>屋頂斜視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/e3f7e024c284db572f95f90c.webp" alt="入口平台右前斜視・代表圖" width="240">](previews/homepage-three-quarter.webp)<br>入口平台右前斜視・代表圖
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 ## 首頁與圖鑑代表角度
 

@@ -3,9 +3,30 @@
 ## 模型預覽
 
 
-|  |  |  |
-|---|---|---|
-| [![正面與來源支持區域](../../../../../docs/display/catalog/2c9fe751999c176127672f5c-640.webp)](appearance/display/full/front.webp?raw=true)<br>**正面與來源支持區域** | [![背面與未註冊中性牆面](appearance/display/rear-640.webp)](appearance/display/full/rear.webp?raw=true)<br>**背面與未註冊中性牆面** |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%"></th>
+<th width="33.33%"></th>
+<th width="33.33%"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/fa4c85b400812723d9fe4c3e.webp" alt="正面與來源支持區域" width="240">](appearance/display/full/front.webp?raw=true)<br>**正面與來源支持區域**
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/831b64955c9aacc82fba1a6f.webp" alt="背面與未註冊中性牆面" width="240">](appearance/display/full/rear.webp?raw=true)<br>**背面與未註冊中性牆面**
+
+</td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 ## 現行外觀版（2026-11-13 局部補色）
 

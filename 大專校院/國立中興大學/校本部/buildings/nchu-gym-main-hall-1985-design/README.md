@@ -1,19 +1,154 @@
 # 國立中興大學體育館主館｜1985年3月修訂設計模型
 
-## 模型實際渲染
+<a name="模型實際渲染"></a>
+
+## 模型預覽
 
 十張皆由同一版 1985 年 3 月修訂設計模型重繪核對。點圖可開啟 1200 × 900 無損 WebP。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![前側透視](../../../../../docs/display/catalog/634cbc1a5bfca8d4ff91d48c-640.webp)](display/preview.webp) | [![後側透視](display/rear-640.webp)](display/rear.webp) | [![F 側立面](display/north-640.webp)](display/north.webp) |
-| 前側透視 | 後側透視 | F 側立面 |
-| [![A 側立面](display/south-640.webp)](display/south.webp) | [![前正立面（1 軸）](display/west-640.webp)](display/west.webp) | [![後立面（11 軸）](display/east-640.webp)](display/east.webp) |
-| A 側立面 | 前正立面（1 軸） | 後立面（11 軸） |
-| [![屋頂](display/top-640.webp)](display/top.webp) | [![主入口](display/entrance-detail-640.webp)](display/entrance-detail.webp) | [![採光罩](display/rooflight-detail-640.webp)](display/rooflight-detail.webp) |
-| 屋頂 | 主入口 | 採光罩 |
-| [![角部與屋簷](display/corner-detail-640.webp)](display/corner-detail.webp) |  |  |
-| 角部與屋簷 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/catalog/634cbc1a5bfca8d4ff91d48c-640.webp" alt="前側透視" width="240">](display/preview.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="後側透視" width="240">](display/rear.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/north-640.webp" alt="F 側立面" width="240">](display/north.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+前側透視
+
+</td>
+<td width="33.33%" align="center">
+
+後側透視
+
+</td>
+<td width="33.33%" align="center">
+
+F 側立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/south-640.webp" alt="A 側立面" width="240">](display/south.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/west-640.webp" alt="前正立面（1 軸）" width="240">](display/west.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/east-640.webp" alt="後立面（11 軸）" width="240">](display/east.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+A 側立面
+
+</td>
+<td width="33.33%" align="center">
+
+前正立面（1 軸）
+
+</td>
+<td width="33.33%" align="center">
+
+後立面（11 軸）
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="屋頂" width="240">](display/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entrance-detail-640.webp" alt="主入口" width="240">](display/entrance-detail.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rooflight-detail-640.webp" alt="採光罩" width="240">](display/rooflight-detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+屋頂
+
+</td>
+<td width="33.33%" align="center">
+
+主入口
+
+</td>
+<td width="33.33%" align="center">
+
+採光罩
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/corner-detail-640.webp" alt="角部與屋簷" width="240">](display/corner-detail.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+角部與屋簷
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 範圍
 

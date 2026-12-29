@@ -8,6 +8,92 @@
 
 原3個混材連通共面域（face adjacency，normal dot>.999999）所有面/材索引精確保持，無新增混域，不稱全域共面一致。46原檔逐Git blob核，原STL/build與工程aliases不變，無原OBJ。五展示材非已驗多料切片、未實體試印。來源照片/裁切私人保存，不公開貼圖、不推定商用權。ROUND-EDGE來源QA固定pending-final快照，最終獨審另檔。以下原說明及入口全中性為歷史範圍，本次只上述40面例外。
 
+## 模型預覽
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/preview-640.webp" alt="預覽" width="240">](display/preview.webp)<br>正面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="背斜" width="240">](display/rear.webp)<br>背面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="正面" width="240">](display/front.webp)<br>正面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/back-640.webp" alt="背面" width="240">](display/back.webp)<br>背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/west-640.webp" alt="西側" width="240">](display/west.webp)<br>西側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/east-640.webp" alt="東側" width="240">](display/east.webp)<br>東側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="頂面" width="240">](display/top.webp)<br>頂面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry-detail-640.webp" alt="入口" width="240">](entry-detail.webp)<br>入口
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/facade-detail-640.webp" alt="立面" width="240">](facade-detail.webp)<br>立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/roof-detail-640.webp" alt="頂框" width="240">](roof-detail.webp)<br>頂框
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
+
 ## 原版說明與工程限制
 
 # 國立成功大學｜資訊高棟 B006：原幾何補彩色
@@ -16,12 +102,7 @@
 
 **同一項目材色更新（count_delta = 0），保留原 2452 三角面；僅有證正面與單一磚短端補近似色，入口、另一端、背面及屋面保中性。不是現況精測或全館精確色彩復原。**
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![預覽](display/preview-640.webp)](display/preview.webp)<br>正面斜視 | [![背斜](display/rear-640.webp)](display/rear.webp)<br>背面斜視 | [![正面](display/front-640.webp)](display/front.webp)<br>正面 |
-| [![背面](display/back-640.webp)](display/back.webp)<br>背面 | [![西側](display/west-640.webp)](display/west.webp)<br>西側 | [![東側](display/east-640.webp)](display/east.webp)<br>東側 |
-| [![頂面](display/top-640.webp)](display/top.webp)<br>頂面 | [![入口](display/entry-detail-640.webp)](entry-detail.webp)<br>入口 | [![立面](display/facade-detail-640.webp)](facade-detail.webp)<br>立面 |
-| [![頂框](display/roof-detail-640.webp)](roof-detail.webp)<br>頂框 |  |  |
+[查看模型預覽](#模型預覽)。
 
 ## 材色範圍與限制
 

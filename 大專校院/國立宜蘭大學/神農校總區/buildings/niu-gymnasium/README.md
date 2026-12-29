@@ -2,11 +2,72 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正面斜視](display/front-640.webp)](display/front.webp)<br>正面斜視 | [![背面斜視](display/rear-640.webp)](display/rear.webp)<br>背面斜視 | [![正立面](display/elevation-640.webp)](display/elevation.webp)<br>正立面 |
-| [![來源角度](display/source-angle-640.webp)](display/source-angle.webp)<br>來源角度 | [![左側](display/left-640.webp)](display/left.webp)<br>左側 | [![右側](display/right-640.webp)](display/right.webp)<br>右側 |
-| [![俯視](display/top-640.webp)](display/top.webp)<br>俯視 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/592e3f22d09e0de966945557.webp" alt="正面斜視" width="240">](display/front.webp)<br>正面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/80b222d7fe16d7ab3f3f038f.webp" alt="背面斜視" width="240">](display/rear.webp)<br>背面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/37e06b02023067c116619c0d.webp" alt="正立面" width="240">](display/elevation.webp)<br>正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/ee79d6b04f62aa402a3f8497.webp" alt="來源角度" width="240">](display/source-angle.webp)<br>來源角度
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/8bcc5ae331f8eccc901cb811.webp" alt="左側" width="240">](display/left.webp)<br>左側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/ffe1f999f570cd2fa0eaa000.webp" alt="右側" width="240">](display/right.webp)<br>右側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/49262e36927cda00bcb92b1a.webp" alt="俯視" width="240">](display/top.webp)<br>俯視
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [彩色 3MF](appearance.3mf) · [彩色 Blender](appearance.blend)
 

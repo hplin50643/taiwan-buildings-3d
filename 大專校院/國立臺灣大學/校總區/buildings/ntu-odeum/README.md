@@ -2,10 +2,63 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![前側](display/front-640.webp)](previews/front.webp)<br>前側 | [![背側](display/rear-640.webp)](previews/rear.webp)<br>背側 | [![正立面](display/front_elevation-640.webp)](previews/front_elevation.webp)<br>正立面 |
-| [![側面](display/left_end-640.webp)](previews/left_end.webp)<br>側面 | [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 | [![入口細節](display/entry_detail-640.webp)](previews/entry_detail.webp)<br>入口細節 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="前側" width="240">](previews/front.webp)<br>前側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="背側" width="240">](previews/rear.webp)<br>背側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/front_elevation-640.webp" alt="正立面" width="240">](previews/front_elevation.webp)<br>正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/left_end-640.webp" alt="側面" width="240">](previews/left_end.webp)<br>側面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry_detail-640.webp" alt="入口細節" width="240">](previews/entry_detail.webp)<br>入口細節
+
+</td>
+</tr>
+</tbody>
+</table>
 
 **外觀展示近似：非實測、非2026現況或試印合格宣告。**
 

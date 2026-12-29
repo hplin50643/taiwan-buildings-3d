@@ -1,10 +1,47 @@
 # 慈濟大學
 
+[回大專校院圖鑑](../README.md)
+
 目前收錄2套：介仁校區合心樓2A（圖書館及行政翼）的有界外觀近似，以及中央校區大喜館的整館光電前外觀近似，未完成整校。合心樓2001-06-03完工；分館2007-09開館。2024合校後以同一慈濟大學計數，不另算原慈濟科技大學。
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [![北側](../../docs/display/catalog/e9d4f4b1f6315ea26f273e61-640.webp)](介仁校區/buildings/tcu-hexin-library-2001/README.md)<br>**[合心樓2A｜北玻璃及架空面](介仁校區/buildings/tcu-hexin-library-2001/README.md)** | [![大喜館入口模型](../../docs/display/catalog/074526bb009aa646e0981bb4-640.webp)](中央校區/buildings/tcu-daxi-gymnasium/README.md)<br>**[大喜館｜整館光電前外觀近似](中央校區/buildings/tcu-daxi-gymnasium/README.md)**<br>一座館舍及雙排開放停車棚；非現況 |  |
+## 建築模型圖鑑
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/e2005ac9b6efed63998babda.webp" alt="北側" width="220">](介仁校區/buildings/tcu-hexin-library-2001/README.md)<br>**[合心樓2A｜北玻璃及架空面](介仁校區/buildings/tcu-hexin-library-2001/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/e779fee38576f84a560327dc.webp" alt="大喜館入口模型" width="220">](中央校區/buildings/tcu-daxi-gymnasium/README.md)<br>**[大喜館｜整館光電前外觀近似](中央校區/buildings/tcu-daxi-gymnasium/README.md)**<br>一座館舍及雙排開放停車棚；非現況
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [完整說明](介仁校區/buildings/tcu-hexin-library-2001/README.md) · [STL](介仁校區/buildings/tcu-hexin-library-2001/model.stl) · [Blend](介仁校區/buildings/tcu-hexin-library-2001/scene.blend) · [原創源](介仁校區/buildings/tcu-hexin-library-2001/build_model.py) · [頂圖](介仁校區/buildings/tcu-hexin-library-2001/appearance/previews/top.webp) · [來源](介仁校區/buildings/tcu-hexin-library-2001/sources.json) · [QA](介仁校區/buildings/tcu-hexin-library-2001/qa-summary.json) · [有限原面彩色外觀](介仁校區/buildings/tcu-hexin-library-2001/appearance/README.md)
 

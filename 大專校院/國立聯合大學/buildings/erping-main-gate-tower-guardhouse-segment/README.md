@@ -4,11 +4,72 @@
 
 <a name="五視角"></a>
 
-| [![實際交付網格前右視角](previews/front-640.webp)](previews/front.webp) | [![正面](previews/elevation-640.webp)](previews/elevation.webp) | [![後側簡化封閉](previews/rear-640.webp)](previews/rear.webp) |
-| :---: | :---: | :---: |
-| 前右 | 正面 | 後側簡化封閉 |
-| [![頂面近似](previews/top-640.webp)](previews/top.webp) | [![前左](previews/left_oblique-640.webp)](previews/left_oblique.webp) |  |
-| 頂面近似 | 前左 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+[<img src="../../../../docs/display/table-thumbnails/b17dfd66e784aecde2d1b93c.webp" alt="實際交付網格前右視角" width="240">](previews/front.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="../../../../docs/display/table-thumbnails/f801b2775f540491cc18ed8a.webp" alt="正面" width="240">](previews/elevation.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="../../../../docs/display/table-thumbnails/d25ddc48fc3820c398b13bfd.webp" alt="後側簡化封閉" width="240">](previews/rear.webp)
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+前右
+
+</td>
+<td width="33.33%" align="center">
+
+正面
+
+</td>
+<td width="33.33%" align="center">
+
+後側簡化封閉
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../docs/display/table-thumbnails/1072370e16d02cb0d5a3475c.webp" alt="頂面近似" width="240">](previews/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../docs/display/table-thumbnails/91227c7a12caaffcd61a1b74.webp" alt="前左" width="240">](previews/left_oblique.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+頂面近似
+
+</td>
+<td width="33.33%" align="center">
+
+前左
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 NUU Erping Shan central gate-name tower and attached guard booth, approximate exterior segment.
 

@@ -6,8 +6,71 @@
 
 七張 WebP 均由同一份已發布模型實際渲染。點圖可看原尺寸 WebP。
 
-| 視角 | 視角 | 視角 |
-|---|---|---|
-| [![南西正面](../../catalog/06ce714b3343948f86fdf181-640.webp)](../../../../大專校院/實踐大學/臺北校區/buildings/usc-c-human-ecology/previews/front.webp)<br>南西正面 | [![北東背面](rear-640.webp)](../../../../大專校院/實踐大學/臺北校區/buildings/usc-c-human-ecology/previews/rear.webp)<br>北東背面 | [![頂視](top-640.webp)](../../../../大專校院/實踐大學/臺北校區/buildings/usc-c-human-ecology/previews/top.webp)<br>頂視 |
-| [![西側](west-640.webp)](../../../../大專校院/實踐大學/臺北校區/buildings/usc-c-human-ecology/previews/west.webp)<br>西側 | [![東側](east-640.webp)](../../../../大專校院/實踐大學/臺北校區/buildings/usc-c-human-ecology/previews/east.webp)<br>東側 | [![南立面](south-elevation-640.webp)](../../../../大專校院/實踐大學/臺北校區/buildings/usc-c-human-ecology/previews/south-elevation.webp)<br>南立面 |
-| [![北立面](north-elevation-640.webp)](../../../../大專校院/實踐大學/臺北校區/buildings/usc-c-human-ecology/previews/north-elevation.webp)<br>北立面 |  |  |
+## 模型預覽
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../catalog/06ce714b3343948f86fdf181-640.webp" alt="南西正面" width="240">](../../../../大專校院/實踐大學/臺北校區/buildings/usc-c-human-ecology/previews/front.webp)<br>南西正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="rear-640.webp" alt="北東背面" width="240">](../../../../大專校院/實踐大學/臺北校區/buildings/usc-c-human-ecology/previews/rear.webp)<br>北東背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="top-640.webp" alt="頂視" width="240">](../../../../大專校院/實踐大學/臺北校區/buildings/usc-c-human-ecology/previews/top.webp)<br>頂視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="west-640.webp" alt="西側" width="240">](../../../../大專校院/實踐大學/臺北校區/buildings/usc-c-human-ecology/previews/west.webp)<br>西側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="east-640.webp" alt="東側" width="240">](../../../../大專校院/實踐大學/臺北校區/buildings/usc-c-human-ecology/previews/east.webp)<br>東側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="south-elevation-640.webp" alt="南立面" width="240">](../../../../大專校院/實踐大學/臺北校區/buildings/usc-c-human-ecology/previews/south-elevation.webp)<br>南立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="north-elevation-640.webp" alt="北立面" width="240">](../../../../大專校院/實踐大學/臺北校區/buildings/usc-c-human-ecology/previews/north-elevation.webp)<br>北立面
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>

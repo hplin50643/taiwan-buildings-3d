@@ -4,11 +4,80 @@
 
 以下為這個版本的模型渲染圖；以 WebP 縮圖顯示，點圖可開啟原尺寸無損 WebP。[檔案校驗碼](SHA256SUMS) · [原尺寸無損驗證](display/lossless-proof.json) · [保留原 PNG 的固定版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/f8e1dbe99efe279d405be5fe603adc1468d409ff/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/songshan-tobacco-factory-warehouse1-2004-survey/previews)。
 
-| 視角 | 視角 | 視角 |
-|---|---|---|
-| [![南西整體](../../docs/display/catalog/0b585f5b5e4553edecbc0d28-640.webp)](display/full/front.webp)<br>南西整體斜視 | [![北東整體](display/rear-640.webp)](display/full/rear.webp)<br>北東整體斜視 | [![北端](display/north-elevation-640.webp)](display/full/north_elevation.webp)<br>北端立面 |
-| [![南端](display/south-elevation-640.webp)](display/full/south_elevation.webp)<br>南端五拱廊 | [![東側](display/east-elevation-640.webp)](display/full/east_elevation.webp)<br>東側全立面 | [![西側](display/west-elevation-640.webp)](display/full/west_elevation.webp)<br>西側全立面 |
-| [![全屋頂](display/top-640.webp)](display/full/top.webp)<br>全屋頂俯視 | [![南段細節](display/south-detail-640.webp)](display/full/south_detail.webp)<br>南段局部（刻意裁切） | [![北段細節](display/north-detail-640.webp)](display/full/north_detail.webp)<br>北段局部（刻意裁切） |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/3341b4e6d04c0be8120fa742.webp" alt="南西整體" width="240">](display/full/front.webp)<br>南西整體斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/1039355c8ab220cc90d24711.webp" alt="北東整體" width="240">](display/full/rear.webp)<br>北東整體斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/99fb0fbfc87a5dcc375de66a.webp" alt="北端" width="240">](display/full/north_elevation.webp)<br>北端立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/5b534e935e6472c2acb3cbf3.webp" alt="南端" width="240">](display/full/south_elevation.webp)<br>南端五拱廊
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/b80973086a840fd046258361.webp" alt="東側" width="240">](display/full/east_elevation.webp)<br>東側全立面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/73640b713deec7f7d5e2d3cd.webp" alt="西側" width="240">](display/full/west_elevation.webp)<br>西側全立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/881e8f65d009fe3e8f253e65.webp" alt="全屋頂" width="240">](display/full/top.webp)<br>全屋頂俯視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/98ff3cfd0f16516febcf3f57.webp" alt="南段細節" width="240">](display/full/south_detail.webp)<br>南段局部（刻意裁切）
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/b3efeac14493b9887482be35.webp" alt="北段細節" width="240">](display/full/north_detail.webp)<br>北段局部（刻意裁切）
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## 範圍及時期
 

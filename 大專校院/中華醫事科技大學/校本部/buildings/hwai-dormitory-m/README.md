@@ -2,10 +2,59 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面 | [![左面](appearance/display/left-640.webp)](appearance/previews/left.webp)<br>左面 | [![右面](appearance/display/right-640.webp)](appearance/previews/right.webp)<br>右面 |
-| [![背面](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面 | [![頂面](appearance/display/top-640.webp)](appearance/previews/top.webp)<br>頂面 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/ebb75dce7e6e302c5c1f72ed.webp" alt="正面" width="240">](appearance/previews/front.webp)<br>正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/7198529946f238a8be30c0ab.webp" alt="左面" width="240">](appearance/previews/left.webp)<br>左面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/6fae38fc90646860db4dbf5f.webp" alt="右面" width="240">](appearance/previews/right.webp)<br>右面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/7832864bcedffa8d2ab45bc9.webp" alt="背面" width="240">](appearance/previews/rear.webp)<br>背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/94c3ab5900707f77f822402b.webp" alt="頂面" width="240">](appearance/previews/top.webp)<br>頂面
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 可點縮圖開啟無失真大圖；圖片與現行模型重繪的 RGBA 像素及尺寸一致。[校驗與歷史來源](appearance/display/preview-proof.json)。
 

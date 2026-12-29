@@ -4,12 +4,97 @@
 
 六張都是同一套誠正大樓模型的實際渲染，點圖可開啟 1200 × 900 無損 WebP。學校與校區共用同版正面立體縮圖。
 
-| 預覽 | 預覽 | 預覽 |
-| :---: | :---: | :---: |
-| [![正面立體](../../../../../docs/display/catalog/a96e006cde4e6f0d7b5cad12-640.webp)](display/front.webp) | [![正立面](display/front_elevation-640.webp)](display/front_elevation.webp) | [![背斜視](display/rear-640.webp)](display/rear.webp) |
-| 正面立體 | 正立面 | 背斜視 |
-| [![左端](display/left_end-640.webp)](display/left_end.webp) | [![頂視](display/top-640.webp)](display/top.webp) | [![入口近景](display/entry_detail-640.webp)](display/entry_detail.webp) |
-| 左端 | 頂視 | 入口近景 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+預覽
+
+</th>
+<th width="33.33%" align="center">
+
+預覽
+
+</th>
+<th width="33.33%" align="center">
+
+預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/catalog/a96e006cde4e6f0d7b5cad12-640.webp" alt="正面立體" width="240">](display/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/front_elevation-640.webp" alt="正立面" width="240">](display/front_elevation.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="背斜視" width="240">](display/rear.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+正面立體
+
+</td>
+<td width="33.33%" align="center">
+
+正立面
+
+</td>
+<td width="33.33%" align="center">
+
+背斜視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/left_end-640.webp" alt="左端" width="240">](display/left_end.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="頂視" width="240">](display/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry_detail-640.webp" alt="入口近景" width="240">](display/entry_detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+左端
+
+</td>
+<td width="33.33%" align="center">
+
+頂視
+
+</td>
+<td width="33.33%" align="center">
+
+入口近景
+
+</td>
+</tr>
+</tbody>
+</table>
 
 依校方歷史外觀照片及官方2025作業環境監測平面圖建立的**有限範圍外觀近似模型**；不是實測、竣工CAD、2026現況或試印認證。
 

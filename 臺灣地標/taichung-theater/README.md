@@ -1,19 +1,154 @@
 # 臺灣地標｜臺中國家歌劇院
 
-## 彩色模型預覽
+## 模型預覽
+
+### 彩色模型預覽
 
 十張都是現行補色模型的實際渲染。先看縮圖，點圖可開啟 1200 × 900 無損 WebP。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正面斜視](../../docs/display/catalog/3278df116adc73f6e6952757-640.webp)](display/preview.webp) | [![背面斜視](display/rear-640.webp)](display/rear.webp) | [![正立面](display/front-640.webp)](display/front.webp) |
-| 正面斜視 | 背面斜視 | 正立面 |
-| [![背立面](display/rear-elevation-640.webp)](display/back.webp) | [![西側](display/west-640.webp)](display/west.webp) | [![東側](display/right-elevation-640.webp)](display/east.webp) |
-| 背立面 | 西側 | 東側 |
-| [![頂視](display/top-640.webp)](display/top.webp) | [![前凹窗近景](display/entry-detail-640.webp)](display/entry-detail.webp) | [![左側凹窗近景](display/corridor-detail-640.webp)](display/corridor-detail.webp) |
-| 頂視 | 前凹窗近景 | 左側凹窗近景 |
-| [![屋頂與右側碗殼近景](display/roof-detail-640.webp)](display/roof-detail.webp) |  |  |
-| 屋頂與右側碗殼近景 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/3278df116adc73f6e6952757-640.webp" alt="正面斜視" width="240">](display/preview.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="背面斜視" width="240">](display/rear.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="正立面" width="240">](display/front.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+正面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+背面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-elevation-640.webp" alt="背立面" width="240">](display/back.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/west-640.webp" alt="西側" width="240">](display/west.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/right-elevation-640.webp" alt="東側" width="240">](display/east.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+背立面
+
+</td>
+<td width="33.33%" align="center">
+
+西側
+
+</td>
+<td width="33.33%" align="center">
+
+東側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="頂視" width="240">](display/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry-detail-640.webp" alt="前凹窗近景" width="240">](display/entry-detail.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/corridor-detail-640.webp" alt="左側凹窗近景" width="240">](display/corridor-detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+頂視
+
+</td>
+<td width="33.33%" align="center">
+
+前凹窗近景
+
+</td>
+<td width="33.33%" align="center">
+
+左側凹窗近景
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/roof-detail-640.webp" alt="屋頂與右側碗殼近景" width="240">](display/roof-detail.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+屋頂與右側碗殼近景
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 材質範圍與限制
 

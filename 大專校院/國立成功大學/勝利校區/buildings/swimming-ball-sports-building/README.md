@@ -2,9 +2,46 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正面](previews/front.webp)](previews/front.webp)<br>正面 | [![背面](previews/rear.webp)](previews/rear.webp)<br>背面 | [![立面圖](previews/elevation.webp)](previews/elevation.webp)<br>立面圖 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/2e3f5ddcd9335a37cb95bbf7.webp" alt="正面" width="240">](previews/front.webp)<br>正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/3321584eaabc25bf4608b936.webp" alt="背面" width="240">](previews/rear.webp)<br>背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/52942c268e952dd0e7cdc363.webp" alt="立面圖" width="240">](previews/elevation.webp)<br>立面圖
+
+</td>
+</tr>
+</tbody>
+</table>
 
 第十二批；勝利校區。校方GIS G015，財產校碼R1A-69-0。尺寸約 150 × 150 × 87 mm，含底座最長邊150 mm，各件獨立比例。
 

@@ -2,9 +2,46 @@
 
 ## 模型預覽
 
-| 正面斜視代表圖 | 背面斜視 | 門廊帽板側緣 |
-| :---: | :---: | :---: |
-| ![現行正面斜視](front-current.webp) | ![現行背面斜視](rear-current.webp) | ![現行門廊帽板側緣](cap-flank.webp) |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+正面斜視代表圖
+
+</th>
+<th width="33.33%" align="center">
+
+背面斜視
+
+</th>
+<th width="33.33%" align="center">
+
+門廊帽板側緣
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/20149cae775cd92be520ec55.webp" alt="現行正面斜視" width="240">](<front-current.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/31f5c5e0e7f91caf3a1a0492.webp" alt="現行背面斜視" width="240">](<rear-current.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/65b485911462270249da4104.webp" alt="現行門廊帽板側緣" width="240">](<cap-flank.webp>)
+
+</td>
+</tr>
+</tbody>
+</table>
 
 [彩色 3MF](appearance.3mf) · [可編輯 Blender](scene.blend) · [STL（不含色）](model.stl) · [逐面驗證](verification.json) · [渲染來源與視角](render-proof.json) · [校驗版本](CHECKSUM-SCOPE.md)
 

@@ -2,10 +2,59 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![同一交付網格的前斜視：低圓盤舞臺、七排格柵座臺與左側半階](display/front-640.webp)](previews/front.webp)<br>前斜視 | [![背殼斜視](display/rear-640.webp)](previews/rear.webp)<br>背殼斜視 | [![前立面](display/elevation-640.webp)](previews/elevation.webp)<br>前立面 |
-| [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 | [![左側斜視](display/left_oblique-640.webp)](previews/left_oblique.webp)<br>左側斜視 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/6b830f8ecafe14de73fb3ad0.webp" alt="同一交付網格的前斜視：低圓盤舞臺、七排格柵座臺與左側半階" width="240">](previews/front.webp)<br>前斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/d093fa6459704b1ea8dee631.webp" alt="背殼斜視" width="240">](previews/rear.webp)<br>背殼斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/105dd7dbf683c683b13b9b62.webp" alt="前立面" width="240">](previews/elevation.webp)<br>前立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/fb9294a749af6698ee3fff6e.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/ec0ac17e9b42bddbdc8a21be.webp" alt="左側斜視" width="240">](previews/left_oblique.webp)<br>左側斜視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 頁面使用現行模型的 WebP 縮圖；點圖可查看同一視角的原尺寸無損 WebP。[縮圖來源與校驗](display/preview-proof.json)；[原尺寸像素校驗與歷史 PNG](qa/preview-webp.json)。原創模型渲染及其縮圖依[原授權](LICENSE)提供。
 

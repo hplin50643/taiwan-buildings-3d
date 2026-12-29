@@ -2,13 +2,114 @@
 
 ## 模型預覽
 
-| [![前方](display/front-640.webp)](previews/front.webp) | [![後方](display/rear-640.webp)](previews/rear.webp) | [![俯視](display/top-640.webp)](previews/top.webp) |
-| :---: | :---: | :---: |
-| 前方透視 | 後方透視 | 俯視 |
-| [![正面](display/front_elevation-640.webp)](previews/front_elevation.webp) | [![背面](display/rear_elevation-640.webp)](previews/rear_elevation.webp) | [![左側](display/left_elevation-640.webp)](previews/left_elevation.webp) |
-| 正面立面 | 背面立面 | 左側立面 |
-| [![右側](display/right_elevation-640.webp)](previews/right_elevation.webp) | [![鐘塔](display/tower_detail-640.webp)](previews/tower_detail.webp) | [![後部](display/rear_detail-640.webp)](previews/rear_detail.webp) |
-| 右側立面 | 鐘塔細節 | 後部細節 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/368b43dfe98efda96af658e1.webp" alt="前方" width="240">](previews/front.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/baa82de4ea0b67982af32fdf.webp" alt="後方" width="240">](previews/rear.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/c5da5f502ea7523246e2c56f.webp" alt="俯視" width="240">](previews/top.webp)
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+前方透視
+
+</td>
+<td width="33.33%" align="center">
+
+後方透視
+
+</td>
+<td width="33.33%" align="center">
+
+俯視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/1ca6ca14426c681b28dfe998.webp" alt="正面" width="240">](previews/front_elevation.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/e88d91890b119a11d4323126.webp" alt="背面" width="240">](previews/rear_elevation.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/f6ab90c89a3f01640c338373.webp" alt="左側" width="240">](previews/left_elevation.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+正面立面
+
+</td>
+<td width="33.33%" align="center">
+
+背面立面
+
+</td>
+<td width="33.33%" align="center">
+
+左側立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/edb19d4ea84de9ab4a886af4.webp" alt="右側" width="240">](previews/right_elevation.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/c9d8d81cc4e5b10d6b56a1dd.webp" alt="鐘塔" width="240">](previews/tower_detail.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/929555c679ba941c52fd2e3e.webp" alt="後部" width="240">](previews/rear_detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+右側立面
+
+</td>
+<td width="33.33%" align="center">
+
+鐘塔細節
+
+</td>
+<td width="33.33%" align="center">
+
+後部細節
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## 建築與時期
 

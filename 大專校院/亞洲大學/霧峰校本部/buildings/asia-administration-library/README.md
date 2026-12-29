@@ -4,11 +4,80 @@
 
 九張圖均由本包同一份網格渲染，不是來源照片或示意生成圖。點縮圖可開啟 1200×900 的原尺寸無損 WebP。相機方向為模型局部座標，並非測量方位。
 
-| 視角 | 視角 | 視角 |
-|---|---|---|
-| [![正面](display/front-640.webp)](display/full/front.webp)<br>正面 | [![背面](display/rear-640.webp)](display/full/rear.webp)<br>背面 | [![前方斜視](display/oblique-640.webp)](display/full/oblique.webp)<br>前方斜視 |
-| [![左側](display/left-640.webp)](display/full/left.webp)<br>左側 | [![右側](display/right-640.webp)](display/full/right.webp)<br>右側 | [![俯視](display/top-640.webp)](display/full/top.webp)<br>俯視 |
-| [![後方斜視](display/rear-oblique-640.webp)](display/full/rear-oblique.webp)<br>後方斜視 | [![底面／製造封閉](display/underside-640.webp)](display/full/underside.webp)<br>底面／製造封閉 | [![低角度柱廊](display/low-front-640.webp)](display/full/low-front.webp)<br>低角度柱廊 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+視角
+
+</th>
+<th width="33.33%">
+
+視角
+
+</th>
+<th width="33.33%">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="display/front-640.webp" alt="正面" width="240">](display/full/front.webp)<br>正面
+
+</td>
+<td width="33.33%">
+
+[<img src="display/rear-640.webp" alt="背面" width="240">](display/full/rear.webp)<br>背面
+
+</td>
+<td width="33.33%">
+
+[<img src="display/oblique-640.webp" alt="前方斜視" width="240">](display/full/oblique.webp)<br>前方斜視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/left-640.webp" alt="左側" width="240">](display/full/left.webp)<br>左側
+
+</td>
+<td width="33.33%">
+
+[<img src="display/right-640.webp" alt="右側" width="240">](display/full/right.webp)<br>右側
+
+</td>
+<td width="33.33%">
+
+[<img src="display/top-640.webp" alt="俯視" width="240">](display/full/top.webp)<br>俯視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/rear-oblique-640.webp" alt="後方斜視" width="240">](display/full/rear-oblique.webp)<br>後方斜視
+
+</td>
+<td width="33.33%">
+
+[<img src="display/underside-640.webp" alt="底面／製造封閉" width="240">](display/full/underside.webp)<br>底面／製造封閉
+
+</td>
+<td width="33.33%">
+
+[<img src="display/low-front-640.webp" alt="低角度柱廊" width="240">](display/full/low-front.webp)<br>低角度柱廊
+
+</td>
+</tr>
+</tbody>
+</table>
 
 **自建歷史資料綜合外觀近似版**，含主要全棟量體、凹弧柱廊、中央鼓座與穹頂、兩端小塔及塔外紅磚翼部。不是竣工測繪、室內模型或 2026 現況紀錄；也不是旁邊的現代美術館。
 

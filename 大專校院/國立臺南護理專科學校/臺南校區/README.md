@@ -2,9 +2,40 @@
 
 本批 1 棟；尚未宣稱校區建物全數完成。信心樓範圍為完整雙層長條主體、四坡屋面與中央凸出門廊，排除文心樓及兩池院。
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [![信心樓原網格局部材質外觀](../../../docs/display/catalog/c5a6e603802d96e923614515-640.webp)](buildings/ntin-xinxin-building/README.md)<br>**[信心樓｜2014–2015整修後外觀近似](buildings/ntin-xinxin-building/README.md)** |  |  |
+## 建築模型圖鑑
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/catalog/c5a6e603802d96e923614515-640.webp" alt="信心樓原網格局部材質外觀" width="220">](buildings/ntin-xinxin-building/README.md)<br>**[信心樓｜2014–2015整修後外觀近似](buildings/ntin-xinxin-building/README.md)**
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [學校入口](../README.md)。後側無同期完整近照，採素面簡化；模型不是最新測繪資料。原幾何、舊預覽與既有QA保留；完整多視角見模型頁。
 

@@ -6,12 +6,69 @@
 
 > **局部段，並非全棟。** 研究大樓下坡端塔狀量體與左側前三組短翼；未建完整長翼、其餘連體區、文資書苑完整外廓或關渡美術館。
 
-|  |  |  |
-| :---: | :---: | :---: |
-| [![交付 STL 正面](../../../../../docs/display/catalog/08a6d4519e69ada393440e8e-640.webp)](previews/front.webp) | [![交付 STL 背面](previews/display/rear-640.webp)](previews/rear.webp) | [![正立面](previews/display/elevation-640.webp)](previews/elevation.webp) |
-| 交付 STL 正面 | 交付 STL 背面 | 正立面 |
-| [![頂面](previews/display/top-640.webp)](previews/top.webp) |  |  |
-| 頂面 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center"></th>
+<th width="33.33%" align="center"></th>
+<th width="33.33%" align="center"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/e164383cb436c6e1d2e00acd.webp" alt="交付 STL 正面" width="240">](previews/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/6b296a24b9a2bc618a5762af.webp" alt="交付 STL 背面" width="240">](previews/rear.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/e6a6a2a2cbc71bf5648f6c24.webp" alt="正立面" width="240">](previews/elevation.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+交付 STL 正面
+
+</td>
+<td width="33.33%" align="center">
+
+交付 STL 背面
+
+</td>
+<td width="33.33%" align="center">
+
+正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/f58f5fd035823a6dc9aa6cbc.webp" alt="頂面" width="240">](previews/top.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+頂面
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 點圖可查看 1000 × 800 的無損 WebP。四張縮圖均由本版交付 STL 的重繪結果製作。[縮圖與原圖對照校驗](previews/display/preview-proof.json)。
 

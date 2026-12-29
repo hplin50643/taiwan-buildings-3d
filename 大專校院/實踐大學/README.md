@@ -1,15 +1,62 @@
 # 實踐大學
 
+[回大專校院圖鑑](../README.md)
+
 目前收錄4套外觀研究模型：C棟、M棟體育館＋N棟圖資大樓＋中央庭院（合計1套）、A棟東閔紀念大樓，以及B棟國際大樓2018改造外觀近似。不代表全校完成；四套均未實體試印。
 
 ## 現行模型圖鑑
 
 C棟2016–2017更新版完整外部主體近似，不代表全校完成。往D棟橋廊僅含C棟側4m截段，不含D棟；其他建物仍需另研究。
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [![正面](../../docs/display/catalog/06ce714b3343948f86fdf181-640.webp)](臺北校區/buildings/usc-c-human-ecology/README.md)<br>**[實踐大學 C棟民生學院教學大樓](臺北校區/buildings/usc-c-human-ecology/README.md)**<br>正面<br>[七張 WebP 預覽](../../docs/display/usc/usc-c-human-ecology/README.md) | [![實踐大學臺北校區 M 棟體育館＋N 棟圖資大樓＋中央庭院：實際模型預覽](../../docs/display/catalog/949a264c3dd88f54c8ee3a87-640.webp)](臺北校區/buildings/usc-gym-library-courtyard/README.md)<br>**[實踐大學臺北校區 M 棟體育館＋N 棟圖資大樓＋中央庭院](臺北校區/buildings/usc-gym-library-courtyard/README.md)** | [![A棟東閔紀念大樓：實際模型預覽](../../docs/display/catalog/c89cf2ed81997288e16f9855-640.webp)](臺北校區/buildings/usc-a-tung-min/README.md)<br>**[A 棟東閔紀念大樓｜完整主要外部量體近似版](臺北校區/buildings/usc-a-tung-min/README.md)**<br>[九張 WebP 預覽](../../docs/display/usc/usc-a-tung-min/README.md) |
-| [![B棟國際大樓：實際模型預覽](../../docs/display/catalog/571720da49fe12f7a06c7751-640.webp)](臺北校區/buildings/usc-b-international/README.md)<br>**[B 棟國際大樓｜2018改造整棟主要外觀近似版](臺北校區/buildings/usc-b-international/README.md)** |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/06ce714b3343948f86fdf181-640.webp" alt="正面" width="220">](臺北校區/buildings/usc-c-human-ecology/README.md)<br>**[實踐大學 C棟民生學院教學大樓](臺北校區/buildings/usc-c-human-ecology/README.md)**<br>正面<br>[七張 WebP 預覽](../../docs/display/usc/usc-c-human-ecology/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/949a264c3dd88f54c8ee3a87-640.webp" alt="實踐大學臺北校區 M 棟體育館＋N 棟圖資大樓＋中央庭院：實際模型預覽" width="220">](臺北校區/buildings/usc-gym-library-courtyard/README.md)<br>**[實踐大學臺北校區 M 棟體育館＋N 棟圖資大樓＋中央庭院](臺北校區/buildings/usc-gym-library-courtyard/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/c89cf2ed81997288e16f9855-640.webp" alt="A棟東閔紀念大樓：實際模型預覽" width="220">](臺北校區/buildings/usc-a-tung-min/README.md)<br>**[A 棟東閔紀念大樓｜完整主要外部量體近似版](臺北校區/buildings/usc-a-tung-min/README.md)**<br>[九張 WebP 預覽](../../docs/display/usc/usc-a-tung-min/README.md)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/571720da49fe12f7a06c7751-640.webp" alt="B棟國際大樓：實際模型預覽" width="220">](臺北校區/buildings/usc-b-international/README.md)<br>**[B 棟國際大樓｜2018改造整棟主要外觀近似版](臺北校區/buildings/usc-b-international/README.md)**
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [C棟民生學院教學大樓：檔案及限制](臺北校區/buildings/usc-c-human-ecology/README.md)
 

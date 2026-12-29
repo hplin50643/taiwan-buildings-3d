@@ -6,10 +6,63 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![代表斜視](../../../../../docs/display/catalog/e819921ecf2626fa7766bcc3-640.webp)](previews/front.webp)<br>**代表斜視** | [![教室側](display/rear-640.webp)](previews/rear.webp)<br>**教室側** | [![看臺側正立面](display/elevation-640.webp)](previews/elevation.webp)<br>**看臺側正立面** |
-| [![另一側斜視](display/left_oblique-640.webp)](previews/left_oblique.webp)<br>**另一側斜視** | [![俯視](display/top-640.webp)](previews/top.webp)<br>**俯視** | [![中央看臺細節](display/central_detail-640.webp)](previews/central_detail.webp)<br>**中央看臺細節** |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/15c12c0faec6fc573553b672.webp" alt="代表斜視" width="240">](previews/front.webp)<br>**代表斜視**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/8e00e9a5df0501b36388f8fd.webp" alt="教室側" width="240">](previews/rear.webp)<br>**教室側**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/708ee5be1f63897cf7492f1f.webp" alt="看臺側正立面" width="240">](previews/elevation.webp)<br>**看臺側正立面**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/216a49dc3654b929511dcd62.webp" alt="另一側斜視" width="240">](previews/left_oblique.webp)<br>**另一側斜視**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/25c92521084f5d970ee2c222.webp" alt="俯視" width="240">](previews/top.webp)<br>**俯視**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/f2b5c29684e9ebd3d2f448d5.webp" alt="中央看臺細節" width="240">](previews/central_detail.webp)<br>**中央看臺細節**
+
+</td>
+</tr>
+</tbody>
+</table>
 
 全部是交付網格的實際 Blender Cycles 渲染，不是 AI 示意圖。代表斜視採 yaw 36.87°、elevation 23.43°，完整底座入鏡。`front` 是本模型選定的看臺側代表視角，不聲稱地理正北或原照片「正面」。另附全解析度 [看臺總覽](previews/grandstand_overview.webp) 與 [教室側細節](previews/rear_detail.webp)。
 

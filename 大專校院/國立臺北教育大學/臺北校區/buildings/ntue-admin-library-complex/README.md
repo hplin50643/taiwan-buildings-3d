@@ -2,16 +2,140 @@
 
 **磚牆、入口及窗背未完成分色。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。行政與圖書兩命名館保留原同一連通院落群、同一slug，不拆套。
 
-|  |  |  |
-| :---: | :---: | :---: |
-| [![總覽](appearance/display/preview-640.webp)](appearance/preview.webp) | [![背側](appearance/display/rear-640.webp)](appearance/rear.webp) | [![正面](appearance/display/front-640.webp)](appearance/front.webp) |
-| 總覽 | 背側 | 正面 |
-| [![背面](appearance/display/back-640.webp)](appearance/back.webp) | [![西側](appearance/display/west-640.webp)](appearance/west.webp) | [![東側](appearance/display/east-640.webp)](appearance/east.webp) |
-| 背面 | 西側 | 東側 |
-| [![頂面](appearance/display/top-640.webp)](appearance/top.webp) | [![行政屋外沿](appearance/display/entry-detail-640.webp)](appearance/entry-detail.webp) | [![圖書屋外沿](appearance/display/facade-detail-640.webp)](appearance/facade-detail.webp) |
-| 頂面 | 行政屋外沿 | 圖書屋外沿 |
-| [![原院落與屋邊](appearance/display/roof-detail-640.webp)](appearance/roof-detail.webp) |  |  |
-| 原院落與屋邊 |  |  |
+## 模型預覽
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center"></th>
+<th width="33.33%" align="center"></th>
+<th width="33.33%" align="center"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="appearance/display/preview-640.webp" alt="總覽" width="240">](appearance/preview.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="appearance/display/rear-640.webp" alt="背側" width="240">](appearance/rear.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="appearance/display/front-640.webp" alt="正面" width="240">](appearance/front.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+總覽
+
+</td>
+<td width="33.33%" align="center">
+
+背側
+
+</td>
+<td width="33.33%" align="center">
+
+正面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="appearance/display/back-640.webp" alt="背面" width="240">](appearance/back.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="appearance/display/west-640.webp" alt="西側" width="240">](appearance/west.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="appearance/display/east-640.webp" alt="東側" width="240">](appearance/east.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+背面
+
+</td>
+<td width="33.33%" align="center">
+
+西側
+
+</td>
+<td width="33.33%" align="center">
+
+東側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="appearance/display/top-640.webp" alt="頂面" width="240">](appearance/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="appearance/display/entry-detail-640.webp" alt="行政屋外沿" width="240">](appearance/entry-detail.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="appearance/display/facade-detail-640.webp" alt="圖書屋外沿" width="240">](appearance/facade-detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+頂面
+
+</td>
+<td width="33.33%" align="center">
+
+行政屋外沿
+
+</td>
+<td width="33.33%" align="center">
+
+圖書屋外沿
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="appearance/display/roof-detail-640.webp" alt="原院落與屋邊" width="240">](appearance/roof-detail.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+原院落與屋邊
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
+
 
 點圖可查看無失真的全尺寸 WebP。[現行圖檔與校驗說明](CHECKSUM-SCOPE.md)。
 

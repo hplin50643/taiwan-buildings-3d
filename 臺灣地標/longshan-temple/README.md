@@ -2,16 +2,151 @@
 
 十張圖沿用現有屋面補色模型的原視角。點縮圖可看 1200 × 900 無損 WebP。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![前斜視](../../docs/display/catalog/a3b084706d4bd4270ab5a8e5-640.webp)](display/preview.webp) | [![後斜視](display/rear-640.webp)](display/rear.webp) | [![前面](display/front-640.webp)](display/front.webp) |
-| 前斜視 | 後斜視 | 前面 |
-| [![背面](display/back-640.webp)](display/back.webp) | [![左側](display/west-640.webp)](display/west.webp) | [![右側](display/east-640.webp)](display/east.webp) |
-| 背面 | 左側 | 右側 |
-| [![頂視](display/top-640.webp)](display/top.webp) | [![三川殿前面](display/entry-detail-640.webp)](display/entry-detail.webp) | [![鐘鼓塔](display/facade-detail-640.webp)](display/facade-detail.webp) |
-| 頂視 | 三川殿前面 | 鐘鼓塔 |
-| [![中殿屋坡](display/roof-detail-640.webp)](display/roof-detail.webp) |  |  |
-| 中殿屋坡 |  |  |
+## 模型預覽
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/a3b084706d4bd4270ab5a8e5-640.webp" alt="前斜視" width="240">](display/preview.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="後斜視" width="240">](display/rear.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="前面" width="240">](display/front.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+前斜視
+
+</td>
+<td width="33.33%" align="center">
+
+後斜視
+
+</td>
+<td width="33.33%" align="center">
+
+前面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/back-640.webp" alt="背面" width="240">](display/back.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/west-640.webp" alt="左側" width="240">](display/west.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/east-640.webp" alt="右側" width="240">](display/east.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+背面
+
+</td>
+<td width="33.33%" align="center">
+
+左側
+
+</td>
+<td width="33.33%" align="center">
+
+右側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="頂視" width="240">](display/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry-detail-640.webp" alt="三川殿前面" width="240">](display/entry-detail.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/facade-detail-640.webp" alt="鐘鼓塔" width="240">](display/facade-detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+頂視
+
+</td>
+<td width="33.33%" align="center">
+
+三川殿前面
+
+</td>
+<td width="33.33%" align="center">
+
+鐘鼓塔
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/roof-detail-640.webp" alt="中殿屋坡" width="240">](display/roof-detail.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+中殿屋坡
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 補色範圍與可信度
 

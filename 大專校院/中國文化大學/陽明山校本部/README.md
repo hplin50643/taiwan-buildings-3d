@@ -1,10 +1,47 @@
 # 中國文化大學・陽明山校本部
 
+[回學校圖鑑](../README.md)
+
 目前收錄大成館有界外觀研究，以及大孝館暨體育館歷史照片近似量體，共2個模型包。中國文化大學為私立大學；不代表全校建築完成。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 正面<br>[![正面](buildings/pccu-dacheng/appearance/display/front-640.webp)](buildings/pccu-dacheng/README.md) |  | [![大孝館暨體育館：歷史照片近似量體](buildings/pccu-daxiao-sports-massing/previews/front-640.webp)](buildings/pccu-daxiao-sports-massing/README.md)<br>**[大孝館暨體育館｜歷史照片近似量體](buildings/pccu-daxiao-sports-massing/README.md)** |
+## 建築模型圖鑑
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+正面<br>[<img src="../../../docs/display/table-thumbnails/9fdf2300bafdbe87424a1939.webp" alt="正面" width="220">](buildings/pccu-dacheng/README.md)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center">
+
+[<img src="buildings/pccu-daxiao-sports-massing/previews/front-640.webp" alt="大孝館暨體育館：歷史照片近似量體" width="220">](buildings/pccu-daxiao-sports-massing/README.md)<br>**[大孝館暨體育館｜歷史照片近似量體](buildings/pccu-daxiao-sports-massing/README.md)**
+
+</td>
+</tr>
+</tbody>
+</table>
 
 [大成館模型與說明](buildings/pccu-dacheng/README.md)。2003側背及較新正面、正射跨年來源；高度、背部未見細節與地景有界推估。細翹簷／欄柱有列印簡化，未實體試印，不保證無支撐可印。數位審核紀錄見模型隨附報告。
 

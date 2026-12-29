@@ -4,12 +4,97 @@
 
 點縮圖可看 1200 × 900 無損 WebP。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![浴場南側主體](../../docs/display/catalog/901563c61446eaaee82e20e4-640.webp)](display/front.webp) | [![浴場南立面](display/front_elevation-640.webp)](display/front_elevation.webp) | [![北面依官方復原圖表推定，非完整現況照片驗證](display/rear-640.webp)](display/rear.webp) |
-| 南面主體 | 南立面 | 北面（圖表推定） |
-| [![浴場與西側鍋爐間](display/left_end-640.webp)](display/left_end.webp) | [![雙坡屋面與氣樓](display/top-640.webp)](display/top.webp) | [![南入口局部](display/entry_detail-640.webp)](display/entry_detail.webp) |
-| 西側鍋爐間 | 屋頂與氣樓 | 南入口局部 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/901563c61446eaaee82e20e4-640.webp" alt="浴場南側主體" width="240">](display/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/front_elevation-640.webp" alt="浴場南立面" width="240">](display/front_elevation.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="北面依官方復原圖表推定，非完整現況照片驗證" width="240">](display/rear.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+南面主體
+
+</td>
+<td width="33.33%" align="center">
+
+南立面
+
+</td>
+<td width="33.33%" align="center">
+
+北面（圖表推定）
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/left_end-640.webp" alt="浴場與西側鍋爐間" width="240">](display/left_end.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="雙坡屋面與氣樓" width="240">](display/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry_detail-640.webp" alt="南入口局部" width="240">](display/entry_detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+西側鍋爐間
+
+</td>
+<td width="33.33%" align="center">
+
+屋頂與氣樓
+
+</td>
+<td width="33.33%" align="center">
+
+南入口局部
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## 2. 模型範圍與證據
 

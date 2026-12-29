@@ -1,12 +1,47 @@
 # 吳鳳科技大學｜校本部建築模型圖鑑
 
+[回學校圖鑑](../README.md)
+
 目前2套：生有樓及APOLLO航太車輛館主館外觀代表。教育部115學年度代碼1065；前身吳鳳技術學院、吳鳳工專不另計校。手冊校區名稱「吳鳳科技大學」、嘉義縣民雄鄉建國路二段117號地址保留；repo「校本部」只是展示簡稱。其他建物及全校逐棟清單尚未完成，非全校完成。
 
 ## 建築圖鑑
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [![生有樓入口三層挑空與三角中庭模型](../../../docs/display/catalog/8c3c6dcf5defb574b1e18d47-640.webp)](buildings/wfu-shengyou/README.md)<br>**[生有樓｜2014標稱空拍外觀代表](buildings/wfu-shengyou/README.md)**<br>[WebP 圖庫](../../../docs/display/wfu/wfu-shengyou/README.md)<br>三角中庭、分層深廊與分段露空屋頂<br>220 × 186 × 114.5 mm | [![APOLLO航太車輛館低坡雙坡主館模型](../../../docs/display/catalog/a86caa4f620866f2563d619f-640.webp)](buildings/wfu-apollo/README.md)<br>**[APOLLO航太車輛館｜主館外觀代表](buildings/wfu-apollo/README.md)**<br>長向屋脊、連續長簷；高度與門窗估算<br>190 × 88 × 40.19 mm |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/56150afaf9f48f40ed63471b.webp" alt="生有樓入口三層挑空與三角中庭模型" width="220">](buildings/wfu-shengyou/README.md)<br>**[生有樓｜2014標稱空拍外觀代表](buildings/wfu-shengyou/README.md)**<br>[WebP 圖庫](../../../docs/display/wfu/wfu-shengyou/README.md)<br>三角中庭、分層深廊與分段露空屋頂<br>220 × 186 × 114.5 mm
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/d959e97dc9f898f16f885254.webp" alt="APOLLO航太車輛館低坡雙坡主館模型" width="220">](buildings/wfu-apollo/README.md)<br>**[APOLLO航太車輛館｜主館外觀代表](buildings/wfu-apollo/README.md)**<br>長向屋脊、連續長簷；高度與門窗估算<br>190 × 88 × 40.19 mm
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 生有樓說明
 

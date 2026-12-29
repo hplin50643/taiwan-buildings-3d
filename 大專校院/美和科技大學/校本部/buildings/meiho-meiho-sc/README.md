@@ -2,12 +2,92 @@
 
 **上棚、牆柱與窗背等材域未完成分色。** partial_color_incomplete=true、fully_colored_exterior=false。只原窄端下層屋簷完整2面名義灰白，非全棟完整補色。
 
-| 總覽 | 背側 | 正面 |
-|---|---|---|
-|![總覽](preview.webp)|![背側](rear.webp)|![正面](front.webp)|
-|![背面](back.webp)|![西側](west.webp)|![東側](east.webp)|
-|![頂面](top.webp)|![窄端屋簷](entry-detail.webp)|![屋簷交接](facade-detail.webp)|
-|![上棚與下簷](roof-detail.webp)|||
+## 模型預覽
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+總覽
+
+</th>
+<th width="33.33%">
+
+背側
+
+</th>
+<th width="33.33%">
+
+正面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/63dbd7d4aed37adddca13679.webp" alt="總覽" width="240">](<preview.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/744906d8ab2a5c534afecc23.webp" alt="背側" width="240">](<rear.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/116bdaef87a872f47408dae5.webp" alt="正面" width="240">](<front.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/13c0dd54f31a101779ea8647.webp" alt="背面" width="240">](<back.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/ad64e1abb949d36b53b43bdc.webp" alt="西側" width="240">](<west.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/7faced1867c12791aa2a3a3d.webp" alt="東側" width="240">](<east.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/aaca6b3d77fa60b911b8c79e.webp" alt="頂面" width="240">](<top.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/7efd47b1b58aaf3f87027f45.webp" alt="窄端屋簷" width="240">](<entry-detail.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/fddce7489e593837e1b42cbe.webp" alt="屋簷交接" width="240">](<facade-detail.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/17e68293fe83d00e8ef1ceca.webp" alt="上棚與下簷" width="240">](<roof-detail.webp>)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
+
 
 ## 材色範圍
 同 meiho-meiho-sc 原項目，same-item、count_delta=0。美和科技大學美和大樓SC含兩層開放基座為單一群；實南校區，原repo校本部分類保留，不搬路徑、不拆套。1992原三角與STL/build_model.py原bytes不變；17原件無OBJ，不造原件。

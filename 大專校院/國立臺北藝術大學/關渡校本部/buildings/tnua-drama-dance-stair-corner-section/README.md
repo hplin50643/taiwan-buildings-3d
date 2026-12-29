@@ -6,18 +6,99 @@
 
 原4帽色與所有工程檔/別名/原預覽保持。仍僅近角階梯塔暨L玻璃段，不是完整戲舞樓。2016刊文、2014藝術作品年、2017圖檔名均不當作獨立拍攝日或2026現況。新查開放博物館回Site Unavailable，未取得像素不引用。原公開包無OBJ，不新增。照片/裁切私人研究，未試印/未驗多材切片。UPPER-SILL來源pending階段快照固定，最終獨審另檔；qa/upper-sill-previous保留歷史說明，舊4色/3192中性由本段取代，其餘限制持續有效。
 
+## 模型預覽
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+總覽
+
+</th>
+<th width="33.33%">
+
+背側
+
+</th>
+<th width="33.33%">
+
+正面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/1edf7daf387a9d392691b6a9.webp" alt="總覽" width="240">](<preview.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/7f3509cb2eab44c563a006c1.webp" alt="背側" width="240">](<rear.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/4ffc224a03ff59242708e6e5.webp" alt="正面" width="240">](<front.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/cffd21cd39ea0b8828f178c9.webp" alt="背面" width="240">](<back.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/94047f160913d2e61d05716b.webp" alt="西側" width="240">](<west.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/d90c7a1986ce8c70c83e3a40.webp" alt="東側" width="240">](<east.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/048fa8df25002d55783e816b.webp" alt="頂面" width="240">](<top.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/2b64923bc4c206799318e445.webp" alt="塔帽前緣" width="240">](<entry-detail.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/24e189e8199419d2d8736cee.webp" alt="塔帽右緣" width="240">](<facade-detail.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/14656777ac049c77bcc1294d.webp" alt="塔帽上皮中性" width="240">](<roof-detail.webp>)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
+
 ## 原版歷史說明
 
 # 北藝戲舞教學外角段｜塔帽前右局部淺石灰
 
 **塔牆、磚牆與玻璃等材域未完成分色。** partial_color_incomplete=true、fully_colored_exterior=false。僅塔帽兩完整外沿4面名義淺石灰，非全棟完整補色。
 
-| 總覽 | 背側 | 正面 |
-|---|---|---|
-|![總覽](preview.webp)|![背側](rear.webp)|![正面](front.webp)|
-|![背面](back.webp)|![西側](west.webp)|![東側](east.webp)|
-|![頂面](top.webp)|![塔帽前緣](entry-detail.webp)|![塔帽右緣](facade-detail.webp)|
-|![塔帽上皮中性](roof-detail.webp)|||
+[查看模型預覽](#模型預覽)。
 
 ## 材色範圍
 同 tnua-drama-dance-stair-corner-section 原項目，same-item、count_delta=0。國立臺北藝術大學關渡校本部戲劇舞蹈教學大樓外角樓梯塔暨玻璃轉角段，只含兩裁短翼，不是全教學棟、中庭或雕塑。3196原三角、STL與build_model.py原bytes不變；22原件無OBJ，不造原件。

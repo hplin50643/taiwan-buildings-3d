@@ -1,10 +1,47 @@
 # 元智大學｜校本部
 
+[回學校圖鑑](../README.md)
+
 目前收錄2套來源限定外觀近似：五館（圖書資訊大樓）暨2006圖書館擴建翼合計1套，以及六館行政教學大樓1套。不是全校完成；其他校舍仍待逐棟補證續作。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 五館西南主要面<br>[![西南面](../../../docs/display/catalog/0834114754d302088c7fe8c7-640.webp)](buildings/yzu-building5-library-extension/README.md)<br>[局部材色3MF](buildings/yzu-building5-library-extension/appearance.3mf) · [範圍與限制](buildings/yzu-building5-library-extension/README.md) | [![六館行政教學大樓：實際模型預覽](../../../docs/display/catalog/cc552021815c57bbc56c234f-640.webp)](buildings/yzu-building6/README.md)<br>**[六館行政教學大樓｜2016–2018歷史外觀近似版](buildings/yzu-building6/README.md)**<br>[WebP 九視角圖集](display/yzu-building6/README.md) |  |
+## 建築模型圖鑑
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+五館西南主要面<br>[<img src="../../../docs/display/catalog/0834114754d302088c7fe8c7-640.webp" alt="西南面" width="220">](buildings/yzu-building5-library-extension/README.md)<br>[局部材色3MF](buildings/yzu-building5-library-extension/appearance.3mf) · [範圍與限制](buildings/yzu-building5-library-extension/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/catalog/cc552021815c57bbc56c234f-640.webp" alt="六館行政教學大樓：實際模型預覽" width="220">](buildings/yzu-building6/README.md)<br>**[六館行政教學大樓｜2016–2018歷史外觀近似版](buildings/yzu-building6/README.md)**<br>[WebP 九視角圖集](display/yzu-building6/README.md)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 五館既有範圍與警示
 

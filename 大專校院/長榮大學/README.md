@@ -1,9 +1,66 @@
 # 長榮大學｜公開外觀近似模型
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [![長榮堂實際STL預覽](../../docs/display/catalog/c789ba423c37fc5ec0f85f27-640.webp)](歸仁校本部/buildings/cjcu-hall/README.md)<br>**[長榮堂](歸仁校本部/buildings/cjcu-hall/README.md)**<br>[局部材色3MF](歸仁校本部/buildings/cjcu-hall/appearance.3mf) · [範圍與限制](歸仁校本部/buildings/cjcu-hall/README.md) · [校驗版本說明](歸仁校本部/buildings/cjcu-hall/CHECKSUM-SCOPE.md) | [![行政大樓屋頂十字局部補色版](歸仁校本部/buildings/cjcu-administration/display/cross-back-preview-640.webp)](歸仁校本部/buildings/cjcu-administration/README.md)<br>**[行政大樓](歸仁校本部/buildings/cjcu-administration/README.md)**<br>[局部材色3MF](歸仁校本部/buildings/cjcu-administration/appearance.3mf) · [範圍與限制](歸仁校本部/buildings/cjcu-administration/README.md) · [校驗版本說明](歸仁校本部/buildings/cjcu-administration/CHECKSUM-SCOPE.md) | [![蘭大衛紀念圖書館右短翼補色版前斜視](歸仁校本部/buildings/cjcu-library/display/brick-side-20261120-front-640.webp)](歸仁校本部/buildings/cjcu-library/README.md)<br>**[蘭大衛紀念圖書館主量體](歸仁校本部/buildings/cjcu-library/README.md)** |
-| [![綜合體育館現行模型：兩入口圓柱淺灰，其餘中性](歸仁校本部/buildings/cjcu-gymnasium/display/preview-640.webp)](歸仁校本部/buildings/cjcu-gymnasium/README.md)<br>**[綜合體育館](歸仁校本部/buildings/cjcu-gymnasium/README.md)**<br>兩入口圓柱同材質延續（部分為推估）；其餘中性<br>[局部材色3MF](歸仁校本部/buildings/cjcu-gymnasium/appearance.3mf) · [範圍與限制](歸仁校本部/buildings/cjcu-gymnasium/README.md) · [現行校驗清單](歸仁校本部/buildings/cjcu-gymnasium/CONTINUOUS-COLUMNS-SHA256SUMS) · [歷史子目錄交付說明](歸仁校本部/buildings/cjcu-gymnasium/HISTORICAL-NESTED-CHECKSUM-SCOPE.md) | [![校門十字架鐘塔兩同向寬面限域配色代理](../../docs/display/catalog/9a7ed90e3cc993e5d36e153a-640.webp)](歸仁校本部/buildings/cjcu-gate-cross-tower/README.md)<br>**[校門十字架鐘塔（地標構造物）](歸仁校本部/buildings/cjcu-gate-cross-tower/README.md)** | [<img src="../../docs/display/catalog/8f3d1d7cb2faddfb197743d9-640.webp" alt="公共衛生學院大樓1995設計：實際模型渲染" width="220">](歸仁校本部/buildings/cjcu-public-health-1995-design/README.md)<br>**[公共衛生學院大樓｜1995年歷史設計圖版](歸仁校本部/buildings/cjcu-public-health-1995-design/README.md)**<br>[STL](歸仁校本部/buildings/cjcu-public-health-1995-design/model.stl) · [彩色3MF](歸仁校本部/buildings/cjcu-public-health-1995-design/model.3mf) · [Blender](歸仁校本部/buildings/cjcu-public-health-1995-design/scene.blend) |
+[回大專校院圖鑑](../README.md)
+
+## 建築模型圖鑑
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/c789ba423c37fc5ec0f85f27-640.webp" alt="長榮堂實際STL預覽" width="220">](歸仁校本部/buildings/cjcu-hall/README.md)<br>**[長榮堂](歸仁校本部/buildings/cjcu-hall/README.md)**<br>[局部材色3MF](歸仁校本部/buildings/cjcu-hall/appearance.3mf) · [範圍與限制](歸仁校本部/buildings/cjcu-hall/README.md) · [校驗版本說明](歸仁校本部/buildings/cjcu-hall/CHECKSUM-SCOPE.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="歸仁校本部/buildings/cjcu-administration/display/cross-back-preview-640.webp" alt="行政大樓屋頂十字局部補色版" width="220">](歸仁校本部/buildings/cjcu-administration/README.md)<br>**[行政大樓](歸仁校本部/buildings/cjcu-administration/README.md)**<br>[局部材色3MF](歸仁校本部/buildings/cjcu-administration/appearance.3mf) · [範圍與限制](歸仁校本部/buildings/cjcu-administration/README.md) · [校驗版本說明](歸仁校本部/buildings/cjcu-administration/CHECKSUM-SCOPE.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/a701939fd5ac5198f0551609.webp" alt="蘭大衛紀念圖書館右短翼補色版前斜視" width="220">](歸仁校本部/buildings/cjcu-library/README.md)<br>**[蘭大衛紀念圖書館主量體](歸仁校本部/buildings/cjcu-library/README.md)**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="歸仁校本部/buildings/cjcu-gymnasium/display/preview-640.webp" alt="綜合體育館現行模型：兩入口圓柱淺灰，其餘中性" width="220">](歸仁校本部/buildings/cjcu-gymnasium/README.md)<br>**[綜合體育館](歸仁校本部/buildings/cjcu-gymnasium/README.md)**<br>兩入口圓柱同材質延續（部分為推估）；其餘中性<br>[局部材色3MF](歸仁校本部/buildings/cjcu-gymnasium/appearance.3mf) · [範圍與限制](歸仁校本部/buildings/cjcu-gymnasium/README.md) · [現行校驗清單](歸仁校本部/buildings/cjcu-gymnasium/CONTINUOUS-COLUMNS-SHA256SUMS) · [歷史子目錄交付說明](歸仁校本部/buildings/cjcu-gymnasium/HISTORICAL-NESTED-CHECKSUM-SCOPE.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/6c16229c1f4939bb22f37859.webp" alt="校門十字架鐘塔兩同向寬面限域配色代理" width="220">](歸仁校本部/buildings/cjcu-gate-cross-tower/README.md)<br>**[校門十字架鐘塔（地標構造物）](歸仁校本部/buildings/cjcu-gate-cross-tower/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/8f3d1d7cb2faddfb197743d9-640.webp" alt="公共衛生學院大樓1995設計：實際模型渲染" width="220">](歸仁校本部/buildings/cjcu-public-health-1995-design/README.md)<br>**[公共衛生學院大樓｜1995年歷史設計圖版](歸仁校本部/buildings/cjcu-public-health-1995-design/README.md)**<br>[STL](歸仁校本部/buildings/cjcu-public-health-1995-design/model.stl) · [彩色3MF](歸仁校本部/buildings/cjcu-public-health-1995-design/model.3mf) · [Blender](歸仁校本部/buildings/cjcu-public-health-1995-design/scene.blend)
+
+</td>
+</tr>
+</tbody>
+</table>
 
 目前包含長榮堂、行政大樓、蘭大衛紀念圖書館主量體及綜合體育館，共4件樓館模型；另有校門十字架鐘塔1件地標構造物，合計5個模型，不把地標算第5棟樓館。各件自行建構，不使用第三方3D模型；第三方照片只列來源連結，沒有再散布。模型獨立縮尺，含底座最大150mm。
 

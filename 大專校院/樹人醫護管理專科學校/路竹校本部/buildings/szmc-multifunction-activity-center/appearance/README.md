@@ -1,11 +1,13 @@
 # 樹人醫專多功能活動中心：六材質外觀交換版
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+## 模型預覽
+
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| [![草坪側六材質外觀](display/front-640.webp)](previews/front.webp)<br>草坪側六材質外觀 | [![右折板斜返邊限域配色](display/rear-640.webp)](previews/rear.webp)<br>右折板斜返邊限域配色 | [![正立面](display/front-elevation-640.webp)](previews/front-elevation.webp)<br>正立面 |
-| [![後立面](display/back-elevation-640.webp)](previews/back-elevation.webp)<br>後立面 | [![模型東側](display/east-640.webp)](previews/east.webp)<br>模型東側 | [![模型西側](display/west-640.webp)](previews/west.webp)<br>模型西側 |
-| [![頂視](display/top-640.webp)](previews/top.webp)<br>頂視 | [![穿廊與玻璃凹面局部](display/porch-detail-640.webp)](previews/porch-detail.webp)<br>穿廊與玻璃凹面局部 | [![右折板斜返邊局部](display/rightreturn-detail-640.webp)](previews/rightreturn-detail.webp)<br>右折板斜返邊局部 |
-| [![後側屋頂](display/roof-rear-640.webp)](previews/roof-rear.webp)<br>後側屋頂 |  |  |
+| [<img src="display/front-640.webp" alt="草坪側六材質外觀" width="240">](previews/front.webp)<br>草坪側六材質外觀 | [<img src="display/rear-640.webp" alt="右折板斜返邊限域配色" width="240">](previews/rear.webp)<br>右折板斜返邊限域配色 | [<img src="display/front-elevation-640.webp" alt="正立面" width="240">](previews/front-elevation.webp)<br>正立面 |
+| [<img src="display/back-elevation-640.webp" alt="後立面" width="240">](previews/back-elevation.webp)<br>後立面 | [<img src="display/east-640.webp" alt="模型東側" width="240">](previews/east.webp)<br>模型東側 | [<img src="display/west-640.webp" alt="模型西側" width="240">](previews/west.webp)<br>模型西側 |
+| [<img src="display/top-640.webp" alt="頂視" width="240">](previews/top.webp)<br>頂視 | [<img src="display/porch-detail-640.webp" alt="穿廊與玻璃凹面局部" width="240">](previews/porch-detail.webp)<br>穿廊與玻璃凹面局部 | [<img src="display/rightreturn-detail-640.webp" alt="右折板斜返邊局部" width="240">](previews/rightreturn-detail.webp)<br>右折板斜返邊局部 |
+| [<img src="display/roof-rear-640.webp" alt="後側屋頂" width="240">](previews/roof-rear.webp)<br>後側屋頂 |  |  |
 
 點縮圖可開啟無失真大圖。[現行模型與圖片校驗](display/preview-proof.json)。
 

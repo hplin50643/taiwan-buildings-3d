@@ -1,3 +1,46 @@
+# 先鋒國際研發大樓臨忠孝東路前側段
+
+## 模型預覽
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/e5bdf9296b47cf8cbb22945d.webp" alt="正面與來源支持區域" width="240">](appearance/previews/front.webp)<br>正面與來源支持區域
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/d3cab8b5fd2f7975f10f8745.webp" alt="原截段封閉面保持中性" width="240">](appearance/previews/rear.webp)<br>原截段封閉面保持中性
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
+
+可點縮圖開啟無失真大圖。[現行重繪與像素校驗](appearance/display/preview-proof.json)。
+
 ## 本次72個遮陽盒垂直側面補色（原照片覆核與同構件近似）
 
 重新親看瑞助營造原完整 _DSC9539 與 _DSC9542 兩角照片（SHA256 與既有來源覆核相同），可見凸盒垂直側面亦呈淺金米色百葉系統，與後方粉灰直牆不同。本版只將原 72 個遮陽盒左右側的 1,296 個原中性完整三角延伸既有淺金米色；144 組側面各含8或10面。先用146/150還原原生成器座標，每面全部頂點須共面於 x=-35+10i-4.85 或 -35+10i-1.15，並在 y=-14.05..-9.4、z=36.2+12j..40.6+12j 原盒範圍內。沒有把包圍盒內其他朝向一併染色。
@@ -8,15 +51,7 @@
 
 ## 原版歷史說明（下方統計為前版；本次只新增72個遮陽盒的1296個原側面）
 
-# 先鋒國際研發大樓臨忠孝東路前側段
-
-## 模型預覽
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正面與來源支持區域](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面與來源支持區域 | [![原截段封閉面保持中性](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>原截段封閉面保持中性 |  |
-
-可點縮圖開啟無失真大圖。[現行重繪與像素校驗](appearance/display/preview-proof.json)。
+[查看模型預覽](#模型預覽)。
 
 ## 4 材質外觀版（2026-10-21）
 

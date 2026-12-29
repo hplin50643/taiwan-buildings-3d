@@ -3,9 +3,42 @@
 ## 模型預覽
 
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 正面與已見凹格頂面<br>[![正面](display/front.webp)](display/front.webp) | 未見背面保守中性<br>[![背面](display/rear.webp)](display/rear.webp) |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+正面與已見凹格頂面<br>[<img src="../../../../docs/display/table-thumbnails/7406a009d9d7567a4b6e49bc.webp" alt="正面" width="240">](display/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+未見背面保守中性<br>[<img src="../../../../docs/display/table-thumbnails/7e1441f02021833b1c9f3c83.webp" alt="背面" width="240">](display/rear.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 現版七材質外觀（2026-11-14）
 

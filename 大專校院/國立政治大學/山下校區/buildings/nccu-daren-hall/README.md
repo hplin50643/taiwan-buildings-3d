@@ -2,9 +2,46 @@
 
 ## 模型預覽
 
-| ![長窗面](previews/front.webp) | ![未見側近似](previews/rear.webp) | ![頂視](previews/top.webp) |
-| :---: | :---: | :---: |
-| 長窗面 | 未見側近似 | 頂視 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/d8e96c093069d6c3b672579b.webp" alt="長窗面" width="240">](<previews/front.webp>)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/eb57dc11458ed93c0795af46.webp" alt="未見側近似" width="240">](<previews/rear.webp>)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/9b74962d0532c404db6e3bec.webp" alt="頂視" width="240">](<previews/top.webp>)
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+長窗面
+
+</td>
+<td width="33.33%" align="center">
+
+未見側近似
+
+</td>
+<td width="33.33%" align="center">
+
+頂視
+
+</td>
+</tr>
+</tbody>
+</table>
 
 [山下校區圖鑑](../../README.md) · [政大圖鑑](../../../README.md) · [全部模型](../../../../../README.md)
 

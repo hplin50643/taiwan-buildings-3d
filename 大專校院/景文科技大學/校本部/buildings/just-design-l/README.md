@@ -1,8 +1,95 @@
-景文設計 L｜右端屋亭右斜坡有限灰藍補色
+# 景文設計 L｜右端屋亭右斜坡有限灰藍補色
+
 
 僅原[3426,3433]兩面完整斜平面，x+z116.7、x53..61、y−13..15。原96白保留，新增2灰藍，98外觀色／3966中性／4064三角；原2palette及所有未選索引精確不動，新增index2名義#84919B非校準色票，0混域。原STL/build與工程限制保留，原無OBJ，不新增。
 
 原官方高斜照片再次實看及精確hash核，不是新拍或2026現況。右端亭右坡灰藍皮與白前山牆、白立檐可分；低解析只支持有限屋皮色族，不逐瓦認證，不延伸其他亭/左坡/山牆/白檐/庇頂底/柱牆。原16×28×8坡代理尺寸非測繪認證。照片日期未知；21幅新讀官方環境照片實看均室內，非新增外觀色證。來源私人；SOURCE pending為固定階段快照審後不回寫。
+
+## 模型預覽
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+前斜視
+
+</th>
+<th width="33.33%">
+
+後斜視
+
+</th>
+<th width="33.33%">
+
+正面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/5895d2af735145f6e107fd6f.webp" alt="前斜視" width="240">](<preview.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/d13ec55e3d9e9bf505ab1b20.webp" alt="後斜視" width="240">](<rear.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/f74e39004d252c53aa4f4372.webp" alt="正面" width="240">](<front.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/38059f868100e08a6ff640d4.webp" alt="背面" width="240">](<back.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/d28a89908790087f64e3248a.webp" alt="西側" width="240">](<west.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/968b22362ec950a689c107b0.webp" alt="東側" width="240">](<east.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/9af88aabecbe8b5fb17848ac.webp" alt="頂視" width="240">](<top.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/bb6688b565c81c9832524288.webp" alt="門廊完整前皮" width="240">](<entry-detail.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/0c0d955955637bbcb2fc5f2a.webp" alt="左側交柱原碎面" width="240">](<facade-detail.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/fbfeb3c91802a3c256c2fbf0.webp" alt="右側交柱原碎面" width="240">](<roof-detail.webp>)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 ## 原版歷史說明
 
@@ -12,12 +99,7 @@
 
 **保留既有v3原三座真坡屋亭、前山牆薄板與塔量體，沒有因新色源改造屋頂或新增細節。原照片估測尺度/粗化不因補色成為測繪。**
 
-| 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| ![前斜視](preview.webp) | ![後斜視](rear.webp) | ![正面](front.webp) |
-| ![背面](back.webp) | ![西側](west.webp) | ![東側](east.webp) |
-| ![頂視](top.webp) | ![門廊完整前皮](entry-detail.webp) | ![左側交柱原碎面](facade-detail.webp) |
-| ![右側交柱原碎面](roof-detail.webp) | | |
+[查看模型預覽](#模型預覽)。
 
 ## 完整原面與材色
 

@@ -10,14 +10,115 @@
 
 ### 最新模型預覽
 
-| 預覽 | 預覽 | 預覽 |
-| :---: | :---: | :---: |
-| [![前斜視](../../../../../docs/display/catalog/887509dd5a4658b8ad2aafdf-640.webp)](display/front.webp) | [![後斜視](display/rear-640.webp)](display/rear.webp) | [![來源角度](display/source-angle-640.webp)](display/source-angle.webp) |
-| 前斜視 | 後斜視 | 來源角度 |
-| [![正立面](display/elevation-640.webp)](display/elevation.webp) | [![左側](display/left-640.webp)](display/left.webp) | [![右側](display/right-640.webp)](display/right.webp) |
-| 正立面 | 左側 | 右側 |
-| [![頂視](display/top-640.webp)](display/top.webp) |  |  |
-| 頂視 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+預覽
+
+</th>
+<th width="33.33%" align="center">
+
+預覽
+
+</th>
+<th width="33.33%" align="center">
+
+預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/7d0072459204f74ada82220a.webp" alt="前斜視" width="240">](display/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/11407af94f76d6210e7a2053.webp" alt="後斜視" width="240">](display/rear.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/4dcd2e4d6c6ad0440566b359.webp" alt="來源角度" width="240">](display/source-angle.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+前斜視
+
+</td>
+<td width="33.33%" align="center">
+
+後斜視
+
+</td>
+<td width="33.33%" align="center">
+
+來源角度
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/9b750c080e420281325037a6.webp" alt="正立面" width="240">](display/elevation.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/ffafe7c4b2a333c77a87180b.webp" alt="左側" width="240">](display/left.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/251750b0e7392d42d1387d88.webp" alt="右側" width="240">](display/right.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+正立面
+
+</td>
+<td width="33.33%" align="center">
+
+左側
+
+</td>
+<td width="33.33%" align="center">
+
+右側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/2b3525038156fa82c66cecfb.webp" alt="頂視" width="240">](display/top.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+頂視
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 點圖開啟 900 × 800 無損 WebP。首頁、學校及校區採用同版前斜視。
 

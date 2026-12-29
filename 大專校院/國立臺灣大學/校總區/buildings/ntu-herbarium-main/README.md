@@ -3,10 +3,55 @@
 ## 模型預覽
 
 
-| 新版模型預覽 | 新版模型預覽 | 新版模型預覽 |
-| :---: | :---: | :---: |
-| [![正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面 | [![庭園面（已見區配色，高窗凹背中性）](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>庭園面（已見區配色，高窗凹背中性） | [![正立面](appearance/display/elevation-640.webp)](appearance/previews/elevation.webp)<br>正立面 |
-| [![頂視](appearance/display/top-640.webp)](appearance/previews/top.webp)<br>頂視 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+新版模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+新版模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+新版模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/205d905077ec08da699840c2.webp" alt="正面" width="240">](appearance/previews/front.webp)<br>正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/64f818abc97c62aea732abb2.webp" alt="庭園面（已見區配色，高窗凹背中性）" width="240">](appearance/previews/rear.webp)<br>庭園面（已見區配色，高窗凹背中性）
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/fd5e6205a8839ae3ee36ead9.webp" alt="正立面" width="240">](appearance/previews/elevation.webp)<br>正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/fceeb6dca044dd1502eff453.webp" alt="頂視" width="240">](appearance/previews/top.webp)<br>頂視
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [返回校區圖鑑](../../README.md) · [返回臺大總圖鑑](../../../README.md)
 

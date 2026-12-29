@@ -2,10 +2,59 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| ![現行正面](appearance/previews/front.webp)<br>正面 | ![現行左側](appearance/previews/left.webp)<br>左側 | ![現行右側](appearance/previews/right.webp)<br>右側 |
-| ![現行背面](appearance/previews/rear.webp)<br>背面：北窄坡有限補色 | ![現行俯視](appearance/previews/top.webp)<br>頂視 | |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/708a0e4cb22a299f8ed3536c.webp" alt="現行正面" width="240">](<appearance/previews/front.webp>)<br>正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/b4ac194a1c3098e28affe164.webp" alt="現行左側" width="240">](<appearance/previews/left.webp>)<br>左側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/d6f112a9df83fccef2b757c3.webp" alt="現行右側" width="240">](<appearance/previews/right.webp>)<br>右側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/a1775446a4a784f9d2ab38db.webp" alt="現行背面" width="240">](<appearance/previews/rear.webp>)<br>背面：北窄坡有限補色
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/1bfef89c113bfdc331974a2a.webp" alt="現行俯視" width="240">](<appearance/previews/top.webp>)<br>頂視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [STL（不含色）](model.stl) · [現行彩色 3MF](appearance/chu-administration-library-appearance.3mf) · [現行 Blender](appearance/scene.blend) · [外觀、重建與校驗](appearance/README.md) · [來源與證據](sources.md)
 

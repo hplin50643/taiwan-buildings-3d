@@ -4,12 +4,97 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![前斜視](../../../../../docs/display/catalog/ab7c178a5744eed5fe179ef7-640.webp)](display/full/preview.webp)<br>**前斜視** | [![後斜視](display/rear-640.webp)](display/full/rear.webp)<br>**後斜視** | [![正面](display/front-640.webp)](display/full/front.webp)<br>**正面** |
-| [![背面](display/back-640.webp)](display/full/back.webp)<br>**背面** | [![西側](display/west-640.webp)](display/full/west.webp)<br>**西側** | [![東側](display/east-640.webp)](display/full/east.webp)<br>**東側** |
-| [![頂視](display/top-640.webp)](display/full/top.webp)<br>**頂視** | [![入口雙柱原外皮](display/entry-detail-640.webp)](display/full/entry-detail.webp)<br>**入口雙柱原外皮** | [![原扇體埋柱界線](display/facade-detail-640.webp)](display/full/facade-detail.webp)<br>**原扇體埋柱界線** |
-| [![中性鋸齒帽及屋頂](display/roof-detail-640.webp)](display/full/roof-detail.webp)<br>**中性鋸齒帽及屋頂** | &nbsp; | &nbsp; |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/catalog/ab7c178a5744eed5fe179ef7-640.webp" alt="前斜視" width="240">](display/full/preview.webp)<br>**前斜視**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="後斜視" width="240">](display/full/rear.webp)<br>**後斜視**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="正面" width="240">](display/full/front.webp)<br>**正面**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/back-640.webp" alt="背面" width="240">](display/full/back.webp)<br>**背面**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/west-640.webp" alt="西側" width="240">](display/full/west.webp)<br>**西側**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/east-640.webp" alt="東側" width="240">](display/full/east.webp)<br>**東側**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="頂視" width="240">](display/full/top.webp)<br>**頂視**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry-detail-640.webp" alt="入口雙柱原外皮" width="240">](display/full/entry-detail.webp)<br>**入口雙柱原外皮**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/facade-detail-640.webp" alt="原扇體埋柱界線" width="240">](display/full/facade-detail.webp)<br>**原扇體埋柱界線**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/roof-detail-640.webp" alt="中性鋸齒帽及屋頂" width="240">](display/full/roof-detail.webp)<br>**中性鋸齒帽及屋頂**
+
+</td>
+<td width="33.33%" align="center">
+
+&nbsp;
+
+</td>
+<td width="33.33%" align="center">
+
+&nbsp;
+
+</td>
+</tr>
+</tbody>
+</table>
 
 原尺寸圖改用無損 WebP。原 PNG、檔案校驗與重繪方式見[查核說明](CHECKSUM-SCOPE.md)。
 

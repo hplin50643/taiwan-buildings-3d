@@ -2,12 +2,92 @@
 
 **窗背、其他牆與未知面未完成分色。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。只有右上端框與入口前檐少量有據面補灰，非全複合體或整翼全色完成。
 
-| 總覽 | 背側 | 正面 |
-|---|---|---|
-|[![總覽](display/preview-640.webp)](display/preview.webp)|[![背側](display/rear-640.webp)](display/rear.webp)|[![正面](display/front-640.webp)](display/front.webp)|
-|[![背面](display/back-640.webp)](display/back.webp)|[![西側](display/west-640.webp)](display/west.webp)|[![東側](display/east-640.webp)](display/east.webp)|
-|[![頂面](display/top-640.webp)](display/top.webp)|[![入口檐口](display/entry-detail-640.webp)](entry-detail.webp)|[![右上端框](display/facade-detail-640.webp)](facade-detail.webp)|
-|[![屋部](display/roof-detail-640.webp)](roof-detail.webp)|||
+## 模型預覽
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+總覽
+
+</th>
+<th width="33.33%">
+
+背側
+
+</th>
+<th width="33.33%">
+
+正面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="display/preview-640.webp" alt="總覽" width="240">](display/preview.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/rear-640.webp" alt="背側" width="240">](display/rear.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/front-640.webp" alt="正面" width="240">](display/front.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/back-640.webp" alt="背面" width="240">](display/back.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/west-640.webp" alt="西側" width="240">](display/west.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/east-640.webp" alt="東側" width="240">](display/east.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/top-640.webp" alt="頂面" width="240">](display/top.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/entry-detail-640.webp" alt="入口檐口" width="240">](entry-detail.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/facade-detail-640.webp" alt="右上端框" width="240">](facade-detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/roof-detail-640.webp" alt="屋部" width="240">](roof-detail.webp)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
+
 
 ## 材色範圍
 同 `research-center-entry-wing` 原項目，same-item、count_delta=0。**原1384三角面、STL與build_model.py字節不變**；無切面／新孔／新增幾何。原公開包沒有OBJ，不聲稱保留未存在原件。

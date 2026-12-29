@@ -1,5 +1,95 @@
 # 國立中央大學大禮堂｜150 mm 外觀模型
 
+## 模型預覽
+
+五個角度皆是 2026-11-17 頂緣外弧連續補色版。點圖可開啟全尺寸無失真 WebP。
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/dcd96780dfa39aec53d8f963.webp" alt="前廳斜視" width="240">](display/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/0e01eafa1cda8584f2b2b360.webp" alt="後舞台斜視" width="240">](display/rear.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/195685f27fae9305af530238.webp" alt="前廳立面" width="240">](display/elevation.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+前廳斜視
+
+</td>
+<td width="33.33%" align="center">
+
+後舞台斜視
+
+</td>
+<td width="33.33%" align="center">
+
+前廳立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/6f06a75652f1c1b65179cbaa.webp" alt="側視" width="240">](display/side.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/34d0f60ae7da26a171dd33ab.webp" alt="頂視" width="240">](display/top.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+側視
+
+</td>
+<td width="33.33%" align="center">
+
+頂視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
+
+[渲染與校驗紀錄](display/README.md) · [縮圖校驗](display/thumbnail-proof.json) · [五視圖逐像素比對](display/webp-retirement.json)
+
 ## 2026-11-17 同一道頂緣外弧連續補色（目前版）
 
 原負y側58面已配灰白 `#CDCEC5`；本次沿同一連續頂緣外弧，為正y側58個原三角面補相同灰白，外弧共116面。這是**同構件連續材質推估**，不是新取得另一側實景或色彩校準證據。選面只在原144邊形外側平面、z83至84.8毫米範圍；內側、頂／底面、端面與整片主牆皆不擴色。
@@ -8,19 +98,6 @@
 
 重建：`python appearance/source/build_continuous_rim.py`，`blender -b -t 2 -P appearance/source/render_continuous_rim.py`。獨立支承面檢查另需Shapely。下方舊版範圍／QA為歷史記錄；本次不宣稱重做歷史層檢或實體列印。
 
-
-## 模型預覽
-
-五個角度皆是 2026-11-17 頂緣外弧連續補色版。點圖可開啟全尺寸無失真 WebP。
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![前廳斜視](display/front-640.webp)](display/front.webp) | [![後舞台斜視](display/rear-640.webp)](display/rear.webp) | [![前廳立面](display/elevation-640.webp)](display/elevation.webp) |
-| 前廳斜視 | 後舞台斜視 | 前廳立面 |
-| [![側視](display/side-640.webp)](display/side.webp) | [![頂視](display/top-640.webp)](display/top.webp) |  |
-| 側視 | 頂視 |  |
-
-[渲染與校驗紀錄](display/README.md) · [縮圖校驗](display/thumbnail-proof.json) · [五視圖逐像素比對](display/webp-retirement.json)
 
 ## 前廳玻璃與框體有限配色（2026-10-22，歷史範圍）
 

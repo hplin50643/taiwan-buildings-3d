@@ -1,15 +1,70 @@
 # 國立臺北商業大學｜北商學舍U形全形量體近似（局部立面未核）
 
-## 2026-11-18 限定補色版
+## 模型預覽
+
+### 2026-11-18 限定補色版
 
 東長翼主四坡屋頂的 27 個原三角，橘褐屋面代理。本次不增加套數、不改原始 STL 幾何，未補部位不代表實景材色。未實體試印。
 
 [彩色 3MF](model-colored.3mf) · [可編輯 Blend](scene.blend) · [原 STL](model.stl) · [本版 3MF 相容性查核](3MF-COMPATIBILITY-QA.json) · [原建模與場景查核（歷史）](independent-verification.json) · [公開版清單](COLOR-RELEASE-MANIFEST.json) · [SHA256SUMS](SHA256SUMS)
 
-| 現版模型預覽 | 現版模型預覽 | 現版模型預覽 |
-| :---: | :---: | :---: |
-| ![前斜視／正面](previews/color-20261118/front.webp)<br>前斜視／正面 | ![後斜視](previews/rear.webp)<br>後斜視 | ![立面](previews/elevation.webp)<br>立面 |
-| ![頂視](previews/top.webp)<br>頂視 | ![左側](previews/left.webp)<br>左側 | ![右側](previews/right.webp)<br>右側 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+現版模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+現版模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+現版模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/751b656a0689f07df9537c97.webp" alt="前斜視／正面" width="240">](<previews/color-20261118/front.webp>)<br>前斜視／正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/178ba14d3f619bda06623b02.webp" alt="後斜視" width="240">](<previews/rear.webp>)<br>後斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/7d1e1f2034aa13ba6c0fae4d.webp" alt="立面" width="240">](<previews/elevation.webp>)<br>立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/cbabef37ada6c3f0278f3b7f.webp" alt="頂視" width="240">](<previews/top.webp>)<br>頂視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/46acf4aa35a44663aa935834.webp" alt="左側" width="240">](<previews/left.webp>)<br>左側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/17f46b8774c0048abd94402f.webp" alt="右側" width="240">](<previews/right.webp>)<br>右側
+
+</td>
+</tr>
+</tbody>
+</table>
 
 3MF 交付版僅補一個物件預設材質索引，嚴格 SDK 可讀取並在私有副本改色存回重開；原逐面色值、網格、Blender 與預覽不變。[公開相容化程式](source/normalize_3mf_compat.py)可重做此格式步驟。舊查核僅為建模檔案歷史，本版嚴格互通以新版相容性查核為準。
 
@@ -45,9 +100,38 @@ model-colored.3mf 提供雙材質交換；4271 頂點、8586 三角形，逐三�
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| ![實際STL正面](previews/front.webp) ![實際STL背面](previews/rear.webp) |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/5d34693b9c68e81a2e168928.webp" alt="實際STL正面" width="240">](<previews/front.webp>) [<img src="../../../../../docs/display/table-thumbnails/178ba14d3f619bda06623b02.webp" alt="實際STL背面" width="240">](<previews/rear.webp>)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 **全形量體近似，局部立面未核；不是精確全館測繪，亦不代表2026年現況。**
 

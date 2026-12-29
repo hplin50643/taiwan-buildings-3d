@@ -2,9 +2,42 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正面斜視](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面斜視 | [![後斜視（人為截斷面）](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>後斜視（人為截斷面） |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/bd46dbad53ef9b702752cbd7.webp" alt="正面斜視" width="240">](appearance/previews/front.webp)<br>正面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/5e18174a19215ada3d885609.webp" alt="後斜視（人為截斷面）" width="240">](appearance/previews/rear.webp)<br>後斜視（人為截斷面）
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 可點縮圖放大。現行無失真 WebP 的 RGBA 像素及尺寸與同一版模型重繪一致。[校驗與原 PNG 固定版本](appearance/display/preview-proof.json)。
 

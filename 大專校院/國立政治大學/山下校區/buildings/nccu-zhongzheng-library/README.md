@@ -8,6 +8,92 @@
 
 原來源照片/PDF私人研究，不公開貼圖、不推定授權。原屋頂/上冠/屏框粗化及後側未知限制全部保留。原公開包無OBJ，不新增隔離重建OBJ為公開原件。未試印或驗多耗材切片。SHOULDER-WITHDRAWAL來源QA固定pending快照，最終獨審另檔；qa/shoulder-withdrawal-previous保存原色版歷史。以下原說明全文屬舊版，其中整肩灰概化敘述由本勘誤取代。
 
+## 模型預覽
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+整體
+
+</th>
+<th width="33.33%">
+
+反向
+
+</th>
+<th width="33.33%">
+
+正向
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/9b280d7747fb8727c699e25d.webp" alt="整體" width="240">](<preview.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/c22f20a38fa847f3ac5532fa.webp" alt="反向" width="240">](<rear.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/feecc33848f0a0717a2cfc7f.webp" alt="正向" width="240">](<front.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/25c7e5c0430d7a81c75afd0f.webp" alt="後部" width="240">](<back.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/558303eaed19bf220fa42c74.webp" alt="西側" width="240">](<west.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/2a16178fe791b7f987de477c.webp" alt="東側" width="240">](<east.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/103dab89bb114a95a15017cf.webp" alt="屋頂" width="240">](<top.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/733002bd2295c012bbc860be.webp" alt="入口" width="240">](<entry-detail.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/f0b7d5820b6ee250c0659ca0.webp" alt="角部格柵" width="240">](<screen-detail.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/2248ee3feb14be8c1f47fe33.webp" alt="屋面" width="240">](<roof-detail.webp>)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
+
 ## 原版說明與工程限制（歷史全文）
 
 # 國立政治大學中正圖書館｜同項目彩色更新
@@ -16,12 +102,7 @@
 
 **原幾何不變：150 × 106 × 57.6 mm、3930 三角面，原 STL／建模程式位元組保留；count_delta = 0。** 這是原有照片概化模型增加材質，不是重新測繪或新增一套建築。正面、側面及官方鳥瞰支持近似色族；照片未標拍攝日，不主張 1977 原漆或 2026 精確現況。
 
-| 整體 | 反向 | 正向 |
-|---|---|---|
-| ![整體](preview.webp) | ![反向](rear.webp) | ![正向](front.webp) |
-| ![後部](back.webp) | ![西側](west.webp) | ![東側](east.webp) |
-| ![屋頂](top.webp) | ![入口](entry-detail.webp) | ![角部格柵](screen-detail.webp) |
-| ![屋面](roof-detail.webp) |  |  |
+[查看模型預覽](#模型預覽)。
 
 ## 材質解讀與限制
 
@@ -57,18 +138,84 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 正面（實際STL）<br>![正面](previews/front.webp) | 背面（實際STL）<br>![背面](previews/rear.webp) |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+正面（實際STL）<br>[<img src="../../../../../docs/display/table-thumbnails/3e8a0adc620cf52a94413b8b.webp" alt="正面" width="240">](<previews/front.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+背面（實際STL）<br>[<img src="../../../../../docs/display/table-thumbnails/72b7e4d646107eba9c6cc74e.webp" alt="背面" width="240">](<previews/rear.webp>)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 山下校區。依公開實景與官方平面外輪廓自建的完整建物外觀近似，非测绘、BIM或結構設計。
 
 
 [俯視](previews/top.webp) · [正立面](previews/elevation.webp)
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 俯視<br>![俯視](previews/top.webp) | 正立面<br>![正立面](previews/elevation.webp) |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+俯視<br>[<img src="../../../../../docs/display/table-thumbnails/a1d72d83052f1d9623df98ad.webp" alt="俯視" width="240">](<previews/top.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+正立面<br>[<img src="../../../../../docs/display/table-thumbnails/5b9b6750e62d0c46a0585841.webp" alt="正立面" width="240">](<previews/elevation.webp>)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 形狀及證據限制
 

@@ -1,10 +1,43 @@
 # 中華大學｜香山校本部
 
+[回學校圖鑑](../README.md)
+
 本目錄目前只有行政暨圖資大樓單棟的來源限定有界版，主體／屋頂拓撲、南窗、北側未知處簡化及半穹冠三向外觀比較已覆核、已完成獨立原STL重驗並獲主審特定例外接受；不代表全校或全校區完成。未納入鄰接國際會議廳的紅斜屋頂。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 正面：南側入口<br>![正面](buildings/chu-administration-library/appearance/previews/front.webp) |  |  |
+## 建築模型圖鑑
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+正面：南側入口<br>[<img src="../../../docs/display/table-thumbnails/708a0e4cb22a299f8ed3536c.webp" alt="正面" width="220">](<buildings/chu-administration-library/appearance/previews/front.webp>)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 圖為模型渲染。[建築說明與列印限制](buildings/chu-administration-library/README.md) · [原面有限彩色外觀](buildings/chu-administration-library/appearance/README.md) · [STL](buildings/chu-administration-library/model.stl) · [來源與證據](buildings/chu-administration-library/sources.md)
 

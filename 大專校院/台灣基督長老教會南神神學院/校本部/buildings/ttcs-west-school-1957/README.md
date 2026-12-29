@@ -2,10 +2,47 @@
 
 ## 模型預覽
 
-|  |  |  |
-| :---: | :---: | :---: |
-| [![正面](previews/front-current.webp)](previews/front-current.webp)<br>正面斜視 | [![背面](previews/rear-current.webp)](previews/rear-current.webp)<br>背面斜視 | [![東立面](previews/elevation-current.webp)](previews/elevation-current.webp)<br>東立面 |
-| [![頂視](previews/top-current.webp)](previews/top-current.webp)<br>頂視 | [![左斜視](previews/left_oblique-current.webp)](previews/left_oblique-current.webp)<br>左斜視 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center"></th>
+<th width="33.33%" align="center"></th>
+<th width="33.33%" align="center"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/67ee37724f88d22612220f37.webp" alt="正面" width="240">](previews/front-current.webp)<br>正面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/504a166d7b673ba990cfa046.webp" alt="背面" width="240">](previews/rear-current.webp)<br>背面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/c2f276313bfc1af6f35c772b.webp" alt="東立面" width="240">](previews/elevation-current.webp)<br>東立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/0ed38af88f5ec2b4a02766a7.webp" alt="頂視" width="240">](previews/top-current.webp)<br>頂視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/e6598a56288c1d8922a9acab.webp" alt="左斜視" width="240">](previews/left_oblique-current.webp)<br>左斜視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 台灣基督長老教會南神神學院／校本部。完整兩層長條西校舍：單長脊四坡灰水泥瓦頂、東一樓4拱＋中央平頂門廊＋4拱、中央東西真貫通、南廊端真拱口；北一跨短穿廊止於本館接縫，末端為**開放展示截斷，不是假外牆**。東上9大拱窗，西上8大拱窗＋北端3小矩窗，西下一排矩窗與中央出口，非鏡像正面。廊後牆依來源為南3門5窗／北2門3窗，深灰底帶分段不堵中央；北2F接本體有D2門與旁窗代理，室內省略。
 
@@ -30,9 +67,30 @@ python tools/run_historical_qa.py \
 
 ## 無切網格的通道補充視圖
 
-|  |  |  |
-| :---: | :---: | :---: |
-| [![從南廊口看長廊](previews/corridor-detail-current.webp)](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%8F%B0%E7%81%A3%E5%9F%BA%E7%9D%A3%E9%95%B7%E8%80%81%E6%95%99%E6%9C%83%E5%8D%97%E7%A5%9E%E7%A5%9E%E5%AD%B8%E9%99%A2/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ttcs-west-school-1957/qa/corridor-detail.png)<br>從南廊口看長廊 | [![中央東西貫通門廊](previews/passage-detail-current.webp)](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%8F%B0%E7%81%A3%E5%9F%BA%E7%9D%A3%E9%95%B7%E8%80%81%E6%95%99%E6%9C%83%E5%8D%97%E7%A5%9E%E7%A5%9E%E5%AD%B8%E9%99%A2/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ttcs-west-school-1957/qa/passage-detail.png)<br>中央東西貫通門廊 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center"></th>
+<th width="33.33%" align="center"></th>
+<th width="33.33%" align="center"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/597c77b1603701d4a103f5f4.webp" alt="從南廊口看長廊" width="240">](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%8F%B0%E7%81%A3%E5%9F%BA%E7%9D%A3%E9%95%B7%E8%80%81%E6%95%99%E6%9C%83%E5%8D%97%E7%A5%9E%E7%A5%9E%E5%AD%B8%E9%99%A2/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ttcs-west-school-1957/qa/corridor-detail.png)<br>從南廊口看長廊
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/d58d4aa282877d2fc88511d2.webp" alt="中央東西貫通門廊" width="240">](https://github.com/hplin50643/taiwan-buildings-3d/blob/a869584a4471594662703eb3fbfd2ce671f7b948/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%8F%B0%E7%81%A3%E5%9F%BA%E7%9D%A3%E9%95%B7%E8%80%81%E6%95%99%E6%9C%83%E5%8D%97%E7%A5%9E%E7%A5%9E%E5%AD%B8%E9%99%A2/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ttcs-west-school-1957/qa/passage-detail.png)<br>中央東西貫通門廊
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 補充圖只改相機，不切網格、不隱藏牆或改材質。[核對展示圖與模型版本](display-proof.json)。
 

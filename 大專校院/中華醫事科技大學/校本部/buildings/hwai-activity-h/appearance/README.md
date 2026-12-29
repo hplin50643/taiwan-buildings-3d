@@ -1,11 +1,13 @@
 # 中華醫事科技大學 H棟學生活動中心｜樓梯塔前框限域配色
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+## 模型預覽
+
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| [![正面斜視](display/front-640.webp)](previews/front.webp)<br>正面斜視 | [![背面斜視（限域配色）](display/rear-640.webp)](previews/rear.webp)<br>背面斜視（限域配色） | [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |
-| [![左側](display/side-640.webp)](previews/side.webp)<br>左側 | [![右側](display/right-640.webp)](previews/right.webp)<br>右側 | [![背立面](display/back-elevation-640.webp)](previews/back-elevation.webp)<br>背立面 |
-| [![高位前視](display/cap-front-640.webp)](previews/cap-front.webp)<br>高位前視 | [![高位後視](display/cap-rear-640.webp)](previews/cap-rear.webp)<br>高位後視 | [![頂視](display/top-640.webp)](previews/top.webp)<br>頂視 |
-| [![底視](display/underside-640.webp)](previews/underside.webp)<br>底視 |  |  |
+| [<img src="display/front-640.webp" alt="正面斜視" width="240">](previews/front.webp)<br>正面斜視 | [<img src="display/rear-640.webp" alt="背面斜視（限域配色）" width="240">](previews/rear.webp)<br>背面斜視（限域配色） | [<img src="display/elevation-640.webp" alt="正立面" width="240">](previews/elevation.webp)<br>正立面 |
+| [<img src="display/side-640.webp" alt="左側" width="240">](previews/side.webp)<br>左側 | [<img src="display/right-640.webp" alt="右側" width="240">](previews/right.webp)<br>右側 | [<img src="display/back-elevation-640.webp" alt="背立面" width="240">](previews/back-elevation.webp)<br>背立面 |
+| [<img src="display/cap-front-640.webp" alt="高位前視" width="240">](previews/cap-front.webp)<br>高位前視 | [<img src="display/cap-rear-640.webp" alt="高位後視" width="240">](previews/cap-rear.webp)<br>高位後視 | [<img src="display/top-640.webp" alt="頂視" width="240">](previews/top.webp)<br>頂視 |
+| [<img src="display/underside-640.webp" alt="底視" width="240">](previews/underside.webp)<br>底視 |  |  |
 
 可點縮圖開啟無失真大圖。十張大圖與現行模型重繪的 RGBA 像素及尺寸一致。[渲染核驗](display/render-replay.json) · [場景核驗](display/scene-replay.json) · [WebP 校驗及原圖歷史位置](display/preview-proof.json)。
 

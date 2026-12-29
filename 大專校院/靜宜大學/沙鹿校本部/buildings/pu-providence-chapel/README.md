@@ -2,11 +2,72 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![入口側](display/front-640.webp)](previews/front.webp?raw=true)<br>入口側 | [![背面](display/rear-640.webp)](previews/rear.webp?raw=true)<br>背面 | [![入口低視角](display/elevation-640.webp)](previews/elevation.webp?raw=true)<br>入口低視角 |
-| [![左側](display/left-640.webp)](previews/left.webp?raw=true)<br>左側 | [![右側](display/right-640.webp)](previews/right.webp?raw=true)<br>右側 | [![頂視](display/top-640.webp)](previews/top.webp?raw=true)<br>頂視 |
-| [![同側航照視角](display/aerial-640.webp)](previews/aerial.webp?raw=true)<br>同側航照視角 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="入口側" width="240">](previews/front.webp?raw=true)<br>入口側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="背面" width="240">](previews/rear.webp?raw=true)<br>背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/elevation-640.webp" alt="入口低視角" width="240">](previews/elevation.webp?raw=true)<br>入口低視角
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/left-640.webp" alt="左側" width="240">](previews/left.webp?raw=true)<br>左側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/right-640.webp" alt="右側" width="240">](previews/right.webp?raw=true)<br>右側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="頂視" width="240">](previews/top.webp?raw=true)<br>頂視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/aerial-640.webp" alt="同側航照視角" width="240">](previews/aerial.webp?raw=true)<br>同側航照視角
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 狀態：已在GitHub公開（[歷史提交](https://github.com/hplin50643/taiwan-buildings-3d/commit/897897849bca52f9e43f6b573f71600927d93221)）。既有作者數位QA報告通過，另有固定STL的44層十字架局部例外紀錄；完整總體獨立放行紀錄未確認，並非判定審查失敗。公開狀態不代表所有QA或列印驗證均已完成。不是現況實測或施工模型。
 

@@ -1,12 +1,49 @@
 # 南臺科技大學
 
+[回大專校院圖鑑](../README.md)
+
 目前2件有明示範圍模型；並非全校／校區完成。
 
 既有來源限定、有界近似：**生活機能館暨一體校門（2016，現稱W磅礡館）**。館與一體校門合計一件，非全校完成；西鄰T棟不包含。
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [![生活機能館暨一體校門（2016）：實際模型預覽](../../docs/display/catalog/stust-living-services-gate-2016-current-640.webp)](校本部/buildings/stust-living-services-gate-2016/README.md)<br>**[生活機能館暨一體校門（2016）](校本部/buildings/stust-living-services-gate-2016/README.md)**<br>[局部材色3MF](校本部/buildings/stust-living-services-gate-2016/appearance.3mf) · [範圍與限制](校本部/buildings/stust-living-services-gate-2016/README.md) | [![新風雨球場（2020）：實際模型預覽](../../docs/display/catalog/bfa55f76e83d21fc9087173b-640.webp)](校本部/buildings/stust-covered-sports-court/README.md)<br>**[新風雨球場（2020）](校本部/buildings/stust-covered-sports-court/README.md)** |  |
+## 建築模型圖鑑
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/c4f6e40e8e4b02b4c6fd68b4.webp" alt="生活機能館暨一體校門（2016）：實際模型預覽" width="220">](校本部/buildings/stust-living-services-gate-2016/README.md)<br>**[生活機能館暨一體校門（2016）](校本部/buildings/stust-living-services-gate-2016/README.md)**<br>[局部材色3MF](校本部/buildings/stust-living-services-gate-2016/appearance.3mf) · [範圍與限制](校本部/buildings/stust-living-services-gate-2016/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/2450c3109f69f30620939bee.webp" alt="新風雨球場（2020）：實際模型預覽" width="220">](校本部/buildings/stust-covered-sports-court/README.md)<br>**[新風雨球場（2020）](校本部/buildings/stust-covered-sports-court/README.md)**
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [模型、原創參數、來源與完整QA](校本部/buildings/stust-living-services-gate-2016/README.md)
 

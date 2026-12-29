@@ -2,10 +2,59 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![君蔚樓自製模型](previews/display/front-640.webp)](previews/front.webp)<br>正面 | [![正立面](previews/display/elevation-640.webp)](previews/elevation.webp)<br>正立面 | [![背面](previews/display/rear-640.webp)](previews/rear.webp)<br>背面 |
-| [![俯視](previews/display/top-640.webp)](previews/top.webp)<br>俯視 | [![左斜視](previews/display/left_oblique-640.webp)](previews/left_oblique.webp)<br>左斜視 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/d7031fd80c339884e709da09.webp" alt="君蔚樓自製模型" width="240">](previews/front.webp)<br>正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/521986b30e1a84d0c7a1feb5.webp" alt="正立面" width="240">](previews/elevation.webp)<br>正立面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/b76766b23087f75eeca234a5.webp" alt="背面" width="240">](previews/rear.webp)<br>背面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/ad8ae60d3cd3b16cfadbcea5.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/7c5d76e6a8d995ed1293540a.webp" alt="左斜視" width="240">](previews/left_oblique.webp)<br>左斜視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 點擊縮圖可開啟同一視角的原尺寸渲染。[縮圖與原始渲染的校驗](previews/display/proof.json)。
 

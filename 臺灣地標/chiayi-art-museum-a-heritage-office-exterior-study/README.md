@@ -2,10 +2,63 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| ![圓角與街側](previews/front.webp)<br>圓角與街側 | ![長街面](previews/front_elevation.webp)<br>長街面 | ![內院與露台](previews/rear.webp)<br>內院與露台 |
-| ![短街面](previews/left_end.webp)<br>短街面 | ![屋頂俯視](previews/top.webp)<br>屋頂俯視 | ![主入口細節（裁切視角）](previews/entry_detail.webp)<br>主入口細節（裁切視角） |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/72330db5eccc29978f69df83.webp" alt="圓角與街側" width="240">](<previews/front.webp>)<br>圓角與街側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/d714c2a02fa6204aba6c1328.webp" alt="長街面" width="240">](<previews/front_elevation.webp>)<br>長街面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/61a21600b8dac03c87c07a62.webp" alt="內院與露台" width="240">](<previews/rear.webp>)<br>內院與露台
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/0a96b1bb32f70812ed1c82aa.webp" alt="短街面" width="240">](<previews/left_end.webp>)<br>短街面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/5dbff2256caa27e13815822a.webp" alt="屋頂俯視" width="240">](<previews/top.webp>)<br>屋頂俯視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/3294222f7d8d175e5e893dd9.webp" alt="主入口細節（裁切視角）" width="240">](<previews/entry_detail.webp>)<br>主入口細節（裁切視角）
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## 範圍
 

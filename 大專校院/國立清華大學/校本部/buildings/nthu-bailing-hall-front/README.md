@@ -1,3 +1,58 @@
+# 國立清華大學｜百齡堂前棟（2025整備前歷史外觀版）
+
+## 模型預覽
+
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/3422228b137cc923f94fee91.webp" alt="正面" width="240">](display/front.webp)<br>正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/f1376454bc984c88d0180704.webp" alt="背面" width="240">](display/rear.webp)<br>背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/c90f6a816c3089df63985e59.webp" alt="正立面" width="240">](display/elevation.webp)<br>正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/94f3be512e6107bed4216078.webp" alt="頂視" width="240">](display/top.webp)<br>頂視
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
+
 ## 本次歷史簷口側背補色（同構件推估）
 
 維持 **百齡堂前棟 2025 整備前歷史外觀** 身分，不是2026現況。本版新增8個原中性完整三角面：右側／後側 z=42..47 白簷面共4面，延用既有 `#D4D5CD`；上方 z=47..47.9 已分界的黑灰頂緣共4面，延用既有 `#383D3B`。原右側 x=46 與背面 y=57.5 的上下材質邊界各自有完整原面，不跨界、不新增分界。
@@ -6,15 +61,6 @@
 
 新版稽核在 `appearance/qa-continuous-walls/`，原 `qa/` 與下方敘述是歷史紀錄；中性範圍僅更新上述8面。重建 `python appearance/source/build_continuous_walls.py`；交換 `python appearance/source/verify_continuous_exchange.py`；四原視角及場景 `blender -b --python appearance/source/render_continuous_walls.py`；回讀 `blender -b --python appearance/source/verify_continuous_scene.py`。舊build_appearance.py不能替代新命令。ZIP無第三方照片。
 
-# 國立清華大學｜百齡堂前棟（2025整備前歷史外觀版）
-
-## 模型預覽
-
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正面](display/front-640.webp)](display/front.webp)<br>正面 | [![背面](display/rear-640.webp)](display/rear.webp)<br>背面 | [![正立面](display/elevation-640.webp)](display/elevation.webp)<br>正立面 |
-| [![頂視](display/top-640.webp)](display/top.webp)<br>頂視 | | |
 
 ## 6 材質外觀版與歷史來源
 

@@ -1,5 +1,49 @@
 # 行政大樓中央入口段
 
+## 模型預覽
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/e9295e0516cedd0643e812d6.webp" alt="正面" width="240">](appearance/previews/front.webp)<br>正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/348740d9c5af768241f1e084.webp" alt="背視：頂冠補色，人工裁切面維持中性" width="240">](appearance/previews/rear.webp)<br>背視：頂冠補色，人工裁切面維持中性
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
+
+現行 WebP 大圖與本版模型重新渲染的 RGBA 像素及尺寸一致；可點縮圖放大。[校驗資料](appearance/display/preview-proof.json)包含原 PNG 與固定歷史檔案。
+
+國立臺灣師範大學 · 和平校區I · 校圖 H101  
+這是依公開外觀照片自建的局部近似模型，**不是完整單棟、測繪模型或2026現況複製品**。未使用第三方3D mesh。
+
 ## 2026-11-17 中央頂冠連續材質補色（目前版）
 
 中央凸窗上方頂冠的前側原為灰石 `#B2AE98`；本版將同一頂冠的41個側／背垂直三角面補為相同色號。這是**同構件材質連續的合理推估**，不是新的側後照片證實或石種鑑定。水平頂面、後方低山牆、整段兩端及背面人工裁切面都不擴色。
@@ -7,17 +51,6 @@
 原STL、5,292個三角面的座標與面序完全保留；僅41面改色，其他5,251面指派不變。材質面數依序為中性671、紅棕磚172、灰石1115、奶白窗框3233、玻璃36、底座65。[本版驗證](appearance/qa/continuous-crest-verification.json) · [本版來源包](appearance/continuous-crest-source.zip)。仍為中央入口局部段，不代表整棟完成。
 
 重建目前版：`python appearance/source/build_continuous_crest.py`，`blender -b -t 2 -P appearance/source/render_continuous_crest.py`。下方舊版範圍與QA保留為歷史記錄；本次未重做歷史層檢、切片或實體列印。
-
-## 模型預覽
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面 | [![背視：頂冠補色，人工裁切面維持中性](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背視：頂冠補色，人工裁切面維持中性 |  |
-
-現行 WebP 大圖與本版模型重新渲染的 RGBA 像素及尺寸一致；可點縮圖放大。[校驗資料](appearance/display/preview-proof.json)包含原 PNG 與固定歷史檔案。
-
-國立臺灣師範大學 · 和平校區I · 校圖 H101  
-這是依公開外觀照片自建的局部近似模型，**不是完整單棟、測繪模型或2026現況複製品**。未使用第三方3D mesh。
 
 ## 六材質外觀與來源範圍
 

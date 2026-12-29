@@ -2,11 +2,72 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正面斜視](display/front-640.webp)](display/front.webp)<br>正面斜視 | [![右外側斜視](display/source-angle-640.webp)](display/source-angle.webp)<br>右外側斜視 | [![正面](display/elevation-640.webp)](display/elevation.webp)<br>正面 |
-| [![背面斜視](display/rear-640.webp)](display/rear.webp)<br>背面斜視 | [![俯視](display/top-640.webp)](display/top.webp)<br>俯視 | [![左側](display/left-640.webp)](display/left.webp)<br>左側 |
-| [![右側](display/right-640.webp)](display/right.webp)<br>右側 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/630df81e3ac9f99bf5a1d7f8.webp" alt="正面斜視" width="240">](display/front.webp)<br>正面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/4ddb95403ba5b067d916b4db.webp" alt="右外側斜視" width="240">](display/source-angle.webp)<br>右外側斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/9f367ab5aef4deaacf8c5529.webp" alt="正面" width="240">](display/elevation.webp)<br>正面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/7999d3e8cba47efa3b9fef7e.webp" alt="背面斜視" width="240">](display/rear.webp)<br>背面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/0d46352583278483d24b9681.webp" alt="俯視" width="240">](display/top.webp)<br>俯視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/05d3967d2b1cb5c4a552f528.webp" alt="左側" width="240">](display/left.webp)<br>左側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/6b4c30e6cb34ab8ea907725d.webp" alt="右側" width="240">](display/right.webp)<br>右側
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [彩色 3MF](appearance.3mf) · [彩色 Blender](appearance.blend)
 

@@ -4,11 +4,80 @@
 
 以下為這個版本的模型渲染圖；以 WebP 縮圖顯示，點圖可開啟 1800×950 原尺寸無損 WebP，像素與原 PNG 相同。[檔案校驗碼](SHA256SUMS) · [原尺寸驗證資料](display/lossless-proof.json) · [原 PNG 歷史快照](https://github.com/hplin50643/taiwan-buildings-3d/tree/f8e1dbe99efe279d405be5fe603adc1468d409ff/%E8%87%BA%E7%81%A3%E5%9C%B0%E6%A8%99/songshan-tobacco-factory-office-2004-survey/previews)。
 
-| 視角 | 視角 | 視角 |
-|---|---|---|
-| [![北西整體](../../docs/display/catalog/b3900bacf5477b5d52d0be8b-640.webp)](display/full/front.webp)<br>北西整體斜視 | [![南東整體](display/rear-640.webp)](display/full/rear.webp)<br>南東整體／院落 | [![西正面](display/west-elevation-640.webp)](display/full/west_elevation.webp)<br>西側正立面 |
-| [![東面](display/east-elevation-640.webp)](display/full/east_elevation.webp)<br>東側院落立面 | [![北側](display/north-elevation-640.webp)](display/full/north_elevation.webp)<br>北側立面 | [![南側](display/south-elevation-640.webp)](display/full/south_elevation.webp)<br>南側立面 |
-| [![屋頂](display/top-640.webp)](display/full/top.webp)<br>全屋頂俯視 | [![鐘塔細節](display/clock-detail-640.webp)](display/full/clock_detail.webp)<br>中央鐘塔局部（刻意裁切） | [![接廊細節](display/gallery-detail-640.webp)](display/full/gallery_detail.webp)<br>南接廊局部（刻意裁切） |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/70f3e2aac159c00754113bc1.webp" alt="北西整體" width="240">](display/full/front.webp)<br>北西整體斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/dcfad3dfe7a85e0b5eb9df1f.webp" alt="南東整體" width="240">](display/full/rear.webp)<br>南東整體／院落
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/56a41da83236042969fc0434.webp" alt="西正面" width="240">](display/full/west_elevation.webp)<br>西側正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/5059b418a0725e9d37d67a6a.webp" alt="東面" width="240">](display/full/east_elevation.webp)<br>東側院落立面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/903f45a5765c4c48e2b502f8.webp" alt="北側" width="240">](display/full/north_elevation.webp)<br>北側立面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/5f71c755f5ba73390b247dc7.webp" alt="南側" width="240">](display/full/south_elevation.webp)<br>南側立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/4fddbd92e3cbe5bfb8326497.webp" alt="屋頂" width="240">](display/full/top.webp)<br>全屋頂俯視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/80e57ca1d848d0eb4a2f6d96.webp" alt="鐘塔細節" width="240">](display/full/clock_detail.webp)<br>中央鐘塔局部（刻意裁切）
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/37ba4b4b97da5ef4d29bc0ab.webp" alt="接廊細節" width="240">](display/full/gallery_detail.webp)<br>南接廊局部（刻意裁切）
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## 時期與模型範圍
 

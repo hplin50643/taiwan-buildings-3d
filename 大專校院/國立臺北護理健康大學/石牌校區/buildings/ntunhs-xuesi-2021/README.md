@@ -6,12 +6,89 @@
 
 [圖檔來源與校驗](../../../../../docs/display/ntunhs/ntunhs-xuesi-2021/preview-proof.json) · [原交付 README 快照](https://github.com/hplin50643/taiwan-buildings-3d/blob/1de23efb238cef664d439a22b968d9616340bc81/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%AD%B7%E7%90%86%E5%81%A5%E5%BA%B7%E5%A4%A7%E5%AD%B8/%E7%9F%B3%E7%89%8C%E6%A0%A1%E5%8D%80/buildings/ntunhs-xuesi-2021/README.md) · [原交付校驗清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/1de23efb238cef664d439a22b968d9616340bc81/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%AD%B7%E7%90%86%E5%81%A5%E5%BA%B7%E5%A4%A7%E5%AD%B8/%E7%9F%B3%E7%89%8C%E6%A0%A1%E5%8D%80/buildings/ntunhs-xuesi-2021/CONTINUOUS-PILASTERS-SHA256SUMS)
 
-| 視角 | 視角 | 視角 |
-| :---: | :---: | :---: |
-| [![模型總覽](../../../../../docs/display/catalog/b46230d1a070ebc9beb9e767-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/1de23efb238cef664d439a22b968d9616340bc81/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%AD%B7%E7%90%86%E5%81%A5%E5%BA%B7%E5%A4%A7%E5%AD%B8/%E7%9F%B3%E7%89%8C%E6%A0%A1%E5%8D%80/buildings/ntunhs-xuesi-2021/preview.png)<br>模型總覽 | [![南向斜視](../../../../../docs/display/ntunhs/ntunhs-xuesi-2021/rear-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/1de23efb238cef664d439a22b968d9616340bc81/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%AD%B7%E7%90%86%E5%81%A5%E5%BA%B7%E5%A4%A7%E5%AD%B8/%E7%9F%B3%E7%89%8C%E6%A0%A1%E5%8D%80/buildings/ntunhs-xuesi-2021/rear.png)<br>南向斜視 | [![南向立面](../../../../../docs/display/ntunhs/ntunhs-xuesi-2021/front-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/1de23efb238cef664d439a22b968d9616340bc81/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%AD%B7%E7%90%86%E5%81%A5%E5%BA%B7%E5%A4%A7%E5%AD%B8/%E7%9F%B3%E7%89%8C%E6%A0%A1%E5%8D%80/buildings/ntunhs-xuesi-2021/front.png)<br>南向立面 |
-| [![北向立面](../../../../../docs/display/ntunhs/ntunhs-xuesi-2021/back-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/1de23efb238cef664d439a22b968d9616340bc81/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%AD%B7%E7%90%86%E5%81%A5%E5%BA%B7%E5%A4%A7%E5%AD%B8/%E7%9F%B3%E7%89%8C%E6%A0%A1%E5%8D%80/buildings/ntunhs-xuesi-2021/back.png)<br>北向立面 | [![西側](../../../../../docs/display/ntunhs/ntunhs-xuesi-2021/west-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/1de23efb238cef664d439a22b968d9616340bc81/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%AD%B7%E7%90%86%E5%81%A5%E5%BA%B7%E5%A4%A7%E5%AD%B8/%E7%9F%B3%E7%89%8C%E6%A0%A1%E5%8D%80/buildings/ntunhs-xuesi-2021/west.png)<br>西側 | [![東側](../../../../../docs/display/ntunhs/ntunhs-xuesi-2021/east-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/1de23efb238cef664d439a22b968d9616340bc81/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%AD%B7%E7%90%86%E5%81%A5%E5%BA%B7%E5%A4%A7%E5%AD%B8/%E7%9F%B3%E7%89%8C%E6%A0%A1%E5%8D%80/buildings/ntunhs-xuesi-2021/east.png)<br>東側 |
-| [![頂面](../../../../../docs/display/ntunhs/ntunhs-xuesi-2021/top-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/1de23efb238cef664d439a22b968d9616340bc81/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%AD%B7%E7%90%86%E5%81%A5%E5%BA%B7%E5%A4%A7%E5%AD%B8/%E7%9F%B3%E7%89%8C%E6%A0%A1%E5%8D%80/buildings/ntunhs-xuesi-2021/top.png)<br>頂面 | [![南面西段近景](../../../../../docs/display/ntunhs/ntunhs-xuesi-2021/entry-detail-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/1de23efb238cef664d439a22b968d9616340bc81/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%AD%B7%E7%90%86%E5%81%A5%E5%BA%B7%E5%A4%A7%E5%AD%B8/%E7%9F%B3%E7%89%8C%E6%A0%A1%E5%8D%80/buildings/ntunhs-xuesi-2021/entry-detail.png)<br>南面西段近景 | [![南面東段近景](../../../../../docs/display/ntunhs/ntunhs-xuesi-2021/facade-detail-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/1de23efb238cef664d439a22b968d9616340bc81/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%AD%B7%E7%90%86%E5%81%A5%E5%BA%B7%E5%A4%A7%E5%AD%B8/%E7%9F%B3%E7%89%8C%E6%A0%A1%E5%8D%80/buildings/ntunhs-xuesi-2021/facade-detail.png)<br>南面東段近景 |
-| [![南面高處斜視](../../../../../docs/display/ntunhs/ntunhs-xuesi-2021/roof-detail-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/1de23efb238cef664d439a22b968d9616340bc81/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%AD%B7%E7%90%86%E5%81%A5%E5%BA%B7%E5%A4%A7%E5%AD%B8/%E7%9F%B3%E7%89%8C%E6%A0%A1%E5%8D%80/buildings/ntunhs-xuesi-2021/roof-detail.png)<br>南面高處斜視 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/catalog/b46230d1a070ebc9beb9e767-640.webp" alt="模型總覽" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/1de23efb238cef664d439a22b968d9616340bc81/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%AD%B7%E7%90%86%E5%81%A5%E5%BA%B7%E5%A4%A7%E5%AD%B8/%E7%9F%B3%E7%89%8C%E6%A0%A1%E5%8D%80/buildings/ntunhs-xuesi-2021/preview.png)<br>模型總覽
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/ntunhs/ntunhs-xuesi-2021/rear-640.webp" alt="南向斜視" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/1de23efb238cef664d439a22b968d9616340bc81/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%AD%B7%E7%90%86%E5%81%A5%E5%BA%B7%E5%A4%A7%E5%AD%B8/%E7%9F%B3%E7%89%8C%E6%A0%A1%E5%8D%80/buildings/ntunhs-xuesi-2021/rear.png)<br>南向斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/ntunhs/ntunhs-xuesi-2021/front-640.webp" alt="南向立面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/1de23efb238cef664d439a22b968d9616340bc81/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%AD%B7%E7%90%86%E5%81%A5%E5%BA%B7%E5%A4%A7%E5%AD%B8/%E7%9F%B3%E7%89%8C%E6%A0%A1%E5%8D%80/buildings/ntunhs-xuesi-2021/front.png)<br>南向立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/ntunhs/ntunhs-xuesi-2021/back-640.webp" alt="北向立面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/1de23efb238cef664d439a22b968d9616340bc81/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%AD%B7%E7%90%86%E5%81%A5%E5%BA%B7%E5%A4%A7%E5%AD%B8/%E7%9F%B3%E7%89%8C%E6%A0%A1%E5%8D%80/buildings/ntunhs-xuesi-2021/back.png)<br>北向立面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/ntunhs/ntunhs-xuesi-2021/west-640.webp" alt="西側" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/1de23efb238cef664d439a22b968d9616340bc81/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%AD%B7%E7%90%86%E5%81%A5%E5%BA%B7%E5%A4%A7%E5%AD%B8/%E7%9F%B3%E7%89%8C%E6%A0%A1%E5%8D%80/buildings/ntunhs-xuesi-2021/west.png)<br>西側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/ntunhs/ntunhs-xuesi-2021/east-640.webp" alt="東側" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/1de23efb238cef664d439a22b968d9616340bc81/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%AD%B7%E7%90%86%E5%81%A5%E5%BA%B7%E5%A4%A7%E5%AD%B8/%E7%9F%B3%E7%89%8C%E6%A0%A1%E5%8D%80/buildings/ntunhs-xuesi-2021/east.png)<br>東側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/ntunhs/ntunhs-xuesi-2021/top-640.webp" alt="頂面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/1de23efb238cef664d439a22b968d9616340bc81/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%AD%B7%E7%90%86%E5%81%A5%E5%BA%B7%E5%A4%A7%E5%AD%B8/%E7%9F%B3%E7%89%8C%E6%A0%A1%E5%8D%80/buildings/ntunhs-xuesi-2021/top.png)<br>頂面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/ntunhs/ntunhs-xuesi-2021/entry-detail-640.webp" alt="南面西段近景" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/1de23efb238cef664d439a22b968d9616340bc81/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%AD%B7%E7%90%86%E5%81%A5%E5%BA%B7%E5%A4%A7%E5%AD%B8/%E7%9F%B3%E7%89%8C%E6%A0%A1%E5%8D%80/buildings/ntunhs-xuesi-2021/entry-detail.png)<br>南面西段近景
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/ntunhs/ntunhs-xuesi-2021/facade-detail-640.webp" alt="南面東段近景" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/1de23efb238cef664d439a22b968d9616340bc81/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%AD%B7%E7%90%86%E5%81%A5%E5%BA%B7%E5%A4%A7%E5%AD%B8/%E7%9F%B3%E7%89%8C%E6%A0%A1%E5%8D%80/buildings/ntunhs-xuesi-2021/facade-detail.png)<br>南面東段近景
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/ntunhs/ntunhs-xuesi-2021/roof-detail-640.webp" alt="南面高處斜視" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/1de23efb238cef664d439a22b968d9616340bc81/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%AD%B7%E7%90%86%E5%81%A5%E5%BA%B7%E5%A4%A7%E5%AD%B8/%E7%9F%B3%E7%89%8C%E6%A0%A1%E5%8D%80/buildings/ntunhs-xuesi-2021/roof-detail.png)<br>南面高處斜視
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 本次北護學思樓｜七根南凸柱完整側返有限補色
 

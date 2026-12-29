@@ -2,9 +2,32 @@
 
 目前1套教學樓曲線列柱入口中央局部模型，4種零件／10實件／8材質。只取七柱、六柱間、三門與近前低階，左右／背部／頂部均為模型裁切；不是完整教學樓或全校完成。尺寸比例估計，FFF切片與實印待驗。
 
-| 中央局部彩色外觀 |  |  |
-|---|---|---|
-| [![七柱三門與弧簷](../../../docs/display/catalog/354711db2458ccb1a15dc1e0-640.webp)](buildings/iktcds-curved-entrance-section/README.md) |  |  |
+## 建築模型圖鑑
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+中央局部彩色外觀
+
+</th>
+<th width="33.33%"></th>
+<th width="33.33%"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../docs/display/table-thumbnails/d80ca271e988fdb52905a9b1.webp" alt="七柱三門與弧簷" width="220">](buildings/iktcds-curved-entrance-section/README.md)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 <details>
 <summary>教學樓曲線列柱入口中央局部：下載與限制</summary>

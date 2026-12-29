@@ -2,9 +2,46 @@
 
 ## 模型預覽
 
-| 前斜視代表圖 | 後斜視 | 右側屋面補色細部 |
-| :---: | :---: | :---: |
-| ![現行前斜視](front-current.webp)<br>前斜視 | ![現行後斜視](rear-current.webp)<br>後斜視 | ![現行右側長翼外向低坡](right-roof-slope.webp)<br>補色細部 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+前斜視代表圖
+
+</th>
+<th width="33.33%" align="center">
+
+後斜視
+
+</th>
+<th width="33.33%" align="center">
+
+右側屋面補色細部
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/4cb4a6c464955fa218e529c3.webp" alt="現行前斜視" width="240">](<front-current.webp>)<br>前斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/808c69a10bd77b32c02f2eb9.webp" alt="現行後斜視" width="240">](<rear-current.webp>)<br>後斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/cf4014a1bb3d30b84df4c41e.webp" alt="現行右側長翼外向低坡" width="240">](<right-roof-slope.webp>)<br>補色細部
+
+</td>
+</tr>
+</tbody>
+</table>
 
 [彩色 3MF](appearance.3mf) · [可編輯 Blender](scene.blend) · [原幾何 STL（不含色）](model.stl) · [逐面驗證](verification.json) · [渲染來源與視角](render-proof.json) · [校驗版本](CHECKSUM-SCOPE.md)
 

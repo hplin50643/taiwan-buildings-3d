@@ -3,10 +3,59 @@
 ## 模型預覽
 
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正面斜視](display/front-current-640.webp)](display/front-current.webp)<br>正面斜視 | [![模型背視（局部截面）](display/rear-current-640.webp)](display/rear-current.webp)<br>模型背視（局部截面） | [![正立面](display/elevation-current-640.webp)](display/elevation-current.webp)<br>正立面 |
-| [![側面](display/side-current-640.webp)](display/side-current.webp)<br>側面 | [![頂視](display/top-current-640.webp)](display/top-current.webp)<br>頂視 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/f2646a9e88a32f64728f6f9e.webp" alt="正面斜視" width="240">](display/front-current.webp)<br>正面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/5e1439819b1b4530bfad45b0.webp" alt="模型背視（局部截面）" width="240">](display/rear-current.webp)<br>模型背視（局部截面）
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/9ccc501c0eaa235cf9600367.webp" alt="正立面" width="240">](display/elevation-current.webp)<br>正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/32252a67343cc07b5b633841.webp" alt="側面" width="240">](display/side-current.webp)<br>側面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/16fa7878dd9669b4bd9d8d26.webp" alt="頂視" width="240">](display/top-current.webp)<br>頂視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 現版 3,422 面包含正面磁磚 286 面、上排玻璃 2 面及中性 3,134 面。只建西向前棟段。
 

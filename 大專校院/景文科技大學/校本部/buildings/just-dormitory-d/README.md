@@ -2,9 +2,36 @@
 
 ## 模型預覽
 
-| ![正面](previews/front.webp) | ![背面](previews/rear.webp) |
-| :---: | :---: |
-| 正面 | 背面（證據不足處簡化） |
+<table width="100%">
+<thead>
+<tr>
+<th width="50%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/8ff463adf3d7d90f9679bae5.webp" alt="正面" width="240">](<previews/front.webp>)
+
+</th>
+<th width="50%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/4ae8e02f26f8653c5800e69e.webp" alt="背面" width="240">](<previews/rear.webp>)
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="50%" align="center">
+
+正面
+
+</td>
+<td width="50%" align="center">
+
+背面（證據不足處簡化）
+
+</td>
+</tr>
+</tbody>
+</table>
 
 公開外觀照片推估的建築微縮研究，非測繪級BIM，也不代表2026即時外觀。
 

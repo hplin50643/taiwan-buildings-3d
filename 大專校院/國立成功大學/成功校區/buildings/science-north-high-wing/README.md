@@ -2,12 +2,92 @@
 
 **局部補色未完成：僅北棟玻璃端塔局部金屬橫格暗灰綠；玻璃、主牆與未知面未完成。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。同項目`science-north-high-wing`／`count_delta=0`，不新增套數。只原高翼，不加入共享低層連接大廳。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![前斜視](display/preview-640.webp)](display/preview.webp)<br>前斜視 | [![後斜視](display/rear-640.webp)](display/rear.webp)<br>後斜視 | [![正面](display/front-640.webp)](display/front.webp)<br>正面 |
-| [![背面](display/back-640.webp)](display/back.webp)<br>背面 | [![西側](display/west-640.webp)](display/west.webp)<br>西側 | [![東側](display/east-640.webp)](display/east.webp)<br>東側 |
-| [![頂視](display/top-640.webp)](display/top.webp)<br>頂視 | [![中下橫格](display/entry-detail-640.webp)](entry-detail.webp)<br>中下橫格 | [![中上橫格](display/facade-detail-640.webp)](facade-detail.webp)<br>中上橫格 |
-| [![未完成屋面](display/roof-detail-640.webp)](display/roof-detail.webp)<br>未完成屋面 |  |  |
+## 模型預覽
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/preview-640.webp" alt="前斜視" width="240">](display/preview.webp)<br>前斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="後斜視" width="240">](display/rear.webp)<br>後斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="正面" width="240">](display/front.webp)<br>正面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/back-640.webp" alt="背面" width="240">](display/back.webp)<br>背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/west-640.webp" alt="西側" width="240">](display/west.webp)<br>西側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/east-640.webp" alt="東側" width="240">](display/east.webp)<br>東側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="頂視" width="240">](display/top.webp)<br>頂視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry-detail-640.webp" alt="中下橫格" width="240">](entry-detail.webp)<br>中下橫格
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/facade-detail-640.webp" alt="中上橫格" width="240">](facade-detail.webp)<br>中上橫格
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/roof-detail-640.webp" alt="未完成屋面" width="240">](display/roof-detail.webp)<br>未完成屋面
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
+
 
 ## 材色範圍
 

@@ -1,11 +1,13 @@
 # 降臨堂｜有限證據配色層（約 2014 主堂）
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+## 模型預覽
+
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| [![有限證據配色正面](display/front-640.webp)](previews/front.webp)<br>有限證據配色正面 | [![有限證據配色背面](display/rear-640.webp)](previews/rear.webp)<br>有限證據配色背面 | [![正立面](display/front-elevation-640.webp)](previews/front-elevation.webp)<br>正立面 |
-| [![後立面](display/rear-elevation-640.webp)](previews/rear-elevation.webp)<br>後立面 | [![左側（−X）](display/side-minus-x-640.webp)](previews/side-minus-x.webp)<br>左側（−X） | [![右側（+X）](display/side-plus-x-640.webp)](previews/side-plus-x.webp)<br>右側（+X） |
-| [![頂視](display/top-640.webp)](previews/top.webp)<br>頂視 | [![正面低視角](display/front-low-640.webp)](previews/front-low.webp)<br>正面低視角 | [![背面低視角](display/rear-low-640.webp)](previews/rear-low.webp)<br>背面低視角 |
-| [![底部](display/underside-640.webp)](previews/underside.webp)<br>底部 |  |  |
+| [<img src="display/front-640.webp" alt="有限證據配色正面" width="240">](previews/front.webp)<br>有限證據配色正面 | [<img src="display/rear-640.webp" alt="有限證據配色背面" width="240">](previews/rear.webp)<br>有限證據配色背面 | [<img src="display/front-elevation-640.webp" alt="正立面" width="240">](previews/front-elevation.webp)<br>正立面 |
+| [<img src="display/rear-elevation-640.webp" alt="後立面" width="240">](previews/rear-elevation.webp)<br>後立面 | [<img src="display/side-minus-x-640.webp" alt="左側（−X）" width="240">](previews/side-minus-x.webp)<br>左側（−X） | [<img src="display/side-plus-x-640.webp" alt="右側（+X）" width="240">](previews/side-plus-x.webp)<br>右側（+X） |
+| [<img src="display/top-640.webp" alt="頂視" width="240">](previews/top.webp)<br>頂視 | [<img src="display/front-low-640.webp" alt="正面低視角" width="240">](previews/front-low.webp)<br>正面低視角 | [<img src="display/rear-low-640.webp" alt="背面低視角" width="240">](previews/rear-low.webp)<br>背面低視角 |
+| [<img src="display/underside-640.webp" alt="底部" width="240">](previews/underside.webp)<br>底部 |  |  |
 
 點縮圖可開啟無失真大圖。[現行模型與圖片校驗](display/preview-proof.json)。
 

@@ -1,15 +1,70 @@
 # 國立臺中教育大學｜民生校區｜中正樓入口段
 
-## 2026-11-18 限定補色版
+## 模型預覽
+
+### 2026-11-18 限定補色版
 
 兩根入口柱的 8 個原三角側面，橘褐磚面代理。本次不增加套數、不改原始 STL 幾何，未補部位不代表實景材色。未實體試印。
 
 [彩色 3MF](model-colored.3mf) · [可編輯 Blend](scene.blend) · [原 STL](model.stl) · [本版 3MF 相容性查核](3MF-COMPATIBILITY-QA.json) · [原建模與場景查核（歷史）](independent-verification.json) · [公開版清單](COLOR-RELEASE-MANIFEST.json) · [SHA256SUMS](SHA256SUMS)
 
-| 現版模型預覽 | 現版模型預覽 | 現版模型預覽 |
-| :---: | :---: | :---: |
-| ![前斜視／正面](previews/color-20261118/front.webp)<br>前斜視／正面 | ![後斜視](previews/rear.webp)<br>後斜視 | ![立面](previews/elevation.webp)<br>立面 |
-| ![頂視](previews/top.webp)<br>頂視 | ![左側](previews/left.webp)<br>左側 | ![右側](previews/right.webp)<br>右側 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+現版模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+現版模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+現版模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/b83a56f40377d15a4111885b.webp" alt="前斜視／正面" width="240">](<previews/color-20261118/front.webp>)<br>前斜視／正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/10138005d5c20c894659d1cf.webp" alt="後斜視" width="240">](<previews/rear.webp>)<br>後斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/7370e01aa48833b9de22a880.webp" alt="立面" width="240">](<previews/elevation.webp>)<br>立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/86287caa0ac401185ec5e154.webp" alt="頂視" width="240">](<previews/top.webp>)<br>頂視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/634969bfd3f525fd0fb2dcc1.webp" alt="左側" width="240">](<previews/left.webp>)<br>左側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/f488733903f9af6a05d7177f.webp" alt="右側" width="240">](<previews/right.webp>)<br>右側
+
+</td>
+</tr>
+</tbody>
+</table>
 
 3MF 交付版僅補一個物件預設材質索引，嚴格 SDK 可讀取並在私有副本改色存回重開；原逐面色值、網格、Blender 與預覽不變。[公開相容化程式](source/normalize_3mf_compat.py)可重做此格式步驟。舊查核僅為建模檔案歷史，本版嚴格互通以新版相容性查核為準。
 
@@ -41,9 +96,38 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| ![實際STL正面](previews/front.webp) ![實際STL背面](previews/rear.webp) |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/f3db81b4f5a94e55e76862d0.webp" alt="實際STL正面" width="240">](<previews/front.webp>) [<img src="../../../../../docs/display/table-thumbnails/10138005d5c20c894659d1cf.webp" alt="實際STL背面" width="240">](<previews/rear.webp>)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 依官方公開實拍自建的局部建築外觀近似模型。不是全棟、不是測繪，也不提供真實建築比例尺。原照片不隨公開包散布。
 

@@ -2,9 +2,36 @@
 
 ## 模型預覽
 
-| ![正面](previews/front.webp) | ![背面](previews/rear.webp) |
-| :---: | :---: |
-| 正面 | 背面（未見部分按詳頁明示簡化） |
+<table width="100%">
+<thead>
+<tr>
+<th width="50%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/559d9fbd86c065ededac25c0.webp" alt="正面" width="240">](<previews/front.webp>)
+
+</th>
+<th width="50%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/513c471edb4c2d68dc171790.webp" alt="背面" width="240">](<previews/rear.webp>)
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="50%" align="center">
+
+正面
+
+</td>
+<td width="50%" align="center">
+
+背面（未見部分按詳頁明示簡化）
+
+</td>
+</tr>
+</tbody>
+</table>
 
 公開外觀影像推估的獨立縮尺建築模型，含底座最長150 mm。不是測繪、竣工圖或同比例全校模型；無可信實際尺寸，故不標示1:N。
 

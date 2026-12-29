@@ -1,9 +1,30 @@
 # 淡江大學 紹謨紀念游泳館｜正面立面截段
 
-|  |
-| :---: |
-| [![正面立面模型](display/front-640.webp)](previews/front.webp) |
-| 正面立面模型 |
+## 模型預覽
+
+<table width="100%">
+<thead>
+<tr>
+<th width="100%" align="center"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="100%" align="center">
+
+[<img src="display/front-640.webp" alt="正面立面模型" width="240">](previews/front.webp)
+
+</td>
+</tr>
+<tr>
+<td width="100%" align="center">
+
+正面立面模型
+
+</td>
+</tr>
+</tbody>
+</table>
 
 
 以淡江官方公開外觀照片為視覺依據的彩色簡化模型；**不是完整游泳館，不是 2026 現況測繪**。本館代號 N，與既有紹謨紀念體育館 SG 模型不同。

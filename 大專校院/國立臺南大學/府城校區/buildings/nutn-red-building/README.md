@@ -1,19 +1,142 @@
 # 國立臺南大學紅樓｜同項目彩色更新
 
-## 彩色模型預覽
+## 模型預覽
+
+### 彩色模型預覽
 
 **原幾何不變：150 × 86 × 48 mm、3142 三角面，原 STL 與建模程式位元組保留；count_delta = 0。** 本次只為既有近似模型補材質，不是重新測繪或增加建築套數。官方舊風情照片未標拍攝日，來源頁更新日不等照片日期；不主張 2026 即時現況或原始漆色復原。
 
-|  |  |  |
-| :---: | :---: | :---: |
-| [![整體](appearance/display/preview-640.webp)](appearance/preview.webp) | [![內院](appearance/display/rear-640.webp)](appearance/rear.webp) | [![正向](appearance/display/front-640.webp)](appearance/front.webp) |
-| 整體 | 內院 | 正向 |
-| [![後部](appearance/display/back-640.webp)](appearance/back.webp) | [![西側](appearance/display/west-640.webp)](appearance/west.webp) | [![東側](appearance/display/east-640.webp)](appearance/east.webp) |
-| 後部 | 西側 | 東側 |
-| [![屋頂](appearance/display/top-640.webp)](appearance/top.webp) | [![入口](appearance/display/entry-detail-640.webp)](appearance/entry-detail.webp) | [![廊帶](appearance/display/corridor-detail-640.webp)](appearance/corridor-detail.webp) |
-| 屋頂 | 入口 | 廊帶 |
-| [![屋面](appearance/display/roof-detail-640.webp)](appearance/roof-detail.webp) |  |  |
-| 屋面 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center"></th>
+<th width="33.33%" align="center"></th>
+<th width="33.33%" align="center"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="appearance/display/preview-640.webp" alt="整體" width="240">](appearance/preview.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="appearance/display/rear-640.webp" alt="內院" width="240">](appearance/rear.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="appearance/display/front-640.webp" alt="正向" width="240">](appearance/front.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+整體
+
+</td>
+<td width="33.33%" align="center">
+
+內院
+
+</td>
+<td width="33.33%" align="center">
+
+正向
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="appearance/display/back-640.webp" alt="後部" width="240">](appearance/back.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="appearance/display/west-640.webp" alt="西側" width="240">](appearance/west.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="appearance/display/east-640.webp" alt="東側" width="240">](appearance/east.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+後部
+
+</td>
+<td width="33.33%" align="center">
+
+西側
+
+</td>
+<td width="33.33%" align="center">
+
+東側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="appearance/display/top-640.webp" alt="屋頂" width="240">](appearance/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="appearance/display/entry-detail-640.webp" alt="入口" width="240">](appearance/entry-detail.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="appearance/display/corridor-detail-640.webp" alt="廊帶" width="240">](appearance/corridor-detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+屋頂
+
+</td>
+<td width="33.33%" align="center">
+
+入口
+
+</td>
+<td width="33.33%" align="center">
+
+廊帶
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="appearance/display/roof-detail-640.webp" alt="屋面" width="240">](appearance/roof-detail.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+屋面
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 點圖可查看無失真的全尺寸 WebP。[現行圖檔與校驗說明](CHECKSUM-SCOPE.md)。
 

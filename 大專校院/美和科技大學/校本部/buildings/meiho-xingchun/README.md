@@ -2,9 +2,42 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 正面<br>![正面](previews/front.webp) | 背面（未見部分按詳頁明示簡化）<br>![背面](previews/rear.webp) |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+正面<br>[<img src="../../../../../docs/display/table-thumbnails/ef2c00b90ead71627acd713f.webp" alt="正面" width="240">](<previews/front.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+背面（未見部分按詳頁明示簡化）<br>[<img src="../../../../../docs/display/table-thumbnails/3bb64fb4fc75e4d2efd3ae37.webp" alt="背面" width="240">](<previews/rear.webp>)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 北校區。這是公开外觀照片推估的可列印建築微縮研究，非測繪級BIM。館名依總務處和招生中心核對；現行網頁不保證照片為2026年。
 

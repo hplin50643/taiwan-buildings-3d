@@ -2,10 +2,63 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![傅鐘鐘亭模型：正面斜視](display/front-640.webp)](display/full/front.webp)<br>**正面斜視** | [![傅鐘鐘亭模型：背面斜視](display/rear-640.webp)](display/full/rear.webp)<br>**背面斜視** | [![傅鐘鐘亭模型：正立面](display/elevation-640.webp)](display/full/elevation.webp)<br>**正立面** |
-| [![傅鐘鐘亭模型：左斜視](display/left_oblique-640.webp)](display/full/left_oblique.webp)<br>**左斜視** | [![傅鐘鐘亭模型：俯視](display/top-640.webp)](display/full/top.webp)<br>**俯視** | &nbsp; |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/a484a4cec2e064abb63df3c6.webp" alt="傅鐘鐘亭模型：正面斜視" width="240">](display/full/front.webp)<br>**正面斜視**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/1e7f75486486e168a01cf091.webp" alt="傅鐘鐘亭模型：背面斜視" width="240">](display/full/rear.webp)<br>**背面斜視**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/b21ba9bb7a235ab6b817a323.webp" alt="傅鐘鐘亭模型：正立面" width="240">](display/full/elevation.webp)<br>**正立面**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/2e5459157d1593c460559b62.webp" alt="傅鐘鐘亭模型：左斜視" width="240">](display/full/left_oblique.webp)<br>**左斜視**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/9e4ee79ee17cad02b3b87c8b.webp" alt="傅鐘鐘亭模型：俯視" width="240">](display/full/top.webp)<br>**俯視**
+
+</td>
+<td width="33.33%" align="center">
+
+&nbsp;
+
+</td>
+</tr>
+</tbody>
+</table>
 
 點選縮圖可開啟 1200×1200 原尺寸無損 WebP。[原始 PNG 歷史存檔](https://github.com/hplin50643/taiwan-buildings-3d/tree/bc0c71c33c20692dc98a0ed9488f4612c48d0689/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-fu-bell-pavilion/previews)保留原始位元組；[簽核時的模型說明](https://github.com/hplin50643/taiwan-buildings-3d/blob/5354ee826e3c86c78b7a437c5a225f45ccb56a22/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E7%B8%BD%E5%8D%80/buildings/ntu-fu-bell-pavilion/README.md)與小圖不變。
 

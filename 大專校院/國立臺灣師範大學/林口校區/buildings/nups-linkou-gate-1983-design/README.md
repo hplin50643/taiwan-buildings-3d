@@ -2,10 +2,31 @@
 
 縮圖採用 WebP，點圖可開啟同角度的原尺寸 WebP。
 
-|  |
-| :---: |
-| [![原設計模型實際渲染](../../../../../docs/display/catalog/nups-linkou-gate-1983-design-640.webp)](preview.webp?raw=true) |
-| 原設計模型實際渲染 |
+## 模型預覽
+
+<table width="100%">
+<thead>
+<tr>
+<th width="100%" align="center"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="100%" align="center">
+
+[<img src="../../../../../docs/display/catalog/nups-linkou-gate-1983-design-640.webp" alt="原設計模型實際渲染" width="240">](preview.webp?raw=true)
+
+</td>
+</tr>
+<tr>
+<td width="100%" align="center">
+
+原設計模型實際渲染
+
+</td>
+</tr>
+</tbody>
+</table>
 
 
 依陳其寛／陳其寛建築師事務所「國立僑生大學先修班大門新建工程」CCCK257 圖組重建。**這是歷史原設計，不是竣工測繪，也不是2026年師大林口校區現況。** 原圖 A1–5、A7–10 為1983年5月，A6銘牌詳圖為6月。師大2023年官方照片可支持巨大頂棚、八柱與兩側磚造門房的建築身分，不證明每個設計細節均照建；現今校名與後加設施未混入歷史版。
@@ -39,14 +60,111 @@
 
 ## 其他實際渲染
 
-|  |  |  |
-| :---: | :---: | :---: |
-| [![背斜視](display/thumbs/rear-640.webp)](rear.webp?raw=true) | [![前立面](display/thumbs/front-640.webp)](front.webp?raw=true) | [![背立面](display/thumbs/back-640.webp)](back.webp?raw=true) |
-| 背斜視 | 前立面 | 背立面 |
-| [![西側](display/thumbs/west-640.webp)](west.webp?raw=true) | [![東側](display/thumbs/east-640.webp)](east.webp?raw=true) | [![頂視](display/thumbs/top-640.webp)](top.webp?raw=true) |
-| 西側 | 東側 | 頂視 |
-| [![井字頂棚局部低視角](display/thumbs/coffer-detail-640.webp)](coffer-detail.webp?raw=true) | [![門房拱廊局部](display/thumbs/portal-detail-640.webp)](portal-detail.webp?raw=true) |  |
-| 井字頂棚局部低視角 | 門房拱廊局部 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center"></th>
+<th width="33.33%" align="center"></th>
+<th width="33.33%" align="center"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/thumbs/rear-640.webp" alt="背斜視" width="240">](rear.webp?raw=true)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/thumbs/front-640.webp" alt="前立面" width="240">](front.webp?raw=true)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/thumbs/back-640.webp" alt="背立面" width="240">](back.webp?raw=true)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+背斜視
+
+</td>
+<td width="33.33%" align="center">
+
+前立面
+
+</td>
+<td width="33.33%" align="center">
+
+背立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/thumbs/west-640.webp" alt="西側" width="240">](west.webp?raw=true)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/thumbs/east-640.webp" alt="東側" width="240">](east.webp?raw=true)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/thumbs/top-640.webp" alt="頂視" width="240">](top.webp?raw=true)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+西側
+
+</td>
+<td width="33.33%" align="center">
+
+東側
+
+</td>
+<td width="33.33%" align="center">
+
+頂視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/thumbs/coffer-detail-640.webp" alt="井字頂棚局部低視角" width="240">](coffer-detail.webp?raw=true)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/thumbs/portal-detail-640.webp" alt="門房拱廊局部" width="240">](portal-detail.webp?raw=true)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+井字頂棚局部低視角
+
+</td>
+<td width="33.33%" align="center">
+
+門房拱廊局部
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 
 七張全模型視角經頂點投影邊界檢查；兩張 detail 是刻意裁切的局部圖，不冒稱全體取景。

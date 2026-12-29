@@ -2,10 +2,59 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![橋上涼亭實際網格預覽](../../../../../docs/display/catalog/979d956b45b4c0a81fa050aa-640.webp)](previews/front-full.webp)<br>正面 | [![正立面](previews/elevation.webp)](previews/elevation-full.webp)<br>正立面 | [![左前斜視](previews/left_oblique.webp)](previews/left_oblique-full.webp)<br>左前斜視 |
-| [![推定背側](previews/rear.webp)](previews/rear-full.webp)<br>推定背側 | [![推定頂面](previews/top.webp)](previews/top-full.webp)<br>推定頂面 |   |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/139f2cb66a3ac6343bcb3320.webp" alt="橋上涼亭實際網格預覽" width="240">](previews/front-full.webp)<br>正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/e25d2d471a09bfe777786eb1.webp" alt="正立面" width="240">](previews/elevation-full.webp)<br>正立面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/c2a3829921fd4f432026996b.webp" alt="左前斜視" width="240">](previews/left_oblique-full.webp)<br>左前斜視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/68244e78f30d0b803e0044a3.webp" alt="推定背側" width="240">](previews/rear-full.webp)<br>推定背側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/e186a62c9387b178828ec7fa.webp" alt="推定頂面" width="240">](previews/top-full.webp)<br>推定頂面
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 **官方多角度照片的全亭外觀近似；八柱／八面為推定，不是測繪復原。** 照片 3、4 各可辨約七根真柱；第八柱與隱藏面依遮擋及規則環圈推估，並非八根都逐一可見。照片中的棕櫚樹幹沒有當成柱子。
 

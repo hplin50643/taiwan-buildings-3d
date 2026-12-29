@@ -4,16 +4,149 @@
 
 十張圖使用既有歷史設計模型。點縮圖可看 1200 × 900 無損 WebP；細部圖刻意局部取景；檔名方向依模型座標，方位以表中名稱為準。中性色為示意，非歷史或現況校準色。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![北側透視](../../../../../docs/display/catalog/4428045613ee96de270dedd9-640.webp)](display/preview.webp) | [![南側透視](display/rear-640.webp)](display/rear.webp) | [![南](display/south-640.webp)](display/south.webp) |
-| 北側透視 | 南側透視 | 南立面 |
-| [![北](display/north-640.webp)](display/north.webp) | [![西](display/west-640.webp)](display/west.webp) | [![東](display/east-640.webp)](display/east.webp) |
-| 北立面 | 西立面 | 東立面 |
-| [![俯視](display/top-640.webp)](display/top.webp) | [![南側窗](display/south-window-detail-640.webp)](display/south-window-detail.webp) | [![北外廊](display/north-corridor-detail-640.webp)](display/north-corridor-detail.webp) |
-| 屋頂俯視 | 南側凸窗／窗台 | 北外廊 |
-| [![樓梯](display/stair-detail-640.webp)](display/stair-detail.webp) |  |  |
-| 端部樓梯 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/catalog/4428045613ee96de270dedd9-640.webp" alt="北側透視" width="240">](display/preview.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="南側透視" width="240">](display/rear.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/south-640.webp" alt="南" width="240">](display/south.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+北側透視
+
+</td>
+<td width="33.33%" align="center">
+
+南側透視
+
+</td>
+<td width="33.33%" align="center">
+
+南立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/north-640.webp" alt="北" width="240">](display/north.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/west-640.webp" alt="西" width="240">](display/west.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/east-640.webp" alt="東" width="240">](display/east.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+北立面
+
+</td>
+<td width="33.33%" align="center">
+
+西立面
+
+</td>
+<td width="33.33%" align="center">
+
+東立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="俯視" width="240">](display/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/south-window-detail-640.webp" alt="南側窗" width="240">](display/south-window-detail.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/north-corridor-detail-640.webp" alt="北外廊" width="240">](display/north-corridor-detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+屋頂俯視
+
+</td>
+<td width="33.33%" align="center">
+
+南側凸窗／窗台
+
+</td>
+<td width="33.33%" align="center">
+
+北外廊
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/stair-detail-640.webp" alt="樓梯" width="240">](display/stair-detail.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+端部樓梯
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 範圍與檔案
 

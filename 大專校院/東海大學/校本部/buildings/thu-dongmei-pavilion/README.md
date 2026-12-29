@@ -4,10 +4,59 @@
 
 縮圖採 WebP；點圖可開啟原尺寸無失真 WebP。原始 PNG 僅保存在下方連結的固定歷史版本，供核對。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![真實最終網格前斜視](../../../../../docs/display/catalog/6f4a091941e7804733707fa7-640.webp)](previews/front.webp)<br>真實最終網格前斜視 | [![後方透視](display/rear-640.webp)](previews/rear.webp)<br>後方透視 | [![開放長邊立面](display/elevation-640.webp)](previews/elevation.webp)<br>開放長邊立面 |
-| [![屋頂俯視](display/top-640.webp)](previews/top.webp)<br>屋頂俯視 | [![短邊月洞正立面](display/left_oblique-640.webp)](previews/left_oblique.webp)<br>短邊月洞正立面 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/954291c2dbaa54d30fcfd394.webp" alt="真實最終網格前斜視" width="240">](previews/front.webp)<br>真實最終網格前斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/72c5405f8d83b880460fb85d.webp" alt="後方透視" width="240">](previews/rear.webp)<br>後方透視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/c865a72b37cb546cb7e7d980.webp" alt="開放長邊立面" width="240">](previews/elevation.webp)<br>開放長邊立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/b995d9d98eb3832ba4ac2913.webp" alt="屋頂俯視" width="240">](previews/top.webp)<br>屋頂俯視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/41c479ec61b667dcf6e9da28.webp" alt="短邊月洞正立面" width="240">](previews/left_oblique.webp)<br>短邊月洞正立面
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 以東海大學官方牧場相簿與兩位獨立攝影者的2017–2019照片，建立東海湖旁的**完整東美亭外觀**，不是金門同名八角亭，也不是東海兩座鐘樓。校區沿用既有圖鑑「校本部」分類；活動頁亦稱二校東美亭。
 

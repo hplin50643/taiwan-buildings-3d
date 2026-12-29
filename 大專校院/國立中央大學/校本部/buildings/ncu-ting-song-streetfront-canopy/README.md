@@ -4,11 +4,72 @@
 
 五張圖使用 640 px WebP 縮圖，可點選全尺寸無失真 WebP。[圖檔及重繪校驗](qa/preview-webp.json) · [縮圖校驗](previews/thumbnail-proof.json)
 
-| [![實際模型街側斜視](previews/front-640.webp)](previews/front.webp) | [![截斷後側](previews/rear-640.webp)](previews/rear.webp) | [![街側正立面](previews/elevation-640.webp)](previews/elevation.webp) |
-| :---: | :---: | :---: |
-| 實際模型街側斜視 | 截斷後側 | 街側正立面 |
-| [![俯視](previews/top-640.webp)](previews/top.webp) | [![左斜視](previews/left_oblique-640.webp)](previews/left_oblique.webp) |  |
-| 俯視 | 左斜視 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/c1559d23fe46e4dd3f75e94f.webp" alt="實際模型街側斜視" width="240">](previews/front.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/1a8373f5c168dc1575123e16.webp" alt="截斷後側" width="240">](previews/rear.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/7cc8ec70b7b46da0966addd5.webp" alt="街側正立面" width="240">](previews/elevation.webp)
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+實際模型街側斜視
+
+</td>
+<td width="33.33%" align="center">
+
+截斷後側
+
+</td>
+<td width="33.33%" align="center">
+
+街側正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/95d9bebc2766dd58a5774538.webp" alt="俯視" width="240">](previews/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/c05684d6f2f29ca4777dbc57.webp" alt="左斜視" width="240">](previews/left_oblique.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+俯視
+
+</td>
+<td width="33.33%" align="center">
+
+左斜視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 **限定街側長棚、紅磚候車區、單一寬階梯、ATM 門面及最右開放框跨；不是完整聽松台、觀景平台或機車停車場。** 依 2020 年官方實景擬合，未測繪，也不宣稱反映 2026 現況。
 

@@ -2,13 +2,52 @@
 
 依臺中市文化資產處公開圖照建立的五跨長立面研究模型，**不是完整銘賢堂**。包含中央格柵門、兩側各二跨紅磚高窗、六道灰色結構直線、簷口、向較短屋脊收窄的前屋坡與簡化台基。來源照片拍攝日期未標示，不聲稱為2026年現況。
 
-## 實際網格預覽
+## 模型預覽
+
+### 實際網格預覽
 
 點擊縮圖可開啟同角度、原尺寸的無失真 WebP。
 
-| 主視角 | 正立面 | 俯視 |
-|---|---|---|
-| [![實際模型](../../../../../docs/display/catalog/thu-mingxian-courtyard-facade-segment-640.webp)](previews/front.webp?raw=true)<br>實際模型 | [![正立面](display/front_elevation-640.webp)](previews/front_elevation.webp?raw=true)<br>正立面 | [![俯視](display/top-640.webp)](previews/top.webp?raw=true)<br>俯視 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+主視角
+
+</th>
+<th width="33.33%">
+
+正立面
+
+</th>
+<th width="33.33%">
+
+俯視
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/catalog/thu-mingxian-courtyard-facade-segment-640.webp" alt="實際模型" width="240">](previews/front.webp?raw=true)<br>實際模型
+
+</td>
+<td width="33.33%">
+
+[<img src="display/front_elevation-640.webp" alt="正立面" width="240">](previews/front_elevation.webp?raw=true)<br>正立面
+
+</td>
+<td width="33.33%">
+
+[<img src="display/top-640.webp" alt="俯視" width="240">](previews/top.webp?raw=true)<br>俯視
+
+</td>
+</tr>
+</tbody>
+</table>
 
 [人工背截面](previews/rear.webp) · [左端](previews/left_end.webp) · [格柵局部](previews/entry_detail.webp)
 

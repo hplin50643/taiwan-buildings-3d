@@ -4,9 +4,38 @@
 
 以下為本包模型的實際渲染。以 WebP 顯示縮圖；點圖可開啟原尺寸 WebP，原檔保留供既有校驗。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![前側預覽](../../../../../docs/display/catalog/911bf395388d7b1553f3a4b4-640.webp)](previews/front.webp) |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/2da8e0f2fe753a8d0075bc0f.webp" alt="前側預覽" width="240">](previews/front.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 **新建、來源限定的局部展示模型，不是整棟復原。** 主體依官方 PDF 第 13 頁空拍；2017 年 Cowky 地面照片補充窗格與色彩。兩份照片的入口上罩版本不同，本模型明確採空拍的垂直條狀罩，未混搭舊紅色布條。不是 2026 現況認證。
 

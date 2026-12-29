@@ -4,12 +4,97 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![總覽](../../../../../docs/display/catalog/f15e1027dc4b3f4ef7acd703-640.webp)](preview.webp)<br>**總覽** | [![背側](display/rear-640.webp)](rear.webp)<br>**背側** | [![正面](display/front-640.webp)](front.webp)<br>**正面** |
-| [![背面](display/back-640.webp)](back.webp)<br>**背面** | [![西側](display/west-640.webp)](west.webp)<br>**西側** | [![東側](display/east-640.webp)](east.webp)<br>**東側** |
-| [![頂面](display/top-640.webp)](top.webp)<br>**頂面** | [![框前皮與入口](display/entry-detail-640.webp)](entry-detail.webp)<br>**框前皮與入口** | [![斜邊階梯帽](display/facade-detail-640.webp)](facade-detail.webp)<br>**斜邊階梯帽** |
-| [![原屋頂及側面](display/roof-detail-640.webp)](roof-detail.webp)<br>**原屋頂及側面** | &nbsp; | &nbsp; |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/catalog/f15e1027dc4b3f4ef7acd703-640.webp" alt="總覽" width="240">](preview.webp)<br>**總覽**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="背側" width="240">](rear.webp)<br>**背側**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="正面" width="240">](front.webp)<br>**正面**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/back-640.webp" alt="背面" width="240">](back.webp)<br>**背面**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/west-640.webp" alt="西側" width="240">](west.webp)<br>**西側**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/east-640.webp" alt="東側" width="240">](east.webp)<br>**東側**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="頂面" width="240">](top.webp)<br>**頂面**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry-detail-640.webp" alt="框前皮與入口" width="240">](entry-detail.webp)<br>**框前皮與入口**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/facade-detail-640.webp" alt="斜邊階梯帽" width="240">](facade-detail.webp)<br>**斜邊階梯帽**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/roof-detail-640.webp" alt="原屋頂及側面" width="240">](roof-detail.webp)<br>**原屋頂及側面**
+
+</td>
+<td width="33.33%" align="center">
+
+&nbsp;
+
+</td>
+<td width="33.33%" align="center">
+
+&nbsp;
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## 材色範圍
 同 `ntue-gym` 原項目，same-item、count_delta=0。**3794原三角面、STL與build_model.py字節不變**。不切面，不改框形或新增金字。原公開包沒有OBJ，不因code可輸出而假稱保留。

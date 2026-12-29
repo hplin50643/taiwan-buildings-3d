@@ -2,10 +2,10 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| 正面<br>[![正面](display/front-640.webp)](display/full/front.webp) | 左面<br>[![左面](display/left-640.webp)](display/full/left.webp) | 右面<br>[![右面](display/right-640.webp)](display/full/right.webp) |
-| 背面<br>[![背面](display/rear-640.webp)](display/full/rear.webp) | 頂面<br>[![頂面](display/top-640.webp)](display/full/top.webp) |  |
+| 正面<br>[<img src="display/front-640.webp" alt="正面" width="240">](display/full/front.webp) | 左面<br>[<img src="display/left-640.webp" alt="左面" width="240">](display/full/left.webp) | 右面<br>[<img src="display/right-640.webp" alt="右面" width="240">](display/full/right.webp) |
+| 背面<br>[<img src="display/rear-640.webp" alt="背面" width="240">](display/full/rear.webp) | 頂面<br>[<img src="display/top-640.webp" alt="頂面" width="240">](display/full/top.webp) |  |
 
 五個角度與主頁共用同一組現行補色模型圖。點圖可開啟原尺寸無失真 WebP。五張已簽核 PNG 保留在固定歷史版本；目前使用同像素 WebP。 [現行校驗碼](SHA256SUMS) · [縮圖核對](display/preview-proof.json) · [原尺寸校驗與保留範圍](PREVIEW-CHECKSUM-SCOPE.md)。
 

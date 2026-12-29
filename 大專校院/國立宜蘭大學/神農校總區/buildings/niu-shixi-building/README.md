@@ -6,11 +6,72 @@
 
 七個視角皆取自 2026-11-13 窗側有限補色版。點圖可開全尺寸無失真 WebP。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正斜視](display/front-640.webp)](display/front.webp)<br>**正斜視** | [![原參考角度](display/source-angle-640.webp)](display/source-angle.webp)<br>**原參考角度** | [![正立面](display/elevation-640.webp)](display/elevation.webp)<br>**正立面** |
-| [![背向](display/rear-640.webp)](display/rear.webp)<br>**背向** | [![俯視](display/top-640.webp)](display/top.webp)<br>**俯視** | [![左側](display/left-640.webp)](display/left.webp)<br>**左側** |
-| [![右側](display/right-640.webp)](display/right.webp)<br>**右側** |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/7d97d556710324cf4bafd041.webp" alt="正斜視" width="240">](display/front.webp)<br>**正斜視**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/5c2506773ef97540d0d5c525.webp" alt="原參考角度" width="240">](display/source-angle.webp)<br>**原參考角度**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/b7c856c78a67366a9206c810.webp" alt="正立面" width="240">](display/elevation.webp)<br>**正立面**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/f288681bedb0b5f1e2a1095d.webp" alt="背向" width="240">](display/rear.webp)<br>**背向**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/12887e858a77991f6d06487f.webp" alt="俯視" width="240">](display/top.webp)<br>**俯視**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/c0cc4a4c1bc4fa315c66cac3.webp" alt="左側" width="240">](display/left.webp)<br>**左側**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/4c704e5d31b734dfd8bddf43.webp" alt="右側" width="240">](display/right.webp)<br>**右側**
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 下載與模型範圍
 

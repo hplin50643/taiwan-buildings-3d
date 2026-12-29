@@ -5,10 +5,59 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 正面<br>[![正面](display/front-640.webp)](display/full/front.webp) | 背面<br>[![背面](display/rear-640.webp)](display/full/rear.webp) | 正立面<br>[![正立面](display/elevation-640.webp)](display/full/elevation.webp) |
-| 左斜視<br>[![左斜視](display/left_oblique-640.webp)](display/full/left_oblique.webp) | 俯視<br>[![俯視](display/top-640.webp)](display/full/top.webp) |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+正面<br>[<img src="../../../../../docs/display/table-thumbnails/221b8761ed4c69690c6dc7dd.webp" alt="正面" width="240">](display/full/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+背面<br>[<img src="../../../../../docs/display/table-thumbnails/237fda27f905657d3d5f26a3.webp" alt="背面" width="240">](display/full/rear.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+正立面<br>[<img src="../../../../../docs/display/table-thumbnails/8453931c5b856b937181d23f.webp" alt="正立面" width="240">](display/full/elevation.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+左斜視<br>[<img src="../../../../../docs/display/table-thumbnails/eccc88887f93c1f2ec9fb2aa.webp" alt="左斜視" width="240">](display/full/left_oblique.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+俯視<br>[<img src="../../../../../docs/display/table-thumbnails/637f34991ee0a6aed5d545cd.webp" alt="俯視" width="240">](display/full/top.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 檔案與範圍
 - 下載：[STL](model.stl)｜[3MF](model.3mf)｜[Blender](scene.blend)｜[SHA-256 校驗清單](CHECKSUMS.sha256)｜[WebP 驗證程式](verify_full_webp.py)

@@ -12,12 +12,97 @@
 
 下列十張縮圖來自撤色勘誤後的現行模型，不是歷史版本。點圖可開啟對應原尺寸 WebP；原 PNG 與其校驗證據保留。[現行檔案校驗碼](SHA256SUMS) · [縮圖核對](display/preview-proof.json)。
 
-| 預覽 | 背斜視 | 正面 |
-|---|---|---|
-| [![預覽](display/preview-640.webp)](preview.webp) | [![背斜視](display/rear-640.webp)](rear.webp) | [![正面](display/front-640.webp)](front.webp) |
-| [![背面](display/back-640.webp)](back.webp) | [![西側](display/west-640.webp)](west.webp) | [![東側](display/east-640.webp)](east.webp) |
-| [![頂視](display/top-640.webp)](top.webp) | [![入口](display/entry-detail-640.webp)](entry-detail.webp) | [![側格](display/corridor-detail-640.webp)](corridor-detail.webp) |
-| [![冠部](display/roof-detail-640.webp)](roof-detail.webp) | 原幾何保留 | 未證面中性 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+預覽
+
+</th>
+<th width="33.33%">
+
+背斜視
+
+</th>
+<th width="33.33%">
+
+正面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="display/preview-640.webp" alt="預覽" width="240">](preview.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/rear-640.webp" alt="背斜視" width="240">](rear.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/front-640.webp" alt="正面" width="240">](front.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/back-640.webp" alt="背面" width="240">](back.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/west-640.webp" alt="西側" width="240">](west.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/east-640.webp" alt="東側" width="240">](east.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/top-640.webp" alt="頂視" width="240">](top.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/entry-detail-640.webp" alt="入口" width="240">](entry-detail.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/corridor-detail-640.webp" alt="側格" width="240">](corridor-detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/roof-detail-640.webp" alt="冠部" width="240">](roof-detail.webp)
+
+</td>
+<td width="33.33%">
+
+原幾何保留
+
+</td>
+<td width="33.33%">
+
+未證面中性
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## 歷史原版說明
 

@@ -3,10 +3,59 @@
 ## 模型預覽
 
 
-| 新版模型預覽 | 新版模型預覽 | 新版模型預覽 |
-| :---: | :---: | :---: |
-| [![前](display/front.webp)](display/front.webp) | [![左](display/left.webp)](display/left.webp) | [![右](display/right.webp)](display/right.webp) |
-| [![後](display/rear.webp)](display/rear.webp) | [![頂](display/top.webp)](display/top.webp) |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+新版模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+新版模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+新版模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/01bebbf59d6961604dc9e52d.webp" alt="前" width="240">](display/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/44e9ee45bae79f516e6a0a3b.webp" alt="左" width="240">](display/left.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/7222615c219e63bad9c06ffb.webp" alt="右" width="240">](display/right.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/18e3f2c3ed53d98eb5554126.webp" alt="後" width="240">](display/rear.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/344530cbe6fc8872b3dc80cc.webp" alt="頂" width="240">](display/top.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 第二批獨立外觀模型；校區：勝利校區。不是全校完成。尺寸含底座：150 × 76 × 34 mm；最長邊150 mm，各件獨立比例。
 

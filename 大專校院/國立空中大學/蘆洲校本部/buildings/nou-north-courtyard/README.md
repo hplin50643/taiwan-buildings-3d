@@ -2,11 +2,72 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![北院正面](../../../../../docs/display/catalog/260c4e4f23dcb9c4bc934554-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E7%A9%BA%E4%B8%AD%E5%A4%A7%E5%AD%B8/%E8%98%86%E6%B4%B2%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nou-north-courtyard/previews/front.png)<br>正面 actual STL | [![北院背面](display/rear-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E7%A9%BA%E4%B8%AD%E5%A4%A7%E5%AD%B8/%E8%98%86%E6%B4%B2%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nou-north-courtyard/previews/rear.png)<br>背面 actual STL | [![頂視](display/top-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E7%A9%BA%E4%B8%AD%E5%A4%A7%E5%AD%B8/%E8%98%86%E6%B4%B2%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nou-north-courtyard/previews/top.png)<br>頂視 |
-| [![側向](display/side-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E7%A9%BA%E4%B8%AD%E5%A4%A7%E5%AD%B8/%E8%98%86%E6%B4%B2%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nou-north-courtyard/previews/side.png)<br>側向 | [![正立面](display/front_elevation-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E7%A9%BA%E4%B8%AD%E5%A4%A7%E5%AD%B8/%E8%98%86%E6%B4%B2%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nou-north-courtyard/previews/front_elevation.png)<br>正立面 | [![正門近圖](display/gate_detail-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E7%A9%BA%E4%B8%AD%E5%A4%A7%E5%AD%B8/%E8%98%86%E6%B4%B2%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nou-north-courtyard/previews/gate_detail.png)<br>正門近圖 |
-| [![柱廊視角](display/courtyard_detail-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E7%A9%BA%E4%B8%AD%E5%A4%A7%E5%AD%B8/%E8%98%86%E6%B4%B2%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nou-north-courtyard/previews/courtyard_detail.png)<br>柱廊視角 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/196d410eb40a0f612330ad9c.webp" alt="北院正面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E7%A9%BA%E4%B8%AD%E5%A4%A7%E5%AD%B8/%E8%98%86%E6%B4%B2%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nou-north-courtyard/previews/front.png)<br>正面 actual STL
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/b9afb13c1433323464e18634.webp" alt="北院背面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E7%A9%BA%E4%B8%AD%E5%A4%A7%E5%AD%B8/%E8%98%86%E6%B4%B2%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nou-north-courtyard/previews/rear.png)<br>背面 actual STL
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/6a132c5d9bd0ce3e20352064.webp" alt="頂視" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E7%A9%BA%E4%B8%AD%E5%A4%A7%E5%AD%B8/%E8%98%86%E6%B4%B2%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nou-north-courtyard/previews/top.png)<br>頂視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/c1e5462cd3b27e002a13d32d.webp" alt="側向" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E7%A9%BA%E4%B8%AD%E5%A4%A7%E5%AD%B8/%E8%98%86%E6%B4%B2%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nou-north-courtyard/previews/side.png)<br>側向
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/15b0e7e218b63f278ba52cde.webp" alt="正立面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E7%A9%BA%E4%B8%AD%E5%A4%A7%E5%AD%B8/%E8%98%86%E6%B4%B2%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nou-north-courtyard/previews/front_elevation.png)<br>正立面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/549328ff20d6694e8db2c7b3.webp" alt="正門近圖" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E7%A9%BA%E4%B8%AD%E5%A4%A7%E5%AD%B8/%E8%98%86%E6%B4%B2%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nou-north-courtyard/previews/gate_detail.png)<br>正門近圖
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/f9fc5bb7192b1cd9ea53de49.webp" alt="柱廊視角" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/20ffd380182f97b27c2bab655c5842bf1ddc08d0/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E7%A9%BA%E4%B8%AD%E5%A4%A7%E5%AD%B8/%E8%98%86%E6%B4%B2%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/nou-north-courtyard/previews/courtyard_detail.png)<br>柱廊視角
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 WebP 展示圖可點開原凍結版本的同角度大圖；[展示與原圖核對](display/render-proof.json)保留實際渲染證據。
 

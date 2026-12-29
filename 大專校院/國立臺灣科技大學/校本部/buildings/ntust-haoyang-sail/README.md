@@ -2,12 +2,92 @@
 
 **內背、厚側、斜撐、混色雨棚與未知面未完成分色。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。只原風帆外皮，不是全浩揚大樓或全色完成。
 
-| 總覽 | 背側 | 正面 |
-|---|---|---|
-|![總覽](preview.webp)|![背側](rear.webp)|![正面](front.webp)|
-|![背面](back.webp)|![西側](west.webp)|![東側](east.webp)|
-|![頂面](top.webp)|![下拱與階](entry-detail.webp)|![曲外皮](facade-detail.webp)|
-|![原邊界與階近景](roof-detail.webp)|||
+## 模型預覽
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+總覽
+
+</th>
+<th width="33.33%">
+
+背側
+
+</th>
+<th width="33.33%">
+
+正面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/31a8602e41e0ed7b9d73032c.webp" alt="總覽" width="240">](<preview.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/187aa6c3d8751e0ddcbff090.webp" alt="背側" width="240">](<rear.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/969680d5b1e78b36dbf0c37b.webp" alt="正面" width="240">](<front.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/0dc2ed872567e6f5df41ff0a.webp" alt="背面" width="240">](<back.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/bb9dd7f21504d0b1cf069c6c.webp" alt="西側" width="240">](<west.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/7bf9b6ad8f843e0f594f25ce.webp" alt="東側" width="240">](<east.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/599acbd24ebb3fcd8a1928fc.webp" alt="頂面" width="240">](<top.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/51d2fbb6c982e080f1619ec2.webp" alt="下拱與階" width="240">](<entry-detail.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/ec5f42a698b23071c4c040b7.webp" alt="曲外皮" width="240">](<facade-detail.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/dd3aa2f6c207015da8a0208a.webp" alt="原邊界與階近景" width="240">](<roof-detail.webp>)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
+
 
 ## 材色範圍
 同 `ntust-haoyang-sail` 原項目，same-item、count_delta=0。**原5600三角面、STL與build_model.py字節不變；原公開包無OBJ，未聲稱保留不存在原件**，無切面／重造／新增穿孔。外皮1300面銀白，其餘4300面中性。

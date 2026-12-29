@@ -4,9 +4,46 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 正面<br>[![正面](display/front-current-640.webp)](display/front-current.webp) | 背面<br>[![背面](display/rear-current-640.webp)](display/rear-current.webp) | 正立面<br>[![正立面](display/elevation-current-640.webp)](display/elevation-current.webp) |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+正面<br>[<img src="../../../docs/display/table-thumbnails/ac41a65dfd1499b37f03d0ab.webp" alt="正面" width="240">](display/front-current.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+背面<br>[<img src="../../../docs/display/table-thumbnails/8a99a30284e3795393b464f1.webp" alt="背面" width="240">](display/rear-current.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+正立面<br>[<img src="../../../docs/display/table-thumbnails/066249a6e060979bc9b1bac2.webp" alt="正立面" width="240">](display/elevation-current.webp)
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## 建築識別與來源
 

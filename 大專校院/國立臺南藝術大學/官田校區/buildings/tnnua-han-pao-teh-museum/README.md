@@ -4,10 +4,59 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| ![凸盒正面與右鄰陽臺](facade-layout-v2/previews/front.webp)<br>凸盒正面與右鄰陽臺 | ![左側外梯](facade-layout-v2/previews/stairs.webp)<br>左側外梯向模型正面上升 | ![外梯上端門](facade-layout-v2/previews/stair-door.webp)<br>外梯上端門板 |
-| ![後面](facade-layout-v2/previews/rear.webp)<br>後面 | ![頂視](facade-layout-v2/previews/top.webp)<br>頂視 | |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/b9d7d0c17652e81f2ac6a4a0.webp" alt="凸盒正面與右鄰陽臺" width="240">](<facade-layout-v2/previews/front.webp>)<br>凸盒正面與右鄰陽臺
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/e91e16fb20c0b5c086e79952.webp" alt="左側外梯" width="240">](<facade-layout-v2/previews/stairs.webp>)<br>左側外梯向模型正面上升
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/539521f3345e5c64b2568840.webp" alt="外梯上端門" width="240">](<facade-layout-v2/previews/stair-door.webp>)<br>外梯上端門板
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/739e82bc73b9aa58c9f0ff72.webp" alt="後面" width="240">](<facade-layout-v2/previews/rear.webp>)<br>後面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/6b9490d99552907409976c90.webp" alt="頂視" width="240">](<facade-layout-v2/previews/top.webp>)<br>頂視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [STL](facade-layout-v2/model-v2.stl) · [彩色 3MF](facade-layout-v2/model.3mf) · [可編輯 Blender](facade-layout-v2/scene.blend) · [範圍、驗證與重建](facade-layout-v2/README.md) · [原公開來源記錄](sources.json)
 

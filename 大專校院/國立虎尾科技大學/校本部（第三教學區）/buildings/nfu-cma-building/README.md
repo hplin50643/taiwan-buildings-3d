@@ -2,10 +2,59 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![前側](../../../../../docs/display/catalog/44cb6bc185f2843fd54397d5-640.webp)](previews/front.webp?raw=true)<br>前側 | [![後側](previews/display-webp/rear-640.webp)](previews/rear.webp?raw=true)<br>後側 | [![正立面](previews/display-webp/elevation-640.webp)](previews/elevation.webp?raw=true)<br>正立面 |
-| [![俯視](previews/display-webp/top-640.webp)](previews/top.webp?raw=true)<br>俯視 | [![斜視](previews/display-webp/left_oblique-640.webp)](previews/left_oblique.webp?raw=true)<br>另一側斜視 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/ea4238ef099d3943f7878c33.webp" alt="前側" width="240">](previews/front.webp?raw=true)<br>前側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/a32d0b7bc2a3cff905c67cc1.webp" alt="後側" width="240">](previews/rear.webp?raw=true)<br>後側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/42585eafb89a7ba47c3e1bd4.webp" alt="正立面" width="240">](previews/elevation.webp?raw=true)<br>正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/7efccc59e34713223c266c28.webp" alt="俯視" width="240">](previews/top.webp?raw=true)<br>俯視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/fb570afa15dc32e152378e60.webp" alt="斜視" width="240">](previews/left_oblique.webp?raw=true)<br>另一側斜視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 點選 WebP 縮圖可開啟同一視角的 1200 × 1200 無失真 WebP，解碼後與原 PNG 的 RGBA 像素完全相同。
 

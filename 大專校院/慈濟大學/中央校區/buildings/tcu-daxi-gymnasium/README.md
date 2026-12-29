@@ -2,11 +2,80 @@
 
 ## 模型預覽
 
-| 視角一 | 視角二 | 視角三 |
-|---|---|---|
-| [![入口](previews/front-640.webp)](previews/front.webp "放大：入口")<br>入口 | [![完整斜角](previews/oblique-640.webp)](previews/oblique.webp "放大：完整斜角")<br>完整斜角 | [![道路側](previews/east-640.webp)](previews/east.webp "放大：道路側")<br>道路側 |
-| [![操場側](previews/west-640.webp)](previews/west.webp "放大：操場側")<br>操場側 | [![西南端](previews/south-640.webp)](previews/south.webp "放大：西南端")<br>西南端 | [![屋頂全貌](previews/top-640.webp)](previews/top.webp "放大：屋頂全貌")<br>屋頂全貌 |
-| [![入口細節](previews/front-detail-640.webp)](previews/front-detail.webp "放大：入口細節")<br>入口細節 | [![停車棚斜角](previews/road-detail-640.webp)](previews/road-detail.webp "放大：停車棚斜角")<br>停車棚斜角 | [![屋頂斜角](previews/roof-oblique-640.webp)](previews/roof-oblique.webp "放大：屋頂斜角")<br>屋頂斜角 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+視角一
+
+</th>
+<th width="33.33%">
+
+視角二
+
+</th>
+<th width="33.33%">
+
+視角三
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/22a80a45d5d5b2f8511e9d0e.webp" alt="入口" width="240">](previews/front.webp "放大：入口")<br>入口
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/3ac720748ddf3c98847c8e7e.webp" alt="完整斜角" width="240">](previews/oblique.webp "放大：完整斜角")<br>完整斜角
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/81ecef25c0449939cdabe581.webp" alt="道路側" width="240">](previews/east.webp "放大：道路側")<br>道路側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/ac9bb079fb8f6f0cead5f19f.webp" alt="操場側" width="240">](previews/west.webp "放大：操場側")<br>操場側
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/88449d0f517ebc280481539b.webp" alt="西南端" width="240">](previews/south.webp "放大：西南端")<br>西南端
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/342ff77e6bcdd089393737f7.webp" alt="屋頂全貌" width="240">](previews/top.webp "放大：屋頂全貌")<br>屋頂全貌
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/f4d6b0607bf588048b005200.webp" alt="入口細節" width="240">](previews/front-detail.webp "放大：入口細節")<br>入口細節
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/c6cfa15d23ba31f09eb9b148.webp" alt="停車棚斜角" width="240">](previews/road-detail.webp "放大：停車棚斜角")<br>停車棚斜角
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/abb3c0cdd1f94c477d492f3d.webp" alt="屋頂斜角" width="240">](previews/roof-oblique.webp "放大：屋頂斜角")<br>屋頂斜角
+
+</td>
+</tr>
+</tbody>
+</table>
 
 一座完整館舍：東北低入口翼、西南高球場主館，以及道路側兩排**開放停車棚**。這不是介仁校區合心樓，也不是全校模型。
 

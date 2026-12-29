@@ -2,10 +2,59 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![入口正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>入口正面 | [![花園側](appearance/display/left-640.webp)](appearance/previews/left.webp)<br>花園側 | [![東側](appearance/display/right-640.webp)](appearance/previews/right.webp)<br>東側 |
-| [![背面](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面 | [![俯視](appearance/display/top-640.webp)](appearance/previews/top.webp)<br>俯視 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/2865e1c9cf22755e4b9b7670.webp" alt="入口正面" width="240">](appearance/previews/front.webp)<br>入口正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/a22ea16503ab72ea268b952b.webp" alt="花園側" width="240">](appearance/previews/left.webp)<br>花園側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/4ac06dfebf0ee4aa1e353b85.webp" alt="東側" width="240">](appearance/previews/right.webp)<br>東側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/1abff47c75c1e3b439cca024.webp" alt="背面" width="240">](appearance/previews/rear.webp)<br>背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/8233a19556de49910bcc7f8d.webp" alt="俯視" width="240">](appearance/previews/top.webp)<br>俯視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 可點縮圖開啟無失真大圖。[現行重繪與像素校驗](appearance/display/preview-proof.json)。
 

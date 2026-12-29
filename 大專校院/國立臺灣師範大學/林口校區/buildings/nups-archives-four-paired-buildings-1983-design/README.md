@@ -8,18 +8,99 @@
 
 REAR-PLATFORM-SOURCE-QA為來源階段pending快照，最終完成品另審。qa/rear-platform-previous及original-classification-version原樣保留，下文85面等數字僅原版本歷史。
 
+## 模型預覽
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+全群
+
+</th>
+<th width="33.33%">
+
+背側
+
+</th>
+<th width="33.33%">
+
+窗列側
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/835915d2c9b23ec5f7a8549f.webp" alt="總覽" width="240">](<preview.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/e882c291f3db6f8ec4d01950.webp" alt="背側" width="240">](<rear.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/1d70c5ff2fa56efc7ccde801.webp" alt="窗列側" width="240">](<front.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/ccaf0d6295a636e8377d0a0e.webp" alt="露台側" width="240">](<back.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/f939c89d15909a6eaf02a37f.webp" alt="左端" width="240">](<west.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/ae58021b230129c9892be7ba.webp" alt="右端" width="240">](<east.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/4d1c605e9c8edf77381fbceb.webp" alt="頂面" width="240">](<top.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/b6f4c88ebdd931cb2579678c.webp" alt="第一組露台" width="240">](<entry-detail.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/c9c80ce590a34bf7bf30f6b3.webp" alt="第二組露台" width="240">](<facade-detail.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/4fc77f2660f8726952567b8b.webp" alt="第三四組露台" width="240">](<roof-detail.webp>)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
+
 ## 原版歷史說明
 
 # 僑大檔案室四組雙拼｜1983 露台設計色示意
 
 **1983 設計色示意，非竣工或現況實色。** 僅八個完整露台上表面85原三角依A1「尺二紅方磚」採名義紅色族 #A45F4C；A2同處「尺三磁方磚」文字異文保留。其他16483面保持原七材指派與RGB，仍為歷史展示示意，不是本次新證實的實色。partial_color_incomplete=true、fully_colored_exterior=false。原版不是單色，本次只追加局部設計色，未試印。
 
-| 全群 | 背側 | 窗列側 |
-|---|---|---|
-|![總覽](preview.webp)|![背側](rear.webp)|![窗列側](front.webp)|
-|![露台側](back.webp)|![左端](west.webp)|![右端](east.webp)|
-|![頂面](top.webp)|![第一組露台](entry-detail.webp)|![第二組露台](facade-detail.webp)|
-|![第三四組露台](roof-detail.webp)|||
+[查看模型預覽](#模型預覽)。
 
 ## 材色範圍與異文
 同 nups-archives-four-paired-buildings-1983-design，16568原三角與原檔bytes完全保留，四組同向雙拼共八單元只計單一工程群，count_delta=0。不是CCCK257校門，不因廚衛改稱宿舍，不宣稱實建或今日地址。原無OBJ，不新增。

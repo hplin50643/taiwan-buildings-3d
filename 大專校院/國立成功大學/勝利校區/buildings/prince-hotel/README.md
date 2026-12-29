@@ -8,6 +8,154 @@
 
 45原檔Git blob核對，原STL/build/所有工程限制與aliases保持，沒有原OBJ。六展示材非已驗多料切片，未實體試印、非測量模型。ROOF-FASCIA-SOURCE-QA固定pending-final快照，最後獨立審核另檔；下列原文統計及日夜限制屬歷史版本，未選範圍仍適用。
 
+## 模型預覽
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/preview-640.webp" alt="正面斜視" width="240">](display/preview.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="背面斜視" width="240">](display/rear.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="正面" width="240">](display/front.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+正面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+背面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+正面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/back-640.webp" alt="背面" width="240">](back.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/west-640.webp" alt="西面" width="240">](west.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/east-640.webp" alt="東面" width="240">](east.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+背面
+
+</td>
+<td width="33.33%" align="center">
+
+西面
+
+</td>
+<td width="33.33%" align="center">
+
+東面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="頂面" width="240">](top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry-detail-640.webp" alt="裙樓拱洞" width="240">](entry-detail.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/corridor-detail-640.webp" alt="鐘塔" width="240">](corridor-detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+頂面
+
+</td>
+<td width="33.33%" align="center">
+
+裙樓拱洞
+
+</td>
+<td width="33.33%" align="center">
+
+鐘塔
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/roof-detail-640.webp" alt="屋面" width="240">](roof-detail.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+屋面
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
+
+縮圖來自現行彩色模型的重新渲染；點擊可開啟原尺寸圖（已轉換的角度使用無損 WebP）。 [來源與影像校驗](display/README.md)。
+
 ## 原版說明與工程限制
 
 # 國立成功大學｜太子文旅：原幾何補彩色
@@ -16,18 +164,7 @@
 
 **同一項目材色更新（count_delta = 0）：鐘塔與圓筒裙樓採同構件磚色族連續的有界推定，不是全周精測色。僅夜照對位之長窗面牆與樓帶、未知側後／屋面保中性；夜景黃光不當白日漆色。**
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正面斜視](display/preview-640.webp)](display/preview.webp) | [![背面斜視](display/rear-640.webp)](display/rear.webp) | [![正面](display/front-640.webp)](display/front.webp) |
-| 正面斜視 | 背面斜視 | 正面 |
-| [![背面](display/back-640.webp)](back.webp) | [![西面](display/west-640.webp)](west.webp) | [![東面](display/east-640.webp)](east.webp) |
-| 背面 | 西面 | 東面 |
-| [![頂面](display/top-640.webp)](top.webp) | [![裙樓拱洞](display/entry-detail-640.webp)](entry-detail.webp) | [![鐘塔](display/corridor-detail-640.webp)](corridor-detail.webp) |
-| 頂面 | 裙樓拱洞 | 鐘塔 |
-| [![屋面](display/roof-detail-640.webp)](roof-detail.webp) |  |  |
-| 屋面 |  |  |
-
-縮圖來自現行彩色模型的重新渲染；點擊可開啟原尺寸圖（已轉換的角度使用無損 WebP）。 [來源與影像校驗](display/README.md)。
+[查看模型預覽](#模型預覽)。
 
 ## 材質範圍與限制
 

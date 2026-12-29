@@ -1,12 +1,49 @@
 # 校本部
 
+[回學校圖鑑](../README.md)
+
 目前2件有明示範圍模型：圖書人文研發大樓與綠崗亭；其他校舍尚未建模，非全校區完成。
 
 [圖書人文研發大樓（2002）](buildings/ctu-library-humanities-2002/README.md)
 
-| 模型 | 模型 | 模型 |
-|---|---|---|
-| [![圖書人文研發大樓（2002）：實際模型預覽](../../../docs/display/catalog/318e20e8cf2325f3e63e5165-640.webp)](buildings/ctu-library-humanities-2002/README.md)<br>**[圖書人文研發大樓（2002）](buildings/ctu-library-humanities-2002/README.md)**<br>[局部材色3MF](buildings/ctu-library-humanities-2002/appearance.3mf) · [範圍與限制](buildings/ctu-library-humanities-2002/README.md) · [WebP 預覽](../../../docs/display/ctu/ctu-library-humanities-2002/README.md) | [![綠崗亭：實際模型預覽](../../../docs/display/catalog/a15539ffda00578437b9f3de-640.webp)](buildings/ctu-lugang-pavilion/README.md)<br>**[綠崗亭](buildings/ctu-lugang-pavilion/README.md)** | |
+## 建築模型圖鑑
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+模型
+
+</th>
+<th width="33.33%">
+
+模型
+
+</th>
+<th width="33.33%">
+
+模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../docs/display/catalog/318e20e8cf2325f3e63e5165-640.webp" alt="圖書人文研發大樓（2002）：實際模型預覽" width="220">](buildings/ctu-library-humanities-2002/README.md)<br>**[圖書人文研發大樓（2002）](buildings/ctu-library-humanities-2002/README.md)**<br>[局部材色3MF](buildings/ctu-library-humanities-2002/appearance.3mf) · [範圍與限制](buildings/ctu-library-humanities-2002/README.md) · [WebP 預覽](../../../docs/display/ctu/ctu-library-humanities-2002/README.md)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../docs/display/table-thumbnails/3b0b2827b7547f19df8675a7.webp" alt="綠崗亭：實際模型預覽" width="220">](buildings/ctu-lugang-pavilion/README.md)<br>**[綠崗亭](buildings/ctu-lugang-pavilion/README.md)**
+
+</td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 ## 綠崗亭範圍
 

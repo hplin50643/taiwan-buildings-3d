@@ -2,9 +2,42 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![兩樓梯塔前框藍綠限域配色](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面限域配色 | [![塔帽以外後側保持中性](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>塔帽限域延色，其餘後側中性 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/dc22d2f1f27cd924eb742567.webp" alt="兩樓梯塔前框藍綠限域配色" width="240">](appearance/previews/front.webp)<br>正面限域配色
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/e29b68db3fa6ff47fc24fafd.webp" alt="塔帽以外後側保持中性" width="240">](appearance/previews/rear.webp)<br>塔帽限域延色，其餘後側中性
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 可點縮圖開啟無失真大圖，另見[十個現行視角](appearance/README.md)。
 

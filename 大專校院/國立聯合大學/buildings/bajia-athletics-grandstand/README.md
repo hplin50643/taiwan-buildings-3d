@@ -3,11 +3,64 @@
 ## 模型預覽
 
 
-| [![正面與來源支持區域](display/front-640.webp)](display/front.webp) | [![背面，背牆中性、棚背為同材料推估](display/rear-640.webp)](display/rear.webp) | [![正立面](display/elevation-640.webp)](display/elevation.webp) |
-| :---: | :---: | :---: |
-| 正面與來源支持區域 | 背面，背牆中性、棚背為同材料推估 | 正立面 |
-| [![頂視](display/top-640.webp)](display/top.webp) |  |  |
-| 頂視 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+[<img src="../../../../docs/display/table-thumbnails/4dd3f034400db4eb9df7643f.webp" alt="正面與來源支持區域" width="240">](display/front.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="../../../../docs/display/table-thumbnails/25d383c89c8adc3b939c8536.webp" alt="背面，背牆中性、棚背為同材料推估" width="240">](display/rear.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="../../../../docs/display/table-thumbnails/4cda140111e9800216bf48ee.webp" alt="正立面" width="240">](display/elevation.webp)
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+正面與來源支持區域
+
+</td>
+<td width="33.33%" align="center">
+
+背面，背牆中性、棚背為同材料推估
+
+</td>
+<td width="33.33%" align="center">
+
+正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../docs/display/table-thumbnails/b54e43ac43bbf0ed963f06c2.webp" alt="頂視" width="240">](display/top.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+頂視
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 現行外觀版（六種顯示材質）
 

@@ -2,11 +2,80 @@
 
 ## 模型預覽
 
-| 主視角 | 已見長立面 | 已見短端面 |
-|---|---|---|
-| [![主視角](previews/front.webp)](previews/front.webp)<br>主視角 | [![已見長立面](previews/front_elevation.webp)](previews/front_elevation.webp)<br>已見長立面 | [![已見短端面](previews/observed_short_end.webp)](previews/observed_short_end.webp)<br>已見短端面 |
-| 中性未復原背面 | 屋頂 | 已見立面細節 |
-| [![中性未復原背面](previews/rear_unreconstructed.webp)](previews/rear_unreconstructed.webp)<br>中性未復原背面 | [![屋頂](previews/top.webp)](previews/top.webp)<br>屋頂 | [![已見立面細節](previews/front_detail.webp)](previews/front_detail.webp)<br>已見立面細節 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+主視角
+
+</th>
+<th width="33.33%">
+
+已見長立面
+
+</th>
+<th width="33.33%">
+
+已見短端面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/bea12c5e0d7ca0fbfe745686.webp" alt="主視角" width="240">](previews/front.webp)<br>主視角
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/2a274cb48b682bb952f81406.webp" alt="已見長立面" width="240">](previews/front_elevation.webp)<br>已見長立面
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/f30b9d1e811ee16dcc2c25b2.webp" alt="已見短端面" width="240">](previews/observed_short_end.webp)<br>已見短端面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+中性未復原背面
+
+</td>
+<td width="33.33%">
+
+屋頂
+
+</td>
+<td width="33.33%">
+
+已見立面細節
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/e677c41671114c05842ce150.webp" alt="中性未復原背面" width="240">](previews/rear_unreconstructed.webp)<br>中性未復原背面
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/51b356613aa191d296fe22e0.webp" alt="屋頂" width="240">](previews/top.webp)<br>屋頂
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/36ca3c3b0ed0d9023ce1aa71.webp" alt="已見立面細節" width="240">](previews/front_detail.webp)<br>已見立面細節
+
+</td>
+</tr>
+</tbody>
+</table>
 
 這是可審視的外觀模型，不是全棟精確還原、竣工測繪或 2026 年現況模型。未見背面與另一短端面採中性封閉；不能把空白牆當成實景確認。
 

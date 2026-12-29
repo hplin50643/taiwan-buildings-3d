@@ -2,11 +2,13 @@
 
 六張 WebP 大圖由現版模型渲染，與封存 PNG 及新渲染的完整 RGBA 像素完全相同。這只是有限立面截段，不是整棟，也不是建築現場照片。
 
-|  |  |  |
+## 模型預覽
+
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| [![正面斜視](front-640.webp)](front.webp?raw=true) | [![正立面](front-elevation-640.webp)](front-elevation.webp?raw=true) | [![模型背側（閉合面）](rear-640.webp)](rear.webp?raw=true) |
+| [<img src="front-640.webp" alt="正面斜視" width="240">](front.webp?raw=true) | [<img src="front-elevation-640.webp" alt="正立面" width="240">](front-elevation.webp?raw=true) | [<img src="rear-640.webp" alt="模型背側（閉合面）" width="240">](rear.webp?raw=true) |
 | 正面斜視 | 正立面 | 模型背側（閉合面） |
-| [![模型左端](left-end-640.webp)](left-end.webp?raw=true) | [![模型頂視](top-640.webp)](top.webp?raw=true) | [![高框與窗細節](entry-detail-640.webp)](entry-detail.webp?raw=true) |
+| [<img src="left-end-640.webp" alt="模型左端" width="240">](left-end.webp?raw=true) | [<img src="top-640.webp" alt="模型頂視" width="240">](top.webp?raw=true) | [<img src="entry-detail-640.webp" alt="高框與窗細節" width="240">](entry-detail.webp?raw=true) |
 | 模型左端 | 模型頂視 | 高框與窗細節 |
 
 背側與厚度為模型閉合，不代表實際背立面；最後一張是高框與窗細節，不是完整入口。原件未實體試印。

@@ -2,11 +2,72 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正斜視](appearance/front-640.webp)](appearance/front.webp)<br>正斜視 | [![來源角度](appearance/source-angle-640.webp)](appearance/source-angle.webp)<br>來源角度 | [![立面](appearance/elevation-640.webp)](appearance/elevation.webp)<br>立面 |
-| [![背向](appearance/rear-640.webp)](appearance/rear.webp)<br>背向 | [![左側](appearance/left-640.webp)](appearance/left.webp)<br>左側 | [![右側](appearance/right-640.webp)](appearance/right.webp)<br>右側 |
-| [![上視](appearance/top-640.webp)](appearance/top.webp)<br>上視 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/9255437913a45399950c5ac9.webp" alt="正斜視" width="240">](appearance/front.webp)<br>正斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/a35c54f74fc48ab4e18778f0.webp" alt="來源角度" width="240">](appearance/source-angle.webp)<br>來源角度
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/7c255ea326982a0b9d434ce0.webp" alt="立面" width="240">](appearance/elevation.webp)<br>立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/1882855412b52d4dc673adc4.webp" alt="背向" width="240">](appearance/rear.webp)<br>背向
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/dbbe4e488fe64bb3b281f4d7.webp" alt="左側" width="240">](appearance/left.webp)<br>左側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/cba8159f4e97ab84e72fc518.webp" alt="右側" width="240">](appearance/right.webp)<br>右側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/99e7b3148f9c5e6a6b3e4004.webp" alt="上視" width="240">](appearance/top.webp)<br>上視
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 點圖可看無失真大圖。七張皆由目前彩色模型渲染，與 STL 使用相同幾何。
 

@@ -1,3 +1,58 @@
+# 國立清華大學｜第一綜合大樓（行政大樓）
+
+## 模型預覽
+
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/3343254764f6be07d4f5ee5a.webp" alt="正面" width="240">](display/front.webp)<br>正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/7b0567189486d1f1978c50ef.webp" alt="背面" width="240">](display/rear.webp)<br>背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/4d8f26bc127fbdf8f615fd2d.webp" alt="正立面" width="240">](display/elevation.webp)<br>正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/01149aca62796d0f46142b57.webp" alt="頂視" width="240">](display/top.webp)<br>頂視
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
+
 ## 本次多面牆補色（同構件推估）
 
 本版將低層正面長條構件的 **20 個原本中性牆面** 延用既有暖象牙白：完整左端 9 面、外露後牆 11 面。**這是同構件材質連續性推估，不是新側背照片實證。** 僅選原完整垂直三角面，未改幾何或新增分界；高後塊的混材牆、獨立後側附棟、屋頂、太陽能板、玻璃、窗框及所有原彩面保留。原 3,112 面／1,416 頂點不變。沒有實體列印驗證。
@@ -6,15 +61,6 @@
 
 現行重建：`python appearance/source/build_continuous_walls.py`；驗證：`python appearance/source/verify_continuous_exchange.py`；四原視角彩圖及可編輯場景：`blender -b --python appearance/source/render_continuous_walls.py`；場景驗證：`blender -b --python appearance/source/verify_continuous_scene.py`。舊 `build_appearance.py` 僅作基底分類，直接執行會回到舊配色。ZIP 不含第三方照片。
 
-# 國立清華大學｜第一綜合大樓（行政大樓）
-
-## 模型預覽
-
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正面](display/front-640.webp)](display/front.webp)<br>正面 | [![背面](display/rear-640.webp)](display/rear.webp)<br>背面 | [![正立面](display/elevation-640.webp)](display/elevation.webp)<br>正立面 |
-| [![頂視](display/top-640.webp)](display/top.webp)<br>頂視 | | |
 
 ## 6 材質外觀版與歷史來源
 

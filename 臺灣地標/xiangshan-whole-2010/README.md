@@ -6,13 +6,114 @@
 
 以下九張皆來自本包的實際模型幾何與材質，**不是建築原照**。四張單翼立面暫時隱藏另一翼與地面，以實際合併網格的三角面檢視；地面關係圖是模型高度 2.5 mm 的水平剖切，不是室內平面設計。
 
-| 湖側完整北立面 | 雙翼斜視 | 完整屋頂俯視 |
-|---|---|---|
-| [![湖側完整模型](../../docs/display/catalog/2b5d9f3b64f7999b518de163-640.webp)](display/full/front.webp) | [![雙翼斜視模型](display/oblique-640.webp)](display/full/oblique.webp) | [![屋頂俯視模型](display/top-640.webp)](display/full/top.webp) |
-| 行政翼西立面對照 | 行政翼東立面對照 | 遊客翼東立面對照 |
-| [![行政翼西側模型](display/admin-west-640.webp)](display/full/admin-west.webp) | [![行政翼東側模型](display/admin-east-640.webp)](display/full/admin-east.webp) | [![遊客翼東側模型](display/visitor-east-640.webp)](display/full/visitor-east.webp) |
-| 遊客翼西立面對照 | 雙層次開放雨棚 | 地面與開口關係剖切 |
-| [![遊客翼西側模型](display/visitor-west-640.webp)](display/full/visitor-west.webp) | [![兩道開放雨棚模型](display/canopy-detail-640.webp)](display/full/canopy-detail.webp) | [![模型水平剖切](display/ground-plan-640.webp)](display/full/ground-plan.webp) |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+湖側完整北立面
+
+</th>
+<th width="33.33%" align="center">
+
+雙翼斜視
+
+</th>
+<th width="33.33%" align="center">
+
+完整屋頂俯視
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/53b4c0f766b38c91b2629943.webp" alt="湖側完整模型" width="240">](display/full/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/a8da23897b770c4c5ebde2d7.webp" alt="雙翼斜視模型" width="240">](display/full/oblique.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/bac4424cceced4986654d530.webp" alt="屋頂俯視模型" width="240">](display/full/top.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+行政翼西立面對照
+
+</td>
+<td width="33.33%" align="center">
+
+行政翼東立面對照
+
+</td>
+<td width="33.33%" align="center">
+
+遊客翼東立面對照
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/f8e67a91c7e1bbd97343aa0c.webp" alt="行政翼西側模型" width="240">](display/full/admin-west.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/d3d154f124571ffb801c6cc7.webp" alt="行政翼東側模型" width="240">](display/full/admin-east.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/8c65907b03a45a07ab69ee2b.webp" alt="遊客翼東側模型" width="240">](display/full/visitor-east.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+遊客翼西立面對照
+
+</td>
+<td width="33.33%" align="center">
+
+雙層次開放雨棚
+
+</td>
+<td width="33.33%" align="center">
+
+地面與開口關係剖切
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/572f5d07dcec6a71e39f43c8.webp" alt="遊客翼西側模型" width="240">](display/full/visitor-west.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/333909bdb78743497f8aebe0.webp" alt="兩道開放雨棚模型" width="240">](display/full/canopy-detail.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/a5526992abaa389f7d7553b5.webp" alt="模型水平剖切" width="240">](display/full/ground-plan.webp)
+
+</td>
+</tr>
+</tbody>
+</table>
 
 **2010 完成設計的微縮外觀詮釋，不是現況測繪。** 以建築師完整 1F／2F／RF 圖、五個立面及完成建築照片交叉核對；個別照片拍攝日期未確認，不能稱為已測量的 2026 現況。設計：**Norihiko Dan and Associates**；專案頁攝影署名：**Anew Chen**（頁面層級）。
 

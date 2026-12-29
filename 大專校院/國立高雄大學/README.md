@@ -1,5 +1,7 @@
 # 國立高雄大學
 
+[回大專校院圖鑑](../README.md)
+
 現行收錄 **12 套模型包**；數量不等於完整建築棟數，亦非全校／校區完成。新件與既有件的年代、截段範圍及未試印限制請閱各模型頁。
 
 ### 既有批次來源與列印限制（數量為各批歷史範圍，非現行總數）
@@ -10,12 +12,97 @@
 ## 模型圖鑑
 
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [<img src="../../docs/display/catalog/92be7f40012b8852fa83964d-640.webp" alt="圖書資訊大樓主棟：實際模型預覽" width="220">](楠梓校本部/buildings/nuk-library-main/README.md)<br>**[圖書資訊大樓主棟](楠梓校本部/buildings/nuk-library-main/README.md)**<br>[局部材色3MF](楠梓校本部/buildings/nuk-library-main/appearance.3mf) · [範圍與限制](楠梓校本部/buildings/nuk-library-main/README.md) | [<img src="../../docs/display/catalog/cc3e1f60670e4ceb854c03a2-640.webp" alt="體育健康休閒多功能教學大樓：實際模型預覽" width="220">](楠梓校本部/buildings/nuk-sports-leisure/README.md)<br>**[體育健康休閒多功能教學大樓](楠梓校本部/buildings/nuk-sports-leisure/README.md)**<br>[局部材色3MF](楠梓校本部/buildings/nuk-sports-leisure/appearance.3mf) · [範圍與限制](楠梓校本部/buildings/nuk-sports-leisure/README.md) | [<img src="../../docs/display/catalog/f7ced447320190a371cafb95-640.webp" alt="人文社會科學院 A/B 主樓：實際模型預覽" width="220">](楠梓校本部/buildings/nuk-humanities-ab/README.md)<br>**[人文社會科學院 A/B 主樓](楠梓校本部/buildings/nuk-humanities-ab/README.md)** |
-| [<img src="../../docs/display/catalog/e819921ecf2626fa7766bcc3-640.webp" alt="國立高雄大學人文社會科學院 C 棟：實際模型預覽" width="220">](楠梓校本部/buildings/nuk-humanities-c/README.md)<br>**[國立高雄大學人文社會科學院 C 棟](楠梓校本部/buildings/nuk-humanities-c/README.md)** | [<img src="../../docs/display/catalog/449633c29697c797f64328e5-640.webp" alt="國立高雄大學總配電站：歷史照片有界外觀近似：實際模型預覽" width="220">](楠梓校本部/buildings/nuk-power-station/README.md)<br>**[國立高雄大學總配電站：歷史照片有界外觀近似](楠梓校本部/buildings/nuk-power-station/README.md)** | [<img src="../../docs/display/catalog/91ef9ea1d76d29a6fde71732-640.webp" alt="國立高雄大學污水及中水處理場主建物：歷史照片外觀近似：實際模型預覽" width="220">](楠梓校本部/buildings/nuk-sewage-main/README.md)<br>**[國立高雄大學污水及中水處理場主建物：歷史照片外觀近似](楠梓校本部/buildings/nuk-sewage-main/README.md)** |
-| [<img src="../../docs/display/catalog/3903252223e09c58c8c9bb89-640.webp" alt="國立高雄大學實驗廢水處理場主建物：歷史照片外觀近似：實際模型預覽" width="220">](楠梓校本部/buildings/nuk-lab-wastewater-main/README.md)<br>**[國立高雄大學實驗廢水處理場主建物：歷史照片外觀近似](楠梓校本部/buildings/nuk-lab-wastewater-main/README.md)** | [<img src="../../docs/display/catalog/eb14f223a28656fa77b6abbd-640.webp" alt="國立高雄大學正門中央警衛室及門塔：實際模型預覽" width="220">](楠梓校本部/buildings/nuk-main-gate-core/README.md)<br>**[國立高雄大學正門中央警衛室及門塔](楠梓校本部/buildings/nuk-main-gate-core/README.md)** | [<img src="../../docs/display/catalog/4592e538478baf09208c27ec-640.webp" alt="國立高雄大學東門入口低牆及鋪面核心：實際模型預覽" width="220">](楠梓校本部/buildings/nuk-east-gate-core/README.md)<br>**[國立高雄大學東門入口低牆及鋪面核心](楠梓校本部/buildings/nuk-east-gate-core/README.md)** |
-| [<img src="../../docs/display/catalog/b8ef919f211c18a237c7a643-640.webp" alt="國立高雄大學西門行人入口門柱與車阻核心：實際模型預覽" width="220">](楠梓校本部/buildings/nuk-west-gate-core/README.md)<br>**[國立高雄大學西門行人入口門柱與車阻核心](楠梓校本部/buildings/nuk-west-gate-core/README.md)** | [<img src="../../docs/display/catalog/91d0ad8dacd9c47a94c65459-640.webp" alt="國立高雄大學綜合第一大樓主長翼及端部玻璃塔：實際模型預覽" width="220">](楠梓校本部/buildings/nuk-general1-main-wing/README.md)<br>**[國立高雄大學綜合第一大樓主長翼及端部玻璃塔](楠梓校本部/buildings/nuk-general1-main-wing/README.md)** | [<img src="../../docs/display/catalog/66886c2101c2932540235da2-640.webp" alt="國立高雄大學木構造實驗展示屋：2014 施工期主木構架研究：實際模型預覽" width="220">](楠梓校本部/buildings/nuk-demo-building-frame-2014/README.md)<br>**[國立高雄大學木構造實驗展示屋：2014 施工期主木構架研究](楠梓校本部/buildings/nuk-demo-building-frame-2014/README.md)** |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/92be7f40012b8852fa83964d-640.webp" alt="圖書資訊大樓主棟：實際模型預覽" width="220">](楠梓校本部/buildings/nuk-library-main/README.md)<br>**[圖書資訊大樓主棟](楠梓校本部/buildings/nuk-library-main/README.md)**<br>[局部材色3MF](楠梓校本部/buildings/nuk-library-main/appearance.3mf) · [範圍與限制](楠梓校本部/buildings/nuk-library-main/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/cc3e1f60670e4ceb854c03a2-640.webp" alt="體育健康休閒多功能教學大樓：實際模型預覽" width="220">](楠梓校本部/buildings/nuk-sports-leisure/README.md)<br>**[體育健康休閒多功能教學大樓](楠梓校本部/buildings/nuk-sports-leisure/README.md)**<br>[局部材色3MF](楠梓校本部/buildings/nuk-sports-leisure/appearance.3mf) · [範圍與限制](楠梓校本部/buildings/nuk-sports-leisure/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/6b922e297129908af75d6e58.webp" alt="人文社會科學院 A/B 主樓：實際模型預覽" width="220">](楠梓校本部/buildings/nuk-humanities-ab/README.md)<br>**[人文社會科學院 A/B 主樓](楠梓校本部/buildings/nuk-humanities-ab/README.md)**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/15c12c0faec6fc573553b672.webp" alt="國立高雄大學人文社會科學院 C 棟：實際模型預覽" width="220">](楠梓校本部/buildings/nuk-humanities-c/README.md)<br>**[國立高雄大學人文社會科學院 C 棟](楠梓校本部/buildings/nuk-humanities-c/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/f450b102fd76aa2931427d11.webp" alt="國立高雄大學總配電站：歷史照片有界外觀近似：實際模型預覽" width="220">](楠梓校本部/buildings/nuk-power-station/README.md)<br>**[國立高雄大學總配電站：歷史照片有界外觀近似](楠梓校本部/buildings/nuk-power-station/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/91ef9ea1d76d29a6fde71732-640.webp" alt="國立高雄大學污水及中水處理場主建物：歷史照片外觀近似：實際模型預覽" width="220">](楠梓校本部/buildings/nuk-sewage-main/README.md)<br>**[國立高雄大學污水及中水處理場主建物：歷史照片外觀近似](楠梓校本部/buildings/nuk-sewage-main/README.md)**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/3903252223e09c58c8c9bb89-640.webp" alt="國立高雄大學實驗廢水處理場主建物：歷史照片外觀近似：實際模型預覽" width="220">](楠梓校本部/buildings/nuk-lab-wastewater-main/README.md)<br>**[國立高雄大學實驗廢水處理場主建物：歷史照片外觀近似](楠梓校本部/buildings/nuk-lab-wastewater-main/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/eb14f223a28656fa77b6abbd-640.webp" alt="國立高雄大學正門中央警衛室及門塔：實際模型預覽" width="220">](楠梓校本部/buildings/nuk-main-gate-core/README.md)<br>**[國立高雄大學正門中央警衛室及門塔](楠梓校本部/buildings/nuk-main-gate-core/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/4592e538478baf09208c27ec-640.webp" alt="國立高雄大學東門入口低牆及鋪面核心：實際模型預覽" width="220">](楠梓校本部/buildings/nuk-east-gate-core/README.md)<br>**[國立高雄大學東門入口低牆及鋪面核心](楠梓校本部/buildings/nuk-east-gate-core/README.md)**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/b8ef919f211c18a237c7a643-640.webp" alt="國立高雄大學西門行人入口門柱與車阻核心：實際模型預覽" width="220">](楠梓校本部/buildings/nuk-west-gate-core/README.md)<br>**[國立高雄大學西門行人入口門柱與車阻核心](楠梓校本部/buildings/nuk-west-gate-core/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/c94d2f8d1fc867bed16607a2.webp" alt="國立高雄大學綜合第一大樓主長翼及端部玻璃塔：實際模型預覽" width="220">](楠梓校本部/buildings/nuk-general1-main-wing/README.md)<br>**[國立高雄大學綜合第一大樓主長翼及端部玻璃塔](楠梓校本部/buildings/nuk-general1-main-wing/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/66886c2101c2932540235da2-640.webp" alt="國立高雄大學木構造實驗展示屋：2014 施工期主木構架研究：實際模型預覽" width="220">](楠梓校本部/buildings/nuk-demo-building-frame-2014/README.md)<br>**[國立高雄大學木構造實驗展示屋：2014 施工期主木構架研究](楠梓校本部/buildings/nuk-demo-building-frame-2014/README.md)**
+
+</td>
+</tr>
+</tbody>
+</table>
 
 每格一個不同模型，各件獨立尺度。圖資與體健休含底座最長150mm；人社A/B為242×256×34mm，C為約244.90×47.50×13.80mm；詳頁提供各自模型與實際渲染，非全校完成。未實體試印；各件原範圍、支撐與細件限制保留，請讀各自README。
 

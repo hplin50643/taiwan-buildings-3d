@@ -2,11 +2,80 @@
 
 ## 模型預覽
 
-| 視角 1 | 視角 2 | 視角 3 |
-| :---: | :---: | :---: |
-| [![複合體斜視](previews/front-640.webp)](previews/front.webp)<br>體育館／入口斜視 | [![兩個高挑體育空間](previews/sports-640.webp)](previews/sports.webp)<br>體育館長面 | [![教學棟入口側](previews/entrance-640.webp)](previews/entrance.webp)<br>教學棟入口側 |
-| [![L 型兩個正交立面](previews/campus-640.webp)](previews/campus.webp)<br>校園側轉角 | [![相反斜視](previews/rear-640.webp)](previews/rear.webp)<br>相反斜視 | [![未知內側保持簡化](previews/junction-640.webp)](previews/junction.webp)<br>內側銜接與端部 |
-| [![旋轉橢圓與L型平面關係](previews/top-640.webp)](previews/top.webp)<br>頂視 | [![封閉底面](previews/underside-640.webp)](previews/underside.webp)<br>底視 | [![淺弧屋蓋和內縮頂層](previews/terrace-640.webp)](previews/terrace.webp)<br>頂層露台斜視 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+視角 1
+
+</th>
+<th width="33.33%" align="center">
+
+視角 2
+
+</th>
+<th width="33.33%" align="center">
+
+視角 3
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="previews/front-640.webp" alt="複合體斜視" width="240">](previews/front.webp)<br>體育館／入口斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="previews/sports-640.webp" alt="兩個高挑體育空間" width="240">](previews/sports.webp)<br>體育館長面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="previews/entrance-640.webp" alt="教學棟入口側" width="240">](previews/entrance.webp)<br>教學棟入口側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="previews/campus-640.webp" alt="L 型兩個正交立面" width="240">](previews/campus.webp)<br>校園側轉角
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="previews/rear-640.webp" alt="相反斜視" width="240">](previews/rear.webp)<br>相反斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="previews/junction-640.webp" alt="未知內側保持簡化" width="240">](previews/junction.webp)<br>內側銜接與端部
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="previews/top-640.webp" alt="旋轉橢圓與L型平面關係" width="240">](previews/top.webp)<br>頂視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="previews/underside-640.webp" alt="封閉底面" width="240">](previews/underside.webp)<br>底視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="previews/terrace-640.webp" alt="淺弧屋蓋和內縮頂層" width="240">](previews/terrace.webp)<br>頂層露台斜視
+
+</td>
+</tr>
+</tbody>
+</table>
 
 **歷史照片支持的近似量體與可見外觀研究。** 本件是 2005 年新建的「L 型教學棟＋旋轉橢圓體育館」複合體，作為**一個模型包**，不是兩棟新增計數。不是被拆除的 1985 年舊館，也不是大成館。
 

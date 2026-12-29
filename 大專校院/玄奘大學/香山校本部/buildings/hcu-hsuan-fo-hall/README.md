@@ -2,12 +2,77 @@
 
 ## 模型預覽
 
-| | | |
-|---|---|---|
-| [![東南實mesh](display/front-640.webp)](previews/front.webp) | [![西北、北共享通廊外緣為鄰棟省略邊界，沒有新增柱](display/rear-640.webp)](previews/rear.webp) | [![東立面](display/elevation-640.webp)](previews/elevation.webp) |
-| 東南整體 | 西北／北通廊截斷 | 東立面 |
-| [![鳥瞰；北外緣截斷](display/top-640.webp)](previews/top.webp) | [![西端兩小百葉與南側](display/left_oblique-640.webp)](previews/left_oblique.webp) | |
-| 鳥瞰 | 西南整體 | |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%"></th>
+<th width="33.33%"></th>
+<th width="33.33%"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/b31581a7ea3749da727f246d.webp" alt="東南實mesh" width="240">](previews/front.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/0ab2d47ea069d7a6cb24f5b9.webp" alt="西北、北共享通廊外緣為鄰棟省略邊界，沒有新增柱" width="240">](previews/rear.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/24edfbf02988d0087f581fc3.webp" alt="東立面" width="240">](previews/elevation.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+東南整體
+
+</td>
+<td width="33.33%">
+
+西北／北通廊截斷
+
+</td>
+<td width="33.33%">
+
+東立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/cbb88acc14dc5042a41e21d3.webp" alt="鳥瞰；北外緣截斷" width="240">](previews/top.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/91271accf345942699386f7d.webp" alt="西端兩小百葉與南側" width="240">](previews/left_oblique.webp)
+
+</td>
+<td width="33.33%"></td>
+</tr>
+<tr>
+<td width="33.33%">
+
+鳥瞰
+
+</td>
+<td width="33.33%">
+
+西南整體
+
+</td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 **2025論文所示整修完工單棟外觀近似；非測繪、非2026現況認證。** 場域：玄奘大學香山校本部旁慈恩精舍／玄奘文教園區；2025-05-07啟用，照片原拍日期未知。
 

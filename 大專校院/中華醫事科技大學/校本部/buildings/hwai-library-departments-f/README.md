@@ -2,9 +2,42 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![東端瓦帽](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>東端瓦帽 | [![後側保持中性](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>後側保持中性 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/e8311bdf279ccf6e4cf1cc3c.webp" alt="東端瓦帽" width="240">](appearance/previews/front.webp)<br>東端瓦帽
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/1dfb3cf41b8b408ea4446823.webp" alt="後側保持中性" width="240">](appearance/previews/rear.webp)<br>後側保持中性
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 可點縮圖開啟無失真大圖；圖片與現行模型重繪的 RGBA 像素及尺寸一致。[校驗與歷史來源](appearance/display/preview-proof.json)。
 

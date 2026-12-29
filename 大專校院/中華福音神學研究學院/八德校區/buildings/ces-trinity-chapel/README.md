@@ -3,9 +3,42 @@
 ## 模型預覽
 
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正面](../../../../../docs/display/catalog/3e7c3204c8856dbfd60436fd-640.webp)](appearance/previews/front.webp?raw=true)<br>正面六材質外觀 | [![背面](appearance/display/rear-640.webp)](appearance/previews/rear.webp?raw=true)<br>背面原幾何，未確認色區中性 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/434a05a6970e28f9fc069bf1.webp" alt="正面" width="240">](appearance/previews/front.webp?raw=true)<br>正面六材質外觀
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/3848032218e1c0889c82db4c.webp" alt="背面" width="240">](appearance/previews/rear.webp?raw=true)<br>背面原幾何，未確認色區中性
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 來源限定外觀近似模型，含底座150×100×55.6 mm。範圍為平頂禮拜堂、分片開口鐘塔、東低翼露台、兩段外梯及一段短橋；不是全校完成或測繪復原。
 

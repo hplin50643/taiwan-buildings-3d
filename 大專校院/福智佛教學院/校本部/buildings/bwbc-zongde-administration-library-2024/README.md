@@ -2,9 +2,42 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![宗德樓正面模型預覽](../../../../../docs/display/catalog/70b63f6a79ced66a6876133b-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6e2ee5f2ca87e2f32a24695090b420da8986acb8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%A6%8F%E6%99%BA%E4%BD%9B%E6%95%99%E5%AD%B8%E9%99%A2/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/bwbc-zongde-administration-library-2024/previews/v17/front.png)<br>正面 | [![宗德樓背面模型預覽](../../../../../docs/display/bwbc/bwbc-zongde-administration-library-2024/rear-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6e2ee5f2ca87e2f32a24695090b420da8986acb8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%A6%8F%E6%99%BA%E4%BD%9B%E6%95%99%E5%AD%B8%E9%99%A2/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/bwbc-zongde-administration-library-2024/previews/v17/rear.png)<br>背面 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/e4565188cf02011b24af4249.webp" alt="宗德樓正面模型預覽" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6e2ee5f2ca87e2f32a24695090b420da8986acb8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%A6%8F%E6%99%BA%E4%BD%9B%E6%95%99%E5%AD%B8%E9%99%A2/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/bwbc-zongde-administration-library-2024/previews/v17/front.png)<br>正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/fb0684bc59f5ce0ef69d5800.webp" alt="宗德樓背面模型預覽" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6e2ee5f2ca87e2f32a24695090b420da8986acb8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%A6%8F%E6%99%BA%E4%BD%9B%E6%95%99%E5%AD%B8%E9%99%A2/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/bwbc-zongde-administration-library-2024/previews/v17/rear.png)<br>背面
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 點縮圖可開啟固定版本的原尺寸 PNG。[展示圖來源與校驗](../../../../../docs/display/bwbc/bwbc-zongde-administration-library-2024/render-identity.json) · [原發布說明](https://github.com/hplin50643/taiwan-buildings-3d/blob/6e2ee5f2ca87e2f32a24695090b420da8986acb8/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E7%A6%8F%E6%99%BA%E4%BD%9B%E6%95%99%E5%AD%B8%E9%99%A2/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/bwbc-zongde-administration-library-2024/README.md)。
 

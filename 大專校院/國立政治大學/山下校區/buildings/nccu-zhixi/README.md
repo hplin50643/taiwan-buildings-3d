@@ -1,11 +1,98 @@
+# 政大志希樓｜下入口結構柱前面材色勘誤
+
 
 > **目前色版（2026-11-18 模型）**：本次只改 4 個原三角面的材質；現版共 1,026 面。面數以模型實際指派為準（材質索引／面數：0: Observed gray washed aggregate, approximate = 495、1: Observed light aluminum frame, approximate = 165、2: Opaque dark recess / glazing illustration = 44、3: Observed darker projecting eave and eyebrow = 116、4: UNVERIFIED roof and rear neutral = 150、5: Authored display plinth = 56）。舊統計及舊 QA 為前版歷史，不能作為現版驗證。現版檔案核對請用 [PUBLIC-MODEL-SHA256SUMS](PUBLIC-MODEL-SHA256SUMS)。
 
-政大志希樓｜下入口結構柱前面材色勘誤
 
 原 [507,509,523,525] 四面、兩完整連通共面域，y=-4.5、z3..12、|x|16.5..18，由原鋁框 index1 修正既有洗石灰 index0；不是新增配色覆蓋。六palette完全保留，外觀820／中性150／展示底56／1026原三角保持；原STL/build/既有工程檔不變，原包無OBJ，不新增。
 
 原2021版本官方盤查頁37正面可辨結構石柱與內縮鋁門框，舊校史照片灰柱僅交核，舊紅門不借色。新增官方揭牌新聞21703近照可見洗石texture，但低處人群／植栽局部遮擋，只有限同柱連續推定，不稱逐pixel直證、不改門年代或複製牌匾。現有名義#999A90非校準；原柱粗比例不是測量。只lower front，上柱/側返/門窗框/屋面/其餘indices不動；原工程限制保留，未試印。來源pending固定，不得終審後回寫。
+
+## 模型預覽
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+整體
+
+</th>
+<th width="33.33%">
+
+反向
+
+</th>
+<th width="33.33%">
+
+正面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/a5322f80c958ce820964d2e7.webp" alt="整體" width="240">](<preview.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/f64d0f5f36f44405c270770c.webp" alt="反向" width="240">](<rear.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/c66a9240fd0a3e4d956a6e14.webp" alt="正面" width="240">](<front.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/079e629538875353429d3423.webp" alt="後面" width="240">](<back.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/8838d1f17f291a3a50335eb4.webp" alt="西面" width="240">](<west.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/7125b552a16f47a363923959.webp" alt="東面" width="240">](<east.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/0e6aedd33b4fe36ab7284f66.webp" alt="屋頂" width="240">](<top.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/cd8d9bd71d2edc807ee1a756.webp" alt="入口" width="240">](<entry-detail.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/0850244469ba217ef7f91476.webp" alt="內庭" width="240">](<courtyard-detail.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/e36e0e1ba12c4ea72cfc4945.webp" alt="屋面" width="240">](<roof-detail.webp>)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 ## 原版歷史說明
 
@@ -15,12 +102,7 @@
 
 **原 1026 三角面與 STL 幾何不變，不增加套數。** 依 2021 年表列外觀照片，使用灰洗石子、淺灰框、深灰凹面與檐帶；真實建物本來以灰色系為主，不為顯示「彩色」任意塗成鮮豔顏色。未核屋頂大面與背面保持中性，不聲稱現況測繪。
 
-| 整體 | 反向 | 正面 |
-|---|---|---|
-| ![整體](preview.webp) | ![反向](rear.webp) | ![正面](front.webp) |
-| ![後面](back.webp) | ![西面](west.webp) | ![東面](east.webp) |
-| ![屋頂](top.webp) | ![入口](entry-detail.webp) | ![內庭](courtyard-detail.webp) |
-| ![屋面](roof-detail.webp) | | |
+[查看模型預覽](#模型預覽)。
 
 ## 可用檔案與限制
 
@@ -45,18 +127,84 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 正面（實際 STL）<br>![正面](previews/front.webp) | 背面（實際 STL）<br>![背面](previews/rear.webp) |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+正面（實際 STL）<br>[<img src="../../../../../docs/display/table-thumbnails/d9114819868656aeb449f862.webp" alt="正面" width="240">](<previews/front.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+背面（實際 STL）<br>[<img src="../../../../../docs/display/table-thumbnails/7319dd77bc4208375bd2c03a.webp" alt="背面" width="240">](<previews/rear.webp>)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 山下校區。本件為依公開實拍與官方平面外輪廓自建的完整建物外觀近似模型，不是測繪、BIM或結構工程資料。
 
 
 [俯視圖](previews/top.webp) · [正立面](previews/elevation.webp)
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 俯視圖<br>![俯視圖](previews/top.webp) | 正立面<br>![正立面](previews/elevation.webp) |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+俯視圖<br>[<img src="../../../../../docs/display/table-thumbnails/bc667605f53498527a988db8.webp" alt="俯視圖" width="240">](<previews/top.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+正立面<br>[<img src="../../../../../docs/display/table-thumbnails/b089451f8d1a059bd15f6730.webp" alt="正立面" width="240">](<previews/elevation.webp>)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 特徵與證據限制
 

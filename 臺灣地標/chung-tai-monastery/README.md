@@ -2,9 +2,46 @@
 
 ## 模型預覽
 
-| 正面斜視代表圖 | 背面斜視 | 背面蓮窗補色細節 |
-| :---: | :---: | :---: |
-| ![現行正面斜視](front-current.webp) | ![現行背面斜視](rear-current.webp) | ![現行背面蓮窗](rear-lotus.webp) |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+正面斜視代表圖
+
+</th>
+<th width="33.33%" align="center">
+
+背面斜視
+
+</th>
+<th width="33.33%" align="center">
+
+背面蓮窗補色細節
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/e4a98535a14d55467b6f0ddf.webp" alt="現行正面斜視" width="240">](<front-current.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/f1228729effd4c5e9a90784a.webp" alt="現行背面斜視" width="240">](<rear-current.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/a85e480987ae375bd1609a54.webp" alt="現行背面蓮窗" width="240">](<rear-lotus.webp>)
+
+</td>
+</tr>
+</tbody>
+</table>
 
 [彩色 3MF](appearance.3mf) · [可編輯 Blender](scene.blend) · [STL（不含色）](model.stl) · [逐面驗證](verification.json) · [渲染來源與視角](render-proof.json) · [校驗版本](CHECKSUM-SCOPE.md)
 

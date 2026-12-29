@@ -2,10 +2,12 @@
 
 沿用原 **4,240 三角面／2,108 頂點**，不改原 STL 位元、座標、面序或幾何；這是既有模型外觀改版，不增加模型包數。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+## 模型預覽
+
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| [![正面與來源支持區域](display/front-640.webp)](previews/front.webp)<br>正面與來源支持區域 | [![背面（女兒牆外側部分為推估，其餘背面中性）](display/rear-640.webp)](previews/rear.webp)<br>背面（女兒牆外側部分為推估，其餘背面中性） | [![正立面](display/elevation-640.webp)](previews/elevation.webp)<br>正立面 |
-| [![頂視](display/top-640.webp)](previews/top.webp)<br>頂視 |  |  |
+| [<img src="display/front-640.webp" alt="正面與來源支持區域" width="240">](previews/front.webp)<br>正面與來源支持區域 | [<img src="display/rear-640.webp" alt="背面（女兒牆外側部分為推估，其餘背面中性）" width="240">](previews/rear.webp)<br>背面（女兒牆外側部分為推估，其餘背面中性） | [<img src="display/elevation-640.webp" alt="正立面" width="240">](previews/elevation.webp)<br>正立面 |
+| [<img src="display/top-640.webp" alt="頂視" width="240">](previews/top.webp)<br>頂視 |  |  |
 
 ## 本次屋頂女兒牆外側灰白補色（推估）
 

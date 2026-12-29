@@ -3,12 +3,77 @@
 ## 模型預覽
 
 
-|  |  |  |
-| :---: | :---: | :---: |
-| [![正面](display/front-640.webp)](display/front.webp) | [![左側](display/left-640.webp)](display/left.webp) | [![右側](display/right-640.webp)](display/right.webp) |
-| 正面 | 左側 | 右側 |
-| [![水池側](display/rear-640.webp)](display/rear.webp) | [![頂視](display/top-640.webp)](display/top.webp) |  |
-| 水池側 | 頂視 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center"></th>
+<th width="33.33%" align="center"></th>
+<th width="33.33%" align="center"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/f2296251b9ff18e1e2aa45cf.webp" alt="正面" width="240">](display/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/f844b6bfd41e1af4596e9bc6.webp" alt="左側" width="240">](display/left.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/06512d8ba23d5c8703f944fe.webp" alt="右側" width="240">](display/right.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+正面
+
+</td>
+<td width="33.33%" align="center">
+
+左側
+
+</td>
+<td width="33.33%" align="center">
+
+右側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/bc15b8817cdc9ed94d1ea8b7.webp" alt="水池側" width="240">](display/rear.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/a1512902fadfe856d10c7e66.webp" alt="頂視" width="240">](display/top.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+水池側
+
+</td>
+<td width="33.33%" align="center">
+
+頂視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 點圖查看 1200 × 1200 無損 WebP；畫廊先載入 640 × 640 縮圖。五張圖沿用原相機，由現版 Blender 場景重繪核對。
 

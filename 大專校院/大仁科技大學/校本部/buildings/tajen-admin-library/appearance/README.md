@@ -1,9 +1,11 @@
 # 大仁科技大學 A行政圖資大樓：歷史限域外觀層
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+## 模型預覽
+
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| [![正面](display/front-640.webp)](previews/front.webp)<br>正面 | [![左面](display/left-640.webp)](previews/left.webp)<br>左面 | [![右面](display/right-640.webp)](previews/right.webp)<br>右面 |
-| [![背面](display/rear-640.webp)](previews/rear.webp)<br>背面 | [![頂面](display/top-640.webp)](previews/top.webp)<br>頂面 |  |
+| [<img src="display/front-640.webp" alt="正面" width="240">](previews/front.webp)<br>正面 | [<img src="display/left-640.webp" alt="左面" width="240">](previews/left.webp)<br>左面 | [<img src="display/right-640.webp" alt="右面" width="240">](previews/right.webp)<br>右面 |
+| [<img src="display/rear-640.webp" alt="背面" width="240">](previews/rear.webp)<br>背面 | [<img src="display/top-640.webp" alt="頂面" width="240">](previews/top.webp)<br>頂面 |  |
 
 點縮圖可開啟無失真大圖。[現行模型與圖片校驗](display/preview-proof.json)。
 

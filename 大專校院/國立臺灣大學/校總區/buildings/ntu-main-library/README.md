@@ -1,20 +1,139 @@
 # 國立臺灣大學新總圖書館｜鐘亭前面過度指派勘誤
 
-## 彩色模型預覽
+## 模型預覽
+
+### 彩色模型預覽
 
 **原模型幾何完全不變：150×92×63 mm、3264 三角面，原 STL 位元組保留。** 本次僅將鐘亭正面一個無法精確對位真材界的完整 8 三角域撤回未知中性、更新 3MF 與重渲染，**不是更精密的建築重建，不增加模型套數**。後部／長側與大平屋面原本資料不足，保持中性未核，不冒稱實景全方位配色。
 
 十個視角由現行彩色模型獨立重繪，與現行無損 WebP 逐像素相同。點圖開啟原尺寸；[展示校驗](display/SHA256SUMS) · [逐像素比對](display/WEBP-RETIREMENT.json) · [歷史檔案與校驗範圍](CHECKSUM-SCOPE.md)。
 
-| [![彩色整體](display/preview-640.webp)](display/preview.webp) | [![反向／未核後部](display/rear-640.webp)](display/rear.webp) | [![正向](display/front-640.webp)](display/front.webp) |
-| :---: | :---: | :---: |
-| 彩色整體 | 反向／未核後部 | 正向 |
-| [![後部](display/back-640.webp)](display/back.webp) | [![西側](display/west-640.webp)](display/west.webp) | [![東側](display/east-640.webp)](display/east.webp) |
-| 後部 | 西側 | 東側 |
-| [![屋頂](display/top-640.webp)](display/top.webp) | [![入口](display/entry-detail-640.webp)](display/entry-detail.webp) | [![鐘塔](display/tower-detail-640.webp)](display/tower-detail.webp) |
-| 屋頂 | 入口 | 鐘塔 |
-| [![屋面](display/roof-detail-640.webp)](display/roof-detail.webp) |  |  |
-| 屋面 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+[<img src="display/preview-640.webp" alt="彩色整體" width="240">](display/preview.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="反向／未核後部" width="240">](display/rear.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="正向" width="240">](display/front.webp)
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+彩色整體
+
+</td>
+<td width="33.33%" align="center">
+
+反向／未核後部
+
+</td>
+<td width="33.33%" align="center">
+
+正向
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/back-640.webp" alt="後部" width="240">](display/back.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/west-640.webp" alt="西側" width="240">](display/west.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/east-640.webp" alt="東側" width="240">](display/east.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+後部
+
+</td>
+<td width="33.33%" align="center">
+
+西側
+
+</td>
+<td width="33.33%" align="center">
+
+東側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="屋頂" width="240">](display/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry-detail-640.webp" alt="入口" width="240">](display/entry-detail.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/tower-detail-640.webp" alt="鐘塔" width="240">](display/tower-detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+屋頂
+
+</td>
+<td width="33.33%" align="center">
+
+入口
+
+</td>
+<td width="33.33%" align="center">
+
+鐘塔
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/roof-detail-640.webp" alt="屋面" width="240">](display/roof-detail.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+屋面
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 彩色檔案與列印差別
 

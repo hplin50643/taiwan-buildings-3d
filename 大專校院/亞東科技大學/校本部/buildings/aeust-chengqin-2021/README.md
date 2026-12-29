@@ -2,11 +2,76 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![前側斜視](../../../../../docs/display/catalog/ba599098f8d06637fe91cb3c-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/aeust-chengqin-2021/previews/v1/front.png)<br>前側斜視 | [![後側斜視](../../../../../docs/display/aeust/aeust-chengqin-2021/rear-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/aeust-chengqin-2021/previews/v1/rear.png)<br>後側斜視 | [![前長邊](../../../../../docs/display/aeust/aeust-chengqin-2021/long-front-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/aeust-chengqin-2021/previews/v1/long-front.png)<br>−Y 長邊 |
-| [![後長邊](../../../../../docs/display/aeust/aeust-chengqin-2021/long-rear-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/aeust-chengqin-2021/previews/v1/long-rear.png)<br>+Y 長邊（中性牆面） | [![負X端部](../../../../../docs/display/aeust/aeust-chengqin-2021/end-negative-x-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/aeust-chengqin-2021/previews/v1/end-negative-x.png)<br>−X 端部 | [![正X端部](../../../../../docs/display/aeust/aeust-chengqin-2021/end-positive-x-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/aeust-chengqin-2021/previews/v1/end-positive-x.png)<br>+X 端部／連接段截斷 |
-| [![俯視](../../../../../docs/display/aeust/aeust-chengqin-2021/top-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/aeust-chengqin-2021/previews/v1/top.png)<br>屋頂 | [![曲面連接段](../../../../../docs/display/aeust/aeust-chengqin-2021/connector-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/aeust-chengqin-2021/previews/v1/connector.png)<br>曲面段細節 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/a5c5f9f699bf096fdea8f29d.webp" alt="前側斜視" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/aeust-chengqin-2021/previews/v1/front.png)<br>前側斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/22b519b004f01dca2511e840.webp" alt="後側斜視" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/aeust-chengqin-2021/previews/v1/rear.png)<br>後側斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/25dc0eab3841c5e518006c21.webp" alt="前長邊" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/aeust-chengqin-2021/previews/v1/long-front.png)<br>−Y 長邊
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/3231a6b1eb4c745f992bcade.webp" alt="後長邊" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/aeust-chengqin-2021/previews/v1/long-rear.png)<br>+Y 長邊（中性牆面）
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/ba6c65c06d6973976366962d.webp" alt="負X端部" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/aeust-chengqin-2021/previews/v1/end-negative-x.png)<br>−X 端部
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/9a3bead71a5c9a36b55898cd.webp" alt="正X端部" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/aeust-chengqin-2021/previews/v1/end-positive-x.png)<br>+X 端部／連接段截斷
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/c8e68a67d26e1d9e55fb71dd.webp" alt="俯視" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/aeust-chengqin-2021/previews/v1/top.png)<br>屋頂
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/f44be7fc4824270804513c64.webp" alt="曲面連接段" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/0134f5d2ab0a4ca6f344af364b50823ddac70a92/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/aeust-chengqin-2021/previews/v1/connector.png)<br>曲面段細節
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 **狀態：獨立覆核 GO 的發布模型。** 亞東目前收錄有庠與誠勤 2 套；不代表完整校園。模型以約 2021 年 1 月的可見外觀為範圍，包含 12 層細長直板主體、兩端淺突出核心、兩個端部屋頂箱體，以及接向元智的短曲面連接段。曲面段在元智交界明確截斷，沒有元智本體；不代表完整連棟或現況測繪。
 

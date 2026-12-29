@@ -4,9 +4,38 @@
 
 現行收錄 **1 套**；套件不等於整棟建築，亦非全校／校區完成。
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [![海洋大學夢泉（2018可見版本）：實際模型預覽](../../../docs/display/catalog/3403535bebbc5ba497594053-640.webp)](buildings/ntou-dream-fountain-2018/README.md)<br>**[海洋大學夢泉（2018可見版本）](buildings/ntou-dream-fountain-2018/README.md)** |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/6dad4ee7c26aa1577c8929b7.webp" alt="海洋大學夢泉（2018可見版本）：實際模型預覽" width="220">](buildings/ntou-dream-fountain-2018/README.md)<br>**[海洋大學夢泉（2018可見版本）](buildings/ntou-dream-fountain-2018/README.md)**
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 既有說明與更新紀錄
 

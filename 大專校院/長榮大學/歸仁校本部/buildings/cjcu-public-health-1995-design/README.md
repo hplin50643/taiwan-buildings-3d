@@ -1,13 +1,100 @@
 # 長榮公共衛生學院大樓｜1995 年歷史設計模型
 
-## 模型實際渲染
+<a name="模型實際渲染"></a>
 
-| 西南全景 | 東北全景 | 南向 |
-| --- | --- | --- |
-| ![西南](preview.webp) | ![東北](rear.webp) | ![南向](south.webp) |
-| ![北向](north.webp) | ![西向](west.webp) | ![東向](east.webp) |
-| ![屋頂](top.webp) | ![西入口細節](entrance-detail.webp) | ![東翼屋頂細節](rooflight-detail.webp) |
-| ![內庭細節](corner-detail.webp) | 內庭與西入口採背襯幾何表達 | 全部圖片由本包 mesh 實際渲染 |
+## 模型預覽
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+西南全景
+
+</th>
+<th width="33.33%">
+
+東北全景
+
+</th>
+<th width="33.33%">
+
+南向
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/2d960619e120305c88c31fa8.webp" alt="西南" width="240">](<preview.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/04da651425a1da14beb31ef3.webp" alt="東北" width="240">](<rear.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/e126e147c78a82faef67390c.webp" alt="南向" width="240">](<south.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/1e2ed1f8aa02ca88b850c232.webp" alt="北向" width="240">](<north.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/ac03f51140d508509887794d.webp" alt="西向" width="240">](<west.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/1d9ddd8bc26009b1c9136236.webp" alt="東向" width="240">](<east.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/d03ecbc57e78fdf855e52a9f.webp" alt="屋頂" width="240">](<top.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/fc64c359f18743d5c9da0e20.webp" alt="西入口細節" width="240">](<entrance-detail.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/2059838a66b13dc6cbab63c5.webp" alt="東翼屋頂細節" width="240">](<rooflight-detail.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/e3348dee902e2e75ed8af57f.webp" alt="內庭細節" width="240">](<corner-detail.webp>)
+
+</td>
+<td width="33.33%">
+
+內庭與西入口採背襯幾何表達
+
+</td>
+<td width="33.33%">
+
+全部圖片由本包 mesh 實際渲染
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## 範圍與交付
 

@@ -9,14 +9,103 @@
 
 官方正面／背側兩張實照支持前、後與窄窗側的磚色大面、原真窗背灰綠混合表觀及雨遮紅前緣／米灰底面。本輪以三面同族磚牆為依據，將原 −X 素面及背部窄翼兩側垂直回折延伸同色，明列推估；屋頂、雨遮寬頂及未證細部保持中性。只賦原完整面，不新增窗格、校名或設備；遮蔽區同牆材料延伸是近似，不是逐處實照。
 
-|   |   |   |
-| :---: | :---: | :---: |
-| [![正斜視](../../../../../docs/display/catalog/321cfdde60725d180412ffb3-640.webp)](appearance/front.webp) | [![來源角度](display/source-angle-640.webp)](appearance/source-angle.webp) | [![立面](display/elevation-640.webp)](appearance/elevation.webp) |
-| 正斜視 | 來源角度 | 立面 |
-| [![背向](display/rear-640.webp)](appearance/rear.webp) | [![上視](display/top-640.webp)](appearance/top.webp) | [![左側](display/left-640.webp)](appearance/left.webp) |
-| 背向 | 上視 | 左側 |
-| [![右側](display/right-640.webp)](appearance/right.webp) |  |  |
-| 右側 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center"></th>
+<th width="33.33%" align="center"></th>
+<th width="33.33%" align="center"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/d4d1995406a74e485d79f55e.webp" alt="正斜視" width="240">](appearance/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/99d11a8a4259b3f2a84e73c6.webp" alt="來源角度" width="240">](appearance/source-angle.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/51d291d289568952869f3489.webp" alt="立面" width="240">](appearance/elevation.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+正斜視
+
+</td>
+<td width="33.33%" align="center">
+
+來源角度
+
+</td>
+<td width="33.33%" align="center">
+
+立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/5f7164910cd271c551af3410.webp" alt="背向" width="240">](appearance/rear.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/d2f406dc83033c8225cf007a.webp" alt="上視" width="240">](appearance/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/df75125a202ec4ddbd64d865.webp" alt="左側" width="240">](appearance/left.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+背向
+
+</td>
+<td width="33.33%" align="center">
+
+上視
+
+</td>
+<td width="33.33%" align="center">
+
+左側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/9f37e339fcd3cad46c8edd6e.webp" alt="右側" width="240">](appearance/right.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+右側
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 點擊可看同一視角的原尺寸無損 WebP。[原圖與無損校驗](display/lossless-proof.json) · [縮圖來源紀錄](display/preview-proof.json)。[彩色 3MF](appearance.3mf) · [Blender](appearance.blend)。
 

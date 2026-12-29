@@ -2,9 +2,42 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正面](../../../../../docs/display/catalog/2b697a8b7b45063fc616dd66-640.webp)](previews/front.webp?raw=true)<br>正面 | [![背面](previews/rear.webp)](previews/rear.webp?raw=true)<br>背面 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/c2550ddf557bd0bffe046577.webp" alt="正面" width="240">](previews/front.webp?raw=true)<br>正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/bef487795fe4e520bdd13577.webp" alt="背面" width="240">](previews/rear.webp?raw=true)<br>背面
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 **範圍：局部段，非全棟。此為自建可列印外觀近似，不是測繪成果。**
 

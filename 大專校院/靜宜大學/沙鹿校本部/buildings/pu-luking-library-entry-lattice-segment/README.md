@@ -4,10 +4,55 @@
 
 點擊 WebP 縮圖可開啟原尺寸 WebP；原始 PNG 保留供重建與校驗。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![入口轉角](../../../../../docs/display/catalog/17a4bc1c5cf575ce066a3278-640.webp)](previews/front.webp?raw=true) | [![正立面](display/elevation-640.webp)](previews/elevation.webp?raw=true) |  |
-| 入口轉角 | 正立面 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/f7f1543d695b40faa95664ed.webp" alt="入口轉角" width="240">](previews/front.webp?raw=true)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/4bfbdbc12395a00e37cf8ac9.webp" alt="正立面" width="240">](previews/elevation.webp?raw=true)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+入口轉角
+
+</td>
+<td width="33.33%" align="center">
+
+正立面
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 靜宜大學・沙鹿校本部。以官方校園歷史照片及 **2021-06-30 出刊期刊的俯視照片**交叉建立的照片相對比例模型，僅包含舊館入口的兩面垂直開孔格構、前方斜撐、架高開放入口、階梯平台與有限退縮背景。**不是整棟圖書館，不含後方十層增建館及壁畫。** 兩張照片拍攝日期皆未明，不能視為 2026 現況或同日測繪。
 

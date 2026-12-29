@@ -1,21 +1,232 @@
 # 國立清華大學 校本部
 
+[回學校圖鑑](../README.md)
+
 ## 模型圖鑑
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [![校友體育館](buildings/nthu-alumni-gymnasium/appearance/display/front-640.webp)](buildings/nthu-alumni-gymnasium/README.md)<br>[校友體育館](buildings/nthu-alumni-gymnasium/README.md)<br>[資料夾](buildings/nthu-alumni-gymnasium) | [![台達館](buildings/nthu-delta-hall/display/front-640.webp)](buildings/nthu-delta-hall/display/README.md)<br>[台達館](buildings/nthu-delta-hall/README.md)<br>[資料夾](buildings/nthu-delta-hall)<br>[WebP 預覽](buildings/nthu-delta-hall/display/README.md) | [![旺宏館填縫版6801實際預覽](buildings/nthu-macronix-building/previews/display-webp/fill-hidden-gaps-6801-front-640.webp)](buildings/nthu-macronix-building/manufacturing/README.md)<br>[學習資源中心（旺宏館）｜前棟屋頂／露台改版](buildings/nthu-macronix-building/README.md)<br>本件填縫版已有一套參考切片；有條件GO、未試印<br>[填縫版STL・製造條件](buildings/nthu-macronix-building/manufacturing/README.md) · [原R2外觀對照](buildings/nthu-macronix-building/README.md) |
-| [![第一綜合大樓（行政大樓）](buildings/nthu-general-building-i/display/front-640.webp)](buildings/nthu-general-building-i/display/README.md)<br>[第一綜合大樓（行政大樓）](buildings/nthu-general-building-i/display/README.md)<br>[資料夾](buildings/nthu-general-building-i) | [![清華名人堂](buildings/nthu-hall-of-fame/display/front-640.webp)](buildings/nthu-hall-of-fame/display/README.md)<br>[清華名人堂](buildings/nthu-hall-of-fame/display/README.md)<br>[資料夾](buildings/nthu-hall-of-fame) | [![台積館](buildings/nthu-tsmc-building/display/front-640.webp)](buildings/nthu-tsmc-building/display/README.md)<br>[台積館](buildings/nthu-tsmc-building/display/README.md)<br>[資料夾](buildings/nthu-tsmc-building) |
-| [![化工館](buildings/nthu-chemical-engineering/display/preview-640.webp)](buildings/nthu-chemical-engineering/README.md)<br>[化工館](buildings/nthu-chemical-engineering/README.md)<br>[資料夾](buildings/nthu-chemical-engineering)<br>[局部材色3MF](buildings/nthu-chemical-engineering/appearance.3mf) · [範圍與限制](buildings/nthu-chemical-engineering/README.md) | [![教育館](buildings/nthu-education-building/appearance/display/front-640.webp)](buildings/nthu-education-building/README.md)<br>[教育館](buildings/nthu-education-building/README.md)<br>[資料夾](buildings/nthu-education-building) | [![工程一館](buildings/nthu-engineering-i/display/preview-640.webp)](buildings/nthu-engineering-i/README.md)<br>[工程一館](buildings/nthu-engineering-i/README.md)<br>[資料夾](buildings/nthu-engineering-i)<br>[局部材色3MF](buildings/nthu-engineering-i/appearance.3mf) · [範圍與限制](buildings/nthu-engineering-i/README.md) |
-| [![宏亮美術館](buildings/nthu-hong-liang-art-museum/display/front-640.webp)](buildings/nthu-hong-liang-art-museum/display/README.md)<br>[宏亮美術館](buildings/nthu-hong-liang-art-museum/display/README.md)<br>[資料夾](buildings/nthu-hong-liang-art-museum) | [![王默人周安儀文學館](buildings/nthu-wang-chou-literature/display/front-640.webp)](buildings/nthu-wang-chou-literature/display/README.md)<br>[王默人周安儀文學館](buildings/nthu-wang-chou-literature/display/README.md)<br>[資料夾](buildings/nthu-wang-chou-literature) | [![第二綜合大樓](buildings/nthu-general-building-ii/display/front-640.webp)](buildings/nthu-general-building-ii/display/README.md)<br>[第二綜合大樓](buildings/nthu-general-building-ii/display/README.md)<br>[資料夾](buildings/nthu-general-building-ii) |
-| [![清華實驗室](buildings/nthu-tsing-hua-lab/appearance/display/front-640.webp)](buildings/nthu-tsing-hua-lab/README.md)<br>[清華實驗室](buildings/nthu-tsing-hua-lab/README.md)<br>[資料夾](buildings/nthu-tsing-hua-lab) | [![人文社會學院大樓](buildings/nthu-humanities-social-sciences/display/preview-640.webp)](buildings/nthu-humanities-social-sciences/README.md)<br>[人文社會學院大樓](buildings/nthu-humanities-social-sciences/README.md)<br>[資料夾](buildings/nthu-humanities-social-sciences)<br>[局部材色3MF](buildings/nthu-humanities-social-sciences/appearance.3mf) · [範圍與限制](buildings/nthu-humanities-social-sciences/README.md) | [![物理館](buildings/nthu-physics-building/display/front-640.webp)](buildings/nthu-physics-building/display/README.md)<br>[物理館](buildings/nthu-physics-building/README.md)<br>[資料夾](buildings/nthu-physics-building) |
-| [![竹師教育學院大樓](buildings/nthu-chu-shih-education/appearance/display/front-640.webp)](buildings/nthu-chu-shih-education/README.md)<br>[竹師教育學院大樓](buildings/nthu-chu-shih-education/README.md)<br>[資料夾](buildings/nthu-chu-shih-education) | [![創新育成中心磚框與簷前臉限域配色代理](buildings/nthu-innovation-incubation/display/front-640.webp)](buildings/nthu-innovation-incubation/display/README.md)<br>[創新育成中心](buildings/nthu-innovation-incubation/README.md)<br>[資料夾](buildings/nthu-innovation-incubation) | [![劉炯朗館（原資電館）](buildings/nthu-cl-liu-building/appearance/display/front-640.webp)](buildings/nthu-cl-liu-building/README.md)<br>[劉炯朗館（原資電館）](buildings/nthu-cl-liu-building/README.md)<br>[資料夾](buildings/nthu-cl-liu-building) |
-| [![第三綜合大樓](buildings/nthu-general-building-iii/display/front-640.webp)](buildings/nthu-general-building-iii/display/README.md)<br>[第三綜合大樓](buildings/nthu-general-building-iii/display/README.md)<br>[資料夾](buildings/nthu-general-building-iii) | [![竹屋（原住民族科學發展中心）](buildings/nthu-bamboo-house/display/front-640.webp)](buildings/nthu-bamboo-house/display/README.md)<br>[竹屋（原住民族科學發展中心）](buildings/nthu-bamboo-house/display/README.md)<br>[資料夾](buildings/nthu-bamboo-house) | [![李存敏館（綠色低碳能源教學研究大樓）](buildings/nthu-lee-tsun-min/appearance/display/front-640.webp)](buildings/nthu-lee-tsun-min/README.md)<br>[李存敏館（綠色低碳能源教學研究大樓）](buildings/nthu-lee-tsun-min/README.md)<br>[資料夾](buildings/nthu-lee-tsun-min) |
-| [![清齋 AB 雙翼外觀群（非整個清齋）](buildings/nthu-qing-dormitory-ab/display/front-640.webp)](buildings/nthu-qing-dormitory-ab/display/README.md)<br>[清齋 AB 雙翼外觀群（非整個清齋）](buildings/nthu-qing-dormitory-ab/README.md)<br>[資料夾](buildings/nthu-qing-dormitory-ab)<br>[WebP 預覽](buildings/nthu-qing-dormitory-ab/display/README.md) | [![新齋](buildings/nthu-xin-dormitory/display/front-640.webp)](buildings/nthu-xin-dormitory/display/README.md)<br>[新齋](buildings/nthu-xin-dormitory/README.md)<br>[資料夾](buildings/nthu-xin-dormitory)<br>[WebP 預覽](buildings/nthu-xin-dormitory/display/README.md) | [![百齡堂前棟（2025整備前歷史外觀版）](buildings/nthu-bailing-hall-front/display/front-640.webp)](buildings/nthu-bailing-hall-front/display/README.md)<br>[百齡堂前棟（2025整備前歷史外觀版）](buildings/nthu-bailing-hall-front/display/README.md)<br>[資料夾](buildings/nthu-bailing-hall-front) |
-| [![國立清華大學 梅亭／機亭：實際模型預覽](buildings/nthu-mei-pavilion/display/front-640.webp)](buildings/nthu-mei-pavilion/README.md)<br>**[國立清華大學 梅亭／機亭](buildings/nthu-mei-pavilion/README.md)** | [![國立清華大學北校門簡冊立柱｜三片牆體外觀近似：實際模型預覽](buildings/nthu-north-gate-bamboo-slip-pillar/previews/display/front-640.webp)](buildings/nthu-north-gate-bamboo-slip-pillar/README.md)<br>**[國立清華大學北校門簡冊立柱｜三片牆體外觀近似](buildings/nthu-north-gate-bamboo-slip-pillar/README.md)** | [![國立清華大學｜奕亭：實際模型預覽](buildings/nthu-yi-pavilion/display/front-640.webp)](buildings/nthu-yi-pavilion/README.md)<br>**[國立清華大學｜奕亭](buildings/nthu-yi-pavilion/README.md)** |
-| [![國立清華大學月涵亭：實際模型預覽](buildings/nthu-yue-han-pavilion/display/front-640.webp)](buildings/nthu-yue-han-pavilion/README.md)<br>**[國立清華大學月涵亭](buildings/nthu-yue-han-pavilion/README.md)** | [![國立清華大學成功湖昱寧島涼亭：實際模型預覽](buildings/nthu-yuning-island-pavilion-2023/previews/display/front-640.webp)](buildings/nthu-yuning-island-pavilion-2023/README.md)<br>**[國立清華大學成功湖昱寧島涼亭](buildings/nthu-yuning-island-pavilion-2023/README.md)** | [![捷英文物館相連整館外殼近似](buildings/nthu-jieying-museum/display/homepage-three-quarter-640.webp)](buildings/nthu-jieying-museum/README.md)<br>**[捷英文物館｜2024–2025相連整館外殼近似](buildings/nthu-jieying-museum/README.md)**<br>非竣工一致／最終裝修證明 |
-| [<img src="buildings/nthu-li-dorm-front-facade-segment/display/front-640.webp" alt="國立清華大學禮齋｜正門與兩側可見立面截段：實際模型預覽" width="220">](buildings/nthu-li-dorm-front-facade-segment/display/README.md)<br>**[國立清華大學禮齋｜正門與兩側可見立面截段](buildings/nthu-li-dorm-front-facade-segment/README.md)**<br>[WebP 預覽](buildings/nthu-li-dorm-front-facade-segment/display/README.md) | [<img src="buildings/nthu-renxu-pavilion/display/front-640.webp" alt="國立清華大學壬戌亭：實際模型預覽" width="220">](buildings/nthu-renxu-pavilion/README.md)<br>**[國立清華大學壬戌亭](buildings/nthu-renxu-pavilion/README.md)** | [<img src="buildings/nthu-shi-dorm-facade-segment/display/front-640.webp" alt="國立清華大學 實齋｜兩層長立面五跨截段：實際模型預覽" width="220">](buildings/nthu-shi-dorm-facade-segment/display/README.md)<br>**[國立清華大學 實齋｜兩層長立面五跨截段](buildings/nthu-shi-dorm-facade-segment/README.md)**<br>[WebP 預覽](buildings/nthu-shi-dorm-facade-segment/display/README.md) |
-| [<img src="buildings/nthu-success-lake-octagonal-pavilion/display/front-640.webp" alt="國立清華大學成功湖八角亭：實際模型預覽" width="220">](buildings/nthu-success-lake-octagonal-pavilion/README.md)<br>**[國立清華大學成功湖八角亭](buildings/nthu-success-lake-octagonal-pavilion/README.md)** | [<img src="buildings/nthu-female-dormitory-chpt260-1980-design/display/preview-640.webp" alt="清華女生宿舍1980歷史設計、現名未定" width="220">](buildings/nthu-female-dormitory-chpt260-1980-design/README.md)<br>**[女生宿舍CHPT260｜1980歷史設計、現名未定](buildings/nthu-female-dormitory-chpt260-1980-design/README.md)**<br>[STL](buildings/nthu-female-dormitory-chpt260-1980-design/model.stl) · [彩色3MF](buildings/nthu-female-dormitory-chpt260-1980-design/model.3mf) · [Blender](buildings/nthu-female-dormitory-chpt260-1980-design/scene.blend)<br>[設計色局部3MF](buildings/nthu-female-dormitory-chpt260-1980-design/appearance.3mf) · [範圍與限制](buildings/nthu-female-dormitory-chpt260-1980-design/README.md) · [校驗版本與原檔說明](buildings/nthu-female-dormitory-chpt260-1980-design/CHECKSUM-SCOPE.md) |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/0e3846acc419113f2604f386.webp" alt="校友體育館" width="220">](buildings/nthu-alumni-gymnasium/README.md)<br>[校友體育館](buildings/nthu-alumni-gymnasium/README.md)<br>[資料夾](buildings/nthu-alumni-gymnasium)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/052c97b242a0c412b97844d3.webp" alt="台達館" width="220">](buildings/nthu-delta-hall/display/README.md)<br>[台達館](buildings/nthu-delta-hall/README.md)<br>[資料夾](buildings/nthu-delta-hall)<br>[WebP 預覽](buildings/nthu-delta-hall/display/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/0a4e1fce147c2d1d1cad5943.webp" alt="旺宏館填縫版6801實際預覽" width="220">](buildings/nthu-macronix-building/manufacturing/README.md)<br>[學習資源中心（旺宏館）｜前棟屋頂／露台改版](buildings/nthu-macronix-building/README.md)<br>本件填縫版已有一套參考切片；有條件GO、未試印<br>[填縫版STL・製造條件](buildings/nthu-macronix-building/manufacturing/README.md) · [原R2外觀對照](buildings/nthu-macronix-building/README.md)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/3343254764f6be07d4f5ee5a.webp" alt="第一綜合大樓（行政大樓）" width="220">](buildings/nthu-general-building-i/display/README.md)<br>[第一綜合大樓（行政大樓）](buildings/nthu-general-building-i/display/README.md)<br>[資料夾](buildings/nthu-general-building-i)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/e311a4c815359fc338cfd3ba.webp" alt="清華名人堂" width="220">](buildings/nthu-hall-of-fame/display/README.md)<br>[清華名人堂](buildings/nthu-hall-of-fame/display/README.md)<br>[資料夾](buildings/nthu-hall-of-fame)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/2cae1a45beed4059aef0eadd.webp" alt="台積館" width="220">](buildings/nthu-tsmc-building/display/README.md)<br>[台積館](buildings/nthu-tsmc-building/display/README.md)<br>[資料夾](buildings/nthu-tsmc-building)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="buildings/nthu-chemical-engineering/display/preview-640.webp" alt="化工館" width="220">](buildings/nthu-chemical-engineering/README.md)<br>[化工館](buildings/nthu-chemical-engineering/README.md)<br>[資料夾](buildings/nthu-chemical-engineering)<br>[局部材色3MF](buildings/nthu-chemical-engineering/appearance.3mf) · [範圍與限制](buildings/nthu-chemical-engineering/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/f9149561bfa7a3fcad34f47a.webp" alt="教育館" width="220">](buildings/nthu-education-building/README.md)<br>[教育館](buildings/nthu-education-building/README.md)<br>[資料夾](buildings/nthu-education-building)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="buildings/nthu-engineering-i/display/preview-640.webp" alt="工程一館" width="220">](buildings/nthu-engineering-i/README.md)<br>[工程一館](buildings/nthu-engineering-i/README.md)<br>[資料夾](buildings/nthu-engineering-i)<br>[局部材色3MF](buildings/nthu-engineering-i/appearance.3mf) · [範圍與限制](buildings/nthu-engineering-i/README.md)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/9eff64c06e4ea6945c903389.webp" alt="宏亮美術館" width="220">](buildings/nthu-hong-liang-art-museum/display/README.md)<br>[宏亮美術館](buildings/nthu-hong-liang-art-museum/display/README.md)<br>[資料夾](buildings/nthu-hong-liang-art-museum)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/96395df660db6c95375b9237.webp" alt="王默人周安儀文學館" width="220">](buildings/nthu-wang-chou-literature/display/README.md)<br>[王默人周安儀文學館](buildings/nthu-wang-chou-literature/display/README.md)<br>[資料夾](buildings/nthu-wang-chou-literature)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/84dbc451420ec94a010221b0.webp" alt="第二綜合大樓" width="220">](buildings/nthu-general-building-ii/display/README.md)<br>[第二綜合大樓](buildings/nthu-general-building-ii/display/README.md)<br>[資料夾](buildings/nthu-general-building-ii)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/d08e14f0a9e26917ad17a1b9.webp" alt="清華實驗室" width="220">](buildings/nthu-tsing-hua-lab/README.md)<br>[清華實驗室](buildings/nthu-tsing-hua-lab/README.md)<br>[資料夾](buildings/nthu-tsing-hua-lab)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="buildings/nthu-humanities-social-sciences/display/preview-640.webp" alt="人文社會學院大樓" width="220">](buildings/nthu-humanities-social-sciences/README.md)<br>[人文社會學院大樓](buildings/nthu-humanities-social-sciences/README.md)<br>[資料夾](buildings/nthu-humanities-social-sciences)<br>[局部材色3MF](buildings/nthu-humanities-social-sciences/appearance.3mf) · [範圍與限制](buildings/nthu-humanities-social-sciences/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/1525e67f29a93c2da2d43df2.webp" alt="物理館" width="220">](buildings/nthu-physics-building/display/README.md)<br>[物理館](buildings/nthu-physics-building/README.md)<br>[資料夾](buildings/nthu-physics-building)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/187c4d6a6c1bd0bb68340d53.webp" alt="竹師教育學院大樓" width="220">](buildings/nthu-chu-shih-education/README.md)<br>[竹師教育學院大樓](buildings/nthu-chu-shih-education/README.md)<br>[資料夾](buildings/nthu-chu-shih-education)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/1f1136ec3833857f3d5bc1a4.webp" alt="創新育成中心磚框與簷前臉限域配色代理" width="220">](buildings/nthu-innovation-incubation/display/README.md)<br>[創新育成中心](buildings/nthu-innovation-incubation/README.md)<br>[資料夾](buildings/nthu-innovation-incubation)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/c0dafeab415030c74b0820b6.webp" alt="劉炯朗館（原資電館）" width="220">](buildings/nthu-cl-liu-building/README.md)<br>[劉炯朗館（原資電館）](buildings/nthu-cl-liu-building/README.md)<br>[資料夾](buildings/nthu-cl-liu-building)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/df2d2d8072de63c22a3eb049.webp" alt="第三綜合大樓" width="220">](buildings/nthu-general-building-iii/display/README.md)<br>[第三綜合大樓](buildings/nthu-general-building-iii/display/README.md)<br>[資料夾](buildings/nthu-general-building-iii)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/84b00cfc1388c18e445c51d2.webp" alt="竹屋（原住民族科學發展中心）" width="220">](buildings/nthu-bamboo-house/display/README.md)<br>[竹屋（原住民族科學發展中心）](buildings/nthu-bamboo-house/display/README.md)<br>[資料夾](buildings/nthu-bamboo-house)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/1ed6fac9a4255244c871c45e.webp" alt="李存敏館（綠色低碳能源教學研究大樓）" width="220">](buildings/nthu-lee-tsun-min/README.md)<br>[李存敏館（綠色低碳能源教學研究大樓）](buildings/nthu-lee-tsun-min/README.md)<br>[資料夾](buildings/nthu-lee-tsun-min)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/4578901eef7c5cd39eb99364.webp" alt="清齋 AB 雙翼外觀群（非整個清齋）" width="220">](buildings/nthu-qing-dormitory-ab/display/README.md)<br>[清齋 AB 雙翼外觀群（非整個清齋）](buildings/nthu-qing-dormitory-ab/README.md)<br>[資料夾](buildings/nthu-qing-dormitory-ab)<br>[WebP 預覽](buildings/nthu-qing-dormitory-ab/display/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/c4a05161c3c1a146cbe59939.webp" alt="新齋" width="220">](buildings/nthu-xin-dormitory/display/README.md)<br>[新齋](buildings/nthu-xin-dormitory/README.md)<br>[資料夾](buildings/nthu-xin-dormitory)<br>[WebP 預覽](buildings/nthu-xin-dormitory/display/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/3422228b137cc923f94fee91.webp" alt="百齡堂前棟（2025整備前歷史外觀版）" width="220">](buildings/nthu-bailing-hall-front/display/README.md)<br>[百齡堂前棟（2025整備前歷史外觀版）](buildings/nthu-bailing-hall-front/display/README.md)<br>[資料夾](buildings/nthu-bailing-hall-front)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/769adfc610e2475a132a26d2.webp" alt="國立清華大學 梅亭／機亭：實際模型預覽" width="220">](buildings/nthu-mei-pavilion/README.md)<br>**[國立清華大學 梅亭／機亭](buildings/nthu-mei-pavilion/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/14c21c255c12bf683101dcc3.webp" alt="國立清華大學北校門簡冊立柱｜三片牆體外觀近似：實際模型預覽" width="220">](buildings/nthu-north-gate-bamboo-slip-pillar/README.md)<br>**[國立清華大學北校門簡冊立柱｜三片牆體外觀近似](buildings/nthu-north-gate-bamboo-slip-pillar/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/6362d8392acea36047445a59.webp" alt="國立清華大學｜奕亭：實際模型預覽" width="220">](buildings/nthu-yi-pavilion/README.md)<br>**[國立清華大學｜奕亭](buildings/nthu-yi-pavilion/README.md)**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/2a9edcc750126f25bf42036c.webp" alt="國立清華大學月涵亭：實際模型預覽" width="220">](buildings/nthu-yue-han-pavilion/README.md)<br>**[國立清華大學月涵亭](buildings/nthu-yue-han-pavilion/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/7c97da03252ecd66beb08307.webp" alt="國立清華大學成功湖昱寧島涼亭：實際模型預覽" width="220">](buildings/nthu-yuning-island-pavilion-2023/README.md)<br>**[國立清華大學成功湖昱寧島涼亭](buildings/nthu-yuning-island-pavilion-2023/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/f8de6071827f9416a1c64ddc.webp" alt="捷英文物館相連整館外殼近似" width="220">](buildings/nthu-jieying-museum/README.md)<br>**[捷英文物館｜2024–2025相連整館外殼近似](buildings/nthu-jieying-museum/README.md)**<br>非竣工一致／最終裝修證明
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="buildings/nthu-li-dorm-front-facade-segment/display/front-640.webp" alt="國立清華大學禮齋｜正門與兩側可見立面截段：實際模型預覽" width="220">](buildings/nthu-li-dorm-front-facade-segment/display/README.md)<br>**[國立清華大學禮齋｜正門與兩側可見立面截段](buildings/nthu-li-dorm-front-facade-segment/README.md)**<br>[WebP 預覽](buildings/nthu-li-dorm-front-facade-segment/display/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="buildings/nthu-renxu-pavilion/display/front-640.webp" alt="國立清華大學壬戌亭：實際模型預覽" width="220">](buildings/nthu-renxu-pavilion/README.md)<br>**[國立清華大學壬戌亭](buildings/nthu-renxu-pavilion/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="buildings/nthu-shi-dorm-facade-segment/display/front-640.webp" alt="國立清華大學 實齋｜兩層長立面五跨截段：實際模型預覽" width="220">](buildings/nthu-shi-dorm-facade-segment/display/README.md)<br>**[國立清華大學 實齋｜兩層長立面五跨截段](buildings/nthu-shi-dorm-facade-segment/README.md)**<br>[WebP 預覽](buildings/nthu-shi-dorm-facade-segment/display/README.md)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="buildings/nthu-success-lake-octagonal-pavilion/display/front-640.webp" alt="國立清華大學成功湖八角亭：實際模型預覽" width="220">](buildings/nthu-success-lake-octagonal-pavilion/README.md)<br>**[國立清華大學成功湖八角亭](buildings/nthu-success-lake-octagonal-pavilion/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="buildings/nthu-female-dormitory-chpt260-1980-design/display/preview-640.webp" alt="清華女生宿舍1980歷史設計、現名未定" width="220">](buildings/nthu-female-dormitory-chpt260-1980-design/README.md)<br>**[女生宿舍CHPT260｜1980歷史設計、現名未定](buildings/nthu-female-dormitory-chpt260-1980-design/README.md)**<br>[STL](buildings/nthu-female-dormitory-chpt260-1980-design/model.stl) · [彩色3MF](buildings/nthu-female-dormitory-chpt260-1980-design/model.3mf) · [Blender](buildings/nthu-female-dormitory-chpt260-1980-design/scene.blend)<br>[設計色局部3MF](buildings/nthu-female-dormitory-chpt260-1980-design/appearance.3mf) · [範圍與限制](buildings/nthu-female-dormitory-chpt260-1980-design/README.md) · [校驗版本與原檔說明](buildings/nthu-female-dormitory-chpt260-1980-design/CHECKSUM-SCOPE.md)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 現行收錄 **35 套模型包**；數量不等於完整建築棟數，亦非全校／校區完成。新件與既有件的年代、截段範圍及未試印限制請閱各模型頁。
 

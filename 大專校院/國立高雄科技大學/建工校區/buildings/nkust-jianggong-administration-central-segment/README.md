@@ -6,18 +6,99 @@
 
 原兩160邊完整奶油帶及其歷史24小三角修正全部保留。仍只行政中央片段，不是全棟；拍攝日期未知、2025會議不等拍攝年，非2026現況保證。原工程檔/別名/預覽維持；來源照片私人研究，不公開附圖。未試印/未驗多材切片。CENTRAL-PIER來源pending快照固定，最終獨審另檔；歷史qa/central-pier-previous保留原說明與審核，舊528色/17488中性由本段取代，其餘限制持續有效。
 
+## 模型預覽
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+前斜視
+
+</th>
+<th width="33.33%">
+
+後斜視
+
+</th>
+<th width="33.33%">
+
+正面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/809f21e734f7df60aa18e3ec.webp" alt="前斜視" width="240">](<preview.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/6c4ed2b49fe8ef7d576fc245.webp" alt="後斜視" width="240">](<rear.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/b9e0df0fc32f88835b786460.webp" alt="正面" width="240">](<front.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/e0a6a20e1c8259503dc8e493.webp" alt="背面" width="240">](<back.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/92ac59f2c21720e68320fe04.webp" alt="西側" width="240">](<west.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/ad6967c77c70ba0467accc27.webp" alt="東側" width="240">](<east.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/4f8e4b8e60529e31df39da3b.webp" alt="頂視" width="240">](<top.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/5b09251d39d52492563c1e09.webp" alt="下磚帶" width="240">](<entry-detail.webp>)
+
+</td>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/b92bed117b22329c22bf6f96.webp" alt="上磚帶" width="240">](<facade-detail.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/table-thumbnails/e3c9cf62d39b17c7d982962e.webp" alt="未證頂冠" width="240">](<roof-detail.webp>)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
+
 ## 原版歷史說明
 
 # 建工行政中央片段｜兩完整曲磚帶局部米白
 
 **局部補色未完成：僅兩曲磚帶米白；字區、玻璃簾背及其餘域未完成。非整棟、非全色或2026現況。** `partial_color_incomplete=true`、`fully_colored_exterior=false`。同項`nkust-jianggong-administration-central-segment`／`count_delta=0`，沿建工校區原中央片段，不含整棟長翼。
 
-| 前斜視 | 後斜視 | 正面 |
-|---|---|---|
-| ![前斜視](preview.webp) | ![後斜視](rear.webp) | ![正面](front.webp) |
-| ![背面](back.webp) | ![西側](west.webp) | ![東側](east.webp) |
-| ![頂視](top.webp) | ![下磚帶](entry-detail.webp) | ![上磚帶](facade-detail.webp) |
-| ![未證頂冠](roof-detail.webp) | | |
+[查看模型預覽](#模型預覽)。
 
 ## 原面材色範圍
 

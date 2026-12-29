@@ -4,9 +4,38 @@
 
 以下為本包模型的實際渲染。點擊縮圖可開啟原尺寸無失真 WebP。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![前方](../../../../../docs/display/catalog/3dede60df88bd2596666c7ac-640.webp)](previews/front.webp)<br>**前方** |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/da4f916ed24825e5b8d9704d.webp" alt="前方" width="240">](previews/front.webp)<br>**前方**
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 其他全尺寸視角：[正立面](previews/elevation.webp) · [俯視](previews/top.webp) · [低視角入口](previews/portal.webp) · [後側裁切面](previews/rear.webp)
 

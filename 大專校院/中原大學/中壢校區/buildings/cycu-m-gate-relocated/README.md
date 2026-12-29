@@ -2,10 +2,59 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正面斜視](previews/display/front-640.webp)](previews/front.webp)<br>正面斜視 | [![深度與橫向小拱](previews/display/side-640.webp)](previews/side.webp)<br>深度與橫向小拱 | [![背面斜視（同構延伸為推估）](previews/display/rear-640.webp)](previews/rear.webp)<br>背面斜視（同構延伸為推估） |
-| [![正立面](previews/display/elevation-640.webp)](previews/elevation.webp)<br>正立面 | [![俯視](previews/display/top-640.webp)](previews/top.webp)<br>俯視 |   |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/cd42ea9d41bd7cd9ebccaa2a.webp" alt="正面斜視" width="240">](previews/front.webp)<br>正面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/f244084b2e507058238675e5.webp" alt="深度與橫向小拱" width="240">](previews/side.webp)<br>深度與橫向小拱
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/b7833b1867d2088113bbaa8a.webp" alt="背面斜視（同構延伸為推估）" width="240">](previews/rear.webp)<br>背面斜視（同構延伸為推估）
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/72cf106f5f875896ae18b9e7.webp" alt="正立面" width="240">](previews/elevation.webp)<br>正立面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/c506dc390a022e616a3a4b3f.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 點圖可開啟無失真全尺寸 WebP。
 

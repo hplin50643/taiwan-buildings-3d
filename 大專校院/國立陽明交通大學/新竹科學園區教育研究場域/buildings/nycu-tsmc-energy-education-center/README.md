@@ -4,10 +4,59 @@
 
 點擊展示圖可開啟原尺寸無損 WebP。[預覽來源](display/preview-proof.json) · [原尺寸像素校驗與歷史 PNG](display/lossless-proof.json)。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![同一交付網格的東北前斜視：偏脊雙坡、玻璃入口、北立面與木露臺](../../../../../docs/display/catalog/947a7e7a49a773905dd6c093-640.webp)](previews/front.webp)<br>東北前斜視 | [![西南背斜視](display/rear-640.webp)](previews/rear.webp)<br>西南背斜視 | [![東入口立面](display/elevation-640.webp)](previews/elevation.webp)<br>東入口立面 |
-| [![俯視／屋面分區](display/top-640.webp)](previews/top.webp)<br>俯視／屋面分區 | [![東南斜視／外傾百葉](display/left_oblique-640.webp)](previews/left_oblique.webp)<br>東南斜視／外傾百葉 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/ad7035f16c1b9eff668f296e.webp" alt="同一交付網格的東北前斜視：偏脊雙坡、玻璃入口、北立面與木露臺" width="240">](previews/front.webp)<br>東北前斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/ab281e710ed0779a272a6e42.webp" alt="西南背斜視" width="240">](previews/rear.webp)<br>西南背斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/4685c0463459c2007f349af5.webp" alt="東入口立面" width="240">](previews/elevation.webp)<br>東入口立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/52586f228ebbe8d99913a7c6.webp" alt="俯視／屋面分區" width="240">](previews/top.webp)<br>俯視／屋面分區
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/11abeb936b9bb224423a379a.webp" alt="東南斜視／外傾百葉" width="240">](previews/left_oblique.webp)<br>東南斜視／外傾百葉
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 **國立陽明交通大學｜新竹科學園區校外教育研究場域的完整單棟外觀近似。** 館址為新竹市園區二路101號、台積新竹廠區，**不是光復校區**。採館方提供的完成照片與建築研究團隊論文所示的臺灣永久版；不是2014年法國凡爾賽競賽暫設原型，也不是2026年現況測繪。
 

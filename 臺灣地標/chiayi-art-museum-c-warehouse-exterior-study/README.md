@@ -2,11 +2,80 @@
 
 ## 模型預覽
 
-| [![庭院與山牆](display/front-640.webp)](previews/front.webp) | [![庭院正面](display/front_elevation-640.webp)](previews/front_elevation.webp) | [![後側示意](display/rear-640.webp)](previews/rear.webp) |
-| :---: | :---: | :---: |
-| 庭院與山牆 | 庭院正面 | 後側示意 |
-| [![自由端山牆](display/left_end-640.webp)](previews/left_end.webp) | [![屋頂俯視](display/top-640.webp)](previews/top.webp) | [![入口細節](display/entry_detail-640.webp)](previews/entry_detail.webp) |
-| 自由端山牆 | 屋頂俯視 | 入口及樓梯細節 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="庭院與山牆" width="240">](previews/front.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="display/front_elevation-640.webp" alt="庭院正面" width="240">](previews/front_elevation.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="後側示意" width="240">](previews/rear.webp)
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+庭院與山牆
+
+</td>
+<td width="33.33%" align="center">
+
+庭院正面
+
+</td>
+<td width="33.33%" align="center">
+
+後側示意
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/left_end-640.webp" alt="自由端山牆" width="240">](previews/left_end.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="屋頂俯視" width="240">](previews/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry_detail-640.webp" alt="入口細節" width="240">](previews/entry_detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+自由端山牆
+
+</td>
+<td width="33.33%" align="center">
+
+屋頂俯視
+
+</td>
+<td width="33.33%" align="center">
+
+入口及樓梯細節
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## 範圍與證據
 

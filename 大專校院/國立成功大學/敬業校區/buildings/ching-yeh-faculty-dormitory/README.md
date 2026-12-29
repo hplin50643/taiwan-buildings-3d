@@ -2,10 +2,63 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正面](previews/front-640.webp)](previews/front.webp) | [![背面](previews/rear-640.webp)](previews/rear.webp) | [![立面](previews/elevation-640.webp)](previews/elevation.webp) |
-| 正面 | 背面 | 立面 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/531c4e6c79ca0f2abc9fc5a6.webp" alt="正面" width="240">](previews/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/fca1eb89fe7dcedc3ffa7ebe.webp" alt="背面" width="240">](previews/rear.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/5d2b773994759ea33d5f51f3.webp" alt="立面" width="240">](previews/elevation.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+正面
+
+</td>
+<td width="33.33%" align="center">
+
+背面
+
+</td>
+<td width="33.33%" align="center">
+
+立面
+
+</td>
+</tr>
+</tbody>
+</table>
 
 第八批；敬業校區。尺寸 150 × 108 × 65.9 mm，含底座最長邊150 mm，每件比例獨立。
 

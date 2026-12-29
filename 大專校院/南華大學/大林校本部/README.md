@@ -1,5 +1,7 @@
 # 南華大學｜大林校本部
 
+[回學校圖鑑](../README.md)
+
 現行收錄 **4 套模型包**；數量不等於完整建築棟數，亦非全校／校區完成。所有模型未實體試印；新件範圍與既有模型來源、製程限制詳見各頁。
 
 ### 既有批次來源與列印限制（數量為各批歷史範圍，非現行總數）
@@ -10,9 +12,54 @@
 [無盡藏圖書館](buildings/nhu-wujinzang-library/README.md)
 
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [<img src="buildings/nhu-wujinzang-library/appearance/display/front-640.webp" alt="正面（屋頂限域配色）" width="220">](buildings/nhu-wujinzang-library/README.md)<br>**[無盡藏圖書館正面](buildings/nhu-wujinzang-library/README.md)** | 成均館<br>[<img src="buildings/nhu-chengjun-hall/display/front-640.webp" alt="成均館（校方照片與調查圖參考外觀近似版；照片年代未定）：實際模型預覽" width="220">](buildings/nhu-chengjun-hall/README.md)<br>**[成均館（校方照片與調查圖參考外觀近似版；照片年代未定）](buildings/nhu-chengjun-hall/README.md)** | [<img src="buildings/nhu-green-energy-bus-shelter/previews/display/front-640.webp" alt="南華大學綠能候車亭｜來源約束研究模型：實際模型預覽" width="220">](buildings/nhu-green-energy-bus-shelter/README.md)<br>**[南華大學綠能候車亭｜來源約束研究模型](buildings/nhu-green-energy-bus-shelter/README.md)** |
-| [<img src="buildings/nhu-main-gate/display/front-640.webp" alt="南華大學校門｜主門樓來源約束研究模型：實際模型預覽" width="220">](buildings/nhu-main-gate/README.md)<br>**[南華大學校門｜主門樓來源約束研究模型](buildings/nhu-main-gate/README.md)** |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/6103cb6f68269f8b14dd7e6d.webp" alt="正面（屋頂限域配色）" width="220">](buildings/nhu-wujinzang-library/README.md)<br>**[無盡藏圖書館正面](buildings/nhu-wujinzang-library/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+成均館<br>[<img src="../../../docs/display/table-thumbnails/26b3c9b7e3bc6b510c089fa3.webp" alt="成均館（校方照片與調查圖參考外觀近似版；照片年代未定）：實際模型預覽" width="220">](buildings/nhu-chengjun-hall/README.md)<br>**[成均館（校方照片與調查圖參考外觀近似版；照片年代未定）](buildings/nhu-chengjun-hall/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="buildings/nhu-green-energy-bus-shelter/previews/display/front-640.webp" alt="南華大學綠能候車亭｜來源約束研究模型：實際模型預覽" width="220">](buildings/nhu-green-energy-bus-shelter/README.md)<br>**[南華大學綠能候車亭｜來源約束研究模型](buildings/nhu-green-energy-bus-shelter/README.md)**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="buildings/nhu-main-gate/display/front-640.webp" alt="南華大學校門｜主門樓來源約束研究模型：實際模型預覽" width="220">](buildings/nhu-main-gate/README.md)<br>**[南華大學校門｜主門樓來源約束研究模型](buildings/nhu-main-gate/README.md)**
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 白覆蓋與前紅坡為官方實景支持的限域配色；其餘未確認面保持中性，攝影年月限制見模型配色說明。

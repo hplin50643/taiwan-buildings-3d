@@ -3,10 +3,59 @@
 ## 模型預覽
 
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正面](appearance/display/front-640.webp)](appearance/display/front.webp)<br>正面 | [![背面](appearance/display/rear-640.webp)](appearance/display/rear.webp)<br>背面 | [![立面](appearance/display/elevation-640.webp)](appearance/display/elevation.webp)<br>立面 |
-| [![側面](appearance/display/side-640.webp)](appearance/display/side.webp)<br>側面 | [![頂面](appearance/display/top-640.webp)](appearance/display/top.webp)<br>頂面 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/6f2552b44e4c6505b5278dbd.webp" alt="正面" width="240">](appearance/display/front.webp)<br>正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/961b65f5b245d43b4d023d10.webp" alt="背面" width="240">](appearance/display/rear.webp)<br>背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/c9323f66b6bb05a149b9563d.webp" alt="立面" width="240">](appearance/display/elevation.webp)<br>立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/7713941dc2c01dbe101df3eb.webp" alt="側面" width="240">](appearance/display/side.webp)<br>側面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/ce10cb0b5e334440a76acb0c.webp" alt="頂面" width="240">](appearance/display/top.webp)<br>頂面
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 公開資料自建的近似外觀縮尺模型，單位為毫米（mm），含底座最長150mm。不是測繪、竣工圖、結構模型或保證可列印的成品。
 

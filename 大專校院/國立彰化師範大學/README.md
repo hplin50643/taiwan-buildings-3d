@@ -1,14 +1,83 @@
 # 國立彰化師範大學｜3D列印外觀模型
 
+[回大專校院圖鑑](../README.md)
+
 目前8件，全部是有實拍依據的局部外觀段；**全校與全棟均尚未完成**。2026-10-20新增白沙大樓歷史入口片段、王金平活動中心湖面側局部及綜合中心弧形入口段；截至2026-10-13已核對兩校區主要地圖/清單，另保留臺中校外宿舍的歷史範圍。
 
 各件採獨立展示尺寸；舊件最長150 mm，本次王金平局部含底座184 mm，均非已知實測比例；可下載STL、Blender及參數程式。第三方照片與PDF不重新散布。數位網格/逐層輪廓检查不等於實際切片工具路徑或實體試印，凸簷、柱廊可能需要支撐。
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [![理學一館正立面段](../../docs/display/catalog/6d14aff5295900112bfdcd5b-640.webp)](進德校區/buildings/ncue-science1-front-segment/README.md)<br>**[理學一館正立面段](進德校區/buildings/ncue-science1-front-segment/README.md)** | [![圖資大樓入口轉角段](../../docs/display/catalog/c6553a1a1c3da367b68fdfe1-640.webp)](進德校區/buildings/ncue-library-entry-corner-segment/README.md)<br>**[圖資大樓入口轉角段](進德校區/buildings/ncue-library-entry-corner-segment/)** | [![工學院大樓主立面段](../../docs/display/catalog/504a3d46368da7e030f357b2-640.webp)](師大校區/buildings/ncue-engineering-front-segment/README.md)<br>**[工學院大樓主立面段](師大校區/buildings/ncue-engineering-front-segment/)** |
-| [![白沙大樓入口正面片段](../../docs/display/catalog/3dede60df88bd2596666c7ac-640.webp)](進德校區/buildings/ncue-baisha-entry-front-segment/README.md)<br>**[白沙大樓入口正面片段](進德校區/buildings/ncue-baisha-entry-front-segment/)** | [![王金平活動中心湖面側局部](../../docs/display/catalog/27949d369603fd054c905bd3-640.webp)](進德校區/buildings/ncue-wang-jin-pyng-lakeside-roof-segment/README.md)<br>**[王金平活動中心湖面側與淺拱屋頂局部](進德校區/buildings/ncue-wang-jin-pyng-lakeside-roof-segment/)** | [![國立彰化師範大學・綜合中心弧形入口屏牆與階梯段：實際模型預覽](../../docs/display/catalog/2d0faec5c78aa560d8e2bcdf-640.webp)](進德校區/buildings/ncue-comprehensive-curved-entry-segment/README.md)<br>**[國立彰化師範大學・綜合中心弧形入口屏牆與階梯段](進德校區/buildings/ncue-comprehensive-curved-entry-segment/README.md)** |
-| [![國立彰化師範大學｜進德校區｜弘道館入口柱廊片段：實際模型預覽](../../docs/display/catalog/c0f2cf534a921f492c5fd7e8-640.webp)](進德校區/buildings/ncue-hongdao-entry-colonnade-segment/README.md)<br>**[國立彰化師範大學｜進德校區｜弘道館入口柱廊片段](進德校區/buildings/ncue-hongdao-entry-colonnade-segment/README.md)** | [![國立彰化師範大學進德校區｜王金平游泳館入口立面與淺弧屋簷前段：實際模型預覽](../../docs/display/catalog/911bf395388d7b1553f3a4b4-640.webp)](進德校區/buildings/ncue-wang-jin-pyng-swimming-entry-segment/README.md)<br>**[國立彰化師範大學進德校區｜王金平游泳館入口立面與淺弧屋簷前段](進德校區/buildings/ncue-wang-jin-pyng-swimming-entry-segment/README.md)** |  |
+## 建築模型圖鑑
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/e0095648ec16804dc630f31e.webp" alt="理學一館正立面段" width="220">](進德校區/buildings/ncue-science1-front-segment/README.md)<br>**[理學一館正立面段](進德校區/buildings/ncue-science1-front-segment/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/f13c42ff826a4440d856ee19.webp" alt="圖資大樓入口轉角段" width="220">](進德校區/buildings/ncue-library-entry-corner-segment/README.md)<br>**[圖資大樓入口轉角段](進德校區/buildings/ncue-library-entry-corner-segment/)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/b5b0de04aebf037b4f1ab96e.webp" alt="工學院大樓主立面段" width="220">](師大校區/buildings/ncue-engineering-front-segment/README.md)<br>**[工學院大樓主立面段](師大校區/buildings/ncue-engineering-front-segment/)**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/da4f916ed24825e5b8d9704d.webp" alt="白沙大樓入口正面片段" width="220">](進德校區/buildings/ncue-baisha-entry-front-segment/README.md)<br>**[白沙大樓入口正面片段](進德校區/buildings/ncue-baisha-entry-front-segment/)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/8bc2a6da90b5e53808cdf411.webp" alt="王金平活動中心湖面側局部" width="220">](進德校區/buildings/ncue-wang-jin-pyng-lakeside-roof-segment/README.md)<br>**[王金平活動中心湖面側與淺拱屋頂局部](進德校區/buildings/ncue-wang-jin-pyng-lakeside-roof-segment/)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/a1852bdf903f98d77101f5b2.webp" alt="國立彰化師範大學・綜合中心弧形入口屏牆與階梯段：實際模型預覽" width="220">](進德校區/buildings/ncue-comprehensive-curved-entry-segment/README.md)<br>**[國立彰化師範大學・綜合中心弧形入口屏牆與階梯段](進德校區/buildings/ncue-comprehensive-curved-entry-segment/README.md)**
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/763745dc91ea05395fff7866.webp" alt="國立彰化師範大學｜進德校區｜弘道館入口柱廊片段：實際模型預覽" width="220">](進德校區/buildings/ncue-hongdao-entry-colonnade-segment/README.md)<br>**[國立彰化師範大學｜進德校區｜弘道館入口柱廊片段](進德校區/buildings/ncue-hongdao-entry-colonnade-segment/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/2da8e0f2fe753a8d0075bc0f.webp" alt="國立彰化師範大學進德校區｜王金平游泳館入口立面與淺弧屋簷前段：實際模型預覽" width="220">](進德校區/buildings/ncue-wang-jin-pyng-swimming-entry-segment/README.md)<br>**[國立彰化師範大學進德校區｜王金平游泳館入口立面與淺弧屋簷前段](進德校區/buildings/ncue-wang-jin-pyng-swimming-entry-segment/README.md)**
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 歷史照片限定的入口與短左翼，並非2026現況或全棟；提供多色3MF、可編輯Blender、STL及5張實際網格預覽。
 

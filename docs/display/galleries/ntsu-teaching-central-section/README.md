@@ -6,9 +6,88 @@
 
 [原模型說明](../../../../大專校院/國立體育大學/桃園校區/buildings/ntsu-teaching-central-section/README.md) · [逐面材色 3MF](../../../../大專校院/國立體育大學/桃園校區/buildings/ntsu-teaching-central-section/appearance.3mf) · [原 STL](../../../../大專校院/國立體育大學/桃園校區/buildings/ntsu-teaching-central-section/model.stl) · [校驗版本說明](../../../../大專校院/國立體育大學/桃園校區/buildings/ntsu-teaching-central-section/CHECKSUM-SCOPE.md) · [縮圖來源與校驗](PROVENANCE.json)
 
-| 視角 | 視角 | 視角 |
-| --- | --- | --- |
-| [![總覽](../../catalog/41d8c212457508ba1e7cd075-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-teaching-central-section/preview.png)<br>總覽 | [![背側](rear-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-teaching-central-section/rear.png)<br>背側 | [![正面](front-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-teaching-central-section/front.png)<br>正面 |
-| [![背面](back-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-teaching-central-section/back.png)<br>背面 | [![西側](west-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-teaching-central-section/west.png)<br>西側 | [![東側](east-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-teaching-central-section/east.png)<br>東側 |
-| [![頂面](top-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-teaching-central-section/top.png)<br>頂面 | [![入口與豎構件](entry-detail-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-teaching-central-section/entry-detail.png)<br>入口與豎構件 | [![中央豎構件](facade-detail-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-teaching-central-section/facade-detail.png)<br>中央豎構件 |
-| [![上部豎構件](roof-detail-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-teaching-central-section/roof-detail.png)<br>上部豎構件 |  |  |
+## 模型預覽
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../catalog/41d8c212457508ba1e7cd075-640.webp" alt="總覽" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-teaching-central-section/preview.png)<br>總覽
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="rear-640.webp" alt="背側" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-teaching-central-section/rear.png)<br>背側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="front-640.webp" alt="正面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-teaching-central-section/front.png)<br>正面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="back-640.webp" alt="背面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-teaching-central-section/back.png)<br>背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="west-640.webp" alt="西側" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-teaching-central-section/west.png)<br>西側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="east-640.webp" alt="東側" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-teaching-central-section/east.png)<br>東側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="top-640.webp" alt="頂面" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-teaching-central-section/top.png)<br>頂面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="entry-detail-640.webp" alt="入口與豎構件" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-teaching-central-section/entry-detail.png)<br>入口與豎構件
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="facade-detail-640.webp" alt="中央豎構件" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-teaching-central-section/facade-detail.png)<br>中央豎構件
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="roof-detail-640.webp" alt="上部豎構件" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/7584a95c114c243b22f8d842d443bc29466fc2b1/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8/%E6%A1%83%E5%9C%92%E6%A0%A1%E5%8D%80/buildings/ntsu-teaching-central-section/roof-detail.png)<br>上部豎構件
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>

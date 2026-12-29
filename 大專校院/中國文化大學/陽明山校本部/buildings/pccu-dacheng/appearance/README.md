@@ -4,10 +4,12 @@
 
 由原有 STL 的 **21,848 個三角面／10,608 個頂點**直接分配材質，面序與座標不變、不細分、不增建。這是外觀改版，不是新增建築或完整實景重建；尺寸仍為 146 × 150 × 約 52.56 mm。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+## 模型預覽
+
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| 正面：僅一座屋頂與前立面配色<br>[![正面](display/front-640.webp)](display/full/front.webp) | 背面：未知處保留中性<br>[![背面](display/rear-640.webp)](display/full/rear.webp) | [![正立面](display/elevation-640.webp)](display/full/elevation.webp) |
-| [![頂視](display/top-640.webp)](display/full/top.webp) |  |  |
+| 正面：僅一座屋頂與前立面配色<br>[<img src="display/front-640.webp" alt="正面" width="240">](display/full/front.webp) | 背面：未知處保留中性<br>[<img src="display/rear-640.webp" alt="背面" width="240">](display/full/rear.webp) | [<img src="display/elevation-640.webp" alt="正立面" width="240">](display/full/elevation.webp) |
+| [<img src="display/top-640.webp" alt="頂視" width="240">](display/full/top.webp) |  |  |
 
 [表面色 3MF](pccu-appearance.3mf) · [可編輯 Blender](scene.blend) · [色表](palette.json) · [逐面指派與理由](face-materials.json) · [原 STL](../model.stl)
 

@@ -6,10 +6,12 @@
 - [正面](previews/front.webp) · [左面](previews/left.webp) · [右面](previews/right.webp) · [背面](previews/rear.webp) · [頂面](previews/top.webp)
 - [來源與年代](SOURCES.md) · [授權說明](LICENSE-NOTICE.md) · [重建原始碼包](rebuild-source.zip)
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+## 模型預覽
+
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| [![正面](display/front-640.webp)](previews/front.webp)<br>正面 | [![左面](display/left-640.webp)](previews/left.webp)<br>左面 | [![右面](display/right-640.webp)](previews/right.webp)<br>右面 |
-| [![背面](display/rear-640.webp)](previews/rear.webp)<br>背面 | [![頂面](display/top-640.webp)](previews/top.webp)<br>頂面 |  |
+| [<img src="display/front-640.webp" alt="正面" width="240">](previews/front.webp)<br>正面 | [<img src="display/left-640.webp" alt="左面" width="240">](previews/left.webp)<br>左面 | [<img src="display/right-640.webp" alt="右面" width="240">](previews/right.webp)<br>右面 |
+| [<img src="display/rear-640.webp" alt="背面" width="240">](previews/rear.webp)<br>背面 | [<img src="display/top-640.webp" alt="頂面" width="240">](previews/top.webp)<br>頂面 |  |
 
 可點縮圖開啟無失真大圖；圖片與現行模型重繪的 RGBA 像素及尺寸一致。[校驗與歷史來源](display/preview-proof.json)。 [本版重繪紀錄](display/render-replay.json) · [本版場景核驗](display/scene-replay.json)。
 

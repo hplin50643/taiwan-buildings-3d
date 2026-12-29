@@ -2,12 +2,89 @@
 
 ## 模型預覽
 
-| 正面斜視 | 背面斜視 | 正面 |
-| :---: | :---: | :---: |
-| ![正面斜視](front-oblique.webp) | ![背面斜視](rear-oblique.webp) | ![正面](front.webp) |
-| ![背面](back.webp) | ![左側](west.webp) | ![右側](east.webp) |
-| ![頂視](top.webp) | ![基部細景](entry-detail.webp) | ![塔節細景](facade-detail.webp) |
-| ![冠塔細景](roof-detail.webp) | | |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+正面斜視
+
+</th>
+<th width="33.33%" align="center">
+
+背面斜視
+
+</th>
+<th width="33.33%" align="center">
+
+正面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/536c5562f25068f668f9fc62.webp" alt="正面斜視" width="240">](<front-oblique.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/825539be1d9efe0663655b1f.webp" alt="背面斜視" width="240">](<rear-oblique.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/e264394e396f21df67f92b4c.webp" alt="正面" width="240">](<front.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/0834f27c75ddb60870fa27c5.webp" alt="背面" width="240">](<back.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/b33183cb861d7be6cf199a7b.webp" alt="左側" width="240">](<west.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/dcb15e26ebcfb86cc67963ae.webp" alt="右側" width="240">](<east.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/e62061319f72811f6173ec0c.webp" alt="頂視" width="240">](<top.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/6044b8842ad2880269cbf3ff.webp" alt="基部細景" width="240">](<entry-detail.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/78f5186782782106421b599a.webp" alt="塔節細景" width="240">](<facade-detail.webp>)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/077e3fc9765f01c264542358.webp" alt="冠塔細景" width="240">](<roof-detail.webp>)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [彩色 3MF](appearance.3mf) · [可編輯 Blender](scene.blend) · [STL（不含色）](model.stl) · [十個視角與渲染驗證](render-proof.json) · [校驗範圍](CHECKSUM-SCOPE.md)
 

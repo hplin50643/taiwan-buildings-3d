@@ -4,14 +4,119 @@
 
 以下為現行補色模型的 WebP 縮圖，點圖可查看全尺寸。
 
-| | | |
-| :---: | :---: | :---: |
-| [![代表角度](display/homepage-three-quarter-640.webp)](display/homepage-three-quarter.webp) | [![南面](display/front-640.webp)](display/front.webp) | [![北面](display/rear-640.webp)](display/rear.webp) |
-| 代表角度 | 南面 | 北面 |
-| [![西側](display/side-640.webp)](display/side.webp) | [![入口](display/entry-640.webp)](display/entry.webp) | [![庭院](display/garden-640.webp)](display/garden.webp) |
-| 西側 | 入口 | 庭院 |
-| [![鳥瞰](display/aerial-640.webp)](display/aerial.webp) | [![上視](display/top-640.webp)](display/top.webp) | [![屋面](display/roof-640.webp)](display/roof.webp) |
-| 鳥瞰 | 上視 | 屋面 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center"></th>
+<th width="33.33%" align="center"></th>
+<th width="33.33%" align="center"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/72fa3ba67239bf4b38b86c52.webp" alt="代表角度" width="240">](display/homepage-three-quarter.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/7027ecfd1fcdb600ba1c0e6d.webp" alt="南面" width="240">](display/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/c01a0b5f3cb31b33dc002c3c.webp" alt="北面" width="240">](display/rear.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+代表角度
+
+</td>
+<td width="33.33%" align="center">
+
+南面
+
+</td>
+<td width="33.33%" align="center">
+
+北面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/f6db250f69815c866d0e1ef6.webp" alt="西側" width="240">](display/side.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/65082f9f0eec5a2466f98d2c.webp" alt="入口" width="240">](display/entry.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/24ee961cd455de304890f233.webp" alt="庭院" width="240">](display/garden.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+西側
+
+</td>
+<td width="33.33%" align="center">
+
+入口
+
+</td>
+<td width="33.33%" align="center">
+
+庭院
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/ec46fb02e5a2ed344ad4eede.webp" alt="鳥瞰" width="240">](display/aerial.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/38f181618f6125d8ace6a223.webp" alt="上視" width="240">](display/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/03f6c541d9e897c69923a6ef.webp" alt="屋面" width="240">](display/roof.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+鳥瞰
+
+</td>
+<td width="33.33%" align="center">
+
+上視
+
+</td>
+<td width="33.33%" align="center">
+
+屋面
+
+</td>
+</tr>
+</tbody>
+</table>
 
 [彩色 3MF](appearance.3mf) · [彩色 Blender](appearance.blend) · [無色列印 STL](model.stl)
 

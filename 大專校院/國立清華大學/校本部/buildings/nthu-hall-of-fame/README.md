@@ -1,3 +1,58 @@
+# 國立清華大學｜清華名人堂
+
+## 模型預覽
+
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/e311a4c815359fc338cfd3ba.webp" alt="正面" width="240">](display/front.webp)<br>正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/f26672ab8f13555534df0032.webp" alt="背面" width="240">](display/rear.webp)<br>背面，未確認的背牆與屋頂維持中性
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/c7c979582b276a90490e5b89.webp" alt="正立面" width="240">](display/elevation.webp)<br>正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/00317e4885e0e5b1ada8ffb5.webp" alt="頂視" width="240">](display/top.webp)<br>頂視
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
+
 ## 本次入口上窗垂直窗頰補色（同構件推估）
 
 僅入口上窗左右兩個完整垂直窗頰共 4 面延伸既有奶油淺色。全頂點限制在 x=44.5/57.5、y=-17.5..-16.5、z=25..35 的原開口側返，保留玻璃背、水平窗台及窗頭。
@@ -8,15 +63,7 @@
 
 ## 原版歷史說明（下方統計為前版；本次僅更新四窗頰原面）
 
-# 國立清華大學｜清華名人堂
-
-## 模型預覽
-
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正面](display/front-640.webp)](display/front.webp)<br>正面 | [![背面](display/rear-640.webp)](display/rear.webp)<br>背面，未確認的背牆與屋頂維持中性 | [![正立面](display/elevation-640.webp)](display/elevation.webp)<br>正立面 |
-| [![頂視](display/top-640.webp)](display/top.webp)<br>頂視 | | |
+[查看模型預覽](#模型預覽)。
 
 ## 7 材質外觀版（2026-10-21）
 

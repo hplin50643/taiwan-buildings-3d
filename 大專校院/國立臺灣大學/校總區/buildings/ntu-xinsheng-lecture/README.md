@@ -1,15 +1,94 @@
 # 臺大新生教學館｜同項目彩色更新
 
-## 彩色模型預覽
+## 模型預覽
+
+### 彩色模型預覽
 
 **原幾何與原 STL／OBJ／建模程式位元組不變；3518 三角面，150 × 69 × 58.6 mm；count_delta = 0。** 本次為既有照片近似模型補材質，不是重新測繪或增加建築套數。參考校方 2010 照片目錄及 2018 會議場地照片，個別拍攝日未確證，不稱 2026 即時現況。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![整體斜視](display/preview-640.webp)](preview.webp)<br>整體斜視 | [![背斜視](display/rear-640.webp)](rear.webp)<br>背斜視 | [![正面](display/front-640.webp)](front.webp)<br>正面 |
-| [![背面](display/back-640.webp)](back.webp)<br>背面 | [![西側](display/west-640.webp)](west.webp)<br>西側 | [![東側](display/east-640.webp)](east.webp)<br>東側 |
-| [![俯視](display/top-640.webp)](top.webp)<br>俯視 | [![入口細節](display/entry-detail-640.webp)](entry-detail.webp)<br>入口細節 | [![廊帶細節](display/corridor-detail-640.webp)](corridor-detail.webp)<br>廊帶細節 |
-| [![屋面細節](display/roof-detail-640.webp)](roof-detail.webp)<br>屋面細節 |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/preview-640.webp" alt="整體斜視" width="240">](preview.webp)<br>整體斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="背斜視" width="240">](rear.webp)<br>背斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/front-640.webp" alt="正面" width="240">](front.webp)<br>正面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/back-640.webp" alt="背面" width="240">](back.webp)<br>背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/west-640.webp" alt="西側" width="240">](west.webp)<br>西側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/east-640.webp" alt="東側" width="240">](east.webp)<br>東側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="俯視" width="240">](top.webp)<br>俯視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/entry-detail-640.webp" alt="入口細節" width="240">](entry-detail.webp)<br>入口細節
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/corridor-detail-640.webp" alt="廊帶細節" width="240">](corridor-detail.webp)<br>廊帶細節
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/roof-detail-640.webp" alt="屋面細節" width="240">](roof-detail.webp)<br>屋面細節
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 材質範圍與限制
 

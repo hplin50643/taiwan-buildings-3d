@@ -6,9 +6,42 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![右端牆補色總覽](../../../../../docs/display/catalog/vnu-current/vnu-renai-rhb-640.webp)](display/right-overview.webp)<br>右端牆補色總覽 | [![右端牆近照](display/right-wall-detail-640.webp)](display/right-wall-detail.webp)<br>右端牆近照（局部裁切） | |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/catalog/vnu-current/vnu-renai-rhb-640.webp" alt="右端牆補色總覽" width="240">](display/right-overview.webp)<br>右端牆補色總覽
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/right-wall-detail-640.webp" alt="右端牆近照" width="240">](display/right-wall-detail.webp)<br>右端牆近照（局部裁切）
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 圖片為同一最新版局部補色模型。總覽包含屋帽與底座；近照中的五個窗凹仍為中性，右端屋帽保留原灰棕。點圖可查看 1000 × 750 無損 WebP；[渲染核對](display/render-proof.json)記錄了場景、取景與像素校驗。舊屋帽版圖片不再混在本頁展示；[歷史屋帽版代表圖與各角度](https://github.com/hplin50643/taiwan-buildings-3d/blob/fad825f2235f4d9df20eba6a025bfc1ef2fceab3/%E8%90%AC%E8%83%BD%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/vnu-renai-rhb/README.md)仍可查閱。
 

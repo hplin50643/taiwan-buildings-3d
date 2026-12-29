@@ -1,3 +1,58 @@
+# 國立清華大學｜李存敏館（綠色低碳能源教學研究大樓）
+
+## 模型預覽
+
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/1ed6fac9a4255244c871c45e.webp" alt="正面" width="240">](appearance/previews/front.webp)<br>正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/074e1683b493841c32541895.webp" alt="背面（低翼後牆為同構件推估，廊背保持中性）" width="240">](appearance/previews/rear.webp)<br>背面（低翼後牆為同構件推估，廊背保持中性）
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/06f0de98fe2e974588e5b533.webp" alt="正立面" width="240">](appearance/previews/elevation.webp)<br>正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/a8ec49704c3440bab8b1bbd6.webp" alt="頂視" width="240">](appearance/previews/top.webp)<br>頂視
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
+
 ## 本次兩塊完整外牆補色（同構件推估）
 
 原主體右側 x=61、z=17..95 與低翼後側 y=56.5、z=3..28 的兩塊完整外牆，共 **4 個原中性三角面**，延用既有銀白外皮代理 `#CBD0CC`。**這是同構件材質連續性推估，沒有新右側／後側照片定位證據，不表示已核實 2026 現況。** 原模型該兩面沒有窗孔與網眼，不藉補色宣稱實物為全實牆或新增網織細節。
@@ -6,15 +61,6 @@
 
 本版稽核 `qa-continuous-walls/`，原 `qa/` 與下方敘述是歷史紀錄，舊中性範圍只更新上述兩牆。現行重建 `python appearance/source/build_continuous_walls.py`；交換 `python appearance/source/verify_continuous_exchange.py`；四原視角／場景 `blender -b --python appearance/source/render_continuous_walls.py`；回讀 `blender -b --python appearance/source/verify_continuous_scene.py`。歷史 build_appearance.py 不能替代新命令。ZIP 不含第三方照片。
 
-# 國立清華大學｜李存敏館（綠色低碳能源教學研究大樓）
-
-## 模型預覽
-
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正面](appearance/display/front-640.webp)](appearance/previews/front.webp)<br>正面 | [![背面（低翼後牆為同構件推估，廊背保持中性）](appearance/display/rear-640.webp)](appearance/previews/rear.webp)<br>背面（低翼後牆為同構件推估，廊背保持中性） | [![正立面](appearance/display/elevation-640.webp)](appearance/previews/elevation.webp)<br>正立面 |
-| [![頂視](appearance/display/top-640.webp)](appearance/previews/top.webp)<br>頂視 |  |  |
 
 ## 5 材質外觀版（2026-10-21）
 

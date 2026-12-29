@@ -1,12 +1,43 @@
 # 高雄醫學大學｜校本部建築模型圖鑑
 
+[回學校圖鑑](../README.md)
+
 目前收錄1套：圖書二館，以建築師2005作品集所呈現的早期完成外觀為準，照片日期未知，不代表2026現況。本校為教育部115學年度正式大學，代碼1019；前身高雄醫學院不另計學校。校區沿用原教育部手冊「校本部」，地址十全一路100號；其他建物及全校逐棟清單仍未完成。
 
 ## 建築圖鑑
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [![圖書二館北入口與西側圓窗模型](../../../docs/display/catalog/10d1d4a7a502a5b1b723924c-640.webp)](buildings/kmu-library-two-early/README.md)<br>**[圖書二館｜早期完成外觀](buildings/kmu-library-two-early/README.md)**<br>四層玻璃主體、南側較高服務核、西北L形梯<br>122 × 135 × 約102.4 mm |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/b839157fe322fa5b69a65d05.webp" alt="圖書二館北入口與西側圓窗模型" width="220">](buildings/kmu-library-two-early/README.md)<br>**[圖書二館｜早期完成外觀](buildings/kmu-library-two-early/README.md)**<br>四層玻璃主體、南側較高服務核、西北L形梯<br>122 × 135 × 約102.4 mm
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [完整模型、正反並排預覽與下載](buildings/kmu-library-two-early/README.md) · [來源摘要](../inventory/sources/kmu-library-two-early-source-summary.md) · [QA摘要](../inventory/qa/kmu-library-two-early-review.md)
 

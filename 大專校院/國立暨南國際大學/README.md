@@ -1,13 +1,60 @@
 # 國立暨南國際大學建築模型
 
+[回大專校院圖鑑](../README.md)
+
 依公開真實照片自行建立的外觀近似模型，每件含底座最長150毫米。累計4件，並未完成全校。第一批已准模型附件保持原位元組不變。
 
 ## 埔里校區圖鑑
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [![圖書資訊暨多功能大樓入口柱廊段](埔里校區/buildings/ncnu-library-entrance-segment/front-current-640.webp)](埔里校區/buildings/ncnu-library-entrance-segment/README.md)<br>**[圖書資訊暨多功能大樓入口柱廊段](埔里校區/buildings/ncnu-library-entrance-segment/README.md)**<br>[局部材色3MF](埔里校區/buildings/ncnu-library-entrance-segment/appearance.3mf) · [範圍與限制](埔里校區/buildings/ncnu-library-entrance-segment/README.md) | [![體育健康中心綜合球館量體](../../docs/display/catalog/0a3039a91e54c761376fefd1-640.webp)](埔里校區/buildings/ncnu-sports-ball-hall/README.md)<br>**[體育健康中心綜合球館量體](埔里校區/buildings/ncnu-sports-ball-hall/README.md)**<br>[局部材色3MF](埔里校區/buildings/ncnu-sports-ball-hall/appearance.3mf) · [範圍與限制](埔里校區/buildings/ncnu-sports-ball-hall/README.md) | [![體育健康中心矩窗翼端側立面段](../../docs/display/catalog/c3fecd040993986b7aa2e030-640.webp)](埔里校區/buildings/ncnu-swimming-wing-segment/README.md)<br>**[體育健康中心矩窗翼端側立面段](埔里校區/buildings/ncnu-swimming-wing-segment/README.md)**<br>[局部材色3MF](埔里校區/buildings/ncnu-swimming-wing-segment/appearance.3mf) · [範圍與限制](埔里校區/buildings/ncnu-swimming-wing-segment/README.md) |
-| [![排灣族石板屋外觀量體](../../docs/display/catalog/c1aea07d8382aa9503ed9ffa-640.webp)](埔里校區/buildings/ncnu-paiwan-slate-house/README.md)<br>**[排灣族石板屋外觀量體](埔里校區/buildings/ncnu-paiwan-slate-house/README.md)** |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="埔里校區/buildings/ncnu-library-entrance-segment/front-current-640.webp" alt="圖書資訊暨多功能大樓入口柱廊段" width="220">](埔里校區/buildings/ncnu-library-entrance-segment/README.md)<br>**[圖書資訊暨多功能大樓入口柱廊段](埔里校區/buildings/ncnu-library-entrance-segment/README.md)**<br>[局部材色3MF](埔里校區/buildings/ncnu-library-entrance-segment/appearance.3mf) · [範圍與限制](埔里校區/buildings/ncnu-library-entrance-segment/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/0a3039a91e54c761376fefd1-640.webp" alt="體育健康中心綜合球館量體" width="220">](埔里校區/buildings/ncnu-sports-ball-hall/README.md)<br>**[體育健康中心綜合球館量體](埔里校區/buildings/ncnu-sports-ball-hall/README.md)**<br>[局部材色3MF](埔里校區/buildings/ncnu-sports-ball-hall/appearance.3mf) · [範圍與限制](埔里校區/buildings/ncnu-sports-ball-hall/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/c3fecd040993986b7aa2e030-640.webp" alt="體育健康中心矩窗翼端側立面段" width="220">](埔里校區/buildings/ncnu-swimming-wing-segment/README.md)<br>**[體育健康中心矩窗翼端側立面段](埔里校區/buildings/ncnu-swimming-wing-segment/README.md)**<br>[局部材色3MF](埔里校區/buildings/ncnu-swimming-wing-segment/appearance.3mf) · [範圍與限制](埔里校區/buildings/ncnu-swimming-wing-segment/README.md)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/991fbdd472633926ed29c631.webp" alt="排灣族石板屋外觀量體" width="220">](埔里校區/buildings/ncnu-paiwan-slate-house/README.md)<br>**[排灣族石板屋外觀量體](埔里校區/buildings/ncnu-paiwan-slate-house/README.md)**
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 - 待續
 

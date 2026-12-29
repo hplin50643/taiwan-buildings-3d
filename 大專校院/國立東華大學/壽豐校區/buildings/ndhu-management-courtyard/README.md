@@ -2,9 +2,46 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![南東側與圓形樓梯塔](display/front-640.webp)](previews/front.webp)<br>南東側與圓形樓梯塔 | [![北西側與背面（北牆簡化）](display/rear-640.webp)](previews/rear.webp)<br>北西側與背面（北牆簡化） | [![頂視](display/top-640.webp)](previews/top.webp)<br>頂視 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/ddb516735529645f5f3dd02e.webp" alt="南東側與圓形樓梯塔" width="240">](previews/front.webp)<br>南東側與圓形樓梯塔
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/e2da3e83f9359c74953686e9.webp" alt="北西側與背面（北牆簡化）" width="240">](previews/rear.webp)<br>北西側與背面（北牆簡化）
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/3aef72551efecd4cbb05b0da.webp" alt="頂視" width="240">](previews/top.webp)<br>頂視
+
+</td>
+</tr>
+</tbody>
+</table>
 
 國立東華大學壽豐校區。手工參數化外觀近似，保留四翼、開放中庭、南側雙圓樓梯塔、北側高低方塔、分段坡屋頂與弧形講堂露臺。沒有擷取既有3D mesh。
 

@@ -1,3 +1,58 @@
+# 國立清華大學｜宏亮美術館
+
+## 模型預覽
+
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/9eff64c06e4ea6945c903389.webp" alt="正面" width="240">](display/front.webp)<br>正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/bb2572b931b991f0b9dd83e0.webp" alt="背面" width="240">](display/rear.webp)<br>背面，上層三盒側背牆為同構件推估
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/dc5232a97bab6bba345b58ed.webp" alt="正立面" width="240">](display/elevation.webp)<br>正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/6437aba84e0d65091d40a1d7.webp" alt="頂視" width="240">](display/top.webp)<br>頂視
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
+
 ## 本次多面牆補色（同構件推估）
 
 本版將上層三個展廳盒體的 **118 個原本中性面** 補色：左金屬盒側背 10 面、右金屬盒側背 96 面、中央混凝土盒側背 12 面。左右盒沿用原銀灰金屬，中央沿用原暖灰混凝土。**新增範圍是同構件材質連續性推估，不是新增側背照片實證。** 僅選原有完整垂直三角面，未切面，未改幾何；原彩面、屋頂、底面、下層牆、玻璃、窗框與磚牆不變。未提供實體列印驗證。
@@ -6,15 +61,6 @@
 
 現行重建：`python appearance/source/build_continuous_walls.py`；驗證：`python appearance/source/verify_continuous_exchange.py`；四原視角彩圖及可編輯場景：`blender -b --python appearance/source/render_continuous_walls.py`；場景驗證：`blender -b --python appearance/source/verify_continuous_scene.py`。舊 `build_appearance.py` 僅作原始分類基底，直接執行會回到舊配色。
 
-# 國立清華大學｜宏亮美術館
-
-## 模型預覽
-
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正面](display/front-640.webp)](display/front.webp)<br>正面 | [![背面](display/rear-640.webp)](display/rear.webp)<br>背面，上層三盒側背牆為同構件推估 | [![正立面](display/elevation-640.webp)](display/elevation.webp)<br>正立面 |
-| [![頂視](display/top-640.webp)](display/top.webp)<br>頂視 |  |  |
 
 ## 歷史配色說明：6 材質外觀版（2026-10-21）
 

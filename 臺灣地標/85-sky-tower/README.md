@@ -2,9 +2,46 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| ![正前斜視](previews/front.webp)<br>正前斜視 | ![後斜視](previews/rear.webp)<br>後斜視 | ![正立面](previews/elevation.webp)<br>正立面 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/179a15214437fd8aedb40042.webp" alt="正前斜視" width="240">](<previews/front.webp>)<br>正前斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/461c939575699e4f5a5d2235.webp" alt="後斜視" width="240">](<previews/rear.webp>)<br>後斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/68774329c43e617f3795f199.webp" alt="正立面" width="240">](<previews/elevation.webp>)<br>正立面
+
+</td>
+</tr>
+</tbody>
+</table>
 
 三張預覽使用同一 STL 網格；場景配色只供展示，STL 不含顏色。
 

@@ -2,11 +2,80 @@
 
 ## 模型預覽
 
-| 視角 | 視角 | 視角 |
-|---|---|---|
-| [![北側入口](../../../../../docs/display/catalog/571720da49fe12f7a06c7751-640.webp)](previews/front.webp?raw=true)<br>北側入口 | [![南側草坪立面](previews/display/rear-640.webp)](previews/rear.webp?raw=true)<br>南側草坪立面 | [![東北斜視](previews/display/oblique-640.webp)](previews/oblique.webp?raw=true)<br>東北斜視 |
-| [![西側界面／中性簡化](previews/display/left-640.webp)](previews/left.webp?raw=true)<br>西側界面／中性簡化 | [![東側／退縮與平台](previews/display/right-640.webp)](previews/right.webp?raw=true)<br>東側／退縮與平台 | [![屋頂／四條不等長採光帶](previews/display/top-640.webp)](previews/top.webp?raw=true)<br>屋頂／四條不等長採光帶 |
-| [![西南斜視](previews/display/rear-oblique-640.webp)](previews/rear-oblique.webp?raw=true)<br>西南斜視 | [![底面／自身平台](previews/display/underside-640.webp)](previews/underside.webp?raw=true)<br>底面／自身平台 | [![低角度北側通路](previews/display/low-front-640.webp)](previews/low-front.webp?raw=true)<br>低角度北側通路 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+視角
+
+</th>
+<th width="33.33%">
+
+視角
+
+</th>
+<th width="33.33%">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/catalog/571720da49fe12f7a06c7751-640.webp" alt="北側入口" width="240">](previews/front.webp?raw=true)<br>北側入口
+
+</td>
+<td width="33.33%">
+
+[<img src="previews/display/rear-640.webp" alt="南側草坪立面" width="240">](previews/rear.webp?raw=true)<br>南側草坪立面
+
+</td>
+<td width="33.33%">
+
+[<img src="previews/display/oblique-640.webp" alt="東北斜視" width="240">](previews/oblique.webp?raw=true)<br>東北斜視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="previews/display/left-640.webp" alt="西側界面／中性簡化" width="240">](previews/left.webp?raw=true)<br>西側界面／中性簡化
+
+</td>
+<td width="33.33%">
+
+[<img src="previews/display/right-640.webp" alt="東側／退縮與平台" width="240">](previews/right.webp?raw=true)<br>東側／退縮與平台
+
+</td>
+<td width="33.33%">
+
+[<img src="previews/display/top-640.webp" alt="屋頂／四條不等長採光帶" width="240">](previews/top.webp?raw=true)<br>屋頂／四條不等長採光帶
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="previews/display/rear-oblique-640.webp" alt="西南斜視" width="240">](previews/rear-oblique.webp?raw=true)<br>西南斜視
+
+</td>
+<td width="33.33%">
+
+[<img src="previews/display/underside-640.webp" alt="底面／自身平台" width="240">](previews/underside.webp?raw=true)<br>底面／自身平台
+
+</td>
+<td width="33.33%">
+
+[<img src="previews/display/low-front-640.webp" alt="低角度北側通路" width="240">](previews/low-front.webp?raw=true)<br>低角度北側通路
+
+</td>
+</tr>
+</tbody>
+</table>
 
 **2018 改造整棟主要外觀的彩色近似**：三個地上層、各不相同的 1F／2F 平面、頂層外挑、北側柱廊與外梯／電梯、東側玻璃會議室、南側黑色低簷幕，以及 B 自己的抬高平台與階梯。不是只做入口，也不是 2026 現況或測繪模型。
 

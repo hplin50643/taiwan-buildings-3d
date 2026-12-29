@@ -2,11 +2,80 @@
 
 ## 模型預覽
 
-| 正反與俯視 | 正反與俯視 | 正反與俯視 |
-| :---: | :---: | :---: |
-| [![有庠科技大樓街側／正面原創模型渲染](../../../../../docs/display/catalog/294b147c6fb0cd4fdf11fbb7-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6c129af57217e364454cdd4865e856104cecbf30/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/aeust-youxiang-building/qa/render-check/v15-author-preflight/sanitized-previews/front.png)<br>街側／正面 | [![有庠科技大樓校園側／背面原創模型渲染](../../../../../docs/display/aeust/aeust-youxiang-building/rear-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6c129af57217e364454cdd4865e856104cecbf30/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/aeust-youxiang-building/qa/render-check/v15-author-preflight/sanitized-previews/rear.png)<br>校園側／背面 | [![有庠科技大樓俯視原創模型渲染](../../../../../docs/display/aeust/aeust-youxiang-building/top-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6c129af57217e364454cdd4865e856104cecbf30/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/aeust-youxiang-building/qa/render-check/v15-author-preflight/sanitized-previews/top.png)<br>俯視 |
-| [![有庠科技大樓局部+X原創模型渲染](../../../../../docs/display/aeust/aeust-youxiang-building/east-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6c129af57217e364454cdd4865e856104cecbf30/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/aeust-youxiang-building/qa/render-check/v15-author-preflight/sanitized-previews/east.png)<br>局部+X | [![有庠科技大樓局部−X原創模型渲染](../../../../../docs/display/aeust/aeust-youxiang-building/west-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6c129af57217e364454cdd4865e856104cecbf30/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/aeust-youxiang-building/qa/render-check/v15-author-preflight/sanitized-previews/west.png)<br>局部−X | [![有庠科技大樓局部+Y原創模型渲染](../../../../../docs/display/aeust/aeust-youxiang-building/north-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6c129af57217e364454cdd4865e856104cecbf30/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/aeust-youxiang-building/qa/render-check/v15-author-preflight/sanitized-previews/north.png)<br>局部+Y |
-| [![有庠科技大樓局部−Y原創模型渲染](../../../../../docs/display/aeust/aeust-youxiang-building/south-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6c129af57217e364454cdd4865e856104cecbf30/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/aeust-youxiang-building/qa/render-check/v15-author-preflight/sanitized-previews/south.png)<br>局部−Y | [![有庠科技大樓天井廊道原創模型渲染](../../../../../docs/display/aeust/aeust-youxiang-building/courtyard-gallery-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6c129af57217e364454cdd4865e856104cecbf30/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/aeust-youxiang-building/qa/render-check/v15-author-preflight/sanitized-previews/courtyard-gallery.png)<br>天井廊道 | [![有庠科技大樓小天井／跨接原創模型渲染](../../../../../docs/display/aeust/aeust-youxiang-building/courtyard-arcade-640.webp)](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6c129af57217e364454cdd4865e856104cecbf30/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/aeust-youxiang-building/qa/render-check/v15-author-preflight/sanitized-previews/courtyard-arcade.png)<br>小天井／跨接 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+正反與俯視
+
+</th>
+<th width="33.33%" align="center">
+
+正反與俯視
+
+</th>
+<th width="33.33%" align="center">
+
+正反與俯視
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/7426cae039fd06fc5c1ddffb.webp" alt="有庠科技大樓街側／正面原創模型渲染" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6c129af57217e364454cdd4865e856104cecbf30/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/aeust-youxiang-building/qa/render-check/v15-author-preflight/sanitized-previews/front.png)<br>街側／正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/4e6e83ebc8fe14eb648f5f58.webp" alt="有庠科技大樓校園側／背面原創模型渲染" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6c129af57217e364454cdd4865e856104cecbf30/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/aeust-youxiang-building/qa/render-check/v15-author-preflight/sanitized-previews/rear.png)<br>校園側／背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/a6038bd00be49983f05da938.webp" alt="有庠科技大樓俯視原創模型渲染" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6c129af57217e364454cdd4865e856104cecbf30/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/aeust-youxiang-building/qa/render-check/v15-author-preflight/sanitized-previews/top.png)<br>俯視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/c33eebb62343bd4abd97c84b.webp" alt="有庠科技大樓局部+X原創模型渲染" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6c129af57217e364454cdd4865e856104cecbf30/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/aeust-youxiang-building/qa/render-check/v15-author-preflight/sanitized-previews/east.png)<br>局部+X
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/1673dc65eaea5cbc208a137b.webp" alt="有庠科技大樓局部−X原創模型渲染" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6c129af57217e364454cdd4865e856104cecbf30/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/aeust-youxiang-building/qa/render-check/v15-author-preflight/sanitized-previews/west.png)<br>局部−X
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/10da41cc4c8c339b50adacf8.webp" alt="有庠科技大樓局部+Y原創模型渲染" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6c129af57217e364454cdd4865e856104cecbf30/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/aeust-youxiang-building/qa/render-check/v15-author-preflight/sanitized-previews/north.png)<br>局部+Y
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/47eb81c06b0cbfb72728f734.webp" alt="有庠科技大樓局部−Y原創模型渲染" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6c129af57217e364454cdd4865e856104cecbf30/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/aeust-youxiang-building/qa/render-check/v15-author-preflight/sanitized-previews/south.png)<br>局部−Y
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/f4a88e939021a34d9638d7b4.webp" alt="有庠科技大樓天井廊道原創模型渲染" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6c129af57217e364454cdd4865e856104cecbf30/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/aeust-youxiang-building/qa/render-check/v15-author-preflight/sanitized-previews/courtyard-gallery.png)<br>天井廊道
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/e5a311303456d19f73eb6d20.webp" alt="有庠科技大樓小天井／跨接原創模型渲染" width="240">](https://raw.githubusercontent.com/hplin50643/taiwan-buildings-3d/6c129af57217e364454cdd4865e856104cecbf30/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E4%BA%9E%E6%9D%B1%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/aeust-youxiang-building/qa/render-check/v15-author-preflight/sanitized-previews/courtyard-arcade.png)<br>小天井／跨接
+
+</td>
+</tr>
+</tbody>
+</table>
 
 MOE1084。以2007／2008年校園側照片為主的竣工初期外觀代表模型，搭配已於2010年刊出的街側承包商照片及後期樓層配置圖理解量體。
 

@@ -2,10 +2,59 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![東北側正面](previews/display/front-640.webp)](previews/display/front.webp)<br>東北側正面 | [![西南側背面](previews/display/rear-640.webp)](previews/display/rear.webp)<br>西南側背面 | [![北上俯視](previews/display/top-640.webp)](previews/display/top.webp)<br>北上俯視 |
-| [![北立面](previews/display/elevation-640.webp)](previews/display/elevation.webp)<br>北立面 | [![東北細節](previews/display/northeast-detail-640.webp)](previews/display/northeast-detail.webp)<br>東北細節 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/0c3d75668ebb0fae11d880dd.webp" alt="東北側正面" width="240">](previews/display/front.webp)<br>東北側正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/6fb34e06a487e4c761888f92.webp" alt="西南側背面" width="240">](previews/display/rear.webp)<br>西南側背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/4aa9eacb1e90cf16ac8977fb.webp" alt="北上俯視" width="240">](previews/display/top.webp)<br>北上俯視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/f57e05ed63ecd274524ec931.webp" alt="北立面" width="240">](previews/display/elevation.webp)<br>北立面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/4b264515e9998063247feb6a.webp" alt="東北細節" width="240">](previews/display/northeast-detail.webp)<br>東北細節
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 五張皆來自同一現行模型，縮圖可點開無失真 WebP 全圖。現行版本不再存放展示 PNG；重現檢查只在暫存目錄產生 PNG，確認其像素與 WebP 相同，並核對原始 PNG 雜湊。歷史發行校驗請使用[固定的原發行版本](https://github.com/hplin50643/taiwan-buildings-3d/tree/94585adfcad40e5aa421b0faf016afb8256bcdb8/%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8/%E5%85%89%E5%BE%A9%E6%A0%A1%E5%8D%80/buildings/nycu-graduate-dormitory-3)；目前展示以 [WebP 校驗資料](previews/display/proof.json) 為準。
 

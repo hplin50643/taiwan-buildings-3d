@@ -2,10 +2,59 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![前側](../../../../../docs/display/catalog/dila-jinshan/administration-front-640.webp)](previews/front.webp?raw=true)<br>前側 | [![後側](previews/rear-640.webp)](previews/rear.webp?raw=true)<br>後側 | [![正立面](previews/elevation-640.webp)](previews/elevation.webp?raw=true)<br>正立面 |
-| [![俯視](previews/top-640.webp)](previews/top.webp?raw=true)<br>俯視 | [![另一側斜視](previews/left_oblique-640.webp)](previews/left_oblique.webp?raw=true)<br>另一側斜視 |   |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/a48e583b3bcab1676477256c.webp" alt="前側" width="240">](previews/front.webp?raw=true)<br>前側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/1a7d07abcedff96fd042018c.webp" alt="後側" width="240">](previews/rear.webp?raw=true)<br>後側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/50d18cc5d4dad2da3c0273d1.webp" alt="正立面" width="240">](previews/elevation.webp?raw=true)<br>正立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/bbaf5594167a4a55bfed94d2.webp" alt="俯視" width="240">](previews/top.webp?raw=true)<br>俯視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/dc9e89f04c6e6e562004f246.webp" alt="另一側斜視" width="240">](previews/left_oblique.webp?raw=true)<br>另一側斜視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [學校圖鑑](../../../README.md) · [金山校本部](../../README.md) · [全部模型](../../../../../README.md)
 

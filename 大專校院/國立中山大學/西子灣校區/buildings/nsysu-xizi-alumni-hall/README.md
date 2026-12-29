@@ -2,9 +2,38 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![實際 STL 外觀](previews/display-v4/front-640.webp)](previews/v4/front.webp) |  |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="previews/display-v4/front-640.webp" alt="實際 STL 外觀" width="240">](previews/v4/front.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 已完成獨立來源、幾何與六件製造方案覆核。**列印請優先使用[六件分體方案](manufacturing/v2/README.md)**；原單件 v4 仍需支撐，不能套用分件零結構支撐結論。兩種交付方式合計一套模型，西子樓不是逸仙館別名。
 

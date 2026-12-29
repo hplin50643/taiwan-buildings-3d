@@ -1,9 +1,11 @@
 # 南華大學無盡藏圖書館：白覆蓋及前紅坡限域配色
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+## 模型預覽
+
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| [![前右視角（屋頂限域配色）](display/front-640.webp)](previews/front.webp)<br>前右視角（屋頂限域配色） | [![後左（後牆維持中性）](display/rear-640.webp)](previews/rear.webp)<br>後左（後牆維持中性） | [![右立面](display/elevation-640.webp)](previews/elevation.webp)<br>右立面 |
-| [![正立面](display/side-640.webp)](previews/side.webp)<br>正立面 | [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 |  |
+| [<img src="display/front-640.webp" alt="前右視角（屋頂限域配色）" width="240">](previews/front.webp)<br>前右視角（屋頂限域配色） | [<img src="display/rear-640.webp" alt="後左（後牆維持中性）" width="240">](previews/rear.webp)<br>後左（後牆維持中性） | [<img src="display/elevation-640.webp" alt="右立面" width="240">](previews/elevation.webp)<br>右立面 |
+| [<img src="display/side-640.webp" alt="正立面" width="240">](previews/side.webp)<br>正立面 | [<img src="display/top-640.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視 |  |
 
 可點縮圖開啟無失真大圖。[現行重繪與像素校驗](display/preview-proof.json)。
 

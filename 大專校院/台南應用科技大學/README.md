@@ -1,10 +1,43 @@
 # 台南應用科技大學
 
+[回大專校院圖鑑](../README.md)
+
 本批1件：圖書資訊大樓（跨年有界近似），非全校完成。圖書館1–5F不代表整棟僅5F；不含鄰藝術中心、乃建堂。
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [![正面](../../docs/display/catalog/19bdd03a275f9e9519a6d036-640.webp)](校本部/buildings/tut-library-information-2002/README.md)<br>**[台南應用科技大學｜圖書資訊大樓（跨年有界近似）](校本部/buildings/tut-library-information-2002/README.md)**<br>同件東南正面 |  |  |
+## 建築模型圖鑑
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/19bdd03a275f9e9519a6d036-640.webp" alt="正面" width="220">](校本部/buildings/tut-library-information-2002/README.md)<br>**[台南應用科技大學｜圖書資訊大樓（跨年有界近似）](校本部/buildings/tut-library-information-2002/README.md)**<br>同件東南正面
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [模型、來源與QA](校本部/buildings/tut-library-information-2002/README.md)
 

@@ -1,14 +1,53 @@
 # 國立臺北護理健康大學建築模型
 
+[回大專校院圖鑑](../README.md)
+
 目前本校收錄 **3 件**不同建物；原文教大樓段落為歷史增量說明，不代表全校完成。各件來源、分棟與角損警示請見主圖鑑連結的模型詳頁。
 
 歷史首件為城區校區文教大樓1965原始主棟；後增石牌校區學思樓與爾雅樓，現共3件，並非全校完成。其他建築與林口校區尚未完整建模。
 
 ## 已收錄模型（3件）
 
-| 建築模型 | 建築模型 | 建築模型 |
-| :---: | :---: | :---: |
-| [![文教大樓｜1965原始主棟：實際模型預覽](../../docs/display/catalog/6577843d14b464cadcbc7395-640.webp)](城區校區/buildings/ntunhs-wenjiao-1965/README.md)<br>**[文教大樓｜1965原始主棟](城區校區/buildings/ntunhs-wenjiao-1965/README.md)** | [![學思樓｜2021完工外觀：實際模型預覽](../../docs/display/catalog/b46230d1a070ebc9beb9e767-640.webp)](石牌校區/buildings/ntunhs-xuesi-2021/README.md)<br>**[學思樓｜2021完工外觀](石牌校區/buildings/ntunhs-xuesi-2021/README.md)**<br>[局部材色3MF](石牌校區/buildings/ntunhs-xuesi-2021/appearance.3mf) · [範圍與限制](石牌校區/buildings/ntunhs-xuesi-2021/README.md) · [WebP 預覽](../../docs/display/ntunhs/ntunhs-xuesi-2021/README.md) | [![爾雅樓（第三學生宿舍）：實際模型預覽](../../docs/display/catalog/377e6d4a15ef0ed4f5e4138b-640.webp)](石牌校區/buildings/ntunhs-erya-dorm/README.md)<br>**[爾雅樓（第三學生宿舍）](石牌校區/buildings/ntunhs-erya-dorm/README.md)** |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+<th width="33.33%" align="center">
+
+建築模型
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/01458728a1039a22cb7f56c4.webp" alt="文教大樓｜1965原始主棟：實際模型預覽" width="220">](城區校區/buildings/ntunhs-wenjiao-1965/README.md)<br>**[文教大樓｜1965原始主棟](城區校區/buildings/ntunhs-wenjiao-1965/README.md)**
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/catalog/b46230d1a070ebc9beb9e767-640.webp" alt="學思樓｜2021完工外觀：實際模型預覽" width="220">](石牌校區/buildings/ntunhs-xuesi-2021/README.md)<br>**[學思樓｜2021完工外觀](石牌校區/buildings/ntunhs-xuesi-2021/README.md)**<br>[局部材色3MF](石牌校區/buildings/ntunhs-xuesi-2021/appearance.3mf) · [範圍與限制](石牌校區/buildings/ntunhs-xuesi-2021/README.md) · [WebP 預覽](../../docs/display/ntunhs/ntunhs-xuesi-2021/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/aa0a93f92fc8b89acbcf49f2.webp" alt="爾雅樓（第三學生宿舍）：實際模型預覽" width="220">](石牌校區/buildings/ntunhs-erya-dorm/README.md)<br>**[爾雅樓（第三學生宿舍）](石牌校區/buildings/ntunhs-erya-dorm/README.md)**
+
+</td>
+</tr>
+</tbody>
+</table>
 
 [模型、範圍與驗證](城區校區/buildings/ntunhs-wenjiao-1965/README.md) · [城區校區入口](城區校區/README.md) · [覆蓋範圍](coverage.json)
 

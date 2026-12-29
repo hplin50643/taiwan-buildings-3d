@@ -2,11 +2,72 @@
 
 ## 模型預覽
 
-| ![正面斜視](previews/front.webp) | ![背面斜視](previews/rear.webp) | ![正面立視](previews/elevation.webp) |
-| :---: | :---: | :---: |
-| 正面斜視 | 背面斜視 | 正面立視 |
-| ![頂視](previews/top.webp) | ![另一側斜視](previews/left_oblique.webp) |  |
-| 頂視 | 另一側斜視 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/6419e4ed34084e378767348c.webp" alt="正面斜視" width="240">](<previews/front.webp>)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/ecebcdc4dd8f696977c64f9b.webp" alt="背面斜視" width="240">](<previews/rear.webp>)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/6158a92eb2ebbb6c7e8fc7d1.webp" alt="正面立視" width="240">](<previews/elevation.webp>)
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+正面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+背面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+正面立視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/8e58a388ee7a09376974a62d.webp" alt="頂視" width="240">](<previews/top.webp>)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/05a7e08d92cd8e2ef51eb503.webp" alt="另一側斜視" width="240">](<previews/left_oblique.webp>)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+頂視
+
+</td>
+<td width="33.33%" align="center">
+
+另一側斜視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [山下校區圖鑑](../../README.md) · [政大圖鑑](../../../README.md) · [全部模型](../../../../../README.md)
 

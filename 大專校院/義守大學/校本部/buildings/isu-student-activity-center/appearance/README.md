@@ -1,9 +1,11 @@
 # 義守大學學生活動中心：原面有限磚材外觀層
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+## 模型預覽
+
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| [![入口正面](display/front-640.webp)](previews/front.webp)<br>入口正面 | [![花園側](display/left-640.webp)](previews/left.webp)<br>花園側 | [![東側](display/right-640.webp)](previews/right.webp)<br>東側 |
-| [![背面](display/rear-640.webp)](previews/rear.webp)<br>背面 | [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視 |  |
+| [<img src="display/front-640.webp" alt="入口正面" width="240">](previews/front.webp)<br>入口正面 | [<img src="display/left-640.webp" alt="花園側" width="240">](previews/left.webp)<br>花園側 | [<img src="display/right-640.webp" alt="東側" width="240">](previews/right.webp)<br>東側 |
+| [<img src="display/rear-640.webp" alt="背面" width="240">](previews/rear.webp)<br>背面 | [<img src="display/top-640.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視 |  |
 
 可點縮圖開啟無失真大圖。[現行重繪與像素校驗](display/preview-proof.json)。
 

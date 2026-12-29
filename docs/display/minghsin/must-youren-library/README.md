@@ -6,7 +6,62 @@
 
 [正式模型與原始預覽](../../../../大專校院/明新科技大學/新豐校區/buildings/must-youren-library/README.md) · [同版彩色 3MF](../../../../大專校院/明新科技大學/新豐校區/buildings/must-youren-library/model-colored.3mf) · [原 STL](../../../../大專校院/明新科技大學/新豐校區/buildings/must-youren-library/model.stl) · [固定版本發布清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/35ef484589929d1a78d35b207b41098ab8dbdd99/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%98%8E%E6%96%B0%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8/%E6%96%B0%E8%B1%90%E6%A0%A1%E5%8D%80/buildings/must-youren-library/COLOR-RELEASE-MANIFEST.json) · [本頁校驗碼](SHA256SUMS)
 
-| 現版模型預覽 | 現版模型預覽 | 現版模型預覽 |
-| :---: | :---: | :---: |
-| ![前斜視](front-640.webp)<br>前斜視 | ![後斜視](rear-640.webp)<br>後斜視 | ![正面立視](elevation-640.webp)<br>正面立視 |
-| ![頂視](top-640.webp)<br>頂視 | ![左側斜視](left-640.webp)<br>左側斜視 | ![右側斜視](right-640.webp)<br>右側斜視 |
+## 模型預覽
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+現版模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+現版模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+現版模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+<img src="front-640.webp" alt="前斜視" width="240"><br>前斜視
+
+</td>
+<td width="33.33%" align="center">
+
+<img src="rear-640.webp" alt="後斜視" width="240"><br>後斜視
+
+</td>
+<td width="33.33%" align="center">
+
+<img src="elevation-640.webp" alt="正面立視" width="240"><br>正面立視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+<img src="top-640.webp" alt="頂視" width="240"><br>頂視
+
+</td>
+<td width="33.33%" align="center">
+
+<img src="left-640.webp" alt="左側斜視" width="240"><br>左側斜視
+
+</td>
+<td width="33.33%" align="center">
+
+<img src="right-640.webp" alt="右側斜視" width="240"><br>右側斜視
+
+</td>
+</tr>
+</tbody>
+</table>

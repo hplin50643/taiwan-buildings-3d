@@ -1,3 +1,62 @@
+# 國立政治大學｜湖濱悅讀小屋
+
+## 模型預覽
+
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/02b32e9ddfc6fd686dc02df4.webp" alt="前右視角" width="240">](display/front.webp)<br>前右視角
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/e97fb863c29f3b2de09a0984.webp" alt="後左視角" width="240">](display/rear.webp)<br>後左視角
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/520561ec99be79ee44a2b08b.webp" alt="右立面" width="240">](display/elevation.webp)<br>右立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/ce05128c7f0fa194261b06d8.webp" alt="正立面" width="240">](display/side.webp)<br>正立面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/a77f1a91d4d644012cbbf1d7.webp" alt="頂視" width="240">](display/top.webp)<br>頂視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
+
 ## 本次側端補色（有界構件延伸）
 
 保留原 3,404 面／1,568 頂點及 66 個既有彩面，新增 **16 個完整原三角面**：屋頂薄板左／右／背立邊及右側折板外表面，沿用既有淺灰 `#C5C6BE`。本次重新親看既有[建築師刊載照片](https://www.twarchitect.org.tw/web2015/wp-content/uploads/2022/02/202203a6-3.jpg)，可見小屋右側折板的淺色族；色值仍為近似，左／背立邊僅同構件材料連續性推估，不是新左背照片實證。照片刊於 2022/03，實際攝影日未知，不稱 2026 現況。
@@ -6,15 +65,6 @@
 
 現行重建：`python appearance/source/build_continuous_walls.py`；交換驗證：`python appearance/source/verify_continuous_exchange.py`；五原視角及場景：`blender -b --python appearance/source/render_continuous_walls.py`；回讀：`blender -b --python appearance/source/verify_continuous_scene.py`。原 `build_appearance.py` 僅重建基底色。ZIP 只含模型重建檔，不含第三方參考圖。
 
-# 國立政治大學｜湖濱悅讀小屋
-
-## 模型預覽
-
-
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![前右視角](display/front-640.webp)](display/front.webp)<br>前右視角 | [![後左視角](display/rear-640.webp)](display/rear.webp)<br>後左視角 | [![右立面](display/elevation-640.webp)](display/elevation.webp)<br>右立面 |
-| [![正立面](display/side-640.webp)](display/side.webp)<br>正立面 | [![頂視](display/top-640.webp)](display/top.webp)<br>頂視 |  |
 
 ## 歷史基底：窗背限域配色（2026-10-22）
 

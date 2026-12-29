@@ -6,9 +6,88 @@
 
 十張 WebP 均由同一份已發布模型實際渲染。點圖可看原尺寸 WebP；最後三張為局部特寫。
 
-| 視角 | 視角 | 視角 |
-|---|---|---|
-| [![總覽](../../catalog/51209bdd43d76f375cc957aa-640.webp)](../../../../大專校院/弘光科技大學/校本部/buildings/hku-p-comprehensive-teaching/preview.webp)<br>總覽 | [![背側](rear-640.webp)](../../../../大專校院/弘光科技大學/校本部/buildings/hku-p-comprehensive-teaching/rear.webp)<br>背側 | [![正面](front-640.webp)](../../../../大專校院/弘光科技大學/校本部/buildings/hku-p-comprehensive-teaching/front.webp)<br>正面 |
-| [![背面](back-640.webp)](../../../../大專校院/弘光科技大學/校本部/buildings/hku-p-comprehensive-teaching/back.webp)<br>背面 | [![西側](west-640.webp)](../../../../大專校院/弘光科技大學/校本部/buildings/hku-p-comprehensive-teaching/west.webp)<br>西側 | [![東側](east-640.webp)](../../../../大專校院/弘光科技大學/校本部/buildings/hku-p-comprehensive-teaching/east.webp)<br>東側 |
-| [![頂面](top-640.webp)](../../../../大專校院/弘光科技大學/校本部/buildings/hku-p-comprehensive-teaching/top.webp)<br>頂面 | [![前屋簷](entry-detail-640.webp)](../../../../大專校院/弘光科技大學/校本部/buildings/hku-p-comprehensive-teaching/entry-detail.webp)<br>前屋簷 | [![右折緣](facade-detail-640.webp)](../../../../大專校院/弘光科技大學/校本部/buildings/hku-p-comprehensive-teaching/facade-detail.webp)<br>右折緣 |
-| [![屋緣近景（含左窄邊推論）](roof-detail-640.webp)](../../../../大專校院/弘光科技大學/校本部/buildings/hku-p-comprehensive-teaching/roof-detail.webp)<br>屋緣近景（含左窄邊推論） |  |  |
+## 模型預覽
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+<th width="33.33%" align="center">
+
+視角
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../catalog/51209bdd43d76f375cc957aa-640.webp" alt="總覽" width="240">](../../../../大專校院/弘光科技大學/校本部/buildings/hku-p-comprehensive-teaching/preview.webp)<br>總覽
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="rear-640.webp" alt="背側" width="240">](../../../../大專校院/弘光科技大學/校本部/buildings/hku-p-comprehensive-teaching/rear.webp)<br>背側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="front-640.webp" alt="正面" width="240">](../../../../大專校院/弘光科技大學/校本部/buildings/hku-p-comprehensive-teaching/front.webp)<br>正面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="back-640.webp" alt="背面" width="240">](../../../../大專校院/弘光科技大學/校本部/buildings/hku-p-comprehensive-teaching/back.webp)<br>背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="west-640.webp" alt="西側" width="240">](../../../../大專校院/弘光科技大學/校本部/buildings/hku-p-comprehensive-teaching/west.webp)<br>西側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="east-640.webp" alt="東側" width="240">](../../../../大專校院/弘光科技大學/校本部/buildings/hku-p-comprehensive-teaching/east.webp)<br>東側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="top-640.webp" alt="頂面" width="240">](../../../../大專校院/弘光科技大學/校本部/buildings/hku-p-comprehensive-teaching/top.webp)<br>頂面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="entry-detail-640.webp" alt="前屋簷" width="240">](../../../../大專校院/弘光科技大學/校本部/buildings/hku-p-comprehensive-teaching/entry-detail.webp)<br>前屋簷
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="facade-detail-640.webp" alt="右折緣" width="240">](../../../../大專校院/弘光科技大學/校本部/buildings/hku-p-comprehensive-teaching/facade-detail.webp)<br>右折緣
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="roof-detail-640.webp" alt="屋緣近景（含左窄邊推論）" width="240">](../../../../大專校院/弘光科技大學/校本部/buildings/hku-p-comprehensive-teaching/roof-detail.webp)<br>屋緣近景（含左窄邊推論）
+
+</td>
+<td width="33.33%" align="center"></td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>

@@ -2,10 +2,59 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正面模型預覽](previews/display-webp/front-640.webp)](previews/front.webp?raw=true)<br>正面 | [![背面模型預覽；未知窗列保守省略](previews/display-webp/rear-640.webp)](previews/rear.webp?raw=true)<br>背面 | [![左側預覽](previews/display-webp/left-640.webp)](previews/left.webp?raw=true)<br>左側 |
-| [![右側預覽](previews/display-webp/right-640.webp)](previews/right.webp?raw=true)<br>右側 | [![俯視預覽](previews/display-webp/top-640.webp)](previews/top.webp?raw=true)<br>俯視 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="previews/display-webp/front-640.webp" alt="正面模型預覽" width="240">](previews/front.webp?raw=true)<br>正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="previews/display-webp/rear-640.webp" alt="背面模型預覽；未知窗列保守省略" width="240">](previews/rear.webp?raw=true)<br>背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="previews/display-webp/left-640.webp" alt="左側預覽" width="240">](previews/left.webp?raw=true)<br>左側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="previews/display-webp/right-640.webp" alt="右側預覽" width="240">](previews/right.webp?raw=true)<br>右側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="previews/display-webp/top-640.webp" alt="俯視預覽" width="240">](previews/top.webp?raw=true)<br>俯視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 狀態：有界近似版。數位審核紀錄見隨附報告；是否正式發布以統一發布清單為準。未做實體試印。點圖可開啟同角度 1200 × 900 無失真 WebP；解碼後與原 PNG 的 RGBA 像素完全相同。
 

@@ -2,13 +2,114 @@
 
 ## 模型預覽
 
-| [![西北整體](display/front-640.webp)](previews/front.webp) | [![東南整體](display/rear-640.webp)](previews/rear.webp) | [![西向](display/west_elevation-640.webp)](previews/west_elevation.webp) |
-| :---: | :---: | :---: |
-| 西北街角整體 | 東南附建整體 | 西向立面 |
-| [![東向](display/east_elevation-640.webp)](previews/east_elevation.webp) | [![北向](display/north_elevation-640.webp)](previews/north_elevation.webp) | [![南向](display/south_elevation-640.webp)](previews/south_elevation.webp) |
-| 東向立面 | 北向立面 | 南向立面 |
-| [![俯視](display/top-640.webp)](previews/top.webp) | [![入口細節](display/entrance_detail-640.webp)](previews/entrance_detail.webp) | [![附建細節](display/annex_detail-640.webp)](previews/annex_detail.webp) |
-| 全屋頂俯視 | 斜入口局部（刻意裁切） | 東附建／梯間局部（刻意裁切） |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/d18e5392dcde7d3bc0dcd5a4.webp" alt="西北整體" width="240">](previews/front.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/2a5f167c19447ff6ecc06ca0.webp" alt="東南整體" width="240">](previews/rear.webp)
+
+</th>
+<th width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/69426f315811316c204a0bbc.webp" alt="西向" width="240">](previews/west_elevation.webp)
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+西北街角整體
+
+</td>
+<td width="33.33%" align="center">
+
+東南附建整體
+
+</td>
+<td width="33.33%" align="center">
+
+西向立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/173ecdf654244744c9eec1c7.webp" alt="東向" width="240">](previews/east_elevation.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/a576a1949b78411544e5e407.webp" alt="北向" width="240">](previews/north_elevation.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/aba7d82a538f4d97d2e5cbfb.webp" alt="南向" width="240">](previews/south_elevation.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+東向立面
+
+</td>
+<td width="33.33%" align="center">
+
+北向立面
+
+</td>
+<td width="33.33%" align="center">
+
+南向立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/eb8e4c463a21f327abfc9424.webp" alt="俯視" width="240">](previews/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/37118843ba7f3e5b37dc3bc9.webp" alt="入口細節" width="240">](previews/entrance_detail.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../docs/display/table-thumbnails/23cd8dd76ebff4cc8a4b7b40.webp" alt="附建細節" width="240">](previews/annex_detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+全屋頂俯視
+
+</td>
+<td width="33.33%" align="center">
+
+斜入口局部（刻意裁切）
+
+</td>
+<td width="33.33%" align="center">
+
+東附建／梯間局部（刻意裁切）
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## 時期與範圍
 

@@ -2,10 +2,59 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![正面](display/front-640.webp)](previews/front.webp)<br>正面斜視 | [![反面](display/rear-640.webp)](previews/rear.webp)<br>反面斜視 | [![立面](display/elevation-640.webp)](previews/elevation.webp)<br>長側立面 |
-| [![俯視](display/top-640.webp)](previews/top.webp)<br>俯視漸縮屋面 | [![寬端](display/left_oblique-640.webp)](previews/left_oblique.webp)<br>寬高端及屋頂底面 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/93971761d811cf85cddcd5a2.webp" alt="正面" width="240">](previews/front.webp)<br>正面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/d36947fce89869e3dae1a326.webp" alt="反面" width="240">](previews/rear.webp)<br>反面斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/466f1150d0a2498f686d5262.webp" alt="立面" width="240">](previews/elevation.webp)<br>長側立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/bd9f4a1b5b34001646fd15d5.webp" alt="俯視" width="240">](previews/top.webp)<br>俯視漸縮屋面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/c15a42363d41cea22af769a6.webp" alt="寬端" width="240">](previews/left_oblique.webp)<br>寬高端及屋頂底面
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 **完整可見亭體外觀近似；非測繪、非全校完成。** 2021年建成、2022-11-11揭牌；另用2023-08-07拍攝的官方全景核對，拍攝日不等於2023-08-09上傳日。本包不是2026年現況調查。
 

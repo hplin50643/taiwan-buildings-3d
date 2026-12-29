@@ -1,15 +1,71 @@
 # 台灣基督長老教會南神神學院｜禮拜堂
 
+## 模型預覽
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+現版模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+現版模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+現版模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/41fc2cf3081eced843b514d7.webp" alt="前斜視／正面" width="240">](previews/front-current.webp)<br>前斜視／正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/0554a22a20123b88cad81174.webp" alt="後斜視" width="240">](previews/rear-current.webp)<br>後斜視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/06db46f3d1d84b6da2adcd6e.webp" alt="立面" width="240">](previews/elevation-current.webp)<br>立面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/6ecff3c45a9ed924b72101a8.webp" alt="頂視" width="240">](previews/top-current.webp)<br>頂視
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/9f372da545e7f0d2b1255211.webp" alt="左側" width="240">](previews/left-current.webp)<br>左側
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/dac312a6d7af013674ebd050.webp" alt="右側" width="240">](previews/right-current.webp)<br>右側
+
+</td>
+</tr>
+</tbody>
+</table>
+
 ## 2026-11-18 限定補色版
 
 東側聖壇主連通錐坡的 109 個原三角，修復前銅色代理。本次不增加套數、不改原始 STL 幾何，未補部位不代表實景材色。未實體試印。
 
 [彩色 3MF](model-colored.3mf) · [可編輯 Blend](scene.blend) · [原 STL](model.stl) · [本版 3MF 相容性查核](3MF-COMPATIBILITY-QA.json) · [原建模與場景查核（歷史）](independent-verification.json) · [現行交付清單](COLOR-RELEASE-MANIFEST.json) · [2026-11-18 原始清單](https://github.com/hplin50643/taiwan-buildings-3d/blob/f257624210cd5a5e2f7a64cb72f6e766d1f9357c/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E5%8F%B0%E7%81%A3%E5%9F%BA%E7%9D%A3%E9%95%B7%E8%80%81%E6%95%99%E6%9C%83%E5%8D%97%E7%A5%9E%E7%A5%9E%E5%AD%B8%E9%99%A2/%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/ttcs-chapel-1957/COLOR-RELEASE-MANIFEST.json) · [展示圖來源與驗證](display-proof.json) · [SHA256SUMS](SHA256SUMS)
 
-| 現版模型預覽 | 現版模型預覽 | 現版模型預覽 |
-| :---: | :---: | :---: |
-| [![前斜視／正面](previews/front-current.webp)](previews/front-current.webp)<br>前斜視／正面 | [![後斜視](previews/rear-current.webp)](previews/rear-current.webp)<br>後斜視 | [![立面](previews/elevation-current.webp)](previews/elevation-current.webp)<br>立面 |
-| [![頂視](previews/top-current.webp)](previews/top-current.webp)<br>頂視 | [![左側](previews/left-current.webp)](previews/left-current.webp)<br>左側 | [![右側](previews/right-current.webp)](previews/right-current.webp)<br>右側 |
 
 3MF 交付版僅補一個物件預設材質索引，嚴格 SDK 可讀取並在私有副本改色存回重開；原逐面色值、網格、Blender 與預覽不變。[公開相容化程式](source/normalize_3mf_compat.py)可重做此格式步驟。舊查核僅為建模檔案歷史，本版嚴格互通以新版相容性查核為準。
 

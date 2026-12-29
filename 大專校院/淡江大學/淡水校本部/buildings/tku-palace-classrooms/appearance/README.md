@@ -2,10 +2,12 @@
 
 本次只對原有 **11,064 三角面／5,414 頂點**加表面材質，不改座標、面序或形體，不細分，也不把群組拆成新增七件模型。原 STL 位元保持。
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
+## 模型預覽
+
+| 視角 | 視角 | 視角 |
 | :---: | :---: | :---: |
-| [![正向](../../../display/tku-palace-classrooms/front-640.webp)](display/front.webp?raw=true)<br>西南西端向東北東 | [![反向](display/rear-640.webp)](display/rear.webp?raw=true)<br>反向：未知牆面保持中性 | [![南側立面](display/elevation-640.webp)](display/elevation.webp?raw=true)<br>南側立面 |
-| [![頂視](display/top-640.webp)](display/top.webp?raw=true)<br>頂視 |  |  |
+| [<img src="../../../display/tku-palace-classrooms/front-640.webp" alt="正向" width="240">](display/front.webp?raw=true)<br>西南西端向東北東 | [<img src="display/rear-640.webp" alt="反向" width="240">](display/rear.webp?raw=true)<br>反向：未知牆面保持中性 | [<img src="display/elevation-640.webp" alt="南側立面" width="240">](display/elevation.webp?raw=true)<br>南側立面 |
+| [<img src="display/top-640.webp" alt="頂視" width="240">](display/top.webp?raw=true)<br>頂視 |  |  |
 
 點圖可看同角度的 1200 × 1200 無失真 WebP；[現行來源與像素校驗](display/render-identity.json)。原始 PNG 保留於[固定版本](https://github.com/hplin50643/taiwan-buildings-3d/blob/dd94d0922a32a4e3cea7c1bf1a350f8c2e1647da/%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E6%B7%A1%E6%B1%9F%E5%A4%A7%E5%AD%B8/%E6%B7%A1%E6%B0%B4%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/tku-palace-classrooms/appearance/README.md)。
 

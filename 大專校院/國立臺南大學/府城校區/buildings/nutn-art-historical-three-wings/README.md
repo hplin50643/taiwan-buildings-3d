@@ -4,12 +4,97 @@
 
 六張均由同一套歷史美術館三翼模型重繪核對。點縮圖可開啟 1200 × 900 無損 WebP。
 
-| 預覽 | 預覽 | 預覽 |
-| :---: | :---: | :---: |
-| [![歷史中庭總覽](../../../../../docs/display/catalog/47b807edb900999c1e99dc4e-640.webp)](previews/front.webp) | [![中庭正立面](display/courtyard_elevation-640.webp)](previews/courtyard_elevation.webp) | [![中性背側](display/rear-640.webp)](previews/rear.webp) |
-| 歷史中庭總覽 | 中庭正立面 | 中性背側 |
-| [![左翼端](display/left_end-640.webp)](previews/left_end.webp) | [![頂視](display/top-640.webp)](previews/top.webp) | [![中央梯塔](display/central-stair-640.webp)](previews/stair_detail.webp) |
-| 左翼端 | 頂視 | 中央梯塔 |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+預覽
+
+</th>
+<th width="33.33%" align="center">
+
+預覽
+
+</th>
+<th width="33.33%" align="center">
+
+預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/catalog/47b807edb900999c1e99dc4e-640.webp" alt="歷史中庭總覽" width="240">](previews/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/courtyard_elevation-640.webp" alt="中庭正立面" width="240">](previews/courtyard_elevation.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/rear-640.webp" alt="中性背側" width="240">](previews/rear.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+歷史中庭總覽
+
+</td>
+<td width="33.33%" align="center">
+
+中庭正立面
+
+</td>
+<td width="33.33%" align="center">
+
+中性背側
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="display/left_end-640.webp" alt="左翼端" width="240">](previews/left_end.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/top-640.webp" alt="頂視" width="240">](previews/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="display/central-stair-640.webp" alt="中央梯塔" width="240">](previews/stair_detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+左翼端
+
+</td>
+<td width="33.33%" align="center">
+
+頂視
+
+</td>
+<td width="33.33%" align="center">
+
+中央梯塔
+
+</td>
+</tr>
+</tbody>
+</table>
 
 **這是北棟與中棟於2024年8月拆除前的歷史外觀近似模型，不是2026現況，也不是現存南棟單獨模型。** 官方現行系網註記北棟與中棟已拆除、南棟仍使用；同站保留的舊照片與平面用於本件歷史重建。
 

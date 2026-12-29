@@ -2,11 +2,76 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| ![最新代表視圖](front-current.webp)<br>代表視角 | ![入口雨庇左側](canopy-return.webp)<br>最新補色細部 | ![背側斜視](rear-current.webp)<br>背側斜視 |
-| ![正面](elevation-current.webp)<br>正面 | ![背面](back-current.webp)<br>背面 | ![西面](west-current.webp)<br>西面 |
-| ![東面](east-current.webp)<br>東面 | ![頂視](top-current.webp)<br>頂視 | |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/49d540beaff4c49f23665e77.webp" alt="最新代表視圖" width="240">](<front-current.webp>)<br>代表視角
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/f62c0936ea5225bb37e815f7.webp" alt="入口雨庇左側" width="240">](<canopy-return.webp>)<br>最新補色細部
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/26bf147ef7eb5fb2d0764406.webp" alt="背側斜視" width="240">](<rear-current.webp>)<br>背側斜視
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/640f32cb042e58e7e575a4af.webp" alt="正面" width="240">](<elevation-current.webp>)<br>正面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/d6cad51ab04cbefef5a446bb.webp" alt="背面" width="240">](<back-current.webp>)<br>背面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/e2aa97c0d8c0ce62f095e97b.webp" alt="西面" width="240">](<west-current.webp>)<br>西面
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/fd3eaa7767b12f371b398a86.webp" alt="東面" width="240">](<east-current.webp>)<br>東面
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/13ca508698f3f227751fc6a6.webp" alt="頂視" width="240">](<top-current.webp>)<br>頂視
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 [現行彩色 3MF](appearance.3mf) · [現行 Blender](scene.blend) · [原幾何 STL（不含色）](model.stl) · [逐面驗證](verification.json) · [渲染證明](render-proof.json) · [SHA-256](SHA256SUMS)
 

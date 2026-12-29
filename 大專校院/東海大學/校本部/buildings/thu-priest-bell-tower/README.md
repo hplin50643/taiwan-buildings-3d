@@ -2,10 +2,59 @@
 
 ## 模型預覽
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| [![畢律斯鐘樓模型](../../../../../docs/display/catalog/thu-priest-bell-tower-640.webp)](previews/front.webp) | [![背斜視](display/rear-640.webp)](previews/rear.webp) | [![正立面](display/elevation-640.webp)](previews/elevation.webp) |
-| [![頂視](display/top-640.webp)](previews/top.webp) | [![左斜視](display/left_oblique-640.webp)](previews/left_oblique.webp) |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/f006d0a73a42e1e16e104883.webp" alt="畢律斯鐘樓模型" width="240">](previews/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/d4bc9fa268386fc9e18be15f.webp" alt="背斜視" width="240">](previews/rear.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/d615c75bf3c3585e0ab6a920.webp" alt="正立面" width="240">](previews/elevation.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/ac3b902cab0806ca07136301.webp" alt="頂視" width="240">](previews/top.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../../../docs/display/table-thumbnails/4426714da925db38b2679c84.webp" alt="左斜視" width="240">](previews/left_oblique.webp)
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 五張預覽皆為目前六材質交付網格的 WebP 縮圖；點圖可查看原尺寸 WebP。[縮圖來源與校驗](display/preview-proof.json)。
 

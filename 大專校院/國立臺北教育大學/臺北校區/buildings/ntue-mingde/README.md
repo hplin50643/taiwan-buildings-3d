@@ -4,12 +4,89 @@
 
 ## 模型預覽
 
-| 總覽 | 背側 | 正面 |
-|---|---|---|
-|[![總覽](../../../../../docs/display/catalog/d1d227ebc522e6c306d169c9-640.webp)](display/full/preview.webp)|[![背側](display/rear-640.webp)](display/full/rear.webp)|[![正面](display/front-640.webp)](display/full/front.webp)|
-|[![背面](display/back-640.webp)](display/full/back.webp)|[![西側](display/west-640.webp)](display/full/west.webp)|[![東側](display/east-640.webp)](display/full/east.webp)|
-|[![頂面](display/top-640.webp)](display/full/top.webp)|[![短端屋沿](display/entry-detail-640.webp)](display/full/entry-detail.webp)|[![原短端與長面](display/facade-detail-640.webp)](display/full/facade-detail.webp)|
-|[![原平屋頂](display/roof-detail-640.webp)](display/full/roof-detail.webp)|||
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%">
+
+總覽
+
+</th>
+<th width="33.33%">
+
+背側
+
+</th>
+<th width="33.33%">
+
+正面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%">
+
+[<img src="../../../../../docs/display/catalog/d1d227ebc522e6c306d169c9-640.webp" alt="總覽" width="240">](display/full/preview.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/rear-640.webp" alt="背側" width="240">](display/full/rear.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/front-640.webp" alt="正面" width="240">](display/full/front.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/back-640.webp" alt="背面" width="240">](display/full/back.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/west-640.webp" alt="西側" width="240">](display/full/west.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/east-640.webp" alt="東側" width="240">](display/full/east.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/top-640.webp" alt="頂面" width="240">](display/full/top.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/entry-detail-640.webp" alt="短端屋沿" width="240">](display/full/entry-detail.webp)
+
+</td>
+<td width="33.33%">
+
+[<img src="display/facade-detail-640.webp" alt="原短端與長面" width="240">](display/full/facade-detail.webp)
+
+</td>
+</tr>
+<tr>
+<td width="33.33%">
+
+[<img src="display/roof-detail-640.webp" alt="原平屋頂" width="240">](display/full/roof-detail.webp)
+
+</td>
+<td width="33.33%"></td>
+<td width="33.33%"></td>
+</tr>
+</tbody>
+</table>
 
 縮圖為現行補色模型的 WebP；點圖可看同角度的原尺寸無損 WebP。[歷史 PNG、圖像與重繪查核](CHECKSUM-SCOPE.md)。
 

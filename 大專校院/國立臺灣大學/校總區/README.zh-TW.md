@@ -4,10 +4,59 @@
 
 ## 模型圖鑑
 
-| 模型預覽 | 模型預覽 | 模型預覽 |
-| :---: | :---: | :---: |
-| 總圖書館<br>[![總圖書館](buildings/ntu-main-library/display/preview-640.webp)](buildings/ntu-main-library/README.md) | [![第一行政大樓歷史前棟](buildings/ntu-administration/display/front-current-640.webp)](buildings/ntu-administration/README.md)<br>[第一行政大樓歷史前棟](buildings/ntu-administration/README.md) | [![文學院歷史館舍](buildings/ntu-liberal-arts/display/front-640.webp)](buildings/ntu-liberal-arts/README.md)<br>文學院歷史館舍 |
-| [![舊總圖書館／校史館歷史前棟](buildings/ntu-old-main-library/display/front-640.webp)](buildings/ntu-old-main-library/README.md)<br>舊總圖書館／校史館歷史前棟 | [![農業陳列館](buildings/ntu-agricultural-exhibition/display/front-current-640.webp)](buildings/ntu-agricultural-exhibition/display/README.md)<br>農業陳列館 |  |
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+<th width="33.33%" align="center">
+
+模型預覽
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+總圖書館<br>[<img src="buildings/ntu-main-library/display/preview-640.webp" alt="總圖書館" width="220">](buildings/ntu-main-library/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/3e1733bd5f91ca8a3d5fdd80.webp" alt="第一行政大樓歷史前棟" width="220">](buildings/ntu-administration/README.md)<br>[第一行政大樓歷史前棟](buildings/ntu-administration/README.md)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/62165aadd3926c568ced80f8.webp" alt="文學院歷史館舍" width="220">](buildings/ntu-liberal-arts/README.md)<br>文學院歷史館舍
+
+</td>
+</tr>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/df924ae3a03bb91adab70a06.webp" alt="舊總圖書館／校史館歷史前棟" width="220">](buildings/ntu-old-main-library/README.md)<br>舊總圖書館／校史館歷史前棟
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../../../docs/display/table-thumbnails/3d117a258e7e12603ad4891b.webp" alt="農業陳列館" width="220">](buildings/ntu-agricultural-exhibition/display/README.md)<br>農業陳列館
+
+</td>
+<td width="33.33%" align="center"></td>
+</tr>
+</tbody>
+</table>
 
 ## 本批
 - [總圖書館](buildings/ntu-main-library/README.md)：含北側鐘塔，背面與深度簡化。
