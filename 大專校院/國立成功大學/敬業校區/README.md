@@ -32,7 +32,7 @@
 <tr>
 <td width="33.33%">
 
-**國立成功大學｜敬業校區教職員單舍**<br>[<img src="../../../docs/display/table-thumbnails/531c4e6c79ca0f2abc9fc5a6.webp" alt="正面" width="220">](buildings/ching-yeh-faculty-dormitory/README.md)<br>[正面](buildings/ching-yeh-faculty-dormitory/previews/front.webp) · [背面](buildings/ching-yeh-faculty-dormitory/previews/rear.webp)<br>[說明與來源](buildings/ching-yeh-faculty-dormitory/README.md) · [STL](buildings/ching-yeh-faculty-dormitory/model.stl)
+**國立成功大學｜敬業校區教職員單舍**<br>[<img src="buildings/ching-yeh-faculty-dormitory/appearance/previews/front.webp" alt="正面" width="220">](buildings/ching-yeh-faculty-dormitory/README.md)<br>[正面](buildings/ching-yeh-faculty-dormitory/previews/front.webp) · [背面](buildings/ching-yeh-faculty-dormitory/previews/rear.webp)<br>[說明與來源](buildings/ching-yeh-faculty-dormitory/README.md) · [STL](buildings/ching-yeh-faculty-dormitory/model.stl)
 
 </td>
 <td width="33.33%">

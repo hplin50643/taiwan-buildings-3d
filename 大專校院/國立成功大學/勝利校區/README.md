@@ -36,7 +36,7 @@
 </td>
 <td width="33.33%" align="center">
 
-**國立成功大學｜游泳池暨球類場館**<br>[<img src="../../../docs/display/table-thumbnails/2e3f5ddcd9335a37cb95bbf7.webp" alt="正面" width="220">](buildings/swimming-ball-sports-building/README.md)<br>[正面](buildings/swimming-ball-sports-building/previews/front.webp) · [背面](buildings/swimming-ball-sports-building/previews/rear.webp)<br>[說明與來源](buildings/swimming-ball-sports-building/README.md) · [STL](buildings/swimming-ball-sports-building/model.stl)
+**國立成功大學｜游泳池暨球類場館**<br>[<img src="buildings/swimming-ball-sports-building/appearance/previews/front.webp" alt="正面" width="220">](buildings/swimming-ball-sports-building/README.md)<br>[正面](buildings/swimming-ball-sports-building/previews/front.webp) · [背面](buildings/swimming-ball-sports-building/previews/rear.webp)<br>[說明與來源](buildings/swimming-ball-sports-building/README.md) · [STL](buildings/swimming-ball-sports-building/model.stl)
 
 </td>
 </tr>

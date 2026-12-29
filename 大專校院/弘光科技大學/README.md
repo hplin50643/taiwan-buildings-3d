@@ -52,7 +52,7 @@
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../../docs/display/table-thumbnails/28d18232e606dbd1cb42258e.webp" alt="生活應用大樓（L棟）主要立面段" width="220">](校本部/buildings/hku-l-arts-humanities/README.md)<br>**[弘光科技大學｜生活應用大樓（L棟）主要立面段](校本部/buildings/hku-l-arts-humanities/README.md)**<br>生活應用大樓（L棟）主要立面段
+[<img src="校本部/buildings/hku-l-arts-humanities/appearance/previews/front.webp" alt="生活應用大樓（L棟）主要立面段" width="220">](校本部/buildings/hku-l-arts-humanities/README.md)<br>**[弘光科技大學｜生活應用大樓（L棟）主要立面段](校本部/buildings/hku-l-arts-humanities/README.md)**<br>生活應用大樓（L棟）主要立面段
 
 </td>
 <td width="33.33%" align="center">

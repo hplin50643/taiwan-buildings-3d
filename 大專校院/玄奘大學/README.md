@@ -32,7 +32,7 @@
 <tr>
 <td width="33.33%" align="center">
 
-[<img src="香山校本部/buildings/hcu-library-information-building/previews/display-webp/front-640.webp" alt="圖書資訊綜合大樓：實際模型預覽" width="220">](香山校本部/buildings/hcu-library-information-building/previews/display-webp/README.md)<br>**[圖書資訊綜合大樓](香山校本部/buildings/hcu-library-information-building/README.md)**
+[<img src="香山校本部/buildings/hcu-library-information-building/appearance/previews/front.webp" alt="圖書資訊綜合大樓：實際模型預覽" width="220">](香山校本部/buildings/hcu-library-information-building/previews/display-webp/README.md)<br>**[圖書資訊綜合大樓](香山校本部/buildings/hcu-library-information-building/README.md)**
 
 </td>
 <td width="33.33%" align="center">

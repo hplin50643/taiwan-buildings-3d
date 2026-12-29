@@ -157,7 +157,7 @@
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../../docs/display/table-thumbnails/2e3f5ddcd9335a37cb95bbf7.webp" alt="正面" width="220">](勝利校區/buildings/swimming-ball-sports-building/README.md)<br>**[國立成功大學｜游泳池暨球類場館](勝利校區/buildings/swimming-ball-sports-building/README.md)**<br>[正面](勝利校區/buildings/swimming-ball-sports-building/previews/front.webp) · [背面](勝利校區/buildings/swimming-ball-sports-building/previews/rear.webp)<br>[說明與來源](勝利校區/buildings/swimming-ball-sports-building/README.md) · [STL](勝利校區/buildings/swimming-ball-sports-building/model.stl)
+[<img src="勝利校區/buildings/swimming-ball-sports-building/appearance/previews/front.webp" alt="正面" width="220">](勝利校區/buildings/swimming-ball-sports-building/README.md)<br>**[國立成功大學｜游泳池暨球類場館](勝利校區/buildings/swimming-ball-sports-building/README.md)**<br>[正面](勝利校區/buildings/swimming-ball-sports-building/previews/front.webp) · [背面](勝利校區/buildings/swimming-ball-sports-building/previews/rear.webp)<br>[說明與來源](勝利校區/buildings/swimming-ball-sports-building/README.md) · [STL](勝利校區/buildings/swimming-ball-sports-building/model.stl)
 
 </td>
 </tr>
@@ -232,7 +232,7 @@
 <tr>
 <td width="33.33%" align="center">
 
-[<img src="../../docs/display/table-thumbnails/531c4e6c79ca0f2abc9fc5a6.webp" alt="正面" width="220">](敬業校區/buildings/ching-yeh-faculty-dormitory/README.md)<br>**[國立成功大學｜敬業校區教職員單舍](敬業校區/buildings/ching-yeh-faculty-dormitory/README.md)**<br>[正面](敬業校區/buildings/ching-yeh-faculty-dormitory/previews/front.webp) · [背面](敬業校區/buildings/ching-yeh-faculty-dormitory/previews/rear.webp)<br>[說明與來源](敬業校區/buildings/ching-yeh-faculty-dormitory/README.md) · [STL](敬業校區/buildings/ching-yeh-faculty-dormitory/model.stl)
+[<img src="敬業校區/buildings/ching-yeh-faculty-dormitory/appearance/previews/front.webp" alt="正面" width="220">](敬業校區/buildings/ching-yeh-faculty-dormitory/README.md)<br>**[國立成功大學｜敬業校區教職員單舍](敬業校區/buildings/ching-yeh-faculty-dormitory/README.md)**<br>[正面](敬業校區/buildings/ching-yeh-faculty-dormitory/previews/front.webp) · [背面](敬業校區/buildings/ching-yeh-faculty-dormitory/previews/rear.webp)<br>[說明與來源](敬業校區/buildings/ching-yeh-faculty-dormitory/README.md) · [STL](敬業校區/buildings/ching-yeh-faculty-dormitory/model.stl)
 
 </td>
 <td width="33.33%" align="center">

@@ -64,7 +64,7 @@
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../docs/display/table-thumbnails/ac41a65dfd1499b37f03d0ab.webp" alt="國衛院竹南院區有眷宿舍：正面預覽" width="220">](buildings/zhunan-family-dorm/display/README.md)<br>**[國衛院竹南院區有眷宿舍](buildings/zhunan-family-dorm/display/README.md)**
+[<img src="buildings/zhunan-family-dorm/appearance/previews/front.webp" alt="國衛院竹南院區有眷宿舍：正面預覽" width="220">](buildings/zhunan-family-dorm/display/README.md)<br>**[國衛院竹南院區有眷宿舍](buildings/zhunan-family-dorm/display/README.md)**
 
 </td>
 <td width="33.33%" align="center">
@@ -81,12 +81,12 @@
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../docs/display/table-thumbnails/4d728fe0c35e7438fd957932.webp" alt="國衛院竹南院區廢棄物處理中心：公開外殼：正面預覽" width="220">](buildings/zhunan-waste-treatment-center/display/README.md)<br>**[國衛院竹南院區廢棄物處理中心：公開外殼](buildings/zhunan-waste-treatment-center/display/README.md)**
+[<img src="buildings/zhunan-waste-treatment-center/appearance/previews/front.webp" alt="國衛院竹南院區廢棄物處理中心：公開外殼：正面預覽" width="220">](buildings/zhunan-waste-treatment-center/display/README.md)<br>**[國衛院竹南院區廢棄物處理中心：公開外殼](buildings/zhunan-waste-treatment-center/display/README.md)**
 
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../docs/display/table-thumbnails/087e6db22ba84ccc2fd8e06d.webp" alt="國衛院竹南院區機電中心：初步近似外觀量體：正面預覽" width="220">](buildings/zhunan-mep-center-preliminary/display/README.md)<br>**[國衛院竹南院區機電中心：初步近似外觀量體](buildings/zhunan-mep-center-preliminary/display/README.md)**
+[<img src="buildings/zhunan-mep-center-preliminary/appearance/previews/front.webp" alt="國衛院竹南院區機電中心：初步近似外觀量體：正面預覽" width="220">](buildings/zhunan-mep-center-preliminary/display/README.md)<br>**[國衛院竹南院區機電中心：初步近似外觀量體](buildings/zhunan-mep-center-preliminary/display/README.md)**
 
 </td>
 </tr>
@@ -338,12 +338,12 @@ R1／R2 與中間可見中央量體合為一件列印包；中央量體不另增
 <tr>
 <td width="33.33%" align="center">
 
-[<img src="../docs/display/table-thumbnails/ac41a65dfd1499b37f03d0ab.webp" alt="國衛院竹南院區有眷宿舍：正面預覽" width="220">](buildings/zhunan-family-dorm/display/front-current.webp)<br>正面預覽
+[<img src="buildings/zhunan-family-dorm/appearance/previews/front.webp" alt="國衛院竹南院區有眷宿舍：正面預覽" width="220">](buildings/zhunan-family-dorm/appearance/previews/front.webp)<br>正面預覽
 
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../docs/display/table-thumbnails/8a99a30284e3795393b464f1.webp" alt="國衛院竹南院區有眷宿舍：背面預覽" width="220">](buildings/zhunan-family-dorm/display/rear-current.webp)<br>背面預覽
+[<img src="buildings/zhunan-family-dorm/appearance/previews/rear.webp" alt="國衛院竹南院區有眷宿舍：背面預覽" width="220">](buildings/zhunan-family-dorm/appearance/previews/rear.webp)<br>背面預覽
 
 </td>
 <td width="33.33%" align="center"></td>
@@ -494,12 +494,12 @@ R1／R2 與中間可見中央量體合為一件列印包；中央量體不另增
 <tr>
 <td width="33.33%" align="center">
 
-[<img src="../docs/display/table-thumbnails/4d728fe0c35e7438fd957932.webp" alt="國衛院竹南院區廢棄物處理中心：公開外殼：正面預覽" width="220">](buildings/zhunan-waste-treatment-center/display/front-current.webp)<br>正面預覽
+[<img src="buildings/zhunan-waste-treatment-center/appearance/previews/front.webp" alt="國衛院竹南院區廢棄物處理中心：公開外殼：正面預覽" width="220">](buildings/zhunan-waste-treatment-center/appearance/previews/front.webp)<br>正面預覽
 
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../docs/display/table-thumbnails/9cbd857d24ffb0948f4b2a01.webp" alt="國衛院竹南院區廢棄物處理中心：公開外殼：背面預覽" width="220">](buildings/zhunan-waste-treatment-center/display/rear-current.webp)<br>背面預覽
+[<img src="buildings/zhunan-waste-treatment-center/appearance/previews/rear.webp" alt="國衛院竹南院區廢棄物處理中心：公開外殼：背面預覽" width="220">](buildings/zhunan-waste-treatment-center/appearance/previews/rear.webp)<br>背面預覽
 
 </td>
 <td width="33.33%" align="center"></td>
@@ -546,12 +546,12 @@ R1／R2 與中間可見中央量體合為一件列印包；中央量體不另增
 <tr>
 <td width="33.33%" align="center">
 
-[<img src="../docs/display/table-thumbnails/087e6db22ba84ccc2fd8e06d.webp" alt="國衛院竹南院區機電中心：初步近似外觀量體：正面預覽" width="220">](buildings/zhunan-mep-center-preliminary/display/front-current.webp)<br>正面預覽
+[<img src="buildings/zhunan-mep-center-preliminary/appearance/previews/front.webp" alt="國衛院竹南院區機電中心：初步近似外觀量體：正面預覽" width="220">](buildings/zhunan-mep-center-preliminary/appearance/previews/front.webp)<br>正面預覽
 
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../docs/display/table-thumbnails/3e6c7f35dacb0e9946414511.webp" alt="國衛院竹南院區機電中心：初步近似外觀量體：背面預覽" width="220">](buildings/zhunan-mep-center-preliminary/display/rear-current.webp)<br>背面預覽
+[<img src="buildings/zhunan-mep-center-preliminary/appearance/previews/rear.webp" alt="國衛院竹南院區機電中心：初步近似外觀量體：背面預覽" width="220">](buildings/zhunan-mep-center-preliminary/appearance/previews/rear.webp)<br>背面預覽
 
 </td>
 <td width="33.33%" align="center"></td>

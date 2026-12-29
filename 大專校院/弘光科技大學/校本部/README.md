@@ -52,7 +52,7 @@
 </td>
 <td width="33.33%">
 
-[<img src="../../../docs/display/table-thumbnails/28d18232e606dbd1cb42258e.webp" alt="生活應用大樓（L棟）主要立面段" width="220">](buildings/hku-l-arts-humanities/README.md)<br>生活應用大樓（L棟）主要立面段
+[<img src="buildings/hku-l-arts-humanities/appearance/previews/front.webp" alt="生活應用大樓（L棟）主要立面段" width="220">](buildings/hku-l-arts-humanities/README.md)<br>生活應用大樓（L棟）主要立面段
 
 </td>
 <td width="33.33%">

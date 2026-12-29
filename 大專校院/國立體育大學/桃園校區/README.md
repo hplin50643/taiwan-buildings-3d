@@ -35,7 +35,7 @@
 </td>
 <td width="33.33%" align="center">
 
-行政教學大樓中央入口段<br>[<img src="../../../docs/display/table-thumbnails/c2550ddf557bd0bffe046577.webp" alt="行政教學大樓中央入口段" width="220">](buildings/ntsu-administration-entrance-section/README.md)
+行政教學大樓中央入口段<br>[<img src="buildings/ntsu-administration-entrance-section/appearance/previews/front.webp" alt="行政教學大樓中央入口段" width="220">](buildings/ntsu-administration-entrance-section/README.md)
 
 </td>
 <td width="33.33%" align="center">

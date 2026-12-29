@@ -30,7 +30,7 @@
 <tr>
 <td width="33.33%">
 
-[<img src="../../../docs/display/table-thumbnails/c24f679e068193da5368c42f.webp" alt="美和科技大學傍興樓（D）" width="220">](buildings/meiho-bangxing/README.md)<br>[美和科技大學傍興樓（D）](buildings/meiho-bangxing/README.md)<br>[資料夾](buildings/meiho-bangxing)
+[<img src="buildings/meiho-bangxing/appearance/previews/front.webp" alt="美和科技大學傍興樓（D）" width="220">](buildings/meiho-bangxing/README.md)<br>[美和科技大學傍興樓（D）](buildings/meiho-bangxing/README.md)<br>[資料夾](buildings/meiho-bangxing)
 
 </td>
 <td width="33.33%">
@@ -40,14 +40,14 @@
 </td>
 <td width="33.33%">
 
-[<img src="../../../docs/display/table-thumbnails/cae2d5964604584c3b3a7254.webp" alt="美和科技大學仁發樓（C）" width="220">](buildings/meiho-renfa/README.md)<br>[美和科技大學仁發樓（C）](buildings/meiho-renfa/README.md)<br>[資料夾](buildings/meiho-renfa)
+[<img src="buildings/meiho-renfa/appearance/previews/front.webp" alt="美和科技大學仁發樓（C）" width="220">](buildings/meiho-renfa/README.md)<br>[美和科技大學仁發樓（C）](buildings/meiho-renfa/README.md)<br>[資料夾](buildings/meiho-renfa)
 
 </td>
 </tr>
 <tr>
 <td width="33.33%">
 
-[<img src="../../../docs/display/table-thumbnails/751a03fcff6f109f48b8ad35.webp" alt="美和科技大學商學大樓（E）" width="220">](buildings/meiho-business-e/README.md)<br>[美和科技大學商學大樓（E）](buildings/meiho-business-e/README.md)<br>[資料夾](buildings/meiho-business-e)
+[<img src="buildings/meiho-business-e/appearance/previews/front.webp" alt="美和科技大學商學大樓（E）" width="220">](buildings/meiho-business-e/README.md)<br>[美和科技大學商學大樓（E）](buildings/meiho-business-e/README.md)<br>[資料夾](buildings/meiho-business-e)
 
 </td>
 <td width="33.33%">
@@ -57,7 +57,7 @@
 </td>
 <td width="33.33%">
 
-[<img src="../../../docs/display/table-thumbnails/aee943975a94c693b239a4ec.webp" alt="美和科技大學興春樓／醫護生技大樓（G）" width="220">](buildings/meiho-xingchun/README.md)<br>[美和科技大學興春樓／醫護生技大樓（G）](buildings/meiho-xingchun/README.md)<br>[資料夾](buildings/meiho-xingchun)
+[<img src="buildings/meiho-xingchun/appearance/previews/front.webp" alt="美和科技大學興春樓／醫護生技大樓（G）" width="220">](buildings/meiho-xingchun/README.md)<br>[美和科技大學興春樓／醫護生技大樓（G）](buildings/meiho-xingchun/README.md)<br>[資料夾](buildings/meiho-xingchun)
 
 </td>
 </tr>

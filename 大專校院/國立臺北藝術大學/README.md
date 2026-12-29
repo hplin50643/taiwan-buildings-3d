@@ -47,7 +47,7 @@
 <tr>
 <td width="33.33%" align="center">
 
-[<img src="../../docs/display/table-thumbnails/e164383cb436c6e1d2e00acd.webp" alt="研究大樓下坡端量體段 actual STL" width="220">](關渡校本部/buildings/tnua-research-downhill-section/README.md)<br>**[研究大樓下坡端量體段](關渡校本部/buildings/tnua-research-downhill-section/)**
+[<img src="關渡校本部/buildings/tnua-research-downhill-section/appearance/previews/front.webp" alt="研究大樓下坡端量體段 actual STL" width="220">](關渡校本部/buildings/tnua-research-downhill-section/README.md)<br>**[研究大樓下坡端量體段](關渡校本部/buildings/tnua-research-downhill-section/)**
 
 </td>
 <td width="33.33%" align="center">

@@ -30,7 +30,7 @@
 <tr>
 <td width="33.33%" align="center">
 
-南面，實際STL<br>[<img src="../../../docs/display/table-thumbnails/01458728a1039a22cb7f56c4.webp" alt="南面" width="220">](<../../../docs/display/catalog/6577843d14b464cadcbc7395-640.webp>)
+南面，實際STL<br>[<img src="buildings/ntunhs-wenjiao-1965/appearance/previews/front.webp" alt="南面" width="220">](<buildings/ntunhs-wenjiao-1965/appearance/previews/front.webp>)
 
 </td>
 <td width="33.33%" align="center"></td>

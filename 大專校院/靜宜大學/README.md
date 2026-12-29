@@ -34,7 +34,7 @@
 <tr>
 <td width="33.33%" align="center">
 
-[<img src="../../docs/display/catalog/c7cfd96e69497cacbe468b7b-640.webp" alt="入口側" width="220">](沙鹿校本部/buildings/pu-providence-chapel/README.md)<br>**[主顧聖母堂｜2019–2022 完整主體外觀近似](沙鹿校本部/buildings/pu-providence-chapel/README.md)**<br>入口側
+[<img src="沙鹿校本部/buildings/pu-providence-chapel/appearance/previews/front.webp" alt="入口側" width="220">](沙鹿校本部/buildings/pu-providence-chapel/README.md)<br>**[主顧聖母堂｜2019–2022 完整主體外觀近似](沙鹿校本部/buildings/pu-providence-chapel/README.md)**<br>入口側
 
 </td>
 <td width="33.33%" align="center">

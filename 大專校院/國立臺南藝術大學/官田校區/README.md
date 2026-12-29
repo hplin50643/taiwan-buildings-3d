@@ -81,12 +81,12 @@
 <tr>
 <td width="33.33%">
 
-[<img src="../../../docs/display/table-thumbnails/346feaa7245f333f82cccc87.webp" alt="第五學生宿舍（北校區宿舍群）" width="220">](buildings/tnnua-fifth-student-dormitory/README.md)<br>[第五學生宿舍（北校區宿舍群）](buildings/tnnua-fifth-student-dormitory/README.md)<br>[資料夾](buildings/tnnua-fifth-student-dormitory)
+[<img src="buildings/tnnua-fifth-student-dormitory/appearance/previews/front.webp" alt="第五學生宿舍（北校區宿舍群）" width="220">](buildings/tnnua-fifth-student-dormitory/README.md)<br>[第五學生宿舍（北校區宿舍群）](buildings/tnnua-fifth-student-dormitory/README.md)<br>[資料夾](buildings/tnnua-fifth-student-dormitory)
 
 </td>
 <td width="33.33%">
 
-[<img src="../../../docs/display/table-thumbnails/458055b5188669225b96be35.webp" alt="建築繁殖場弧頂工作棚（校方影像版本）" width="220">](buildings/tnnua-interbreeding-arched-shed/README.md)<br>[建築繁殖場弧頂工作棚（校方影像版本）](buildings/tnnua-interbreeding-arched-shed/README.md)<br>[資料夾](buildings/tnnua-interbreeding-arched-shed)
+[<img src="buildings/tnnua-interbreeding-arched-shed/appearance/previews/front.webp" alt="建築繁殖場弧頂工作棚（校方影像版本）" width="220">](buildings/tnnua-interbreeding-arched-shed/README.md)<br>[建築繁殖場弧頂工作棚（校方影像版本）](buildings/tnnua-interbreeding-arched-shed/README.md)<br>[資料夾](buildings/tnnua-interbreeding-arched-shed)
 
 </td>
 <td width="33.33%">

@@ -32,7 +32,7 @@
 <tr>
 <td width="33.33%" align="center">
 
-入口側<br><img src="../../../docs/display/catalog/c7cfd96e69497cacbe468b7b-640.webp" alt="入口側" width="220">
+入口側<br><img src="buildings/pu-providence-chapel/appearance/previews/front.webp" alt="入口側" width="220">
 
 </td>
 <td width="33.33%" align="center">

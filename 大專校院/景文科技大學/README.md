@@ -51,7 +51,7 @@
 <tr>
 <td width="33.33%" align="center">
 
-[<img src="../../docs/display/table-thumbnails/ee9cf69a886e6c73108f547e.webp" alt="景文科技大學宿舍大樓（D）" width="220">](校本部/buildings/just-dormitory-d/README.md)<br>**[景文科技大學宿舍大樓（D）](校本部/buildings/just-dormitory-d/README.md)**<br>[資料夾](校本部/buildings/just-dormitory-d)
+[<img src="校本部/buildings/just-dormitory-d/appearance/previews/front.webp" alt="景文科技大學宿舍大樓（D）" width="220">](校本部/buildings/just-dormitory-d/README.md)<br>**[景文科技大學宿舍大樓（D）](校本部/buildings/just-dormitory-d/README.md)**<br>[資料夾](校本部/buildings/just-dormitory-d)
 
 </td>
 <td width="33.33%" align="center">
@@ -61,7 +61,7 @@
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../../docs/display/table-thumbnails/bebdfa95ad52236bf899eb50.webp" alt="景文科技大學人文館（F）" width="220">](校本部/buildings/just-humanities-f/display/README.md)<br>**[景文科技大學人文館（F）](校本部/buildings/just-humanities-f/README.md)**<br>[資料夾](校本部/buildings/just-humanities-f)<br>[WebP 預覽](校本部/buildings/just-humanities-f/display/README.md)
+[<img src="校本部/buildings/just-humanities-f/appearance/previews/front.webp" alt="景文科技大學人文館（F）" width="220">](校本部/buildings/just-humanities-f/display/README.md)<br>**[景文科技大學人文館（F）](校本部/buildings/just-humanities-f/README.md)**<br>[資料夾](校本部/buildings/just-humanities-f)<br>[WebP 預覽](校本部/buildings/just-humanities-f/display/README.md)
 
 </td>
 </tr>

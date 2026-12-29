@@ -52,7 +52,7 @@
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../../../docs/display/table-thumbnails/9055de010a027410abaf554f.webp" alt="資訊大樓雙層辦公翼與入口段" width="220">](buildings/yuntech-computing-office-wing/README.md)<br>[原始大圖](buildings/yuntech-computing-office-wing/previews/front.webp)<br>[資訊大樓雙層辦公翼與入口段](buildings/yuntech-computing-office-wing/README.md)
+[<img src="buildings/yuntech-computing-office-wing/appearance/previews/front.webp" alt="資訊大樓雙層辦公翼與入口段" width="220">](buildings/yuntech-computing-office-wing/README.md)<br>[原始大圖](buildings/yuntech-computing-office-wing/previews/front.webp)<br>[資訊大樓雙層辦公翼與入口段](buildings/yuntech-computing-office-wing/README.md)
 
 </td>
 <td width="33.33%" align="center">

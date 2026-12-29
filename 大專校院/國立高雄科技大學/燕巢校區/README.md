@@ -32,7 +32,7 @@
 <tr>
 <td width="33.33%">
 
-[<img src="../../../docs/display/table-thumbnails/09273087c7d3e826b38ed5ef.webp" alt="圖書資訊大樓入口翼段" width="220">](<buildings/nkust-yanchao-library-entrance-wing/README.md>)<br>[圖書資訊大樓入口翼段](<buildings/nkust-yanchao-library-entrance-wing/README.md>)<br>燕巢校區・局部
+[<img src="buildings/nkust-yanchao-library-entrance-wing/appearance/previews/front.webp" alt="圖書資訊大樓入口翼段" width="220">](<buildings/nkust-yanchao-library-entrance-wing/README.md>)<br>[圖書資訊大樓入口翼段](<buildings/nkust-yanchao-library-entrance-wing/README.md>)<br>燕巢校區・局部
 
 </td>
 <td width="33.33%">

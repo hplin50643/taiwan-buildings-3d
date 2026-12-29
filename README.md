@@ -113,7 +113,7 @@
 </td>
 <td width="33.33%" align="center">
 
-[<img src="docs/display/table-thumbnails/cae2d5964604584c3b3a7254.webp" alt="美和科技大學實際模型預覽" width="260">](大專校院/美和科技大學/README.md)<br>**[美和科技大學｜8 組](大專校院/美和科技大學/README.md)**
+[<img src="大專校院/美和科技大學/校本部/buildings/meiho-renfa/appearance/previews/front.webp" alt="美和科技大學實際模型預覽" width="260">](大專校院/美和科技大學/README.md)<br>**[美和科技大學｜8 組](大專校院/美和科技大學/README.md)**
 
 </td>
 </tr>
@@ -351,7 +351,7 @@
 </td>
 <td width="33.33%" align="center">
 
-[<img src="docs/display/table-thumbnails/01458728a1039a22cb7f56c4.webp" alt="國立臺北護理健康大學實際模型預覽" width="260">](大專校院/國立臺北護理健康大學/README.md)<br>**[國立臺北護理健康大學｜3 組](大專校院/國立臺北護理健康大學/README.md)**
+[<img src="大專校院/國立臺北護理健康大學/城區校區/buildings/ntunhs-wenjiao-1965/appearance/previews/front.webp" alt="國立臺北護理健康大學實際模型預覽" width="260">](大專校院/國立臺北護理健康大學/README.md)<br>**[國立臺北護理健康大學｜3 組](大專校院/國立臺北護理健康大學/README.md)**
 
 </td>
 </tr>
@@ -392,7 +392,7 @@
 <tr>
 <td width="33.33%" align="center">
 
-[<img src="docs/display/catalog/c7cfd96e69497cacbe468b7b-640.webp" alt="靜宜大學實際模型預覽" width="260">](大專校院/靜宜大學/README.md)<br>**[靜宜大學｜2 組](大專校院/靜宜大學/README.md)**
+[<img src="大專校院/靜宜大學/沙鹿校本部/buildings/pu-providence-chapel/appearance/previews/front.webp" alt="靜宜大學實際模型預覽" width="260">](大專校院/靜宜大學/README.md)<br>**[靜宜大學｜2 組](大專校院/靜宜大學/README.md)**
 
 </td>
 <td width="33.33%" align="center">
@@ -538,7 +538,7 @@
 </td>
 <td width="33.33%" align="center">
 
-[<img src="大專校院/玄奘大學/香山校本部/buildings/hcu-library-information-building/previews/display-webp/front-640.webp" alt="玄奘大學實際模型預覽" width="260">](大專校院/玄奘大學/README.md)<br>**[玄奘大學｜2 組](大專校院/玄奘大學/README.md)**
+[<img src="大專校院/玄奘大學/香山校本部/buildings/hcu-library-information-building/appearance/previews/front.webp" alt="玄奘大學實際模型預覽" width="260">](大專校院/玄奘大學/README.md)<br>**[玄奘大學｜2 組](大專校院/玄奘大學/README.md)**
 
 </td>
 </tr>

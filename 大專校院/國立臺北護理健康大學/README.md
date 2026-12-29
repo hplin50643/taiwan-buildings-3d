@@ -32,7 +32,7 @@
 <tr>
 <td width="33.33%" align="center">
 
-[<img src="../../docs/display/table-thumbnails/01458728a1039a22cb7f56c4.webp" alt="文教大樓｜1965原始主棟：實際模型預覽" width="220">](城區校區/buildings/ntunhs-wenjiao-1965/README.md)<br>**[文教大樓｜1965原始主棟](城區校區/buildings/ntunhs-wenjiao-1965/README.md)**
+[<img src="城區校區/buildings/ntunhs-wenjiao-1965/appearance/previews/front.webp" alt="文教大樓｜1965原始主棟：實際模型預覽" width="220">](城區校區/buildings/ntunhs-wenjiao-1965/README.md)<br>**[文教大樓｜1965原始主棟](城區校區/buildings/ntunhs-wenjiao-1965/README.md)**
 
 </td>
 <td width="33.33%" align="center">

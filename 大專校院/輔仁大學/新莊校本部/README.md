@@ -48,7 +48,7 @@
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../../../docs/display/table-thumbnails/70de0e302edef070195107e4.webp" alt="舒德樓（主體外觀近似）" width="220">](buildings/fju-schutte-memorial-building/README.md)<br>**[舒德樓（主體外觀近似）](buildings/fju-schutte-memorial-building/README.md)**
+[<img src="buildings/fju-schutte-memorial-building/appearance/previews/front.webp" alt="舒德樓（主體外觀近似）" width="220">](buildings/fju-schutte-memorial-building/README.md)<br>**[舒德樓（主體外觀近似）](buildings/fju-schutte-memorial-building/README.md)**
 
 </td>
 <td width="33.33%" align="center"></td>
