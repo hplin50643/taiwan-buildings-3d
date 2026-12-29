@@ -42,24 +42,24 @@
 <tr>
 <td width="33.33%" align="center">
 
-[<img src="../docs/display/table-thumbnails/fa38dec60890e68cb1150817.webp" alt="國家衛生研究院竹南院區行政大樓：正面預覽" width="220">](buildings/zhunan-administration/README.md)<br>**[國家衛生研究院竹南院區行政大樓](buildings/zhunan-administration/README.md)**
+[<img src="buildings/zhunan-administration/appearance/extended/previews/front.webp" alt="國家衛生研究院竹南院區行政大樓：正面預覽" width="220">](buildings/zhunan-administration/README.md)<br>**[國家衛生研究院竹南院區行政大樓](buildings/zhunan-administration/README.md)**
 
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../docs/display/table-thumbnails/47d367c82c1f3d362150e1b8.webp" alt="國家衛生研究院竹南院區圖書資訊大樓：正面預覽" width="220">](buildings/zhunan-library-information/display/README.md)<br>**[國家衛生研究院竹南院區圖書資訊大樓](buildings/zhunan-library-information/display/README.md)**
+[<img src="buildings/zhunan-library-information/appearance/extended/previews/front.webp" alt="國家衛生研究院竹南院區圖書資訊大樓：正面預覽" width="220">](buildings/zhunan-library-information/README.md)<br>**[國家衛生研究院竹南院區圖書資訊大樓](buildings/zhunan-library-information/README.md)**
 
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../docs/display/table-thumbnails/869d031b293c0a5dfbdd5596.webp" alt="國家衛生研究院竹南院區研究大樓 R1／R2：正面預覽" width="220">](buildings/zhunan-r1-r2-research-complex/display/README.md)<br>**[國家衛生研究院竹南院區研究大樓 R1／R2](buildings/zhunan-r1-r2-research-complex/display/README.md)**
+[<img src="buildings/zhunan-r1-r2-research-complex/appearance/extended/previews/front.webp" alt="國家衛生研究院竹南院區研究大樓 R1／R2：正面預覽" width="220">](buildings/zhunan-r1-r2-research-complex/README.md)<br>**[國家衛生研究院竹南院區研究大樓 R1／R2](buildings/zhunan-r1-r2-research-complex/README.md)**
 
 </td>
 </tr>
 <tr>
 <td width="33.33%" align="center">
 
-[<img src="../docs/display/table-thumbnails/d4ca83ec68a8a35ac5cfcf47.webp" alt="國家衛生研究院竹南院區二期單人宿舍：正面預覽" width="220">](buildings/zhunan-dorm-phase2/display/README.md)<br>**[國家衛生研究院竹南院區二期單人宿舍](buildings/zhunan-dorm-phase2/README.md)**
+[<img src="buildings/zhunan-dorm-phase2/appearance/extended/previews/front.webp" alt="國家衛生研究院竹南院區二期單人宿舍：正面預覽" width="220">](buildings/zhunan-dorm-phase2/README.md)<br>**[國家衛生研究院竹南院區二期單人宿舍](buildings/zhunan-dorm-phase2/README.md)**
 
 </td>
 <td width="33.33%" align="center">
@@ -69,7 +69,7 @@
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../docs/display/table-thumbnails/64c4f300191a1b114337ac91.webp" alt="國衛院竹南院區既有生物製劑先導工廠：主量體與附接低翼：正面預覽" width="220">](buildings/zhunan-biologics-pilot-main/display/README.md)<br>**[國衛院竹南院區既有生物製劑先導工廠：主量體與附接低翼](buildings/zhunan-biologics-pilot-main/display/README.md)**
+[<img src="buildings/zhunan-biologics-pilot-main/appearance/extended/previews/front.webp" alt="國衛院竹南院區既有生物製劑先導工廠：主量體與附接低翼：正面預覽" width="220">](buildings/zhunan-biologics-pilot-main/README.md)<br>**[國衛院竹南院區既有生物製劑先導工廠：主量體與附接低翼](buildings/zhunan-biologics-pilot-main/README.md)**
 
 </td>
 </tr>

@@ -2,6 +2,8 @@
 
 依地點整理的臺灣建築外觀模型集，收錄 **704 組模型／列印包**。點選地點或學校進入圖鑑，再查看個別模型的預覽、來源和下載資訊。
 
+[查看近期補色模型、預覽與配色來源](docs/building-color-coverage.md#既有彩色模型的側背面與屋頂補色)
+
 ## 依地點瀏覽
 
 <table width="100%">
@@ -33,7 +35,7 @@
 </td>
 <td width="33.33%" align="center">
 
-[<img src="docs/display/table-thumbnails/6106e2545db77362fe3d5b3d.webp" alt="國家衛生研究院竹南院區行政大樓模型" width="260">](國家衛生研究院竹南院區/README.md)<br>**[國衛院竹南院區｜9 組](國家衛生研究院竹南院區/README.md)**
+[<img src="國家衛生研究院竹南院區/buildings/zhunan-administration/appearance/extended/previews/front.webp" alt="國家衛生研究院竹南院區行政大樓模型" width="260">](國家衛生研究院竹南院區/README.md)<br>**[國衛院竹南院區｜9 組](國家衛生研究院竹南院區/README.md)**
 
 </td>
 <td width="33.33%" align="center">

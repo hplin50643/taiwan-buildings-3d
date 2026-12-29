@@ -1,0 +1,118 @@
+{
+  "source_3mf": {
+    "path": "appearance.3mf",
+    "sha256": "20ff6faa526f2f465bae236dbd8bfad0e04bc79cdf16420f1c476a96b5b26c13"
+  },
+  "source_blender": {
+    "path": "scene.blend",
+    "sha256": "6aa59bc072229a169befd1799a67e5737524661ed6f81990a33f43c62365f3f1"
+  },
+  "triangle_count": 19150,
+  "vertex_count": 9501,
+  "recolored_triangles": 3906,
+  "fallback_triangles_before": 11577,
+  "fallback_triangles_after": 7671,
+  "materials": [
+    {
+      "index": 0,
+      "name": "Terracotta tile family",
+      "srgb": "#AD7857",
+      "fallback": false,
+      "triangles_before": 1173,
+      "triangles_after": 1173
+    },
+    {
+      "index": 1,
+      "name": "Roof ridge and underside",
+      "srgb": "#6E6556",
+      "fallback": false,
+      "triangles_before": 3867,
+      "triangles_after": 3867
+    },
+    {
+      "index": 2,
+      "name": "Near front red frame",
+      "srgb": "#A35347",
+      "fallback": false,
+      "triangles_before": 619,
+      "triangles_after": 2089
+    },
+    {
+      "index": 3,
+      "name": "Pale existing leaf",
+      "srgb": "#C4C9B9",
+      "fallback": false,
+      "triangles_before": 8,
+      "triangles_after": 38
+    },
+    {
+      "index": 4,
+      "name": "Weathered stone",
+      "srgb": "#A4A391",
+      "fallback": false,
+      "triangles_before": 1856,
+      "triangles_after": 4055
+    },
+    {
+      "index": 5,
+      "name": "Existing green infill",
+      "srgb": "#6C8C7D",
+      "fallback": false,
+      "triangles_before": 48,
+      "triangles_after": 156
+    },
+    {
+      "index": 6,
+      "name": "Recess shadow",
+      "srgb": "#4E514A",
+      "fallback": false,
+      "triangles_before": 2,
+      "triangles_after": 2
+    },
+    {
+      "index": 7,
+      "name": "Unknown neutral",
+      "srgb": "#A7ABA5",
+      "fallback": true,
+      "triangles_before": 11577,
+      "triangles_after": 7671
+    },
+    {
+      "index": 8,
+      "name": "Sea God Temple lower wall brick and mortar",
+      "srgb": "#9F6E57",
+      "fallback": false,
+      "triangles_before": 0,
+      "triangles_after": 99
+    }
+  ],
+  "transfers": [
+    {
+      "from": 7,
+      "to": 2,
+      "triangles": 1470
+    },
+    {
+      "from": 7,
+      "to": 3,
+      "triangles": 30
+    },
+    {
+      "from": 7,
+      "to": 4,
+      "triangles": 2199
+    },
+    {
+      "from": 7,
+      "to": 5,
+      "triangles": 108
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "triangles": 99
+    }
+  ],
+  "3mf_coordinates_face_order_and_materials_verified": true,
+  "blender_mesh_and_materials_verified": true
+}

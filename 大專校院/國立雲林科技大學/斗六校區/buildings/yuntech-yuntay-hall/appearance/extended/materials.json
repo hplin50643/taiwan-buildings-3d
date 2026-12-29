@@ -1,0 +1,128 @@
+{
+  "source_3mf": {
+    "path": "appearance/yuntay-appearance.3mf",
+    "sha256": "87987915836644572e916b66e0288882a103e1da13b7cf994b853c2cdfadf5c7"
+  },
+  "source_blender": {
+    "path": "appearance/scene.blend",
+    "sha256": "61af726b708e1ebb970dfea4afda0b443956aea04aa970db9b879864e978dd33"
+  },
+  "triangle_count": 12890,
+  "vertex_count": 6445,
+  "recolored_triangles": 5408,
+  "fallback_triangles_before": 5408,
+  "fallback_triangles_after": 0,
+  "materials": [
+    {
+      "index": 0,
+      "name": "neutral_unseen",
+      "srgb": "#AAA79F",
+      "fallback": true,
+      "triangles_before": 5408,
+      "triangles_after": 0
+    },
+    {
+      "index": 1,
+      "name": "light_gray_front_panels",
+      "srgb": "#C1C5C2",
+      "fallback": false,
+      "triangles_before": 3503,
+      "triangles_after": 6763
+    },
+    {
+      "index": 2,
+      "name": "gray_waist_cornice",
+      "srgb": "#929998",
+      "fallback": false,
+      "triangles_before": 790,
+      "triangles_after": 794
+    },
+    {
+      "index": 3,
+      "name": "dark_horizontal_trim",
+      "srgb": "#535D60",
+      "fallback": false,
+      "triangles_before": 299,
+      "triangles_after": 425
+    },
+    {
+      "index": 4,
+      "name": "dark_glazing_proxy",
+      "srgb": "#36464B",
+      "fallback": false,
+      "triangles_before": 102,
+      "triangles_after": 188
+    },
+    {
+      "index": 5,
+      "name": "warm_front_steps",
+      "srgb": "#C6BDA8",
+      "fallback": false,
+      "triangles_before": 2572,
+      "triangles_after": 2632
+    },
+    {
+      "index": 6,
+      "name": "display_plinth",
+      "srgb": "#888C88",
+      "fallback": false,
+      "triangles_before": 216,
+      "triangles_after": 216
+    },
+    {
+      "index": 7,
+      "name": "roof_finish_inferred",
+      "srgb": "#8D938F",
+      "fallback": false,
+      "triangles_before": 0,
+      "triangles_after": 1103
+    },
+    {
+      "index": 8,
+      "name": "existing_solar_array_bluegray_inferred",
+      "srgb": "#3C515E",
+      "fallback": false,
+      "triangles_before": 0,
+      "triangles_after": 769
+    }
+  ],
+  "transfers": [
+    {
+      "from": 0,
+      "to": 1,
+      "triangles": 3260
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "triangles": 4
+    },
+    {
+      "from": 0,
+      "to": 3,
+      "triangles": 126
+    },
+    {
+      "from": 0,
+      "to": 4,
+      "triangles": 86
+    },
+    {
+      "from": 0,
+      "to": 5,
+      "triangles": 60
+    },
+    {
+      "from": 0,
+      "to": 7,
+      "triangles": 1103
+    },
+    {
+      "from": 0,
+      "to": 8,
+      "triangles": 769
+    }
+  ],
+  "3mf_coordinates_face_order_and_materials_verified": true,
+  "blender_mesh_and_materials_verified": true
+}

@@ -147,12 +147,12 @@
 <tr>
 <td width="33.33%" align="center">
 
-[<img src="../../docs/display/table-thumbnails/4578901eef7c5cd39eb99364.webp" alt="清齋 AB 雙翼外觀群（非整個清齋）" width="220">](校本部/buildings/nthu-qing-dormitory-ab/display/README.md)<br>**[清齋 AB 雙翼外觀群（非整個清齋）](校本部/buildings/nthu-qing-dormitory-ab/README.md)**<br>[資料夾](校本部/buildings/nthu-qing-dormitory-ab)<br>[WebP 預覽](校本部/buildings/nthu-qing-dormitory-ab/display/README.md)
+[<img src="校本部/buildings/nthu-qing-dormitory-ab/appearance/extended/previews/front.webp" alt="清齋 AB 雙翼外觀群（非整個清齋）" width="220">](校本部/buildings/nthu-qing-dormitory-ab/README.md)<br>**[清齋 AB 雙翼外觀群（非整個清齋）](校本部/buildings/nthu-qing-dormitory-ab/README.md)**<br>[資料夾](校本部/buildings/nthu-qing-dormitory-ab)<br>[WebP 預覽](校本部/buildings/nthu-qing-dormitory-ab/README.md)
 
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../../docs/display/table-thumbnails/c4a05161c3c1a146cbe59939.webp" alt="新齋" width="220">](校本部/buildings/nthu-xin-dormitory/display/README.md)<br>**[新齋](校本部/buildings/nthu-xin-dormitory/README.md)**<br>[資料夾](校本部/buildings/nthu-xin-dormitory)<br>[WebP 預覽](校本部/buildings/nthu-xin-dormitory/display/README.md)
+[<img src="校本部/buildings/nthu-xin-dormitory/appearance/extended/previews/front.webp" alt="新齋" width="220">](校本部/buildings/nthu-xin-dormitory/README.md)<br>**[新齋](校本部/buildings/nthu-xin-dormitory/README.md)**<br>[資料夾](校本部/buildings/nthu-xin-dormitory)<br>[WebP 預覽](校本部/buildings/nthu-xin-dormitory/README.md)
 
 </td>
 <td width="33.33%" align="center">

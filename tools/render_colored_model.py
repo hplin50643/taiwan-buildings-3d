@@ -1,6 +1,7 @@
 """Blender-side geometry verification and rendering for color_existing_model.py."""
 
 from collections import defaultdict, deque
+from itertools import product
 import json
 import math
 from pathlib import Path
@@ -20,20 +21,68 @@ def srgb_linear(channel):
     return component / 12.92 if component <= 0.04045 else ((component + 0.055) / 1.055) ** 2.4
 
 
-def apply_materials(model, triangles, assignments, palette):
-    mesh = model.data
+def match_faces(model, triangles, assignments, tolerance=0):
+    # Preserve color on duplicate geometric faces only when their source assignment agrees.
     by_face = defaultdict(deque)
     for triangle, material in zip(triangles, assignments):
         by_face[triangle_key(triangle)].append(int(material))
-    planned = []
-    for polygon in mesh.polygons:
-        world = [model.matrix_world @ mesh.vertices[i].co for i in polygon.vertices]
-        matches = by_face.get(triangle_key(world))
-        if not matches:
-            raise ValueError("The Blender scene does not contain the same faces as the STL")
-        planned.append(matches.popleft())
+    if tolerance and any(len(set(queue)) > 1 for queue in by_face.values()):
+        raise ValueError("Coincident 3MF faces carry ambiguous materials")
+
+    mesh = model.data
+    world_faces = [
+        [tuple(model.matrix_world @ mesh.vertices[i].co) for i in polygon.vertices]
+        for polygon in mesh.polygons
+    ]
+    if tolerance and np.allclose(world_faces, triangles, atol=min(1e-8, tolerance), rtol=0):
+        # Original Blender and 3MF exporters commonly keep the same vertex
+        # order within each face. Verify every coordinate before using it.
+        return assignments.tolist()
+    scene_keys = list(map(triangle_key, world_faces))
+    planned = [None] * len(scene_keys)
+    unmatched = []
+    for index, key in enumerate(scene_keys):
+        matches = by_face.get(key)
+        if matches:
+            planned[index] = matches.popleft()
+        else:
+            unmatched.append(index)
+
+    if unmatched:
+        if not tolerance:
+            raise ValueError("The Blender scene does not contain the same faces as the exchange mesh")
+
+        def cell(key):
+            return tuple(math.floor(value / tolerance) for value in np.mean(key, axis=0))
+
+        # Decimal export may round some source vertices. Match only among
+        # remaining faces and require a unique candidate with all vertices
+        # inside the tolerance. A near-coincident face never wins by sort order.
+        spatial = defaultdict(list)
+        for key, matches in by_face.items():
+            if matches:
+                spatial[cell(key)].append(key)
+        offsets = tuple(product((-1, 0, 1), repeat=3))
+        for index in unmatched:
+            key = scene_keys[index]
+            x, y, z = cell(key)
+            candidates = [
+                candidate
+                for dx, dy, dz in offsets
+                for candidate in spatial.get((x + dx, y + dy, z + dz), ())
+                if by_face[candidate] and np.allclose(key, candidate, atol=tolerance, rtol=0)
+            ]
+            if len(candidates) != 1:
+                raise ValueError("Could not uniquely match a Blender face to the rounded 3MF coordinates")
+            planned[index] = by_face[candidates[0]].popleft()
     if any(by_face.values()):
-        raise ValueError("Some STL faces are missing from the Blender scene")
+        raise ValueError("Some exchange mesh faces are missing from the Blender scene")
+    return planned
+
+
+def apply_materials(model, triangles, assignments, palette, tolerance=0):
+    mesh = model.data
+    planned = match_faces(model, triangles, assignments, tolerance)
 
     mesh.materials.clear()
     for name, rgb in palette:
@@ -111,14 +160,16 @@ def main():
     if len(meshes) != 1 or scene.camera is None:
         raise ValueError("Expected the original printable mesh and preview camera")
     model = meshes[0]
-    apply_materials(model, triangles, assignments, palette)
+    view_path = output / "views.json"
+    views = json.loads(view_path.read_text(encoding="utf-8")) if view_path.exists() else {}
+    apply_materials(model, triangles, assignments, palette, tolerance=views.get("coordinate_tolerance", 0))
 
     corners = [model.matrix_world @ Vector(point) for point in model.bound_box]
     center = sum(corners, Vector()) / len(corners)
     extent = [max(point[i] for point in corners) - min(point[i] for point in corners) for i in range(3)]
     span = max(extent)
     camera = scene.camera
-    front = (camera.location - center).normalized()
+    front = Vector(views["front"]).normalized() if "front" in views else (camera.location - center).normalized()
     rear = Vector((-front.x, -front.y, front.z))
     elevation = (
         Vector((0, math.copysign(1, front.y), 0))

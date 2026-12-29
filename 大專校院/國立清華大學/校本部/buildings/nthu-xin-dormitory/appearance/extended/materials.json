@@ -1,0 +1,76 @@
+{
+  "source_3mf": {
+    "path": "appearance/nthuxin-appearance.3mf",
+    "sha256": "28450767c96d40add6d61e0c8e4418714a78a9df5258d6393ed5a6deb5181adb"
+  },
+  "source_blender": {
+    "path": "appearance/scene.blend",
+    "sha256": "ffb45b8025bbd52fbe97e64587b50f12c2ce6afc9042bdf58ddc3f5dcd7cc275"
+  },
+  "triangle_count": 5270,
+  "vertex_count": 2557,
+  "recolored_triangles": 3040,
+  "fallback_triangles_before": 4020,
+  "fallback_triangles_after": 980,
+  "materials": [
+    {
+      "index": 0,
+      "name": "neutral_unknown_or_mixed",
+      "srgb": "#AAA79F",
+      "fallback": true,
+      "triangles_before": 4020,
+      "triangles_after": 980
+    },
+    {
+      "index": 1,
+      "name": "dusty_mauve_brick_infill",
+      "srgb": "#967F88",
+      "fallback": false,
+      "triangles_before": 586,
+      "triangles_after": 586
+    },
+    {
+      "index": 2,
+      "name": "pale_ivory_tile_ribs",
+      "srgb": "#D0CFC1",
+      "fallback": false,
+      "triangles_before": 456,
+      "triangles_after": 3331
+    },
+    {
+      "index": 3,
+      "name": "muted_grayblue_window_proxy",
+      "srgb": "#718080",
+      "fallback": false,
+      "triangles_before": 208,
+      "triangles_after": 238
+    },
+    {
+      "index": 4,
+      "name": "estimated_roof_surface",
+      "srgb": "#8A8586",
+      "fallback": false,
+      "triangles_before": 0,
+      "triangles_after": 135
+    }
+  ],
+  "transfers": [
+    {
+      "from": 0,
+      "to": 2,
+      "triangles": 2875
+    },
+    {
+      "from": 0,
+      "to": 3,
+      "triangles": 30
+    },
+    {
+      "from": 0,
+      "to": 4,
+      "triangles": 135
+    }
+  ],
+  "3mf_coordinates_face_order_and_materials_verified": true,
+  "blender_mesh_and_materials_verified": true
+}

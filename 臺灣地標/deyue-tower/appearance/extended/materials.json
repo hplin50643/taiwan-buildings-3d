@@ -1,0 +1,89 @@
+{
+  "source_3mf": {
+    "path": "appearance.3mf",
+    "sha256": "3ca7c89ce35e6d39d0bfcd4ed97ba4d9f8e65019cdc90269fa0a657eefda5a35"
+  },
+  "source_blender": {
+    "path": "scene.blend",
+    "sha256": "63a2782036db182f23f0647d9ae2185bfefea6e4106a34c8d508943ac6e23d3f"
+  },
+  "triangle_count": 7194,
+  "vertex_count": 3599,
+  "recolored_triangles": 2485,
+  "fallback_triangles_before": 4143,
+  "fallback_triangles_after": 1658,
+  "materials": [
+    {
+      "index": 0,
+      "name": "Restored front pink gray",
+      "srgb": "#C8B3B0",
+      "fallback": false,
+      "triangles_before": 335,
+      "triangles_after": 335
+    },
+    {
+      "index": 1,
+      "name": "Pale cream trim",
+      "srgb": "#D9D4BD",
+      "fallback": false,
+      "triangles_before": 2400,
+      "triangles_after": 4206
+    },
+    {
+      "index": 2,
+      "name": "Front soffit blue gray",
+      "srgb": "#485B6B",
+      "fallback": false,
+      "triangles_before": 25,
+      "triangles_after": 59
+    },
+    {
+      "index": 3,
+      "name": "Recess shadow",
+      "srgb": "#404942",
+      "fallback": false,
+      "triangles_before": 136,
+      "triangles_after": 482
+    },
+    {
+      "index": 4,
+      "name": "Unverified neutral",
+      "srgb": "#A7ABA5",
+      "fallback": true,
+      "triangles_before": 4143,
+      "triangles_after": 1658
+    },
+    {
+      "index": 5,
+      "name": "Courtyard shaft pink gray (documented, undated finish)",
+      "srgb": "#C3ABAA",
+      "fallback": false,
+      "triangles_before": 155,
+      "triangles_after": 454
+    }
+  ],
+  "transfers": [
+    {
+      "from": 4,
+      "to": 1,
+      "triangles": 1806
+    },
+    {
+      "from": 4,
+      "to": 2,
+      "triangles": 34
+    },
+    {
+      "from": 4,
+      "to": 3,
+      "triangles": 346
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "triangles": 299
+    }
+  ],
+  "3mf_coordinates_face_order_and_materials_verified": true,
+  "blender_mesh_and_materials_verified": true
+}

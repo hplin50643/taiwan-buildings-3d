@@ -1,0 +1,89 @@
+{
+  "source_3mf": {
+    "path": "appearance/student-appearance.3mf",
+    "sha256": "8215cf567012cf1443014102a1ccda0c3f69f34314f857e55af313e0e8d8e094"
+  },
+  "source_blender": {
+    "path": "appearance/scene.blend",
+    "sha256": "734e39c33f4209f5595d041d67d0e529f53e01bee693568d0196348050df6672"
+  },
+  "triangle_count": 6782,
+  "vertex_count": 3333,
+  "recolored_triangles": 3909,
+  "fallback_triangles_before": 3909,
+  "fallback_triangles_after": 0,
+  "materials": [
+    {
+      "index": 0,
+      "name": "neutral_unseen",
+      "srgb": "#AAA79F",
+      "fallback": true,
+      "triangles_before": 3909,
+      "triangles_after": 0
+    },
+    {
+      "index": 1,
+      "name": "graywhite_stone",
+      "srgb": "#C1C5C2",
+      "fallback": false,
+      "triangles_before": 2225,
+      "triangles_after": 5503
+    },
+    {
+      "index": 2,
+      "name": "grayblue_glazing_proxy",
+      "srgb": "#617C89",
+      "fallback": false,
+      "triangles_before": 281,
+      "triangles_after": 319
+    },
+    {
+      "index": 3,
+      "name": "display_plinth",
+      "srgb": "#888C88",
+      "fallback": false,
+      "triangles_before": 367,
+      "triangles_after": 367
+    },
+    {
+      "index": 4,
+      "name": "flat_end_roof_finish_inferred",
+      "srgb": "#A1A6A0",
+      "fallback": false,
+      "triangles_before": 0,
+      "triangles_after": 153
+    },
+    {
+      "index": 5,
+      "name": "courtyard_concrete_inferred",
+      "srgb": "#B6B8AF",
+      "fallback": false,
+      "triangles_before": 0,
+      "triangles_after": 440
+    }
+  ],
+  "transfers": [
+    {
+      "from": 0,
+      "to": 1,
+      "triangles": 3278
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "triangles": 38
+    },
+    {
+      "from": 0,
+      "to": 4,
+      "triangles": 153
+    },
+    {
+      "from": 0,
+      "to": 5,
+      "triangles": 440
+    }
+  ],
+  "3mf_coordinates_face_order_and_materials_verified": true,
+  "blender_mesh_and_materials_verified": true
+}

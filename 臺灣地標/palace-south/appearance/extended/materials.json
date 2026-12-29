@@ -1,0 +1,84 @@
+{
+  "source_3mf": {
+    "path": "appearance.3mf",
+    "sha256": "00038c87a00ae6921a19c809cd9950ae41840777fc3cbdd7da7a1a5cad26eeae"
+  },
+  "source_blender": {
+    "path": "scene.blend",
+    "sha256": "354bd098f4df04db4d110951f5572cf0433391dca7a6c5bc0dbe0defad0d978b"
+  },
+  "triangle_count": 29422,
+  "vertex_count": 14673,
+  "recolored_triangles": 7489,
+  "fallback_triangles_before": 19982,
+  "fallback_triangles_after": 12493,
+  "materials": [
+    {
+      "index": 0,
+      "name": "Local front ink cladding",
+      "srgb": "#424B49",
+      "fallback": false,
+      "triangles_before": 51,
+      "triangles_after": 2356
+    },
+    {
+      "index": 1,
+      "name": "Front entry portal",
+      "srgb": "#555D59",
+      "fallback": false,
+      "triangles_before": 53,
+      "triangles_after": 53
+    },
+    {
+      "index": 2,
+      "name": "Local front glass appearance",
+      "srgb": "#859A8C",
+      "fallback": false,
+      "triangles_before": 424,
+      "triangles_after": 3505
+    },
+    {
+      "index": 3,
+      "name": "Original front framing",
+      "srgb": "#A9B0A8",
+      "fallback": false,
+      "triangles_before": 711,
+      "triangles_after": 2814
+    },
+    {
+      "index": 4,
+      "name": "Bridge structure family",
+      "srgb": "#94978D",
+      "fallback": false,
+      "triangles_before": 8201,
+      "triangles_after": 8201
+    },
+    {
+      "index": 5,
+      "name": "Unverified neutral",
+      "srgb": "#A7ABA5",
+      "fallback": true,
+      "triangles_before": 19982,
+      "triangles_after": 12493
+    }
+  ],
+  "transfers": [
+    {
+      "from": 5,
+      "to": 0,
+      "triangles": 2305
+    },
+    {
+      "from": 5,
+      "to": 2,
+      "triangles": 3081
+    },
+    {
+      "from": 5,
+      "to": 3,
+      "triangles": 2103
+    }
+  ],
+  "3mf_coordinates_face_order_and_materials_verified": true,
+  "blender_mesh_and_materials_verified": true
+}

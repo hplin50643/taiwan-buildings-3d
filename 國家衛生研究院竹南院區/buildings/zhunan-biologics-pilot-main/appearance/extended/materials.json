@@ -1,0 +1,94 @@
+{
+  "source_3mf": {
+    "path": "appearance/nhribio-appearance.3mf",
+    "sha256": "7c3ed8928b45ba9232d88c49c5c876c23d5c7cd74122d16c0d352b69f641009f"
+  },
+  "source_blender": {
+    "path": "appearance/scene.blend",
+    "sha256": "67ddfb3ab3fa847b7c420718e2ff0e23bd90ce58ffb5a0d41a1036acef655cfb"
+  },
+  "triangle_count": 4074,
+  "vertex_count": 1991,
+  "recolored_triangles": 1206,
+  "fallback_triangles_before": 1270,
+  "fallback_triangles_after": 64,
+  "materials": [
+    {
+      "index": 0,
+      "name": "neutral_unknown",
+      "srgb": "#AAA79F",
+      "fallback": true,
+      "triangles_before": 1270,
+      "triangles_after": 64
+    },
+    {
+      "index": 1,
+      "name": "pale_white_gray_structure",
+      "srgb": "#D4D6D0",
+      "fallback": false,
+      "triangles_before": 881,
+      "triangles_after": 1835
+    },
+    {
+      "index": 2,
+      "name": "muted_blue_teal_window_backs",
+      "srgb": "#527F8F",
+      "fallback": false,
+      "triangles_before": 340,
+      "triangles_after": 368
+    },
+    {
+      "index": 3,
+      "name": "silver_gray_existing_mullions",
+      "srgb": "#A6B1B2",
+      "fallback": false,
+      "triangles_before": 1560,
+      "triangles_after": 1728
+    },
+    {
+      "index": 4,
+      "name": "warm_sandstone_colonnade",
+      "srgb": "#B9A17C",
+      "fallback": false,
+      "triangles_before": 23,
+      "triangles_after": 71
+    },
+    {
+      "index": 5,
+      "name": "estimated_roof_surface",
+      "srgb": "#929993",
+      "fallback": false,
+      "triangles_before": 0,
+      "triangles_after": 8
+    }
+  ],
+  "transfers": [
+    {
+      "from": 0,
+      "to": 1,
+      "triangles": 954
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "triangles": 28
+    },
+    {
+      "from": 0,
+      "to": 3,
+      "triangles": 168
+    },
+    {
+      "from": 0,
+      "to": 4,
+      "triangles": 48
+    },
+    {
+      "from": 0,
+      "to": 5,
+      "triangles": 8
+    }
+  ],
+  "3mf_coordinates_face_order_and_materials_verified": true,
+  "blender_mesh_and_materials_verified": true
+}

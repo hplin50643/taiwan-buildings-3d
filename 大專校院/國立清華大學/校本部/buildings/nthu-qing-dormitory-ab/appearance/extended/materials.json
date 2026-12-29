@@ -1,0 +1,100 @@
+{
+  "source_3mf": {
+    "path": "appearance/nthuqing-appearance.3mf",
+    "sha256": "70cc98af2f5b9dee4ca840c49b115392ae90d4c2417529662be1b5974efedb97"
+  },
+  "source_blender": {
+    "path": "appearance/scene.blend",
+    "sha256": "dfa11426cda8815f7af8207738cf2ce6a85b8e6dfa732aec6ed0c5e9c8c25af8"
+  },
+  "triangle_count": 33320,
+  "vertex_count": 16658,
+  "recolored_triangles": 30879,
+  "fallback_triangles_before": 30943,
+  "fallback_triangles_after": 64,
+  "materials": [
+    {
+      "index": 0,
+      "name": "neutral_mixed_or_unseen",
+      "srgb": "#AAA79F",
+      "fallback": true,
+      "triangles_before": 30943,
+      "triangles_after": 64
+    },
+    {
+      "index": 1,
+      "name": "pale_ivory_structural_ribs",
+      "srgb": "#D2D0C2",
+      "fallback": false,
+      "triangles_before": 940,
+      "triangles_after": 5964
+    },
+    {
+      "index": 2,
+      "name": "muted_blue_center_glazing",
+      "srgb": "#5D8794",
+      "fallback": false,
+      "triangles_before": 138,
+      "triangles_after": 138
+    },
+    {
+      "index": 3,
+      "name": "silvery_gray_center_mullions",
+      "srgb": "#989E9B",
+      "fallback": false,
+      "triangles_before": 1032,
+      "triangles_after": 1032
+    },
+    {
+      "index": 4,
+      "name": "muted_grayblue_wing_windows",
+      "srgb": "#738083",
+      "fallback": false,
+      "triangles_before": 264,
+      "triangles_after": 264
+    },
+    {
+      "index": 5,
+      "name": "AB_crown_light_khaki_background_approximation",
+      "srgb": "#C6C1A7",
+      "fallback": false,
+      "triangles_before": 3,
+      "triangles_after": 25822
+    },
+    {
+      "index": 6,
+      "name": "estimated_concrete_bands_and_ledges",
+      "srgb": "#A6AAA3",
+      "fallback": false,
+      "triangles_before": 0,
+      "triangles_after": 36
+    },
+    {
+      "index": 7,
+      "name": "estimated_roof_surface",
+      "srgb": "#8B918F",
+      "fallback": false,
+      "triangles_before": 0,
+      "triangles_after": 0
+    }
+  ],
+  "transfers": [
+    {
+      "from": 0,
+      "to": 1,
+      "triangles": 5024
+    },
+    {
+      "from": 0,
+      "to": 5,
+      "triangles": 25819
+    },
+    {
+      "from": 0,
+      "to": 6,
+      "triangles": 36
+    }
+  ],
+  "3mf_coordinates_face_order_and_materials_verified": true,
+  "blender_mesh_and_materials_verified": true
+}

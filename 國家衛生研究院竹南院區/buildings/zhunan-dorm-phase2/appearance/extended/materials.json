@@ -1,0 +1,92 @@
+{
+  "source_3mf": {
+    "path": "appearance/nhridorm2-appearance.3mf",
+    "sha256": "208b2477aee1585ac9684b6e494d450359d4b92e163b4afe5761d355254396d5"
+  },
+  "source_blender": {
+    "path": "appearance/scene.blend",
+    "sha256": "d65d8d99b249c21cd0494162569fe099335f9ad26f602b07aa82576e88251f1e"
+  },
+  "triangle_count": 6088,
+  "vertex_count": 2734,
+  "recolored_triangles": 2657,
+  "fallback_triangles_before": 2743,
+  "fallback_triangles_after": 86,
+  "materials": [
+    {
+      "index": 0,
+      "name": "neutral_unknown",
+      "srgb": "#AAA79F",
+      "fallback": true,
+      "triangles_before": 2743,
+      "triangles_after": 86
+    },
+    {
+      "index": 1,
+      "name": "warm_ivory_background",
+      "srgb": "#CFC9B9",
+      "fallback": false,
+      "triangles_before": 76,
+      "triangles_after": 507
+    },
+    {
+      "index": 2,
+      "name": "gray_beige_projected_bays",
+      "srgb": "#B5B4A8",
+      "fallback": false,
+      "triangles_before": 2296,
+      "triangles_after": 4440
+    },
+    {
+      "index": 3,
+      "name": "muted_blue_green_glazing",
+      "srgb": "#698A92",
+      "fallback": false,
+      "triangles_before": 504,
+      "triangles_after": 504
+    },
+    {
+      "index": 4,
+      "name": "silver_gray_existing_frames",
+      "srgb": "#A3ADAF",
+      "fallback": false,
+      "triangles_before": 269,
+      "triangles_after": 269
+    },
+    {
+      "index": 5,
+      "name": "dark_gray_entry_canopy",
+      "srgb": "#626D70",
+      "fallback": false,
+      "triangles_before": 200,
+      "triangles_after": 200
+    },
+    {
+      "index": 6,
+      "name": "estimated_roof_surface",
+      "srgb": "#89847A",
+      "fallback": false,
+      "triangles_before": 0,
+      "triangles_after": 82
+    }
+  ],
+  "transfers": [
+    {
+      "from": 0,
+      "to": 1,
+      "triangles": 431
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "triangles": 2144
+    },
+    {
+      "from": 0,
+      "to": 6,
+      "triangles": 82
+    }
+  ],
+  "3mf_coordinates_face_order_and_materials_verified": true,
+  "blender_mesh_and_materials_verified": true
+}

@@ -1,0 +1,55 @@
+{
+  "source_3mf": {
+    "path": "latest/model.3mf",
+    "sha256": "f5e18ae9a4561f4ecee77ad24f16bf6e29da0aaf72cab136de31ee06496defb1"
+  },
+  "source_blender": {
+    "path": "latest/scene.blend",
+    "sha256": "2867e8ae1f453897b8f04f832a0bd57d15260c9c7ad7fba11dfcf6ecb73725fe"
+  },
+  "triangle_count": 5874,
+  "vertex_count": 2939,
+  "recolored_triangles": 406,
+  "fallback_triangles_before": 1401,
+  "fallback_triangles_after": 995,
+  "materials": [
+    {
+      "index": 0,
+      "name": "Unverified generic neutral display",
+      "srgb": "#B8B8B8",
+      "fallback": true,
+      "triangles_before": 1401,
+      "triangles_after": 995
+    },
+    {
+      "index": 1,
+      "name": "Approximate dark weathered roof family",
+      "srgb": "#4E4A43",
+      "fallback": false,
+      "triangles_before": 122,
+      "triangles_after": 280
+    },
+    {
+      "index": 2,
+      "name": "Approximate warm neutral-gray masonry",
+      "srgb": "#ABA79F",
+      "fallback": false,
+      "triangles_before": 4351,
+      "triangles_after": 4599
+    }
+  ],
+  "transfers": [
+    {
+      "from": 0,
+      "to": 1,
+      "triangles": 158
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "triangles": 248
+    }
+  ],
+  "3mf_coordinates_face_order_and_materials_verified": true,
+  "blender_mesh_and_materials_verified": true
+}

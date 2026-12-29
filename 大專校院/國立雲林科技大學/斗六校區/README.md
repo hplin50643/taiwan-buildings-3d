@@ -40,14 +40,14 @@
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../../../docs/display/table-thumbnails/2f7b4b8cb5c1e48cc84569b0.webp" alt="圖書館暨藝術中心建築群" width="220">](buildings/yuntech-library-art-center/README.md)<br>[原始大圖](buildings/yuntech-library-art-center/appearance/previews/front.webp)<br>[圖書館暨藝術中心建築群](buildings/yuntech-library-art-center/README.md)
+[<img src="buildings/yuntech-library-art-center/appearance/extended/previews/front.webp" alt="圖書館暨藝術中心建築群" width="220">](buildings/yuntech-library-art-center/README.md)<br>[原始大圖](buildings/yuntech-library-art-center/appearance/extended/previews/front.webp)<br>[圖書館暨藝術中心建築群](buildings/yuntech-library-art-center/README.md)
 
 </td>
 </tr>
 <tr>
 <td width="33.33%" align="center">
 
-[<img src="../../../docs/display/table-thumbnails/9393fabbf76fc1bde29bd8a6.webp" alt="雲泰表演廳" width="220">](buildings/yuntech-yuntay-hall/README.md)<br>[原始大圖](buildings/yuntech-yuntay-hall/appearance/previews/front.webp)<br>[雲泰表演廳](buildings/yuntech-yuntay-hall/README.md)
+[<img src="buildings/yuntech-yuntay-hall/appearance/extended/previews/front.webp" alt="雲泰表演廳" width="220">](buildings/yuntech-yuntay-hall/README.md)<br>[原始大圖](buildings/yuntech-yuntay-hall/appearance/extended/previews/front.webp)<br>[雲泰表演廳](buildings/yuntech-yuntay-hall/README.md)
 
 </td>
 <td width="33.33%" align="center">
@@ -57,7 +57,7 @@
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../../../docs/display/table-thumbnails/584efea6e3a3ece94b4bcdcf.webp" alt="學生活動中心（含相連表演廳）" width="220">](buildings/yuntech-student-activity-center/README.md)<br>[原始大圖](buildings/yuntech-student-activity-center/appearance/previews/front.webp)<br>[學生活動中心（含相連表演廳）](buildings/yuntech-student-activity-center/README.md)
+[<img src="buildings/yuntech-student-activity-center/appearance/extended/previews/front.webp" alt="學生活動中心（含相連表演廳）" width="220">](buildings/yuntech-student-activity-center/README.md)<br>[原始大圖](buildings/yuntech-student-activity-center/appearance/extended/previews/front.webp)<br>[學生活動中心（含相連表演廳）](buildings/yuntech-student-activity-center/README.md)
 
 </td>
 </tr>

@@ -1,0 +1,113 @@
+{
+  "source_3mf": {
+    "path": "appearance/nuuf2-appearance.3mf",
+    "sha256": "31f404d3db0a00a53b0cb0811e650bd6328f399d49d8f8cada07fc35fbf7725f"
+  },
+  "source_blender": {
+    "path": "appearance/scene.blend",
+    "sha256": "8a8022f21fe5b8d6955013964c62e1ef9aa1e8c2d7c0e4a0b5c8a4ceba9f2f7e"
+  },
+  "triangle_count": 4958,
+  "vertex_count": 2425,
+  "recolored_triangles": 216,
+  "fallback_triangles_before": 800,
+  "fallback_triangles_after": 584,
+  "materials": [
+    {
+      "index": 0,
+      "name": "neutral_unknown",
+      "srgb": "#AAA79F",
+      "fallback": true,
+      "triangles_before": 800,
+      "triangles_after": 584
+    },
+    {
+      "index": 1,
+      "name": "brick_front_and_broad_piers",
+      "srgb": "#A45F50",
+      "fallback": false,
+      "triangles_before": 1344,
+      "triangles_after": 1350
+    },
+    {
+      "index": 2,
+      "name": "gray_narrow_piers_and_porch_posts",
+      "srgb": "#A9AAA2",
+      "fallback": false,
+      "triangles_before": 228,
+      "triangles_after": 332
+    },
+    {
+      "index": 3,
+      "name": "white_two_wide_piers",
+      "srgb": "#D5D7CF",
+      "fallback": false,
+      "triangles_before": 112,
+      "triangles_after": 112
+    },
+    {
+      "index": 4,
+      "name": "bluegray_window_glazing_proxy",
+      "srgb": "#6A8590",
+      "fallback": false,
+      "triangles_before": 172,
+      "triangles_after": 172
+    },
+    {
+      "index": 5,
+      "name": "silver_window_reveals_roof_frames",
+      "srgb": "#BCC4C3",
+      "fallback": false,
+      "triangles_before": 1939,
+      "triangles_after": 1951
+    },
+    {
+      "index": 6,
+      "name": "dark_blue_PV_cells",
+      "srgb": "#435871",
+      "fallback": false,
+      "triangles_before": 320,
+      "triangles_after": 320
+    },
+    {
+      "index": 7,
+      "name": "gray_porch_roof",
+      "srgb": "#777B77",
+      "fallback": false,
+      "triangles_before": 43,
+      "triangles_after": 43
+    },
+    {
+      "index": 8,
+      "name": "推定・裸露主屋頂灰",
+      "srgb": "#8D8C84",
+      "fallback": false,
+      "triangles_before": 0,
+      "triangles_after": 94
+    }
+  ],
+  "transfers": [
+    {
+      "from": 0,
+      "to": 1,
+      "triangles": 6
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "triangles": 104
+    },
+    {
+      "from": 0,
+      "to": 5,
+      "triangles": 12
+    },
+    {
+      "from": 0,
+      "to": 8,
+      "triangles": 94
+    }
+  ],
+  "3mf_coordinates_face_order_and_materials_verified": true,
+  "blender_mesh_and_materials_verified": true
+}

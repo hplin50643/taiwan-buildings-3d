@@ -45,7 +45,7 @@
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../../docs/display/table-thumbnails/f9f8d6cb875b13b9d6717111.webp" alt="國鼎圖書館 3D 模型正面透視" width="220">](buildings/guoding-library/README.md)<br>**[八甲校區 L1｜國鼎圖書館](buildings/guoding-library/README.md)**
+[<img src="buildings/guoding-library/appearance/extended/previews/front.webp" alt="國鼎圖書館 3D 模型正面透視" width="220">](buildings/guoding-library/README.md)<br>**[八甲校區 L1｜國鼎圖書館](buildings/guoding-library/README.md)**
 
 </td>
 <td width="33.33%" align="center">
@@ -74,7 +74,7 @@
 <tr>
 <td width="33.33%" align="center">
 
-[<img src="../../docs/display/table-thumbnails/faa3f8d1e0466ea9d374f1ea.webp" alt="電子工程館實際模型正面" width="220">](buildings/bajia-b2-electronics-engineering/display/README.md)<br>**[八甲校區 B2｜電子工程館](buildings/bajia-b2-electronics-engineering/display/README.md)**
+[<img src="buildings/bajia-b2-electronics-engineering/appearance/extended/previews/front.webp" alt="電子工程館實際模型正面" width="220">](buildings/bajia-b2-electronics-engineering/README.md)<br>**[八甲校區 B2｜電子工程館](buildings/bajia-b2-electronics-engineering/README.md)**
 
 </td>
 <td width="33.33%" align="center">
@@ -113,7 +113,7 @@
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../../docs/display/table-thumbnails/2e9b3bd87e60906d6a31af40.webp" alt="F2 建築二館：正面" width="220">](buildings/erping-f2-architecture-2/display/README.md)<br>**[F2 建築二館](buildings/erping-f2-architecture-2/display/README.md)**
+[<img src="buildings/erping-f2-architecture-2/appearance/extended/previews/front.webp" alt="F2 建築二館：正面" width="220">](buildings/erping-f2-architecture-2/README.md)<br>**[F2 建築二館](buildings/erping-f2-architecture-2/README.md)**
 
 </td>
 <td width="33.33%" align="center">
@@ -152,7 +152,7 @@
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../../docs/display/table-thumbnails/7f0bbb7ead4eb68f5ab2ddb8.webp" alt="二坪山 M5 第五宿舍（恕先樓）：正面" width="220">](buildings/erping-m5-shuxian-dorm/display/README.md)<br>**[二坪山 M5 第五宿舍（恕先樓）](buildings/erping-m5-shuxian-dorm/display/README.md)**
+[<img src="buildings/erping-m5-shuxian-dorm/appearance/extended/previews/front.webp" alt="二坪山 M5 第五宿舍（恕先樓）：正面" width="220">](buildings/erping-m5-shuxian-dorm/README.md)<br>**[二坪山 M5 第五宿舍（恕先樓）](buildings/erping-m5-shuxian-dorm/README.md)**
 
 </td>
 </tr>

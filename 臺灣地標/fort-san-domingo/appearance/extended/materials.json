@@ -1,0 +1,81 @@
+{
+  "source_3mf": {
+    "path": "appearance.3mf",
+    "sha256": "caf09242a134e3f90f39d1e3520636455dc6e3c419844937f66d037b8184260d"
+  },
+  "source_blender": {
+    "path": "scene.blend",
+    "sha256": "1af949b5f88e49971c92efce61a913d6a41dcb4e1c97263519090258211f2ff1"
+  },
+  "triangle_count": 3904,
+  "vertex_count": 1954,
+  "recolored_triangles": 701,
+  "fallback_triangles_before": 1089,
+  "fallback_triangles_after": 388,
+  "materials": [
+    {
+      "index": 0,
+      "name": "Photographed front and left red plaster",
+      "srgb": "#B55F49",
+      "fallback": false,
+      "triangles_before": 52,
+      "triangles_after": 204
+    },
+    {
+      "index": 1,
+      "name": "Observed front terrace and near turret warm masonry",
+      "srgb": "#B78354",
+      "fallback": false,
+      "triangles_before": 2121,
+      "triangles_after": 2512
+    },
+    {
+      "index": 2,
+      "name": "Observed existing stone coping and base",
+      "srgb": "#B4B3A4",
+      "fallback": false,
+      "triangles_before": 457,
+      "triangles_after": 607
+    },
+    {
+      "index": 3,
+      "name": "Shaded lean-to roof and original recess backs",
+      "srgb": "#4C514B",
+      "fallback": false,
+      "triangles_before": 185,
+      "triangles_after": 193
+    },
+    {
+      "index": 4,
+      "name": "UNVERIFIED rear opposite turret roof terrace",
+      "srgb": "#A7ABA5",
+      "fallback": true,
+      "triangles_before": 1089,
+      "triangles_after": 388
+    }
+  ],
+  "transfers": [
+    {
+      "from": 4,
+      "to": 0,
+      "triangles": 152
+    },
+    {
+      "from": 4,
+      "to": 1,
+      "triangles": 391
+    },
+    {
+      "from": 4,
+      "to": 2,
+      "triangles": 150
+    },
+    {
+      "from": 4,
+      "to": 3,
+      "triangles": 8
+    }
+  ],
+  "3mf_coordinates_face_order_and_materials_verified": true,
+  "blender_mesh_and_materials_verified": true
+}

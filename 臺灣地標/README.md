@@ -45,7 +45,7 @@
 <tr>
 <td width="33.33%" align="center">
 
-[<img src="../docs/display/catalog/4cb4a6c464955fa218e529c3-640.webp" alt="總統府最新版前斜視" width="220">](presidential-office/README.md)<br>**[總統府](presidential-office/README.md)**<br>[彩色3MF](presidential-office/appearance.3mf) · [彩色Blender](presidential-office/scene.blend) · [校驗版本說明](presidential-office/CHECKSUM-SCOPE.md)
+[<img src="presidential-office/appearance/extended/previews/front.webp" alt="總統府最新版前斜視" width="220">](presidential-office/README.md)<br>**[總統府](presidential-office/README.md)**<br>[彩色3MF](presidential-office/appearance/extended/model.3mf) · [彩色Blender](presidential-office/appearance/extended/scene.blend) · [校驗版本說明](presidential-office/appearance/extended/SHA256SUMS)
 
 </td>
 <td width="33.33%" align="center">
@@ -55,7 +55,7 @@
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../docs/display/catalog/37da7cb24d1094093c64a434-640.webp" alt="淡水紅毛城主堡最新版前斜視" width="220">](fort-san-domingo/README.md)<br>**[淡水紅毛城](fort-san-domingo/README.md)**<br>[彩色3MF](fort-san-domingo/appearance.3mf) · [彩色Blender](fort-san-domingo/scene.blend) · [校驗版本說明](fort-san-domingo/CHECKSUM-SCOPE.md)
+[<img src="fort-san-domingo/appearance/extended/previews/front.webp" alt="淡水紅毛城主堡最新版前斜視" width="220">](fort-san-domingo/README.md)<br>**[淡水紅毛城](fort-san-domingo/README.md)**<br>[彩色3MF](fort-san-domingo/appearance/extended/model.3mf) · [彩色Blender](fort-san-domingo/appearance/extended/scene.blend) · [校驗版本說明](fort-san-domingo/appearance/extended/SHA256SUMS)
 
 </td>
 </tr>
@@ -89,14 +89,14 @@
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../docs/display/catalog/413f2d90f824fc3109e82f57-640.webp" alt="國立故宮博物院南部院區前視模型預覽" width="220">](palace-south/README.md)<br>**[國立故宮博物院南部院區](palace-south/README.md)**<br>[彩色3MF](palace-south/appearance.3mf) · [彩色Blender](palace-south/scene.blend)
+[<img src="palace-south/appearance/extended/previews/front.webp" alt="國立故宮博物院南部院區前視模型預覽" width="220">](palace-south/README.md)<br>**[國立故宮博物院南部院區](palace-south/README.md)**<br>[彩色3MF](palace-south/appearance/extended/model.3mf) · [彩色Blender](palace-south/appearance/extended/scene.blend)
 
 </td>
 </tr>
 <tr>
 <td width="33.33%" align="center">
 
-[<img src="../docs/display/catalog/bc43463ac46c87d3c856650b-640.webp" alt="赤崁樓前視模型預覽" width="220">](chihkan-tower/README.md)<br>**[赤崁樓](chihkan-tower/README.md)**<br>[彩色3MF](chihkan-tower/appearance.3mf) · [彩色Blender](chihkan-tower/scene.blend) · [校驗版本說明](chihkan-tower/CHECKSUM-SCOPE.md)
+[<img src="chihkan-tower/appearance/extended/previews/front.webp" alt="赤崁樓前視模型預覽" width="220">](chihkan-tower/README.md)<br>**[赤崁樓](chihkan-tower/README.md)**<br>[彩色3MF](chihkan-tower/appearance/extended/model.3mf) · [彩色Blender](chihkan-tower/appearance/extended/scene.blend) · [校驗版本說明](chihkan-tower/appearance/extended/SHA256SUMS)
 
 </td>
 <td width="33.33%" align="center">
@@ -147,7 +147,7 @@
 <tr>
 <td width="33.33%" align="center">
 
-[<img src="../docs/display/catalog/674b5e3b327bd19b05feb0b1-640.webp" alt="金門得月樓最新版正面斜視" width="220">](deyue-tower/README.md)<br>**[金門得月樓](deyue-tower/README.md)**<br>[彩色3MF](deyue-tower/appearance.3mf) · [彩色Blender](deyue-tower/scene.blend) · [校驗版本說明](deyue-tower/CHECKSUM-SCOPE.md)
+[<img src="deyue-tower/appearance/extended/previews/front.webp" alt="金門得月樓最新版正面斜視" width="220">](deyue-tower/README.md)<br>**[金門得月樓](deyue-tower/README.md)**<br>[彩色3MF](deyue-tower/appearance/extended/model.3mf) · [彩色Blender](deyue-tower/appearance/extended/scene.blend) · [校驗版本說明](deyue-tower/appearance/extended/SHA256SUMS)
 
 </td>
 <td width="33.33%" align="center">

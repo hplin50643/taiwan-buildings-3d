@@ -1,0 +1,107 @@
+{
+  "source_3mf": {
+    "path": "appearance/nhrilib-appearance.3mf",
+    "sha256": "ce8be524e42c974ad0abe3148e5f35712622a8b2fa7c26f4bf169e828552233e"
+  },
+  "source_blender": {
+    "path": "appearance/scene.blend",
+    "sha256": "28e6c69826e58297fffc446971ba54a0d3ee465b94af2d114728665e929a93c5"
+  },
+  "triangle_count": 4294,
+  "vertex_count": 2079,
+  "recolored_triangles": 1533,
+  "fallback_triangles_before": 1533,
+  "fallback_triangles_after": 0,
+  "materials": [
+    {
+      "index": 0,
+      "name": "neutral_unknown",
+      "srgb": "#AAA79F",
+      "fallback": true,
+      "triangles_before": 1533,
+      "triangles_after": 0
+    },
+    {
+      "index": 1,
+      "name": "pale_stone_columns_and_tower",
+      "srgb": "#C4C8C5",
+      "fallback": false,
+      "triangles_before": 1235,
+      "triangles_after": 2629
+    },
+    {
+      "index": 2,
+      "name": "cool_gray_fascia_and_rails",
+      "srgb": "#9EA7AC",
+      "fallback": false,
+      "triangles_before": 945,
+      "triangles_after": 947
+    },
+    {
+      "index": 3,
+      "name": "warm_sandstone_screen",
+      "srgb": "#B99579",
+      "fallback": false,
+      "triangles_before": 351,
+      "triangles_after": 406
+    },
+    {
+      "index": 4,
+      "name": "dark_glazing_proxy",
+      "srgb": "#53666F",
+      "fallback": false,
+      "triangles_before": 230,
+      "triangles_after": 242
+    },
+    {
+      "index": 5,
+      "name": "roof_finish_inferred",
+      "srgb": "#939D9B",
+      "fallback": false,
+      "triangles_before": 0,
+      "triangles_after": 14
+    },
+    {
+      "index": 6,
+      "name": "display_plinth",
+      "srgb": "#90948B",
+      "fallback": false,
+      "triangles_before": 0,
+      "triangles_after": 56
+    }
+  ],
+  "transfers": [
+    {
+      "from": 0,
+      "to": 1,
+      "triangles": 1394
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "triangles": 2
+    },
+    {
+      "from": 0,
+      "to": 3,
+      "triangles": 55
+    },
+    {
+      "from": 0,
+      "to": 4,
+      "triangles": 12
+    },
+    {
+      "from": 0,
+      "to": 5,
+      "triangles": 14
+    },
+    {
+      "from": 0,
+      "to": 6,
+      "triangles": 56
+    }
+  ],
+  "3mf_coordinates_face_order_and_materials_verified": true,
+  "blender_mesh_and_materials_verified": true
+}

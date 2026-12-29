@@ -1,0 +1,110 @@
+{
+  "source_3mf": {
+    "path": "appearance/library-appearance.3mf",
+    "sha256": "be4553cd9c44b6941cb649827e595b59d025870d87590dfcfc4ac5fa7d83d600"
+  },
+  "source_blender": {
+    "path": "appearance/scene.blend",
+    "sha256": "9e53a5c9674bccb09635707071446aee5987996325ae6b833907c955aa44fb64"
+  },
+  "triangle_count": 4164,
+  "vertex_count": 2082,
+  "recolored_triangles": 3244,
+  "fallback_triangles_before": 3244,
+  "fallback_triangles_after": 0,
+  "materials": [
+    {
+      "index": 0,
+      "name": "neutral_unseen",
+      "srgb": "#AAA79F",
+      "fallback": true,
+      "triangles_before": 3244,
+      "triangles_after": 0
+    },
+    {
+      "index": 1,
+      "name": "lightgray_front_stone",
+      "srgb": "#C2C4BE",
+      "fallback": false,
+      "triangles_before": 513,
+      "triangles_after": 3282
+    },
+    {
+      "index": 2,
+      "name": "dark_window_frames",
+      "srgb": "#3D4549",
+      "fallback": false,
+      "triangles_before": 196,
+      "triangles_after": 348
+    },
+    {
+      "index": 3,
+      "name": "grayblue_glazing_proxy",
+      "srgb": "#687E87",
+      "fallback": false,
+      "triangles_before": 158,
+      "triangles_after": 378
+    },
+    {
+      "index": 4,
+      "name": "dark_art_canopy",
+      "srgb": "#495769",
+      "fallback": false,
+      "triangles_before": 10,
+      "triangles_after": 10
+    },
+    {
+      "index": 5,
+      "name": "display_plinth",
+      "srgb": "#888C88",
+      "fallback": false,
+      "triangles_before": 43,
+      "triangles_after": 43
+    },
+    {
+      "index": 6,
+      "name": "terrace_and_roof_finish_inferred",
+      "srgb": "#A4A79D",
+      "fallback": false,
+      "triangles_before": 0,
+      "triangles_after": 91
+    },
+    {
+      "index": 7,
+      "name": "roof_skylight_inferred",
+      "srgb": "#81969D",
+      "fallback": false,
+      "triangles_before": 0,
+      "triangles_after": 12
+    }
+  ],
+  "transfers": [
+    {
+      "from": 0,
+      "to": 1,
+      "triangles": 2769
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "triangles": 152
+    },
+    {
+      "from": 0,
+      "to": 3,
+      "triangles": 220
+    },
+    {
+      "from": 0,
+      "to": 6,
+      "triangles": 91
+    },
+    {
+      "from": 0,
+      "to": 7,
+      "triangles": 12
+    }
+  ],
+  "3mf_coordinates_face_order_and_materials_verified": true,
+  "blender_mesh_and_materials_verified": true
+}

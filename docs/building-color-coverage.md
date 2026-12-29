@@ -34,3 +34,32 @@
 | 主顧聖母堂｜2019–2022 完整主體外觀近似 | 25,994 | [配色說明及下載](../%E5%A4%A7%E5%B0%88%E6%A0%A1%E9%99%A2/%E9%9D%9C%E5%AE%9C%E5%A4%A7%E5%AD%B8/%E6%B2%99%E9%B9%BF%E6%A0%A1%E6%9C%AC%E9%83%A8/buildings/pu-providence-chapel/appearance/README.md) |
 
 [補色工具與重建方式](../tools/README.md#既有模型補色)
+
+## 既有彩色模型的側背面與屋頂補色
+
+本批改善 20 套原已使用多色材質的模型，共補色 104,864 個三角面。優先補齊原以中性色代替的側牆、背牆、窗槽與屋頂，並保留原有立面配色。各建築頁提供彩色 3MF、可編輯 Blender、正面斜視、背面斜視、正立面與來源紀錄。
+
+有同棟舊照或官方資料可辨色的部位依來源判讀；看不到的延伸面依同棟構件推定。「餘留中性面」只計原待補材質，可能包括展示底座、混合窗廊、未建出分界的表面或仍無配色依據的構件。
+
+| 建築 | 補色三角面 | 餘留中性面 |
+| --- | ---: | ---: |
+| [國家衛生研究院竹南院區｜行政大樓](../國家衛生研究院竹南院區/buildings/zhunan-administration/README.md) | 1,850 | 0 |
+| [國衛院竹南院區既有生物製劑先導工廠：主量體與附接低翼](../國家衛生研究院竹南院區/buildings/zhunan-biologics-pilot-main/README.md) | 1,206 | 64 |
+| [國家衛生研究院竹南院區：二期單人宿舍](../國家衛生研究院竹南院區/buildings/zhunan-dorm-phase2/README.md) | 2,657 | 86 |
+| [國家衛生研究院竹南院區｜圖書資訊大樓](../國家衛生研究院竹南院區/buildings/zhunan-library-information/README.md) | 1,533 | 0 |
+| [國家衛生研究院竹南院區｜研究大樓 R1／R2](../國家衛生研究院竹南院區/buildings/zhunan-r1-r2-research-complex/README.md) | 5,781 | 0 |
+| [國立清華大學｜清齋 AB 雙翼外觀群（非整個清齋）](../大專校院/國立清華大學/校本部/buildings/nthu-qing-dormitory-ab/README.md) | 30,879 | 64 |
+| [國立清華大學｜新齋](../大專校院/國立清華大學/校本部/buildings/nthu-xin-dormitory/README.md) | 3,040 | 980 |
+| [國立聯合大學八甲校區 B2 電子工程館｜3D 列印模型](../大專校院/國立聯合大學/buildings/bajia-b2-electronics-engineering/README.md) | 11,273 | 5,588 |
+| [F2 建築二館｜可列印外觀近似模型](../大專校院/國立聯合大學/buildings/erping-f2-architecture-2/README.md) | 216 | 584 |
+| [國立聯合大學｜二坪山 M5 第五宿舍（恕先樓）](../大專校院/國立聯合大學/buildings/erping-m5-shuxian-dorm/README.md) | 485 | 65 |
+| [國立聯合大學國鼎圖書館 3D 列印模型](../大專校院/國立聯合大學/buildings/guoding-library/README.md) | 10,595 | 188 |
+| [圖書館暨藝術中心建築群](../大專校院/國立雲林科技大學/斗六校區/buildings/yuntech-library-art-center/README.md) | 3,244 | 0 |
+| [學生活動中心（含相連表演廳）](../大專校院/國立雲林科技大學/斗六校區/buildings/yuntech-student-activity-center/README.md) | 3,909 | 0 |
+| [雲泰表演廳](../大專校院/國立雲林科技大學/斗六校區/buildings/yuntech-yuntay-hall/README.md) | 5,408 | 0 |
+| [赤崁樓｜150 mm 彩色外觀模型](../臺灣地標/chihkan-tower/README.md) | 3,906 | 7,671 |
+| [金門得月樓｜彩色外觀模型](../臺灣地標/deyue-tower/README.md) | 2,485 | 1,658 |
+| [淡水紅毛城主堡｜彩色外觀模型](../臺灣地標/fort-san-domingo/README.md) | 701 | 388 |
+| [臺灣地標｜故宮南院主館與至美橋](../臺灣地標/palace-south/README.md) | 7,489 | 12,493 |
+| [松園別館主棟｜3D 模型](../臺灣地標/pine-garden/README.md) | 406 | 995 |
+| [臺灣地標｜總統府外觀模型](../臺灣地標/presidential-office/README.md) | 7,801 | 5,356 |

@@ -1,0 +1,89 @@
+{
+  "source_3mf": {
+    "path": "appearance.3mf",
+    "sha256": "a7effdc904f3511b19c3b4758e25923e36eeb5c0d5c153c149c16e7ca168fe7c"
+  },
+  "source_blender": {
+    "path": "scene.blend",
+    "sha256": "4b49dd9584541b3a1db6f68d7eadeed3b2c637411b1e3ae0f7e9c173ce7d2e8c"
+  },
+  "triangle_count": 19686,
+  "vertex_count": 9845,
+  "recolored_triangles": 7801,
+  "fallback_triangles_before": 13157,
+  "fallback_triangles_after": 5356,
+  "materials": [
+    {
+      "index": 0,
+      "name": "Approximate verified front brick",
+      "srgb": "#A85143",
+      "fallback": false,
+      "triangles_before": 1516,
+      "triangles_after": 3221
+    },
+    {
+      "index": 1,
+      "name": "Approximate existing pale stone relief",
+      "srgb": "#CAC9BC",
+      "fallback": false,
+      "triangles_before": 4088,
+      "triangles_after": 9127
+    },
+    {
+      "index": 2,
+      "name": "Generic dark recess shade",
+      "srgb": "#3F4946",
+      "fallback": false,
+      "triangles_before": 748,
+      "triangles_after": 1632
+    },
+    {
+      "index": 3,
+      "name": "Bounded observed front low roof gray-green",
+      "srgb": "#829C87",
+      "fallback": false,
+      "triangles_before": 123,
+      "triangles_after": 296
+    },
+    {
+      "index": 4,
+      "name": "High central tower cap dark gray",
+      "srgb": "#505955",
+      "fallback": false,
+      "triangles_before": 54,
+      "triangles_after": 54
+    },
+    {
+      "index": 5,
+      "name": "UNVERIFIED sides rear courts roof neutral",
+      "srgb": "#A7ABA5",
+      "fallback": true,
+      "triangles_before": 13157,
+      "triangles_after": 5356
+    }
+  ],
+  "transfers": [
+    {
+      "from": 5,
+      "to": 0,
+      "triangles": 1705
+    },
+    {
+      "from": 5,
+      "to": 1,
+      "triangles": 5039
+    },
+    {
+      "from": 5,
+      "to": 2,
+      "triangles": 884
+    },
+    {
+      "from": 5,
+      "to": 3,
+      "triangles": 173
+    }
+  ],
+  "3mf_coordinates_face_order_and_materials_verified": true,
+  "blender_mesh_and_materials_verified": true
+}
