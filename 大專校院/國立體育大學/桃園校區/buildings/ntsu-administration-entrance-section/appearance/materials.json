@@ -1,0 +1,64 @@
+{
+  "source": "../model.stl",
+  "source_sha256": "b611280d85e193c3f0f76d430609a50a0dbcada4bf6263f842e189df14255fdd",
+  "vertex_count": 697,
+  "triangle_count": 1402,
+  "bounding_box_mm": [
+    [
+      -75.0,
+      -35.0,
+      0.0
+    ],
+    [
+      75.0,
+      35.0,
+      95.80000305175781
+    ]
+  ],
+  "3mf_exact_geometry_and_materials": true,
+  "materials": [
+    {
+      "key": "brick",
+      "name": "紅棕色外牆",
+      "srgb": "#965B4D",
+      "triangles": 809
+    },
+    {
+      "key": "stone",
+      "name": "門廊淺灰米色石面",
+      "srgb": "#ADA69A",
+      "triangles": 256
+    },
+    {
+      "key": "tower_glazing",
+      "name": "塔樓藍灰色玻璃",
+      "srgb": "#587E9B",
+      "triangles": 16
+    },
+    {
+      "key": "window_glazing",
+      "name": "翼段窗與入口深藍灰色",
+      "srgb": "#41576B",
+      "triangles": 74
+    },
+    {
+      "key": "frame",
+      "name": "深灰色窗框",
+      "srgb": "#3E454B",
+      "triangles": 110
+    },
+    {
+      "key": "roof",
+      "name": "推定灰褐色平屋面",
+      "srgb": "#77716A",
+      "triangles": 6
+    },
+    {
+      "key": "base",
+      "name": "灰色展示底座",
+      "srgb": "#8D8A81",
+      "triangles": 131
+    }
+  ],
+  "blender_exact_geometry_and_materials": true
+}

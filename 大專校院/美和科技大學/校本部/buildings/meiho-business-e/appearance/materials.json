@@ -1,0 +1,58 @@
+{
+  "source": "../model.stl",
+  "source_sha256": "5349e1882d848e411bbd9b70a12fe0ad0d1202bc31b58f8a3934fde5ab8c97ec",
+  "vertex_count": 1095,
+  "triangle_count": 2186,
+  "bounding_box_mm": [
+    [
+      -75.0,
+      -50.0,
+      0.0
+    ],
+    [
+      75.0,
+      50.0,
+      139.0
+    ]
+  ],
+  "3mf_exact_geometry_and_materials": true,
+  "materials": [
+    {
+      "key": "walls",
+      "name": "灰白外牆",
+      "srgb": "#D6D6CD",
+      "triangles": 1234
+    },
+    {
+      "key": "glass",
+      "name": "中央低彩度灰藍玻璃",
+      "srgb": "#647C84",
+      "triangles": 78
+    },
+    {
+      "key": "mullions",
+      "name": "中央銀灰窗框",
+      "srgb": "#B2B8B5",
+      "triangles": 534
+    },
+    {
+      "key": "balcony",
+      "name": "凹陽台近似灰",
+      "srgb": "#A2A39A",
+      "triangles": 32
+    },
+    {
+      "key": "roof",
+      "name": "弧頂與平台近似灰",
+      "srgb": "#909592",
+      "triangles": 220
+    },
+    {
+      "key": "base",
+      "name": "模型基座與入口階步",
+      "srgb": "#797D75",
+      "triangles": 88
+    }
+  ],
+  "blender_exact_geometry_and_materials": true
+}

@@ -1,0 +1,58 @@
+{
+  "source": "../model.stl",
+  "source_sha256": "f0d93b9c30bd8a93a03193b63c457ed22a12be0c92e75012d3f1d2627fb1665d",
+  "vertex_count": 3790,
+  "triangle_count": 7580,
+  "bounding_box_mm": [
+    [
+      -75.0,
+      -54.0,
+      0.0
+    ],
+    [
+      75.0,
+      54.0,
+      65.9000015258789
+    ]
+  ],
+  "3mf_exact_geometry_and_materials": true,
+  "materials": [
+    {
+      "key": "brick",
+      "name": "陶磚暖紅褐",
+      "srgb": "#9D604B",
+      "triangles": 6198
+    },
+    {
+      "key": "band",
+      "name": "樓帶與入口混凝土",
+      "srgb": "#A9A7A0",
+      "triangles": 470
+    },
+    {
+      "key": "screen",
+      "name": "穿孔深處",
+      "srgb": "#544039",
+      "triangles": 504
+    },
+    {
+      "key": "window",
+      "name": "窗凹處深灰",
+      "srgb": "#3D4547",
+      "triangles": 348
+    },
+    {
+      "key": "roof",
+      "name": "屋面中性灰",
+      "srgb": "#797975",
+      "triangles": 18
+    },
+    {
+      "key": "base",
+      "name": "展示底座",
+      "srgb": "#626764",
+      "triangles": 42
+    }
+  ],
+  "blender_exact_geometry_and_materials": true
+}

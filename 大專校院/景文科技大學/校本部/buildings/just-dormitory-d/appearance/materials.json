@@ -1,0 +1,46 @@
+{
+  "source": "../model.stl",
+  "source_sha256": "7548257a148fb9e3406b54a407ebf0074ae75d1d0146e832ff699dc1e43e42bf",
+  "vertex_count": 4651,
+  "triangle_count": 9298,
+  "bounding_box_mm": [
+    [
+      -75.0,
+      -39.5,
+      0.0
+    ],
+    [
+      75.0,
+      39.5,
+      81.5
+    ]
+  ],
+  "3mf_exact_geometry_and_materials": true,
+  "materials": [
+    {
+      "key": "warm_facade",
+      "name": "淺褐色宿舍牆面",
+      "srgb": "#BEA58E",
+      "triangles": 8512
+    },
+    {
+      "key": "window",
+      "name": "推定深灰色窗凹面",
+      "srgb": "#575E61",
+      "triangles": 340
+    },
+    {
+      "key": "roof",
+      "name": "推定暖灰色屋面",
+      "srgb": "#A29990",
+      "triangles": 204
+    },
+    {
+      "key": "base",
+      "name": "中性灰色展示底座",
+      "srgb": "#8C8983",
+      "triangles": 242
+    }
+  ],
+  "blender_exact_geometry_and_materials": true
+}

@@ -1,0 +1,52 @@
+{
+  "source": "../model.stl",
+  "source_sha256": "68a41525726440ce8623460139d24ed907bc6242e328bfd2426fd7c7171ba007",
+  "vertex_count": 7732,
+  "triangle_count": 15912,
+  "bounding_box_mm": [
+    [
+      -75.0,
+      -28.799999237060547,
+      0.0
+    ],
+    [
+      75.0,
+      35.20000076293945,
+      42.29999923706055
+    ]
+  ],
+  "3mf_exact_geometry_and_materials": true,
+  "materials": [
+    {
+      "key": "tile",
+      "name": "外牆磁磚示意",
+      "srgb": "#C9C1AC",
+      "triangles": 7318
+    },
+    {
+      "key": "shade",
+      "name": "遮陽板與樓板暖灰",
+      "srgb": "#B1AEA2",
+      "triangles": 7855
+    },
+    {
+      "key": "window",
+      "name": "窗凹與鑄鐵窗灰藍",
+      "srgb": "#59666A",
+      "triangles": 421
+    },
+    {
+      "key": "roof",
+      "name": "屋面中性灰",
+      "srgb": "#797B78",
+      "triangles": 26
+    },
+    {
+      "key": "base",
+      "name": "展示底座",
+      "srgb": "#646967",
+      "triangles": 292
+    }
+  ],
+  "blender_exact_geometry_and_materials": true
+}

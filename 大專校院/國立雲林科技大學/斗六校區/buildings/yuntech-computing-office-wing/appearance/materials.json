@@ -1,0 +1,58 @@
+{
+  "source": "../model.stl",
+  "source_sha256": "eefbaba1783d96a00ae462854e6d17fc5b9599efe761130cc8a8d6e3cd90b669",
+  "vertex_count": 1585,
+  "triangle_count": 3470,
+  "bounding_box_mm": [
+    [
+      -75.0,
+      -33.0,
+      0.0
+    ],
+    [
+      75.0,
+      49.70000076293945,
+      36.20000076293945
+    ]
+  ],
+  "3mf_exact_geometry_and_materials": true,
+  "materials": [
+    {
+      "key": "stone",
+      "name": "淺灰石面示意",
+      "srgb": "#BCBDB5",
+      "triangles": 3088
+    },
+    {
+      "key": "glass",
+      "name": "灰藍門窗示意",
+      "srgb": "#526670",
+      "triangles": 120
+    },
+    {
+      "key": "block",
+      "name": "淡灰藍玻璃磚示意",
+      "srgb": "#809599",
+      "triangles": 18
+    },
+    {
+      "key": "canopy",
+      "name": "入口雨棚中灰",
+      "srgb": "#9D9F99",
+      "triangles": 123
+    },
+    {
+      "key": "roof",
+      "name": "平屋面中性灰",
+      "srgb": "#797C77",
+      "triangles": 10
+    },
+    {
+      "key": "base",
+      "name": "展示底座",
+      "srgb": "#5E6764",
+      "triangles": 111
+    }
+  ],
+  "blender_exact_geometry_and_materials": true
+}

@@ -1,0 +1,58 @@
+{
+  "source": "../model.stl",
+  "source_sha256": "f9ceafb7eea165b0db5f954c7ae05defe5cea279b06e52f62862a218aad8b8f9",
+  "vertex_count": 1535,
+  "triangle_count": 3134,
+  "bounding_box_mm": [
+    [
+      -75.0,
+      -48.0,
+      0.0
+    ],
+    [
+      75.0,
+      48.0,
+      62.099998474121094
+    ]
+  ],
+  "3mf_exact_geometry_and_materials": true,
+  "materials": [
+    {
+      "key": "wall",
+      "name": "同時段北校區示意灰白牆面",
+      "srgb": "#CFCDC0",
+      "triangles": 1608
+    },
+    {
+      "key": "glazing",
+      "name": "低彩度綠灰窗帶示意",
+      "srgb": "#5D7D79",
+      "triangles": 388
+    },
+    {
+      "key": "frames",
+      "name": "銀灰窗框示意",
+      "srgb": "#ADBAAE",
+      "triangles": 437
+    },
+    {
+      "key": "trim",
+      "name": "暖淺灰簷與門廊示意",
+      "srgb": "#B6B2A5",
+      "triangles": 314
+    },
+    {
+      "key": "roof",
+      "name": "灰色平台頂面示意",
+      "srgb": "#90958E",
+      "triangles": 293
+    },
+    {
+      "key": "base",
+      "name": "底座與階步灰",
+      "srgb": "#777C73",
+      "triangles": 94
+    }
+  ],
+  "blender_exact_geometry_and_materials": true
+}

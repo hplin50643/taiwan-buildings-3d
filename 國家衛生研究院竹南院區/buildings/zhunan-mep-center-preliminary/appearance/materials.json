@@ -1,0 +1,40 @@
+{
+  "source": "../model.stl",
+  "source_sha256": "3a5cf01353ea4cbd6e7fccea271b4a5ac47921c3835f692d64af751d8884b620",
+  "vertex_count": 83,
+  "triangle_count": 162,
+  "bounding_box_mm": [
+    [
+      -75.0,
+      -36.0,
+      0.0
+    ],
+    [
+      75.0,
+      36.0,
+      24.799999237060547
+    ]
+  ],
+  "3mf_exact_geometry_and_materials": true,
+  "materials": [
+    {
+      "key": "wall",
+      "name": "推定淡米灰立面與屋緣",
+      "srgb": "#DBD8CC",
+      "triangles": 137
+    },
+    {
+      "key": "roof",
+      "name": "淺灰平屋面",
+      "srgb": "#C6C9C1",
+      "triangles": 4
+    },
+    {
+      "key": "base",
+      "name": "灰米色展示底座",
+      "srgb": "#918F84",
+      "triangles": 21
+    }
+  ],
+  "blender_exact_geometry_and_materials": true
+}

@@ -1,0 +1,64 @@
+{
+  "source": "../model.stl",
+  "source_sha256": "f1e586531c9708c85209865b6c55d1b2171febbb47748c910703738aff8f3159",
+  "vertex_count": 2127,
+  "triangle_count": 4322,
+  "bounding_box_mm": [
+    [
+      -57.0,
+      -75.0,
+      0.0
+    ],
+    [
+      57.0,
+      75.0,
+      130.25
+    ]
+  ],
+  "3mf_exact_geometry_and_materials": true,
+  "materials": [
+    {
+      "key": "gray_wall",
+      "name": "灰色混凝土牆面",
+      "srgb": "#A09E95",
+      "triangles": 2947
+    },
+    {
+      "key": "brick",
+      "name": "低層赤褐磚牆",
+      "srgb": "#93584A",
+      "triangles": 623
+    },
+    {
+      "key": "glass",
+      "name": "深灰綠窗面",
+      "srgb": "#46585A",
+      "triangles": 174
+    },
+    {
+      "key": "red_tiles",
+      "name": "前段斜簷赤褐瓦",
+      "srgb": "#8A5546",
+      "triangles": 163
+    },
+    {
+      "key": "roof_gray",
+      "name": "平頂與頂部壓邊灰",
+      "srgb": "#70746F",
+      "triangles": 197
+    },
+    {
+      "key": "stair",
+      "name": "側階灰石色",
+      "srgb": "#9C9B91",
+      "triangles": 137
+    },
+    {
+      "key": "base",
+      "name": "底座灰石色",
+      "srgb": "#6A706D",
+      "triangles": 81
+    }
+  ],
+  "blender_exact_geometry_and_materials": true
+}

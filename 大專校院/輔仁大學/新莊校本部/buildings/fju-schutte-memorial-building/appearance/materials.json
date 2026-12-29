@@ -1,0 +1,82 @@
+{
+  "source": "../model.stl",
+  "source_sha256": "e08aa756aea159e31ef886529a822279082c6297f3233bf7213bf8cd0ba95792",
+  "vertex_count": 2328,
+  "triangle_count": 5000,
+  "bounding_box_mm": [
+    [
+      -75.0,
+      -55.0,
+      0.0
+    ],
+    [
+      75.0,
+      55.0,
+      127.0
+    ]
+  ],
+  "3mf_exact_geometry_and_materials": true,
+  "materials": [
+    {
+      "key": "rear_wall",
+      "name": "推定灰色外牆",
+      "srgb": "#92938D",
+      "triangles": 127
+    },
+    {
+      "key": "light_concrete",
+      "name": "淺灰混凝土與梯間面板",
+      "srgb": "#D5D5C9",
+      "triangles": 594
+    },
+    {
+      "key": "aggregate",
+      "name": "深灰石粒立面與立柱",
+      "srgb": "#656862",
+      "triangles": 121
+    },
+    {
+      "key": "glass",
+      "name": "藍灰玻璃",
+      "srgb": "#71868D",
+      "triangles": 1801
+    },
+    {
+      "key": "frames",
+      "name": "銀灰窗框",
+      "srgb": "#B6BEBD",
+      "triangles": 1927
+    },
+    {
+      "key": "spandrel",
+      "name": "灰綠窗下不透明板",
+      "srgb": "#9CA7A3",
+      "triangles": 184
+    },
+    {
+      "key": "theatre_glass",
+      "name": "劇場入口灰藍玻璃",
+      "srgb": "#526B70",
+      "triangles": 107
+    },
+    {
+      "key": "theatre_yellow",
+      "name": "入口左側暖黃色飾面",
+      "srgb": "#CCA137",
+      "triangles": 5
+    },
+    {
+      "key": "roof",
+      "name": "推定灰色屋面",
+      "srgb": "#898B84",
+      "triangles": 50
+    },
+    {
+      "key": "base",
+      "name": "模型底座與石階",
+      "srgb": "#666F72",
+      "triangles": 84
+    }
+  ],
+  "blender_exact_geometry_and_materials": true
+}

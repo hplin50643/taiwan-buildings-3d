@@ -1,0 +1,52 @@
+{
+  "source": "../model.stl",
+  "source_sha256": "8aefad73da780372f931e0d8f164299745f645cc72b10f819a14152f52e117c2",
+  "vertex_count": 1648,
+  "triangle_count": 3292,
+  "bounding_box_mm": [
+    [
+      -75.0,
+      -74.0,
+      0.0
+    ],
+    [
+      75.0,
+      74.0,
+      67.30000305175781
+    ]
+  ],
+  "3mf_exact_geometry_and_materials": true,
+  "materials": [
+    {
+      "key": "wall",
+      "name": "示意暖陶土外牆",
+      "srgb": "#AB7A60",
+      "triangles": 2182
+    },
+    {
+      "key": "slab",
+      "name": "示意淺灰混凝土樓板與簷口",
+      "srgb": "#C8C5B9",
+      "triangles": 736
+    },
+    {
+      "key": "glass",
+      "name": "示意中性深灰開口",
+      "srgb": "#56605D",
+      "triangles": 212
+    },
+    {
+      "key": "roof",
+      "name": "示意中性灰屋面",
+      "srgb": "#A0A299",
+      "triangles": 58
+    },
+    {
+      "key": "base",
+      "name": "灰米色展示底座",
+      "srgb": "#979588",
+      "triangles": 104
+    }
+  ],
+  "blender_exact_geometry_and_materials": true
+}

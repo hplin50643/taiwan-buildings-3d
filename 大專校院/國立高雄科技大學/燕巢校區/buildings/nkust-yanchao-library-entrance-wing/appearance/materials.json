@@ -1,0 +1,58 @@
+{
+  "source": "../model.stl",
+  "source_sha256": "f48bb9f5476d072c0e403f7f63c055ad6ce9d68733de79c3a492e7368426378e",
+  "vertex_count": 2490,
+  "triangle_count": 5088,
+  "bounding_box_mm": [
+    [
+      -75.0,
+      -43.0,
+      0.0
+    ],
+    [
+      75.0,
+      43.0,
+      86.5
+    ]
+  ],
+  "3mf_exact_geometry_and_materials": true,
+  "materials": [
+    {
+      "key": "brick",
+      "name": "暖紅褐色磚面",
+      "srgb": "#AE8474",
+      "triangles": 432
+    },
+    {
+      "key": "frame",
+      "name": "淺灰白立面框與柱",
+      "srgb": "#CCCBC3",
+      "triangles": 2770
+    },
+    {
+      "key": "fin",
+      "name": "棕褐色立面豎片",
+      "srgb": "#946C5D",
+      "triangles": 672
+    },
+    {
+      "key": "glazing",
+      "name": "深藍灰玻璃",
+      "srgb": "#476672",
+      "triangles": 188
+    },
+    {
+      "key": "roof",
+      "name": "推定暖灰屋面",
+      "srgb": "#83807A",
+      "triangles": 582
+    },
+    {
+      "key": "base",
+      "name": "灰色展示底座",
+      "srgb": "#8C8980",
+      "triangles": 444
+    }
+  ],
+  "blender_exact_geometry_and_materials": true
+}

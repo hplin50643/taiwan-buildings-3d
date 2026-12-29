@@ -1,0 +1,76 @@
+{
+  "source": "../model.stl",
+  "source_sha256": "8ae3f5c554f88fe7cdcf4cfe240e81ddc40b00daecdd2796d787434f0f81f966",
+  "vertex_count": 3901,
+  "triangle_count": 7798,
+  "bounding_box_mm": [
+    [
+      -75.0,
+      -70.0,
+      0.0
+    ],
+    [
+      75.0,
+      70.0,
+      38.400001525878906
+    ]
+  ],
+  "3mf_exact_geometry_and_materials": true,
+  "materials": [
+    {
+      "key": "brick",
+      "name": "低彩度磚紅外牆",
+      "srgb": "#9C574A",
+      "triangles": 5665
+    },
+    {
+      "key": "concrete",
+      "name": "灰色樓板帶與屋簷",
+      "srgb": "#8E9691",
+      "triangles": 1190
+    },
+    {
+      "key": "glazing",
+      "name": "灰藍窗面",
+      "srgb": "#4E6567",
+      "triangles": 301
+    },
+    {
+      "key": "portal",
+      "name": "門廊淺石色",
+      "srgb": "#BDB5A4",
+      "triangles": 202
+    },
+    {
+      "key": "vehicle_opening",
+      "name": "低坡端深灰車道凹面",
+      "srgb": "#454847",
+      "triangles": 2
+    },
+    {
+      "key": "solar",
+      "name": "光電板深藍灰",
+      "srgb": "#344652",
+      "triangles": 24
+    },
+    {
+      "key": "solar_frame",
+      "name": "光電棚架灰",
+      "srgb": "#737E80",
+      "triangles": 42
+    },
+    {
+      "key": "skylight",
+      "name": "採光曲帶灰藍近似",
+      "srgb": "#93A4A6",
+      "triangles": 169
+    },
+    {
+      "key": "base",
+      "name": "模型底座與入口坪面",
+      "srgb": "#767972",
+      "triangles": 203
+    }
+  ],
+  "blender_exact_geometry_and_materials": true
+}

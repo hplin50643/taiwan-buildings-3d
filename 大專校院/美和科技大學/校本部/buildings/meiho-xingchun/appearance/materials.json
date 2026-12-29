@@ -1,0 +1,64 @@
+{
+  "source": "../model.stl",
+  "source_sha256": "77ac8506e6577254624b74c66f60b73cc91ab90a7ae540ce38bdecd3aa7ffd8e",
+  "vertex_count": 4400,
+  "triangle_count": 8836,
+  "bounding_box_mm": [
+    [
+      -75.0,
+      -53.0,
+      0.0
+    ],
+    [
+      75.0,
+      53.0,
+      145.0
+    ]
+  ],
+  "3mf_exact_geometry_and_materials": true,
+  "materials": [
+    {
+      "key": "cream",
+      "name": "米黃淺色主牆",
+      "srgb": "#D4C7AA",
+      "triangles": 6536
+    },
+    {
+      "key": "green_glass",
+      "name": "灰綠玻璃",
+      "srgb": "#507B77",
+      "triangles": 222
+    },
+    {
+      "key": "window_frames",
+      "name": "淺灰鋁窗框",
+      "srgb": "#B9BDB1",
+      "triangles": 1085
+    },
+    {
+      "key": "gallery",
+      "name": "陽台內側暖灰",
+      "srgb": "#A69D86",
+      "triangles": 66
+    },
+    {
+      "key": "stone",
+      "name": "入口石色墩柱近似",
+      "srgb": "#A99B83",
+      "triangles": 428
+    },
+    {
+      "key": "roof",
+      "name": "屋冠與平台淺灰近似",
+      "srgb": "#A8ADA4",
+      "triangles": 357
+    },
+    {
+      "key": "base",
+      "name": "底座與階步灰",
+      "srgb": "#777B71",
+      "triangles": 142
+    }
+  ],
+  "blender_exact_geometry_and_materials": true
+}

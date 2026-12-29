@@ -1,0 +1,52 @@
+{
+  "source": "../model.stl",
+  "source_sha256": "75062254be433a2dd1033f3e10f23556e2873a9cd93a701746b642aba4a67817",
+  "vertex_count": 1301,
+  "triangle_count": 2614,
+  "bounding_box_mm": [
+    [
+      -75.0,
+      -53.0,
+      0.0
+    ],
+    [
+      75.0,
+      53.0,
+      77.5999984741211
+    ]
+  ],
+  "3mf_exact_geometry_and_materials": true,
+  "materials": [
+    {
+      "key": "wall",
+      "name": "同校區淺褐牆面示意",
+      "srgb": "#BDA88D",
+      "triangles": 1914
+    },
+    {
+      "key": "trim",
+      "name": "柱列與陽台淺暖灰",
+      "srgb": "#CAC2B3",
+      "triangles": 278
+    },
+    {
+      "key": "recess",
+      "name": "門窗與陽台凹處中性灰",
+      "srgb": "#595D5C",
+      "triangles": 237
+    },
+    {
+      "key": "roof",
+      "name": "坡屋面中性灰褐",
+      "srgb": "#716B63",
+      "triangles": 60
+    },
+    {
+      "key": "base",
+      "name": "展示底座",
+      "srgb": "#696D65",
+      "triangles": 125
+    }
+  ],
+  "blender_exact_geometry_and_materials": true
+}

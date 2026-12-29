@@ -73,6 +73,19 @@ python tools/validate_readme_galleries.py --root .
 
 `docs/display/table-thumbnails/sources.json` 記錄衍生縮圖的來源及雜湊。同一來源可在多頁共用縮圖，尺寸已符合的圖可沿用原檔。舊版預覽會優先讀取經校驗的無失真 WebP，或從本機 Git 固定版本讀取原圖。本機缺少固定版本時，可用 `--fetch-pinned-images` 讀取該版本的 GitHub 圖片。更新後以 GitHub 的一般與窄螢幕版面檢查欄寬、縮圖及較長的標題。
 
+## 既有模型補色
+
+每棟的 `appearance/colors.py` 定義色票和逐面分區，`appearance/README.md` 記錄照片、材質資料與推定部位。產生器使用原有 `model.stl` 與 `scene.blend`，輸出彩色 3MF、Blender 場景和三個視角的 WebP。3MF 重讀後逐面核對座標與材質，Blender 按原面座標配對，再核對材質指派。
+
+補色需要 NumPy、支援 WebP 的 Pillow，以及能讀取原場景的 Blender。從儲存庫根目錄執行，可一次指定多個已備妥色票的套件。
+
+```sh
+python tools/color_existing_model.py --blender /path/to/blender \
+  "國家衛生研究院竹南院區/buildings/zhunan-family-dorm"
+```
+
+`appearance/materials.json` 記錄原 STL 雜湊、三角面數和各材質使用面數。實景只能支持部分側背時，配色說明會標明推定區。若缺乏本棟可辨色的實景，使用同期同地的比較建築時會列出名稱、來源與適用範圍。
+
 ## 稀疏 checkout
 
 工具自動禁止 Git lazy fetch，避免為少量文字下載大量模型歷史。完整 Git index 用於路徑核對；未落地的 README 可從 Git 已有物件讀取。缺文字時可提供同版本 UTF-8 JSON `{ "repo/path/README.md": "原文" }`：

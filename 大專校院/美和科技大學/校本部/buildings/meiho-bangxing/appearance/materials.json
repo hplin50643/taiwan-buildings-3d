@@ -1,0 +1,58 @@
+{
+  "source": "../model.stl",
+  "source_sha256": "8684aa20155cba3c729553892821e0377fcfe83393f3c6ffb8f6a8ca4413516f",
+  "vertex_count": 1630,
+  "triangle_count": 3268,
+  "bounding_box_mm": [
+    [
+      -75.0,
+      -42.5,
+      0.0
+    ],
+    [
+      75.0,
+      42.5,
+      76.0
+    ]
+  ],
+  "3mf_exact_geometry_and_materials": true,
+  "materials": [
+    {
+      "key": "wall",
+      "name": "推定暖淺灰牆面",
+      "srgb": "#BBB7AB",
+      "triangles": 1913
+    },
+    {
+      "key": "red",
+      "name": "低樓層赤褐牆板",
+      "srgb": "#9E5D50",
+      "triangles": 125
+    },
+    {
+      "key": "pale_columns",
+      "name": "淺色立柱與簷帶",
+      "srgb": "#D4D3C9",
+      "triangles": 210
+    },
+    {
+      "key": "glazing",
+      "name": "深灰藍窗面與門洞",
+      "srgb": "#53696D",
+      "triangles": 518
+    },
+    {
+      "key": "roof",
+      "name": "推定中灰屋頂與雨遮",
+      "srgb": "#858A84",
+      "triangles": 382
+    },
+    {
+      "key": "base",
+      "name": "中性灰底座與階步",
+      "srgb": "#717773",
+      "triangles": 120
+    }
+  ],
+  "blender_exact_geometry_and_materials": true
+}

@@ -1,0 +1,52 @@
+{
+  "source": "../model.stl",
+  "source_sha256": "a58fbb72cc91c3b083562267784816338b2f8ad5ed8e5459eb1eb53a5554b998",
+  "vertex_count": 4356,
+  "triangle_count": 9116,
+  "bounding_box_mm": [
+    [
+      -75.0,
+      -60.0,
+      0.0
+    ],
+    [
+      75.0,
+      60.0,
+      97.0
+    ]
+  ],
+  "3mf_exact_geometry_and_materials": true,
+  "materials": [
+    {
+      "key": "wall",
+      "name": "暖磚褐牆面（示意）",
+      "srgb": "#A47666",
+      "triangles": 5165
+    },
+    {
+      "key": "concrete",
+      "name": "淺暖灰格柵與樓板（示意）",
+      "srgb": "#D7D0C3",
+      "triangles": 2917
+    },
+    {
+      "key": "glazing",
+      "name": "灰藍玻璃（示意）",
+      "srgb": "#576B72",
+      "triangles": 868
+    },
+    {
+      "key": "roof",
+      "name": "灰褐屋面（推定）",
+      "srgb": "#898078",
+      "triangles": 60
+    },
+    {
+      "key": "base",
+      "name": "灰色底座（模型用）",
+      "srgb": "#A29E95",
+      "triangles": 106
+    }
+  ],
+  "blender_exact_geometry_and_materials": true
+}

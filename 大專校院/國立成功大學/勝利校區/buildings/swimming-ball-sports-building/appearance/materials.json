@@ -1,0 +1,64 @@
+{
+  "source": "../model.stl",
+  "source_sha256": "f8db6bdb77ad48e31883c7ef9e3c8d787bedf7a935e239c466bc41d3fb2d73f9",
+  "vertex_count": 1016,
+  "triangle_count": 2044,
+  "bounding_box_mm": [
+    [
+      -75.0,
+      -75.0,
+      0.0
+    ],
+    [
+      75.0,
+      75.0,
+      87.0
+    ]
+  ],
+  "3mf_exact_geometry_and_materials": true,
+  "materials": [
+    {
+      "key": "wall",
+      "name": "淺暖灰外牆與高框架",
+      "srgb": "#D7D5CA",
+      "triangles": 949
+    },
+    {
+      "key": "louver",
+      "name": "深灰水平百葉",
+      "srgb": "#6A706D",
+      "triangles": 768
+    },
+    {
+      "key": "screen",
+      "name": "百葉後方深灰底面",
+      "srgb": "#474D4B",
+      "triangles": 152
+    },
+    {
+      "key": "glass",
+      "name": "灰藍玻璃與開口凹面",
+      "srgb": "#475458",
+      "triangles": 32
+    },
+    {
+      "key": "fin",
+      "name": "淺灰直向遮陽構件",
+      "srgb": "#BCBFB6",
+      "triangles": 71
+    },
+    {
+      "key": "roof",
+      "name": "推定中性屋面",
+      "srgb": "#AAAFA7",
+      "triangles": 50
+    },
+    {
+      "key": "base",
+      "name": "展示底座",
+      "srgb": "#868984",
+      "triangles": 22
+    }
+  ],
+  "blender_exact_geometry_and_materials": true
+}

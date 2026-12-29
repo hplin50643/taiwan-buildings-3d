@@ -1,0 +1,46 @@
+{
+  "source": "../model.stl",
+  "source_sha256": "c9d36af97f573777e8c8c1c230f723abe13cfcd8632d3f29507951ccefa5a9fd",
+  "vertex_count": 2618,
+  "triangle_count": 5268,
+  "bounding_box_mm": [
+    [
+      -75.0,
+      -56.0,
+      0.0
+    ],
+    [
+      75.0,
+      56.0,
+      47.79999923706055
+    ]
+  ],
+  "3mf_exact_geometry_and_materials": true,
+  "materials": [
+    {
+      "key": "shell",
+      "name": "銀灰鍍鋅浪板弧殼",
+      "srgb": "#BDC5C3",
+      "triangles": 1898
+    },
+    {
+      "key": "steel",
+      "name": "灰色外肋與鋼構",
+      "srgb": "#777F7E",
+      "triangles": 3092
+    },
+    {
+      "key": "deck",
+      "name": "示意暖褐木平台與踏步",
+      "srgb": "#9A7657",
+      "triangles": 40
+    },
+    {
+      "key": "base",
+      "name": "灰米色展示底座",
+      "srgb": "#928D7F",
+      "triangles": 238
+    }
+  ],
+  "blender_exact_geometry_and_materials": true
+}

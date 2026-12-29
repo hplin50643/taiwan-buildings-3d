@@ -1,5 +1,54 @@
 # 國衛院竹南院區有眷宿舍｜現版外觀預覽
 
+## 模型預覽
+
+### 彩色外觀與下載
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+前斜視
+
+</th>
+<th width="33.33%" align="center">
+
+後斜視
+
+</th>
+<th width="33.33%" align="center">
+
+正立面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="../appearance/previews/front.webp" alt="彩色模型前斜視" width="240">](../appearance/previews/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../appearance/previews/rear.webp" alt="彩色模型後斜視" width="240">](../appearance/previews/rear.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="../appearance/previews/elevation.webp" alt="彩色模型正立面" width="240">](../appearance/previews/elevation.webp)
+
+</td>
+</tr>
+</tbody>
+</table>
+
+[彩色 3MF](../appearance/model.3mf) · [彩色 Blender](../appearance/scene.blend) · [配色依據與推定部位](../appearance/README.md)
+
+公開照片能辨識的構件依實景配色，未入鏡的側背構件按相同材質延續。各角度的證據與推定分區見配色說明。
+
 | 模型預覽 | 模型預覽 | 模型預覽 |
 | :---: | :---: | :---: |
 | [![正面](front-current-640.webp)](front-current.webp)<br>正面斜視 | [![背面](rear-current-640.webp)](rear-current.webp)<br>背面斜視 | [![正立面](elevation-current-640.webp)](elevation-current.webp)<br>正立面 |

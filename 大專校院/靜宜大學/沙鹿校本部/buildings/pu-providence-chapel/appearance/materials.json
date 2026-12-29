@@ -1,0 +1,64 @@
+{
+  "source": "../model.stl",
+  "source_sha256": "df84e1b7a4290b799082c7d2a2d23427fd6bb5cb3719ee2c82f73c152c84847b",
+  "vertex_count": 12999,
+  "triangle_count": 25994,
+  "bounding_box_mm": [
+    [
+      -57.0,
+      -75.0,
+      0.0
+    ],
+    [
+      57.0,
+      75.0,
+      75.19999694824219
+    ]
+  ],
+  "3mf_exact_geometry_and_materials": true,
+  "materials": [
+    {
+      "key": "wood",
+      "name": "紅棕木飾曲殼",
+      "srgb": "#A45234",
+      "triangles": 17355
+    },
+    {
+      "key": "white",
+      "name": "淺灰白外框與承台",
+      "srgb": "#E0E0D8",
+      "triangles": 3436
+    },
+    {
+      "key": "sky",
+      "name": "灰藍十字天窗",
+      "srgb": "#58747D",
+      "triangles": 3680
+    },
+    {
+      "key": "glass",
+      "name": "深灰藍窗面",
+      "srgb": "#354E57",
+      "triangles": 51
+    },
+    {
+      "key": "door",
+      "name": "暖金褐主入口",
+      "srgb": "#AC7E3B",
+      "triangles": 8
+    },
+    {
+      "key": "cross",
+      "name": "淡金白屋頂十字架",
+      "srgb": "#E1D9C1",
+      "triangles": 56
+    },
+    {
+      "key": "base",
+      "name": "灰米色展示地形",
+      "srgb": "#A3A396",
+      "triangles": 1408
+    }
+  ],
+  "blender_exact_geometry_and_materials": true
+}

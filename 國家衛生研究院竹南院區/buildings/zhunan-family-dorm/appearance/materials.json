@@ -1,0 +1,58 @@
+{
+  "source": "../model.stl",
+  "source_sha256": "3e3ac7f856b3f3d58ed064b4171a16461c9548ce71cd68168c35a97693eecc32",
+  "vertex_count": 2900,
+  "triangle_count": 5804,
+  "bounding_box_mm": [
+    [
+      -49.0,
+      -49.0,
+      0.0
+    ],
+    [
+      49.0,
+      49.0,
+      150.0
+    ]
+  ],
+  "3mf_exact_geometry_and_materials": true,
+  "materials": [
+    {
+      "key": "wall",
+      "name": "暖米灰外牆",
+      "srgb": "#C4B9A5",
+      "triangles": 4516
+    },
+    {
+      "key": "glass",
+      "name": "深灰綠玻璃與入口凹面",
+      "srgb": "#53605E",
+      "triangles": 470
+    },
+    {
+      "key": "frame",
+      "name": "淡米灰窗框",
+      "srgb": "#D7CFC1",
+      "triangles": 228
+    },
+    {
+      "key": "canopy",
+      "name": "深灰褐入口棚架",
+      "srgb": "#666350",
+      "triangles": 369
+    },
+    {
+      "key": "roof",
+      "name": "推定中性屋面",
+      "srgb": "#AAA496",
+      "triangles": 83
+    },
+    {
+      "key": "base",
+      "name": "展示底座",
+      "srgb": "#88877D",
+      "triangles": 138
+    }
+  ],
+  "blender_exact_geometry_and_materials": true
+}
