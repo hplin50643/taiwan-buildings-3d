@@ -1,0 +1,92 @@
+{
+  "source_3mf": {
+    "path": "appearance/tomatake-appearance.3mf",
+    "sha256": "1abf8d5ad092e150e2660c2080f770801d755146e0b872af60daabc570717d0a"
+  },
+  "source_blender": {
+    "path": "appearance/scene.blend",
+    "sha256": "a0211bb628b47bc5e00761289fa4a7040a99d6195c64dc0eb2001383efcf2ce1"
+  },
+  "triangle_count": 3982,
+  "vertex_count": 1813,
+  "recolored_triangles": 136,
+  "fallback_triangles_before": 876,
+  "fallback_triangles_after": 740,
+  "materials": [
+    {
+      "index": 0,
+      "name": "neutral_unseen",
+      "srgb": "#AAA79F",
+      "fallback": true,
+      "triangles_before": 876,
+      "triangles_after": 740
+    },
+    {
+      "index": 1,
+      "name": "warm_ochre_brick",
+      "srgb": "#A58B68",
+      "fallback": false,
+      "triangles_before": 493,
+      "triangles_after": 517
+    },
+    {
+      "index": 2,
+      "name": "light_gray_structure",
+      "srgb": "#ADB1A7",
+      "fallback": false,
+      "triangles_before": 858,
+      "triangles_after": 962
+    },
+    {
+      "index": 3,
+      "name": "dark_gray_window_frames",
+      "srgb": "#747B73",
+      "fallback": false,
+      "triangles_before": 1656,
+      "triangles_after": 1656
+    },
+    {
+      "index": 4,
+      "name": "muted_glazing",
+      "srgb": "#607770",
+      "fallback": false,
+      "triangles_before": 36,
+      "triangles_after": 36
+    },
+    {
+      "index": 5,
+      "name": "display_base",
+      "srgb": "#888C88",
+      "fallback": false,
+      "triangles_before": 63,
+      "triangles_after": 63
+    },
+    {
+      "index": 6,
+      "name": "推定・屋頂灰",
+      "srgb": "#85867D",
+      "fallback": false,
+      "triangles_before": 0,
+      "triangles_after": 8
+    }
+  ],
+  "transfers": [
+    {
+      "from": 0,
+      "to": 1,
+      "triangles": 24
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "triangles": 104
+    },
+    {
+      "from": 0,
+      "to": 6,
+      "triangles": 8
+    }
+  ],
+  "3mf_coordinates_face_order_and_materials_verified": true,
+  "blender_mesh_and_materials_verified": true
+}

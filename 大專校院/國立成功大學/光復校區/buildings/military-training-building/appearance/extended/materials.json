@@ -1,0 +1,92 @@
+{
+  "source_3mf": {
+    "path": "appearance/military-appearance.3mf",
+    "sha256": "bd44ba6a9ecbffb02910af599cf7a9141b00ef5027cadac047d4c3235858cc1b"
+  },
+  "source_blender": {
+    "path": "appearance/scene.blend",
+    "sha256": "635f80f10b4bdc612ba50b508a5bc8561aa6e28a70b3d49cc9f173daa728b008"
+  },
+  "triangle_count": 1360,
+  "vertex_count": 682,
+  "recolored_triangles": 400,
+  "fallback_triangles_before": 451,
+  "fallback_triangles_after": 51,
+  "materials": [
+    {
+      "index": 0,
+      "name": "neutral_unseen",
+      "srgb": "#AAA79F",
+      "fallback": true,
+      "triangles_before": 451,
+      "triangles_after": 51
+    },
+    {
+      "index": 1,
+      "name": "red_ochre_exterior",
+      "srgb": "#B74F38",
+      "fallback": false,
+      "triangles_before": 566,
+      "triangles_after": 888
+    },
+    {
+      "index": 2,
+      "name": "warm_white_corridor_and_rails",
+      "srgb": "#D0CCB8",
+      "fallback": false,
+      "triangles_before": 309,
+      "triangles_after": 361
+    },
+    {
+      "index": 3,
+      "name": "muted_short_end_glazing",
+      "srgb": "#84918D",
+      "fallback": false,
+      "triangles_before": 6,
+      "triangles_after": 6
+    },
+    {
+      "index": 4,
+      "name": "gray_entry_canopy",
+      "srgb": "#A9AAA0",
+      "fallback": false,
+      "triangles_before": 10,
+      "triangles_after": 10
+    },
+    {
+      "index": 5,
+      "name": "display_base",
+      "srgb": "#888C88",
+      "fallback": false,
+      "triangles_before": 18,
+      "triangles_after": 18
+    },
+    {
+      "index": 6,
+      "name": "inferred_low_hip_roof_gray",
+      "srgb": "#8C8880",
+      "fallback": false,
+      "triangles_before": 0,
+      "triangles_after": 26
+    }
+  ],
+  "transfers": [
+    {
+      "from": 0,
+      "to": 1,
+      "triangles": 322
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "triangles": 52
+    },
+    {
+      "from": 0,
+      "to": 6,
+      "triangles": 26
+    }
+  ],
+  "3mf_coordinates_face_order_and_materials_verified": true,
+  "blender_mesh_and_materials_verified": true
+}

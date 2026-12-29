@@ -1,0 +1,113 @@
+{
+  "source_3mf": {
+    "path": "appearance/nuum7-appearance.3mf",
+    "sha256": "094f88bcbf623571ab1eeae7a952ebb24ea6d0c087e3463f57316c0bb0d960aa"
+  },
+  "source_blender": {
+    "path": "appearance/scene.blend",
+    "sha256": "3157d03f7610734b6b37b7be4a3fb8f7e76a19b2eecdd3d0062502d61806a42a"
+  },
+  "triangle_count": 7778,
+  "vertex_count": 3859,
+  "recolored_triangles": 258,
+  "fallback_triangles_before": 2432,
+  "fallback_triangles_after": 2174,
+  "materials": [
+    {
+      "index": 0,
+      "name": "neutral_unknown",
+      "srgb": "#AAA79F",
+      "fallback": true,
+      "triangles_before": 2432,
+      "triangles_after": 2174
+    },
+    {
+      "index": 1,
+      "name": "gray_aggregate_wall",
+      "srgb": "#AFB1AB",
+      "fallback": false,
+      "triangles_before": 1758,
+      "triangles_after": 1884
+    },
+    {
+      "index": 2,
+      "name": "warm_pale_vertical_piers",
+      "srgb": "#D0CCBD",
+      "fallback": false,
+      "triangles_before": 1115,
+      "triangles_after": 1149
+    },
+    {
+      "index": 3,
+      "name": "muted_gray_blue_glazing",
+      "srgb": "#6B8088",
+      "fallback": false,
+      "triangles_before": 470,
+      "triangles_after": 510
+    },
+    {
+      "index": 4,
+      "name": "silver_roof_framework",
+      "srgb": "#A7B0B3",
+      "fallback": false,
+      "triangles_before": 1797,
+      "triangles_after": 1797
+    },
+    {
+      "index": 5,
+      "name": "confirmed_PV_tops",
+      "srgb": "#354F73",
+      "fallback": false,
+      "triangles_before": 176,
+      "triangles_after": 176
+    },
+    {
+      "index": 6,
+      "name": "turquoise_lift_panes",
+      "srgb": "#609AA7",
+      "fallback": false,
+      "triangles_before": 12,
+      "triangles_after": 12
+    },
+    {
+      "index": 7,
+      "name": "muted_green_lift_cap",
+      "srgb": "#7BA394",
+      "fallback": false,
+      "triangles_before": 18,
+      "triangles_after": 18
+    },
+    {
+      "index": 8,
+      "name": "推定・屋面低彩度灰",
+      "srgb": "#888A86",
+      "fallback": false,
+      "triangles_before": 0,
+      "triangles_after": 58
+    }
+  ],
+  "transfers": [
+    {
+      "from": 0,
+      "to": 1,
+      "triangles": 126
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "triangles": 34
+    },
+    {
+      "from": 0,
+      "to": 3,
+      "triangles": 40
+    },
+    {
+      "from": 0,
+      "to": 8,
+      "triangles": 58
+    }
+  ],
+  "3mf_coordinates_face_order_and_materials_verified": true,
+  "blender_mesh_and_materials_verified": true
+}

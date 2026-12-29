@@ -53,7 +53,7 @@
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../../../docs/display/table-thumbnails/d266771fb78c369922afb2ba.webp" alt="正面" width="220">](buildings/historical-artifacts-museum/README.md)<br>**國立成功大學｜歷史文物館**<br>[正面](buildings/historical-artifacts-museum/display/front.webp) · [背面](buildings/historical-artifacts-museum/display/rear.webp)<br>[說明與來源](buildings/historical-artifacts-museum/README.md) · [STL](buildings/historical-artifacts-museum/model.stl)
+[<img src="buildings/historical-artifacts-museum/appearance/extended/previews/front.webp" alt="正面" width="220">](buildings/historical-artifacts-museum/README.md)<br>**國立成功大學｜歷史文物館**<br>[正面](buildings/historical-artifacts-museum/display/front.webp) · [背面](buildings/historical-artifacts-museum/display/rear.webp)<br>[說明與來源](buildings/historical-artifacts-museum/README.md) · [STL](buildings/historical-artifacts-museum/model.stl)
 
 </td>
 </tr>
@@ -87,7 +87,7 @@
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../../../docs/display/table-thumbnails/71ec6073e0e52107ba96d9be.webp" alt="正面" width="220">](buildings/military-training-building/README.md)<br>**國立成功大學｜軍訓大樓**<br>[正面](buildings/military-training-building/display/front.webp) · [背面](buildings/military-training-building/display/rear.webp)<br>[說明與來源](buildings/military-training-building/README.md) · [STL](buildings/military-training-building/model.stl)
+[<img src="buildings/military-training-building/appearance/extended/previews/front.webp" alt="正面" width="220">](buildings/military-training-building/README.md)<br>**國立成功大學｜軍訓大樓**<br>[正面](buildings/military-training-building/display/front.webp) · [背面](buildings/military-training-building/display/rear.webp)<br>[說明與來源](buildings/military-training-building/README.md) · [STL](buildings/military-training-building/model.stl)
 
 </td>
 </tr>

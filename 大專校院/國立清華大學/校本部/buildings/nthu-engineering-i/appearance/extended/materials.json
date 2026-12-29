@@ -1,0 +1,81 @@
+{
+  "source_3mf": {
+    "path": "appearance.3mf",
+    "sha256": "ee3efa46fb9e1e660f270d81bb223d6b4115c0917021d002dee1d3fbe79ffc99"
+  },
+  "source_blender": {
+    "path": "scene.blend",
+    "sha256": "8a509341a12f747a977bf1e29bf6415616e6b74354d4616f740fd822650a5eea"
+  },
+  "triangle_count": 6520,
+  "vertex_count": 3262,
+  "recolored_triangles": 6337,
+  "fallback_triangles_before": 6444,
+  "fallback_triangles_after": 107,
+  "materials": [
+    {
+      "index": 0,
+      "name": "Observed framefront and inferred same-frame returns offwhite",
+      "srgb": "#D4D1C5",
+      "fallback": false,
+      "triangles_before": 76,
+      "triangles_after": 234
+    },
+    {
+      "index": 1,
+      "name": "UNVERIFIED mixedwalls windows tower curvedwing roof neutral",
+      "srgb": "#B8BAB5",
+      "fallback": true,
+      "triangles_before": 6444,
+      "triangles_after": 107
+    },
+    {
+      "index": 2,
+      "name": "inferred_pale_rose_masonry",
+      "srgb": "#C6A097",
+      "fallback": false,
+      "triangles_before": 0,
+      "triangles_after": 5579
+    },
+    {
+      "index": 3,
+      "name": "inferred_muted_glazing",
+      "srgb": "#65777C",
+      "fallback": false,
+      "triangles_before": 0,
+      "triangles_after": 536
+    },
+    {
+      "index": 4,
+      "name": "inferred_roof_gray",
+      "srgb": "#909A97",
+      "fallback": false,
+      "triangles_before": 0,
+      "triangles_after": 64
+    }
+  ],
+  "transfers": [
+    {
+      "from": 1,
+      "to": 0,
+      "triangles": 158
+    },
+    {
+      "from": 1,
+      "to": 2,
+      "triangles": 5579
+    },
+    {
+      "from": 1,
+      "to": 3,
+      "triangles": 536
+    },
+    {
+      "from": 1,
+      "to": 4,
+      "triangles": 64
+    }
+  ],
+  "3mf_coordinates_face_order_and_materials_verified": true,
+  "blender_mesh_and_materials_verified": true
+}

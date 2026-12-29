@@ -57,7 +57,7 @@
 <tr>
 <td width="33.33%" align="center">
 
-[<img src="../../docs/display/table-thumbnails/13995ddf69515f6091727836.webp" alt="八甲校區 A2｜理工學院二館實際模型正面" width="220">](buildings/bajia-a2-science-engineering-2/README.md)<br>**[八甲校區 A2｜理工學院二館](buildings/bajia-a2-science-engineering-2/README.md)**
+[<img src="buildings/bajia-a2-science-engineering-2/appearance/extended/previews/front.webp" alt="八甲校區 A2｜理工學院二館實際模型正面" width="220">](buildings/bajia-a2-science-engineering-2/README.md)<br>**[八甲校區 A2｜理工學院二館](buildings/bajia-a2-science-engineering-2/README.md)**
 
 </td>
 <td width="33.33%" align="center">
@@ -79,12 +79,12 @@
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../../docs/display/table-thumbnails/4d893b4ef10c0da79280b11b.webp" alt="光電館實際模型正面" width="220">](buildings/bajia-b3-photonics-engineering/display/README.md)<br>**[八甲校區 B3｜光電館](buildings/bajia-b3-photonics-engineering/display/README.md)**
+[<img src="buildings/bajia-b3-photonics-engineering/appearance/extended/previews/front.webp" alt="光電館實際模型正面" width="220">](buildings/bajia-b3-photonics-engineering/README.md)<br>**[八甲校區 B3｜光電館](buildings/bajia-b3-photonics-engineering/README.md)**
 
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../../docs/display/table-thumbnails/f159a4bca6ea759d14a449e0.webp" alt="八甲校區 B4 資訊工程館：正面" width="220">](buildings/bajia-b4-computer-science/display/README.md)<br>**[八甲校區 B4 資訊工程館](buildings/bajia-b4-computer-science/)**
+[<img src="buildings/bajia-b4-computer-science/appearance/extended/previews/front.webp" alt="八甲校區 B4 資訊工程館：正面" width="220">](buildings/bajia-b4-computer-science/README.md)<br>**[八甲校區 B4 資訊工程館](buildings/bajia-b4-computer-science/)**
 
 </td>
 </tr>
@@ -130,12 +130,12 @@
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../../docs/display/table-thumbnails/cb80b45cdddc56db36cd3cbc.webp" alt="第一宿舍（水雲樓）：正面" width="220">](buildings/erping-m1-shuiyun-dorm/README.md)<br>**[第一宿舍（水雲樓）](buildings/erping-m1-shuiyun-dorm/)**
+[<img src="buildings/erping-m1-shuiyun-dorm/appearance/extended/previews/front.webp" alt="第一宿舍（水雲樓）：正面" width="220">](buildings/erping-m1-shuiyun-dorm/README.md)<br>**[第一宿舍（水雲樓）](buildings/erping-m1-shuiyun-dorm/)**
 
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../../docs/display/table-thumbnails/fbb3e58c12918fa1096f4e9d.webp" alt="第二宿舍（紅夢樓）：正面" width="220">](buildings/erping-m2-hongmeng-dorm/README.md)<br>**[第二宿舍（紅夢樓）](buildings/erping-m2-hongmeng-dorm/)**
+[<img src="buildings/erping-m2-hongmeng-dorm/appearance/extended/previews/front.webp" alt="第二宿舍（紅夢樓）：正面" width="220">](buildings/erping-m2-hongmeng-dorm/README.md)<br>**[第二宿舍（紅夢樓）](buildings/erping-m2-hongmeng-dorm/)**
 
 </td>
 </tr>
@@ -147,7 +147,7 @@
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../../docs/display/table-thumbnails/21fdf207c229705005c5b065.webp" alt="第四宿舍（霽齋樓）：正面" width="220">](buildings/erping-m4-jizhai-dorm/display/README.md)<br>**[第四宿舍（霽齋樓）](buildings/erping-m4-jizhai-dorm/display/README.md)**
+[<img src="buildings/erping-m4-jizhai-dorm/appearance/extended/previews/front.webp" alt="第四宿舍（霽齋樓）：正面" width="220">](buildings/erping-m4-jizhai-dorm/README.md)<br>**[第四宿舍（霽齋樓）](buildings/erping-m4-jizhai-dorm/README.md)**
 
 </td>
 <td width="33.33%" align="center">
@@ -164,19 +164,19 @@
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../../docs/display/table-thumbnails/cabf057f2a6ffba224c385ec.webp" alt="二坪山 M7 第七宿舍（雙電樓）：正面" width="220">](buildings/erping-m7-shuangdian-dorm/README.md)<br>**[二坪山 M7 第七宿舍（雙電樓）](buildings/erping-m7-shuangdian-dorm/)**
+[<img src="buildings/erping-m7-shuangdian-dorm/appearance/extended/previews/front.webp" alt="二坪山 M7 第七宿舍（雙電樓）：正面" width="220">](buildings/erping-m7-shuangdian-dorm/README.md)<br>**[二坪山 M7 第七宿舍（雙電樓）](buildings/erping-m7-shuangdian-dorm/)**
 
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../../docs/display/table-thumbnails/e39291b8e824f382f5c2458c.webp" alt="二坪山 M8 第八宿舍（國鼎館）：正面" width="220">](buildings/erping-m8-kuoting-dorm/display/README.md)<br>**[二坪山 M8 第八宿舍（國鼎館）](buildings/erping-m8-kuoting-dorm/)**
+[<img src="buildings/erping-m8-kuoting-dorm/appearance/extended/previews/front.webp" alt="二坪山 M8 第八宿舍（國鼎館）：正面" width="220">](buildings/erping-m8-kuoting-dorm/README.md)<br>**[二坪山 M8 第八宿舍（國鼎館）](buildings/erping-m8-kuoting-dorm/)**
 
 </td>
 </tr>
 <tr>
 <td width="33.33%" align="center">
 
-[<img src="../../docs/display/table-thumbnails/0dab0303bf25dc5aaa48334c.webp" alt="八甲 M10 第十宿舍＋M11 第十一宿舍（連通建築群）：正面" width="220">](buildings/bajia-m10-m11-dorm-complex/display/README.md)<br>**[八甲 M10 第十宿舍＋M11 第十一宿舍（連通建築群）](buildings/bajia-m10-m11-dorm-complex/display/README.md)**
+[<img src="buildings/bajia-m10-m11-dorm-complex/appearance/extended/previews/front.webp" alt="八甲 M10 第十宿舍＋M11 第十一宿舍（連通建築群）：正面" width="220">](buildings/bajia-m10-m11-dorm-complex/README.md)<br>**[八甲 M10 第十宿舍＋M11 第十一宿舍（連通建築群）](buildings/bajia-m10-m11-dorm-complex/README.md)**
 
 </td>
 <td width="33.33%" align="center">
@@ -227,7 +227,7 @@
 <tr>
 <td width="33.33%" align="center">
 
-[<img src="../../docs/display/table-thumbnails/8c11b42b9c58b9068ffbec59.webp" alt="二坪山蓮荷水世界游泳館：正面" width="220">](buildings/erping-s1-lotus-aquatic-center/display/README.md)<br>**[二坪山蓮荷水世界游泳館](buildings/erping-s1-lotus-aquatic-center/display/README.md)**
+[<img src="buildings/erping-s1-lotus-aquatic-center/appearance/extended/previews/front.webp" alt="二坪山蓮荷水世界游泳館：正面" width="220">](buildings/erping-s1-lotus-aquatic-center/README.md)<br>**[二坪山蓮荷水世界游泳館](buildings/erping-s1-lotus-aquatic-center/README.md)**
 
 </td>
 <td width="33.33%" align="center">

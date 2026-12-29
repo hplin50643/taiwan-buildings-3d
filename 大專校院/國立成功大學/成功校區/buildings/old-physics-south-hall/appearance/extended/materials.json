@@ -1,0 +1,118 @@
+{
+  "source_3mf": {
+    "path": "appearance/physics-appearance.3mf",
+    "sha256": "c2d4d5a7312b6faad4a8e805570b46fe2b76cee3a1fa8bc8d633e613477837a9"
+  },
+  "source_blender": {
+    "path": "appearance/scene.blend",
+    "sha256": "6a120d328ec5fc7829bbc61adb06519b63d5419b68d9d6e785aba83a048d69bd"
+  },
+  "triangle_count": 2436,
+  "vertex_count": 1220,
+  "recolored_triangles": 542,
+  "fallback_triangles_before": 542,
+  "fallback_triangles_after": 0,
+  "materials": [
+    {
+      "index": 0,
+      "name": "neutral_unseen",
+      "srgb": "#AAA79F",
+      "fallback": true,
+      "triangles_before": 542,
+      "triangles_after": 0
+    },
+    {
+      "index": 1,
+      "name": "redbrown_brick",
+      "srgb": "#AB775E",
+      "fallback": false,
+      "triangles_before": 439,
+      "triangles_after": 625
+    },
+    {
+      "index": 2,
+      "name": "pale_warm_gray_eaves",
+      "srgb": "#BEB9A5",
+      "fallback": false,
+      "triangles_before": 4,
+      "triangles_after": 56
+    },
+    {
+      "index": 3,
+      "name": "teal_green_frames_and_door",
+      "srgb": "#528F7C",
+      "fallback": false,
+      "triangles_before": 1160,
+      "triangles_after": 1400
+    },
+    {
+      "index": 4,
+      "name": "muted_glazing_proxy",
+      "srgb": "#6E8483",
+      "fallback": false,
+      "triangles_before": 224,
+      "triangles_after": 284
+    },
+    {
+      "index": 5,
+      "name": "warm_ochre_canopy",
+      "srgb": "#A48C66",
+      "fallback": false,
+      "triangles_before": 10,
+      "triangles_after": 10
+    },
+    {
+      "index": 6,
+      "name": "gray_entry_steps",
+      "srgb": "#969B94",
+      "fallback": false,
+      "triangles_before": 33,
+      "triangles_after": 33
+    },
+    {
+      "index": 7,
+      "name": "display_base",
+      "srgb": "#888C88",
+      "fallback": false,
+      "triangles_before": 22,
+      "triangles_after": 22
+    },
+    {
+      "index": 8,
+      "name": "front_roof_graybrown_background_approximation",
+      "srgb": "#79776D",
+      "fallback": false,
+      "triangles_before": 2,
+      "triangles_after": 6
+    }
+  ],
+  "transfers": [
+    {
+      "from": 0,
+      "to": 1,
+      "triangles": 186
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "triangles": 52
+    },
+    {
+      "from": 0,
+      "to": 3,
+      "triangles": 240
+    },
+    {
+      "from": 0,
+      "to": 4,
+      "triangles": 60
+    },
+    {
+      "from": 0,
+      "to": 8,
+      "triangles": 4
+    }
+  ],
+  "3mf_coordinates_face_order_and_materials_verified": true,
+  "blender_mesh_and_materials_verified": true
+}

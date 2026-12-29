@@ -1,0 +1,81 @@
+{
+  "source_3mf": {
+    "path": "appearance.3mf",
+    "sha256": "62740d31ee7a8bdbedeb7479f4ee4deda40331cacc841b5c4aba7e461ea47c89"
+  },
+  "source_blender": {
+    "path": "scene.blend",
+    "sha256": "52a5851f9cd3e718b03930e99c0e3b2b0e54327189ceb08f68a9b0fe15210018"
+  },
+  "triangle_count": 2924,
+  "vertex_count": 1454,
+  "recolored_triangles": 2624,
+  "fallback_triangles_before": 2700,
+  "fallback_triangles_after": 76,
+  "materials": [
+    {
+      "index": 0,
+      "name": "Pre-renovation pale trim; bounded return continuity inferred",
+      "srgb": "#D3D0C5",
+      "fallback": false,
+      "triangles_before": 224,
+      "triangles_after": 771
+    },
+    {
+      "index": 1,
+      "name": "UNVERIFIED mixed pink walls glazing stairs roof neutral",
+      "srgb": "#B8BAB5",
+      "fallback": true,
+      "triangles_before": 2700,
+      "triangles_after": 76
+    },
+    {
+      "index": 2,
+      "name": "inferred_pre_renovation_rose_masonry",
+      "srgb": "#CCA89F",
+      "fallback": false,
+      "triangles_before": 0,
+      "triangles_after": 1837
+    },
+    {
+      "index": 3,
+      "name": "inferred_muted_glazing",
+      "srgb": "#596B70",
+      "fallback": false,
+      "triangles_before": 0,
+      "triangles_after": 216
+    },
+    {
+      "index": 4,
+      "name": "inferred_roof_gray",
+      "srgb": "#929995",
+      "fallback": false,
+      "triangles_before": 0,
+      "triangles_after": 24
+    }
+  ],
+  "transfers": [
+    {
+      "from": 1,
+      "to": 0,
+      "triangles": 547
+    },
+    {
+      "from": 1,
+      "to": 2,
+      "triangles": 1837
+    },
+    {
+      "from": 1,
+      "to": 3,
+      "triangles": 216
+    },
+    {
+      "from": 1,
+      "to": 4,
+      "triangles": 24
+    }
+  ],
+  "3mf_coordinates_face_order_and_materials_verified": true,
+  "blender_mesh_and_materials_verified": true
+}

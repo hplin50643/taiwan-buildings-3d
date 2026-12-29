@@ -1,0 +1,105 @@
+{
+  "source_3mf": {
+    "path": "appearance.3mf",
+    "sha256": "272d29d1190acf66baaa7eb117d92c6bdeadb6326125773056b103dd9f334018"
+  },
+  "source_blender": {
+    "path": "scene.blend",
+    "sha256": "902525c82473a0f831d8e788468da603f0d98679a19c57ea8126f1d39d5e7c53"
+  },
+  "triangle_count": 896,
+  "vertex_count": 446,
+  "recolored_triangles": 85,
+  "fallback_triangles_before": 376,
+  "fallback_triangles_after": 291,
+  "materials": [
+    {
+      "index": 0,
+      "name": "Unknown rear sides roof base",
+      "srgb": "#A7A9A5",
+      "fallback": true,
+      "triangles_before": 376,
+      "triangles_after": 291
+    },
+    {
+      "index": 1,
+      "name": "Grey green original rounded front core",
+      "srgb": "#969D91",
+      "fallback": false,
+      "triangles_before": 59,
+      "triangles_after": 93
+    },
+    {
+      "index": 2,
+      "name": "Pale salmon grey front wing",
+      "srgb": "#C6ABA0",
+      "fallback": false,
+      "triangles_before": 132,
+      "triangles_after": 136
+    },
+    {
+      "index": 3,
+      "name": "Pale grey existing front frames and trim",
+      "srgb": "#B7B9AE",
+      "fallback": false,
+      "triangles_before": 200,
+      "triangles_after": 209
+    },
+    {
+      "index": 4,
+      "name": "Dark grey green recessed window proxy",
+      "srgb": "#505E5B",
+      "fallback": false,
+      "triangles_before": 58,
+      "triangles_after": 58
+    },
+    {
+      "index": 5,
+      "name": "Grey green original entry piers gallery",
+      "srgb": "#9FA69B",
+      "fallback": false,
+      "triangles_before": 35,
+      "triangles_after": 35
+    },
+    {
+      "index": 6,
+      "name": "Neutral grey entrance steps",
+      "srgb": "#A2A19B",
+      "fallback": false,
+      "triangles_before": 36,
+      "triangles_after": 36
+    },
+    {
+      "index": 7,
+      "name": "推定・屋頂灰",
+      "srgb": "#858680",
+      "fallback": false,
+      "triangles_before": 0,
+      "triangles_after": 38
+    }
+  ],
+  "transfers": [
+    {
+      "from": 0,
+      "to": 1,
+      "triangles": 34
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "triangles": 4
+    },
+    {
+      "from": 0,
+      "to": 3,
+      "triangles": 9
+    },
+    {
+      "from": 0,
+      "to": 7,
+      "triangles": 38
+    }
+  ],
+  "3mf_coordinates_face_order_and_materials_verified": true,
+  "blender_mesh_and_materials_verified": true
+}

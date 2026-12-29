@@ -1,0 +1,92 @@
+{
+  "source_3mf": {
+    "path": "appearance.3mf",
+    "sha256": "4d4cab273d56c733a0cf1ed4342c847009117d8b919923390c019892dd568ca0"
+  },
+  "source_blender": {
+    "path": "appearance.blend",
+    "sha256": "6d489527c08ab2e850c175e0cafb0b6759fb35d80773917124d8ec6d1450ad47"
+  },
+  "triangle_count": 2422,
+  "vertex_count": 1183,
+  "recolored_triangles": 77,
+  "fallback_triangles_before": 1017,
+  "fallback_triangles_after": 940,
+  "materials": [
+    {
+      "index": 0,
+      "name": "Unknown rear large roofs display base",
+      "srgb": "#A7A9A5",
+      "fallback": true,
+      "triangles_before": 1017,
+      "triangles_after": 940
+    },
+    {
+      "index": 1,
+      "name": "Muted red brown source-visible brick proxy",
+      "srgb": "#946753",
+      "fallback": false,
+      "triangles_before": 551,
+      "triangles_after": 588
+    },
+    {
+      "index": 2,
+      "name": "Warm ivory existing eaves gables frames",
+      "srgb": "#D0C6B1",
+      "fallback": false,
+      "triangles_before": 624,
+      "triangles_after": 642
+    },
+    {
+      "index": 3,
+      "name": "Grey blue original recessed window proxy",
+      "srgb": "#52656A",
+      "fallback": false,
+      "triangles_before": 160,
+      "triangles_after": 160
+    },
+    {
+      "index": 4,
+      "name": "Grey brown existing pitched roof",
+      "srgb": "#827D70",
+      "fallback": false,
+      "triangles_before": 26,
+      "triangles_after": 26
+    },
+    {
+      "index": 5,
+      "name": "Grey stone entrance steps",
+      "srgb": "#A2A19B",
+      "fallback": false,
+      "triangles_before": 44,
+      "triangles_after": 44
+    },
+    {
+      "index": 6,
+      "name": "推定・平屋面灰褐",
+      "srgb": "#91897A",
+      "fallback": false,
+      "triangles_before": 0,
+      "triangles_after": 22
+    }
+  ],
+  "transfers": [
+    {
+      "from": 0,
+      "to": 1,
+      "triangles": 37
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "triangles": 18
+    },
+    {
+      "from": 0,
+      "to": 6,
+      "triangles": 22
+    }
+  ],
+  "3mf_coordinates_face_order_and_materials_verified": true,
+  "blender_mesh_and_materials_verified": true
+}

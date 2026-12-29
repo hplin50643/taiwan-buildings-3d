@@ -1,0 +1,87 @@
+{
+  "source_3mf": {
+    "path": "appearance/nuum2-appearance.3mf",
+    "sha256": "28cd39d6148ae123b3ffe089a0b821333a973249d0e4317e1041fd9799fa8335"
+  },
+  "source_blender": {
+    "path": "appearance/scene.blend",
+    "sha256": "edf3839c7c0012171d0d4b6a2fd27a62284b073012a2a0b6b2e0bdc3efa10acf"
+  },
+  "triangle_count": 13702,
+  "vertex_count": 6761,
+  "recolored_triangles": 237,
+  "fallback_triangles_before": 270,
+  "fallback_triangles_after": 33,
+  "materials": [
+    {
+      "index": 0,
+      "name": "neutral_unknown",
+      "srgb": "#AAA79F",
+      "fallback": true,
+      "triangles_before": 270,
+      "triangles_after": 33
+    },
+    {
+      "index": 1,
+      "name": "warm_concrete_facade",
+      "srgb": "#B6AE9E",
+      "fallback": false,
+      "triangles_before": 5427,
+      "triangles_after": 5433
+    },
+    {
+      "index": 2,
+      "name": "pale_frames_lift_cladding",
+      "srgb": "#D0D2CA",
+      "fallback": false,
+      "triangles_before": 5208,
+      "triangles_after": 5439
+    },
+    {
+      "index": 3,
+      "name": "muted_gray_glazing",
+      "srgb": "#7B8885",
+      "fallback": false,
+      "triangles_before": 624,
+      "triangles_after": 624
+    },
+    {
+      "index": 4,
+      "name": "teal_lift_glass_canopy",
+      "srgb": "#568B81",
+      "fallback": false,
+      "triangles_before": 199,
+      "triangles_after": 199
+    },
+    {
+      "index": 5,
+      "name": "silver_gray_metal_canopy_rail",
+      "srgb": "#A6AFAD",
+      "fallback": false,
+      "triangles_before": 1974,
+      "triangles_after": 1974
+    },
+    {
+      "index": 6,
+      "name": "推定・平屋頂中灰",
+      "srgb": "#888B87",
+      "fallback": false,
+      "triangles_before": 0,
+      "triangles_after": 0
+    }
+  ],
+  "transfers": [
+    {
+      "from": 0,
+      "to": 1,
+      "triangles": 6
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "triangles": 231
+    }
+  ],
+  "3mf_coordinates_face_order_and_materials_verified": true,
+  "blender_mesh_and_materials_verified": true
+}

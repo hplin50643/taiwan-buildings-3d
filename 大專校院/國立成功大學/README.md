@@ -55,7 +55,7 @@
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../../docs/display/table-thumbnails/d266771fb78c369922afb2ba.webp" alt="正面" width="220">](光復校區/buildings/historical-artifacts-museum/README.md)<br>**[國立成功大學｜歷史文物館](光復校區/buildings/historical-artifacts-museum/README.md)**<br>[正面](光復校區/buildings/historical-artifacts-museum/display/front.webp) · [背面](光復校區/buildings/historical-artifacts-museum/display/rear.webp)<br>[說明與來源](光復校區/buildings/historical-artifacts-museum/README.md) · [STL](光復校區/buildings/historical-artifacts-museum/model.stl)
+[<img src="光復校區/buildings/historical-artifacts-museum/appearance/extended/previews/front.webp" alt="正面" width="220">](光復校區/buildings/historical-artifacts-museum/README.md)<br>**[國立成功大學｜歷史文物館](光復校區/buildings/historical-artifacts-museum/README.md)**<br>[正面](光復校區/buildings/historical-artifacts-museum/display/front.webp) · [背面](光復校區/buildings/historical-artifacts-museum/display/rear.webp)<br>[說明與來源](光復校區/buildings/historical-artifacts-museum/README.md) · [STL](光復校區/buildings/historical-artifacts-museum/model.stl)
 
 </td>
 </tr>
@@ -89,7 +89,7 @@
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../../docs/display/table-thumbnails/71ec6073e0e52107ba96d9be.webp" alt="正面" width="220">](光復校區/buildings/military-training-building/README.md)<br>**[國立成功大學｜軍訓大樓](光復校區/buildings/military-training-building/README.md)**<br>[正面](光復校區/buildings/military-training-building/display/front.webp) · [背面](光復校區/buildings/military-training-building/display/rear.webp)<br>[說明與來源](光復校區/buildings/military-training-building/README.md) · [STL](光復校區/buildings/military-training-building/model.stl)
+[<img src="光復校區/buildings/military-training-building/appearance/extended/previews/front.webp" alt="正面" width="220">](光復校區/buildings/military-training-building/README.md)<br>**[國立成功大學｜軍訓大樓](光復校區/buildings/military-training-building/README.md)**<br>[正面](光復校區/buildings/military-training-building/display/front.webp) · [背面](光復校區/buildings/military-training-building/display/rear.webp)<br>[說明與來源](光復校區/buildings/military-training-building/README.md) · [STL](光復校區/buildings/military-training-building/model.stl)
 
 </td>
 </tr>
@@ -181,7 +181,7 @@
 <tr>
 <td width="33.33%" align="center">
 
-[<img src="../../docs/display/table-thumbnails/9b86a73db4b167771cac85fa.webp" alt="正面" width="220">](成功校區/buildings/gechi-hall/README.md)<br>**[國立成功大學｜格致堂](成功校區/buildings/gechi-hall/README.md)**<br>[正面](成功校區/buildings/gechi-hall/appearance/display/front.webp) · [背面](成功校區/buildings/gechi-hall/appearance/display/rear.webp)<br>[說明與來源](成功校區/buildings/gechi-hall/README.md) · [STL](成功校區/buildings/gechi-hall/model.stl)
+[<img src="成功校區/buildings/gechi-hall/appearance/extended/previews/front.webp" alt="正面" width="220">](成功校區/buildings/gechi-hall/README.md)<br>**[國立成功大學｜格致堂](成功校區/buildings/gechi-hall/README.md)**<br>[正面](成功校區/buildings/gechi-hall/appearance/display/front.webp) · [背面](成功校區/buildings/gechi-hall/appearance/display/rear.webp)<br>[說明與來源](成功校區/buildings/gechi-hall/README.md) · [STL](成功校區/buildings/gechi-hall/model.stl)
 
 </td>
 <td width="33.33%" align="center">
@@ -198,7 +198,7 @@
 <tr>
 <td width="33.33%" align="center">
 
-[<img src="../../docs/display/table-thumbnails/eb0c07b4d1162a5e6757c89d.webp" alt="正面" width="220">](成功校區/buildings/museum/README.md)<br>**[國立成功大學｜成大博物館](成功校區/buildings/museum/README.md)**<br>[正面](成功校區/buildings/museum/appearance/display/front.webp) · [背面](成功校區/buildings/museum/appearance/display/rear.webp)<br>[說明與來源](成功校區/buildings/museum/README.md) · [STL](成功校區/buildings/museum/model.stl)
+[<img src="成功校區/buildings/museum/appearance/extended/previews/front.webp" alt="正面" width="220">](成功校區/buildings/museum/README.md)<br>**[國立成功大學｜成大博物館](成功校區/buildings/museum/README.md)**<br>[正面](成功校區/buildings/museum/appearance/display/front.webp) · [背面](成功校區/buildings/museum/appearance/display/rear.webp)<br>[說明與來源](成功校區/buildings/museum/README.md) · [STL](成功校區/buildings/museum/model.stl)
 
 </td>
 <td width="33.33%" align="center">
@@ -208,7 +208,7 @@
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../../docs/display/table-thumbnails/acc27f6ace0fc00fb30f010d.webp" alt="正面" width="220">](成功校區/buildings/old-physics-south-hall/README.md)<br>**[國立成功大學｜舊物理系館南棟（原理化學實驗室）](成功校區/buildings/old-physics-south-hall/README.md)**<br>[正面](成功校區/buildings/old-physics-south-hall/appearance/display/front.webp) · [背面](成功校區/buildings/old-physics-south-hall/appearance/display/rear.webp)<br>[說明與來源](成功校區/buildings/old-physics-south-hall/README.md) · [STL](成功校區/buildings/old-physics-south-hall/model.stl)
+[<img src="成功校區/buildings/old-physics-south-hall/appearance/extended/previews/front.webp" alt="正面" width="220">](成功校區/buildings/old-physics-south-hall/README.md)<br>**[國立成功大學｜舊物理系館南棟（原理化學實驗室）](成功校區/buildings/old-physics-south-hall/README.md)**<br>[正面](成功校區/buildings/old-physics-south-hall/appearance/display/front.webp) · [背面](成功校區/buildings/old-physics-south-hall/appearance/display/rear.webp)<br>[說明與來源](成功校區/buildings/old-physics-south-hall/README.md) · [STL](成功校區/buildings/old-physics-south-hall/model.stl)
 
 </td>
 </tr>
@@ -242,7 +242,7 @@
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../../docs/display/table-thumbnails/d025250e6ac5d3e00ddb1f9c.webp" alt="正面" width="220">](歸仁校區/buildings/aerospace-center-office/README.md)<br>**[國立成功大學｜航太中心辦公大樓](歸仁校區/buildings/aerospace-center-office/README.md)**<br>[正面](歸仁校區/buildings/aerospace-center-office/appearance/previews/front.webp) · [背面](歸仁校區/buildings/aerospace-center-office/appearance/previews/rear.webp)<br>[說明與來源](歸仁校區/buildings/aerospace-center-office/README.md) · [STL](歸仁校區/buildings/aerospace-center-office/model.stl)
+[<img src="歸仁校區/buildings/aerospace-center-office/appearance/extended/previews/front.webp" alt="正面" width="220">](歸仁校區/buildings/aerospace-center-office/README.md)<br>**[國立成功大學｜航太中心辦公大樓](歸仁校區/buildings/aerospace-center-office/README.md)**<br>[正面](歸仁校區/buildings/aerospace-center-office/appearance/previews/front.webp) · [背面](歸仁校區/buildings/aerospace-center-office/appearance/previews/rear.webp)<br>[說明與來源](歸仁校區/buildings/aerospace-center-office/README.md) · [STL](歸仁校區/buildings/aerospace-center-office/model.stl)
 
 </td>
 </tr>

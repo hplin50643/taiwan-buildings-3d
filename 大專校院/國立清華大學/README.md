@@ -28,7 +28,7 @@
 <tr>
 <td width="33.33%" align="center">
 
-[<img src="../../docs/display/table-thumbnails/0e3846acc419113f2604f386.webp" alt="校友體育館" width="220">](校本部/buildings/nthu-alumni-gymnasium/README.md)<br>**[校友體育館](校本部/buildings/nthu-alumni-gymnasium/README.md)**<br>[資料夾](校本部/buildings/nthu-alumni-gymnasium)
+[<img src="校本部/buildings/nthu-alumni-gymnasium/appearance/extended/previews/front.webp" alt="校友體育館" width="220">](校本部/buildings/nthu-alumni-gymnasium/README.md)<br>**[校友體育館](校本部/buildings/nthu-alumni-gymnasium/README.md)**<br>[資料夾](校本部/buildings/nthu-alumni-gymnasium)
 
 </td>
 <td width="33.33%" align="center">
@@ -45,7 +45,7 @@
 <tr>
 <td width="33.33%" align="center">
 
-[<img src="../../docs/display/table-thumbnails/3343254764f6be07d4f5ee5a.webp" alt="第一綜合大樓（行政大樓）" width="220">](校本部/buildings/nthu-general-building-i/display/README.md)<br>**[第一綜合大樓（行政大樓）](校本部/buildings/nthu-general-building-i/display/README.md)**<br>[資料夾](校本部/buildings/nthu-general-building-i)
+[<img src="校本部/buildings/nthu-general-building-i/appearance/extended/previews/front.webp" alt="第一綜合大樓（行政大樓）" width="220">](校本部/buildings/nthu-general-building-i/README.md)<br>**[第一綜合大樓（行政大樓）](校本部/buildings/nthu-general-building-i/README.md)**<br>[資料夾](校本部/buildings/nthu-general-building-i)
 
 </td>
 <td width="33.33%" align="center">
@@ -62,7 +62,7 @@
 <tr>
 <td width="33.33%" align="center">
 
-[<img src="校本部/buildings/nthu-chemical-engineering/display/preview-640.webp" alt="化工館" width="220">](校本部/buildings/nthu-chemical-engineering/README.md)<br>**[化工館](校本部/buildings/nthu-chemical-engineering/README.md)**<br>[資料夾](校本部/buildings/nthu-chemical-engineering)<br>[局部材色3MF](校本部/buildings/nthu-chemical-engineering/appearance.3mf) · [範圍與限制](校本部/buildings/nthu-chemical-engineering/README.md)
+[<img src="校本部/buildings/nthu-chemical-engineering/appearance/extended/previews/front.webp" alt="化工館" width="220">](校本部/buildings/nthu-chemical-engineering/README.md)<br>**[化工館](校本部/buildings/nthu-chemical-engineering/README.md)**<br>[資料夾](校本部/buildings/nthu-chemical-engineering)<br>[彩色 3MF](校本部/buildings/nthu-chemical-engineering/appearance/extended/model.3mf) · [範圍與限制](校本部/buildings/nthu-chemical-engineering/README.md)
 
 </td>
 <td width="33.33%" align="center">
@@ -72,7 +72,7 @@
 </td>
 <td width="33.33%" align="center">
 
-[<img src="校本部/buildings/nthu-engineering-i/display/preview-640.webp" alt="工程一館" width="220">](校本部/buildings/nthu-engineering-i/README.md)<br>**[工程一館](校本部/buildings/nthu-engineering-i/README.md)**<br>[資料夾](校本部/buildings/nthu-engineering-i)<br>[局部材色3MF](校本部/buildings/nthu-engineering-i/appearance.3mf) · [範圍與限制](校本部/buildings/nthu-engineering-i/README.md)
+[<img src="校本部/buildings/nthu-engineering-i/appearance/extended/previews/front.webp" alt="工程一館" width="220">](校本部/buildings/nthu-engineering-i/README.md)<br>**[工程一館](校本部/buildings/nthu-engineering-i/README.md)**<br>[資料夾](校本部/buildings/nthu-engineering-i)<br>[彩色 3MF](校本部/buildings/nthu-engineering-i/appearance/extended/model.3mf) · [範圍與限制](校本部/buildings/nthu-engineering-i/README.md)
 
 </td>
 </tr>
@@ -89,7 +89,7 @@
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../../docs/display/table-thumbnails/84dbc451420ec94a010221b0.webp" alt="第二綜合大樓" width="220">](校本部/buildings/nthu-general-building-ii/display/README.md)<br>**[第二綜合大樓](校本部/buildings/nthu-general-building-ii/display/README.md)**<br>[資料夾](校本部/buildings/nthu-general-building-ii)
+[<img src="校本部/buildings/nthu-general-building-ii/appearance/extended/previews/front.webp" alt="第二綜合大樓" width="220">](校本部/buildings/nthu-general-building-ii/README.md)<br>**[第二綜合大樓](校本部/buildings/nthu-general-building-ii/README.md)**<br>[資料夾](校本部/buildings/nthu-general-building-ii)
 
 </td>
 </tr>
@@ -101,7 +101,7 @@
 </td>
 <td width="33.33%" align="center">
 
-[<img src="校本部/buildings/nthu-humanities-social-sciences/display/preview-640.webp" alt="人文社會學院大樓" width="220">](校本部/buildings/nthu-humanities-social-sciences/README.md)<br>**[人文社會學院大樓](校本部/buildings/nthu-humanities-social-sciences/README.md)**<br>[資料夾](校本部/buildings/nthu-humanities-social-sciences)<br>[局部材色3MF](校本部/buildings/nthu-humanities-social-sciences/appearance.3mf) · [範圍與限制](校本部/buildings/nthu-humanities-social-sciences/README.md)
+[<img src="校本部/buildings/nthu-humanities-social-sciences/appearance/extended/previews/front.webp" alt="人文社會學院大樓" width="220">](校本部/buildings/nthu-humanities-social-sciences/README.md)<br>**[人文社會學院大樓](校本部/buildings/nthu-humanities-social-sciences/README.md)**<br>[資料夾](校本部/buildings/nthu-humanities-social-sciences)<br>[彩色 3MF](校本部/buildings/nthu-humanities-social-sciences/appearance/extended/model.3mf) · [範圍與限制](校本部/buildings/nthu-humanities-social-sciences/README.md)
 
 </td>
 <td width="33.33%" align="center">
@@ -118,7 +118,7 @@
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../../docs/display/table-thumbnails/1f1136ec3833857f3d5bc1a4.webp" alt="創新育成中心磚框與簷前臉限域配色代理" width="220">](校本部/buildings/nthu-innovation-incubation/display/README.md)<br>**[創新育成中心](校本部/buildings/nthu-innovation-incubation/README.md)**<br>[資料夾](校本部/buildings/nthu-innovation-incubation)
+[<img src="校本部/buildings/nthu-innovation-incubation/appearance/extended/previews/front.webp" alt="創新育成中心磚框與簷前臉限域配色代理" width="220">](校本部/buildings/nthu-innovation-incubation/README.md)<br>**[創新育成中心](校本部/buildings/nthu-innovation-incubation/README.md)**<br>[資料夾](校本部/buildings/nthu-innovation-incubation)
 
 </td>
 <td width="33.33%" align="center">
@@ -135,7 +135,7 @@
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../../docs/display/table-thumbnails/84b00cfc1388c18e445c51d2.webp" alt="竹屋（原住民族科學發展中心）" width="220">](校本部/buildings/nthu-bamboo-house/display/README.md)<br>**[竹屋（原住民族科學發展中心）](校本部/buildings/nthu-bamboo-house/display/README.md)**<br>[資料夾](校本部/buildings/nthu-bamboo-house)
+[<img src="校本部/buildings/nthu-bamboo-house/appearance/extended/previews/front.webp" alt="竹屋（原住民族科學發展中心）" width="220">](校本部/buildings/nthu-bamboo-house/README.md)<br>**[竹屋（原住民族科學發展中心）](校本部/buildings/nthu-bamboo-house/README.md)**<br>[資料夾](校本部/buildings/nthu-bamboo-house)
 
 </td>
 <td width="33.33%" align="center">

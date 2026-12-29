@@ -1,0 +1,79 @@
+{
+  "source_3mf": {
+    "path": "appearance/nthubamboo-appearance.3mf",
+    "sha256": "f6167ca1fa1e04ff869b02f22c31ff2737fb99875a075d7afc475d7350aac1b7"
+  },
+  "source_blender": {
+    "path": "appearance/scene.blend",
+    "sha256": "f5b16764fc6395dc93bbfc34982a8e10edf32e59cb46bd74d738bf172f7e10e1"
+  },
+  "triangle_count": 2802,
+  "vertex_count": 1401,
+  "recolored_triangles": 1874,
+  "fallback_triangles_before": 2621,
+  "fallback_triangles_after": 747,
+  "materials": [
+    {
+      "index": 0,
+      "name": "neutral_mixed_walls_and_unknown",
+      "srgb": "#AAA79F",
+      "fallback": true,
+      "triangles_before": 2621,
+      "triangles_after": 747
+    },
+    {
+      "index": 1,
+      "name": "pale_golden_bamboo_roof",
+      "srgb": "#CBB184",
+      "fallback": false,
+      "triangles_before": 91,
+      "triangles_after": 91
+    },
+    {
+      "index": 2,
+      "name": "dark_brown_roof_battens",
+      "srgb": "#75604A",
+      "fallback": false,
+      "triangles_before": 64,
+      "triangles_after": 616
+    },
+    {
+      "index": 3,
+      "name": "muted_dark_window",
+      "srgb": "#60716A",
+      "fallback": false,
+      "triangles_before": 16,
+      "triangles_after": 16
+    },
+    {
+      "index": 4,
+      "name": "gray_concrete_apron",
+      "srgb": "#A1A69F",
+      "fallback": false,
+      "triangles_before": 10,
+      "triangles_after": 10
+    },
+    {
+      "index": 5,
+      "name": "inferred_weathered_bamboo_wall",
+      "srgb": "#B18A60",
+      "fallback": false,
+      "triangles_before": 0,
+      "triangles_after": 1322
+    }
+  ],
+  "transfers": [
+    {
+      "from": 0,
+      "to": 2,
+      "triangles": 552
+    },
+    {
+      "from": 0,
+      "to": 5,
+      "triangles": 1322
+    }
+  ],
+  "3mf_coordinates_face_order_and_materials_verified": true,
+  "blender_mesh_and_materials_verified": true
+}

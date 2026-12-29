@@ -87,7 +87,7 @@
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../../../docs/display/table-thumbnails/ce9bbfe77604d4c5b28f739b.webp" alt="舊體育館" width="220">](buildings/ntu-old-gymnasium/display/README.md)<br>[舊體育館](buildings/ntu-old-gymnasium/display/README.md)
+[<img src="buildings/ntu-old-gymnasium/appearance/extended/previews/front.webp" alt="舊體育館" width="220">](buildings/ntu-old-gymnasium/README.md)<br>[舊體育館](buildings/ntu-old-gymnasium/README.md)
 
 </td>
 </tr>
@@ -99,7 +99,7 @@
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../../../docs/display/table-thumbnails/ed5808b65316e65afb481220.webp" alt="農藝館" width="220">](buildings/ntu-agronomy/display/README.md)<br>[農藝館](buildings/ntu-agronomy/display/README.md)
+[<img src="buildings/ntu-agronomy/appearance/extended/previews/front.webp" alt="農藝館" width="220">](buildings/ntu-agronomy/README.md)<br>[農藝館](buildings/ntu-agronomy/README.md)
 
 </td>
 <td width="33.33%" align="center">
@@ -121,7 +121,7 @@
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../../../docs/display/table-thumbnails/501fff5db73edeb367250bb7.webp" alt="圖書資訊學系館" width="220">](buildings/ntu-library-information-science/README.md)<br>[圖書資訊學系館](buildings/ntu-library-information-science/README.md)
+[<img src="buildings/ntu-library-information-science/appearance/extended/previews/front.webp" alt="圖書資訊學系館" width="220">](buildings/ntu-library-information-science/README.md)<br>[圖書資訊學系館](buildings/ntu-library-information-science/README.md)
 
 </td>
 </tr>
@@ -167,7 +167,7 @@
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../../../docs/display/table-thumbnails/5d1adfde46f298168595a71b.webp" alt="知武館" width="220">](buildings/ntu-tomatake-hall/README.md)<br>[知武館](buildings/ntu-tomatake-hall/README.md)
+[<img src="buildings/ntu-tomatake-hall/appearance/extended/previews/front.webp" alt="知武館" width="220">](buildings/ntu-tomatake-hall/README.md)<br>[知武館](buildings/ntu-tomatake-hall/README.md)
 
 </td>
 <td width="33.33%" align="center">
@@ -235,7 +235,7 @@
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../../../docs/display/table-thumbnails/8be4d7fc7fc4932f58163332.webp" alt="博理館" width="220">](buildings/ntu-bory-hall/display/README.md)<br>[博理館](buildings/ntu-bory-hall/display/README.md)
+[<img src="buildings/ntu-bory-hall/appearance/extended/previews/front.webp" alt="博理館" width="220">](buildings/ntu-bory-hall/README.md)<br>[博理館](buildings/ntu-bory-hall/README.md)
 
 </td>
 <td width="33.33%" align="center">

@@ -1,0 +1,84 @@
+{
+  "source_3mf": {
+    "path": "appearance/nuum8-appearance.3mf",
+    "sha256": "01da115a7714b9411a5e6c497f80cf28abeadcaa57f1e28fee1d6538f82185ce"
+  },
+  "source_blender": {
+    "path": "appearance/scene.blend",
+    "sha256": "7a2b8251c3901df7dae1e254a053d21ff056af4034ba433c1e7dd1ea4eb06d05"
+  },
+  "triangle_count": 6398,
+  "vertex_count": 3193,
+  "recolored_triangles": 329,
+  "fallback_triangles_before": 1129,
+  "fallback_triangles_after": 800,
+  "materials": [
+    {
+      "index": 0,
+      "name": "neutral_unknown",
+      "srgb": "#AAA79F",
+      "fallback": true,
+      "triangles_before": 1129,
+      "triangles_after": 800
+    },
+    {
+      "index": 1,
+      "name": "warm_ochre_brick",
+      "srgb": "#B5A28A",
+      "fallback": false,
+      "triangles_before": 1657,
+      "triangles_after": 1944
+    },
+    {
+      "index": 2,
+      "name": "silver_metal_frame_roof_proxy",
+      "srgb": "#9FA8AA",
+      "fallback": false,
+      "triangles_before": 2966,
+      "triangles_after": 2968
+    },
+    {
+      "index": 3,
+      "name": "muted_gray_green_glazing",
+      "srgb": "#6D8784",
+      "fallback": false,
+      "triangles_before": 286,
+      "triangles_after": 326
+    },
+    {
+      "index": 4,
+      "name": "pale_mint_upper_glazing",
+      "srgb": "#9CB9B3",
+      "fallback": false,
+      "triangles_before": 178,
+      "triangles_after": 178
+    },
+    {
+      "index": 5,
+      "name": "gray_steps_and_low_annex_roof",
+      "srgb": "#818787",
+      "fallback": false,
+      "triangles_before": 182,
+      "triangles_after": 182
+    }
+  ],
+  "transfers": [
+    {
+      "from": 0,
+      "to": 1,
+      "triangles": 287
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "triangles": 2
+    },
+    {
+      "from": 0,
+      "to": 3,
+      "triangles": 40
+    }
+  ],
+  "3mf_coordinates_face_order_and_materials_verified": true,
+  "blender_mesh_and_materials_verified": true
+}

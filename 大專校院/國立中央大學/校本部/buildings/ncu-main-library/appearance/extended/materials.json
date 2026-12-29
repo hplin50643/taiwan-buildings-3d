@@ -1,0 +1,81 @@
+{
+  "source_3mf": {
+    "path": "appearance/ncu-main-library-appearance.3mf",
+    "sha256": "2e0e44271b47e93e8f8446e8fd4ed81e6368bd93fb04f11fb1c61be3eb4a4660"
+  },
+  "source_blender": {
+    "path": "appearance/scene.blend",
+    "sha256": "aa123a73944f37c62d1bc6cd6b40f32dd75af63bfc3b77e868aed2402a75d980"
+  },
+  "triangle_count": 6688,
+  "vertex_count": 3344,
+  "recolored_triangles": 78,
+  "fallback_triangles_before": 2231,
+  "fallback_triangles_after": 2153,
+  "materials": [
+    {
+      "index": 0,
+      "name": "neutral_unverified_surfaces_and_base",
+      "srgb": "#AAA79F",
+      "fallback": true,
+      "triangles_before": 2231,
+      "triangles_after": 2153
+    },
+    {
+      "index": 1,
+      "name": "muted_gray_blue_glazing",
+      "srgb": "#647F85",
+      "fallback": false,
+      "triangles_before": 506,
+      "triangles_after": 518
+    },
+    {
+      "index": 2,
+      "name": "pale_silver_window_crossbars",
+      "srgb": "#C2C6C1",
+      "fallback": false,
+      "triangles_before": 2642,
+      "triangles_after": 2690
+    },
+    {
+      "index": 3,
+      "name": "pale_warm_gray_front_tiles",
+      "srgb": "#BEB7AE",
+      "fallback": false,
+      "triangles_before": 1309,
+      "triangles_after": 1325
+    },
+    {
+      "index": 4,
+      "name": "推定・屋頂灰",
+      "srgb": "#97998C",
+      "fallback": false,
+      "triangles_before": 0,
+      "triangles_after": 2
+    }
+  ],
+  "transfers": [
+    {
+      "from": 0,
+      "to": 1,
+      "triangles": 12
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "triangles": 48
+    },
+    {
+      "from": 0,
+      "to": 3,
+      "triangles": 16
+    },
+    {
+      "from": 0,
+      "to": 4,
+      "triangles": 2
+    }
+  ],
+  "3mf_coordinates_face_order_and_materials_verified": true,
+  "blender_mesh_and_materials_verified": true
+}

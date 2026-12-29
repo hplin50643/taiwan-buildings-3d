@@ -1,0 +1,107 @@
+{
+  "source_3mf": {
+    "path": "appearance/nthu-innovation-incubation-appearance.3mf",
+    "sha256": "af871f109bcfe8a28a77b754f55d6def1ae371efd042e8b4d2735ead486205f7"
+  },
+  "source_blender": {
+    "path": "appearance/scene.blend",
+    "sha256": "6df2b4bd88090491f4f7c16729cb5caed78d900c06987cb2bc58ea6a460dbcf0"
+  },
+  "triangle_count": 8666,
+  "vertex_count": 4293,
+  "recolored_triangles": 8573,
+  "fallback_triangles_before": 8646,
+  "fallback_triangles_after": 73,
+  "materials": [
+    {
+      "index": 0,
+      "name": "neutral_unconfirmed_structure",
+      "srgb": "#AAA79F",
+      "fallback": true,
+      "triangles_before": 8646,
+      "triangles_after": 73
+    },
+    {
+      "index": 1,
+      "name": "observed_lake_facing_brick_frame_proxy",
+      "srgb": "#B7866D",
+      "fallback": false,
+      "triangles_before": 18,
+      "triangles_after": 3991
+    },
+    {
+      "index": 2,
+      "name": "observed_low_wing_fascia_front_proxy",
+      "srgb": "#424A4D",
+      "fallback": false,
+      "triangles_before": 2,
+      "triangles_after": 2293
+    },
+    {
+      "index": 3,
+      "name": "estimated_pale_silver_vertical_fins",
+      "srgb": "#BFBEAF",
+      "fallback": false,
+      "triangles_before": 0,
+      "triangles_after": 1487
+    },
+    {
+      "index": 4,
+      "name": "estimated_muted_blue_gray_glazing",
+      "srgb": "#677F85",
+      "fallback": false,
+      "triangles_before": 0,
+      "triangles_after": 818
+    },
+    {
+      "index": 5,
+      "name": "estimated_green_roof_canopy",
+      "srgb": "#788766",
+      "fallback": false,
+      "triangles_before": 0,
+      "triangles_after": 2
+    },
+    {
+      "index": 6,
+      "name": "estimated_roof_service_surface",
+      "srgb": "#99988E",
+      "fallback": false,
+      "triangles_before": 0,
+      "triangles_after": 2
+    }
+  ],
+  "transfers": [
+    {
+      "from": 0,
+      "to": 1,
+      "triangles": 3973
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "triangles": 2291
+    },
+    {
+      "from": 0,
+      "to": 3,
+      "triangles": 1487
+    },
+    {
+      "from": 0,
+      "to": 4,
+      "triangles": 818
+    },
+    {
+      "from": 0,
+      "to": 5,
+      "triangles": 2
+    },
+    {
+      "from": 0,
+      "to": 6,
+      "triangles": 2
+    }
+  ],
+  "3mf_coordinates_face_order_and_materials_verified": true,
+  "blender_mesh_and_materials_verified": true
+}

@@ -33,7 +33,7 @@
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../../docs/display/table-thumbnails/4e00c396833f5968ed379e24.webp" alt="模型預覽" width="220">](校本部/buildings/ncu-main-library/display/README.md)<br>**[國立中央大學總圖書館｜部分側背補色（推估）](校本部/buildings/ncu-main-library/README.md)**
+[<img src="校本部/buildings/ncu-main-library/appearance/extended/previews/front.webp" alt="模型預覽" width="220">](校本部/buildings/ncu-main-library/README.md)<br>**[國立中央大學總圖書館｜部分側背補色（推估）](校本部/buildings/ncu-main-library/README.md)**
 
 </td>
 <td width="33.33%" align="center">
@@ -62,7 +62,7 @@
 <tr>
 <td width="33.33%" align="center">
 
-[<img src="../../docs/display/table-thumbnails/6e73a3ebe133c4347e1210ec.webp" alt="客家學院大樓彩色模型" width="220">](校本部/buildings/ncu-hakka-college/README.md)<br>**[國立中央大學客家學院大樓](校本部/buildings/ncu-hakka-college/README.md)**
+[<img src="校本部/buildings/ncu-hakka-college/appearance/extended/previews/front.webp" alt="客家學院大樓彩色模型" width="220">](校本部/buildings/ncu-hakka-college/README.md)<br>**[國立中央大學客家學院大樓](校本部/buildings/ncu-hakka-college/README.md)**
 
 </td>
 <td width="33.33%" align="center">
@@ -79,7 +79,7 @@
 <tr>
 <td width="33.33%" align="center">
 
-[<img src="../../docs/display/table-thumbnails/8db8ffc7daedb18e28f958c6.webp" alt="模型預覽" width="220">](校本部/buildings/ncu-general-education/README.md)<br>**[國立中央大學綜教館](校本部/buildings/ncu-general-education/README.md)**
+[<img src="校本部/buildings/ncu-general-education/appearance/extended/previews/front.webp" alt="模型預覽" width="220">](校本部/buildings/ncu-general-education/README.md)<br>**[國立中央大學綜教館](校本部/buildings/ncu-general-education/README.md)**
 
 </td>
 <td width="33.33%" align="center">

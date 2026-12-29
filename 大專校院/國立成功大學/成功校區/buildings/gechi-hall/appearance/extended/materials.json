@@ -1,0 +1,136 @@
+{
+  "source_3mf": {
+    "path": "appearance/gechi-appearance.3mf",
+    "sha256": "267fe337991434867422c58abdd763defbf135f1bb938b047c81c7863024718c"
+  },
+  "source_blender": {
+    "path": "appearance/scene.blend",
+    "sha256": "03e855a3b4d80d0c6028ff8ae497092bd2a16f34b0c85880f3593f0430308958"
+  },
+  "triangle_count": 1678,
+  "vertex_count": 833,
+  "recolored_triangles": 316,
+  "fallback_triangles_before": 412,
+  "fallback_triangles_after": 96,
+  "materials": [
+    {
+      "index": 0,
+      "name": "neutral_unseen",
+      "srgb": "#AAA79F",
+      "fallback": true,
+      "triangles_before": 412,
+      "triangles_after": 96
+    },
+    {
+      "index": 1,
+      "name": "orange_brick",
+      "srgb": "#AF785C",
+      "fallback": false,
+      "triangles_before": 232,
+      "triangles_after": 276
+    },
+    {
+      "index": 2,
+      "name": "warm_ochre_stone",
+      "srgb": "#B5A384",
+      "fallback": false,
+      "triangles_before": 778,
+      "triangles_after": 797
+    },
+    {
+      "index": 3,
+      "name": "cream_corridor_proxy",
+      "srgb": "#C7C1AA",
+      "fallback": false,
+      "triangles_before": 58,
+      "triangles_after": 191
+    },
+    {
+      "index": 4,
+      "name": "redbrown_recess_returns",
+      "srgb": "#875E4E",
+      "fallback": false,
+      "triangles_before": 72,
+      "triangles_after": 112
+    },
+    {
+      "index": 5,
+      "name": "muted_glazing_proxy",
+      "srgb": "#657976",
+      "fallback": false,
+      "triangles_before": 64,
+      "triangles_after": 74
+    },
+    {
+      "index": 6,
+      "name": "gray_platform",
+      "srgb": "#999A91",
+      "fallback": false,
+      "triangles_before": 36,
+      "triangles_after": 36
+    },
+    {
+      "index": 7,
+      "name": "display_base",
+      "srgb": "#888C88",
+      "fallback": false,
+      "triangles_before": 26,
+      "triangles_after": 26
+    },
+    {
+      "index": 8,
+      "name": "inferred_graybrown_main_roof",
+      "srgb": "#71685D",
+      "fallback": false,
+      "triangles_before": 0,
+      "triangles_after": 54
+    },
+    {
+      "index": 9,
+      "name": "inferred_warmgray_low_roofs",
+      "srgb": "#938879",
+      "fallback": false,
+      "triangles_before": 0,
+      "triangles_after": 16
+    }
+  ],
+  "transfers": [
+    {
+      "from": 0,
+      "to": 1,
+      "triangles": 44
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "triangles": 19
+    },
+    {
+      "from": 0,
+      "to": 3,
+      "triangles": 133
+    },
+    {
+      "from": 0,
+      "to": 4,
+      "triangles": 40
+    },
+    {
+      "from": 0,
+      "to": 5,
+      "triangles": 10
+    },
+    {
+      "from": 0,
+      "to": 8,
+      "triangles": 54
+    },
+    {
+      "from": 0,
+      "to": 9,
+      "triangles": 16
+    }
+  ],
+  "3mf_coordinates_face_order_and_materials_verified": true,
+  "blender_mesh_and_materials_verified": true
+}

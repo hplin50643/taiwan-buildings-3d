@@ -1,0 +1,84 @@
+{
+  "source_3mf": {
+    "path": "appearance/nckuaero-appearance.3mf",
+    "sha256": "3298b1ff4a9b0901bd31d3ebda9142a8106feb3790778d1a44cf25e45e9a4217"
+  },
+  "source_blender": {
+    "path": "appearance/scene.blend",
+    "sha256": "2784f991883dd09a6c406c253ab42548a4c7afc37a60ac1dd65970e6b037fabd"
+  },
+  "triangle_count": 1998,
+  "vertex_count": 1001,
+  "recolored_triangles": 790,
+  "fallback_triangles_before": 1308,
+  "fallback_triangles_after": 518,
+  "materials": [
+    {
+      "index": 0,
+      "name": "neutral_unregistered_left_rear_roof",
+      "srgb": "#AAA79F",
+      "fallback": true,
+      "triangles_before": 1308,
+      "triangles_after": 518
+    },
+    {
+      "index": 1,
+      "name": "offwhite_tile_concrete_proxy",
+      "srgb": "#C9C9BD",
+      "fallback": false,
+      "triangles_before": 544,
+      "triangles_after": 1260
+    },
+    {
+      "index": 2,
+      "name": "dark_gray_window_proxy",
+      "srgb": "#606E6B",
+      "fallback": false,
+      "triangles_before": 120,
+      "triangles_after": 192
+    },
+    {
+      "index": 3,
+      "name": "gray_closed_metal_shutters",
+      "srgb": "#929C98",
+      "fallback": false,
+      "triangles_before": 24,
+      "triangles_after": 24
+    },
+    {
+      "index": 4,
+      "name": "dark_mixed_entry_proxy",
+      "srgb": "#686B67",
+      "fallback": false,
+      "triangles_before": 2,
+      "triangles_after": 2
+    },
+    {
+      "index": 5,
+      "name": "inferred_concrete_roof_deck",
+      "srgb": "#8E9085",
+      "fallback": false,
+      "triangles_before": 0,
+      "triangles_after": 2
+    }
+  ],
+  "transfers": [
+    {
+      "from": 0,
+      "to": 1,
+      "triangles": 716
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "triangles": 72
+    },
+    {
+      "from": 0,
+      "to": 5,
+      "triangles": 2
+    }
+  ],
+  "3mf_coordinates_face_order_and_materials_verified": true,
+  "blender_mesh_and_materials_verified": true
+}

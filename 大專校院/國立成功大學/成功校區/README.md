@@ -26,7 +26,7 @@
 <tr>
 <td width="33.33%" align="center">
 
-[<img src="../../../docs/display/table-thumbnails/9b86a73db4b167771cac85fa.webp" alt="正面" width="220">](buildings/gechi-hall/README.md)<br>**國立成功大學｜格致堂**<br><br>[正面](buildings/gechi-hall/appearance/display/front.webp) · [背面](buildings/gechi-hall/appearance/display/rear.webp)<br>[說明與來源](buildings/gechi-hall/README.md) · [STL](buildings/gechi-hall/model.stl)
+[<img src="buildings/gechi-hall/appearance/extended/previews/front.webp" alt="正面" width="220">](buildings/gechi-hall/README.md)<br>**國立成功大學｜格致堂**<br><br>[正面](buildings/gechi-hall/appearance/display/front.webp) · [背面](buildings/gechi-hall/appearance/display/rear.webp)<br>[說明與來源](buildings/gechi-hall/README.md) · [STL](buildings/gechi-hall/model.stl)
 
 </td>
 <td width="33.33%" align="center">
@@ -43,7 +43,7 @@
 <tr>
 <td width="33.33%" align="center">
 
-[<img src="../../../docs/display/table-thumbnails/eb0c07b4d1162a5e6757c89d.webp" alt="正面" width="220">](buildings/museum/README.md)<br>**國立成功大學｜成大博物館**<br><br>[正面](buildings/museum/appearance/display/front.webp) · [背面](buildings/museum/appearance/display/rear.webp)<br>[說明與來源](buildings/museum/README.md) · [STL](buildings/museum/model.stl)
+[<img src="buildings/museum/appearance/extended/previews/front.webp" alt="正面" width="220">](buildings/museum/README.md)<br>**國立成功大學｜成大博物館**<br><br>[正面](buildings/museum/appearance/display/front.webp) · [背面](buildings/museum/appearance/display/rear.webp)<br>[說明與來源](buildings/museum/README.md) · [STL](buildings/museum/model.stl)
 
 </td>
 <td width="33.33%" align="center">
@@ -53,7 +53,7 @@
 </td>
 <td width="33.33%" align="center">
 
-[<img src="../../../docs/display/table-thumbnails/acc27f6ace0fc00fb30f010d.webp" alt="正面" width="220">](buildings/old-physics-south-hall/README.md)<br>**國立成功大學｜舊物理系館南棟（原理化學實驗室）**<br><br>[正面](buildings/old-physics-south-hall/appearance/display/front.webp) · [背面](buildings/old-physics-south-hall/appearance/display/rear.webp)<br>[說明與來源](buildings/old-physics-south-hall/README.md) · [STL](buildings/old-physics-south-hall/model.stl)
+[<img src="buildings/old-physics-south-hall/appearance/extended/previews/front.webp" alt="正面" width="220">](buildings/old-physics-south-hall/README.md)<br>**國立成功大學｜舊物理系館南棟（原理化學實驗室）**<br><br>[正面](buildings/old-physics-south-hall/appearance/display/front.webp) · [背面](buildings/old-physics-south-hall/appearance/display/rear.webp)<br>[說明與來源](buildings/old-physics-south-hall/README.md) · [STL](buildings/old-physics-south-hall/model.stl)
 
 </td>
 </tr>

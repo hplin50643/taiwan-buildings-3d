@@ -63,3 +63,44 @@
 | [臺灣地標｜故宮南院主館與至美橋](../臺灣地標/palace-south/README.md) | 7,489 | 12,493 |
 | [松園別館主棟｜3D 模型](../臺灣地標/pine-garden/README.md) | 406 | 995 |
 | [臺灣地標｜總統府外觀模型](../臺灣地標/presidential-office/README.md) | 7,801 | 5,356 |
+
+## 第二批側背面與屋頂補色
+
+第二批補色共 32 套，重新指派 41,323 個待補三角面。優先處理正面已有配色、兩側或背面仍大量使用中性占位色的模型。各建築頁提供彩色 3MF、Blender 場景、三視角預覽和來源紀錄。
+
+盤點以現有 3MF 的用材名稱和各立面占位面積篩選候選，再逐棟核對網格與同棟實景。缺少可辨色實景的部分依同棟建材推定。餘留中性面可能包含展示底座、簡化剖切端、缺乏材質分界的混合凹面或仍未能判讀的構件。
+
+| 建築 | 補色三角面 | 餘留中性面 |
+| --- | ---: | ---: |
+| [國立中央大學綜教館｜150 mm 外觀模型](../大專校院/國立中央大學/校本部/buildings/ncu-general-education/README.md) | 85 | 291 |
+| [國立中央大學客家學院大樓｜150 mm 外觀模型](../大專校院/國立中央大學/校本部/buildings/ncu-hakka-college/README.md) | 77 | 940 |
+| [國立中央大學總圖書館｜150 mm 外觀模型](../大專校院/國立中央大學/校本部/buildings/ncu-main-library/README.md) | 78 | 2,153 |
+| [國立成功大學｜歷史文物館](../大專校院/國立成功大學/光復校區/buildings/historical-artifacts-museum/README.md) | 383 | 69 |
+| [國立成功大學｜軍訓大樓](../大專校院/國立成功大學/光復校區/buildings/military-training-building/README.md) | 400 | 51 |
+| [國立成功大學｜格致堂](../大專校院/國立成功大學/成功校區/buildings/gechi-hall/README.md) | 316 | 96 |
+| [國立成功大學｜成大博物館](../大專校院/國立成功大學/成功校區/buildings/museum/README.md) | 51 | 102 |
+| [國立成功大學｜舊物理系館南棟（原理化學實驗室）](../大專校院/國立成功大學/成功校區/buildings/old-physics-south-hall/README.md) | 542 | 0 |
+| [國立成功大學｜航太中心辦公大樓](../大專校院/國立成功大學/歸仁校區/buildings/aerospace-center-office/README.md) | 790 | 518 |
+| [國立清華大學｜校友體育館](../大專校院/國立清華大學/校本部/buildings/nthu-alumni-gymnasium/README.md) | 715 | 44 |
+| [國立清華大學｜竹屋（原住民族科學發展中心）](../大專校院/國立清華大學/校本部/buildings/nthu-bamboo-house/README.md) | 1,874 | 747 |
+| [清華化工館｜整修前舊照橫帶局部補色](../大專校院/國立清華大學/校本部/buildings/nthu-chemical-engineering/README.md) | 2,624 | 76 |
+| [清華工程一館｜偏心框正面與同構件側返補色](../大專校院/國立清華大學/校本部/buildings/nthu-engineering-i/README.md) | 6,337 | 107 |
+| [國立清華大學｜第一綜合大樓（行政大樓）](../大專校院/國立清華大學/校本部/buildings/nthu-general-building-i/README.md) | 1,267 | 50 |
+| [國立清華大學｜第二綜合大樓](../大專校院/國立清華大學/校本部/buildings/nthu-general-building-ii/README.md) | 1,444 | 64 |
+| [清華人社院｜前鐘亭柱有限返側補灰](../大專校院/國立清華大學/校本部/buildings/nthu-humanities-social-sciences/README.md) | 4,115 | 67 |
+| [國立清華大學｜創新育成中心](../大專校院/國立清華大學/校本部/buildings/nthu-innovation-incubation/README.md) | 8,573 | 73 |
+| [八甲校區・理工二館（A2）](../大專校院/國立聯合大學/buildings/bajia-a2-science-engineering-2/README.md) | 2,023 | 6,067 |
+| [八甲校區 B3｜電機資訊學院光電館](../大專校院/國立聯合大學/buildings/bajia-b3-photonics-engineering/README.md) | 766 | 1,521 |
+| [八甲校區 B4｜資訊工程館](../大專校院/國立聯合大學/buildings/bajia-b4-computer-science/README.md) | 850 | 1,530 |
+| [國立聯合大學｜八甲 M10 第十宿舍＋M11 第十一宿舍（連通建築群）](../大專校院/國立聯合大學/buildings/bajia-m10-m11-dorm-complex/README.md) | 4,394 | 12,188 |
+| [M1 第一宿舍（水雲樓）｜可列印外觀近似模型](../大專校院/國立聯合大學/buildings/erping-m1-shuiyun-dorm/README.md) | 358 | 728 |
+| [M2 第二宿舍（紅夢樓）｜可列印外觀近似模型](../大專校院/國立聯合大學/buildings/erping-m2-hongmeng-dorm/README.md) | 237 | 33 |
+| [M4 第四宿舍（霽齋樓）｜可列印外觀近似模型](../大專校院/國立聯合大學/buildings/erping-m4-jizhai-dorm/README.md) | 55 | 853 |
+| [國立聯合大學｜二坪山 M7 第七宿舍（雙電樓）](../大專校院/國立聯合大學/buildings/erping-m7-shuangdian-dorm/README.md) | 258 | 2,174 |
+| [國立聯合大學｜二坪山 M8 第八宿舍（國鼎館）](../大專校院/國立聯合大學/buildings/erping-m8-kuoting-dorm/README.md) | 329 | 800 |
+| [國立聯合大學 二坪山蓮荷水世界游泳館](../大專校院/國立聯合大學/buildings/erping-s1-lotus-aquatic-center/README.md) | 850 | 84 |
+| [國立臺灣大學 農藝館](../大專校院/國立臺灣大學/校總區/buildings/ntu-agronomy/README.md) | 244 | 1,576 |
+| [國立臺灣大學 博理館](../大專校院/國立臺灣大學/校總區/buildings/ntu-bory-hall/README.md) | 478 | 2,397 |
+| [國立臺灣大學 圖書資訊學系館](../大專校院/國立臺灣大學/校總區/buildings/ntu-library-information-science/README.md) | 276 | 828 |
+| [國立臺灣大學 舊體育館](../大專校院/國立臺灣大學/校總區/buildings/ntu-old-gymnasium/README.md) | 398 | 2,754 |
+| [國立臺灣大學 知武館](../大專校院/國立臺灣大學/校總區/buildings/ntu-tomatake-hall/README.md) | 136 | 740 |

@@ -2,6 +2,53 @@
 
 ## 模型預覽
 
+### 側背面與屋頂補色版
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33.33%" align="center">
+
+前斜視
+
+</th>
+<th width="33.33%" align="center">
+
+後斜視
+
+</th>
+<th width="33.33%" align="center">
+
+正立面
+
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33.33%" align="center">
+
+[<img src="appearance/extended/previews/front.webp" alt="補色版前斜視" width="240">](appearance/extended/previews/front.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="appearance/extended/previews/rear.webp" alt="補色版後斜視" width="240">](appearance/extended/previews/rear.webp)
+
+</td>
+<td width="33.33%" align="center">
+
+[<img src="appearance/extended/previews/elevation.webp" alt="補色版正立面" width="240">](appearance/extended/previews/elevation.webp)
+
+</td>
+</tr>
+</tbody>
+</table>
+
+[彩色 3MF](appearance/extended/model.3mf) · [可編輯 Blender](appearance/extended/scene.blend) · [補色依據與推定範圍](appearance/extended/README.md) · [逐材質面數](appearance/extended/materials.json)
+
+### 原版預覽
+
 ### 照片近似彩色預覽
 
 依校方校友通訊綜教館外照：灰綠圓角梯核、淡鮭粉灰前翼、灰綠入口柱、淺灰既有框與暗灰綠窗背。現行彩色版僅對原中性梯核外側／圓角前緣、懸出前翼短回折與薄簷側緣延伸同構件材料，屬近似推定；未知主體側後／屋頂中性。官方照片已證實內院紅磚與粉灰外翼分區，但原模型後深度為實心簡化塊，缺少對應內院幾何，因此不能把大背面認作實測外牆或全部改成任一顏色。這是限域補色，不是全館外觀補色完成。

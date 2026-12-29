@@ -1,0 +1,84 @@
+{
+  "source_3mf": {
+    "path": "appearance/ntuagron-appearance.3mf",
+    "sha256": "07bb2ce53863e883620f73b2f1e7335d2e5f42ecb158b931712c2f7e42b6bf35"
+  },
+  "source_blender": {
+    "path": "appearance/scene.blend",
+    "sha256": "8da493308a1481a92f01366bf0bc0c3bff4d7c47b4e79d4e3618b787d5347cdd"
+  },
+  "triangle_count": 6676,
+  "vertex_count": 3002,
+  "recolored_triangles": 244,
+  "fallback_triangles_before": 1820,
+  "fallback_triangles_after": 1576,
+  "materials": [
+    {
+      "index": 0,
+      "name": "neutral_unknown",
+      "srgb": "#AAA79F",
+      "fallback": true,
+      "triangles_before": 1820,
+      "triangles_after": 1576
+    },
+    {
+      "index": 1,
+      "name": "warm_midgray_concrete_ribs_portico",
+      "srgb": "#858580",
+      "fallback": false,
+      "triangles_before": 1099,
+      "triangles_after": 1211
+    },
+    {
+      "index": 2,
+      "name": "pale_gray_spandrels",
+      "srgb": "#BBBDB8",
+      "fallback": false,
+      "triangles_before": 806,
+      "triangles_after": 828
+    },
+    {
+      "index": 3,
+      "name": "offwhite_existing_frames",
+      "srgb": "#D1D4CB",
+      "fallback": false,
+      "triangles_before": 2840,
+      "triangles_after": 2840
+    },
+    {
+      "index": 4,
+      "name": "muted_gray_glass",
+      "srgb": "#788A85",
+      "fallback": false,
+      "triangles_before": 111,
+      "triangles_after": 111
+    },
+    {
+      "index": 5,
+      "name": "推定・屋頂灰",
+      "srgb": "#898981",
+      "fallback": false,
+      "triangles_before": 0,
+      "triangles_after": 110
+    }
+  ],
+  "transfers": [
+    {
+      "from": 0,
+      "to": 1,
+      "triangles": 112
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "triangles": 22
+    },
+    {
+      "from": 0,
+      "to": 5,
+      "triangles": 110
+    }
+  ],
+  "3mf_coordinates_face_order_and_materials_verified": true,
+  "blender_mesh_and_materials_verified": true
+}

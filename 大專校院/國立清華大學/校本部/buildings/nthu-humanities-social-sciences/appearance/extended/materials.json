@@ -1,0 +1,81 @@
+{
+  "source_3mf": {
+    "path": "appearance.3mf",
+    "sha256": "8026baa7a74b37fc9a55e604a018850c96f5c237e532634386bec22bc1b4d014"
+  },
+  "source_blender": {
+    "path": "scene.blend",
+    "sha256": "600a0e8c7090516ff15a74b7e056066c7a6a5d9e6bbc6d04dddb058f2c96de0d"
+  },
+  "triangle_count": 4206,
+  "vertex_count": 2071,
+  "recolored_triangles": 4115,
+  "fallback_triangles_before": 4182,
+  "fallback_triangles_after": 67,
+  "materials": [
+    {
+      "index": 0,
+      "name": "Observed crown post fronts eave noses; inferred front post returns gray",
+      "srgb": "#A8A69E",
+      "fallback": false,
+      "triangles_before": 24,
+      "triangles_after": 560
+    },
+    {
+      "index": 1,
+      "name": "UNVERIFIED mixed tower walls glazing roof neutral",
+      "srgb": "#B8BAB5",
+      "fallback": true,
+      "triangles_before": 4182,
+      "triangles_after": 67
+    },
+    {
+      "index": 2,
+      "name": "inferred_muted_rose_wall",
+      "srgb": "#BEA59A",
+      "fallback": false,
+      "triangles_before": 0,
+      "triangles_after": 3238
+    },
+    {
+      "index": 3,
+      "name": "inferred_dark_window_recess",
+      "srgb": "#676E6D",
+      "fallback": false,
+      "triangles_before": 0,
+      "triangles_after": 246
+    },
+    {
+      "index": 4,
+      "name": "inferred_concrete_roof",
+      "srgb": "#8F9187",
+      "fallback": false,
+      "triangles_before": 0,
+      "triangles_after": 95
+    }
+  ],
+  "transfers": [
+    {
+      "from": 1,
+      "to": 0,
+      "triangles": 536
+    },
+    {
+      "from": 1,
+      "to": 2,
+      "triangles": 3238
+    },
+    {
+      "from": 1,
+      "to": 3,
+      "triangles": 246
+    },
+    {
+      "from": 1,
+      "to": 4,
+      "triangles": 95
+    }
+  ],
+  "3mf_coordinates_face_order_and_materials_verified": true,
+  "blender_mesh_and_materials_verified": true
+}

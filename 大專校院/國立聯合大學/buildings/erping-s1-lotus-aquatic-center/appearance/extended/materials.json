@@ -1,0 +1,100 @@
+{
+  "source_3mf": {
+    "path": "appearance/nuus1-appearance.3mf",
+    "sha256": "3cb2c3434c02f7bc7c61b96cf719d538ccfa81f9261f13f56fcfa0c40d2f94ac"
+  },
+  "source_blender": {
+    "path": "appearance/scene.blend",
+    "sha256": "68a7f52e5bb7e44289950e3903c368c174ec3a35bb41b9698d76e375967433dd"
+  },
+  "triangle_count": 1234,
+  "vertex_count": 579,
+  "recolored_triangles": 850,
+  "fallback_triangles_before": 934,
+  "fallback_triangles_after": 84,
+  "materials": [
+    {
+      "index": 0,
+      "name": "neutral_unseen",
+      "srgb": "#AAA79F",
+      "fallback": true,
+      "triangles_before": 934,
+      "triangles_after": 84
+    },
+    {
+      "index": 1,
+      "name": "gray_concrete",
+      "srgb": "#9D9E98",
+      "fallback": false,
+      "triangles_before": 66,
+      "triangles_after": 572
+    },
+    {
+      "index": 2,
+      "name": "green_canopy",
+      "srgb": "#4E8174",
+      "fallback": false,
+      "triangles_before": 20,
+      "triangles_after": 20
+    },
+    {
+      "index": 3,
+      "name": "entry_glazing",
+      "srgb": "#577E7C",
+      "fallback": false,
+      "triangles_before": 2,
+      "triangles_after": 46
+    },
+    {
+      "index": 4,
+      "name": "silver_frames",
+      "srgb": "#B0B5AF",
+      "fallback": false,
+      "triangles_before": 187,
+      "triangles_after": 487
+    },
+    {
+      "index": 5,
+      "name": "warm_taup_door",
+      "srgb": "#8B8070",
+      "fallback": false,
+      "triangles_before": 2,
+      "triangles_after": 2
+    },
+    {
+      "index": 6,
+      "name": "silver_roof",
+      "srgb": "#BCC1BC",
+      "fallback": false,
+      "triangles_before": 23,
+      "triangles_after": 23
+    },
+    {
+      "index": 7,
+      "name": "推定・門廳平屋面灰",
+      "srgb": "#858B87",
+      "fallback": false,
+      "triangles_before": 0,
+      "triangles_after": 0
+    }
+  ],
+  "transfers": [
+    {
+      "from": 0,
+      "to": 1,
+      "triangles": 506
+    },
+    {
+      "from": 0,
+      "to": 3,
+      "triangles": 44
+    },
+    {
+      "from": 0,
+      "to": 4,
+      "triangles": 300
+    }
+  ],
+  "3mf_coordinates_face_order_and_materials_verified": true,
+  "blender_mesh_and_materials_verified": true
+}

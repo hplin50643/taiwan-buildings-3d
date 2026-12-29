@@ -32,7 +32,7 @@
 <tr>
 <td width="33.33%">
 
-**國立成功大學｜航太中心辦公大樓**<br>[<img src="../../../docs/display/table-thumbnails/d025250e6ac5d3e00ddb1f9c.webp" alt="正面" width="220">](buildings/aerospace-center-office/README.md)<br>[正面](buildings/aerospace-center-office/appearance/previews/front.webp) · [背面](buildings/aerospace-center-office/appearance/previews/rear.webp)<br>[說明與來源](buildings/aerospace-center-office/README.md) · [STL](buildings/aerospace-center-office/model.stl)
+**國立成功大學｜航太中心辦公大樓**<br>[<img src="buildings/aerospace-center-office/appearance/extended/previews/front.webp" alt="正面" width="220">](buildings/aerospace-center-office/README.md)<br>[正面](buildings/aerospace-center-office/appearance/previews/front.webp) · [背面](buildings/aerospace-center-office/appearance/previews/rear.webp)<br>[說明與來源](buildings/aerospace-center-office/README.md) · [STL](buildings/aerospace-center-office/model.stl)
 
 </td>
 <td width="33.33%"></td>
